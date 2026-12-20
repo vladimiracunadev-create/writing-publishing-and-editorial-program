@@ -1,0 +1,11 @@
+name: ✨ Propuesta de clase, ruta o fuente
+description: Sugiere una mejora o ampliación
+labels: [propuesta]
+body:
+  - type: textarea
+    id: propuesta
+    attributes: {label: Propuesta}
+    validations: {required: true}
+  - type: textarea
+    id: motivo
+    attributes: {label: Por qué aporta al programa}

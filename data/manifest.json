@@ -1,0 +1,13 @@
+{
+  "program": "Programa Integral del Libro y la Edición",
+  "version": "4.0",
+  "classes": 500,
+  "parts": 25,
+  "routes": 22,
+  "non_regression": [
+    "IA editorial y científica",
+    "adaptación audiovisual/escénica/transmedia",
+    "publicación científica",
+    "autopublicación y plataformas"
+  ]
+}

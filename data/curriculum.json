@@ -1,0 +1,3002 @@
+[
+  {
+    "id": 1,
+    "part": 1,
+    "lesson": 1,
+    "title": "Fundamentos: Fundamentos de lectura, escucha y escritura"
+  },
+  {
+    "id": 2,
+    "part": 1,
+    "lesson": 2,
+    "title": "Vocabulario: Fundamentos de lectura, escucha y escritura"
+  },
+  {
+    "id": 3,
+    "part": 1,
+    "lesson": 3,
+    "title": "Comprensión: Fundamentos de lectura, escucha y escritura"
+  },
+  {
+    "id": 4,
+    "part": 1,
+    "lesson": 4,
+    "title": "Aplicación: Fundamentos de lectura, escucha y escritura"
+  },
+  {
+    "id": 5,
+    "part": 1,
+    "lesson": 5,
+    "title": "Análisis: Fundamentos de lectura, escucha y escritura"
+  },
+  {
+    "id": 6,
+    "part": 1,
+    "lesson": 6,
+    "title": "Práctica: Fundamentos de lectura, escucha y escritura"
+  },
+  {
+    "id": 7,
+    "part": 1,
+    "lesson": 7,
+    "title": "Comparación: Fundamentos de lectura, escucha y escritura"
+  },
+  {
+    "id": 8,
+    "part": 1,
+    "lesson": 8,
+    "title": "Herramientas: Fundamentos de lectura, escucha y escritura"
+  },
+  {
+    "id": 9,
+    "part": 1,
+    "lesson": 9,
+    "title": "Caso profesional: Fundamentos de lectura, escucha y escritura"
+  },
+  {
+    "id": 10,
+    "part": 1,
+    "lesson": 10,
+    "title": "Errores frecuentes: Fundamentos de lectura, escucha y escritura"
+  },
+  {
+    "id": 11,
+    "part": 1,
+    "lesson": 11,
+    "title": "Taller: Fundamentos de lectura, escucha y escritura"
+  },
+  {
+    "id": 12,
+    "part": 1,
+    "lesson": 12,
+    "title": "Profundización: Fundamentos de lectura, escucha y escritura"
+  },
+  {
+    "id": 13,
+    "part": 1,
+    "lesson": 13,
+    "title": "Decisiones: Fundamentos de lectura, escucha y escritura"
+  },
+  {
+    "id": 14,
+    "part": 1,
+    "lesson": 14,
+    "title": "Control de calidad: Fundamentos de lectura, escucha y escritura"
+  },
+  {
+    "id": 15,
+    "part": 1,
+    "lesson": 15,
+    "title": "Ética y límites: Fundamentos de lectura, escucha y escritura"
+  },
+  {
+    "id": 16,
+    "part": 1,
+    "lesson": 16,
+    "title": "Mercado y contexto: Fundamentos de lectura, escucha y escritura"
+  },
+  {
+    "id": 17,
+    "part": 1,
+    "lesson": 17,
+    "title": "Integración: Fundamentos de lectura, escucha y escritura"
+  },
+  {
+    "id": 18,
+    "part": 1,
+    "lesson": 18,
+    "title": "Simulación: Fundamentos de lectura, escucha y escritura"
+  },
+  {
+    "id": 19,
+    "part": 1,
+    "lesson": 19,
+    "title": "Evaluación: Fundamentos de lectura, escucha y escritura"
+  },
+  {
+    "id": 20,
+    "part": 1,
+    "lesson": 20,
+    "title": "Proyecto integrador: Fundamentos de lectura, escucha y escritura"
+  },
+  {
+    "id": 21,
+    "part": 2,
+    "lesson": 1,
+    "title": "Fundamentos: Lengua, gramática, semántica y pragmática"
+  },
+  {
+    "id": 22,
+    "part": 2,
+    "lesson": 2,
+    "title": "Vocabulario: Lengua, gramática, semántica y pragmática"
+  },
+  {
+    "id": 23,
+    "part": 2,
+    "lesson": 3,
+    "title": "Comprensión: Lengua, gramática, semántica y pragmática"
+  },
+  {
+    "id": 24,
+    "part": 2,
+    "lesson": 4,
+    "title": "Aplicación: Lengua, gramática, semántica y pragmática"
+  },
+  {
+    "id": 25,
+    "part": 2,
+    "lesson": 5,
+    "title": "Análisis: Lengua, gramática, semántica y pragmática"
+  },
+  {
+    "id": 26,
+    "part": 2,
+    "lesson": 6,
+    "title": "Práctica: Lengua, gramática, semántica y pragmática"
+  },
+  {
+    "id": 27,
+    "part": 2,
+    "lesson": 7,
+    "title": "Comparación: Lengua, gramática, semántica y pragmática"
+  },
+  {
+    "id": 28,
+    "part": 2,
+    "lesson": 8,
+    "title": "Herramientas: Lengua, gramática, semántica y pragmática"
+  },
+  {
+    "id": 29,
+    "part": 2,
+    "lesson": 9,
+    "title": "Caso profesional: Lengua, gramática, semántica y pragmática"
+  },
+  {
+    "id": 30,
+    "part": 2,
+    "lesson": 10,
+    "title": "Errores frecuentes: Lengua, gramática, semántica y pragmática"
+  },
+  {
+    "id": 31,
+    "part": 2,
+    "lesson": 11,
+    "title": "Taller: Lengua, gramática, semántica y pragmática"
+  },
+  {
+    "id": 32,
+    "part": 2,
+    "lesson": 12,
+    "title": "Profundización: Lengua, gramática, semántica y pragmática"
+  },
+  {
+    "id": 33,
+    "part": 2,
+    "lesson": 13,
+    "title": "Decisiones: Lengua, gramática, semántica y pragmática"
+  },
+  {
+    "id": 34,
+    "part": 2,
+    "lesson": 14,
+    "title": "Control de calidad: Lengua, gramática, semántica y pragmática"
+  },
+  {
+    "id": 35,
+    "part": 2,
+    "lesson": 15,
+    "title": "Ética y límites: Lengua, gramática, semántica y pragmática"
+  },
+  {
+    "id": 36,
+    "part": 2,
+    "lesson": 16,
+    "title": "Mercado y contexto: Lengua, gramática, semántica y pragmática"
+  },
+  {
+    "id": 37,
+    "part": 2,
+    "lesson": 17,
+    "title": "Integración: Lengua, gramática, semántica y pragmática"
+  },
+  {
+    "id": 38,
+    "part": 2,
+    "lesson": 18,
+    "title": "Simulación: Lengua, gramática, semántica y pragmática"
+  },
+  {
+    "id": 39,
+    "part": 2,
+    "lesson": 19,
+    "title": "Evaluación: Lengua, gramática, semántica y pragmática"
+  },
+  {
+    "id": 40,
+    "part": 2,
+    "lesson": 20,
+    "title": "Proyecto integrador: Lengua, gramática, semántica y pragmática"
+  },
+  {
+    "id": 41,
+    "part": 3,
+    "lesson": 1,
+    "title": "Fundamentos: Comprensión y lectura crítica"
+  },
+  {
+    "id": 42,
+    "part": 3,
+    "lesson": 2,
+    "title": "Vocabulario: Comprensión y lectura crítica"
+  },
+  {
+    "id": 43,
+    "part": 3,
+    "lesson": 3,
+    "title": "Comprensión: Comprensión y lectura crítica"
+  },
+  {
+    "id": 44,
+    "part": 3,
+    "lesson": 4,
+    "title": "Aplicación: Comprensión y lectura crítica"
+  },
+  {
+    "id": 45,
+    "part": 3,
+    "lesson": 5,
+    "title": "Análisis: Comprensión y lectura crítica"
+  },
+  {
+    "id": 46,
+    "part": 3,
+    "lesson": 6,
+    "title": "Práctica: Comprensión y lectura crítica"
+  },
+  {
+    "id": 47,
+    "part": 3,
+    "lesson": 7,
+    "title": "Comparación: Comprensión y lectura crítica"
+  },
+  {
+    "id": 48,
+    "part": 3,
+    "lesson": 8,
+    "title": "Herramientas: Comprensión y lectura crítica"
+  },
+  {
+    "id": 49,
+    "part": 3,
+    "lesson": 9,
+    "title": "Caso profesional: Comprensión y lectura crítica"
+  },
+  {
+    "id": 50,
+    "part": 3,
+    "lesson": 10,
+    "title": "Errores frecuentes: Comprensión y lectura crítica"
+  },
+  {
+    "id": 51,
+    "part": 3,
+    "lesson": 11,
+    "title": "Taller: Comprensión y lectura crítica"
+  },
+  {
+    "id": 52,
+    "part": 3,
+    "lesson": 12,
+    "title": "Profundización: Comprensión y lectura crítica"
+  },
+  {
+    "id": 53,
+    "part": 3,
+    "lesson": 13,
+    "title": "Decisiones: Comprensión y lectura crítica"
+  },
+  {
+    "id": 54,
+    "part": 3,
+    "lesson": 14,
+    "title": "Control de calidad: Comprensión y lectura crítica"
+  },
+  {
+    "id": 55,
+    "part": 3,
+    "lesson": 15,
+    "title": "Ética y límites: Comprensión y lectura crítica"
+  },
+  {
+    "id": 56,
+    "part": 3,
+    "lesson": 16,
+    "title": "Mercado y contexto: Comprensión y lectura crítica"
+  },
+  {
+    "id": 57,
+    "part": 3,
+    "lesson": 17,
+    "title": "Integración: Comprensión y lectura crítica"
+  },
+  {
+    "id": 58,
+    "part": 3,
+    "lesson": 18,
+    "title": "Simulación: Comprensión y lectura crítica"
+  },
+  {
+    "id": 59,
+    "part": 3,
+    "lesson": 19,
+    "title": "Evaluación: Comprensión y lectura crítica"
+  },
+  {
+    "id": 60,
+    "part": 3,
+    "lesson": 20,
+    "title": "Proyecto integrador: Comprensión y lectura crítica"
+  },
+  {
+    "id": 61,
+    "part": 4,
+    "lesson": 1,
+    "title": "Fundamentos: Oficio de escribir"
+  },
+  {
+    "id": 62,
+    "part": 4,
+    "lesson": 2,
+    "title": "Vocabulario: Oficio de escribir"
+  },
+  {
+    "id": 63,
+    "part": 4,
+    "lesson": 3,
+    "title": "Comprensión: Oficio de escribir"
+  },
+  {
+    "id": 64,
+    "part": 4,
+    "lesson": 4,
+    "title": "Aplicación: Oficio de escribir"
+  },
+  {
+    "id": 65,
+    "part": 4,
+    "lesson": 5,
+    "title": "Análisis: Oficio de escribir"
+  },
+  {
+    "id": 66,
+    "part": 4,
+    "lesson": 6,
+    "title": "Práctica: Oficio de escribir"
+  },
+  {
+    "id": 67,
+    "part": 4,
+    "lesson": 7,
+    "title": "Comparación: Oficio de escribir"
+  },
+  {
+    "id": 68,
+    "part": 4,
+    "lesson": 8,
+    "title": "Herramientas: Oficio de escribir"
+  },
+  {
+    "id": 69,
+    "part": 4,
+    "lesson": 9,
+    "title": "Caso profesional: Oficio de escribir"
+  },
+  {
+    "id": 70,
+    "part": 4,
+    "lesson": 10,
+    "title": "Errores frecuentes: Oficio de escribir"
+  },
+  {
+    "id": 71,
+    "part": 4,
+    "lesson": 11,
+    "title": "Taller: Oficio de escribir"
+  },
+  {
+    "id": 72,
+    "part": 4,
+    "lesson": 12,
+    "title": "Profundización: Oficio de escribir"
+  },
+  {
+    "id": 73,
+    "part": 4,
+    "lesson": 13,
+    "title": "Decisiones: Oficio de escribir"
+  },
+  {
+    "id": 74,
+    "part": 4,
+    "lesson": 14,
+    "title": "Control de calidad: Oficio de escribir"
+  },
+  {
+    "id": 75,
+    "part": 4,
+    "lesson": 15,
+    "title": "Ética y límites: Oficio de escribir"
+  },
+  {
+    "id": 76,
+    "part": 4,
+    "lesson": 16,
+    "title": "Mercado y contexto: Oficio de escribir"
+  },
+  {
+    "id": 77,
+    "part": 4,
+    "lesson": 17,
+    "title": "Integración: Oficio de escribir"
+  },
+  {
+    "id": 78,
+    "part": 4,
+    "lesson": 18,
+    "title": "Simulación: Oficio de escribir"
+  },
+  {
+    "id": 79,
+    "part": 4,
+    "lesson": 19,
+    "title": "Evaluación: Oficio de escribir"
+  },
+  {
+    "id": 80,
+    "part": 4,
+    "lesson": 20,
+    "title": "Proyecto integrador: Oficio de escribir"
+  },
+  {
+    "id": 81,
+    "part": 5,
+    "lesson": 1,
+    "title": "Fundamentos: Narrativa, storytelling y personajes"
+  },
+  {
+    "id": 82,
+    "part": 5,
+    "lesson": 2,
+    "title": "Vocabulario: Narrativa, storytelling y personajes"
+  },
+  {
+    "id": 83,
+    "part": 5,
+    "lesson": 3,
+    "title": "Comprensión: Narrativa, storytelling y personajes"
+  },
+  {
+    "id": 84,
+    "part": 5,
+    "lesson": 4,
+    "title": "Aplicación: Narrativa, storytelling y personajes"
+  },
+  {
+    "id": 85,
+    "part": 5,
+    "lesson": 5,
+    "title": "Análisis: Narrativa, storytelling y personajes"
+  },
+  {
+    "id": 86,
+    "part": 5,
+    "lesson": 6,
+    "title": "Práctica: Narrativa, storytelling y personajes"
+  },
+  {
+    "id": 87,
+    "part": 5,
+    "lesson": 7,
+    "title": "Comparación: Narrativa, storytelling y personajes"
+  },
+  {
+    "id": 88,
+    "part": 5,
+    "lesson": 8,
+    "title": "Herramientas: Narrativa, storytelling y personajes"
+  },
+  {
+    "id": 89,
+    "part": 5,
+    "lesson": 9,
+    "title": "Caso profesional: Narrativa, storytelling y personajes"
+  },
+  {
+    "id": 90,
+    "part": 5,
+    "lesson": 10,
+    "title": "Errores frecuentes: Narrativa, storytelling y personajes"
+  },
+  {
+    "id": 91,
+    "part": 5,
+    "lesson": 11,
+    "title": "Taller: Narrativa, storytelling y personajes"
+  },
+  {
+    "id": 92,
+    "part": 5,
+    "lesson": 12,
+    "title": "Profundización: Narrativa, storytelling y personajes"
+  },
+  {
+    "id": 93,
+    "part": 5,
+    "lesson": 13,
+    "title": "Decisiones: Narrativa, storytelling y personajes"
+  },
+  {
+    "id": 94,
+    "part": 5,
+    "lesson": 14,
+    "title": "Control de calidad: Narrativa, storytelling y personajes"
+  },
+  {
+    "id": 95,
+    "part": 5,
+    "lesson": 15,
+    "title": "Ética y límites: Narrativa, storytelling y personajes"
+  },
+  {
+    "id": 96,
+    "part": 5,
+    "lesson": 16,
+    "title": "Mercado y contexto: Narrativa, storytelling y personajes"
+  },
+  {
+    "id": 97,
+    "part": 5,
+    "lesson": 17,
+    "title": "Integración: Narrativa, storytelling y personajes"
+  },
+  {
+    "id": 98,
+    "part": 5,
+    "lesson": 18,
+    "title": "Simulación: Narrativa, storytelling y personajes"
+  },
+  {
+    "id": 99,
+    "part": 5,
+    "lesson": 19,
+    "title": "Evaluación: Narrativa, storytelling y personajes"
+  },
+  {
+    "id": 100,
+    "part": 5,
+    "lesson": 20,
+    "title": "Proyecto integrador: Narrativa, storytelling y personajes"
+  },
+  {
+    "id": 101,
+    "part": 6,
+    "lesson": 1,
+    "title": "Fundamentos: Géneros y tipos de libros"
+  },
+  {
+    "id": 102,
+    "part": 6,
+    "lesson": 2,
+    "title": "Vocabulario: Géneros y tipos de libros"
+  },
+  {
+    "id": 103,
+    "part": 6,
+    "lesson": 3,
+    "title": "Comprensión: Géneros y tipos de libros"
+  },
+  {
+    "id": 104,
+    "part": 6,
+    "lesson": 4,
+    "title": "Aplicación: Géneros y tipos de libros"
+  },
+  {
+    "id": 105,
+    "part": 6,
+    "lesson": 5,
+    "title": "Análisis: Géneros y tipos de libros"
+  },
+  {
+    "id": 106,
+    "part": 6,
+    "lesson": 6,
+    "title": "Práctica: Géneros y tipos de libros"
+  },
+  {
+    "id": 107,
+    "part": 6,
+    "lesson": 7,
+    "title": "Comparación: Géneros y tipos de libros"
+  },
+  {
+    "id": 108,
+    "part": 6,
+    "lesson": 8,
+    "title": "Herramientas: Géneros y tipos de libros"
+  },
+  {
+    "id": 109,
+    "part": 6,
+    "lesson": 9,
+    "title": "Caso profesional: Géneros y tipos de libros"
+  },
+  {
+    "id": 110,
+    "part": 6,
+    "lesson": 10,
+    "title": "Errores frecuentes: Géneros y tipos de libros"
+  },
+  {
+    "id": 111,
+    "part": 6,
+    "lesson": 11,
+    "title": "Taller: Géneros y tipos de libros"
+  },
+  {
+    "id": 112,
+    "part": 6,
+    "lesson": 12,
+    "title": "Profundización: Géneros y tipos de libros"
+  },
+  {
+    "id": 113,
+    "part": 6,
+    "lesson": 13,
+    "title": "Decisiones: Géneros y tipos de libros"
+  },
+  {
+    "id": 114,
+    "part": 6,
+    "lesson": 14,
+    "title": "Control de calidad: Géneros y tipos de libros"
+  },
+  {
+    "id": 115,
+    "part": 6,
+    "lesson": 15,
+    "title": "Ética y límites: Géneros y tipos de libros"
+  },
+  {
+    "id": 116,
+    "part": 6,
+    "lesson": 16,
+    "title": "Mercado y contexto: Géneros y tipos de libros"
+  },
+  {
+    "id": 117,
+    "part": 6,
+    "lesson": 17,
+    "title": "Integración: Géneros y tipos de libros"
+  },
+  {
+    "id": 118,
+    "part": 6,
+    "lesson": 18,
+    "title": "Simulación: Géneros y tipos de libros"
+  },
+  {
+    "id": 119,
+    "part": 6,
+    "lesson": 19,
+    "title": "Evaluación: Géneros y tipos de libros"
+  },
+  {
+    "id": 120,
+    "part": 6,
+    "lesson": 20,
+    "title": "Proyecto integrador: Géneros y tipos de libros"
+  },
+  {
+    "id": 121,
+    "part": 7,
+    "lesson": 1,
+    "title": "Fundamentos: Autores, obras y escuelas"
+  },
+  {
+    "id": 122,
+    "part": 7,
+    "lesson": 2,
+    "title": "Vocabulario: Autores, obras y escuelas"
+  },
+  {
+    "id": 123,
+    "part": 7,
+    "lesson": 3,
+    "title": "Comprensión: Autores, obras y escuelas"
+  },
+  {
+    "id": 124,
+    "part": 7,
+    "lesson": 4,
+    "title": "Aplicación: Autores, obras y escuelas"
+  },
+  {
+    "id": 125,
+    "part": 7,
+    "lesson": 5,
+    "title": "Análisis: Autores, obras y escuelas"
+  },
+  {
+    "id": 126,
+    "part": 7,
+    "lesson": 6,
+    "title": "Práctica: Autores, obras y escuelas"
+  },
+  {
+    "id": 127,
+    "part": 7,
+    "lesson": 7,
+    "title": "Comparación: Autores, obras y escuelas"
+  },
+  {
+    "id": 128,
+    "part": 7,
+    "lesson": 8,
+    "title": "Herramientas: Autores, obras y escuelas"
+  },
+  {
+    "id": 129,
+    "part": 7,
+    "lesson": 9,
+    "title": "Caso profesional: Autores, obras y escuelas"
+  },
+  {
+    "id": 130,
+    "part": 7,
+    "lesson": 10,
+    "title": "Errores frecuentes: Autores, obras y escuelas"
+  },
+  {
+    "id": 131,
+    "part": 7,
+    "lesson": 11,
+    "title": "Taller: Autores, obras y escuelas"
+  },
+  {
+    "id": 132,
+    "part": 7,
+    "lesson": 12,
+    "title": "Profundización: Autores, obras y escuelas"
+  },
+  {
+    "id": 133,
+    "part": 7,
+    "lesson": 13,
+    "title": "Decisiones: Autores, obras y escuelas"
+  },
+  {
+    "id": 134,
+    "part": 7,
+    "lesson": 14,
+    "title": "Control de calidad: Autores, obras y escuelas"
+  },
+  {
+    "id": 135,
+    "part": 7,
+    "lesson": 15,
+    "title": "Ética y límites: Autores, obras y escuelas"
+  },
+  {
+    "id": 136,
+    "part": 7,
+    "lesson": 16,
+    "title": "Mercado y contexto: Autores, obras y escuelas"
+  },
+  {
+    "id": 137,
+    "part": 7,
+    "lesson": 17,
+    "title": "Integración: Autores, obras y escuelas"
+  },
+  {
+    "id": 138,
+    "part": 7,
+    "lesson": 18,
+    "title": "Simulación: Autores, obras y escuelas"
+  },
+  {
+    "id": 139,
+    "part": 7,
+    "lesson": 19,
+    "title": "Evaluación: Autores, obras y escuelas"
+  },
+  {
+    "id": 140,
+    "part": 7,
+    "lesson": 20,
+    "title": "Proyecto integrador: Autores, obras y escuelas"
+  },
+  {
+    "id": 141,
+    "part": 8,
+    "lesson": 1,
+    "title": "Fundamentos: Escritura avanzada y voz propia"
+  },
+  {
+    "id": 142,
+    "part": 8,
+    "lesson": 2,
+    "title": "Vocabulario: Escritura avanzada y voz propia"
+  },
+  {
+    "id": 143,
+    "part": 8,
+    "lesson": 3,
+    "title": "Comprensión: Escritura avanzada y voz propia"
+  },
+  {
+    "id": 144,
+    "part": 8,
+    "lesson": 4,
+    "title": "Aplicación: Escritura avanzada y voz propia"
+  },
+  {
+    "id": 145,
+    "part": 8,
+    "lesson": 5,
+    "title": "Análisis: Escritura avanzada y voz propia"
+  },
+  {
+    "id": 146,
+    "part": 8,
+    "lesson": 6,
+    "title": "Práctica: Escritura avanzada y voz propia"
+  },
+  {
+    "id": 147,
+    "part": 8,
+    "lesson": 7,
+    "title": "Comparación: Escritura avanzada y voz propia"
+  },
+  {
+    "id": 148,
+    "part": 8,
+    "lesson": 8,
+    "title": "Herramientas: Escritura avanzada y voz propia"
+  },
+  {
+    "id": 149,
+    "part": 8,
+    "lesson": 9,
+    "title": "Caso profesional: Escritura avanzada y voz propia"
+  },
+  {
+    "id": 150,
+    "part": 8,
+    "lesson": 10,
+    "title": "Errores frecuentes: Escritura avanzada y voz propia"
+  },
+  {
+    "id": 151,
+    "part": 8,
+    "lesson": 11,
+    "title": "Taller: Escritura avanzada y voz propia"
+  },
+  {
+    "id": 152,
+    "part": 8,
+    "lesson": 12,
+    "title": "Profundización: Escritura avanzada y voz propia"
+  },
+  {
+    "id": 153,
+    "part": 8,
+    "lesson": 13,
+    "title": "Decisiones: Escritura avanzada y voz propia"
+  },
+  {
+    "id": 154,
+    "part": 8,
+    "lesson": 14,
+    "title": "Control de calidad: Escritura avanzada y voz propia"
+  },
+  {
+    "id": 155,
+    "part": 8,
+    "lesson": 15,
+    "title": "Ética y límites: Escritura avanzada y voz propia"
+  },
+  {
+    "id": 156,
+    "part": 8,
+    "lesson": 16,
+    "title": "Mercado y contexto: Escritura avanzada y voz propia"
+  },
+  {
+    "id": 157,
+    "part": 8,
+    "lesson": 17,
+    "title": "Integración: Escritura avanzada y voz propia"
+  },
+  {
+    "id": 158,
+    "part": 8,
+    "lesson": 18,
+    "title": "Simulación: Escritura avanzada y voz propia"
+  },
+  {
+    "id": 159,
+    "part": 8,
+    "lesson": 19,
+    "title": "Evaluación: Escritura avanzada y voz propia"
+  },
+  {
+    "id": 160,
+    "part": 8,
+    "lesson": 20,
+    "title": "Proyecto integrador: Escritura avanzada y voz propia"
+  },
+  {
+    "id": 161,
+    "part": 9,
+    "lesson": 1,
+    "title": "Fundamentos: Corrección y edición profesional"
+  },
+  {
+    "id": 162,
+    "part": 9,
+    "lesson": 2,
+    "title": "Vocabulario: Corrección y edición profesional"
+  },
+  {
+    "id": 163,
+    "part": 9,
+    "lesson": 3,
+    "title": "Comprensión: Corrección y edición profesional"
+  },
+  {
+    "id": 164,
+    "part": 9,
+    "lesson": 4,
+    "title": "Aplicación: Corrección y edición profesional"
+  },
+  {
+    "id": 165,
+    "part": 9,
+    "lesson": 5,
+    "title": "Análisis: Corrección y edición profesional"
+  },
+  {
+    "id": 166,
+    "part": 9,
+    "lesson": 6,
+    "title": "Práctica: Corrección y edición profesional"
+  },
+  {
+    "id": 167,
+    "part": 9,
+    "lesson": 7,
+    "title": "Comparación: Corrección y edición profesional"
+  },
+  {
+    "id": 168,
+    "part": 9,
+    "lesson": 8,
+    "title": "Herramientas: Corrección y edición profesional"
+  },
+  {
+    "id": 169,
+    "part": 9,
+    "lesson": 9,
+    "title": "Caso profesional: Corrección y edición profesional"
+  },
+  {
+    "id": 170,
+    "part": 9,
+    "lesson": 10,
+    "title": "Errores frecuentes: Corrección y edición profesional"
+  },
+  {
+    "id": 171,
+    "part": 9,
+    "lesson": 11,
+    "title": "Taller: Corrección y edición profesional"
+  },
+  {
+    "id": 172,
+    "part": 9,
+    "lesson": 12,
+    "title": "Profundización: Corrección y edición profesional"
+  },
+  {
+    "id": 173,
+    "part": 9,
+    "lesson": 13,
+    "title": "Decisiones: Corrección y edición profesional"
+  },
+  {
+    "id": 174,
+    "part": 9,
+    "lesson": 14,
+    "title": "Control de calidad: Corrección y edición profesional"
+  },
+  {
+    "id": 175,
+    "part": 9,
+    "lesson": 15,
+    "title": "Ética y límites: Corrección y edición profesional"
+  },
+  {
+    "id": 176,
+    "part": 9,
+    "lesson": 16,
+    "title": "Mercado y contexto: Corrección y edición profesional"
+  },
+  {
+    "id": 177,
+    "part": 9,
+    "lesson": 17,
+    "title": "Integración: Corrección y edición profesional"
+  },
+  {
+    "id": 178,
+    "part": 9,
+    "lesson": 18,
+    "title": "Simulación: Corrección y edición profesional"
+  },
+  {
+    "id": 179,
+    "part": 9,
+    "lesson": 19,
+    "title": "Evaluación: Corrección y edición profesional"
+  },
+  {
+    "id": 180,
+    "part": 9,
+    "lesson": 20,
+    "title": "Proyecto integrador: Corrección y edición profesional"
+  },
+  {
+    "id": 181,
+    "part": 10,
+    "lesson": 1,
+    "title": "Fundamentos: Construcción integral de un libro"
+  },
+  {
+    "id": 182,
+    "part": 10,
+    "lesson": 2,
+    "title": "Vocabulario: Construcción integral de un libro"
+  },
+  {
+    "id": 183,
+    "part": 10,
+    "lesson": 3,
+    "title": "Comprensión: Construcción integral de un libro"
+  },
+  {
+    "id": 184,
+    "part": 10,
+    "lesson": 4,
+    "title": "Aplicación: Construcción integral de un libro"
+  },
+  {
+    "id": 185,
+    "part": 10,
+    "lesson": 5,
+    "title": "Análisis: Construcción integral de un libro"
+  },
+  {
+    "id": 186,
+    "part": 10,
+    "lesson": 6,
+    "title": "Práctica: Construcción integral de un libro"
+  },
+  {
+    "id": 187,
+    "part": 10,
+    "lesson": 7,
+    "title": "Comparación: Construcción integral de un libro"
+  },
+  {
+    "id": 188,
+    "part": 10,
+    "lesson": 8,
+    "title": "Herramientas: Construcción integral de un libro"
+  },
+  {
+    "id": 189,
+    "part": 10,
+    "lesson": 9,
+    "title": "Caso profesional: Construcción integral de un libro"
+  },
+  {
+    "id": 190,
+    "part": 10,
+    "lesson": 10,
+    "title": "Errores frecuentes: Construcción integral de un libro"
+  },
+  {
+    "id": 191,
+    "part": 10,
+    "lesson": 11,
+    "title": "Taller: Construcción integral de un libro"
+  },
+  {
+    "id": 192,
+    "part": 10,
+    "lesson": 12,
+    "title": "Profundización: Construcción integral de un libro"
+  },
+  {
+    "id": 193,
+    "part": 10,
+    "lesson": 13,
+    "title": "Decisiones: Construcción integral de un libro"
+  },
+  {
+    "id": 194,
+    "part": 10,
+    "lesson": 14,
+    "title": "Control de calidad: Construcción integral de un libro"
+  },
+  {
+    "id": 195,
+    "part": 10,
+    "lesson": 15,
+    "title": "Ética y límites: Construcción integral de un libro"
+  },
+  {
+    "id": 196,
+    "part": 10,
+    "lesson": 16,
+    "title": "Mercado y contexto: Construcción integral de un libro"
+  },
+  {
+    "id": 197,
+    "part": 10,
+    "lesson": 17,
+    "title": "Integración: Construcción integral de un libro"
+  },
+  {
+    "id": 198,
+    "part": 10,
+    "lesson": 18,
+    "title": "Simulación: Construcción integral de un libro"
+  },
+  {
+    "id": 199,
+    "part": 10,
+    "lesson": 19,
+    "title": "Evaluación: Construcción integral de un libro"
+  },
+  {
+    "id": 200,
+    "part": 10,
+    "lesson": 20,
+    "title": "Proyecto integrador: Construcción integral de un libro"
+  },
+  {
+    "id": 201,
+    "part": 11,
+    "lesson": 1,
+    "title": "Fundamentos: Editorial tradicional y cargos"
+  },
+  {
+    "id": 202,
+    "part": 11,
+    "lesson": 2,
+    "title": "Vocabulario: Editorial tradicional y cargos"
+  },
+  {
+    "id": 203,
+    "part": 11,
+    "lesson": 3,
+    "title": "Comprensión: Editorial tradicional y cargos"
+  },
+  {
+    "id": 204,
+    "part": 11,
+    "lesson": 4,
+    "title": "Aplicación: Editorial tradicional y cargos"
+  },
+  {
+    "id": 205,
+    "part": 11,
+    "lesson": 5,
+    "title": "Análisis: Editorial tradicional y cargos"
+  },
+  {
+    "id": 206,
+    "part": 11,
+    "lesson": 6,
+    "title": "Práctica: Editorial tradicional y cargos"
+  },
+  {
+    "id": 207,
+    "part": 11,
+    "lesson": 7,
+    "title": "Comparación: Editorial tradicional y cargos"
+  },
+  {
+    "id": 208,
+    "part": 11,
+    "lesson": 8,
+    "title": "Herramientas: Editorial tradicional y cargos"
+  },
+  {
+    "id": 209,
+    "part": 11,
+    "lesson": 9,
+    "title": "Caso profesional: Editorial tradicional y cargos"
+  },
+  {
+    "id": 210,
+    "part": 11,
+    "lesson": 10,
+    "title": "Errores frecuentes: Editorial tradicional y cargos"
+  },
+  {
+    "id": 211,
+    "part": 11,
+    "lesson": 11,
+    "title": "Taller: Editorial tradicional y cargos"
+  },
+  {
+    "id": 212,
+    "part": 11,
+    "lesson": 12,
+    "title": "Profundización: Editorial tradicional y cargos"
+  },
+  {
+    "id": 213,
+    "part": 11,
+    "lesson": 13,
+    "title": "Decisiones: Editorial tradicional y cargos"
+  },
+  {
+    "id": 214,
+    "part": 11,
+    "lesson": 14,
+    "title": "Control de calidad: Editorial tradicional y cargos"
+  },
+  {
+    "id": 215,
+    "part": 11,
+    "lesson": 15,
+    "title": "Ética y límites: Editorial tradicional y cargos"
+  },
+  {
+    "id": 216,
+    "part": 11,
+    "lesson": 16,
+    "title": "Mercado y contexto: Editorial tradicional y cargos"
+  },
+  {
+    "id": 217,
+    "part": 11,
+    "lesson": 17,
+    "title": "Integración: Editorial tradicional y cargos"
+  },
+  {
+    "id": 218,
+    "part": 11,
+    "lesson": 18,
+    "title": "Simulación: Editorial tradicional y cargos"
+  },
+  {
+    "id": 219,
+    "part": 11,
+    "lesson": 19,
+    "title": "Evaluación: Editorial tradicional y cargos"
+  },
+  {
+    "id": 220,
+    "part": 11,
+    "lesson": 20,
+    "title": "Proyecto integrador: Editorial tradicional y cargos"
+  },
+  {
+    "id": 221,
+    "part": 12,
+    "lesson": 1,
+    "title": "Fundamentos: Autor profesional y negocio"
+  },
+  {
+    "id": 222,
+    "part": 12,
+    "lesson": 2,
+    "title": "Vocabulario: Autor profesional y negocio"
+  },
+  {
+    "id": 223,
+    "part": 12,
+    "lesson": 3,
+    "title": "Comprensión: Autor profesional y negocio"
+  },
+  {
+    "id": 224,
+    "part": 12,
+    "lesson": 4,
+    "title": "Aplicación: Autor profesional y negocio"
+  },
+  {
+    "id": 225,
+    "part": 12,
+    "lesson": 5,
+    "title": "Análisis: Autor profesional y negocio"
+  },
+  {
+    "id": 226,
+    "part": 12,
+    "lesson": 6,
+    "title": "Práctica: Autor profesional y negocio"
+  },
+  {
+    "id": 227,
+    "part": 12,
+    "lesson": 7,
+    "title": "Comparación: Autor profesional y negocio"
+  },
+  {
+    "id": 228,
+    "part": 12,
+    "lesson": 8,
+    "title": "Herramientas: Autor profesional y negocio"
+  },
+  {
+    "id": 229,
+    "part": 12,
+    "lesson": 9,
+    "title": "Caso profesional: Autor profesional y negocio"
+  },
+  {
+    "id": 230,
+    "part": 12,
+    "lesson": 10,
+    "title": "Errores frecuentes: Autor profesional y negocio"
+  },
+  {
+    "id": 231,
+    "part": 12,
+    "lesson": 11,
+    "title": "Taller: Autor profesional y negocio"
+  },
+  {
+    "id": 232,
+    "part": 12,
+    "lesson": 12,
+    "title": "Profundización: Autor profesional y negocio"
+  },
+  {
+    "id": 233,
+    "part": 12,
+    "lesson": 13,
+    "title": "Decisiones: Autor profesional y negocio"
+  },
+  {
+    "id": 234,
+    "part": 12,
+    "lesson": 14,
+    "title": "Control de calidad: Autor profesional y negocio"
+  },
+  {
+    "id": 235,
+    "part": 12,
+    "lesson": 15,
+    "title": "Ética y límites: Autor profesional y negocio"
+  },
+  {
+    "id": 236,
+    "part": 12,
+    "lesson": 16,
+    "title": "Mercado y contexto: Autor profesional y negocio"
+  },
+  {
+    "id": 237,
+    "part": 12,
+    "lesson": 17,
+    "title": "Integración: Autor profesional y negocio"
+  },
+  {
+    "id": 238,
+    "part": 12,
+    "lesson": 18,
+    "title": "Simulación: Autor profesional y negocio"
+  },
+  {
+    "id": 239,
+    "part": 12,
+    "lesson": 19,
+    "title": "Evaluación: Autor profesional y negocio"
+  },
+  {
+    "id": 240,
+    "part": 12,
+    "lesson": 20,
+    "title": "Proyecto integrador: Autor profesional y negocio"
+  },
+  {
+    "id": 241,
+    "part": 13,
+    "lesson": 1,
+    "title": "Fundamentos: Autopublicación y plataformas online"
+  },
+  {
+    "id": 242,
+    "part": 13,
+    "lesson": 2,
+    "title": "Amazon KDP: flujo, políticas, ventajas y desventajas"
+  },
+  {
+    "id": 243,
+    "part": 13,
+    "lesson": 3,
+    "title": "Kindle y ebook"
+  },
+  {
+    "id": 244,
+    "part": 13,
+    "lesson": 4,
+    "title": "Paperback y POD"
+  },
+  {
+    "id": 245,
+    "part": 13,
+    "lesson": 5,
+    "title": "Hardcover y POD"
+  },
+  {
+    "id": 246,
+    "part": 13,
+    "lesson": 6,
+    "title": "ISBN, ASIN, sello y ediciones"
+  },
+  {
+    "id": 247,
+    "part": 13,
+    "lesson": 7,
+    "title": "EPUB, PDF y archivos"
+  },
+  {
+    "id": 248,
+    "part": 13,
+    "lesson": 8,
+    "title": "Metadatos y descubribilidad"
+  },
+  {
+    "id": 249,
+    "part": 13,
+    "lesson": 9,
+    "title": "Precio, impresión y regalías"
+  },
+  {
+    "id": 250,
+    "part": 13,
+    "lesson": 10,
+    "title": "KDP Select y exclusividad"
+  },
+  {
+    "id": 251,
+    "part": 13,
+    "lesson": 11,
+    "title": "IngramSpark"
+  },
+  {
+    "id": 252,
+    "part": 13,
+    "lesson": 12,
+    "title": "Draft2Digital"
+  },
+  {
+    "id": 253,
+    "part": 13,
+    "lesson": 13,
+    "title": "Apple Books, Kobo y Google Play Books"
+  },
+  {
+    "id": 254,
+    "part": 13,
+    "lesson": 14,
+    "title": "POD vs tirada"
+  },
+  {
+    "id": 255,
+    "part": 13,
+    "lesson": 15,
+    "title": "Pruebas físicas y QA"
+  },
+  {
+    "id": 256,
+    "part": 13,
+    "lesson": 16,
+    "title": "Territorios e idiomas"
+  },
+  {
+    "id": 257,
+    "part": 13,
+    "lesson": 17,
+    "title": "Comparativa de plataformas"
+  },
+  {
+    "id": 258,
+    "part": 13,
+    "lesson": 18,
+    "title": "Distribución multicanal"
+  },
+  {
+    "id": 259,
+    "part": 13,
+    "lesson": 19,
+    "title": "Auditoría prepublicación"
+  },
+  {
+    "id": 260,
+    "part": 13,
+    "lesson": 20,
+    "title": "Proyecto de autopublicación"
+  },
+  {
+    "id": 261,
+    "part": 14,
+    "lesson": 1,
+    "title": "Fundamentos: Software y producción editorial"
+  },
+  {
+    "id": 262,
+    "part": 14,
+    "lesson": 2,
+    "title": "Word y estilos"
+  },
+  {
+    "id": 263,
+    "part": 14,
+    "lesson": 3,
+    "title": "Google Docs"
+  },
+  {
+    "id": 264,
+    "part": 14,
+    "lesson": 4,
+    "title": "LibreOffice"
+  },
+  {
+    "id": 265,
+    "part": 14,
+    "lesson": 5,
+    "title": "Scrivener"
+  },
+  {
+    "id": 266,
+    "part": 14,
+    "lesson": 6,
+    "title": "Obsidian"
+  },
+  {
+    "id": 267,
+    "part": 14,
+    "lesson": 7,
+    "title": "Markdown"
+  },
+  {
+    "id": 268,
+    "part": 14,
+    "lesson": 8,
+    "title": "LaTeX"
+  },
+  {
+    "id": 269,
+    "part": 14,
+    "lesson": 9,
+    "title": "Reedsy Studio"
+  },
+  {
+    "id": 270,
+    "part": 14,
+    "lesson": 10,
+    "title": "Atticus"
+  },
+  {
+    "id": 271,
+    "part": 14,
+    "lesson": 11,
+    "title": "Adobe InDesign"
+  },
+  {
+    "id": 272,
+    "part": 14,
+    "lesson": 12,
+    "title": "Affinity Publisher"
+  },
+  {
+    "id": 273,
+    "part": 14,
+    "lesson": 13,
+    "title": "Kindle Create"
+  },
+  {
+    "id": 274,
+    "part": 14,
+    "lesson": 14,
+    "title": "Sigil"
+  },
+  {
+    "id": 275,
+    "part": 14,
+    "lesson": 15,
+    "title": "Calibre"
+  },
+  {
+    "id": 276,
+    "part": 14,
+    "lesson": 16,
+    "title": "HTML/CSS para EPUB"
+  },
+  {
+    "id": 277,
+    "part": 14,
+    "lesson": 17,
+    "title": "Tipografía y maquetación"
+  },
+  {
+    "id": 278,
+    "part": 14,
+    "lesson": 18,
+    "title": "Automatización editorial"
+  },
+  {
+    "id": 279,
+    "part": 14,
+    "lesson": 19,
+    "title": "QA digital"
+  },
+  {
+    "id": 280,
+    "part": 14,
+    "lesson": 20,
+    "title": "Proyecto EPUB + PDF"
+  },
+  {
+    "id": 281,
+    "part": 15,
+    "lesson": 1,
+    "title": "Fundamentos: IA aplicada al ecosistema editorial"
+  },
+  {
+    "id": 282,
+    "part": 15,
+    "lesson": 2,
+    "title": "IA asistida vs generada"
+  },
+  {
+    "id": 283,
+    "part": 15,
+    "lesson": 3,
+    "title": "Ideación con IA"
+  },
+  {
+    "id": 284,
+    "part": 15,
+    "lesson": 4,
+    "title": "Investigación con IA"
+  },
+  {
+    "id": 285,
+    "part": 15,
+    "lesson": 5,
+    "title": "Consistencia con IA"
+  },
+  {
+    "id": 286,
+    "part": 15,
+    "lesson": 6,
+    "title": "Análisis semántico con IA"
+  },
+  {
+    "id": 287,
+    "part": 15,
+    "lesson": 7,
+    "title": "Corrección asistida"
+  },
+  {
+    "id": 288,
+    "part": 15,
+    "lesson": 8,
+    "title": "Edición asistida"
+  },
+  {
+    "id": 289,
+    "part": 15,
+    "lesson": 9,
+    "title": "Alucinaciones y fact-checking"
+  },
+  {
+    "id": 290,
+    "part": 15,
+    "lesson": 10,
+    "title": "Traducción + revisión humana"
+  },
+  {
+    "id": 291,
+    "part": 15,
+    "lesson": 11,
+    "title": "Imagen y portada con IA"
+  },
+  {
+    "id": 292,
+    "part": 15,
+    "lesson": 12,
+    "title": "Voz sintética"
+  },
+  {
+    "id": 293,
+    "part": 15,
+    "lesson": 13,
+    "title": "Marketing con IA"
+  },
+  {
+    "id": 294,
+    "part": 15,
+    "lesson": 14,
+    "title": "Agentes editoriales"
+  },
+  {
+    "id": 295,
+    "part": 15,
+    "lesson": 15,
+    "title": "Pipeline multiagente + humano"
+  },
+  {
+    "id": 296,
+    "part": 15,
+    "lesson": 16,
+    "title": "Copyright, procedencia y privacidad"
+  },
+  {
+    "id": 297,
+    "part": 15,
+    "lesson": 17,
+    "title": "Políticas de plataformas sobre IA"
+  },
+  {
+    "id": 298,
+    "part": 15,
+    "lesson": 18,
+    "title": "Humano vs IA vs humano+IA"
+  },
+  {
+    "id": 299,
+    "part": 15,
+    "lesson": 19,
+    "title": "Auditoría de obra asistida"
+  },
+  {
+    "id": 300,
+    "part": 15,
+    "lesson": 20,
+    "title": "Proyecto humano+IA auditable"
+  },
+  {
+    "id": 301,
+    "part": 16,
+    "lesson": 1,
+    "title": "Fundamentos: Investigación y documentación"
+  },
+  {
+    "id": 302,
+    "part": 16,
+    "lesson": 2,
+    "title": "Vocabulario: Investigación y documentación"
+  },
+  {
+    "id": 303,
+    "part": 16,
+    "lesson": 3,
+    "title": "Comprensión: Investigación y documentación"
+  },
+  {
+    "id": 304,
+    "part": 16,
+    "lesson": 4,
+    "title": "Aplicación: Investigación y documentación"
+  },
+  {
+    "id": 305,
+    "part": 16,
+    "lesson": 5,
+    "title": "Análisis: Investigación y documentación"
+  },
+  {
+    "id": 306,
+    "part": 16,
+    "lesson": 6,
+    "title": "Práctica: Investigación y documentación"
+  },
+  {
+    "id": 307,
+    "part": 16,
+    "lesson": 7,
+    "title": "Comparación: Investigación y documentación"
+  },
+  {
+    "id": 308,
+    "part": 16,
+    "lesson": 8,
+    "title": "Herramientas: Investigación y documentación"
+  },
+  {
+    "id": 309,
+    "part": 16,
+    "lesson": 9,
+    "title": "Caso profesional: Investigación y documentación"
+  },
+  {
+    "id": 310,
+    "part": 16,
+    "lesson": 10,
+    "title": "Errores frecuentes: Investigación y documentación"
+  },
+  {
+    "id": 311,
+    "part": 16,
+    "lesson": 11,
+    "title": "Taller: Investigación y documentación"
+  },
+  {
+    "id": 312,
+    "part": 16,
+    "lesson": 12,
+    "title": "Profundización: Investigación y documentación"
+  },
+  {
+    "id": 313,
+    "part": 16,
+    "lesson": 13,
+    "title": "Decisiones: Investigación y documentación"
+  },
+  {
+    "id": 314,
+    "part": 16,
+    "lesson": 14,
+    "title": "Control de calidad: Investigación y documentación"
+  },
+  {
+    "id": 315,
+    "part": 16,
+    "lesson": 15,
+    "title": "Ética y límites: Investigación y documentación"
+  },
+  {
+    "id": 316,
+    "part": 16,
+    "lesson": 16,
+    "title": "Mercado y contexto: Investigación y documentación"
+  },
+  {
+    "id": 317,
+    "part": 16,
+    "lesson": 17,
+    "title": "Integración: Investigación y documentación"
+  },
+  {
+    "id": 318,
+    "part": 16,
+    "lesson": 18,
+    "title": "Simulación: Investigación y documentación"
+  },
+  {
+    "id": 319,
+    "part": 16,
+    "lesson": 19,
+    "title": "Evaluación: Investigación y documentación"
+  },
+  {
+    "id": 320,
+    "part": 16,
+    "lesson": 20,
+    "title": "Proyecto integrador: Investigación y documentación"
+  },
+  {
+    "id": 321,
+    "part": 17,
+    "lesson": 1,
+    "title": "Fundamentos: Psicología del lector"
+  },
+  {
+    "id": 322,
+    "part": 17,
+    "lesson": 2,
+    "title": "Vocabulario: Psicología del lector"
+  },
+  {
+    "id": 323,
+    "part": 17,
+    "lesson": 3,
+    "title": "Comprensión: Psicología del lector"
+  },
+  {
+    "id": 324,
+    "part": 17,
+    "lesson": 4,
+    "title": "Aplicación: Psicología del lector"
+  },
+  {
+    "id": 325,
+    "part": 17,
+    "lesson": 5,
+    "title": "Análisis: Psicología del lector"
+  },
+  {
+    "id": 326,
+    "part": 17,
+    "lesson": 6,
+    "title": "Práctica: Psicología del lector"
+  },
+  {
+    "id": 327,
+    "part": 17,
+    "lesson": 7,
+    "title": "Comparación: Psicología del lector"
+  },
+  {
+    "id": 328,
+    "part": 17,
+    "lesson": 8,
+    "title": "Herramientas: Psicología del lector"
+  },
+  {
+    "id": 329,
+    "part": 17,
+    "lesson": 9,
+    "title": "Caso profesional: Psicología del lector"
+  },
+  {
+    "id": 330,
+    "part": 17,
+    "lesson": 10,
+    "title": "Errores frecuentes: Psicología del lector"
+  },
+  {
+    "id": 331,
+    "part": 17,
+    "lesson": 11,
+    "title": "Taller: Psicología del lector"
+  },
+  {
+    "id": 332,
+    "part": 17,
+    "lesson": 12,
+    "title": "Profundización: Psicología del lector"
+  },
+  {
+    "id": 333,
+    "part": 17,
+    "lesson": 13,
+    "title": "Decisiones: Psicología del lector"
+  },
+  {
+    "id": 334,
+    "part": 17,
+    "lesson": 14,
+    "title": "Control de calidad: Psicología del lector"
+  },
+  {
+    "id": 335,
+    "part": 17,
+    "lesson": 15,
+    "title": "Ética y límites: Psicología del lector"
+  },
+  {
+    "id": 336,
+    "part": 17,
+    "lesson": 16,
+    "title": "Mercado y contexto: Psicología del lector"
+  },
+  {
+    "id": 337,
+    "part": 17,
+    "lesson": 17,
+    "title": "Integración: Psicología del lector"
+  },
+  {
+    "id": 338,
+    "part": 17,
+    "lesson": 18,
+    "title": "Simulación: Psicología del lector"
+  },
+  {
+    "id": 339,
+    "part": 17,
+    "lesson": 19,
+    "title": "Evaluación: Psicología del lector"
+  },
+  {
+    "id": 340,
+    "part": 17,
+    "lesson": 20,
+    "title": "Proyecto integrador: Psicología del lector"
+  },
+  {
+    "id": 341,
+    "part": 18,
+    "lesson": 1,
+    "title": "Fundamentos: Audiolibro y oralidad"
+  },
+  {
+    "id": 342,
+    "part": 18,
+    "lesson": 2,
+    "title": "Vocabulario: Audiolibro y oralidad"
+  },
+  {
+    "id": 343,
+    "part": 18,
+    "lesson": 3,
+    "title": "Comprensión: Audiolibro y oralidad"
+  },
+  {
+    "id": 344,
+    "part": 18,
+    "lesson": 4,
+    "title": "Aplicación: Audiolibro y oralidad"
+  },
+  {
+    "id": 345,
+    "part": 18,
+    "lesson": 5,
+    "title": "Análisis: Audiolibro y oralidad"
+  },
+  {
+    "id": 346,
+    "part": 18,
+    "lesson": 6,
+    "title": "Práctica: Audiolibro y oralidad"
+  },
+  {
+    "id": 347,
+    "part": 18,
+    "lesson": 7,
+    "title": "Comparación: Audiolibro y oralidad"
+  },
+  {
+    "id": 348,
+    "part": 18,
+    "lesson": 8,
+    "title": "Herramientas: Audiolibro y oralidad"
+  },
+  {
+    "id": 349,
+    "part": 18,
+    "lesson": 9,
+    "title": "Caso profesional: Audiolibro y oralidad"
+  },
+  {
+    "id": 350,
+    "part": 18,
+    "lesson": 10,
+    "title": "Errores frecuentes: Audiolibro y oralidad"
+  },
+  {
+    "id": 351,
+    "part": 18,
+    "lesson": 11,
+    "title": "Taller: Audiolibro y oralidad"
+  },
+  {
+    "id": 352,
+    "part": 18,
+    "lesson": 12,
+    "title": "Profundización: Audiolibro y oralidad"
+  },
+  {
+    "id": 353,
+    "part": 18,
+    "lesson": 13,
+    "title": "Decisiones: Audiolibro y oralidad"
+  },
+  {
+    "id": 354,
+    "part": 18,
+    "lesson": 14,
+    "title": "Control de calidad: Audiolibro y oralidad"
+  },
+  {
+    "id": 355,
+    "part": 18,
+    "lesson": 15,
+    "title": "Ética y límites: Audiolibro y oralidad"
+  },
+  {
+    "id": 356,
+    "part": 18,
+    "lesson": 16,
+    "title": "Mercado y contexto: Audiolibro y oralidad"
+  },
+  {
+    "id": 357,
+    "part": 18,
+    "lesson": 17,
+    "title": "Integración: Audiolibro y oralidad"
+  },
+  {
+    "id": 358,
+    "part": 18,
+    "lesson": 18,
+    "title": "Simulación: Audiolibro y oralidad"
+  },
+  {
+    "id": 359,
+    "part": 18,
+    "lesson": 19,
+    "title": "Evaluación: Audiolibro y oralidad"
+  },
+  {
+    "id": 360,
+    "part": 18,
+    "lesson": 20,
+    "title": "Proyecto integrador: Audiolibro y oralidad"
+  },
+  {
+    "id": 361,
+    "part": 19,
+    "lesson": 1,
+    "title": "Fundamentos: Propiedad intelectual y derechos"
+  },
+  {
+    "id": 362,
+    "part": 19,
+    "lesson": 2,
+    "title": "Vocabulario: Propiedad intelectual y derechos"
+  },
+  {
+    "id": 363,
+    "part": 19,
+    "lesson": 3,
+    "title": "Comprensión: Propiedad intelectual y derechos"
+  },
+  {
+    "id": 364,
+    "part": 19,
+    "lesson": 4,
+    "title": "Aplicación: Propiedad intelectual y derechos"
+  },
+  {
+    "id": 365,
+    "part": 19,
+    "lesson": 5,
+    "title": "Análisis: Propiedad intelectual y derechos"
+  },
+  {
+    "id": 366,
+    "part": 19,
+    "lesson": 6,
+    "title": "Práctica: Propiedad intelectual y derechos"
+  },
+  {
+    "id": 367,
+    "part": 19,
+    "lesson": 7,
+    "title": "Comparación: Propiedad intelectual y derechos"
+  },
+  {
+    "id": 368,
+    "part": 19,
+    "lesson": 8,
+    "title": "Herramientas: Propiedad intelectual y derechos"
+  },
+  {
+    "id": 369,
+    "part": 19,
+    "lesson": 9,
+    "title": "Caso profesional: Propiedad intelectual y derechos"
+  },
+  {
+    "id": 370,
+    "part": 19,
+    "lesson": 10,
+    "title": "Errores frecuentes: Propiedad intelectual y derechos"
+  },
+  {
+    "id": 371,
+    "part": 19,
+    "lesson": 11,
+    "title": "Taller: Propiedad intelectual y derechos"
+  },
+  {
+    "id": 372,
+    "part": 19,
+    "lesson": 12,
+    "title": "Profundización: Propiedad intelectual y derechos"
+  },
+  {
+    "id": 373,
+    "part": 19,
+    "lesson": 13,
+    "title": "Decisiones: Propiedad intelectual y derechos"
+  },
+  {
+    "id": 374,
+    "part": 19,
+    "lesson": 14,
+    "title": "Control de calidad: Propiedad intelectual y derechos"
+  },
+  {
+    "id": 375,
+    "part": 19,
+    "lesson": 15,
+    "title": "Ética y límites: Propiedad intelectual y derechos"
+  },
+  {
+    "id": 376,
+    "part": 19,
+    "lesson": 16,
+    "title": "Mercado y contexto: Propiedad intelectual y derechos"
+  },
+  {
+    "id": 377,
+    "part": 19,
+    "lesson": 17,
+    "title": "Integración: Propiedad intelectual y derechos"
+  },
+  {
+    "id": 378,
+    "part": 19,
+    "lesson": 18,
+    "title": "Simulación: Propiedad intelectual y derechos"
+  },
+  {
+    "id": 379,
+    "part": 19,
+    "lesson": 19,
+    "title": "Evaluación: Propiedad intelectual y derechos"
+  },
+  {
+    "id": 380,
+    "part": 19,
+    "lesson": 20,
+    "title": "Proyecto integrador: Propiedad intelectual y derechos"
+  },
+  {
+    "id": 381,
+    "part": 20,
+    "lesson": 1,
+    "title": "Fundamentos: La editorial como empresa"
+  },
+  {
+    "id": 382,
+    "part": 20,
+    "lesson": 2,
+    "title": "Vocabulario: La editorial como empresa"
+  },
+  {
+    "id": 383,
+    "part": 20,
+    "lesson": 3,
+    "title": "Comprensión: La editorial como empresa"
+  },
+  {
+    "id": 384,
+    "part": 20,
+    "lesson": 4,
+    "title": "Aplicación: La editorial como empresa"
+  },
+  {
+    "id": 385,
+    "part": 20,
+    "lesson": 5,
+    "title": "Análisis: La editorial como empresa"
+  },
+  {
+    "id": 386,
+    "part": 20,
+    "lesson": 6,
+    "title": "Práctica: La editorial como empresa"
+  },
+  {
+    "id": 387,
+    "part": 20,
+    "lesson": 7,
+    "title": "Comparación: La editorial como empresa"
+  },
+  {
+    "id": 388,
+    "part": 20,
+    "lesson": 8,
+    "title": "Herramientas: La editorial como empresa"
+  },
+  {
+    "id": 389,
+    "part": 20,
+    "lesson": 9,
+    "title": "Caso profesional: La editorial como empresa"
+  },
+  {
+    "id": 390,
+    "part": 20,
+    "lesson": 10,
+    "title": "Errores frecuentes: La editorial como empresa"
+  },
+  {
+    "id": 391,
+    "part": 20,
+    "lesson": 11,
+    "title": "Taller: La editorial como empresa"
+  },
+  {
+    "id": 392,
+    "part": 20,
+    "lesson": 12,
+    "title": "Profundización: La editorial como empresa"
+  },
+  {
+    "id": 393,
+    "part": 20,
+    "lesson": 13,
+    "title": "Decisiones: La editorial como empresa"
+  },
+  {
+    "id": 394,
+    "part": 20,
+    "lesson": 14,
+    "title": "Control de calidad: La editorial como empresa"
+  },
+  {
+    "id": 395,
+    "part": 20,
+    "lesson": 15,
+    "title": "Ética y límites: La editorial como empresa"
+  },
+  {
+    "id": 396,
+    "part": 20,
+    "lesson": 16,
+    "title": "Mercado y contexto: La editorial como empresa"
+  },
+  {
+    "id": 397,
+    "part": 20,
+    "lesson": 17,
+    "title": "Integración: La editorial como empresa"
+  },
+  {
+    "id": 398,
+    "part": 20,
+    "lesson": 18,
+    "title": "Simulación: La editorial como empresa"
+  },
+  {
+    "id": 399,
+    "part": 20,
+    "lesson": 19,
+    "title": "Evaluación: La editorial como empresa"
+  },
+  {
+    "id": 400,
+    "part": 20,
+    "lesson": 20,
+    "title": "Proyecto integrador: La editorial como empresa"
+  },
+  {
+    "id": 401,
+    "part": 21,
+    "lesson": 1,
+    "title": "Fundamentos: Historia del libro y la edición"
+  },
+  {
+    "id": 402,
+    "part": 21,
+    "lesson": 2,
+    "title": "Vocabulario: Historia del libro y la edición"
+  },
+  {
+    "id": 403,
+    "part": 21,
+    "lesson": 3,
+    "title": "Comprensión: Historia del libro y la edición"
+  },
+  {
+    "id": 404,
+    "part": 21,
+    "lesson": 4,
+    "title": "Aplicación: Historia del libro y la edición"
+  },
+  {
+    "id": 405,
+    "part": 21,
+    "lesson": 5,
+    "title": "Análisis: Historia del libro y la edición"
+  },
+  {
+    "id": 406,
+    "part": 21,
+    "lesson": 6,
+    "title": "Práctica: Historia del libro y la edición"
+  },
+  {
+    "id": 407,
+    "part": 21,
+    "lesson": 7,
+    "title": "Comparación: Historia del libro y la edición"
+  },
+  {
+    "id": 408,
+    "part": 21,
+    "lesson": 8,
+    "title": "Herramientas: Historia del libro y la edición"
+  },
+  {
+    "id": 409,
+    "part": 21,
+    "lesson": 9,
+    "title": "Caso profesional: Historia del libro y la edición"
+  },
+  {
+    "id": 410,
+    "part": 21,
+    "lesson": 10,
+    "title": "Errores frecuentes: Historia del libro y la edición"
+  },
+  {
+    "id": 411,
+    "part": 21,
+    "lesson": 11,
+    "title": "Taller: Historia del libro y la edición"
+  },
+  {
+    "id": 412,
+    "part": 21,
+    "lesson": 12,
+    "title": "Profundización: Historia del libro y la edición"
+  },
+  {
+    "id": 413,
+    "part": 21,
+    "lesson": 13,
+    "title": "Decisiones: Historia del libro y la edición"
+  },
+  {
+    "id": 414,
+    "part": 21,
+    "lesson": 14,
+    "title": "Control de calidad: Historia del libro y la edición"
+  },
+  {
+    "id": 415,
+    "part": 21,
+    "lesson": 15,
+    "title": "Ética y límites: Historia del libro y la edición"
+  },
+  {
+    "id": 416,
+    "part": 21,
+    "lesson": 16,
+    "title": "Mercado y contexto: Historia del libro y la edición"
+  },
+  {
+    "id": 417,
+    "part": 21,
+    "lesson": 17,
+    "title": "Integración: Historia del libro y la edición"
+  },
+  {
+    "id": 418,
+    "part": 21,
+    "lesson": 18,
+    "title": "Simulación: Historia del libro y la edición"
+  },
+  {
+    "id": 419,
+    "part": 21,
+    "lesson": 19,
+    "title": "Evaluación: Historia del libro y la edición"
+  },
+  {
+    "id": 420,
+    "part": 21,
+    "lesson": 20,
+    "title": "Proyecto integrador: Historia del libro y la edición"
+  },
+  {
+    "id": 421,
+    "part": 22,
+    "lesson": 1,
+    "title": "Fundamentos: Literatura mundial y tradiciones"
+  },
+  {
+    "id": 422,
+    "part": 22,
+    "lesson": 2,
+    "title": "Vocabulario: Literatura mundial y tradiciones"
+  },
+  {
+    "id": 423,
+    "part": 22,
+    "lesson": 3,
+    "title": "Comprensión: Literatura mundial y tradiciones"
+  },
+  {
+    "id": 424,
+    "part": 22,
+    "lesson": 4,
+    "title": "Aplicación: Literatura mundial y tradiciones"
+  },
+  {
+    "id": 425,
+    "part": 22,
+    "lesson": 5,
+    "title": "Análisis: Literatura mundial y tradiciones"
+  },
+  {
+    "id": 426,
+    "part": 22,
+    "lesson": 6,
+    "title": "Práctica: Literatura mundial y tradiciones"
+  },
+  {
+    "id": 427,
+    "part": 22,
+    "lesson": 7,
+    "title": "Comparación: Literatura mundial y tradiciones"
+  },
+  {
+    "id": 428,
+    "part": 22,
+    "lesson": 8,
+    "title": "Herramientas: Literatura mundial y tradiciones"
+  },
+  {
+    "id": 429,
+    "part": 22,
+    "lesson": 9,
+    "title": "Caso profesional: Literatura mundial y tradiciones"
+  },
+  {
+    "id": 430,
+    "part": 22,
+    "lesson": 10,
+    "title": "Errores frecuentes: Literatura mundial y tradiciones"
+  },
+  {
+    "id": 431,
+    "part": 22,
+    "lesson": 11,
+    "title": "Taller: Literatura mundial y tradiciones"
+  },
+  {
+    "id": 432,
+    "part": 22,
+    "lesson": 12,
+    "title": "Profundización: Literatura mundial y tradiciones"
+  },
+  {
+    "id": 433,
+    "part": 22,
+    "lesson": 13,
+    "title": "Decisiones: Literatura mundial y tradiciones"
+  },
+  {
+    "id": 434,
+    "part": 22,
+    "lesson": 14,
+    "title": "Control de calidad: Literatura mundial y tradiciones"
+  },
+  {
+    "id": 435,
+    "part": 22,
+    "lesson": 15,
+    "title": "Ética y límites: Literatura mundial y tradiciones"
+  },
+  {
+    "id": 436,
+    "part": 22,
+    "lesson": 16,
+    "title": "Mercado y contexto: Literatura mundial y tradiciones"
+  },
+  {
+    "id": 437,
+    "part": 22,
+    "lesson": 17,
+    "title": "Integración: Literatura mundial y tradiciones"
+  },
+  {
+    "id": 438,
+    "part": 22,
+    "lesson": 18,
+    "title": "Simulación: Literatura mundial y tradiciones"
+  },
+  {
+    "id": 439,
+    "part": 22,
+    "lesson": 19,
+    "title": "Evaluación: Literatura mundial y tradiciones"
+  },
+  {
+    "id": 440,
+    "part": 22,
+    "lesson": 20,
+    "title": "Proyecto integrador: Literatura mundial y tradiciones"
+  },
+  {
+    "id": 441,
+    "part": 23,
+    "lesson": 1,
+    "title": "Fundamentos: Lector como mercado y comunidad"
+  },
+  {
+    "id": 442,
+    "part": 23,
+    "lesson": 2,
+    "title": "Vocabulario: Lector como mercado y comunidad"
+  },
+  {
+    "id": 443,
+    "part": 23,
+    "lesson": 3,
+    "title": "Comprensión: Lector como mercado y comunidad"
+  },
+  {
+    "id": 444,
+    "part": 23,
+    "lesson": 4,
+    "title": "Aplicación: Lector como mercado y comunidad"
+  },
+  {
+    "id": 445,
+    "part": 23,
+    "lesson": 5,
+    "title": "Análisis: Lector como mercado y comunidad"
+  },
+  {
+    "id": 446,
+    "part": 23,
+    "lesson": 6,
+    "title": "Práctica: Lector como mercado y comunidad"
+  },
+  {
+    "id": 447,
+    "part": 23,
+    "lesson": 7,
+    "title": "Comparación: Lector como mercado y comunidad"
+  },
+  {
+    "id": 448,
+    "part": 23,
+    "lesson": 8,
+    "title": "Herramientas: Lector como mercado y comunidad"
+  },
+  {
+    "id": 449,
+    "part": 23,
+    "lesson": 9,
+    "title": "Caso profesional: Lector como mercado y comunidad"
+  },
+  {
+    "id": 450,
+    "part": 23,
+    "lesson": 10,
+    "title": "Errores frecuentes: Lector como mercado y comunidad"
+  },
+  {
+    "id": 451,
+    "part": 23,
+    "lesson": 11,
+    "title": "Taller: Lector como mercado y comunidad"
+  },
+  {
+    "id": 452,
+    "part": 23,
+    "lesson": 12,
+    "title": "Profundización: Lector como mercado y comunidad"
+  },
+  {
+    "id": 453,
+    "part": 23,
+    "lesson": 13,
+    "title": "Decisiones: Lector como mercado y comunidad"
+  },
+  {
+    "id": 454,
+    "part": 23,
+    "lesson": 14,
+    "title": "Control de calidad: Lector como mercado y comunidad"
+  },
+  {
+    "id": 455,
+    "part": 23,
+    "lesson": 15,
+    "title": "Ética y límites: Lector como mercado y comunidad"
+  },
+  {
+    "id": 456,
+    "part": 23,
+    "lesson": 16,
+    "title": "Mercado y contexto: Lector como mercado y comunidad"
+  },
+  {
+    "id": 457,
+    "part": 23,
+    "lesson": 17,
+    "title": "Integración: Lector como mercado y comunidad"
+  },
+  {
+    "id": 458,
+    "part": 23,
+    "lesson": 18,
+    "title": "Simulación: Lector como mercado y comunidad"
+  },
+  {
+    "id": 459,
+    "part": 23,
+    "lesson": 19,
+    "title": "Evaluación: Lector como mercado y comunidad"
+  },
+  {
+    "id": 460,
+    "part": 23,
+    "lesson": 20,
+    "title": "Proyecto integrador: Lector como mercado y comunidad"
+  },
+  {
+    "id": 461,
+    "part": 24,
+    "lesson": 1,
+    "title": "Fundamentos: Datos y economía editorial"
+  },
+  {
+    "id": 462,
+    "part": 24,
+    "lesson": 2,
+    "title": "Vocabulario: Datos y economía editorial"
+  },
+  {
+    "id": 463,
+    "part": 24,
+    "lesson": 3,
+    "title": "Comprensión: Datos y economía editorial"
+  },
+  {
+    "id": 464,
+    "part": 24,
+    "lesson": 4,
+    "title": "Aplicación: Datos y economía editorial"
+  },
+  {
+    "id": 465,
+    "part": 24,
+    "lesson": 5,
+    "title": "Análisis: Datos y economía editorial"
+  },
+  {
+    "id": 466,
+    "part": 24,
+    "lesson": 6,
+    "title": "Práctica: Datos y economía editorial"
+  },
+  {
+    "id": 467,
+    "part": 24,
+    "lesson": 7,
+    "title": "Comparación: Datos y economía editorial"
+  },
+  {
+    "id": 468,
+    "part": 24,
+    "lesson": 8,
+    "title": "Herramientas: Datos y economía editorial"
+  },
+  {
+    "id": 469,
+    "part": 24,
+    "lesson": 9,
+    "title": "Caso profesional: Datos y economía editorial"
+  },
+  {
+    "id": 470,
+    "part": 24,
+    "lesson": 10,
+    "title": "Errores frecuentes: Datos y economía editorial"
+  },
+  {
+    "id": 471,
+    "part": 24,
+    "lesson": 11,
+    "title": "Taller: Datos y economía editorial"
+  },
+  {
+    "id": 472,
+    "part": 24,
+    "lesson": 12,
+    "title": "Profundización: Datos y economía editorial"
+  },
+  {
+    "id": 473,
+    "part": 24,
+    "lesson": 13,
+    "title": "Decisiones: Datos y economía editorial"
+  },
+  {
+    "id": 474,
+    "part": 24,
+    "lesson": 14,
+    "title": "Control de calidad: Datos y economía editorial"
+  },
+  {
+    "id": 475,
+    "part": 24,
+    "lesson": 15,
+    "title": "Ética y límites: Datos y economía editorial"
+  },
+  {
+    "id": 476,
+    "part": 24,
+    "lesson": 16,
+    "title": "Mercado y contexto: Datos y economía editorial"
+  },
+  {
+    "id": 477,
+    "part": 24,
+    "lesson": 17,
+    "title": "Integración: Datos y economía editorial"
+  },
+  {
+    "id": 478,
+    "part": 24,
+    "lesson": 18,
+    "title": "Simulación: Datos y economía editorial"
+  },
+  {
+    "id": 479,
+    "part": 24,
+    "lesson": 19,
+    "title": "Evaluación: Datos y economía editorial"
+  },
+  {
+    "id": 480,
+    "part": 24,
+    "lesson": 20,
+    "title": "Proyecto integrador: Datos y economía editorial"
+  },
+  {
+    "id": 481,
+    "part": 25,
+    "lesson": 1,
+    "title": "Crítica literaria fundamentada"
+  },
+  {
+    "id": 482,
+    "part": 25,
+    "lesson": 2,
+    "title": "Teoría literaria y narratología"
+  },
+  {
+    "id": 483,
+    "part": 25,
+    "lesson": 3,
+    "title": "Lingüística aplicada, corpus y estilometría"
+  },
+  {
+    "id": 484,
+    "part": 25,
+    "lesson": 4,
+    "title": "Retórica, argumentación y falacias"
+  },
+  {
+    "id": 485,
+    "part": 25,
+    "lesson": 5,
+    "title": "Adaptar no es copiar: fidelidad, transformación y medio"
+  },
+  {
+    "id": 486,
+    "part": 25,
+    "lesson": 6,
+    "title": "Del libro al cine: lenguaje audiovisual y núcleo dramático"
+  },
+  {
+    "id": 487,
+    "part": 25,
+    "lesson": 7,
+    "title": "Novela a largometraje: tratamiento, secuencias y guion"
+  },
+  {
+    "id": 488,
+    "part": 25,
+    "lesson": 8,
+    "title": "Libro a serie: biblia, piloto, episodios y temporadas"
+  },
+  {
+    "id": 489,
+    "part": 25,
+    "lesson": 9,
+    "title": "Libro a teatro: dramaturgia, actos, escena y espacio"
+  },
+  {
+    "id": 490,
+    "part": 25,
+    "lesson": 10,
+    "title": "Libro a musical, animación y formatos híbridos"
+  },
+  {
+    "id": 491,
+    "part": 25,
+    "lesson": 11,
+    "title": "Libro a cómic y novela gráfica"
+  },
+  {
+    "id": 492,
+    "part": 25,
+    "lesson": 12,
+    "title": "Libro a videojuego: narrativa interactiva y agencia"
+  },
+  {
+    "id": 493,
+    "part": 25,
+    "lesson": 13,
+    "title": "Libro a podcast y ficción sonora"
+  },
+  {
+    "id": 494,
+    "part": 25,
+    "lesson": 14,
+    "title": "Novelización: cine, serie, juego o podcast hacia libro"
+  },
+  {
+    "id": 495,
+    "part": 25,
+    "lesson": 15,
+    "title": "Transmedia: un universo, múltiples medios"
+  },
+  {
+    "id": 496,
+    "part": 25,
+    "lesson": 16,
+    "title": "Derechos audiovisuales, opción, adaptación y derivados"
+  },
+  {
+    "id": 497,
+    "part": 25,
+    "lesson": 17,
+    "title": "Industria y cargos de cine, TV, teatro y transmedia"
+  },
+  {
+    "id": 498,
+    "part": 25,
+    "lesson": 18,
+    "title": "Pitch de adaptación, dossier, tratamiento y paquete"
+  },
+  {
+    "id": 499,
+    "part": 25,
+    "lesson": 19,
+    "title": "Simulador: adaptar una misma obra a tres medios"
+  },
+  {
+    "id": 500,
+    "part": 25,
+    "lesson": 20,
+    "title": "Capstone profesional: expediente editorial + adaptación"
+  }
+]

@@ -1,0 +1,501 @@
+﻿id,part,lesson,title
+1,1,1,"Fundamentos: Fundamentos de lectura, escucha y escritura"
+2,1,2,"Vocabulario: Fundamentos de lectura, escucha y escritura"
+3,1,3,"Comprensión: Fundamentos de lectura, escucha y escritura"
+4,1,4,"Aplicación: Fundamentos de lectura, escucha y escritura"
+5,1,5,"Análisis: Fundamentos de lectura, escucha y escritura"
+6,1,6,"Práctica: Fundamentos de lectura, escucha y escritura"
+7,1,7,"Comparación: Fundamentos de lectura, escucha y escritura"
+8,1,8,"Herramientas: Fundamentos de lectura, escucha y escritura"
+9,1,9,"Caso profesional: Fundamentos de lectura, escucha y escritura"
+10,1,10,"Errores frecuentes: Fundamentos de lectura, escucha y escritura"
+11,1,11,"Taller: Fundamentos de lectura, escucha y escritura"
+12,1,12,"Profundización: Fundamentos de lectura, escucha y escritura"
+13,1,13,"Decisiones: Fundamentos de lectura, escucha y escritura"
+14,1,14,"Control de calidad: Fundamentos de lectura, escucha y escritura"
+15,1,15,"Ética y límites: Fundamentos de lectura, escucha y escritura"
+16,1,16,"Mercado y contexto: Fundamentos de lectura, escucha y escritura"
+17,1,17,"Integración: Fundamentos de lectura, escucha y escritura"
+18,1,18,"Simulación: Fundamentos de lectura, escucha y escritura"
+19,1,19,"Evaluación: Fundamentos de lectura, escucha y escritura"
+20,1,20,"Proyecto integrador: Fundamentos de lectura, escucha y escritura"
+21,2,1,"Fundamentos: Lengua, gramática, semántica y pragmática"
+22,2,2,"Vocabulario: Lengua, gramática, semántica y pragmática"
+23,2,3,"Comprensión: Lengua, gramática, semántica y pragmática"
+24,2,4,"Aplicación: Lengua, gramática, semántica y pragmática"
+25,2,5,"Análisis: Lengua, gramática, semántica y pragmática"
+26,2,6,"Práctica: Lengua, gramática, semántica y pragmática"
+27,2,7,"Comparación: Lengua, gramática, semántica y pragmática"
+28,2,8,"Herramientas: Lengua, gramática, semántica y pragmática"
+29,2,9,"Caso profesional: Lengua, gramática, semántica y pragmática"
+30,2,10,"Errores frecuentes: Lengua, gramática, semántica y pragmática"
+31,2,11,"Taller: Lengua, gramática, semántica y pragmática"
+32,2,12,"Profundización: Lengua, gramática, semántica y pragmática"
+33,2,13,"Decisiones: Lengua, gramática, semántica y pragmática"
+34,2,14,"Control de calidad: Lengua, gramática, semántica y pragmática"
+35,2,15,"Ética y límites: Lengua, gramática, semántica y pragmática"
+36,2,16,"Mercado y contexto: Lengua, gramática, semántica y pragmática"
+37,2,17,"Integración: Lengua, gramática, semántica y pragmática"
+38,2,18,"Simulación: Lengua, gramática, semántica y pragmática"
+39,2,19,"Evaluación: Lengua, gramática, semántica y pragmática"
+40,2,20,"Proyecto integrador: Lengua, gramática, semántica y pragmática"
+41,3,1,Fundamentos: Comprensión y lectura crítica
+42,3,2,Vocabulario: Comprensión y lectura crítica
+43,3,3,Comprensión: Comprensión y lectura crítica
+44,3,4,Aplicación: Comprensión y lectura crítica
+45,3,5,Análisis: Comprensión y lectura crítica
+46,3,6,Práctica: Comprensión y lectura crítica
+47,3,7,Comparación: Comprensión y lectura crítica
+48,3,8,Herramientas: Comprensión y lectura crítica
+49,3,9,Caso profesional: Comprensión y lectura crítica
+50,3,10,Errores frecuentes: Comprensión y lectura crítica
+51,3,11,Taller: Comprensión y lectura crítica
+52,3,12,Profundización: Comprensión y lectura crítica
+53,3,13,Decisiones: Comprensión y lectura crítica
+54,3,14,Control de calidad: Comprensión y lectura crítica
+55,3,15,Ética y límites: Comprensión y lectura crítica
+56,3,16,Mercado y contexto: Comprensión y lectura crítica
+57,3,17,Integración: Comprensión y lectura crítica
+58,3,18,Simulación: Comprensión y lectura crítica
+59,3,19,Evaluación: Comprensión y lectura crítica
+60,3,20,Proyecto integrador: Comprensión y lectura crítica
+61,4,1,Fundamentos: Oficio de escribir
+62,4,2,Vocabulario: Oficio de escribir
+63,4,3,Comprensión: Oficio de escribir
+64,4,4,Aplicación: Oficio de escribir
+65,4,5,Análisis: Oficio de escribir
+66,4,6,Práctica: Oficio de escribir
+67,4,7,Comparación: Oficio de escribir
+68,4,8,Herramientas: Oficio de escribir
+69,4,9,Caso profesional: Oficio de escribir
+70,4,10,Errores frecuentes: Oficio de escribir
+71,4,11,Taller: Oficio de escribir
+72,4,12,Profundización: Oficio de escribir
+73,4,13,Decisiones: Oficio de escribir
+74,4,14,Control de calidad: Oficio de escribir
+75,4,15,Ética y límites: Oficio de escribir
+76,4,16,Mercado y contexto: Oficio de escribir
+77,4,17,Integración: Oficio de escribir
+78,4,18,Simulación: Oficio de escribir
+79,4,19,Evaluación: Oficio de escribir
+80,4,20,Proyecto integrador: Oficio de escribir
+81,5,1,"Fundamentos: Narrativa, storytelling y personajes"
+82,5,2,"Vocabulario: Narrativa, storytelling y personajes"
+83,5,3,"Comprensión: Narrativa, storytelling y personajes"
+84,5,4,"Aplicación: Narrativa, storytelling y personajes"
+85,5,5,"Análisis: Narrativa, storytelling y personajes"
+86,5,6,"Práctica: Narrativa, storytelling y personajes"
+87,5,7,"Comparación: Narrativa, storytelling y personajes"
+88,5,8,"Herramientas: Narrativa, storytelling y personajes"
+89,5,9,"Caso profesional: Narrativa, storytelling y personajes"
+90,5,10,"Errores frecuentes: Narrativa, storytelling y personajes"
+91,5,11,"Taller: Narrativa, storytelling y personajes"
+92,5,12,"Profundización: Narrativa, storytelling y personajes"
+93,5,13,"Decisiones: Narrativa, storytelling y personajes"
+94,5,14,"Control de calidad: Narrativa, storytelling y personajes"
+95,5,15,"Ética y límites: Narrativa, storytelling y personajes"
+96,5,16,"Mercado y contexto: Narrativa, storytelling y personajes"
+97,5,17,"Integración: Narrativa, storytelling y personajes"
+98,5,18,"Simulación: Narrativa, storytelling y personajes"
+99,5,19,"Evaluación: Narrativa, storytelling y personajes"
+100,5,20,"Proyecto integrador: Narrativa, storytelling y personajes"
+101,6,1,Fundamentos: Géneros y tipos de libros
+102,6,2,Vocabulario: Géneros y tipos de libros
+103,6,3,Comprensión: Géneros y tipos de libros
+104,6,4,Aplicación: Géneros y tipos de libros
+105,6,5,Análisis: Géneros y tipos de libros
+106,6,6,Práctica: Géneros y tipos de libros
+107,6,7,Comparación: Géneros y tipos de libros
+108,6,8,Herramientas: Géneros y tipos de libros
+109,6,9,Caso profesional: Géneros y tipos de libros
+110,6,10,Errores frecuentes: Géneros y tipos de libros
+111,6,11,Taller: Géneros y tipos de libros
+112,6,12,Profundización: Géneros y tipos de libros
+113,6,13,Decisiones: Géneros y tipos de libros
+114,6,14,Control de calidad: Géneros y tipos de libros
+115,6,15,Ética y límites: Géneros y tipos de libros
+116,6,16,Mercado y contexto: Géneros y tipos de libros
+117,6,17,Integración: Géneros y tipos de libros
+118,6,18,Simulación: Géneros y tipos de libros
+119,6,19,Evaluación: Géneros y tipos de libros
+120,6,20,Proyecto integrador: Géneros y tipos de libros
+121,7,1,"Fundamentos: Autores, obras y escuelas"
+122,7,2,"Vocabulario: Autores, obras y escuelas"
+123,7,3,"Comprensión: Autores, obras y escuelas"
+124,7,4,"Aplicación: Autores, obras y escuelas"
+125,7,5,"Análisis: Autores, obras y escuelas"
+126,7,6,"Práctica: Autores, obras y escuelas"
+127,7,7,"Comparación: Autores, obras y escuelas"
+128,7,8,"Herramientas: Autores, obras y escuelas"
+129,7,9,"Caso profesional: Autores, obras y escuelas"
+130,7,10,"Errores frecuentes: Autores, obras y escuelas"
+131,7,11,"Taller: Autores, obras y escuelas"
+132,7,12,"Profundización: Autores, obras y escuelas"
+133,7,13,"Decisiones: Autores, obras y escuelas"
+134,7,14,"Control de calidad: Autores, obras y escuelas"
+135,7,15,"Ética y límites: Autores, obras y escuelas"
+136,7,16,"Mercado y contexto: Autores, obras y escuelas"
+137,7,17,"Integración: Autores, obras y escuelas"
+138,7,18,"Simulación: Autores, obras y escuelas"
+139,7,19,"Evaluación: Autores, obras y escuelas"
+140,7,20,"Proyecto integrador: Autores, obras y escuelas"
+141,8,1,Fundamentos: Escritura avanzada y voz propia
+142,8,2,Vocabulario: Escritura avanzada y voz propia
+143,8,3,Comprensión: Escritura avanzada y voz propia
+144,8,4,Aplicación: Escritura avanzada y voz propia
+145,8,5,Análisis: Escritura avanzada y voz propia
+146,8,6,Práctica: Escritura avanzada y voz propia
+147,8,7,Comparación: Escritura avanzada y voz propia
+148,8,8,Herramientas: Escritura avanzada y voz propia
+149,8,9,Caso profesional: Escritura avanzada y voz propia
+150,8,10,Errores frecuentes: Escritura avanzada y voz propia
+151,8,11,Taller: Escritura avanzada y voz propia
+152,8,12,Profundización: Escritura avanzada y voz propia
+153,8,13,Decisiones: Escritura avanzada y voz propia
+154,8,14,Control de calidad: Escritura avanzada y voz propia
+155,8,15,Ética y límites: Escritura avanzada y voz propia
+156,8,16,Mercado y contexto: Escritura avanzada y voz propia
+157,8,17,Integración: Escritura avanzada y voz propia
+158,8,18,Simulación: Escritura avanzada y voz propia
+159,8,19,Evaluación: Escritura avanzada y voz propia
+160,8,20,Proyecto integrador: Escritura avanzada y voz propia
+161,9,1,Fundamentos: Corrección y edición profesional
+162,9,2,Vocabulario: Corrección y edición profesional
+163,9,3,Comprensión: Corrección y edición profesional
+164,9,4,Aplicación: Corrección y edición profesional
+165,9,5,Análisis: Corrección y edición profesional
+166,9,6,Práctica: Corrección y edición profesional
+167,9,7,Comparación: Corrección y edición profesional
+168,9,8,Herramientas: Corrección y edición profesional
+169,9,9,Caso profesional: Corrección y edición profesional
+170,9,10,Errores frecuentes: Corrección y edición profesional
+171,9,11,Taller: Corrección y edición profesional
+172,9,12,Profundización: Corrección y edición profesional
+173,9,13,Decisiones: Corrección y edición profesional
+174,9,14,Control de calidad: Corrección y edición profesional
+175,9,15,Ética y límites: Corrección y edición profesional
+176,9,16,Mercado y contexto: Corrección y edición profesional
+177,9,17,Integración: Corrección y edición profesional
+178,9,18,Simulación: Corrección y edición profesional
+179,9,19,Evaluación: Corrección y edición profesional
+180,9,20,Proyecto integrador: Corrección y edición profesional
+181,10,1,Fundamentos: Construcción integral de un libro
+182,10,2,Vocabulario: Construcción integral de un libro
+183,10,3,Comprensión: Construcción integral de un libro
+184,10,4,Aplicación: Construcción integral de un libro
+185,10,5,Análisis: Construcción integral de un libro
+186,10,6,Práctica: Construcción integral de un libro
+187,10,7,Comparación: Construcción integral de un libro
+188,10,8,Herramientas: Construcción integral de un libro
+189,10,9,Caso profesional: Construcción integral de un libro
+190,10,10,Errores frecuentes: Construcción integral de un libro
+191,10,11,Taller: Construcción integral de un libro
+192,10,12,Profundización: Construcción integral de un libro
+193,10,13,Decisiones: Construcción integral de un libro
+194,10,14,Control de calidad: Construcción integral de un libro
+195,10,15,Ética y límites: Construcción integral de un libro
+196,10,16,Mercado y contexto: Construcción integral de un libro
+197,10,17,Integración: Construcción integral de un libro
+198,10,18,Simulación: Construcción integral de un libro
+199,10,19,Evaluación: Construcción integral de un libro
+200,10,20,Proyecto integrador: Construcción integral de un libro
+201,11,1,Fundamentos: Editorial tradicional y cargos
+202,11,2,Vocabulario: Editorial tradicional y cargos
+203,11,3,Comprensión: Editorial tradicional y cargos
+204,11,4,Aplicación: Editorial tradicional y cargos
+205,11,5,Análisis: Editorial tradicional y cargos
+206,11,6,Práctica: Editorial tradicional y cargos
+207,11,7,Comparación: Editorial tradicional y cargos
+208,11,8,Herramientas: Editorial tradicional y cargos
+209,11,9,Caso profesional: Editorial tradicional y cargos
+210,11,10,Errores frecuentes: Editorial tradicional y cargos
+211,11,11,Taller: Editorial tradicional y cargos
+212,11,12,Profundización: Editorial tradicional y cargos
+213,11,13,Decisiones: Editorial tradicional y cargos
+214,11,14,Control de calidad: Editorial tradicional y cargos
+215,11,15,Ética y límites: Editorial tradicional y cargos
+216,11,16,Mercado y contexto: Editorial tradicional y cargos
+217,11,17,Integración: Editorial tradicional y cargos
+218,11,18,Simulación: Editorial tradicional y cargos
+219,11,19,Evaluación: Editorial tradicional y cargos
+220,11,20,Proyecto integrador: Editorial tradicional y cargos
+221,12,1,Fundamentos: Autor profesional y negocio
+222,12,2,Vocabulario: Autor profesional y negocio
+223,12,3,Comprensión: Autor profesional y negocio
+224,12,4,Aplicación: Autor profesional y negocio
+225,12,5,Análisis: Autor profesional y negocio
+226,12,6,Práctica: Autor profesional y negocio
+227,12,7,Comparación: Autor profesional y negocio
+228,12,8,Herramientas: Autor profesional y negocio
+229,12,9,Caso profesional: Autor profesional y negocio
+230,12,10,Errores frecuentes: Autor profesional y negocio
+231,12,11,Taller: Autor profesional y negocio
+232,12,12,Profundización: Autor profesional y negocio
+233,12,13,Decisiones: Autor profesional y negocio
+234,12,14,Control de calidad: Autor profesional y negocio
+235,12,15,Ética y límites: Autor profesional y negocio
+236,12,16,Mercado y contexto: Autor profesional y negocio
+237,12,17,Integración: Autor profesional y negocio
+238,12,18,Simulación: Autor profesional y negocio
+239,12,19,Evaluación: Autor profesional y negocio
+240,12,20,Proyecto integrador: Autor profesional y negocio
+241,13,1,Fundamentos: Autopublicación y plataformas online
+242,13,2,"Amazon KDP: flujo, políticas, ventajas y desventajas"
+243,13,3,Kindle y ebook
+244,13,4,Paperback y POD
+245,13,5,Hardcover y POD
+246,13,6,"ISBN, ASIN, sello y ediciones"
+247,13,7,"EPUB, PDF y archivos"
+248,13,8,Metadatos y descubribilidad
+249,13,9,"Precio, impresión y regalías"
+250,13,10,KDP Select y exclusividad
+251,13,11,IngramSpark
+252,13,12,Draft2Digital
+253,13,13,"Apple Books, Kobo y Google Play Books"
+254,13,14,POD vs tirada
+255,13,15,Pruebas físicas y QA
+256,13,16,Territorios e idiomas
+257,13,17,Comparativa de plataformas
+258,13,18,Distribución multicanal
+259,13,19,Auditoría prepublicación
+260,13,20,Proyecto de autopublicación
+261,14,1,Fundamentos: Software y producción editorial
+262,14,2,Word y estilos
+263,14,3,Google Docs
+264,14,4,LibreOffice
+265,14,5,Scrivener
+266,14,6,Obsidian
+267,14,7,Markdown
+268,14,8,LaTeX
+269,14,9,Reedsy Studio
+270,14,10,Atticus
+271,14,11,Adobe InDesign
+272,14,12,Affinity Publisher
+273,14,13,Kindle Create
+274,14,14,Sigil
+275,14,15,Calibre
+276,14,16,HTML/CSS para EPUB
+277,14,17,Tipografía y maquetación
+278,14,18,Automatización editorial
+279,14,19,QA digital
+280,14,20,Proyecto EPUB + PDF
+281,15,1,Fundamentos: IA aplicada al ecosistema editorial
+282,15,2,IA asistida vs generada
+283,15,3,Ideación con IA
+284,15,4,Investigación con IA
+285,15,5,Consistencia con IA
+286,15,6,Análisis semántico con IA
+287,15,7,Corrección asistida
+288,15,8,Edición asistida
+289,15,9,Alucinaciones y fact-checking
+290,15,10,Traducción + revisión humana
+291,15,11,Imagen y portada con IA
+292,15,12,Voz sintética
+293,15,13,Marketing con IA
+294,15,14,Agentes editoriales
+295,15,15,Pipeline multiagente + humano
+296,15,16,"Copyright, procedencia y privacidad"
+297,15,17,Políticas de plataformas sobre IA
+298,15,18,Humano vs IA vs humano+IA
+299,15,19,Auditoría de obra asistida
+300,15,20,Proyecto humano+IA auditable
+301,16,1,Fundamentos: Investigación y documentación
+302,16,2,Vocabulario: Investigación y documentación
+303,16,3,Comprensión: Investigación y documentación
+304,16,4,Aplicación: Investigación y documentación
+305,16,5,Análisis: Investigación y documentación
+306,16,6,Práctica: Investigación y documentación
+307,16,7,Comparación: Investigación y documentación
+308,16,8,Herramientas: Investigación y documentación
+309,16,9,Caso profesional: Investigación y documentación
+310,16,10,Errores frecuentes: Investigación y documentación
+311,16,11,Taller: Investigación y documentación
+312,16,12,Profundización: Investigación y documentación
+313,16,13,Decisiones: Investigación y documentación
+314,16,14,Control de calidad: Investigación y documentación
+315,16,15,Ética y límites: Investigación y documentación
+316,16,16,Mercado y contexto: Investigación y documentación
+317,16,17,Integración: Investigación y documentación
+318,16,18,Simulación: Investigación y documentación
+319,16,19,Evaluación: Investigación y documentación
+320,16,20,Proyecto integrador: Investigación y documentación
+321,17,1,Fundamentos: Psicología del lector
+322,17,2,Vocabulario: Psicología del lector
+323,17,3,Comprensión: Psicología del lector
+324,17,4,Aplicación: Psicología del lector
+325,17,5,Análisis: Psicología del lector
+326,17,6,Práctica: Psicología del lector
+327,17,7,Comparación: Psicología del lector
+328,17,8,Herramientas: Psicología del lector
+329,17,9,Caso profesional: Psicología del lector
+330,17,10,Errores frecuentes: Psicología del lector
+331,17,11,Taller: Psicología del lector
+332,17,12,Profundización: Psicología del lector
+333,17,13,Decisiones: Psicología del lector
+334,17,14,Control de calidad: Psicología del lector
+335,17,15,Ética y límites: Psicología del lector
+336,17,16,Mercado y contexto: Psicología del lector
+337,17,17,Integración: Psicología del lector
+338,17,18,Simulación: Psicología del lector
+339,17,19,Evaluación: Psicología del lector
+340,17,20,Proyecto integrador: Psicología del lector
+341,18,1,Fundamentos: Audiolibro y oralidad
+342,18,2,Vocabulario: Audiolibro y oralidad
+343,18,3,Comprensión: Audiolibro y oralidad
+344,18,4,Aplicación: Audiolibro y oralidad
+345,18,5,Análisis: Audiolibro y oralidad
+346,18,6,Práctica: Audiolibro y oralidad
+347,18,7,Comparación: Audiolibro y oralidad
+348,18,8,Herramientas: Audiolibro y oralidad
+349,18,9,Caso profesional: Audiolibro y oralidad
+350,18,10,Errores frecuentes: Audiolibro y oralidad
+351,18,11,Taller: Audiolibro y oralidad
+352,18,12,Profundización: Audiolibro y oralidad
+353,18,13,Decisiones: Audiolibro y oralidad
+354,18,14,Control de calidad: Audiolibro y oralidad
+355,18,15,Ética y límites: Audiolibro y oralidad
+356,18,16,Mercado y contexto: Audiolibro y oralidad
+357,18,17,Integración: Audiolibro y oralidad
+358,18,18,Simulación: Audiolibro y oralidad
+359,18,19,Evaluación: Audiolibro y oralidad
+360,18,20,Proyecto integrador: Audiolibro y oralidad
+361,19,1,Fundamentos: Propiedad intelectual y derechos
+362,19,2,Vocabulario: Propiedad intelectual y derechos
+363,19,3,Comprensión: Propiedad intelectual y derechos
+364,19,4,Aplicación: Propiedad intelectual y derechos
+365,19,5,Análisis: Propiedad intelectual y derechos
+366,19,6,Práctica: Propiedad intelectual y derechos
+367,19,7,Comparación: Propiedad intelectual y derechos
+368,19,8,Herramientas: Propiedad intelectual y derechos
+369,19,9,Caso profesional: Propiedad intelectual y derechos
+370,19,10,Errores frecuentes: Propiedad intelectual y derechos
+371,19,11,Taller: Propiedad intelectual y derechos
+372,19,12,Profundización: Propiedad intelectual y derechos
+373,19,13,Decisiones: Propiedad intelectual y derechos
+374,19,14,Control de calidad: Propiedad intelectual y derechos
+375,19,15,Ética y límites: Propiedad intelectual y derechos
+376,19,16,Mercado y contexto: Propiedad intelectual y derechos
+377,19,17,Integración: Propiedad intelectual y derechos
+378,19,18,Simulación: Propiedad intelectual y derechos
+379,19,19,Evaluación: Propiedad intelectual y derechos
+380,19,20,Proyecto integrador: Propiedad intelectual y derechos
+381,20,1,Fundamentos: La editorial como empresa
+382,20,2,Vocabulario: La editorial como empresa
+383,20,3,Comprensión: La editorial como empresa
+384,20,4,Aplicación: La editorial como empresa
+385,20,5,Análisis: La editorial como empresa
+386,20,6,Práctica: La editorial como empresa
+387,20,7,Comparación: La editorial como empresa
+388,20,8,Herramientas: La editorial como empresa
+389,20,9,Caso profesional: La editorial como empresa
+390,20,10,Errores frecuentes: La editorial como empresa
+391,20,11,Taller: La editorial como empresa
+392,20,12,Profundización: La editorial como empresa
+393,20,13,Decisiones: La editorial como empresa
+394,20,14,Control de calidad: La editorial como empresa
+395,20,15,Ética y límites: La editorial como empresa
+396,20,16,Mercado y contexto: La editorial como empresa
+397,20,17,Integración: La editorial como empresa
+398,20,18,Simulación: La editorial como empresa
+399,20,19,Evaluación: La editorial como empresa
+400,20,20,Proyecto integrador: La editorial como empresa
+401,21,1,Fundamentos: Historia del libro y la edición
+402,21,2,Vocabulario: Historia del libro y la edición
+403,21,3,Comprensión: Historia del libro y la edición
+404,21,4,Aplicación: Historia del libro y la edición
+405,21,5,Análisis: Historia del libro y la edición
+406,21,6,Práctica: Historia del libro y la edición
+407,21,7,Comparación: Historia del libro y la edición
+408,21,8,Herramientas: Historia del libro y la edición
+409,21,9,Caso profesional: Historia del libro y la edición
+410,21,10,Errores frecuentes: Historia del libro y la edición
+411,21,11,Taller: Historia del libro y la edición
+412,21,12,Profundización: Historia del libro y la edición
+413,21,13,Decisiones: Historia del libro y la edición
+414,21,14,Control de calidad: Historia del libro y la edición
+415,21,15,Ética y límites: Historia del libro y la edición
+416,21,16,Mercado y contexto: Historia del libro y la edición
+417,21,17,Integración: Historia del libro y la edición
+418,21,18,Simulación: Historia del libro y la edición
+419,21,19,Evaluación: Historia del libro y la edición
+420,21,20,Proyecto integrador: Historia del libro y la edición
+421,22,1,Fundamentos: Literatura mundial y tradiciones
+422,22,2,Vocabulario: Literatura mundial y tradiciones
+423,22,3,Comprensión: Literatura mundial y tradiciones
+424,22,4,Aplicación: Literatura mundial y tradiciones
+425,22,5,Análisis: Literatura mundial y tradiciones
+426,22,6,Práctica: Literatura mundial y tradiciones
+427,22,7,Comparación: Literatura mundial y tradiciones
+428,22,8,Herramientas: Literatura mundial y tradiciones
+429,22,9,Caso profesional: Literatura mundial y tradiciones
+430,22,10,Errores frecuentes: Literatura mundial y tradiciones
+431,22,11,Taller: Literatura mundial y tradiciones
+432,22,12,Profundización: Literatura mundial y tradiciones
+433,22,13,Decisiones: Literatura mundial y tradiciones
+434,22,14,Control de calidad: Literatura mundial y tradiciones
+435,22,15,Ética y límites: Literatura mundial y tradiciones
+436,22,16,Mercado y contexto: Literatura mundial y tradiciones
+437,22,17,Integración: Literatura mundial y tradiciones
+438,22,18,Simulación: Literatura mundial y tradiciones
+439,22,19,Evaluación: Literatura mundial y tradiciones
+440,22,20,Proyecto integrador: Literatura mundial y tradiciones
+441,23,1,Fundamentos: Lector como mercado y comunidad
+442,23,2,Vocabulario: Lector como mercado y comunidad
+443,23,3,Comprensión: Lector como mercado y comunidad
+444,23,4,Aplicación: Lector como mercado y comunidad
+445,23,5,Análisis: Lector como mercado y comunidad
+446,23,6,Práctica: Lector como mercado y comunidad
+447,23,7,Comparación: Lector como mercado y comunidad
+448,23,8,Herramientas: Lector como mercado y comunidad
+449,23,9,Caso profesional: Lector como mercado y comunidad
+450,23,10,Errores frecuentes: Lector como mercado y comunidad
+451,23,11,Taller: Lector como mercado y comunidad
+452,23,12,Profundización: Lector como mercado y comunidad
+453,23,13,Decisiones: Lector como mercado y comunidad
+454,23,14,Control de calidad: Lector como mercado y comunidad
+455,23,15,Ética y límites: Lector como mercado y comunidad
+456,23,16,Mercado y contexto: Lector como mercado y comunidad
+457,23,17,Integración: Lector como mercado y comunidad
+458,23,18,Simulación: Lector como mercado y comunidad
+459,23,19,Evaluación: Lector como mercado y comunidad
+460,23,20,Proyecto integrador: Lector como mercado y comunidad
+461,24,1,Fundamentos: Datos y economía editorial
+462,24,2,Vocabulario: Datos y economía editorial
+463,24,3,Comprensión: Datos y economía editorial
+464,24,4,Aplicación: Datos y economía editorial
+465,24,5,Análisis: Datos y economía editorial
+466,24,6,Práctica: Datos y economía editorial
+467,24,7,Comparación: Datos y economía editorial
+468,24,8,Herramientas: Datos y economía editorial
+469,24,9,Caso profesional: Datos y economía editorial
+470,24,10,Errores frecuentes: Datos y economía editorial
+471,24,11,Taller: Datos y economía editorial
+472,24,12,Profundización: Datos y economía editorial
+473,24,13,Decisiones: Datos y economía editorial
+474,24,14,Control de calidad: Datos y economía editorial
+475,24,15,Ética y límites: Datos y economía editorial
+476,24,16,Mercado y contexto: Datos y economía editorial
+477,24,17,Integración: Datos y economía editorial
+478,24,18,Simulación: Datos y economía editorial
+479,24,19,Evaluación: Datos y economía editorial
+480,24,20,Proyecto integrador: Datos y economía editorial
+481,25,1,Crítica literaria fundamentada
+482,25,2,Teoría literaria y narratología
+483,25,3,"Lingüística aplicada, corpus y estilometría"
+484,25,4,"Retórica, argumentación y falacias"
+485,25,5,"Adaptar no es copiar: fidelidad, transformación y medio"
+486,25,6,Del libro al cine: lenguaje audiovisual y núcleo dramático
+487,25,7,"Novela a largometraje: tratamiento, secuencias y guion"
+488,25,8,"Libro a serie: biblia, piloto, episodios y temporadas"
+489,25,9,"Libro a teatro: dramaturgia, actos, escena y espacio"
+490,25,10,"Libro a musical, animación y formatos híbridos"
+491,25,11,Libro a cómic y novela gráfica
+492,25,12,Libro a videojuego: narrativa interactiva y agencia
+493,25,13,Libro a podcast y ficción sonora
+494,25,14,"Novelización: cine, serie, juego o podcast hacia libro"
+495,25,15,"Transmedia: un universo, múltiples medios"
+496,25,16,"Derechos audiovisuales, opción, adaptación y derivados"
+497,25,17,"Industria y cargos de cine, TV, teatro y transmedia"
+498,25,18,"Pitch de adaptación, dossier, tratamiento y paquete"
+499,25,19,Simulador: adaptar una misma obra a tres medios
+500,25,20,Capstone profesional: expediente editorial + adaptación

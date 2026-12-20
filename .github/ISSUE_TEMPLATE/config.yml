@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Empieza aquí
+    url: https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program/blob/main/docs/EMPIEZA-AQUI.md
+    about: Orientación antes de abrir un issue.
+  - name: Reporte de seguridad
+    url: https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program/security/policy
+    about: No publiques detalles sensibles; sigue SECURITY.md.

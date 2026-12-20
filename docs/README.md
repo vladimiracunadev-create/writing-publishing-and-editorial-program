@@ -1,0 +1,50 @@
+# 📖 Índice de documentación
+
+Punto de entrada a las guías del programa. Volver al [README principal](../README.md).
+
+## Núcleo
+- [Empieza aquí](EMPIEZA-AQUI.md) · [Programa maestro](PROGRAMA-MAESTRO.md) · [Estado](ESTADO.md)
+- [Rutas](../paths/README.md) · [Cargos](../business/CARGOS.md) · [Fuentes](../sources/FUENTES.md) · [Estándares V4](../sources/ESTANDARES-V4.md) · [Laboratorios](../labs/README.md)
+
+## Atlas
+- [Autores](../atlas/AUTORES.md) · [Obras](../atlas/OBRAS.md) · [Tradiciones, textos y movimientos](../atlas/TRADICIONES-TEXTOS-MOVIMIENTOS.md)
+
+## Guías temáticas
+- [Accesibilidad, seguridad y preservación](ACCESIBILIDAD-SEGURIDAD-PRESERVACION.md)
+- [Accesibilidad](ACCESIBILIDAD.md)
+- [Del libro al cine, la serie y el teatro](ADAPTACION-LIBRO-CINE-SERIE-TEATRO.md)
+- [Articulos](ARTICULOS.md)
+- [Biblia](BIBLIA.md)
+- [Biblioteca curricular](BIBLIOTECA.md)
+- [Bibliotecas](BIBLIOTECAS.md)
+- [Cadena Suministro](CADENA-SUMINISTRO.md)
+- [Critica Resena](CRITICA-RESENA.md)
+- [Edicion Educativa](EDICION-EDUCATIVA.md)
+- [Edicion Tecnica](EDICION-TECNICA.md)
+- [Entrevista](ENTREVISTA.md)
+- [Epub Profesional](EPUB-PROFESIONAL.md)
+- [Sistema de errores](ERRORES-Y-SIMULADORES.md)
+- [Etica Institucional](ETICA-INSTITUCIONAL.md)
+- [Evaluación y portafolio](EVALUACION-Y-PORTAFOLIO.md)
+- [Fabricacion](FABRICACION.md)
+- [Historia Escritura](HISTORIA-ESCRITURA.md)
+- [Historia Lenguaje](HISTORIA-LENGUAJE.md)
+- [Humor Comedia](HUMOR-COMEDIA.md)
+- [IA aplicada a libros y editoriales](IA.md)
+- [Identificadores](IDENTIFICADORES.md)
+- [Indexacion](INDEXACION.md)
+- [Jats](JATS.md)
+- [Localizacion](LOCALIZACION.md)
+- [Marketing Libros](MARKETING-LIBROS.md)
+- [Metadatos](METADATOS.md)
+- [Oratoria](ORATORIA.md)
+- [Periodismo](PERIODISMO.md)
+- [Publicación tradicional, online y autopublicación](PLATAFORMAS.md)
+- [Poesia Antipoesia](POESIA-ANTIPOESIA.md)
+- [Postpublicacion](POSTPUBLICACION.md)
+- [Preservacion](PRESERVACION.md)
+- [Publicacion Cientifica](PUBLICACION-CIENTIFICA.md)
+- [Scholarly Publisher](SCHOLARLY-PUBLISHER.md)
+- [Software para escribir, editar y producir libros](SOFTWARE.md)
+- [Sostenibilidad](SOSTENIBILIDAD.md)
+- [Tipografia](TIPOGRAFIA.md)

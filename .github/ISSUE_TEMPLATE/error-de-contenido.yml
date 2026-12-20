@@ -1,0 +1,15 @@
+name: 🐞 Error de contenido
+description: Un dato, enlace o explicación incorrecta
+labels: [contenido]
+body:
+  - type: input
+    id: donde
+    attributes: {label: Archivo o clase, placeholder: classes/021/README.md}
+    validations: {required: true}
+  - type: textarea
+    id: que
+    attributes: {label: ¿Qué está mal y cuál es la corrección?}
+    validations: {required: true}
+  - type: input
+    id: fuente
+    attributes: {label: Fuente que lo respalda}
