@@ -1,3 +1,5 @@
+> ⚠️ **Documento histórico (v4/v5).** Las cifras "500 clases · 25 partes" y los IDs 001–500 fueron reemplazados en la v6.0.0 por un currículo de tamaño variable. Ver [CHANGELOG](CHANGELOG.md).
+
 # PROMPT MAESTRO V5 — IMPLEMENTACIÓN COMPLETA SIN PÉRDIDAS
 
 ## Contrato de no regresión

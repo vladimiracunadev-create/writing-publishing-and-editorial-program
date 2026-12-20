@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Auditoría estructural del programa (solo biblioteca estándar).
 
-Comprueba que el currículo es coherente: 500 clases numeradas 001-500,
-CSV y JSON alineados, y que todos los enlaces relativos de los Markdown
+Comprueba que el currículo es coherente: clases consecutivas, partes de
+tamaño variable, CSV, JSON y manifiesto alineados, y que todos los enlaces relativos de los Markdown
 apuntan a archivos existentes.  Uso: python scripts/audit.py
 """
 import csv
@@ -14,23 +14,35 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 errors: list[str] = []
 
-# 1. Clases 001..500
-for n in range(1, 501):
-    if not (ROOT / "classes" / f"{n:03d}" / "README.md").is_file():
-        errors.append(f"falta classes/{n:03d}/README.md")
+# 1. Currículo (fuente de verdad: data/curriculum.json) y manifiesto
+data = json.loads((ROOT / "data/curriculum.json").read_text(encoding="utf-8"))
+manifest = json.loads((ROOT / "data/manifest.json").read_text(encoding="utf-8"))
+total = len(data)
+if [x["id"] for x in data] != list(range(1, total + 1)):
+    errors.append("los IDs no son consecutivos desde 1")
+parts = sorted({x["part"] for x in data})
+if parts != list(range(1, len(parts) + 1)):
+    errors.append("las partes no son consecutivas desde 1")
+sizes = [sum(1 for x in data if x["part"] == p) for p in parts]
+if (manifest["classes"], manifest["parts"], manifest["part_sizes"]) != (total, len(parts), sizes):
+    errors.append("data/manifest.json no coincide con curriculum.json")
+if manifest["version"] != (ROOT / "VERSION").read_text().strip():
+    errors.append("manifest.version distinto de VERSION")
+if len(set(sizes)) < 2:
+    errors.append("todas las partes miden igual: el currículo debe ser de tamaño variable")
 
-# 2. CSV y JSON alineados
+# 2. Una carpeta por clase y CSV alineado
+width = 4
+for x in data:
+    if not (ROOT / "classes" / f"{x['id']:0{width}d}" / "README.md").is_file():
+        errors.append(f"falta la clase {x['id']:0{width}d}")
+extra = [d.name for d in (ROOT / "classes").iterdir() if d.is_dir()]
+if len(extra) != total:
+    errors.append(f"classes/ tiene {len(extra)} carpetas y el currículo {total}")
 with open(ROOT / "data/curriculum.csv", encoding="utf-8-sig", newline="") as f:
     rows = list(csv.DictReader(f))
-data = json.loads((ROOT / "data/curriculum.json").read_text(encoding="utf-8"))
-if len(rows) != 500 or len(data) != 500:
-    errors.append(f"currículo incompleto: csv={len(rows)} json={len(data)} (se esperaban 500)")
-for r, j in zip(rows, data):
-    if int(r["id"]) != j["id"] or r["title"] != j["title"]:
-        errors.append(f"CSV/JSON difieren en la clase {r['id']}")
-        break
-if {j["part"] for j in data} != set(range(1, 26)):
-    errors.append("las partes no son exactamente 1..25")
+if len(rows) != total or any(int(r["id"]) != x["id"] or r["title"] != x["title"] for r, x in zip(rows, data)):
+    errors.append("CSV y JSON difieren")
 
 # 3. Enlaces relativos
 link = re.compile(r"\[[^\]]*\]\(([^)#\s]+)(?:#[^)]*)?\)")
@@ -47,4 +59,4 @@ if errors:
     print("\n".join(errors[:50]))
     print(f"\n{len(errors)} problema(s)")
     sys.exit(1)
-print("OK: 500 clases, 25 partes, CSV/JSON alineados, enlaces válidos.")
+print(f"OK: {total} clases en {len(parts)} partes (tamaños {min(sizes)}-{max(sizes)}), datos alineados, enlaces válidos.")

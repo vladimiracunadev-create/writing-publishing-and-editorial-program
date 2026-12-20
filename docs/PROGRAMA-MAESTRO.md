@@ -1,32 +1,56 @@
 # Programa maestro
 
-## 25 partes
+## 47 partes · 1023 clases
 
-01. **Fundamentos de lectura, escucha y escritura** — clases 001–020
-02. **Lengua, gramática, semántica y pragmática** — clases 021–040
-03. **Comprensión y lectura crítica** — clases 041–060
-04. **Oficio de escribir** — clases 061–080
-05. **Narrativa, storytelling y personajes** — clases 081–100
-06. **Géneros y tipos de libros** — clases 101–120
-07. **Autores, obras y escuelas** — clases 121–140
-08. **Escritura avanzada y voz propia** — clases 141–160
-09. **Corrección y edición profesional** — clases 161–180
-10. **Construcción integral de un libro** — clases 181–200
-11. **Editorial tradicional y cargos** — clases 201–220
-12. **Autor profesional y negocio** — clases 221–240
-13. **Autopublicación y plataformas online** — clases 241–260
-14. **Software y producción editorial** — clases 261–280
-15. **IA aplicada al ecosistema editorial** — clases 281–300
-16. **Investigación y documentación** — clases 301–320
-17. **Psicología del lector** — clases 321–340
-18. **Audiolibro y oralidad** — clases 341–360
-19. **Propiedad intelectual y derechos** — clases 361–380
-20. **La editorial como empresa** — clases 381–400
-21. **Historia del libro y la edición** — clases 401–420
-22. **Literatura mundial y tradiciones** — clases 421–440
-23. **Lector como mercado y comunidad** — clases 441–460
-24. **Datos y economía editorial** — clases 461–480
-25. **Carrera, crítica, innovación y capstone** — clases 481–500
+El tamaño de cada parte depende de su alcance; el programa no es un número cerrado y crece añadiendo clases en [`scripts/curriculum_source.py`](../scripts/curriculum_source.py).
+
+01. **Fundamentos de lectura y escucha** — clases 0001–0014 (14)
+02. **Fundamentos de escritura** — clases 0015–0030 (16)
+03. **Lengua: gramática, ortografía y puntuación** — clases 0031–0060 (30)
+04. **Semántica, pragmática y registro** — clases 0061–0076 (16)
+05. **Lectura crítica y comprensión** — clases 0077–0098 (22)
+06. **Oficio de escribir** — clases 0099–0124 (26)
+07. **Narrativa, storytelling y personajes** — clases 0125–0158 (34)
+08. **Géneros y tipos de libros** — clases 0159–0197 (39)
+09. **Poesía y antipoesía** — clases 0198–0217 (20)
+10. **Humor y comedia** — clases 0218–0231 (14)
+11. **Periodismo** — clases 0232–0253 (22)
+12. **Artículos, ensayo y no ficción** — clases 0254–0269 (16)
+13. **Autores, obras y escuelas** — clases 0270–0302 (33)
+14. **Literatura mundial y tradiciones** — clases 0303–0334 (32)
+15. **La Biblia y los textos sagrados como objeto histórico-literario** — clases 0335–0346 (12)
+16. **Historia del lenguaje y de la escritura** — clases 0347–0362 (16)
+17. **Escritura avanzada y voz propia** — clases 0363–0380 (18)
+18. **Oratoria y entrevista** — clases 0381–0398 (18)
+19. **Corrección y edición profesional** — clases 0399–0434 (36)
+20. **Construcción integral de un libro** — clases 0435–0457 (23)
+21. **Editorial tradicional y cargos** — clases 0458–0485 (28)
+22. **Autor profesional y negocio** — clases 0486–0505 (20)
+23. **Autopublicación y plataformas online** — clases 0506–0530 (25)
+24. **Software y producción editorial** — clases 0531–0559 (29)
+25. **Tipografía, diseño y producción física** — clases 0560–0583 (24)
+26. **Digital publishing, EPUB y accesibilidad** — clases 0584–0605 (22)
+27. **Metadatos, identificadores y descubribilidad** — clases 0606–0627 (22)
+28. **Publicación científica y editorial académica** — clases 0628–0657 (30)
+29. **Revistas y publicaciones seriadas** — clases 0658–0671 (14)
+30. **Bibliotecología, catalogación y preservación** — clases 0672–0695 (24)
+31. **Localización, traducción e internacionalización** — clases 0696–0715 (20)
+32. **IA aplicada al ecosistema editorial** — clases 0716–0741 (26)
+33. **Investigación y documentación** — clases 0742–0759 (18)
+34. **Psicología del lector** — clases 0760–0777 (18)
+35. **Audiolibro y oralidad** — clases 0778–0795 (18)
+36. **Propiedad intelectual y derechos** — clases 0796–0817 (22)
+37. **La editorial como empresa** — clases 0818–0841 (24)
+38. **Cadena de suministro, distribución y ventas** — clases 0842–0857 (16)
+39. **Marketing del libro y comunidad** — clases 0858–0883 (26)
+40. **Historia del libro y de la edición** — clases 0884–0905 (22)
+41. **Datos, analítica y economía editorial** — clases 0906–0923 (18)
+42. **Crítica y teoría literaria** — clases 0924–0941 (18)
+43. **Adaptación, transmedia y narrativa multiformato** — clases 0942–0961 (20)
+44. **Edición educativa, técnica y especializada** — clases 0962–0978 (17)
+45. **Ética, sostenibilidad y responsabilidad editorial** — clases 0979–0992 (14)
+46. **Evaluación, portafolio y simuladores** — clases 0993–1004 (12)
+47. **Carrera, innovación y proyecto final** — clases 1005–1023 (19)
 
 ## Competencias
 L0 no iniciado · L1 reconoce · L2 comprende · L3 aplica · L4 analiza · L5 corrige · L6 crea · L7 publica · L8 profesionaliza · L9 enseña · L10 innova.

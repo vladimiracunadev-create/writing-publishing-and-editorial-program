@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="t d">
   <title id="t">Programa Integral del Libro y la Edición</title>
-  <desc id="d">Portada: 500 clases, 25 partes, 29 rutas y 3 atlas sobre escritura, edición y publicación.</desc>
+  <desc id="d">Portada: 1.023 clases, 47 partes, 29 rutas y 3 atlas sobre escritura, edición y publicación.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#1b1f3b"/><stop offset="1" stop-color="#3b2a5e"/>
@@ -16,8 +16,8 @@
   <text x="440" y="205" font-family="Georgia,serif" font-size="46" font-weight="700" fill="#fff">y la Edición</text>
   <text x="440" y="250" font-family="Helvetica,Arial,sans-serif" font-size="21" fill="#d9d4ee">Escribir · Editar · Publicar · Profesionalizar</text>
   <g font-family="Helvetica,Arial,sans-serif" text-anchor="middle" fill="#fff">
-    <g transform="translate(500 330)"><text font-size="40" font-weight="700" fill="#f4d58d">500</text><text y="26" font-size="16">clases</text></g>
-    <g transform="translate(680 330)"><text font-size="40" font-weight="700" fill="#f4d58d">25</text><text y="26" font-size="16">partes</text></g>
+    <g transform="translate(500 330)"><text font-size="40" font-weight="700" fill="#f4d58d">1.023</text><text y="26" font-size="16">clases</text></g>
+    <g transform="translate(680 330)"><text font-size="40" font-weight="700" fill="#f4d58d">47</text><text y="26" font-size="16">partes</text></g>
     <g transform="translate(860 330)"><text font-size="40" font-weight="700" fill="#f4d58d">29</text><text y="26" font-size="16">rutas</text></g>
     <g transform="translate(1040 330)"><text font-size="40" font-weight="700" fill="#f4d58d">3</text><text y="26" font-size="16">atlas</text></g>
   </g>

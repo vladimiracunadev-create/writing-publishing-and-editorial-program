@@ -4,7 +4,14 @@
 Transformar una obra entre medios sin asumir que adaptar significa copiar.
 
 ## Recorrido recomendado
-Partes **04 → 05 → 06 → 07 → 08 → 10 → 18 → 19 → 25**.
+- Parte 06 · Oficio de escribir (clases 0099–0124)
+- Parte 07 · Narrativa, storytelling y personajes (clases 0125–0158)
+- Parte 08 · Géneros y tipos de libros (clases 0159–0197)
+- Parte 42 · Crítica y teoría literaria (clases 0924–0941)
+- Parte 43 · Adaptación, transmedia y narrativa multiformato (clases 0942–0961)
+- Parte 36 · Propiedad intelectual y derechos (clases 0796–0817)
+- Parte 35 · Audiolibro y oralidad (clases 0778–0795)
+- Parte 47 · Carrera, innovación y proyecto final (clases 1005–1023)
 
 ## Competencias
 - localizar el núcleo dramático y temático de una obra;

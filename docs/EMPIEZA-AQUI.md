@@ -4,12 +4,12 @@ No necesitas instalar nada: el programa es una colección de documentos Markdown
 
 | Si quieres… | Empieza por | Luego |
 |---|---|---|
-| Aprender desde cero a leer y escribir con criterio | [Clase 001](../classes/001/README.md) | Partes 01–04 |
-| Mejorar tu escritura narrativa | [Clase 081](../classes/081/README.md) | Partes 05, 08 |
-| Corregir y editar textos | [Clase 161](../classes/161/README.md) | Parte 09 |
-| Trabajar en una editorial | [Clase 201](../classes/201/README.md) | [Cargos](../business/CARGOS.md) |
-| Publicar por tu cuenta | [Clase 241](../classes/241/README.md) | [Plataformas](PLATAFORMAS.md) |
-| Usar IA con criterio editorial | [Clase 281](../classes/281/README.md) | [IA](IA.md) |
+| Aprender desde cero a leer y escribir con criterio | [Clase 0001](../classes/0001/README.md) | Partes 01–06 |
+| Mejorar tu escritura narrativa | [Clase 0125](../classes/0125/README.md) | Partes 07, 17 |
+| Corregir y editar textos | [Clase 0399](../classes/0399/README.md) | Parte 19 |
+| Trabajar en una editorial | [Clase 0458](../classes/0458/README.md) | [Cargos](../business/CARGOS.md) |
+| Publicar por tu cuenta | [Clase 0506](../classes/0506/README.md) | [Plataformas](PLATAFORMAS.md) |
+| Usar IA con criterio editorial | [Clase 0716](../classes/0716/README.md) | [IA](IA.md) |
 | Llevar tu libro a otros formatos | [Ruta transmedia](../paths/ADAPTACION-AUDIOVISUAL-ESCENICA-TRANSMEDIA.md) | [Guía](ADAPTACION-LIBRO-CINE-SERIE-TEATRO.md) |
 | Enseñar con este material | [Programa maestro](PROGRAMA-MAESTRO.md) | Evaluación y capstone |
 

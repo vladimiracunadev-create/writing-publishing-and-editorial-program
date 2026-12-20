@@ -2,11 +2,11 @@ cff-version: 1.2.0
 message: "Si usas este programa, cítalo así. El contenido es CC BY-NC-SA 4.0 y el código MIT."
 type: dataset
 title: "Programa Integral del Libro y la Edición"
-abstract: "Programa de aprendizaje de 500 clases, 25 partes, 29 rutas y 3 atlas sobre lectura, escritura, edición, publicación y tecnología editorial."
+abstract: "Programa de aprendizaje de 1.023 clases, 47 partes, 29 rutas y 3 atlas sobre lectura, escritura, edición, publicación y tecnología editorial."
 authors:
   - family-names: Acuña
     given-names: Vladimir
-version: 5.0.0
+version: 6.0.0
 date-released: 2026-12-20
 license: CC-BY-NC-SA-4.0
 repository-code: "https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program"
