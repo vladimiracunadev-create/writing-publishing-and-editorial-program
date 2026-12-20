@@ -4,9 +4,11 @@ lector, posicionamiento, título, cubierta, copy, metadata, keywords, precio, AR
 
 No reemplaza ninguna ruta previa y debe conservar IA transversal.
 
+<!-- partes:inicio -->
 ## Partes del programa que recorre
-- Parte 39 · Marketing del libro y comunidad (clases 0858–0883)
-- Parte 38 · Cadena de suministro, distribución y ventas (clases 0842–0857)
-- Parte 41 · Datos, analítica y economía editorial (clases 0906–0923)
-- Parte 22 · Autor profesional y negocio (clases 0486–0505)
-- Parte 34 · Psicología del lector (clases 0760–0777)
+- [Parte 40 · Marketing del libro y comunidad](../partes/40-marketing-del-libro-y-comunidad.md) · clases 0880–0905
+- [Parte 39 · Cadena de suministro, distribución y ventas](../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · clases 0864–0879
+- [Parte 42 · Datos, analítica y economía editorial](../partes/42-datos-analitica-y-economia-editorial.md) · clases 0928–0945
+- [Parte 22 · Autor profesional y negocio](../partes/22-autor-profesional-y-negocio.md) · clases 0486–0505
+- [Parte 34 · Psicología del lector](../partes/34-psicologia-del-lector.md) · clases 0760–0777
+<!-- partes:fin -->

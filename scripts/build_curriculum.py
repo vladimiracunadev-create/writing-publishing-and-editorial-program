@@ -226,4 +226,18 @@ ro += ["## ⚠️ Roles que se confunden\n",
 (ROOT / "roles").mkdir(exist_ok=True)
 (ROOT / "roles/README.md").write_text("\n".join(ro), encoding="utf-8")
 
+# --- rutas: sección "Partes del programa que recorre" generada
+PATHS = json.loads((ROOT / "data/paths.json").read_text(encoding="utf-8"))
+for name, ps in PATHS.items():
+    f = ROOT / "paths" / f"{name}.md"
+    txt = f.read_text(encoding="utf-8")
+    block = ("<!-- partes:inicio -->\n## Partes del programa que recorre\n"
+             + "\n".join(f"- [Parte {x:02d} · {pname[x]['title']}](../partes/{pname[x]['file']}) · clases {fmt(pname[x]['first'])}–{fmt(pname[x]['last'])}" for x in ps)
+             + "\n<!-- partes:fin -->")
+    if "<!-- partes:inicio -->" in txt:
+        txt = re.sub(r"<!-- partes:inicio -->.*?<!-- partes:fin -->", lambda m: block, txt, flags=re.S)
+    else:
+        txt = re.sub(r"\n## (Partes del programa que recorre|Recorrido recomendado)\n(?:- .*\n?)+", "\n", txt).rstrip("\n") + "\n\n" + block + "\n"
+    f.write_text(txt, encoding="utf-8")
+
 print(f"{len(parts)} partes, {total} clases, tamaños {min(sizes)}–{max(sizes)} ({len(set(sizes))} distintos)")

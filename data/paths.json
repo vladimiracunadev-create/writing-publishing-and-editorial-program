@@ -1,0 +1,130 @@
+{
+ "14-publicacion-cientifica": [
+  28,
+  12,
+  33,
+  36,
+  27,
+  32,
+  42
+ ],
+ "15-bibliotecologia": [
+  30,
+  27,
+  33,
+  29,
+  36
+ ],
+ "16-metadatos": [
+  27,
+  30,
+  23,
+  26,
+  36
+ ],
+ "17-digital-publishing": [
+  24,
+  26,
+  27,
+  23,
+  32
+ ],
+ "18-produccion-fisica": [
+  20,
+  25,
+  39,
+  37,
+  24
+ ],
+ "19-seriadas": [
+  29,
+  28,
+  19,
+  21,
+  37
+ ],
+ "20-editorial-cientifica": [
+  28,
+  29,
+  19,
+  36,
+  27,
+  42
+ ],
+ "21-accesibilidad": [
+  26,
+  25,
+  48,
+  24,
+  35
+ ],
+ "22-localizacion": [
+  31,
+  36,
+  14,
+  27,
+  26
+ ],
+ "23-periodismo": [
+  11,
+  12,
+  33,
+  18,
+  48,
+  36
+ ],
+ "24-articulos": [
+  12,
+  33,
+  5,
+  19,
+  28,
+  43
+ ],
+ "25-marketing-libro": [
+  40,
+  39,
+  42,
+  22,
+  34
+ ],
+ "26-humor-comedia": [
+  10,
+  4,
+  7,
+  6,
+  48
+ ],
+ "27-poesia-antipoesia": [
+  9,
+  3,
+  13,
+  14,
+  17
+ ],
+ "28-historia-lenguaje": [
+  16,
+  15,
+  3,
+  41,
+  14
+ ],
+ "29-oratoria-entrevista": [
+  18,
+  4,
+  5,
+  11,
+  35
+ ],
+ "ADAPTACION-AUDIOVISUAL-ESCENICA-TRANSMEDIA": [
+  6,
+  7,
+  8,
+  44,
+  45,
+  46,
+  36,
+  35,
+  50
+ ]
+}

@@ -80,6 +80,20 @@ for md in ROOT.rglob("*.md"):
     if "Ã" in s or "â€" in s:
         errors.append(f"{md.relative_to(ROOT)}: posible mojibake")
 
+
+# 2d. Menciones "Parte NN · Título" coherentes con el currículo (detecta numeraciones obsoletas)
+ptitle = {}
+for x in data:
+    ptitle[x["part"]] = x["part_title"]
+mencion = re.compile(r"Parte (\d{1,2}) · ([^\]\n(|)]+)")
+for md in ROOT.rglob("*.md"):
+    if ".git" in md.parts or "classes" in md.parts:
+        continue
+    for num, name in mencion.findall(md.read_text(encoding="utf-8")):
+        n = int(num)
+        if n not in ptitle or not ptitle[n].startswith(name.strip().rstrip(".,;:")):
+            errors.append(f"{md.relative_to(ROOT)}: «Parte {num} · {name.strip()}» no coincide con el currículo")
+
 # 3. Enlaces relativos
 link = re.compile(r"\[[^\]]*\]\(([^)#\s]+)(?:#[^)]*)?\)")
 for md in ROOT.rglob("*.md"):
