@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo logra Juan Rulfo tanto con tan poco? Con El llano en llamas (1953) y Pedro Páramo (1955) construyó un mundo de voces, silencios y muertos que hablan. Ejemplo: cómo la sequedad de la frase refleja la sequedad del paisaje. La obra es breve, por lo que se puede leer completa y reiteradamente. Cuesta seguir los saltos entre tiempos y voces. Se conecta con Voz, estilo y tono, Ambientación y atmósfera y Narración coral y multiperspectiva.
+
+**Evidencia sugerida:** Ficha de autor con análisis de un cuento y diagrama de voces de una escena
+
 ## Propósito
 Construir una competencia utilizable sobre **Rulfo**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md)
 
+## Qué se estudia en esta clase
+
+¿Qué datos lleva el archivo por dentro y cuáles puede ver el sistema que lo recibe? Un EPUB contiene un paquete con título, idioma, identificador y fecha; un PDF tiene propiedades de documento. Ejemplo: un PDF que conserva como título el nombre de un archivo temporal aparece mal en los buscadores. Cuesta recordar que el dato interno puede contradecir al externo. Se conecta con Metadatos de accesibilidad y de derechos y con Dublin Core y esquemas simples, que inspira buena parte de esos campos.
+
+**Evidencia sugerida:** Archivo EPUB y PDF con metadatos internos corregidos y comprobados con un visor
+
 ## Propósito
 Construir una competencia utilizable sobre **Metadatos en EPUB y PDF**, dentro de la parte «Metadatos, identificadores y descubribilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

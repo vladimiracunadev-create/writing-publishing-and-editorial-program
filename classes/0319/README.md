@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Qué rupturas propusieron futurismo, dadaísmo, surrealismo, expresionismo y otras corrientes? Rechazaron la tradición, usaron el manifiesto, el azar, el collage y la provocación. Ejemplo: un poema hecho con palabras recortadas al azar. Muchas dialogaron con las artes visuales. Cuesta valorar sus obras más allá del escándalo. Se conecta con Vanguardias del siglo XX de Autores, obras y escuelas y con Escribir con restricciones.
+
+**Evidencia sugerida:** Mapa de vanguardias con fechas aproximadas, lugares, rasgos y un texto de cada una
+
 ## Propósito
 Construir una competencia utilizable sobre **Vanguardias**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

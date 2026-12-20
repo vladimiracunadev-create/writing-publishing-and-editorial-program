@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../roles/asesor-propiedad-intelectual.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo logra una editorial que otra publique su libro en otro idioma? Prepara un dossier con sinopsis, muestra, reseñas y datos de ventas, identifica editoriales afines y contacta directamente o mediante agencia. Ejemplo: se envía a cinco editoriales un dossier con capítulo de muestra y ficha de derechos disponibles. Cuesta definir qué derechos se ofrecen y esperar respuestas. Se conecta con Ferias internacionales de derechos y con Editorial tradicional y cargos (parte 21).
+
+**Evidencia sugerida:** Dossier de venta de derechos de un título con sinopsis, muestra, ficha de derechos y lista de destinatarios
+
 ## Propósito
 Construir una competencia utilizable sobre **Cómo vender derechos de traducción**, dentro de la parte «Localización, traducción e internacionalización», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

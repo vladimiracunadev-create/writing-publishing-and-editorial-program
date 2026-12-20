@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se organiza un proyecto largo con muchas piezas? La clase presenta la carpeta de proyecto, el cuaderno de investigación, el tablero de fichas, los metadatos por escena y la exportación mediante compilación a varios formatos. Un ejemplo: reordenar escenas de una novela en el tablero y compilar un borrador para el corrector. Cuesta entender la compilación. Verificar versión y licencia vigentes. Se conecta con Estructura de un libro de ficción, de la parte 20, con Obsidian y con la parte 6, Oficio de escribir.
+
+**Evidencia sugerida:** Proyecto con carpetas, fichas y una compilación exportada a un formato de entrega.
+
 ## Propósito
 Construir una competencia utilizable sobre **Scrivener**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

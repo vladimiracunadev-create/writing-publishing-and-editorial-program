@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿Puedes llevar un capítulo de borrador a versión entregable? Se elige un capítulo o texto de entre 2000 y 4000 palabras, se aplica todo el proceso: premisa, plan, escritura, reposo, revisión por capas y comentarios de taller. Criterio de aceptación: versión final, versión inicial, registro de cambios y breve memoria que explique tres decisiones de estilo con su razón. Se evalúa que cada escena tenga conflicto y cambio, que el punto de vista sea consistente y que la frase sea precisa. Reúne todo el bloque.
+
+**Evidencia sugerida:** Capítulo final de 2000 a 4000 palabras con registro de revisiones y memoria
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: capítulo pulido**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

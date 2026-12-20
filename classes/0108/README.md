@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿Qué hace que un capítulo avance o se arrastre? El ritmo nace de alternar acción y pausa, escena y resumen, frases largas y breves. Un capítulo necesita un movimiento propio: algo cambia entre la primera y la última página. Ejemplo: un capítulo que acumula tres conversaciones iguales se corrige fusionando dos. Cuesta ver la monotonía en el propio texto. Se mide leyendo en voz alta. Conecta con Aperturas y cierres, con Transiciones y conexión entre partes y con Tensión, suspenso y sorpresa.
+
+**Evidencia sugerida:** Mapa de ritmo de un capítulo con escenas, resúmenes y pausas marcados
+
 ## Propósito
 Construir una competencia utilizable sobre **Ritmo y estructura del capítulo**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

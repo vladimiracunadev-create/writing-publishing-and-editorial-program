@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se crea la sensación de un lugar? La ambientación es dónde y cuándo ocurre la historia; la atmósfera es el clima emocional que provoca. Se logra con selección de detalles, ritmo y lenguaje sensorial. Ejemplo: un pasillo de hospital descrito con ruidos y olores que crean incomodidad. Cuesta evitar el postal de turista. Se vincula con Descripción: detalle, selección y economía y con Lenguaje sensorial del bloque anterior.
+
+**Evidencia sugerida:** Descripción de un lugar con atmósfera definida y detalles que la producen
+
 ## Propósito
 Construir una competencia utilizable sobre **Ambientación y atmósfera**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

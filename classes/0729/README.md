@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Qué es un agente de IA y qué tareas editoriales podría asumir? Es un sistema que encadena pasos con herramientas, por ejemplo buscar datos, revisar un archivo y producir un informe, con distinto grado de autonomía. Ejemplo: un agente comprueba que cada ISBN de una lista sea válido y avisa de errores. Cuesta definir qué se le permite hacer sin supervisión. Se conecta con Pipeline multiagente + humano y con Seguridad y confidencialidad de manuscritos.
+
+**Evidencia sugerida:** Especificación de un agente con tarea, herramientas, permisos, límites y puntos de aprobación
+
 ## Propósito
 Construir una competencia utilizable sobre **Agentes editoriales**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

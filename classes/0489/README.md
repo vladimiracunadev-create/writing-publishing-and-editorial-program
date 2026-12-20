@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Agente literario](../../roles/agente-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se presenta un libro para que una editorial lo lea? La clase enseña a preparar una propuesta con sinopsis, esquema, muestra, comparables, público y biografía, y una carta breve y personalizada que cumpla las bases de cada editorial. Un ejemplo: una carta de tres párrafos con gancho, descripción y presentación del autor, sin elogios propios. Cuesta resumir y ser honesto sobre el público. Se conecta con Recepción de manuscritos y comité, de la parte 21, y con Agentes: cómo buscarlos y qué ofrecen.
+
+**Evidencia sugerida:** Propuesta completa con sinopsis, esquema, muestra y carta adaptada a una editorial.
+
 ## Propósito
 Construir una competencia utilizable sobre **Propuesta de libro y carta a editoriales**, dentro de la parte «Autor profesional y negocio», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

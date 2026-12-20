@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Qué se escribía en Europa entre la caída de Roma y el Renacimiento? Cantares de gesta, poesía trovadoresca, crónicas, textos religiosos, la Divina comedia de Dante, los cuentos de Chaucer y el Libro de buen amor. Ejemplo: la épica castellana del Cantar de mio Cid. Gran parte circuló en manuscritos copiados a mano. Cuesta evitar el prejuicio de una época oscura. Se conecta con Escribas, copistas y scriptoria de Historia del lenguaje y de la escritura.
+
+**Evidencia sugerida:** Ficha de una obra medieval con género, lengua, manuscrito y recepción
+
 ## Propósito
 Construir una competencia utilizable sobre **Edad Media europea**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

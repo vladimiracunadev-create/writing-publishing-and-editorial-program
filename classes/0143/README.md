@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿De qué trata realmente una historia, más allá de la trama? El tema es la pregunta o idea que atraviesa la obra, como la lealtad frente a la verdad. El mensaje, cuando existe, es una postura. Ejemplo: una novela sobre una herencia cuyo tema es el perdón. Cuesta no moralizar ni predicar. Se muestra en decisiones y consecuencias, no en discursos. Se conecta con Motivos y símbolos y con Final: cierre, final abierto y resonancia.
+
+**Evidencia sugerida:** Enunciado de tema de una obra con tres escenas que lo encarnan
+
 ## Propósito
 Construir una competencia utilizable sobre **Tema y mensaje**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

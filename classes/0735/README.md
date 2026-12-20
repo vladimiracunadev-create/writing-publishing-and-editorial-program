@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Por qué los modelos reproducen estereotipos? Aprenden de datos que reflejan desequilibrios de época, idioma y región, y los reproducen al generar. Ejemplo: un modelo asigna profesiones según el género en un cuento. Cuesta detectar sesgos sutiles y corregirlos sin caer en otra simplificación. Se conecta con Ética, sostenibilidad y responsabilidad editorial (parte 48) y con Datos de entrenamiento y licencias.
+
+**Evidencia sugerida:** Prueba con diez instrucciones comparables, resultados analizados y medidas de corrección editorial
+
 ## Propósito
 Construir una competencia utilizable sobre **Sesgos y representación en modelos**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../roles/asesor-propiedad-intelectual.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se describe y se pone precio a un libro en distintos territorios? Cada edición lleva su ISBN, su idioma, su moneda, sus derechos territoriales y a veces sus impuestos incluidos o no. Ejemplo: el mismo libro se vende en dos países con precios y fechas distintas. Cuesta mantener coherencia entre ediciones y no vender donde no hay derechos. Se conecta con ISBN: estructura, asignación y errores, con ONIX para libros en la parte 27 y con Cadena de suministro, distribución y ventas (parte 39).
+
+**Evidencia sugerida:** Tabla de edición por territorio con ISBN, idioma, moneda, precio, derechos y fecha de salida
+
 ## Propósito
 Construir una competencia utilizable sobre **Metadatos y precios internacionales**, dentro de la parte «Localización, traducción e internacionalización», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se prepara una imagen rasterizada para un libro? La clase trata resolución, tamaño, recorte, corrección de tono y color, modo RGB y CMYK, formatos y compresión, con Photoshop y la alternativa libre GIMP. Un ejemplo: preparar una fotografía a 300 píxeles por pulgada para impresión y una versión liviana para EPUB. Cuesta no sobrescribir el original. Se conecta con Ilustraciones, figuras y permisos, de la parte 20, con Illustrator, Inkscape y vectores y con Pruebas de color y ploteado.
+
+**Evidencia sugerida:** Imagen en dos versiones, para imprenta y para EPUB, con ficha de parámetros.
+
 ## Propósito
 Construir una competencia utilizable sobre **Photoshop, GIMP y tratamiento de imagen**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

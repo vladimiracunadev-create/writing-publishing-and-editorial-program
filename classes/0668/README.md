@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
 
+## Qué se estudia en esta clase
+
+¿Con qué dinero vive una revista? Las fuentes habituales son la venta de ejemplares, las suscripciones, la publicidad, las ayudas públicas o privadas y las donaciones. Ejemplo: una revista combina suscripción anual y un número de aniversario con anunciantes. Cuesta no depender de una sola fuente y proteger la independencia editorial. Las condiciones de ayudas y plataformas cambian: verificar vigencia. Se conecta con La editorial como empresa (parte 37) y con Newsletters y boletines.
+
+**Evidencia sugerida:** Presupuesto de un año con ingresos por fuente, costos fijos y escenario prudente
+
 ## Propósito
 Construir una competencia utilizable sobre **Financiamiento, suscripciones y publicidad**, dentro de la parte «Revistas y publicaciones seriadas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

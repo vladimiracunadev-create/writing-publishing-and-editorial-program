@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Quién depende de quién en una casa editorial y cómo fluye el trabajo? La clase dibuja organigramas de una editorial pequeña, donde una persona cumple varios cargos, y de una grande, con departamentos separados, y muestra cómo se solapan funciones. Un ejemplo: en un sello de cinco personas, el editor decide, corrige y negocia derechos. Cuesta ver que los cargos describen funciones y no siempre personas distintas. Se conecta con Editor/a y director/a editorial y con Cultura de equipo y comunicación editorial, al final del bloque.
+
+**Evidencia sugerida:** Organigrama de una editorial pequeña y otro de una grande con funciones.
+
 ## Propósito
 Construir una competencia utilizable sobre **Organigrama editorial**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

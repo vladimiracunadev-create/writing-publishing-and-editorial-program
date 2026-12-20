@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Agente literario](../../roles/agente-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Qué cambia cuando alguien pasa de escribir por impulso a trabajar como autor? La clase presenta el oficio como combinación de creación, producción, relación con el público y gestión, y propone una definición propia de qué significa ser profesional según tus metas: vivir de ello, complementar ingresos o publicar con constancia. Un ejemplo: dos autores con la misma novela, uno con calendario y otro sin él. Cuesta aceptar que escribir también es administrar. Se conecta con Plan de carrera a cinco años y con la parte 17, Escritura avanzada y voz propia.
+
+**Evidencia sugerida:** Declaración escrita de metas profesionales con definición propia de éxito y plazos.
+
 ## Propósito
 Construir una competencia utilizable sobre **El autor como profesional**, dentro de la parte «Autor profesional y negocio», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

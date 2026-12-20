@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo trabajan juntas personas con funciones y tiempos distintos? La clase trata reuniones útiles, canales de comunicación, documentación de decisiones, gestión de conflictos entre criterio editorial y comercial, y retroalimentación respetuosa. Un ejemplo: una reunión semanal de veinte minutos que reemplaza una cadena de correos confusos. Cuesta que las decisiones queden escritas. Se conecta con Organigrama editorial, con la parte 38, Dirección y gerencia editorial, y con Gestión de proyectos editoriales: Notion, Trello, Airtable, de la parte 24.
+
+**Evidencia sugerida:** Guía de comunicación del equipo con canales, reuniones, actas y escalado.
+
 ## Propósito
 Construir una competencia utilizable sobre **Cultura de equipo y comunicación editorial**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

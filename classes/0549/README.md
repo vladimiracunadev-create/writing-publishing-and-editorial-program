@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Qué herramienta ayuda a preparar un libro para el ecosistema de Amazon? La clase presenta Kindle Create como utilidad para formatear e inspeccionar un libro antes de subirlo, con sus plantillas, vista previa y límites. Un ejemplo: importar un documento y generar un archivo para publicación digital. Cuesta que las especificaciones y herramientas de la plataforma cambian; verificar vigencia en la documentación oficial. Se conecta con Ebooks en Kindle y conversión, de la parte 26, con Calibre y con la parte 23, Autopublicación y plataformas online.
+
+**Evidencia sugerida:** Archivo preparado en la herramienta con revisión en vista previa y notas de problemas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Kindle Create**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

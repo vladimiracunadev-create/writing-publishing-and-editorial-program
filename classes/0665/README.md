@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
 
+## Qué se estudia en esta clase
+
+¿Qué papel cumple una revista cultural entre la prensa y el libro? Publica poesía, ensayo, crítica y narrativa breve, descubre voces y crea comunidad. Ejemplo: una revista literaria que presenta autores nuevos junto a textos de firmas conocidas. Cuesta mantener criterio frente a las amistades y a las modas. Se conecta con Poesía y antipoesía (parte 9), con Crítica y teoría literaria (parte 43) y con Línea editorial y consejo editorial.
+
+**Evidencia sugerida:** Análisis de una revista literaria real: secciones, criterios de selección y público
+
 ## Propósito
 Construir una competencia utilizable sobre **Revistas culturales y literarias**, dentro de la parte «Revistas y publicaciones seriadas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Qué papel cumple la persona que lleva una obra a otro idioma dentro de la editorial? La clase trata el encargo, la tarifa o el pago por palabra o por página según el pacto, los derechos del traductor, la consulta de dudas y la revisión conjunta. Un ejemplo: un traductor y un editor discuten cómo verter un juego de palabras sin perder el sentido. Cuesta reconocer la traducción como autoría y no como trámite. Se conecta con la parte 31, Localización, traducción e internacionalización, y con Responsable de derechos.
+
+**Evidencia sugerida:** Hoja de encargo de traducción con alcance, plazos, derechos y gestión de dudas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Traductor/a literario**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

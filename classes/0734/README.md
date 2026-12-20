@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se revisa una obra en cuyo proceso intervino la IA? Se reconstruye qué parte se hizo con ayuda, se contrastan datos y citas, se evalúan sesgos y derechos y se verifica la declaración. Ejemplo: se compara el registro de instrucciones con el texto final y se halla un párrafo sin revisar. Cuesta auditar sin un registro previo. Se conecta con Registro de procedencia de intervenciones y con Alucinaciones y fact-checking.
+
+**Evidencia sugerida:** Informe de auditoría de una obra asistida con hallazgos, riesgos y acciones correctivas
+
 ## Propósito
 Construir una competencia utilizable sobre **Auditoría de obra asistida**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

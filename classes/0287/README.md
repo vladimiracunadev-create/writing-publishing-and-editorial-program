@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Qué es la antipoesía? Nicanor Parra, con Poemas y antipoemas (1954), propuso una poesía de lenguaje coloquial, humor y desconfianza ante lo solemne. Ejemplo: un poema que se burla de la propia solemnidad poética. Su obra influyó en generaciones posteriores. Se estudian el uso del habla, la ironía y el artefacto. Cuesta captar la seriedad bajo el humor. Se conecta con Humor y comedia, con Poesía y antipoesía y con Vicente Huidobro.
+
+**Evidencia sugerida:** Ficha de autor con un antipoema analizado y un ejercicio propio de registro coloquial
+
 ## Propósito
 Construir una competencia utilizable sobre **Nicanor Parra**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

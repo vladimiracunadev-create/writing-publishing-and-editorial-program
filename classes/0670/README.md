@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
 
+## Qué se estudia en esta clase
+
+¿Qué pasa con los números antiguos cuando pasan los años? Se archivan ejemplares físicos y archivos de trabajo, se deposita según la ley y se mantiene una colección digital accesible. Ejemplo: una revista conserva los archivos abiertos de cada número y una copia en un repositorio. Cuesta decidir qué guardar, dónde y durante cuánto tiempo. Se conecta con Depósito legal y bibliotecas nacionales y con Preservación digital: formatos, migración y OAIS, ambas en la parte 30.
+
+**Evidencia sugerida:** Política de archivo con formatos, ubicaciones, responsables y calendario de revisión
+
 ## Propósito
 Construir una competencia utilizable sobre **Archivo y preservación de números anteriores**, dentro de la parte «Revistas y publicaciones seriadas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

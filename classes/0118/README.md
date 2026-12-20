@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se sostiene un proyecto largo? Se enseñan metas medibles (palabras, escenas, horas), calendarios realistas, manejo de bloqueos y registro de avance. Ejemplo: pasar de «escribir una novela» a «dos escenas por semana». Cuesta ajustar metas sin culpa cuando falla la semana. Se distingue entre disciplina y rigidez. Se conecta con Planificación: esquema, mapa y tratamiento, con Escribir por encargo, donde hay plazos externos, y con Autor profesional y negocio en bloques posteriores.
+
+**Evidencia sugerida:** Plan de trabajo de cuatro semanas con metas, registro diario y balance final
+
 ## Propósito
 Construir una competencia utilizable sobre **Plazos, metas y gestión del proceso creativo**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

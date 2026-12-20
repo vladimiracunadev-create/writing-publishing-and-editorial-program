@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Qué representa Gabriela Mistral? Poeta, maestra y diplomática chilena, recibió el Premio Nobel de Literatura en 1945, primera persona latinoamericana en lograrlo. Entre sus libros están Desolación (1922) y Tala (1938). Ejemplo: cómo un poema sobre el duelo usa un lenguaje cotidiano con intensidad. También escribió prosa sobre educación y América. Cuesta superar la imagen escolar reducida a la poesía infantil. Se conecta con Literatura de mujeres: historia y reaparición y Poesía y antipoesía.
+
+**Evidencia sugerida:** Ficha de autora con un poema analizado y su contexto biográfico verificado
+
 ## Propósito
 Construir una competencia utilizable sobre **Gabriela Mistral**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

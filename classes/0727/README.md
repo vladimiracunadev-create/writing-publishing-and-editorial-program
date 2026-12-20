@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Cuándo es adecuado usar una voz generada para un audiolibro? Reduce costos y plazos, pero plantea cuestiones de calidad, interpretación, consentimiento de la voz original y condiciones de las plataformas. Ejemplo: una guía práctica funciona con voz sintética; una novela con muchos personajes pierde matices. Cuesta evaluar la interpretación. Se conecta con Audiolibro y oralidad (parte 35) y con Políticas de plataformas sobre IA.
+
+**Evidencia sugerida:** Prueba de un minuto de audio sintético evaluado con criterios y nota sobre consentimiento y declaración
+
 ## Propósito
 Construir una competencia utilizable sobre **Voz sintética**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

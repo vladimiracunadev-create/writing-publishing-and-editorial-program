@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se mide si el resultado asistido por IA es bueno? Se definen criterios (exactitud, claridad, coherencia, estilo, costo, tiempo) y se aplican con una muestra y revisión humana. Ejemplo: se mide el porcentaje de erratas detectadas y el de falsos avisos. Cuesta evitar métricas que parecen precisas pero no miden lo importante. Se conecta con Humano vs IA vs humano+IA y con Calidad de metadatos y auditoría en la parte 27.
+
+**Evidencia sugerida:** Rúbrica con cinco criterios, muestra evaluada y resultados con límites de la medición
+
 ## Propósito
 Construir una competencia utilizable sobre **Evaluación y métricas de calidad editorial con IA**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

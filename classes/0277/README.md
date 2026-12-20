@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Qué fue el Boom? Fue el momento, desde los años sesenta, en que novelistas latinoamericanos como Cortázar, García Márquez, Vargas Llosa y Fuentes ganaron lectores internacionales con apoyo de editoriales, agentes y traducciones. Ejemplo: cómo una novela escrita en un país circuló en varios. Hay debates sobre sus límites: pocas mujeres, mucho peso del mercado. Cuesta separar fenómeno editorial de calidad literaria. Se relaciona con Postboom y narrativa reciente y con Traducción y circulación de la literatura mundial.
+
+**Evidencia sugerida:** Ficha de movimiento con autores, obras, factores editoriales y críticas
+
 ## Propósito
 Construir una competencia utilizable sobre **Boom latinoamericano**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

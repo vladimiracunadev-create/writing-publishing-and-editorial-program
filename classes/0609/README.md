@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se identifica a una entidad creadora y cómo lee un producto la caja registradora? El ISNI identifica a personas y organizaciones públicas del mundo creativo; el GTIN es el número comercial de producto, y en libros el ISBN se codifica como código de barras EAN. Ejemplo: un libro con el código ilegible pasa lento por caja o se rechaza. Cuesta distinguir identificación de producto, de obra y de persona. Se relaciona con ISBN: estructura, asignación y errores y con Datos de autoridad y control de nombres.
+
+**Evidencia sugerida:** Código de barras generado y comprobado para un ISBN, más nota sobre su zona de silencio
+
 ## Propósito
 Construir una competencia utilizable sobre **ISNI, GTIN y códigos de barras**, dentro de la parte «Metadatos, identificadores y descubribilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

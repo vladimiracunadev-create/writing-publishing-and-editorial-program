@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Agente literario](../../roles/agente-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Qué debe mirar un autor antes de firmar? La clase repasa la cesión de derechos, el territorio, la duración, los formatos, el anticipo, los porcentajes, la obligación de publicar, la opción sobre próximas obras, la reversión y la rescisión. Un ejemplo: una cláusula de cesión por toda la vida legal de la obra frente a una de siete años renovable. Cuesta leer con calma un documento largo. Esto no es asesoría legal; depende de la ley aplicable. Se conecta con Contrato de edición, de la parte 21, y con la parte 36, Propiedad intelectual y derechos.
+
+**Evidencia sugerida:** Tabla de cláusulas clave de un contrato modelo con riesgos y preguntas al profesional.
+
 ## Propósito
 Construir una competencia utilizable sobre **Contratos: cláusulas clave**, dentro de la parte «Autor profesional y negocio», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

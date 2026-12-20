@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se organiza una historia en inicio, desarrollo y desenlace? El modelo de tres actos plantea el mundo y el problema, complica la situación hasta una crisis y resuelve. Ejemplo: en una historia de mudanza, el primer acto presenta la decisión, el segundo acumula pérdidas y el tercero la acepta. Es un modelo de análisis, no una receta. Cuesta no convertirlo en plantilla rígida. Se conecta con Viaje del héroe y monomito y con Escena y secuencia, y se aplica en Proyecto: sinopsis y escaleta de una novela.
+
+**Evidencia sugerida:** Mapa de tres actos de una obra conocida con puntos de giro marcados
+
 ## Propósito
 Construir una competencia utilizable sobre **Estructura en tres actos**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

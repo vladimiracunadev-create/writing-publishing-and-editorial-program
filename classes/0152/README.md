@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo cambia la planificación con la extensión? La novela corta sostiene una sola línea con pocos personajes; la larga admite subtramas, saltos de tiempo y reparto amplio. Ejemplo: una historia de un solo viaje frente a una saga familiar. Cuesta mantener la tensión en distancias largas y distribuir la información. Se usan mapas de capítulos y puntos de control. Se conecta con Trama y subtrama y con Construcción integral de un libro.
+
+**Evidencia sugerida:** Plan de capítulos para una novela corta y uno para una larga con diferencias señaladas
+
 ## Propósito
 Construir una competencia utilizable sobre **Novela corta y novela larga**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

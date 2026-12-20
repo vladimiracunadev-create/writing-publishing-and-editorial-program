@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../roles/asesor-propiedad-intelectual.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo ayudan las herramientas a traducir con coherencia? Una memoria de traducción guarda pares de segmentos ya traducidos y los propone cuando se repiten; un glosario controla términos. Ejemplo: en un manual con frases repetidas, la herramienta propone la traducción previa. Cuesta mantener la memoria limpia y no aplicar sugerencias sin leer el contexto. Se conecta con Traducir no ficción y textos técnicos y con Traducción con IA: límites y revisión humana.
+
+**Evidencia sugerida:** Memoria y glosario construidos a partir de un texto de dos mil palabras, con informe de repeticiones
+
 ## Propósito
 Construir una competencia utilizable sobre **Traducción asistida (TAO) y memorias de traducción**, dentro de la parte «Localización, traducción e internacionalización», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

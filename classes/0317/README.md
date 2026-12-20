@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se narra la vida social con detalle? El realismo describe personajes y ambientes con verosimilitud y atención a la sociedad: Balzac, Flaubert, Dickens, Tolstói, Galdós. El naturalismo, con Zola, añade una visión determinista inspirada en la ciencia. Ejemplo: una novela que sigue el ascenso y caída de una familia. Cuesta entender que lo real también es una construcción. Se conecta con Romanticismo y realismo y con Narrativa francesa, alemana y rusa clave.
+
+**Evidencia sugerida:** Ficha de movimiento con rasgos, autores y comparación de dos descripciones
+
 ## Propósito
 Construir una competencia utilizable sobre **Realismo y naturalismo**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

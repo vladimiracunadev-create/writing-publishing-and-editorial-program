@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md)
 
+## Qué se estudia en esta clase
+
+¿Qué identifica a un libro y qué obligaciones administrativas lo acompañan? La clase explica el ISBN como identificador por edición y formato, y el depósito legal como trámite de algunos países que exige entregar ejemplares. Un ejemplo: el mismo título en tapa blanda y en EPUB lleva identificadores distintos. Cuesta recordar que las reglas varían por país y por sistema; hay que consultar a la agencia nacional del ISBN y a la autoridad de depósito correspondientes. Se conecta con Páginas preliminares: portada, legales, dedicatoria y con la parte 27, Metadatos, identificadores y descubribilidad.
+
+**Evidencia sugerida:** Registro de identificadores y trámites con fechas, responsables y país aplicable.
+
 ## Propósito
 Construir una competencia utilizable sobre **ISBN y depósito legal**, dentro de la parte «Construcción integral de un libro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

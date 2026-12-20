@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Todas las bibliotecas hacen lo mismo? No: las nacionales conservan y reciben depósito, las públicas atienden a la comunidad, las universitarias apoyan estudio e investigación, las escolares fomentan la lectura, las especializadas cubren un área. Los repositorios guardan producción digital. Ejemplo: un libro editado por una universidad puede acabar en su repositorio y en la biblioteca nacional. Cuesta entender que cada tipo tiene reglas de compra distintas. Se conecta con Bibliotecas escolares y fomento lector.
+
+**Evidencia sugerida:** Cuadro comparativo de cinco tipos de bibliotecas según misión, público y colección
+
 ## Propósito
 Construir una competencia utilizable sobre **Tipos de bibliotecas y repositorios**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

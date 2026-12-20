@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo ayudas a que la tienda muestre tu libro a quien lo busca? Las palabras clave son términos que describen tema, público y situación de lectura, y las categorías son los lugares del catálogo donde se muestra. Ejemplo: una novela histórica gana alcance al nombrar época y lugar. Cuesta no repetir el título ni prometer lo que el libro no ofrece. Las reglas de cada tienda cambian: verificar vigencia. Se conecta con Clasificaciones temáticas: BISAC, Thema, CDU, Dewey y con Sinopsis, texto de ventas y SEO.
+
+**Evidencia sugerida:** Lista justificada de siete palabras clave y dos categorías para un título, con fecha de consulta
+
 ## Propósito
 Construir una competencia utilizable sobre **Palabras clave y categorías en tiendas**, dentro de la parte «Metadatos, identificadores y descubribilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

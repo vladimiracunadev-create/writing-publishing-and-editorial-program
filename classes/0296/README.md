@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Qué autores de lengua inglesa conviene conocer y por qué? Hay una tradición que va de Austen y Dickens a Joyce, Woolf, Faulkner, Hemingway y a autoras y autores contemporáneos. Ejemplo: comparar el monólogo interior de Woolf con la sobriedad de Hemingway. Se estudian técnicas, no solo nombres. Cuesta leer en traducción y elegir un recorte. Se conecta con Realismo y naturalismo y Vanguardias del siglo XX.
+
+**Evidencia sugerida:** Ficha comparada de dos autores con técnica, obra y fragmento comentado
+
 ## Propósito
 Construir una competencia utilizable sobre **Narrativa anglosajona clave**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

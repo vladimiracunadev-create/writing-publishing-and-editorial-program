@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Qué pueden hacer los programas por un índice? Extraen términos candidatos, detectan nombres y proponen entradas, pero no entienden el sentido como una persona indexadora. Ejemplo: un programa propone «Madrid» veinte veces cuando solo en tres pasajes el lugar es relevante. Cuesta evaluar qué se acepta y qué se descarta. Se conecta con Indexación de libros: índices analíticos y con IA aplicada al ecosistema editorial (parte 32); cualquier uso de IA debe declararse y verificarse.
+
+**Evidencia sugerida:** Comparación entre un índice automático y uno manual del mismo texto, con diferencias analizadas
+
 ## Propósito
 Construir una competencia utilizable sobre **Indexación automática y asistida**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo hacer que el lector sienta, y no solo entienda? Los cinco sentidos, el movimiento y el cuerpo dan realidad a una escena. Ejemplo: un mercado descrito por el olor a cilantro, el ruido de cajones y la resistencia de una bolsa mojada. Cuesta usar sentidos distintos de la vista y no saturar. Se aprende con ejercicios de observación real, tomando notas en un lugar concreto. Se vincula con Descripción: detalle, selección y economía y con Ambientación y atmósfera.
+
+**Evidencia sugerida:** Escena breve que usa al menos cuatro sentidos, con marcas en el margen
+
 ## Propósito
 Construir una competencia utilizable sobre **Lenguaje sensorial**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

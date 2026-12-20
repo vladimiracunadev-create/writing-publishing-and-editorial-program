@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo sabes que tus datos están bien y no solo que existen? La calidad se mide con criterios: completitud, exactitud, coherencia entre canales, actualidad y formato válido. Ejemplo: auditar cien títulos y descubrir que quince tienen fechas de publicación contradictorias. Cuesta definir qué cuenta como error y qué como decisión. Se apoya en Qué son los metadatos y por qué importan y prepara Gestión de metadatos a escala y el Simulador: corregir un feed ONIX defectuoso.
+
+**Evidencia sugerida:** Informe de auditoría con muestra, criterios, errores hallados y acciones correctivas
+
 ## Propósito
 Construir una competencia utilizable sobre **Calidad de metadatos y auditoría**, dentro de la parte «Metadatos, identificadores y descubribilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

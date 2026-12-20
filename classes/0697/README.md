@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../roles/asesor-propiedad-intelectual.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se conserva una voz narrativa al cambiar de idioma? Se identifica el registro, el ritmo, los juegos de palabras y los diálogos, y se decide qué prioridad tiene cada uno. Ejemplo: un narrador coloquial no debe sonar académico en español. Cuesta mantener coherencia en nombres, apodos y expresiones a lo largo de una novela. Se apoya en Narrativa, storytelling y personajes (parte 7), y se conecta con Revisión de traducción y cotejo.
+
+**Evidencia sugerida:** Traducción de dos páginas de ficción con nota breve sobre voz, registro y soluciones elegidas
+
 ## Propósito
 Construir una competencia utilizable sobre **Traducir ficción**, dentro de la parte «Localización, traducción e internacionalización», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

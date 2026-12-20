@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Cuándo la IA ayuda y cuándo produce el texto? Asistir es corregir, sugerir o resumir sobre un texto humano; generar es producir contenido nuevo a partir de una instrucción. Ejemplo: pedir una lista de erratas es asistencia; pedir un capítulo es generación. Cuesta marcar el límite en los casos intermedios, como reescribir un párrafo. La distinción afecta a la autoría, a las políticas de plataformas y a la declaración. Se conecta con Copyright, procedencia y privacidad y con Políticas de plataformas sobre IA.
+
+**Evidencia sugerida:** Tabla que clasifica diez usos reales como asistencia o generación, con justificación
+
 ## Propósito
 Construir una competencia utilizable sobre **IA asistida vs generada**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

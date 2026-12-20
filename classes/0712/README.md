@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../roles/asesor-propiedad-intelectual.md)
 
+## Qué se estudia en esta clase
+
+¿Qué se le debe al original, al público y a quien traduce? Se discuten la fidelidad, el derecho a que el nombre figure en portada, la remuneración justa, la transparencia sobre adaptaciones y la responsabilidad ante textos sensibles. Ejemplo: se decide si se suaviza una expresión ofensiva o se explica en nota. Cuesta asumir que ninguna elección es neutral. Se conecta con Traducción y derechos: licencias y contratos y con Ética, sostenibilidad y responsabilidad editorial (parte 48).
+
+**Evidencia sugerida:** Texto de una página con posición razonada sobre una decisión ética de traducción y sus alternativas
+
 ## Propósito
 Construir una competencia utilizable sobre **Ética de la traducción: fidelidad y visibilidad del traductor**, dentro de la parte «Localización, traducción e internacionalización», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

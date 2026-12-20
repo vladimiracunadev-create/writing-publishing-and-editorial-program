@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se estudia como literatura la tradición hebrea? La Biblia hebrea reúne relatos, leyes, poesía, profecía y sabiduría, con una larga historia de composición y transmisión. Ejemplo: el relato de José como narración con trama y giros. Se estudia su valor literario sin entrar en debates de fe. Hay textos posteriores, como el Talmud y la poesía medieval hebrea. Cuesta separar lectura literaria de religiosa. Se profundiza en La Biblia y los textos sagrados como objeto histórico-literario.
+
+**Evidencia sugerida:** Ficha de un texto bíblico como obra literaria con género, recursos y contexto
+
 ## Propósito
 Construir una competencia utilizable sobre **Literatura hebrea y bíblica**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

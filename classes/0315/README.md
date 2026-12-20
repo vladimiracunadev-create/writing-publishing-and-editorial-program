@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Qué ideas y formas literarias trajo la Ilustración? Valoró la razón, la crítica y la divulgación del conocimiento. Voltaire, Diderot, Rousseau, Swift y los ensayistas del siglo XVIII usaron la sátira, el cuento filosófico, el ensayo y la enciclopedia. Ejemplo: Cándido como cuento que critica un optimismo ingenuo. Aparecen también la novela moderna y la prensa. Cuesta ver las limitaciones de su universalismo. Se conecta con Periodismo y Artículos, ensayo y no ficción.
+
+**Evidencia sugerida:** Ficha de movimiento con géneros, autores y límites de su universalismo
+
 ## Propósito
 Construir una competencia utilizable sobre **Ilustración**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

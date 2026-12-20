@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Qué renovó la lengua literaria hispana a finales del siglo XIX y comienzos del XX? El Modernismo, con Rubén Darío como figura central, buscó musicalidad, imágenes nuevas y cosmopolitismo; la generación del 98 española reflexionó sobre la identidad y la crisis del país. Ejemplo: comparar un poema modernista y un ensayo noventayochista. Cuesta distinguir ambos movimientos y su relación. Se enlaza con Simbolismo y modernismo y con Poesía y antipoesía.
+
+**Evidencia sugerida:** Cuadro comparativo de ambos movimientos con autores, rasgos y un texto de cada uno
+
 ## Propósito
 Construir una competencia utilizable sobre **Modernismo y generación del 98**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

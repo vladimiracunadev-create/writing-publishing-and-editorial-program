@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Con qué se entrenan los modelos y qué relación tiene con los derechos de autoría? Se entrenan con grandes colecciones de textos e imágenes; la legalidad y las compensaciones están en discusión y varían por país. Ejemplo: una editorial decide si permite o prohíbe en sus contratos el uso de sus libros para entrenar. Cuesta seguir un panorama que cambia. Se conecta con Propiedad intelectual y derechos (parte 36) y con Copyright, procedencia y privacidad.
+
+**Evidencia sugerida:** Cláusula modelo sobre IA para contratos de autoría, con notas para revisión legal
+
 ## Propósito
 Construir una competencia utilizable sobre **Datos de entrenamiento y licencias**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

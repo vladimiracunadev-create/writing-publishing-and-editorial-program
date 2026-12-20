@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Qué propuso Vicente Huidobro? Fue el principal impulsor del creacionismo, que defendía que el poema crea una realidad propia y no imita la natural. Su poema largo Altazor (1931) explora el lenguaje hasta su descomposición. Ejemplo: caligramas que usan la forma visual. Su polémica con otros vanguardistas por la prioridad de la idea es parte del debate. Cuesta separar juego formal de profundidad. Se conecta con Vanguardias del siglo XX y Nicanor Parra.
+
+**Evidencia sugerida:** Ficha de autor con un poema o fragmento analizado y definición propia de creacionismo
+
 ## Propósito
 Construir una competencia utilizable sobre **Vicente Huidobro**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

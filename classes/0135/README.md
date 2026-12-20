@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Qué función cumple cada personaje en la historia? El protagonista impulsa la acción; el antagonista se opone con fuerza real y razones propias; los secundarios sirven de apoyo, espejo o contraste. Ejemplo: un mentor que también oculta algo. Cuesta evitar antagonistas caricaturescos y secundarios sin vida propia. Se pregunta por qué existe cada personaje. Prepara Personajes complejos y ambiguos y Relaciones entre personajes.
+
+**Evidencia sugerida:** Reparto con función narrativa de cada personaje y razón de su presencia
+
 ## Propósito
 Construir una competencia utilizable sobre **Protagonista, antagonista y secundarios**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

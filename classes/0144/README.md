@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se refuerzan las ideas sin explicarlas? Un motivo es un elemento que se repite (el agua, una puerta, una canción) y un símbolo es un objeto o imagen que representa algo más. Ejemplo: un reloj detenido que reaparece en escenas clave. Cuesta evitar el simbolismo forzado. Los mejores símbolos nacen de la historia misma. Se relaciona con Tema y mensaje y con Subtexto y sugerencia del bloque anterior.
+
+**Evidencia sugerida:** Tabla de motivos de una obra con apariciones y función de cada uno
+
 ## Propósito
 Construir una competencia utilizable sobre **Motivos y símbolos**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

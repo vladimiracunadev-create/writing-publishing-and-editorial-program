@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Cuándo conviene escribir y editar en un documento en línea compartido? La clase trata sus fortalezas, como colaboración simultánea, comentarios y sugerencias, y sus límites: control fino de formato, dependencia de conexión y de la cuenta, y exportación. Un ejemplo: un autor y un corrector que resuelven comentarios en un mismo archivo. Cuesta mantener un historial claro de versiones. Se conecta con Colaboración y control de cambios, con Word y estilos y con Copias de seguridad y gestión de archivos.
+
+**Evidencia sugerida:** Documento compartido con comentarios, sugerencias y versión exportada verificada.
+
 ## Propósito
 Construir una competencia utilizable sobre **Google Docs**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

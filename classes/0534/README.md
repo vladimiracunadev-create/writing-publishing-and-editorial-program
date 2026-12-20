@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Qué ofrece una suite ofimática libre y gratuita para escribir y preparar libros? La clase muestra Writer con estilos, formatos abiertos, exportación a PDF y EPUB cuando sea posible, y compatibilidad con archivos de Word. Un ejemplo: abrir un documento de Word y comprobar qué estilos se conservan. Cuesta aceptar diferencias de apariencia al pasar de un programa a otro. Se conecta con Word y estilos, con Elegir herramientas: criterios y flujo de trabajo y con Pandoc y conversión de formatos.
+
+**Evidencia sugerida:** Documento en formato abierto exportado a PDF con registro de diferencias respecto de Word.
+
 ## Propósito
 Construir una competencia utilizable sobre **LibreOffice**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se pasa un texto de un formato a otro sin rehacerlo? La clase presenta Pandoc como conversor de línea de comandos entre Markdown, Word, HTML y EPUB, con plantillas y archivos de configuración. Un ejemplo: convertir un manuscrito de Word a Markdown y de allí a EPUB con una hoja de estilo propia. Cuesta usar la línea de comandos por primera vez y aceptar que no toda conversión es perfecta. Se conecta con Markdown, con Archivos digitales: EPUB y PDF, de la parte 20, y con HTML/CSS para EPUB.
+
+**Evidencia sugerida:** Script de conversión documentado que transforma un texto en EPUB y en DOCX.
+
 ## Propósito
 Construir una competencia utilizable sobre **Pandoc y conversión de formatos**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

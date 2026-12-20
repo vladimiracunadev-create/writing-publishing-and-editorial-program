@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Qué distingue la literatura japonesa? Durante el periodo Heian, mujeres de la corte escribieron obras como el Genji monogatari de Murasaki Shikibu y el Libro de la almohada de Sei Shōnagon. El haiku, con Bashō, condensa un instante en pocas sílabas. En la época moderna surge la novela con autores como Natsume Sōseki. Ejemplo: un haiku que sugiere la estación sin nombrarla. Cuesta traducir la brevedad. Se conecta con Narrativa breve y con Poesía y antipoesía.
+
+**Evidencia sugerida:** Ficha de una obra japonesa con época, forma y comentario de un fragmento breve
+
 ## Propósito
 Construir una competencia utilizable sobre **Literatura japonesa: Heian, haiku y novela moderna**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md)
 
+## Qué se estudia en esta clase
+
+¿Por qué una persona encuentra un libro y no otro con la misma búsqueda? La descubribilidad depende de que el dato exista, sea correcto, esté estructurado y se publique donde se busca: tiendas, catálogos, buscadores. Ejemplo: una página de libro con datos estructurados facilita que el buscador entienda título, autoría y formato. Cuesta medir resultados sin prometer posiciones. Se conecta con Sinopsis, texto de ventas y SEO y con Catálogos en línea (OPAC) y descubrimiento en la parte 30.
+
+**Evidencia sugerida:** Prueba de búsqueda con diez consultas, resultados anotados y mejoras propuestas
+
 ## Propósito
 Construir una competencia utilizable sobre **Descubribilidad en buscadores y catálogos**, dentro de la parte «Metadatos, identificadores y descubribilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

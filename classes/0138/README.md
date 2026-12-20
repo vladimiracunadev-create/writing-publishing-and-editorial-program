@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo habla y piensa cada personaje? La voz incluye léxico, ritmo, silencios, muletillas, registro y temas que evita. Ejemplo: dos personajes dan la misma mala noticia, uno con frases cortas y secas, otro con rodeos. Cuesta evitar que todos suenen como el autor. Se prueba cubriendo los nombres y comprobando si se distingue quién habla. Se apoya en Diálogo: función, ritmo y subtexto y en Voz, estilo y tono.
+
+**Evidencia sugerida:** Diálogo a tres voces con prueba de lectura sin nombres y ajustes
+
 ## Propósito
 Construir una competencia utilizable sobre **Voz del personaje**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

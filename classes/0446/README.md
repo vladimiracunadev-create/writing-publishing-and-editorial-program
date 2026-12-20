@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se muestra al lector qué es título, subtítulo, texto o cita? La clase enseña a definir niveles con estilos: familia tipográfica, cuerpo, interlineado, sangría, versalitas y cursivas, de modo que el orden visual refleje el orden lógico. Un ejemplo: crear estilos de capítulo, apartado, cita larga y nota que se apliquen a todo el libro. Cuesta limitarse a pocas variaciones coherentes. Se conecta con Maquetación: mancha, márgenes y retícula y con Word y estilos en la parte 24, Software y producción editorial.
+
+**Evidencia sugerida:** Hoja de estilos tipográficos aplicada a un capítulo de muestra.
+
 ## Propósito
 Construir una competencia utilizable sobre **Jerarquía tipográfica interior**, dentro de la parte «Construcción integral de un libro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

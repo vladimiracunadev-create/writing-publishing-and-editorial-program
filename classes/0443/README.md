@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md)
 
+## Qué se estudia en esta clase
+
+¿Qué material de apoyo debe ir al final y cómo se presenta? La clase explica la bibliografía con un estilo de citación coherente, el glosario con definiciones propias y no circulares, y los apéndices para datos, cuestionarios o documentos que interrumpirían el texto. Un ejemplo: mover una tabla larga al apéndice y dejar en el texto solo la conclusión y la remisión. Cuesta mantener un solo estilo de cita y comprobar que cada referencia exista de verdad. Se relaciona con la parte 33, Investigación y documentación, y con Índice, tabla de contenido y paginación.
+
+**Evidencia sugerida:** Bibliografía normalizada, glosario y al menos un apéndice integrados al libro.
+
 ## Propósito
 Construir una competencia utilizable sobre **Bibliografía, glosario y apéndices**, dentro de la parte «Construcción integral de un libro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

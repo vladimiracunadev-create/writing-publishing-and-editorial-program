@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 934 534" role="img">
+<title>Mapa de clases del bloque 30: Bibliotecología, catalogación y preservación</title>
+<desc>Cuadrícula con las 24 clases del bloque 30 en orden de estudio; el color indica la fase y el borde grueso, los proyectos de cierre.</desc>
+<rect width="934" height="534" rx="14" fill="#fbfaff" stroke="#7c5cff"/>
+<text x="24" y="38" font-size="22" font-weight="bold" fill="#2b1f6b" font-family="Helvetica,Arial,sans-serif">Bloque 30 · Bibliotecología, catalogación y preservación</text>
+<text x="24" y="60" font-size="13" fill="#444" font-family="Helvetica,Arial,sans-serif">24 clases en orden de estudio (la cuadrícula se lee de izquierda a derecha)</text>
+<rect x="24" y="86" width="214" height="58" rx="9" fill="#fff4d6" stroke="#e6a100" stroke-width="1.4"/>
+<text x="34" y="104" font-size="12" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">01</text>
+<text x="34" y="120" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Qué es una biblioteca y qué</text>
+<text x="34" y="134" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">hace</text>
+<rect x="248" y="86" width="214" height="58" rx="9" fill="#fff4d6" stroke="#e6a100" stroke-width="1.4"/>
+<text x="258" y="104" font-size="12" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">02</text>
+<text x="258" y="120" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Tipos de bibliotecas y</text>
+<text x="258" y="134" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">repositorios</text>
+<rect x="472" y="86" width="214" height="58" rx="9" fill="#fff4d6" stroke="#e6a100" stroke-width="1.4"/>
+<text x="482" y="104" font-size="12" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">03</text>
+<text x="482" y="120" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Sistemas de clasificación:</text>
+<text x="482" y="134" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Dewey y CDU</text>
+<rect x="696" y="86" width="214" height="58" rx="9" fill="#fff4d6" stroke="#e6a100" stroke-width="1.4"/>
+<text x="706" y="104" font-size="12" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">04</text>
+<text x="706" y="120" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Encabezamientos de materia y</text>
+<text x="706" y="134" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">tesauros</text>
+<rect x="24" y="154" width="214" height="58" rx="9" fill="#fff4d6" stroke="#e6a100" stroke-width="1.4"/>
+<text x="34" y="172" font-size="12" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">05</text>
+<text x="34" y="188" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Catalogación descriptiva: RDA e</text>
+<text x="34" y="202" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">ISBD</text>
+<rect x="248" y="154" width="214" height="58" rx="9" fill="#fff4d6" stroke="#e6a100" stroke-width="1.4"/>
+<text x="258" y="172" font-size="12" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">06</text>
+<text x="258" y="188" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Registros MARC en la práctica</text>
+<rect x="472" y="154" width="214" height="58" rx="9" fill="#fff4d6" stroke="#e6a100" stroke-width="1.4"/>
+<text x="482" y="172" font-size="12" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">07</text>
+<text x="482" y="188" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Control de autoridades</text>
+<rect x="696" y="154" width="214" height="58" rx="9" fill="#fff4d6" stroke="#e6a100" stroke-width="1.4"/>
+<text x="706" y="172" font-size="12" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">08</text>
+<text x="706" y="188" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Catálogos en línea (OPAC) y</text>
+<text x="706" y="202" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">descubrimiento</text>
+<rect x="24" y="222" width="214" height="58" rx="9" fill="#dcebff" stroke="#1f6feb" stroke-width="1.4"/>
+<text x="34" y="240" font-size="12" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">09</text>
+<text x="34" y="256" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Colecciones: selección,</text>
+<text x="34" y="270" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">desarrollo y expurgo</text>
+<rect x="248" y="222" width="214" height="58" rx="9" fill="#dcebff" stroke="#1f6feb" stroke-width="1.4"/>
+<text x="258" y="240" font-size="12" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">10</text>
+<text x="258" y="256" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Préstamo, circulación y</text>
+<text x="258" y="270" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">derechos de acceso</text>
+<rect x="472" y="222" width="214" height="58" rx="9" fill="#dcebff" stroke="#1f6feb" stroke-width="1.4"/>
+<text x="482" y="240" font-size="12" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">11</text>
+<text x="482" y="256" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Bibliotecas digitales y</text>
+<text x="482" y="270" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">repositorios</text>
+<rect x="696" y="222" width="214" height="58" rx="9" fill="#dcebff" stroke="#1f6feb" stroke-width="1.4"/>
+<text x="706" y="240" font-size="12" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">12</text>
+<text x="706" y="256" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Depósito legal y bibliotecas</text>
+<text x="706" y="270" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">nacionales</text>
+<rect x="24" y="290" width="214" height="58" rx="9" fill="#dcebff" stroke="#1f6feb" stroke-width="1.4"/>
+<text x="34" y="308" font-size="12" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">13</text>
+<text x="34" y="324" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Indexación de libros: índices</text>
+<text x="34" y="338" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">analíticos</text>
+<rect x="248" y="290" width="214" height="58" rx="9" fill="#dcebff" stroke="#1f6feb" stroke-width="1.4"/>
+<text x="258" y="308" font-size="12" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">14</text>
+<text x="258" y="324" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Indexación automática y</text>
+<text x="258" y="338" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">asistida</text>
+<rect x="472" y="290" width="214" height="58" rx="9" fill="#d9f2e3" stroke="#2e8b57" stroke-width="1.4"/>
+<text x="482" y="308" font-size="12" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">15</text>
+<text x="482" y="324" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Archivística básica para</text>
+<text x="482" y="338" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">editoriales</text>
+<rect x="696" y="290" width="214" height="58" rx="9" fill="#d9f2e3" stroke="#2e8b57" stroke-width="1.4"/>
+<text x="706" y="308" font-size="12" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">16</text>
+<text x="706" y="324" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Preservación física:</text>
+<text x="706" y="338" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">conservación y restauración</text>
+<rect x="24" y="358" width="214" height="58" rx="9" fill="#d9f2e3" stroke="#2e8b57" stroke-width="1.4"/>
+<text x="34" y="376" font-size="12" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">17</text>
+<text x="34" y="392" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Preservación digital: formatos,</text>
+<text x="34" y="406" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">migración y OAIS</text>
+<rect x="248" y="358" width="214" height="58" rx="9" fill="#d9f2e3" stroke="#2e8b57" stroke-width="1.4"/>
+<text x="258" y="376" font-size="12" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">18</text>
+<text x="258" y="392" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Persistencia de enlaces y URN</text>
+<rect x="472" y="358" width="214" height="58" rx="9" fill="#d9f2e3" stroke="#2e8b57" stroke-width="1.4"/>
+<text x="482" y="376" font-size="12" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">19</text>
+<text x="482" y="392" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Gestión de fondos editoriales</text>
+<text x="482" y="406" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">históricos</text>
+<rect x="696" y="358" width="214" height="58" rx="9" fill="#ece6ff" stroke="#7c5cff" stroke-width="1.4"/>
+<text x="706" y="376" font-size="12" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">20</text>
+<text x="706" y="392" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Bibliotecas escolares y fomento</text>
+<text x="706" y="406" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">lector</text>
+<rect x="24" y="426" width="214" height="58" rx="9" fill="#ece6ff" stroke="#7c5cff" stroke-width="1.4"/>
+<text x="34" y="444" font-size="12" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">21</text>
+<text x="34" y="460" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Bibliotecas y editoriales:</text>
+<text x="34" y="474" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">compras y licencias</text>
+<rect x="248" y="426" width="214" height="58" rx="9" fill="#ece6ff" stroke="#7c5cff" stroke-width="1.4"/>
+<text x="258" y="444" font-size="12" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">22</text>
+<text x="258" y="460" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Ética bibliotecaria: censura y</text>
+<text x="258" y="474" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">libre acceso</text>
+<rect x="472" y="426" width="214" height="58" rx="9" fill="#ece6ff" stroke="#7c5cff" stroke-width="3"/>
+<text x="482" y="444" font-size="12" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">23 ★</text>
+<text x="482" y="460" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Proyecto: catalogar una</text>
+<text x="482" y="474" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">colección pequeña</text>
+<rect x="696" y="426" width="214" height="58" rx="9" fill="#ece6ff" stroke="#7c5cff" stroke-width="3"/>
+<text x="706" y="444" font-size="12" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">24 ★</text>
+<text x="706" y="460" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">Simulador: auditoría de un</text>
+<text x="706" y="474" font-size="11.5" fill="#222" font-family="Helvetica,Arial,sans-serif">catálogo</text>
+<rect x="24" y="505" width="14" height="14" rx="3" fill="#fff4d6" stroke="#e6a100"/>
+<text x="44" y="516" font-size="12" fill="#333" font-family="Helvetica,Arial,sans-serif">Núcleo: biblioteca, clasificación </text>
+<rect x="298" y="505" width="14" height="14" rx="3" fill="#dcebff" stroke="#1f6feb"/>
+<text x="318" y="516" font-size="12" fill="#333" font-family="Helvetica,Arial,sans-serif">Colecciones, acceso y depósito</text>
+<rect x="544" y="505" width="14" height="14" rx="3" fill="#d9f2e3" stroke="#2e8b57"/>
+<text x="564" y="516" font-size="12" fill="#333" font-family="Helvetica,Arial,sans-serif">Conservación y preservación</text>
+<rect x="769" y="505" width="14" height="14" rx="3" fill="#ece6ff" stroke="#7c5cff"/>
+<text x="789" y="516" font-size="12" fill="#333" font-family="Helvetica,Arial,sans-serif">Relación con editoriales, ética e </text>
+</svg>

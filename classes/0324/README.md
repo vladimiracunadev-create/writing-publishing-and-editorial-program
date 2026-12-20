@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo ver en conjunto una literatura de muchos países? Desde las crónicas coloniales hasta la actualidad, pasando por la independencia, el Modernismo, las vanguardias, el Boom y la narrativa reciente. Ejemplo: Sor Juana, Darío, Borges, Mistral y García Márquez como puntos de una línea. Hay diversidad regional y de lenguas. Cuesta no hablar de una sola literatura. Se conecta con Boom latinoamericano y Postboom y narrativa reciente en Autores, obras y escuelas.
+
+**Evidencia sugerida:** Línea de tiempo comentada con diez hitos y la región de cada uno
+
 ## Propósito
 Construir una competencia utilizable sobre **Literatura latinoamericana: panorama**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+Recibes un catálogo con errores sembrados: duplicados, nombres sin autoridad, clasificaciones incoherentes, campos vacíos y enlaces rotos. Debes medir una muestra, clasificar los fallos, proponer correcciones y priorizarlas. Criterio de aceptación: el informe cuantifica los errores, identifica sus causas y propone acciones realistas. Cuesta distinguir un error de una decisión de catalogación defendible. Aplica Registros MARC en la práctica, Control de autoridades y Catálogos en línea (OPAC) y descubrimiento, y se compara con Calidad de metadatos y auditoría en la parte 27.
+
+**Evidencia sugerida:** Informe de auditoría con muestra, errores por tipo, causas y plan de correcciones priorizado
+
 ## Propósito
 Construir una competencia utilizable sobre **Simulador: auditoría de un catálogo**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

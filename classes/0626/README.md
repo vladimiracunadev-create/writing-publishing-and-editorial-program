@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md)
 
+## Qué se estudia en esta clase
+
+Se entrega una ficha maestra de un título real o ficticio que sirve para cuatro destinos: tienda, distribuidor, biblioteca y archivo digital. Debe incluir identificadores, clasificaciones, descripción, palabras clave, derechos, accesibilidad y datos de producto, con el mapeo a cada canal. Criterio de aceptación: ningún campo contradice a otro, el ISBN y su código de barras son válidos y cada afirmación tiene respaldo. Cuesta mantener coherencia al adaptar textos. Integra lo visto desde ISBN: estructura, asignación y errores hasta Metadatos de accesibilidad y de derechos.
+
+**Evidencia sugerida:** Ficha maestra más cuatro versiones por canal, con lista de verificación firmada
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: ficha de metadatos completa multicanal**, dentro de la parte «Metadatos, identificadores y descubribilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

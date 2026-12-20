@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Qué cambió con el Renacimiento? El humanismo recuperó textos clásicos, valoró al individuo y promovió el estudio de las lenguas. Petrarca, Boccaccio, Erasmo, Rabelais, Montaigne y Shakespeare muestran distintos caminos. La imprenta aceleró la circulación. Ejemplo: el ensayo de Montaigne como forma nueva de pensar por escrito. Cuesta separar idealización de práctica real. Se conecta con Imprenta y lengua estándar de Historia del lenguaje y de la escritura y Artículos, ensayo y no ficción.
+
+**Evidencia sugerida:** Ficha de movimiento con figuras, géneros nuevos y papel de la imprenta
+
 ## Propósito
 Construir una competencia utilizable sobre **Renacimiento y humanismo**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

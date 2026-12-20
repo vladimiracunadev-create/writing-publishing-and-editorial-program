@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../roles/asesor-propiedad-intelectual.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se escribe correctamente en muchos idiomas dentro de un mismo archivo? Unicode asigna un código a cada carácter, y las fuentes deben contener los glifos necesarios. Ejemplo: un nombre con diacríticos aparece como cuadros vacíos porque la fuente no los incluye. Cuesta entender la diferencia entre carácter, glifo y fuente. Se conecta con Tipografía, diseño y producción física (parte 25) y con Digital publishing, EPUB y accesibilidad (parte 26).
+
+**Evidencia sugerida:** Prueba de un archivo con caracteres de seis idiomas, con fuentes verificadas y fallos corregidos
+
 ## Propósito
 Construir una competencia utilizable sobre **Tipografía multilingüe y codificación Unicode**, dentro de la parte «Localización, traducción e internacionalización», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

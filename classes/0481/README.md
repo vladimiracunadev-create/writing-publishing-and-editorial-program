@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Qué pasos y plazos llevan un libro de la aceptación a la librería? La clase construye un calendario hacia atrás desde la fecha de salida: cierre de texto, corrección, maqueta, pruebas, cubierta, imprenta, distribución y lanzamiento, con márgenes de seguridad. Un ejemplo: un retraso de dos semanas en corrección que desplaza todo el calendario. Cuesta estimar plazos reales y proteger los de revisión. Se conecta con Editor de producción y gestor de proyectos y con Dossier de producción de la parte 20.
+
+**Evidencia sugerida:** Calendario retroactivo de un título con hitos, responsables y márgenes.
+
 ## Propósito
 Construir una competencia utilizable sobre **Calendario de producción**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

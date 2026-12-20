@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se organizan varias herramientas y personas en un flujo? Se define cada etapa, quién la hace, qué entra y sale, y dónde interviene una persona con poder de rechazo. Ejemplo: borrador, verificación, corrección y revisión final, con registro en cada paso. Cuesta evitar la dilución de responsabilidad. Debe haber una persona que firma el resultado. Se conecta con Agentes editoriales, con Auditoría de obra asistida y con Registro de procedencia de intervenciones.
+
+**Evidencia sugerida:** Diagrama de un pipeline con etapas, responsables, controles humanos y registro de cada paso
+
 ## Propósito
 Construir una competencia utilizable sobre **Pipeline multiagente + humano**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

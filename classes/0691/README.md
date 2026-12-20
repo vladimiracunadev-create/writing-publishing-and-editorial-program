@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Qué función cumple la biblioteca dentro de una escuela? Apoya el currículo, forma en búsqueda de información y despierta el gusto por leer. Ejemplo: un programa de lectura donde cada curso elige un libro del mes y comenta en grupo. Cuesta conseguir presupuesto, espacio y tiempo. Se conecta con Tipos de bibliotecas y repositorios, con Psicología del lector (parte 34) y con Edición educativa, técnica y especializada (parte 47).
+
+**Evidencia sugerida:** Plan anual de una biblioteca escolar con colección, actividades y medición de uso
+
 ## Propósito
 Construir una competencia utilizable sobre **Bibliotecas escolares y fomento lector**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

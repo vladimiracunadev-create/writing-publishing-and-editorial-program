@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo está organizada la industria que lleva un libro del autor al lector? La clase describe la cadena: autor, agente, editorial, imprenta, distribución, librería y biblioteca, y los modelos tradicional, independiente y de autopublicación. Un ejemplo: seguir un libro desde el manuscrito hasta una librería y ver quién cobra en cada paso. Cuesta no asumir que todos los países funcionan igual. Se conecta con la parte 39, Cadena de suministro, distribución y ventas, y con Tipos de editorial: grande, independiente, universitaria, institucional, que detalla a los actores.
+
+**Evidencia sugerida:** Mapa de la cadena del libro con actores, funciones y flujo del dinero.
+
 ## Propósito
 Construir una competencia utilizable sobre **Panorama de la industria editorial**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

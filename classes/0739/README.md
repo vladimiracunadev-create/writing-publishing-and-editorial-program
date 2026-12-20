@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Qué riesgo corre un manuscrito inédito al pasar por una herramienta externa? Puede almacenarse, usarse para mejorar el servicio o filtrarse. Ejemplo: una editorial prohíbe subir originales a servicios públicos y usa un entorno con condiciones contractuales. Cuesta equilibrar comodidad y protección. Se conecta con Copyright, procedencia y privacidad, con Agentes editoriales y con La editorial como empresa (parte 37).
+
+**Evidencia sugerida:** Política de seguridad para manuscritos con niveles de sensibilidad, herramientas permitidas y responsables
+
 ## Propósito
 Construir una competencia utilizable sobre **Seguridad y confidencialidad de manuscritos**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

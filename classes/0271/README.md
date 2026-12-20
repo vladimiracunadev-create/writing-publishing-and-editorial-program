@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Quién decide qué obras valen la pena y con qué criterios? El canon es el conjunto de obras que una cultura considera dignas de transmitirse, y cambia con épocas, escuelas, mercados y poderes. Ejemplo: autoras relegadas durante décadas y recuperadas después. Se revisan argumentos a favor y en contra del canon, entre ellos el de Harold Bloom y las críticas de enfoques feministas y poscoloniales. Cuesta no tomar un canon como natural. Se relaciona con Premios literarios y canon contemporáneo y Literatura de mujeres.
+
+**Evidencia sugerida:** Ensayo breve que compara dos listas canónicas y señala qué incluyen y excluyen
+
 ## Propósito
 Construir una competencia utilizable sobre **Canon, canonicidad y debates sobre el canon**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

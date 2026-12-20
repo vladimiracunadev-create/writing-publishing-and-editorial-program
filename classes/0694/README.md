@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+Se entrega el catálogo de una colección de entre quince y treinta libros: clasificación, encabezamientos de materia, descripción, registros MARC y registros de autoridad para nombres repetidos. Criterio de aceptación: cada registro valida, cada dato proviene de una fuente indicada y las búsquedas por autor, título y materia dan resultados coherentes. Cuesta mantener decisiones uniformes entre registros. Integra desde Sistemas de clasificación: Dewey y CDU hasta Control de autoridades.
+
+**Evidencia sugerida:** Catálogo en MARC de una colección pequeña, con autoridades y manual de decisiones
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: catalogar una colección pequeña**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

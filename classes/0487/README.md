@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Agente literario](../../roles/agente-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se explica en pocas palabras qué escribes y para quién? La clase define la marca de autor como la promesa coherente que unen tu temática, tu tono y tu imagen pública, y el posicionamiento como el lugar que ocupas frente a otros autores. Un ejemplo: una autora de novela histórica sobre mujeres artesanas que resume su propuesta en una frase y la usa en todos sus textos. Cuesta decidir un foco sin renunciar a la creatividad. Se conecta con Plataforma de autor: sitio, boletín y redes y con la parte 40, Marketing del libro y comunidad.
+
+**Evidencia sugerida:** Declaración de marca de autor con frase de posicionamiento, público y tres referentes.
+
 ## Propósito
 Construir una competencia utilizable sobre **Marca de autor y posicionamiento**, dentro de la parte «Autor profesional y negocio», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

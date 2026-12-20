@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Quién da forma visual al libro y a la colección? La clase explica el trabajo de diseño de cubiertas, de interiores y de identidad de colección, y el de maquetación, que aplica el diseño a cada título con estilos y plantillas. Un ejemplo: una colección con una misma retícula y un esquema de color que la hace reconocible en la mesa de novedades. Cuesta distinguir creatividad de consistencia. Se conecta con Diseño de cubierta y Maquetación: mancha, márgenes y retícula de la parte 20, y con la parte 25.
+
+**Evidencia sugerida:** Resumen del encargo de diseño de una colección con elementos fijos y variables.
+
 ## Propósito
 Construir una competencia utilizable sobre **Diseñador/a editorial y maquetador/a**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

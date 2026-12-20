@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Qué lugar ocupan estas obras? El Mahabharata y el Ramayana son epopeyas sánscritas de gran influencia religiosa y cultural en el sur y sudeste de Asia; el Panchatantra es una colección de fábulas con marco narrativo que viajó a otras lenguas. Ejemplo: relatos dentro de relatos. Existen versiones regionales. Cuesta el tamaño y la variedad de versiones. Se conecta con Narrativa oral y mito y con la tradición persa y árabe de Literatura persa y árabe.
+
+**Evidencia sugerida:** Ficha de una obra india con versión leída, estructura narrativa y variantes
+
 ## Propósito
 Construir una competencia utilizable sobre **Literatura india: Mahabharata, Ramayana y Panchatantra**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

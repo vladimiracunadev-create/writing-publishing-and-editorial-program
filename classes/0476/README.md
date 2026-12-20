@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se agrupan los libros para que el lector los reconozca? La clase explica qué es una línea, una colección y un sello, cómo se define su criterio de contenido y de diseño, y cómo se decide abrir o cerrar una. Un ejemplo: una colección de narrativa breve con formato, precio y estilo gráfico comunes. Cuesta delimitar el criterio sin hacerlo tan estrecho que falten títulos. Se conecta con Editor/a y director/a editorial, con Catálogo: planificación y rotación y con Edición de colecciones y series.
+
+**Evidencia sugerida:** Definición de una colección con criterio, público, formato y reglas de entrada.
+
 ## Propósito
 Construir una competencia utilizable sobre **Líneas y colecciones editoriales**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

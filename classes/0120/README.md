@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿Qué cambia cuando alguien más define el texto? Un encargo trae público, extensión, tono y plazo ya fijados. Ejemplo: un texto institucional de 800 palabras para un folleto, con un cliente que revisa dos veces. Se aprende a leer el pedido, a preguntar lo ambiguo, a entregar por etapas y a defender decisiones sin rigidez. Cuesta equilibrar la voz propia con las necesidades de quien paga. Se enlaza con Plazos, metas y gestión del proceso creativo y con Voz, estilo y tono.
+
+**Evidencia sugerida:** Resumen de encargo, borrador entregado y registro de cambios solicitados
+
 ## Propósito
 Construir una competencia utilizable sobre **Escribir por encargo**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

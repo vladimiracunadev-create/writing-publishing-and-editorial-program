@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Quién diseña cómo se da a conocer un libro? La clase presenta la planificación de lanzamiento: público objetivo, mensaje, materiales, calendario y medición, y la coordinación con ventas, prensa y redes. Un ejemplo: un plan de lanzamiento de un ensayo que comienza meses antes con materiales para libreros. Cuesta medir resultados sin prometer cifras. Se conecta con Responsable de ventas y distribución, con Prensa y relaciones públicas y con la parte 40, Marketing del libro y comunidad.
+
+**Evidencia sugerida:** Plan de lanzamiento de un título con público, mensajes, acciones y calendario.
+
 ## Propósito
 Construir una competencia utilizable sobre **Responsable de marketing y comunicación**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

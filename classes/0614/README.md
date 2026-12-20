@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md)
 
+## Qué se estudia en esta clase
+
+¿Cuándo basta un conjunto pequeño de campos? Dublin Core define elementos básicos (título, creador, fecha, tema, formato, derechos) usados en repositorios y archivos digitales. Ejemplo: un archivo de folletos históricos describe cada pieza con quince elementos. Cuesta decidir qué se pierde al simplificar y cómo se mapea a esquemas ricos. Se une con BIBFRAME y datos enlazados y con Metadatos en EPUB y PDF, donde estos campos simples aparecen dentro de los archivos.
+
+**Evidencia sugerida:** Tabla de correspondencia entre campos Dublin Core y campos de una ficha ONIX
+
 ## Propósito
 Construir una competencia utilizable sobre **Dublin Core y esquemas simples**, dentro de la parte «Metadatos, identificadores y descubribilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

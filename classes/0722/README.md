@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Hasta dónde llega una corrección con IA? Detecta erratas, concordancias y puntuación, pero también puede cambiar el sentido, normalizar de más o dar por válida una norma que no es. Ejemplo: cambia una forma regional correcta por otra estándar. Cuesta decidir qué sugerencias aceptar. Se compara siempre con una norma consultada. Se conecta con Lengua: gramática, ortografía y puntuación (parte 3), con Corrección y edición profesional (parte 19) y con Consistencia con IA.
+
+**Evidencia sugerida:** Corrección de una página con registro de cada sugerencia aceptada, rechazada y su motivo
+
 ## Propósito
 Construir una competencia utilizable sobre **Corrección asistida**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

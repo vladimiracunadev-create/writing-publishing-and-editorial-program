@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+Esta clase integra el bloque. Se entrega un plan de colección: definición y público, criterio de selección, tres títulos candidatos con ficha, organigrama mínimo con cargos asignados, calendario de producción de un año, presupuesto simple, modelo de contrato resumido y plan de lanzamiento de un título. Criterio de aceptación: las piezas son coherentes entre sí, cada decisión se justifica por escrito, los cálculos se pueden repetir y se declara cualquier uso de IA. Lo que suele costar es cuadrar dinero, tiempo y criterio editorial. Reúne las clases de Panorama de la industria editorial a Cultura de equipo y comunicación editorial.
+
+**Evidencia sugerida:** Plan de colección con criterio, tres fichas, calendario, presupuesto, contrato y lanzamiento.
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: plan de colección editorial**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

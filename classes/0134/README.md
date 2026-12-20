@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo cambia un personaje a lo largo de una historia? Un arco puede ser positivo (aprende), negativo (se corrompe) o plano (mantiene su verdad mientras cambia el mundo). El cambio debe ser gradual, causado por eventos y visible en decisiones. Ejemplo: de la evasión al compromiso, a través de tres decisiones cada vez más costosas. Cuesta evitar el cambio repentino. Se vincula con Personaje: deseo, necesidad y miedo y con Final: cierre, final abierto y resonancia.
+
+**Evidencia sugerida:** Línea de arco de un personaje con las decisiones que lo marcan
+
 ## Propósito
 Construir una competencia utilizable sobre **Arco de transformación**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

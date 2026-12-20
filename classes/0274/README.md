@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se pasa del culto a la emoción y al individuo a la observación minuciosa de la sociedad? El Romanticismo reivindica el sentimiento, la naturaleza y la libertad creativa; el realismo, la descripción verosímil de la vida cotidiana y las clases sociales. Ejemplo: contrastar una escena de paisaje romántico con una de oficina realista. Cuesta no reducir cada movimiento a etiquetas. Se conecta con Realismo y naturalismo y Romanticismo en Literatura mundial y tradiciones.
+
+**Evidencia sugerida:** Ficha de movimiento para cada corriente con rasgos, obras y un fragmento comparado
+
 ## Propósito
 Construir una competencia utilizable sobre **Romanticismo y realismo**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

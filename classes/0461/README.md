@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Quién define la identidad del catálogo y responde por él? La clase explica el papel del editor, que acompaña al autor y al texto, y del director editorial, que fija la línea, el presupuesto y las prioridades. Un ejemplo: un director que decide cerrar una colección porque no cumple objetivos mientras el editor defiende un título. Cuesta equilibrar criterio literario y viabilidad económica. Se conecta con Líneas y colecciones editoriales, con Catálogo: planificación y rotación y con la parte 38, Dirección y gerencia editorial.
+
+**Evidencia sugerida:** Descripción del puesto con responsabilidades, decisiones y entregas habituales.
+
 ## Propósito
 Construir una competencia utilizable sobre **Editor/a y director/a editorial**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

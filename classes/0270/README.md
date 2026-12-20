@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se aprende de un autor sin convertirse en su imitación? Se estudian mecanismos (cómo organiza una escena, cómo usa el tono) y no frases, y se registra cada hallazgo con cita breve y fuente. Ejemplo: describir cómo un autor abre sus cuentos con una acción ya empezada y probar el mismo mecanismo con otro contenido. Cuesta distinguir influencia de calco. Se plantean límites éticos y de derechos, y se declara el uso de IA. Se conecta con Voz, estilo y tono y con Escritura avanzada y voz propia.
+
+**Evidencia sugerida:** Cuaderno de lectura con tres mecanismos de un autor, citas y prueba propia
+
 ## Propósito
 Construir una competencia utilizable sobre **Cómo estudiar a un autor sin copiarlo**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

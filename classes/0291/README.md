@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Qué representa Roberto Bolaño para la narrativa reciente? Escritor chileno que vivió en México y España, publicó Los detectives salvajes (1998) y la novela póstuma 2666. Su obra mezcla poesía, detective y crítica de la vida literaria. Ejemplo: una novela construida con voces de testigos. Cuesta ordenar sus múltiples universos y evitar la mitología del autor. Se conecta con Postboom y narrativa reciente y Narración coral y multiperspectiva.
+
+**Evidencia sugerida:** Ficha de autor con mapa de voces de una novela y reflexión sobre su recepción
+
 ## Propósito
 Construir una competencia utilizable sobre **Roberto Bolaño**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

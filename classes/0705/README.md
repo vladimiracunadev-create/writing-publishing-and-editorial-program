@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../roles/asesor-propiedad-intelectual.md)
 
+## Qué se estudia en esta clase
+
+¿Qué cambia al maquetar árabe o hebreo? La dirección del texto, el orden de páginas, la ubicación de elementos y el comportamiento de números y texto mezclado. Ejemplo: un libro en árabe se hojea de derecha a izquierda y su lomo queda en el otro lado. Cuesta manejar fragmentos que mezclan direcciones. Se conecta con Tipografía multilingüe y codificación Unicode y con Idiomas con alfabetos no latinos. No sustituye la revisión de una persona nativa.
+
+**Evidencia sugerida:** Maqueta de una página bilingüe con texto RTL y LTR, con revisión de dirección y puntuación
+
 ## Propósito
 Construir una competencia utilizable sobre **Escrituras de derecha a izquierda (RTL)**, dentro de la parte «Localización, traducción e internacionalización», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

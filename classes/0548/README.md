@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Para qué sirven los gráficos vectoriales en un libro? La clase explica trazados, curvas y escalabilidad, y se aplica en diagramas, logotipos, mapas e ilustraciones, con Illustrator e Inkscape. Un ejemplo: un diagrama vectorial que se mantiene nítido en cualquier tamaño y se exporta a SVG para el EPUB. Cuesta pensar en trazos y no en píxeles. Se conecta con Photoshop, GIMP y tratamiento de imagen, con Ilustrador/a y portadista, de la parte 21, y con Imágenes, fuentes y multimedia en EPUB, de la parte 26.
+
+**Evidencia sugerida:** Diagrama vectorial exportado a PDF y SVG con fuentes convertidas o incrustadas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Illustrator, Inkscape y vectores**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

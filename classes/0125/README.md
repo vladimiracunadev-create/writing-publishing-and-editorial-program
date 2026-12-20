@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Qué distingue una historia de una crónica de hechos? Un acontecimiento es algo que sucede; una historia es un acontecimiento que afecta a alguien que quiere algo, se enfrenta a un obstáculo y termina distinto. Ejemplo: «llovió y se inundó la casa» es un hecho; «una mujer intenta salvar los libros de su padre durante la inundación» es una historia. Cuesta distinguir tema de historia. Fundamenta Estructura en tres actos y Conflicto interno y externo, y retoma Idea, premisa y propuesta del bloque anterior.
+
+**Evidencia sugerida:** Tres sucesos reescritos como historias, con deseo, obstáculo y cambio señalados
+
 ## Propósito
 Construir una competencia utilizable sobre **Qué es una historia: acontecimiento, conflicto y cambio**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

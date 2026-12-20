@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se escribe entre dos o más? Se trata de acordar roles, estilo común, formato de trabajo, control de versiones y reparto de crédito y derechos. Ejemplo: dos autoras que alternan capítulos y luego unifican voz en una pasada final. Cuesta conversar sobre desacuerdos de estilo y sobre quién decide. La parte contractual depende de la ley aplicable y de lo pactado; no es asesoría legal. Se relaciona con Taller de escritura: dinámica y retroalimentación y con Derechos de autor en bloques posteriores.
+
+**Evidencia sugerida:** Acuerdo de colaboración de una página con roles, estilo y reglas de decisión
+
 ## Propósito
 Construir una competencia utilizable sobre **Colaborar con coautores**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

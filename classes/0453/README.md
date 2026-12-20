@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md)
 
+## Qué se estudia en esta clase
+
+¿Qué datos describen el libro para librerías, bibliotecas y buscadores? La clase reúne título, subtítulo, autoría, sinopsis, palabras clave, categorías, idioma, formato, precio y fecha, y explica cómo la ficha alimenta catálogos y tiendas. Un ejemplo: una sinopsis que usa los términos que un lector buscaría y no solo el tono del libro. Cuesta mantener los datos idénticos en todos los canales. Se conecta con ISBN y depósito legal y con la parte 27, Metadatos, identificadores y descubribilidad.
+
+**Evidencia sugerida:** Ficha completa del libro con sinopsis, categorías y palabras clave.
+
 ## Propósito
 Construir una competencia utilizable sobre **Ficha del libro y metadatos**, dentro de la parte «Construcción integral de un libro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

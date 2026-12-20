@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Cuándo conviene componer un libro con un sistema de marcas? La clase presenta LaTeX como sistema de composición con control preciso de fórmulas, referencias, bibliografía e índices, y su curva de aprendizaje. Un ejemplo: un manual técnico con ecuaciones numeradas y referencias cruzadas. Cuesta la sintaxis y los mensajes de error. Es excesivo para una novela sencilla. Se conecta con la parte 28, Publicación científica y editorial académica, con la parte 47, Edición educativa, técnica y especializada, y con Markdown.
+
+**Evidencia sugerida:** Documento breve compuesto en LaTeX con referencias cruzadas, bibliografía y PDF generado.
+
 ## Propósito
 Construir una competencia utilizable sobre **LaTeX**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

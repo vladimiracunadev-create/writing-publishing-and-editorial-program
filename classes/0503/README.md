@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Agente literario](../../roles/agente-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Se puede publicar por ambas vías a la vez? La clase explica el modelo híbrido: ceder unas obras a una editorial y publicar otras por cuenta propia, cuidando cláusulas de exclusividad y de opción, calendarios y coherencia de marca. Un ejemplo: un autor que publica su serie con una editorial y sus relatos breves en autopublicación. Cuesta reconocer que no es lo mismo «híbrido» como estrategia que servicios de pago que se presentan con ese nombre. Se conecta con Contratos: cláusulas clave, con Seudónimos y múltiples marcas y con la parte 23.
+
+**Evidencia sugerida:** Matriz de decisión por obra con vía, razones, riesgos y cláusulas a vigilar.
+
 ## Propósito
 Construir una competencia utilizable sobre **Autor híbrido: tradicional y autopublicado**, dentro de la parte «Autor profesional y negocio», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../roles/asesor-propiedad-intelectual.md)
 
+## Qué se estudia en esta clase
+
+¿Qué particularidades tienen el chino, el japonés y el coreano en un libro? Usan miles de caracteres, no separan palabras con espacios y pueden escribirse en horizontal o en vertical. Ejemplo: un salto de línea que parte una palabra de forma inadecuada exige reglas propias. Cuesta elegir fuentes con cobertura suficiente y respetar las convenciones de cada idioma. Se conecta con Tipografía multilingüe y codificación Unicode y con Mercados y territorios editoriales.
+
+**Evidencia sugerida:** Ficha técnica de los requisitos de maquetación de un idioma CJK, con fuentes, dirección y saltos de línea
+
 ## Propósito
 Construir una competencia utilizable sobre **Escrituras CJK**, dentro de la parte «Localización, traducción e internacionalización», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

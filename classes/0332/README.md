@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo influyen los premios en lo que se lee y se recuerda? Premios como el Nobel, el Cervantes, el Booker o el Goncourt aportan visibilidad y ventas, y reflejan criterios de jurados, instituciones e idiomas. Ejemplo: cómo el Nobel cambia la circulación de un autor. Hay críticas por sesgos de género, lengua y región. Cuesta distinguir prestigio de calidad. Se conecta con Canon, canonicidad y debates sobre el canon y con Premios y ferias en bloques de mercado.
+
+**Evidencia sugerida:** Análisis de un premio con criterios, listas de ganadores y sesgos observables
+
 ## Propósito
 Construir una competencia utilizable sobre **Premios literarios y canon contemporáneo**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

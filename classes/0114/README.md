@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿Cuándo una imagen funciona y cuándo es un molde gastado? Una metáfora compara dos cosas para decir algo nuevo; un cliché es una comparación tan repetida que ya no se percibe. Ejemplo: «blanco como la nieve» frente a una imagen sacada del oficio del personaje. Cuesta reconocer los clichés propios, que suenan naturales. Se aprende a detectarlos, a decidir si se cortan o se renuevan y a no mezclar imágenes incompatibles. Conecta con Precisión léxica y con Poesía y antipoesía.
+
+**Evidencia sugerida:** Lista de diez clichés propios sustituidos por imágenes originales con comentario
+
 ## Propósito
 Construir una competencia utilizable sobre **Metáforas propias y clichés**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

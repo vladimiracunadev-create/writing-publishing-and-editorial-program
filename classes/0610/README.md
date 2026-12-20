@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se dice de qué trata un libro en un idioma que entiendan todos los sistemas? BISAC se usa sobre todo en el comercio norteamericano, Thema es un esquema internacional pensado para el comercio, y CDU y Dewey ordenan colecciones de bibliotecas. Ejemplo: una guía de cocina vegana puede llevar un código BISAC de cocina y otro Thema equivalente. Cuesta elegir el nivel adecuado de detalle. Conecta con Palabras clave y categorías en tiendas y con Sistemas de clasificación: Dewey y CDU en la parte 30.
+
+**Evidencia sugerida:** Un mismo libro clasificado en BISAC, Thema y CDU, con una nota sobre diferencias
+
 ## Propósito
 Construir una competencia utilizable sobre **Clasificaciones temáticas: BISAC, Thema, CDU, Dewey**, dentro de la parte «Metadatos, identificadores y descubribilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

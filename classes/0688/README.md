@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se evita que un archivo digital se vuelva ilegible? Se eligen formatos abiertos y documentados, se hacen copias en lugares distintos, se verifican con sumas de control y se migran cuando cambian las tecnologías. OAIS es un modelo de referencia para archivos digitales. Ejemplo: se conserva un libro en EPUB y PDF/A con sus metadatos. Cuesta mantener el esfuerzo en el tiempo. Se conecta con Digital publishing, EPUB y accesibilidad (parte 26) y con Persistencia de enlaces y URN.
+
+**Evidencia sugerida:** Plan de preservación digital con formatos, copias, verificación y calendario de migración
+
 ## Propósito
 Construir una competencia utilizable sobre **Preservación digital: formatos, migración y OAIS**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

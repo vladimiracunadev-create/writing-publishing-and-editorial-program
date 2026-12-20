@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se componían y transmitían las historias antes de la escritura o junto a ella? La oralidad usa fórmulas, repeticiones, ritmo y memoria colectiva; la epopeya narra hazañas de héroes y orígenes de una comunidad. Ejemplo: epítetos fijos que ayudan a recordar y a improvisar. Se discute la llamada cuestión homérica y los estudios de Milman Parry y Albert Lord. Cuesta no medir lo oral con vara escrita. Se conecta con Narrativa oral y mito de Narrativa, storytelling y personajes y con Literatura griega.
+
+**Evidencia sugerida:** Ficha de una epopeya con rasgos orales, soporte de transmisión y edición leída
+
 ## Propósito
 Construir una competencia utilizable sobre **Oralidad y epopeya antigua**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

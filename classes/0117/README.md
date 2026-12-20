@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿En qué orden se revisa? Primero la estructura (qué sobra, qué falta), después la escena (conflicto, ritmo) y al final la frase (léxico, gramática). Revisar la frase antes que la estructura es trabajo perdido si luego se corta el capítulo. Ejemplo: eliminar una escena completa y solo después pulir lo que queda. Cuesta soltar material que costó escribir. Se usa una lista de comprobación por capa. Se conecta con Edición en frío del propio texto y con Proyecto: capítulo pulido.
+
+**Evidencia sugerida:** Registro de tres pasadas de revisión con cambios y motivos por capa
+
 ## Propósito
 Construir una competencia utilizable sobre **Revisión por capas: estructura, escena, frase**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

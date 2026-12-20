@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md)
 
+## Qué se estudia en esta clase
+
+¿Qué archivo exacto necesita la imprenta? La clase presenta el PDF/X como familia de formatos pensada para intercambio gráfico, con fuentes incrustadas, perfiles de color definidos y sangrado, y explica cómo preparar y verificar el archivo antes de enviarlo. Un ejemplo: exportar el interior y la cubierta, abrir el preflight y corregir imágenes de baja resolución. Cuesta que cada imprenta pide especificaciones propias, que hay que consultar con ella. Se conecta con Pruebas de color y ploteado y con Dossier de producción.
+
+**Evidencia sugerida:** PDF/X de interior y cubierta con informe de verificación previa.
+
 ## Propósito
 Construir una competencia utilizable sobre **Originales para imprenta: PDF/X**, dentro de la parte «Construcción integral de un libro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

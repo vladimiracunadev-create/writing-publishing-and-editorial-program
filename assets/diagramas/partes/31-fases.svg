@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 230" role="img">
+<title>Fases del bloque 31</title>
+<desc>Secuencia de 4 fases del bloque 31: Localización, traducción e internacionalización. Cada caja indica el rango de clases.</desc>
+<defs><marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cff"/></marker></defs>
+<rect width="1180" height="230" rx="14" fill="#fbfaff" stroke="#7c5cff"/>
+<text x="24" y="40" font-size="20" font-weight="bold" fill="#2b1f6b" font-family="Helvetica,Arial,sans-serif">Fases del bloque 31</text>
+<rect x="24" y="70" width="250" height="120" rx="12" fill="#fff4d6" stroke="#e6a100" stroke-width="2"/>
+<text x="38" y="96" font-size="12" fill="#555" font-family="Helvetica,Arial,sans-serif">Fase 1</text>
+<text x="38" y="120" font-size="15" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">Traducción, revisión y</text>
+<text x="38" y="138" font-size="15" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">derechos</text>
+<text x="38" y="174" font-size="13" fill="#333" font-family="Helvetica,Arial,sans-serif">clases 1–7 · 7 clases</text>
+<line x1="278" y1="130.0" x2="312" y2="130.0" stroke="#7c5cff" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="318" y="70" width="250" height="120" rx="12" fill="#dcebff" stroke="#1f6feb" stroke-width="2"/>
+<text x="332" y="96" font-size="12" fill="#555" font-family="Helvetica,Arial,sans-serif">Fase 2</text>
+<text x="332" y="120" font-size="15" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">Localización y escrituras</text>
+<text x="332" y="174" font-size="13" fill="#333" font-family="Helvetica,Arial,sans-serif">clases 8–14 · 7 clases</text>
+<line x1="572" y1="130.0" x2="606" y2="130.0" stroke="#7c5cff" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="612" y="70" width="250" height="120" rx="12" fill="#d9f2e3" stroke="#2e8b57" stroke-width="2"/>
+<text x="626" y="96" font-size="12" fill="#555" font-family="Helvetica,Arial,sans-serif">Fase 3</text>
+<text x="626" y="120" font-size="15" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">Herramientas, ética y mercados</text>
+<text x="626" y="174" font-size="13" fill="#333" font-family="Helvetica,Arial,sans-serif">clases 15–18 · 4 clases</text>
+<line x1="866" y1="130.0" x2="900" y2="130.0" stroke="#7c5cff" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="906" y="70" width="250" height="120" rx="12" fill="#ece6ff" stroke="#7c5cff" stroke-width="2"/>
+<text x="920" y="96" font-size="12" fill="#555" font-family="Helvetica,Arial,sans-serif">Fase 4</text>
+<text x="920" y="120" font-size="15" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">Integración: dossier y</text>
+<text x="920" y="138" font-size="15" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">simulador</text>
+<text x="920" y="174" font-size="13" fill="#333" font-family="Helvetica,Arial,sans-serif">clases 19–20 · 2 clases</text>
+</svg>

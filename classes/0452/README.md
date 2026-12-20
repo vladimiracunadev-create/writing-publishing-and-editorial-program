@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md)
 
+## Qué se estudia en esta clase
+
+¿Qué cambia cuando el libro se entrega como archivo digital? La clase compara el EPUB, que se adapta a la pantalla del lector, con el PDF, que conserva la página fija, y señala qué contenidos se ajustan mal en cada uno. Un ejemplo: un libro con tablas anchas que se lee bien en PDF pero se rompe en EPUB. Cuesta pensar el libro como estructura y no como página. Se conecta con Archivos digitales y con la parte 26, Digital publishing, EPUB y accesibilidad, y con Software y producción editorial en la parte 24.
+
+**Evidencia sugerida:** EPUB y PDF del mismo capítulo con notas de diferencias y problemas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Archivos digitales: EPUB y PDF**, dentro de la parte «Construcción integral de un libro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

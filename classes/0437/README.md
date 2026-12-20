@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se organiza por dentro una novela o un libro de cuentos? La clase estudia el reparto en partes, capítulos y escenas, el ritmo de apertura y cierre y las decisiones sobre títulos de capítulo, epígrafes y saltos de tiempo. Un ejemplo: una colección de relatos que se reordena para alternar tonos y no agrupar los tres más duros al principio. Cuesta separar la estructura narrativa de la estructura física del libro. Se relaciona con la parte 7, Narrativa, storytelling y personajes, y con Anatomía del libro: partes y paratextos.
+
+**Evidencia sugerida:** Plano estructural de una obra de ficción con partes, capítulos y justificación.
+
 ## Propósito
 Construir una competencia utilizable sobre **Estructura de un libro de ficción**, dentro de la parte «Construcción integral de un libro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

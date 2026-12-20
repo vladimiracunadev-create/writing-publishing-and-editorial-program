@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Puede la IA ayudar a pensar una idea de libro? Sirve como interlocutor para explorar enfoques, públicos y estructuras, aunque tiende a proponer lo más habitual. Ejemplo: se pide una lista de ángulos para un ensayo sobre bibliotecas y se descartan los más comunes. Cuesta no confundir cantidad con originalidad ni adoptar ideas sin comprobar si ya existen. Se conecta con Oficio de escribir (parte 6), con Escritura avanzada y voz propia (parte 17) y con Registro de procedencia de intervenciones.
+
+**Evidencia sugerida:** Sesión de ideación registrada con instrucciones, resultados, selección razonada y descartes
+
 ## Propósito
 Construir una competencia utilizable sobre **Ideación con IA**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

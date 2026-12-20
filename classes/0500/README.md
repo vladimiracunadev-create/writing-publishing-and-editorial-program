@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Agente literario](../../roles/agente-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Cuándo conviene escribir con otro nombre? La clase analiza razones para usar seudónimo: cambio de género, privacidad, evitar confusiones o separar proyectos, y sus implicaciones prácticas con contratos, cuentas, impuestos y derechos, que dependen de la ley aplicable. Un ejemplo: un autor de ensayo que publica novela romántica bajo un nombre distinto. Cuesta organizar la identidad sin duplicar el trabajo. Se conecta con Marca de autor y posicionamiento, con Contratos: cláusulas clave y con Autor híbrido: tradicional y autopublicado.
+
+**Evidencia sugerida:** Plan de marcas con razón de cada nombre, cuentas separadas y registro legal.
+
 ## Propósito
 Construir una competencia utilizable sobre **Seudónimos y múltiples marcas**, dentro de la parte «Autor profesional y negocio», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

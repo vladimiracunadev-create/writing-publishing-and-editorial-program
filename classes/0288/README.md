@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Por qué recuperar a María Luisa Bombal? Autora chilena de La última niebla (1934) y La amortajada (1938), exploró la interioridad femenina, el sueño y la muerte con un lenguaje poético y una técnica narrativa singular. Ejemplo: un relato donde la frontera entre sueño y realidad se desdibuja. Fue leída tardíamente en su valor. Cuesta ubicarla entre movimientos. Se conecta con Literatura de mujeres: historia y reaparición y con Narrador fiable y no fiable.
+
+**Evidencia sugerida:** Ficha de autora con análisis de un pasaje y discusión de su recepción
+
 ## Propósito
 Construir una competencia utilizable sobre **María Luisa Bombal**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

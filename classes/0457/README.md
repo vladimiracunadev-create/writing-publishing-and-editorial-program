@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md)
 
+## Qué se estudia en esta clase
+
+Esta clase integra todo el bloque. Se entrega una maqueta completa de un libro breve, de unas treinta o cuarenta páginas: preliminares, cuerpo con jerarquía tipográfica, notas, bibliografía, cubierta con lomo, PDF de interior, ficha de metadatos, dossier y lista de verificación. Criterio de aceptación: todos los elementos presentes y coherentes entre sí, medidas correctas, archivos que abren sin errores y decisiones justificadas por escrito. Lo que suele costar es la coherencia entre piezas. Reúne los contenidos de Anatomía del libro: partes y paratextos hasta Lista de verificación final antes de publicar.
+
+**Evidencia sugerida:** Maqueta completa con PDF, cubierta, ficha, dossier, lista de verificación y declaración de IA.
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: maqueta completa de un libro**, dentro de la parte «Construcción integral de un libro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

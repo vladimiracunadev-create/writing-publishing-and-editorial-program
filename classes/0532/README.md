@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Qué ventaja tiene usar estilos en lugar de dar formato a mano? La clase enseña a definir estilos de párrafo y carácter, a usar encabezados reales, listas y notas automáticas, y a evitar tabulaciones y espacios dobles. Un ejemplo: cambiar de una vez la sangría de todos los párrafos al modificar un solo estilo. Cuesta renunciar al formato manual, que parece más rápido. Se conecta con Jerarquía tipográfica interior, de la parte 20, con Colaboración y control de cambios y con la parte 19, Corrección y edición profesional.
+
+**Evidencia sugerida:** Documento de prueba con estilos limpios, notas automáticas y mapa de encabezados.
+
 ## Propósito
 Construir una competencia utilizable sobre **Word y estilos**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

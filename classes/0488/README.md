@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Agente literario](../../roles/agente-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Dónde se encuentran tus lectores contigo y qué te pertenece de ese espacio? La clase compara sitio web propio, boletín por correo y redes sociales: qué controlas, qué alquilas y cuánto esfuerzo exige cada uno, y propone empezar con un núcleo mínimo. Un ejemplo: una página con biografía, libros y un formulario de boletín, y una sola red elegida. Cuesta mantener la constancia sin agotarte. Se conecta con Relación con lectores y comunidad, con Marca de autor y posicionamiento y con la parte 40, Marketing del libro y comunidad.
+
+**Evidencia sugerida:** Plan mínimo de plataforma con sitio, boletín y una red, con calendario mensual.
+
 ## Propósito
 Construir una competencia utilizable sobre **Plataforma de autor: sitio, boletín y redes**, dentro de la parte «Autor profesional y negocio», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

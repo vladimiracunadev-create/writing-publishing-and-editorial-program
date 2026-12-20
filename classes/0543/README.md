@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se obtiene un interior cuidado con poca complejidad técnica? La clase examina herramientas de maquetación guiada: estilos predefinidos, vista previa por dispositivo y exportación directa, con sus limitaciones de personalización y plataforma. Un ejemplo: maquetar una novela y comparar la vista en papel y en lector digital. Cuesta saber cuándo la simplicidad se vuelve un límite. Verificar plataforma y condiciones vigentes. Se conecta con Atticus, con Adobe InDesign, que ofrece control total, y con Kindle Create.
+
+**Evidencia sugerida:** Interior maquetado con vista previa y comparación de cuatro decisiones de estilo.
+
 ## Propósito
 Construir una competencia utilizable sobre **Vellum y herramientas de maquetación sencillas**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

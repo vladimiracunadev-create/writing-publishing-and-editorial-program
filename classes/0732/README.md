@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Qué piden las plataformas de venta y publicación respecto a la IA? Muchas exigen declarar contenido generado, limitan ciertos usos y cambian sus reglas con frecuencia. Ejemplo: una plataforma pide indicar si el texto o las imágenes fueron generados y distingue de la asistencia. Cuesta mantenerse actualizado. Hay que verificar la política vigente antes de cada publicación. Se conecta con IA asistida vs generada y con Metadatos para plataformas de autopublicación en la parte 27.
+
+**Evidencia sugerida:** Cuadro de políticas de tres plataformas con fecha de consulta, requisitos y acciones necesarias
+
 ## Propósito
 Construir una competencia utilizable sobre **Políticas de plataformas sobre IA**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

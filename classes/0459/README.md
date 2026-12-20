@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿En qué se diferencian las editoriales según su tamaño y finalidad? La clase compara grupos editoriales, sellos independientes, editoriales universitarias e institucionales por catálogo, financiación, velocidad, riesgo y relación con el autor. Un ejemplo: una novela literaria que encaja mejor en un sello independiente que en un gran grupo, y por qué. Cuesta no confundir tamaño con calidad. Se conecta con Panorama de la industria editorial, con Organigrama editorial y con la parte 28, Publicación científica y editorial académica.
+
+**Evidencia sugerida:** Cuadro comparativo de cuatro editoriales reales por tipo, catálogo y criterio.
+
 ## Propósito
 Construir una competencia utilizable sobre **Tipos de editorial: grande, independiente, universitaria, institucional**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

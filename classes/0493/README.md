@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Agente literario](../../roles/agente-literario.md)
 
+## Qué se estudia en esta clase
+
+¿De dónde puede venir el dinero de un autor? La clase mapea fuentes: regalías, anticipos, becas y premios, talleres, charlas, colaboraciones, escritura por encargo y derechos secundarios, y enseña a no depender de una sola. Un ejemplo: una poeta que combina un taller trimestral, una beca puntual y regalías pequeñas. Cuesta aceptar que los ingresos son irregulares y que no hay cifras garantizadas. Se conecta con Anticipos y flujo de caja, con Fiscalidad del autor y con Escribir como oficio freelance.
+
+**Evidencia sugerida:** Mapa personal de fuentes de ingreso con tipo, frecuencia y riesgo de cada una.
+
 ## Propósito
 Construir una competencia utilizable sobre **Ingresos del autor: regalías, becas, talleres, charlas**, dentro de la parte «Autor profesional y negocio», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Qué vino después de las grandes novelas totales? El Postboom prefiere historias más íntimas, la vida cotidiana, la ironía, la cultura popular y el desencanto político. Ejemplo: novelas de ambiente urbano y voces menos grandilocuentes. Hay obras de distintas generaciones que dialogan con el Boom y lo discuten. Cuesta fijar fronteras exactas. Se conecta con Isabel Allende, Roberto Bolaño y con Autoras latinoamericanas contemporáneas.
+
+**Evidencia sugerida:** Ficha de movimiento con rasgos, autores representativos y contraste con el Boom
+
 ## Propósito
 Construir una competencia utilizable sobre **Postboom y narrativa reciente**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

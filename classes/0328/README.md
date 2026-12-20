@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Es la literatura infantil una literatura menor? Tiene historia propia: cuentos populares recogidos por los hermanos Grimm y Perrault, Andersen, Carroll, Lindgren, y obras actuales con álbum ilustrado y novela juvenil. Ejemplo: un álbum donde imagen y texto dicen cosas distintas. Se estudia su doble destinatario, niño y adulto mediador. Cuesta evitar la condescendencia. Se conecta con Géneros y tipos de libros y con Ilustración y diseño editorial en bloques posteriores.
+
+**Evidencia sugerida:** Ficha de una obra infantil o juvenil con lector previsto, texto, imagen y recepción
+
 ## Propósito
 Construir una competencia utilizable sobre **Literatura infantil y juvenil mundial**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se decide cuántos libros publicar, cuándo y cuáles mantener vivos? La clase trata la planificación por temporadas, el equilibrio entre novedades y fondo, la rotación, las reimpresiones y el descatalogado. Un ejemplo: una editorial que concentra todas sus novedades en septiembre y satura a su equipo y a las librerías. Cuesta decidir con datos y no con entusiasmo. Se conecta con Líneas y colecciones editoriales, con Calendario de producción y con la parte 42, Datos, analítica y economía editorial.
+
+**Evidencia sugerida:** Plan de catálogo de dos temporadas con novedades, fondo y criterios de rotación.
+
 ## Propósito
 Construir una competencia utilizable sobre **Catálogo: planificación y rotación**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md)
 
+## Qué se estudia en esta clase
+
+¿Qué se comprueba antes de dar el libro por terminado? La clase construye una lista con controles de texto, maqueta, imágenes, archivos, metadatos, legales y entrega, y establece quién firma cada punto. Un ejemplo: detectar que la página de derechos conserva un ISBN de una edición anterior. Cuesta tolerar la repetición de revisar lo que ya parece correcto. Se conecta con Dossier de producción, con ISBN y depósito legal y con la parte 19, Corrección y edición profesional, para la revisión final del texto.
+
+**Evidencia sugerida:** Lista de verificación firmada con fecha, versión y responsable de cada control.
+
 ## Propósito
 Construir una competencia utilizable sobre **Lista de verificación final antes de publicar**, dentro de la parte «Construcción integral de un libro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

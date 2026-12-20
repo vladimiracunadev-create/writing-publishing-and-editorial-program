@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../roles/asesor-propiedad-intelectual.md)
 
+## Qué se estudia en esta clase
+
+¿Qué se pierde y qué se gana al subtitular o adaptar contenido audiovisual y gráfico? El subtitulado exige síntesis por límites de tiempo y espacio; la adaptación cambia referencias que el público no reconocería. Ejemplo: un chiste local se sustituye por otro de efecto equivalente. Cuesta equilibrar fidelidad y comprensión. Se conecta con Guion, dramaturgia y escritura audiovisual (parte 45) y con Localización de libros: más allá de traducir.
+
+**Evidencia sugerida:** Subtitulado de un clip de un minuto con criterios de síntesis y una lista de adaptaciones culturales
+
 ## Propósito
 Construir una competencia utilizable sobre **Subtitulado y adaptación cultural**, dentro de la parte «Localización, traducción e internacionalización», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

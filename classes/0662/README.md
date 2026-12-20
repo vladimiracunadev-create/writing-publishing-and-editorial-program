@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo recibes, decides y devuelves textos con justicia y orden? Se necesita un registro de recepción, criterios, uno o más lectores y respuestas claras: aceptar, pedir cambios o rechazar. Ejemplo: una revista usa una ficha de lectura con cinco criterios. Cuesta responder a tiempo y explicar rechazos con respeto. En revistas académicas se añade la evaluación por pares, vista en Publicación científica y editorial académica (parte 28). Se conecta con Línea editorial y consejo editorial.
+
+**Evidencia sugerida:** Flujo de recepción y evaluación con ficha de lectura y tres plantillas de respuesta
+
 ## Propósito
 Construir una competencia utilizable sobre **Gestión de colaboraciones y evaluación**, dentro de la parte «Revistas y publicaciones seriadas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

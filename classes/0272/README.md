@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Por qué aún se leen Homero, Sófocles, Virgilio u Ovidio? Sus obras fijaron géneros (épica, tragedia, lírica, fábula) y recursos como la invocación, el coro o la metamorfosis que la literatura posterior reutiliza. Ejemplo: seguir cómo la Odisea organiza un regreso en forma de pruebas. Cuesta leer en traducción y reconocer lo que se pierde. Se trabaja con ediciones anotadas. Se conecta con Literatura griega: épica, tragedia y filosofía y Literatura latina, de Literatura mundial y tradiciones.
+
+**Evidencia sugerida:** Ficha de una obra clásica con género, recursos, traducción usada y legado
+
 ## Propósito
 Construir una competencia utilizable sobre **Autores clásicos de la tradición grecolatina**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Quién conserva y organiza la memoria de la editorial? La clase trata el archivo de originales, contratos, pruebas y materiales gráficos, la catalogación del fondo propio, la consulta de fuentes para los editores y la preservación digital. Un ejemplo: localizar la versión definitiva de un título descatalogado para reeditarlo. Cuesta documentar mientras se trabaja y no cuando se necesita. Se conecta con la parte 30, Bibliotecología, catalogación y preservación, y con la parte 33, Investigación y documentación.
+
+**Evidencia sugerida:** Plan de archivo editorial con estructura de carpetas, nombres y copias de seguridad.
+
 ## Propósito
 Construir una competencia utilizable sobre **Bibliotecario/a editorial y documentalista**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

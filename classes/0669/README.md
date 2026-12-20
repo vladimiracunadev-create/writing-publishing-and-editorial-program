@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se hace que una revista sea encontrada y citada? La indexación incluye la revista en bases de datos, directorios y catálogos, y exige regularidad, calidad editorial y metadatos correctos. Ejemplo: una revista académica registra DOI para cada artículo y publica su política de evaluación. Cuesta entender que cada índice impone sus criterios y que no todos garantizan prestigio. Se conecta con ISSN, DOI, ORCID y otros identificadores y con Publicación científica y editorial académica (parte 28).
+
+**Evidencia sugerida:** Lista de requisitos de dos índices y autoevaluación de una revista frente a ellos
+
 ## Propósito
 Construir una competencia utilizable sobre **Indexación y visibilidad de revistas**, dentro de la parte «Revistas y publicaciones seriadas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

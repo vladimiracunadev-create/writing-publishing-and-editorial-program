@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿Cuánto describir y qué? Describir no es enumerar todo lo visible, sino elegir los pocos detalles que producen una imagen y revelan algo. Ejemplo: de una cocina, basta con la taza sin lavar y el calendario detenido en marzo para sugerir abandono. El error frecuente es la descripción de catálogo, que detiene la lectura. Se practica con límites de palabras. Dialoga con Lenguaje sensorial, con Precisión léxica y con Ambientación y atmósfera, de Narrativa, storytelling y personajes.
+
+**Evidencia sugerida:** Descripción de un espacio en 120 palabras, con tres detalles justificados
+
 ## Propósito
 Construir una competencia utilizable sobre **Descripción: detalle, selección y economía**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

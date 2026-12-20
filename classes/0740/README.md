@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se deja constancia de qué hizo la IA y qué hizo una persona? Se anota fecha, herramienta y versión, instrucción, resultado, revisión humana y decisión final. Ejemplo: una hoja de registro vinculada a cada capítulo. Cuesta mantener el hábito durante todo el proceso. Es la base de la auditoría y de la declaración, y se apoya en la plantilla de declaración de uso de IA del repositorio. Se conecta con Auditoría de obra asistida y con Pipeline multiagente + humano.
+
+**Evidencia sugerida:** Hoja de registro de procedencia completada para un capítulo, con enlaces a las versiones guardadas
+
 ## Propósito
 Construir una competencia utilizable sobre **Registro de procedencia de intervenciones**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

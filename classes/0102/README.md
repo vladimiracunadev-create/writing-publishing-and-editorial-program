@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿Cuál es la unidad básica de un texto narrativo o expositivo? La escena: un lugar, un tiempo, alguien que quiere algo y un cambio al final. En no ficción el equivalente es el bloque temático, con una idea y su desarrollo. Ejemplo: una escena en una sala de espera, donde alguien oculta una noticia y termina diciéndola. Lo que más cuesta es decidir dónde empezar y dónde cortar. Se apoya en Planificación: esquema, mapa y tratamiento y conecta con Escena y secuencia, de Narrativa, storytelling y personajes.
+
+**Evidencia sugerida:** Una escena de 600 palabras con objetivo, obstáculo y cambio señalados
+
 ## Propósito
 Construir una competencia utilizable sobre **Escribir escenas y bloques**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

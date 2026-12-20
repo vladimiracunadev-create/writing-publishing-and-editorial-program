@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Qué cuentan quienes escriben desde la migración o el exilio? La diáspora trata desarraigo, doble pertenencia, lengua heredada y lengua adoptada. Ejemplo: una autora que escribe en un idioma distinto del de su familia. Incluye experiencias muy diversas. Cuesta no reducir una obra a su origen. Se conecta con Literatura poscolonial y con Traducción y circulación de la literatura mundial, porque la lengua de escritura condiciona la circulación.
+
+**Evidencia sugerida:** Ficha de una obra de diáspora con lengua, tema y relación con el lugar de origen
+
 ## Propósito
 Construir una competencia utilizable sobre **Literatura de la diáspora**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

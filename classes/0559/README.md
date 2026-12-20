@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+Esta clase integra el bloque. Se entrega un mismo contenido de unas diez a quince páginas, producido como EPUB y como PDF para imprenta, con una cadena documentada de herramientas, hoja de estilo, imágenes preparadas, metadatos y control de calidad. Criterio de aceptación: ambos archivos abren sin errores, el EPUB pasa una validación, el PDF cumple una especificación elegida, el flujo se puede repetir con las instrucciones y se declara el uso de IA. Cuesta mantener un solo origen de contenido. Reúne Elegir herramientas: criterios y flujo de trabajo, Markdown, Pandoc y conversión de formatos, Adobe InDesign y QA digital.
+
+**Evidencia sugerida:** EPUB y PDF del mismo contenido con flujo documentado, informe de QA y declaración de IA.
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto EPUB + PDF**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

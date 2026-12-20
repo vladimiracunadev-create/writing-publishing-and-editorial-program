@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo evitas que la misma persona aparezca de cinco formas distintas? El control de nombres fija una forma preferida de nombre y registra variantes y identificadores. Ejemplo: un autor con apellidos compuestos figura bajo apellidos diferentes en cada tienda. Cuesta decidir la forma preferida cuando hay seudónimos o transliteraciones. Se relaciona con ISNI, GTIN y códigos de barras, con ISSN, DOI, ORCID y otros identificadores y con Control de autoridades en la parte 30.
+
+**Evidencia sugerida:** Tabla de autoridad con forma preferida, variantes e identificadores de tres autorías
+
 ## Propósito
 Construir una competencia utilizable sobre **Datos de autoridad y control de nombres**, dentro de la parte «Metadatos, identificadores y descubribilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

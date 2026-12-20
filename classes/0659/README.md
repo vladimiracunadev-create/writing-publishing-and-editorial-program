@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
 
+## Qué se estudia en esta clase
+
+¿Qué publicas y quién decide? La línea editorial es el conjunto de criterios sobre temas, enfoque, calidad y público; el consejo editorial reúne a las personas que la guían y la defienden. Ejemplo: una revista de ensayo breve rechaza un buen reportaje porque no encaja en su línea. Cuesta redactar criterios que sirvan para decidir y no solo para adornar. Se conecta con Gestión de colaboraciones y evaluación y con Dirección y gerencia editorial en la parte 38.
+
+**Evidencia sugerida:** Documento de línea editorial con criterios de aceptación y composición propuesta del consejo
+
 ## Propósito
 Construir una competencia utilizable sobre **Línea editorial y consejo editorial**, dentro de la parte «Revistas y publicaciones seriadas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

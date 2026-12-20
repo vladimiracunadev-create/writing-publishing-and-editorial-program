@@ -11,33 +11,33 @@ Cada **bloque** (parte) tiene su guía: de qué trata, por qué está en ese lug
 | 03 | [Lengua: gramática, ortografía y puntuación](03-lengua-gramatica-ortografia-y-puntuacion.md) | 30 | ~60 | 📘 guía completa |
 | 04 | [Semántica, pragmática y registro](04-semantica-pragmatica-y-registro.md) | 16 | ~32 | 📘 guía completa |
 | 05 | [Lectura crítica y comprensión](05-lectura-critica-y-comprension.md) | 22 | ~44 | 📘 guía completa |
-| 06 | [Oficio de escribir](06-oficio-de-escribir.md) | 26 | ~52 | 📝 resumen |
-| 07 | [Narrativa, storytelling y personajes](07-narrativa-storytelling-y-personajes.md) | 34 | ~68 | 📝 resumen |
+| 06 | [Oficio de escribir](06-oficio-de-escribir.md) | 26 | ~52 | 📘 guía completa |
+| 07 | [Narrativa, storytelling y personajes](07-narrativa-storytelling-y-personajes.md) | 34 | ~68 | 📘 guía completa |
 | 08 | [Géneros y tipos de libros](08-generos-y-tipos-de-libros.md) | 39 | ~78 | 📘 guía completa |
 | 09 | [Poesía y antipoesía](09-poesia-y-antipoesia.md) | 20 | ~40 | 📘 guía completa |
 | 10 | [Humor y comedia](10-humor-y-comedia.md) | 14 | ~28 | 📘 guía completa |
 | 11 | [Periodismo](11-periodismo.md) | 22 | ~44 | 📘 guía completa |
 | 12 | [Artículos, ensayo y no ficción](12-articulos-ensayo-y-no-ficcion.md) | 16 | ~32 | 📘 guía completa |
-| 13 | [Autores, obras y escuelas](13-autores-obras-y-escuelas.md) | 33 | ~66 | 📝 resumen |
-| 14 | [Literatura mundial y tradiciones](14-literatura-mundial-y-tradiciones.md) | 32 | ~64 | 📝 resumen |
+| 13 | [Autores, obras y escuelas](13-autores-obras-y-escuelas.md) | 33 | ~66 | 📘 guía completa |
+| 14 | [Literatura mundial y tradiciones](14-literatura-mundial-y-tradiciones.md) | 32 | ~64 | 📘 guía completa |
 | 15 | [La Biblia y los textos sagrados como objeto histórico-literario](15-la-biblia-y-los-textos-sagrados-como-objeto-historico-litera.md) | 12 | ~24 | 📘 guía completa |
 | 16 | [Historia del lenguaje y de la escritura](16-historia-del-lenguaje-y-de-la-escritura.md) | 16 | ~32 | 📝 resumen |
 | 17 | [Escritura avanzada y voz propia](17-escritura-avanzada-y-voz-propia.md) | 18 | ~36 | 📝 resumen |
 | 18 | [Oratoria y entrevista](18-oratoria-y-entrevista.md) | 18 | ~36 | 📘 guía completa |
 | 19 | [Corrección y edición profesional](19-correccion-y-edicion-profesional.md) | 36 | ~72 | 📘 guía completa |
-| 20 | [Construcción integral de un libro](20-construccion-integral-de-un-libro.md) | 23 | ~46 | 📝 resumen |
-| 21 | [Editorial tradicional y cargos](21-editorial-tradicional-y-cargos.md) | 28 | ~56 | 📝 resumen |
-| 22 | [Autor profesional y negocio](22-autor-profesional-y-negocio.md) | 20 | ~40 | 📝 resumen |
+| 20 | [Construcción integral de un libro](20-construccion-integral-de-un-libro.md) | 23 | ~46 | 📘 guía completa |
+| 21 | [Editorial tradicional y cargos](21-editorial-tradicional-y-cargos.md) | 28 | ~56 | 📘 guía completa |
+| 22 | [Autor profesional y negocio](22-autor-profesional-y-negocio.md) | 20 | ~40 | 📘 guía completa |
 | 23 | [Autopublicación y plataformas online](23-autopublicacion-y-plataformas-online.md) | 25 | ~50 | 📘 guía completa |
-| 24 | [Software y producción editorial](24-software-y-produccion-editorial.md) | 29 | ~58 | 📝 resumen |
+| 24 | [Software y producción editorial](24-software-y-produccion-editorial.md) | 29 | ~58 | 📘 guía completa |
 | 25 | [Tipografía, diseño y producción física](25-tipografia-diseno-y-produccion-fisica.md) | 24 | ~48 | 📘 guía completa |
 | 26 | [Digital publishing, EPUB y accesibilidad](26-digital-publishing-epub-y-accesibilidad.md) | 22 | ~44 | 📝 resumen |
-| 27 | [Metadatos, identificadores y descubribilidad](27-metadatos-identificadores-y-descubribilidad.md) | 22 | ~44 | 📝 resumen |
+| 27 | [Metadatos, identificadores y descubribilidad](27-metadatos-identificadores-y-descubribilidad.md) | 22 | ~44 | 📘 guía completa |
 | 28 | [Publicación científica y editorial académica](28-publicacion-cientifica-y-editorial-academica.md) | 30 | ~60 | 📘 guía completa |
-| 29 | [Revistas y publicaciones seriadas](29-revistas-y-publicaciones-seriadas.md) | 14 | ~28 | 📝 resumen |
-| 30 | [Bibliotecología, catalogación y preservación](30-bibliotecologia-catalogacion-y-preservacion.md) | 24 | ~48 | 📝 resumen |
-| 31 | [Localización, traducción e internacionalización](31-localizacion-traduccion-e-internacionalizacion.md) | 20 | ~40 | 📝 resumen |
-| 32 | [IA aplicada al ecosistema editorial](32-ia-aplicada-al-ecosistema-editorial.md) | 26 | ~52 | 📝 resumen |
+| 29 | [Revistas y publicaciones seriadas](29-revistas-y-publicaciones-seriadas.md) | 14 | ~28 | 📘 guía completa |
+| 30 | [Bibliotecología, catalogación y preservación](30-bibliotecologia-catalogacion-y-preservacion.md) | 24 | ~48 | 📘 guía completa |
+| 31 | [Localización, traducción e internacionalización](31-localizacion-traduccion-e-internacionalizacion.md) | 20 | ~40 | 📘 guía completa |
+| 32 | [IA aplicada al ecosistema editorial](32-ia-aplicada-al-ecosistema-editorial.md) | 26 | ~52 | 📘 guía completa |
 | 33 | [Investigación y documentación](33-investigacion-y-documentacion.md) | 18 | ~36 | 📝 resumen |
 | 34 | [Psicología del lector](34-psicologia-del-lector.md) | 18 | ~36 | 📘 guía completa |
 | 35 | [Audiolibro y oralidad](35-audiolibro-y-oralidad.md) | 18 | ~36 | 📝 resumen |

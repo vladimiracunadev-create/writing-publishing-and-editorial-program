@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo saber si una tarea rinde más con una persona, con IA o con ambas? Se compara calidad, tiempo, costo y riesgo con un criterio definido de antemano. Ejemplo: la corrección de erratas mejora con ayuda de IA, pero el juicio sobre la voz del autor se mantiene humano. Cuesta medir con justicia sin dar ventaja a una opción. Se conecta con Evaluación y métricas de calidad editorial con IA y con Auditoría de obra asistida.
+
+**Evidencia sugerida:** Experimento de tres variantes de una misma tarea con criterios, resultados y conclusión
+
 ## Propósito
 Construir una competencia utilizable sobre **Humano vs IA vs humano+IA**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

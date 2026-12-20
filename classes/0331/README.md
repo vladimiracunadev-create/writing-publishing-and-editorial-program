@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo viaja una obra de una lengua a otra? Traducir es interpretar; las decisiones del traductor y del editor condicionan lo que se lee. Se estudian ideas como la Weltliteratur de Goethe y análisis de la circulación desigual entre lenguas. Ejemplo: una misma novela con dos traducciones distintas. Cuesta valorar qué se gana y qué se pierde. Se conecta con Traducción en Corrección y edición profesional y con Premios literarios y canon contemporáneo.
+
+**Evidencia sugerida:** Comparación de dos traducciones de un pasaje con comentario de decisiones
+
 ## Propósito
 Construir una competencia utilizable sobre **Traducción y circulación de la literatura mundial**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

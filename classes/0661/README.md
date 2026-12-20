@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo consigues textos a tiempo y de calidad? Una convocatoria anuncia tema, requisitos, plazos y condiciones; el calendario ordena recepción, evaluación, edición, cierre e impresión o publicación. Ejemplo: una convocatoria temática con tres meses de plazo y una fecha de respuesta clara. Cuesta cumplir plazos de respuesta a quienes envían. Se conecta con Periodicidad, números y volúmenes y con Gestión de colaboraciones y evaluación.
+
+**Evidencia sugerida:** Texto de convocatoria y calendario inverso desde la fecha de salida, con responsables
+
 ## Propósito
 Construir una competencia utilizable sobre **Convocatorias y calendarios**, dentro de la parte «Revistas y publicaciones seriadas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

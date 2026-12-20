@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se evita perder el trabajo? La clase presenta la regla de varias copias en medios y lugares distintos, la nomenclatura de archivos, la estructura de carpetas, el archivo de versiones finales y la comprobación de que la copia se puede restaurar. Un ejemplo: un disco que falla y una copia en la nube que permite recuperar el manuscrito. Cuesta comprobar la restauración, no solo hacer la copia. Se conecta con Sistemas de gestión editorial y DAM, con Control de versiones con Git para textos y con Dossier de producción, de la parte 20.
+
+**Evidencia sugerida:** Plan de copias con ubicaciones, frecuencia, nomenclatura y prueba de restauración registrada.
+
 ## Propósito
 Construir una competencia utilizable sobre **Copias de seguridad y gestión de archivos**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

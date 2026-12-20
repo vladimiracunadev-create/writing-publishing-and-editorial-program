@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md)
 
+## Qué se estudia en esta clase
+
+¿De qué piezas se compone un libro y qué hace cada una? La clase distingue el texto principal de los paratextos: cubierta, guardas, preliminares, cuerpo y finales. Un ejemplo: abrir una novela y marcar en qué página aparece cada elemento, desde la portadilla hasta el colofón. Lo que suele costar es ver que lo que parece decoración tiene función, como orientar o dar datos legales. Se conecta con Páginas preliminares: portada, legales, dedicatoria y con Estructura de un libro de no ficción, que detallan después cada zona del libro.
+
+**Evidencia sugerida:** Esquema anotado de un libro real con cada parte y su función.
+
 ## Propósito
 Construir una competencia utilizable sobre **Anatomía del libro: partes y paratextos**, dentro de la parte «Construcción integral de un libro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

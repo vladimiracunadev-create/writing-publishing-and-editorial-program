@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../roles/asesor-propiedad-intelectual.md)
 
+## Qué se estudia en esta clase
+
+¿Qué más cambia además del texto? La localización adapta unidades, fechas, ejemplos, referencias culturales, imágenes, tono y a veces el título. Ejemplo: un libro infantil con una receta de un país necesita ajustar ingredientes y medidas. Cuesta distinguir lo que debe adaptarse de lo que debe mantenerse. Se conecta con Subtitulado y adaptación cultural y con Metadatos y precios internacionales, y se apoya en Traducir no ficción y textos técnicos.
+
+**Evidencia sugerida:** Lista de elementos localizables de un libro con decisión de adaptar o mantener y su razón
+
 ## Propósito
 Construir una competencia utilizable sobre **Localización de libros: más allá de traducir**, dentro de la parte «Localización, traducción e internacionalización», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

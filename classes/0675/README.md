@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se nombra de qué trata un libro de forma consistente? Los encabezamientos de materia son términos normalizados; el tesauro añade relaciones entre términos (más amplio, más específico, relacionado). Ejemplo: se escoge «Edición de libros» como forma única aunque la gente busque con otras palabras. Cuesta no confundirlos con palabras clave libres. Se conecta con Control de autoridades y con Palabras clave y categorías en tiendas en la parte 27.
+
+**Evidencia sugerida:** Lista de encabezamientos para cinco libros, con términos amplios y específicos relacionados
+
 ## Propósito
 Construir una competencia utilizable sobre **Encabezamientos de materia y tesauros**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

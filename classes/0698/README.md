@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../roles/asesor-propiedad-intelectual.md)
 
+## Qué se estudia en esta clase
+
+¿Qué cambia cuando importa más la exactitud que el estilo? En no ficción y textos técnicos se cuida la terminología, la coherencia, las cifras, las unidades y las citas. Ejemplo: un manual traducido debe usar siempre el mismo término para una pieza y mantener las unidades que la audiencia entiende. Cuesta investigar términos y decidir cuándo mantener un préstamo. Se conecta con Edición educativa, técnica y especializada (parte 47) y con Traducción asistida (TAO) y memorias de traducción.
+
+**Evidencia sugerida:** Glosario terminológico de veinte términos con fuente y traducción de un párrafo técnico
+
 ## Propósito
 Construir una competencia utilizable sobre **Traducir no ficción y textos técnicos**, dentro de la parte «Localización, traducción e internacionalización», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

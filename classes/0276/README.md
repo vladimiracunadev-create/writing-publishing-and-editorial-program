@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Qué buscaban el ultraísmo, el creacionismo, el surrealismo, el futurismo y otras vanguardias? Rompieron con la tradición, probaron la ruptura sintáctica, el azar y el manifiesto. Ejemplo: un poema sin puntuación que usa el espacio de la página como recurso. Se trata de entender sus aportes sin idealizar su radicalismo. Cuesta separar el gesto de la obra. Se conecta con Vicente Huidobro, con Vanguardias en Literatura mundial y tradiciones y con Escribir con restricciones.
+
+**Evidencia sugerida:** Ficha de movimiento con manifiestos, técnicas y un ejercicio de aplicación
+
 ## Propósito
 Construir una competencia utilizable sobre **Vanguardias del siglo XX**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

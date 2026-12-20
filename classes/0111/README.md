@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿Es verdad que siempre hay que mostrar? Mostrar presenta acciones y detalles para que el lector deduzca; contar resume y explica. Ambos son herramientas. Ejemplo: en lugar de «estaba nerviosa», mostrar que dobla tres veces el mismo papel. Contar es mejor para pasar rápido por lo secundario. El error común es mostrar todo y agotar al lector, o contar emociones sin apoyo. Prepara Subtexto y sugerencia y se apoya en Descripción: detalle, selección y economía.
+
+**Evidencia sugerida:** Pasaje donde se convierten cinco frases de contar a mostrar y viceversa
+
 ## Propósito
 Construir una competencia utilizable sobre **Mostrar y contar**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

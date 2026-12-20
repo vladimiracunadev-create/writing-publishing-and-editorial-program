@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se decide qué manuscritos entran al catálogo? La clase presenta al editor de adquisiciones, que busca y evalúa títulos, y al comité de lectura, que contrasta criterios mediante informes y votación. Un ejemplo: tres lectores dan dictámenes distintos sobre una novela y el comité pide una segunda lectura. Cuesta fundamentar un juicio con criterios y no con gusto. Se conecta con Recepción de manuscritos y comité, con Agente literario y con la parte 5, Lectura crítica y comprensión, de donde proviene la técnica de dictamen.
+
+**Evidencia sugerida:** Informe de lectura de un manuscrito con criterios y recomendación razonada.
+
 ## Propósito
 Construir una competencia utilizable sobre **Editor de adquisiciones y comité de lectura**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

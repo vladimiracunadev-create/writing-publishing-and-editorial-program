@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Qué hace un gestor de bibliotecas digitales y conversor de formatos? La clase muestra cómo organizar una colección de libros electrónicos, editar metadatos, convertir entre formatos y revisar la salida, con sus límites de calidad. Un ejemplo: convertir un EPUB a otro formato y comparar las diferencias visibles. Cuesta aceptar que una conversión automática puede degradar el resultado. Se conecta con Sigil, con Pandoc y conversión de formatos y con la parte 30, Bibliotecología, catalogación y preservación.
+
+**Evidencia sugerida:** Registro de una conversión con metadatos editados, resultado comparado y problemas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Calibre**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

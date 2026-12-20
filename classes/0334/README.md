@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Puedes comparar dos tradiciones sin jerarquizarlas? Se eligen dos tradiciones del bloque y se entrega un mapa comparado: línea de tiempo, géneros, soportes, obras clave, influencias mutuas, traducciones disponibles y un texto de 1000 palabras con tres hallazgos. Criterios de aceptación: datos con fuente y fecha de consulta, distinción entre hecho, inferencia y opinión, citas breves, declaración de IA. Reúne todo el bloque.
+
+**Evidencia sugerida:** Mapa comparado con línea de tiempo, tabla y texto de 1000 palabras con fuentes
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: mapa comparado de dos tradiciones**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

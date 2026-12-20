@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Qué cambia cuando el mundo es inventado? Hay que definir qué es distinto (magia, tecnología, especie) y qué consecuencias tiene en la economía, la política y la vida diaria. Ejemplo: si existe una tecnología de viajes rápidos, cambia el comercio y la familia. Cuesta mantener coherencia y no explicar de más. Las reglas deben tener costo. Amplía Construcción de mundo y se relaciona con Ciencia ficción y fantasía en el mundo, en Literatura mundial y tradiciones.
+
+**Evidencia sugerida:** Documento de reglas de un mundo inventado con consecuencias y costos
+
 ## Propósito
 Construir una competencia utilizable sobre **Worldbuilding de fantasía y ciencia ficción**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

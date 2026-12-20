@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Qué géneros creó Grecia y por qué se siguen estudiando? Épica (Homero), lírica (Safo), tragedia (Esquilo, Sófocles, Eurípides), comedia (Aristófanes), historia y filosofía (Platón, Aristóteles). Ejemplo: la tragedia presenta un conflicto de valores ante el público de la ciudad. Aristóteles escribió la Poética sobre trama y personaje. Cuesta leer teatro como espectáculo y no solo como texto. Se conecta con Autores clásicos de la tradición grecolatina y con Estructura en tres actos.
+
+**Evidencia sugerida:** Ficha comparada de una épica y una tragedia con género, recursos y legado
+
 ## Propósito
 Construir una competencia utilizable sobre **Literatura griega: épica, tragedia y filosofía**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

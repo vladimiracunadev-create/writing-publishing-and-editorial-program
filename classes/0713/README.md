@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../roles/asesor-propiedad-intelectual.md)
 
+## Qué se estudia en esta clase
+
+¿Dónde conviene publicar un título y por qué? Cada mercado tiene tamaño, idioma, canales, hábitos de lectura, impuestos y formas de distribución distintos. Ejemplo: un libro de cocina funciona en un país por la tradición culinaria y no en otro. Cuesta obtener datos fiables y evitar generalizar. Las cifras deben provenir de fuentes citadas y vigentes. Se conecta con Metadatos y precios internacionales, con Ferias internacionales de derechos y con Datos, analítica y economía editorial (parte 42).
+
+**Evidencia sugerida:** Análisis comparado de tres mercados para un título con fuentes y decisión justificada
+
 ## Propósito
 Construir una competencia utilizable sobre **Mercados y territorios editoriales**, dentro de la parte «Localización, traducción e internacionalización», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

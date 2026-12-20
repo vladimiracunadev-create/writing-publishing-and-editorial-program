@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se cambia el rumbo de una historia con justicia hacia el lector? Un giro cambia la dirección; una revelación aporta información que recontextualiza; un anticlímax frustra una expectativa de forma deliberada. Todo giro debe estar preparado por pistas anteriores. Ejemplo: descubrir que un aliado informaba al enemigo y reinterpretar escenas previas. Cuesta evitar el truco gratuito. Se conecta con Tensión, suspenso y sorpresa y Narrador fiable y no fiable.
+
+**Evidencia sugerida:** Diseño de un giro con tres pistas previas y relectura del antes
+
 ## Propósito
 Construir una competencia utilizable sobre **Giros, revelaciones y anticlímax**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

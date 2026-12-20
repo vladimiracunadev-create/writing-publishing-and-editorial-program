@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se incorporan imágenes sin problemas técnicos ni legales? La clase trata resolución, formato y modo de color de las imágenes, la numeración y los pies de figura, y la gestión de permisos y créditos, incluidas licencias abiertas y obras con derechos. Un ejemplo: una guía con diez fotos cuyo permiso de uso se registra en una tabla con fuente y condiciones. Cuesta asumir que encontrar una imagen en línea no equivale a poder usarla; depende de la licencia y de la ley aplicable, y no es asesoría legal. Se conecta con la parte 36, Propiedad intelectual y derechos.
+
+**Evidencia sugerida:** Tabla de ilustraciones con fuente, licencia, resolución y crédito.
+
 ## Propósito
 Construir una competencia utilizable sobre **Ilustraciones, figuras y permisos**, dentro de la parte «Construcción integral de un libro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

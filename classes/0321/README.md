@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo escribe quien viene de territorios colonizados? Estas obras revisan el legado del colonialismo, la lengua del colonizador, la identidad y la memoria. Chinua Achebe con Todo se desmorona (1958) es un ejemplo central; el estudio crítico de Edward Said sobre el orientalismo (1978) influyó en el campo. Cuesta evitar generalizaciones sobre contextos muy distintos. Se conecta con Literatura africana, Literatura de la diáspora y Literatura africana, asiática y árabe contemporánea.
+
+**Evidencia sugerida:** Ficha de una obra poscolonial con contexto histórico, lengua y tema principal
+
 ## Propósito
 Construir una competencia utilizable sobre **Literatura poscolonial**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

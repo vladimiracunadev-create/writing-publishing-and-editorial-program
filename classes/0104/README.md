@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿Para qué sirve que alguien hable en un texto? El diálogo hace avanzar la acción, muestra carácter y crea tensión; no copia la conversación real, que está llena de repeticiones. Ejemplo: dos hermanos discuten por una receta cuando en realidad hablan de una herencia. Cuesta evitar que los personajes expliquen lo que ambos ya saben solo para informar al lector. Se trabaja la puntuación del diálogo en español y las acotaciones. Se enlaza con Subtexto y sugerencia y con Voz del personaje, de Narrativa, storytelling y personajes.
+
+**Evidencia sugerida:** Diálogo de una página con propósito de cada intervención anotado
+
 ## Propósito
 Construir una competencia utilizable sobre **Diálogo: función, ritmo y subtexto**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../roles/asesor-propiedad-intelectual.md)
 
+## Qué se estudia en esta clase
+
+¿Qué hace una persona que traduce literatura? Lee a fondo, entiende voz, ritmo y referencias, y reconstruye todo eso en otro idioma sin copiar la estructura de la fuente. Ejemplo: un chiste que no funciona palabra por palabra obliga a buscar otro equivalente. Cuesta aceptar que no hay traducción única y que cada decisión tiene un costo. Se conecta con Traducir ficción, con Traducir no ficción y textos técnicos y con Ética de la traducción: fidelidad y visibilidad del traductor.
+
+**Evidencia sugerida:** Comparación comentada de un fragmento con dos traducciones publicadas, con tres decisiones analizadas
+
 ## Propósito
 Construir una competencia utilizable sobre **Traducción literaria: panorama y oficio**, dentro de la parte «Localización, traducción e internacionalización», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

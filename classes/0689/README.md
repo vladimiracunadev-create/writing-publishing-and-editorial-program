@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Por qué los enlaces dejan de funcionar y cómo se evita? Una dirección web puede cambiar o desaparecer; los identificadores persistentes, como los URN y los DOI, apuntan al objeto mediante un servicio de resolución que se actualiza. Ejemplo: una cita con DOI sigue resolviendo aunque cambie el servidor. Cuesta que alguien mantenga el servicio. Se conecta con ISSN, DOI, ORCID y otros identificadores en la parte 27 y con Bibliotecas digitales y repositorios.
+
+**Evidencia sugerida:** Auditoría de veinte enlaces de un documento, con estado, causa del fallo y alternativa persistente
+
 ## Propósito
 Construir una competencia utilizable sobre **Persistencia de enlaces y URN**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

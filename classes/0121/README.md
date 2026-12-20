@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿Pueden las reglas liberar? Una restricción formal (no usar cierta letra, escribir en cien palabras, usar solo diálogo) obliga a buscar soluciones nuevas. Ejemplo: contar una despedida sin nombrar nunca a quien se va. Los grupos literarios del siglo XX la usaron como método. Cuesta no confundir juego con resultado: la restricción debe servir al texto. Se conecta con Narrativa breve: cuento, microrrelato y flash fiction y con Vanguardias del siglo XX, en Autores, obras y escuelas.
+
+**Evidencia sugerida:** Tres textos breves con tres restricciones distintas y reflexión sobre su efecto
+
 ## Propósito
 Construir una competencia utilizable sobre **Escribir con restricciones**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

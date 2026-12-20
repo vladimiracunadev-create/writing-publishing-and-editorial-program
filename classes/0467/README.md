@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Qué hace un agente y por qué algunas editoriales solo reciben manuscritos por su vía? La clase explica su función: evaluar, preparar y ofrecer obras, negociar contratos y vender derechos, normalmente a cambio de un porcentaje; verificar siempre las condiciones concretas. Un ejemplo: un agente que prepara una propuesta y la envía a tres editoriales a la vez. Cuesta saber que su modelo varía por país y mercado. Se conecta con Editor de adquisiciones y comité de lectura y con la parte 22, Autor profesional y negocio, en Agentes: cómo buscarlos y qué ofrecen.
+
+**Evidencia sugerida:** Esquema de lo que hace un agente, qué cobra y qué ofrece a cada parte.
+
 ## Propósito
 Construir una competencia utilizable sobre **Agente literario**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

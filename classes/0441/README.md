@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo encuentra el lector lo que busca en el libro? La clase distingue la tabla de contenido, que sigue el orden del libro, del índice analítico, que ordena temas alfabéticamente, y explica la paginación: romana para preliminares, arábiga para el cuerpo, y el manejo de páginas en blanco. Un ejemplo: un manual con índice de términos que remite a páginas tras fijar la maqueta. Cuesta que el índice se hace al final y cambia si el texto se mueve. Se relaciona con Bibliografía, glosario y apéndices y con Maquetación: mancha, márgenes y retícula.
+
+**Evidencia sugerida:** Tabla de contenido con paginación y muestra de índice analítico.
+
 ## Propósito
 Construir una competencia utilizable sobre **Índice, tabla de contenido y paginación**, dentro de la parte «Construcción integral de un libro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

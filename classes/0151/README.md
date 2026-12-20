@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Qué cambia cuando hay pocas palabras? En un cuento todo debe contar: una situación, un cambio, un final preciso. El microrrelato condensa en pocas líneas, con elipsis y sugerencia; la flash fiction ocupa un espacio similar con mayor énfasis en el giro. Ejemplo: una historia entera en la escena de una despedida. Cuesta renunciar a lo accesorio. Se relaciona con Escribir con restricciones y Cuento y relato en Géneros y tipos de libros.
+
+**Evidencia sugerida:** Tres textos breves de 100, 500 y 1500 palabras sobre una misma premisa
+
 ## Propósito
 Construir una competencia utilizable sobre **Narrativa breve: cuento, microrrelato y flash fiction**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

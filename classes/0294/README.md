@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Qué se publica y se lee hoy en Chile? Hay narradores de varias generaciones, editoriales independientes y regiones diversas, con temas como memoria, desigualdad, territorio y vida urbana. Ejemplo: novelas de dictadura y posdictadura frente a relatos de la vida cotidiana actual. Cuesta distinguir lo notable de lo mediático. Se usan reseñas, catálogos y premios con fecha de consulta. Se conecta con Manuel Rojas, José Donoso y Roberto Bolaño.
+
+**Evidencia sugerida:** Panorama de cinco obras recientes con ficha, fecha de consulta y comentario
+
 ## Propósito
 Construir una competencia utilizable sobre **Narrativa chilena actual**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

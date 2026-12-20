@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo decir algo sin decirlo? El subtexto es lo que significan las palabras más allá de lo que dicen; la sugerencia deja que el lector complete. Ejemplo: una pareja habla del clima mientras evita nombrar la ruptura. Se necesita confianza en el lector, pero también pistas suficientes. Cuesta no volverse críptico. Se entrena releyendo diálogos y eliminando frases explicativas. Continúa Diálogo: función, ritmo y subtexto y se enlaza con Mostrar y contar y con Motivos y símbolos, de Narrativa, storytelling y personajes.
+
+**Evidencia sugerida:** Diálogo reescrito con el subtexto explicitado aparte en una nota
+
 ## Propósito
 Construir una competencia utilizable sobre **Subtexto y sugerencia**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

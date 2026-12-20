@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
 
+## Qué se estudia en esta clase
+
+¿Qué enseña el fanzine sobre editar con pocos recursos? Es una publicación autogestionada, de bajo costo y tirada pequeña, con fuerte identidad de comunidad. Ejemplo: un fanzine fotocopiado, plegado a mano e intercambiado en ferias. Cuesta decidir qué se gana y qué se pierde al renunciar a canales formales, y recordar que sin cuidado también hay que citar y respetar derechos. Se conecta con Autopublicación y plataformas online (parte 23) y con Diseño de revista.
+
+**Evidencia sugerida:** Maqueta de un fanzine de ocho páginas con plan de impresión, costo y distribución
+
 ## Propósito
 Construir una competencia utilizable sobre **Fanzines y publicación independiente**, dentro de la parte «Revistas y publicaciones seriadas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

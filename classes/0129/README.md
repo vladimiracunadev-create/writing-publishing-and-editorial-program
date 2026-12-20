@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se relacionan la historia principal y las secundarias? La trama es la cadena de causas y efectos; la subtrama es una línea paralela que se cruza con la principal y la enriquece. Ejemplo: mientras una detective persigue a un estafador, su relación con su hija se deteriora y ambos conflictos se tocan en el clímax. Cuesta que la subtrama no sea un relleno desconectado. Se vincula con Conflicto interno y externo y con Serie y sagas: continuidad y arcos.
+
+**Evidencia sugerida:** Gráfico de trama y subtramas de una obra con puntos de cruce
+
 ## Propósito
 Construir una competencia utilizable sobre **Trama y subtrama**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

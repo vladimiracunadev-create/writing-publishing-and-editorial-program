@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se alarga la vida de un objeto de papel? La conservación previene el daño controlando humedad, temperatura, luz, plagas y manipulación; la restauración interviene sobre el daño ya producido. Ejemplo: guardar libros en cajas libres de ácido y evitar el sol directo. Cuesta aceptar que no toda intervención es reversible y que hay casos que requieren profesionales. Se conecta con Tipografía, diseño y producción física (parte 25) y con Gestión de fondos editoriales históricos.
+
+**Evidencia sugerida:** Plan de conservación preventiva de una colección pequeña con riesgos y medidas
+
 ## Propósito
 Construir una competencia utilizable sobre **Preservación física: conservación y restauración**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

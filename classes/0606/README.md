@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md)
 
+## Qué se estudia en esta clase
+
+¿Qué es exactamente un metadato y quién lo usa? La idea central es que son datos sobre el libro, no el libro, y que cada sistema (tienda, biblioteca, buscador) decide qué mostrar según ellos. Ejemplo: una novela con subtítulo mal cargado aparece truncada en una web de ventas y no coincide con el registro de la biblioteca. Suele costar distinguir los metadatos descriptivos, administrativos y técnicos. Se conecta con ISBN: estructura, asignación y errores, que es el identificador más conocido, y con Calidad de metadatos y auditoría, donde se mide cuánto se cumple lo aprendido aquí.
+
+**Evidencia sugerida:** Inventario de metadatos de un libro real, clasificado en descriptivos, administrativos y técnicos
+
 ## Propósito
 Construir una competencia utilizable sobre **Qué son los metadatos y por qué importan**, dentro de la parte «Metadatos, identificadores y descubribilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

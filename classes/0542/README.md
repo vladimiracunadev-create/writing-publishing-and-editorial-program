@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Qué aporta una aplicación de escritura y maquetación de compra única o suscripción para autores independientes? La clase muestra su flujo de importación, plantillas, elementos del libro y exportación a varios formatos, y lo compara con otras opciones. Un ejemplo: preparar una novela con capítulos, página de derechos y exportar archivos para dos tiendas. Cuesta valorar el coste frente a alternativas gratuitas. Verificar precio y funciones vigentes. Se conecta con Vellum y herramientas de maquetación sencillas, con Reedsy Studio y con la parte 23.
+
+**Evidencia sugerida:** Libro de prueba maquetado con plantilla y exportaciones comparadas con otra herramienta.
+
 ## Propósito
 Construir una competencia utilizable sobre **Atticus**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

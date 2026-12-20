@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Qué hace del Quijote una obra fundacional de la novela moderna? Publicado en dos partes (1605 y 1615), combina parodia, metaficción y personajes que cambian en diálogo. Ejemplo: cómo don Quijote y Sancho se influyen mutuamente. El Siglo de Oro incluye también a Lope de Vega, Calderón, Góngora, Quevedo y la picaresca. Cuesta leer el castellano antiguo sin perder el humor. Se usan ediciones anotadas. Se enlaza con Barroco y Siglo de Oro en Literatura mundial y tradiciones.
+
+**Evidencia sugerida:** Ficha del Quijote con tres recursos narrativos y una escena comentada
+
 ## Propósito
 Construir una competencia utilizable sobre **Cervantes y el Siglo de Oro**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

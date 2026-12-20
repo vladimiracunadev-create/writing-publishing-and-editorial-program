@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se guardan y encuentran los archivos de muchos libros? La clase explica los sistemas de gestión de contenidos editoriales y los de gestión de activos digitales, o DAM: versiones, metadatos de archivos, permisos y búsqueda. Un ejemplo: localizar la portada vigente y su licencia de imagen en segundos. Cuesta definir convenciones de nombre y mantenerlas. Se conecta con Bibliotecario/a editorial y documentalista, de la parte 21, con Copias de seguridad y gestión de archivos y con la parte 27.
+
+**Evidencia sugerida:** Esquema de organización de activos con convenciones de nombre, metadatos y permisos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Sistemas de gestión editorial y DAM**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

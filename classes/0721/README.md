@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Qué se puede analizar del sentido de un texto con IA? Se pueden extraer temas, entidades, tono, estructura de argumentos o agrupar pasajes similares. Ejemplo: se agrupan los capítulos de un ensayo por temas y se detecta una repetición. Cuesta no tomar la agrupación como verdad, pues depende del modelo y la instrucción. Se conecta con Lectura crítica y comprensión (parte 5) y con Evaluación y métricas de calidad editorial con IA.
+
+**Evidencia sugerida:** Mapa temático de un texto generado con IA y contrastado con una lectura humana
+
 ## Propósito
 Construir una competencia utilizable sobre **Análisis semántico con IA**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

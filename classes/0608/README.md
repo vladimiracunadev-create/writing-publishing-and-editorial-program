@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md)
 
+## Qué se estudia en esta clase
+
+¿Qué identificador sirve para una revista, un artículo o una persona investigadora? El ISSN identifica publicaciones seriadas, el DOI identifica un objeto digital de forma persistente y el ORCID identifica a una persona autora. Ejemplo: un artículo se cita con su DOI aunque la revista cambie de web. Cuesta entender que identificar no es lo mismo que localizar. Prepara el terreno para Persistencia de enlaces y URN en la parte 30 y para Indexación y visibilidad de revistas en la parte 29, y se contrasta con ISBN: estructura, asignación y errores.
+
+**Evidencia sugerida:** Tabla que asigna el identificador adecuado a cinco objetos editoriales, con justificación
+
 ## Propósito
 Construir una competencia utilizable sobre **ISSN, DOI, ORCID y otros identificadores**, dentro de la parte «Metadatos, identificadores y descubribilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

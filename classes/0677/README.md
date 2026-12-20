@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se pasa de la descripción a un registro que otros sistemas entienden? Se colocan los datos en campos, indicadores y subcampos de MARC. Ejemplo: el título va en un campo propio, con un indicador que dice cuántos caracteres omitir al ordenar. Cuesta recordar la tabla de campos y no equivocar los indicadores. Se apoya en Registros MARC de la parte 27, en Catalogación descriptiva: RDA e ISBD y alimenta Catálogos en línea (OPAC) y descubrimiento.
+
+**Evidencia sugerida:** Tres registros MARC completos y validados de libros de tu colección de práctica
+
 ## Propósito
 Construir una competencia utilizable sobre **Registros MARC en la práctica**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

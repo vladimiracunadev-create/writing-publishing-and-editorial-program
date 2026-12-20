@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Por qué se estudia a Jorge Luis Borges? Sus cuentos, como los de Ficciones (1944) y El Aleph (1949), condensan en pocas páginas ideas sobre el infinito, la identidad y la lectura, con una prosa económica y exacta. Ejemplo: la biblioteca como metáfora del universo. Se estudian su uso de la erudición real e inventada y la construcción del final. Cuesta no copiar su estilo. Se conecta con Narrativa breve: cuento, microrrelato y flash fiction y con Narrador fiable y no fiable.
+
+**Evidencia sugerida:** Ficha de autor con un cuento analizado y un mecanismo reconstruido
+
 ## Propósito
 Construir una competencia utilizable sobre **Borges**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

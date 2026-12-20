@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md)
 
+## Qué se estudia en esta clase
+
+¿Qué cambia cuando pasas de diez títulos a mil? A escala hace falta un sistema: una base maestra, validaciones automáticas, control de versiones, roles y un calendario de actualización. Ejemplo: cambiar el precio de una colección entera sin tocar ficha por ficha. Cuesta resistir la tentación de arreglar a mano en cada canal. Se apoya en Calidad de metadatos y auditoría y en ONIX para libros, y prepara Datos, analítica y economía editorial (parte 42).
+
+**Evidencia sugerida:** Diseño de flujo de metadatos con fuente maestra, validación, responsables y frecuencia
+
 ## Propósito
 Construir una competencia utilizable sobre **Gestión de metadatos a escala**, dentro de la parte «Metadatos, identificadores y descubribilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

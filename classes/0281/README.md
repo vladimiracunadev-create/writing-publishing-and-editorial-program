@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Qué propone Julio Cortázar? En Rayuela (1963) invita a leer la novela en más de un orden y en cuentos como los de Bestiario o Final del juego lo fantástico irrumpe en la vida cotidiana. Ejemplo: un cuento donde la rutina se rompe con un hecho extraño, sin explicarlo. Hay en su obra juego, oralidad y reflexión sobre el lector. Cuesta imitar su ritmo. Se conecta con Estructura no lineal y flashbacks y con Escribir con restricciones.
+
+**Evidencia sugerida:** Ficha de autor con un cuento fantástico analizado y esquema de su estructura
+
 ## Propósito
 Construir una competencia utilizable sobre **Cortázar**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

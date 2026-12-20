@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Qué datos se transcriben del libro y cómo? ISBD fija un orden y una puntuación para la descripción; RDA ofrece instrucciones basadas en elementos y relaciones entre obras, expresiones y manifestaciones. Ejemplo: se toma el título de la portada y la fecha de la página de créditos. Cuesta decidir cuál es la fuente principal y qué hacer con datos contradictorios. Se conecta con Registros MARC en la práctica y con BIBFRAME y datos enlazados en la parte 27.
+
+**Evidencia sugerida:** Descripción completa de un libro con fuente de cada dato y decisiones anotadas
+
 ## Propósito
 Construir una competencia utilizable sobre **Catalogación descriptiva: RDA e ISBD**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

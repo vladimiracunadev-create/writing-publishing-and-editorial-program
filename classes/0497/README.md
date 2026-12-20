@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Agente literario](../../roles/agente-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se aprovecha un evento con lectores? La clase prepara la participación: elegir qué ferias o festivales tienen sentido, solicitar espacio, ensayar una presentación breve, llevar materiales, firmar ejemplares y dar seguimiento después. Un ejemplo: una charla de quince minutos con una lectura de dos minutos y una pregunta al público. Cuesta hablar de la propia obra sin sonar publicitario. Se conecta con la parte 18, Oratoria y entrevista, con Relación con lectores y comunidad y con Prensa y relaciones públicas, de la parte 21.
+
+**Evidencia sugerida:** Guion de presentación de diez minutos y lista de materiales para un evento.
+
 ## Propósito
 Construir una competencia utilizable sobre **Ferias, festivales y presentaciones**, dentro de la parte «Autor profesional y negocio», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Agente literario](../../roles/agente-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Qué derechos puede vender o conservar un autor además de la edición principal? La clase distingue derechos de traducción, audiolibro, adaptación audiovisual, ediciones de bolsillo, club de lectores, extractos y formato digital, y explica la lógica de cederlos por separado, por territorio y por plazo. Un ejemplo: un autor que cede la edición en papel pero conserva el audiolibro. Cuesta seguir qué se cedió y a quién. Se conecta con Responsable de derechos, de la parte 21, con Contratos: cláusulas clave y con la parte 36.
+
+**Evidencia sugerida:** Inventario de derechos de una obra con estado, titular, territorio y plazo.
+
 ## Propósito
 Construir una competencia utilizable sobre **Derechos y licencias subsidiarias**, dentro de la parte «Autor profesional y negocio», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

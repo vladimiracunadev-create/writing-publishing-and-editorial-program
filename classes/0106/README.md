@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿Desde dónde se cuenta y a qué distancia? El punto de vista define quién narra (yo, tú, él) y cuánto sabe; la distancia, cuán cerca del pensamiento del personaje se coloca la cámara. Ejemplo: una misma pelea contada desde quien la causó, desde un testigo o desde un narrador que lo sabe todo. El error clásico es saltar de mirada sin querer. Se verifica fragmento por fragmento. Prepara Narrador fiable y no fiable y Narración coral y multiperspectiva, de Narrativa, storytelling y personajes.
+
+**Evidencia sugerida:** Un fragmento reescrito en tres puntos de vista con tabla de diferencias
+
 ## Propósito
 Construir una competencia utilizable sobre **Punto de vista y distancia narrativa**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

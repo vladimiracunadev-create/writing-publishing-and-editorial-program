@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Qué ayuda ofrece la IA en la promoción de un libro? Puede redactar borradores de textos de ventas, publicaciones y correos, o segmentar mensajes. Ejemplo: genera diez titulares para un boletín y se elige uno tras revisarlo. Cuesta evitar el tono genérico, las promesas falsas y el uso de datos personales sin base. Se conecta con Marketing del libro y comunidad (parte 40) y con Sinopsis, texto de ventas y SEO en la parte 27.
+
+**Evidencia sugerida:** Campaña breve con textos generados, revisados, corregidos y con registro de cambios
+
 ## Propósito
 Construir una competencia utilizable sobre **Marketing con IA**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

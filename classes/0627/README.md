@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md)
 
+## Qué se estudia en esta clase
+
+Recibes un feed ONIX con errores sembrados: un ISBN con dígito erróneo, un precio sin moneda, una fecha imposible, una clasificación inexistente y una afirmación de accesibilidad sin sustento. Tu tarea es localizar cada fallo, explicar su efecto en un canal y corregirlo. Criterio de aceptación: el archivo vuelve a validar y el informe justifica cada cambio. Cuesta no arreglar lo que no entiendes. Aplica ONIX para libros, Calidad de metadatos y auditoría y Metadatos para librerías y distribuidores.
+
+**Evidencia sugerida:** Feed ONIX corregido más informe con cada error, su causa y su corrección
+
 ## Propósito
 Construir una competencia utilizable sobre **Simulador: corregir un feed ONIX defectuoso**, dentro de la parte «Metadatos, identificadores y descubribilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

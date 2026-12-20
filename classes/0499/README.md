@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Agente literario](../../roles/agente-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se manejan las críticas y la presencia en medios? La clase explica cómo solicitar reseñas de manera ética, cómo responder a críticas sin discutir, qué hacer ante una reseña injusta y por qué no se compran reseñas. Un ejemplo: agradecer una reseña crítica sin responder en público y usarla para revisar un punto. Cuesta tomar distancia emocional. Se conecta con Prensa y relaciones públicas, de la parte 21, con la parte 43, Crítica y teoría literaria, y con la parte 48, Ética, sostenibilidad y responsabilidad editorial.
+
+**Evidencia sugerida:** Protocolo de reseñas con solicitud, respuesta a críticas y reglas éticas propias.
+
 ## Propósito
 Construir una competencia utilizable sobre **Reseñas, prensa y reputación**, dentro de la parte «Autor profesional y negocio», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

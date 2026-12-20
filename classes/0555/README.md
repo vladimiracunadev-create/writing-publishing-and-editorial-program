@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se coordinan tareas, plazos y responsables de un libro? La clase compara herramientas de tableros, bases y listas: Notion, Trello y Airtable, y diseña un flujo de estados, desde manuscrito recibido hasta publicado. Un ejemplo: un tablero con una tarjeta por título y listas por etapa. Cuesta evitar sobrecargar el sistema. Verificar planes y condiciones vigentes. Se conecta con Calendario de producción y Editor de producción y gestor de proyectos, de la parte 21, y con la parte 38.
+
+**Evidencia sugerida:** Tablero de proyecto con estados, responsables y fechas para un título de prueba.
+
 ## Propósito
 Construir una competencia utilizable sobre **Gestión de proyectos editoriales: Notion, Trello, Airtable**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

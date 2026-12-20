@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Agente literario](../../roles/agente-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se trabaja por encargo con clientes? La clase trata propuestas, presupuestos, contratos de servicios, plazos, rondas de cambios, derechos sobre el texto y cómo decir que no a un encargo inviable. Un ejemplo: un presupuesto por proyecto con alcance cerrado y dos rondas de revisión incluidas. Cuesta valorar el propio trabajo sin cifras de referencia universales. Se conecta con la parte 2, Fundamentos de escritura, con Ingresos del autor: regalías, becas, talleres, charlas y con la parte 48 para encargos con dilemas éticos.
+
+**Evidencia sugerida:** Modelo de presupuesto y contrato de servicios con alcance, plazos y revisiones.
+
 ## Propósito
 Construir una competencia utilizable sobre **Escribir como oficio freelance**, dentro de la parte «Autor profesional y negocio», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

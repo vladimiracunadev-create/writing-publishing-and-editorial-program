@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se gestiona la llegada de originales? La clase describe el circuito: convocatoria o recepción, registro, primera lectura, informes, comité, decisión y respuesta al autor. Un ejemplo: una editorial que responde a cada envío con un plazo claro y un criterio, aunque la respuesta sea negativa. Cuesta responder con respeto y sin prometer lo que no se puede cumplir. Se conecta con Editor de adquisiciones y comité de lectura, con Propuesta de libro y carta a editoriales de la parte 22 y con el Contrato de edición.
+
+**Evidencia sugerida:** Protocolo de recepción de originales con plazos, formularios y modelo de respuesta.
+
 ## Propósito
 Construir una competencia utilizable sobre **Recepción de manuscritos y comité**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

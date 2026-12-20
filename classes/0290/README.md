@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo narra José Donoso lo siniestro y lo social? Autor chileno de Coronación (1957) y El obsceno pájaro de la noche (1970), exploró la decadencia de las clases altas, lo grotesco y la identidad fragmentada. Ejemplo: una casa que concentra tensiones sociales. Su estilo es denso y difícil. Participó en el Boom como figura vinculada y a la vez crítica. Cuesta la lectura de El obsceno pájaro de la noche. Se conecta con Boom latinoamericano y Narrador fiable y no fiable.
+
+**Evidencia sugerida:** Ficha de autor con análisis de un recurso narrativo y su efecto en el lector
+
 ## Propósito
 Construir una competencia utilizable sobre **José Donoso**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

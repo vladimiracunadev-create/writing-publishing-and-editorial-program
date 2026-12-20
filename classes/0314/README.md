@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se escribe en un tiempo de contraste y artificio? El Barroco busca el efecto, el ingenio y el contraste entre ilusión y desengaño. En España, el Siglo de Oro reúne a Cervantes, Lope de Vega, Calderón, Góngora y Quevedo; en América, destaca Sor Juana Inés de la Cruz. Ejemplo: un soneto que juega con la brevedad de la vida. Cuesta la densidad de las imágenes. Se conecta con Cervantes y el Siglo de Oro en Autores, obras y escuelas.
+
+**Evidencia sugerida:** Ficha de movimiento con rasgos, autores y un poema comentado
+
 ## Propósito
 Construir una competencia utilizable sobre **Barroco y Siglo de Oro**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

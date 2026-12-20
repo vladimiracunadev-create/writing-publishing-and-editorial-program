@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se construye una base de notas conectadas para investigar y escribir? La clase explica notas en Markdown, enlaces internos, etiquetas, plantillas y gráfico de relaciones, y cómo se usan en no ficción o en construcción de mundos. Un ejemplo: una nota por fuente que enlaza a los capítulos donde se usa. Cuesta mantener el orden cuando crece el número de notas. Los datos quedan en archivos locales de texto. Se conecta con Markdown, con la parte 33, Investigación y documentación, y con Control de versiones con Git para textos.
+
+**Evidencia sugerida:** Bóveda de notas con diez fuentes enlazadas a un esquema de capítulos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Obsidian**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

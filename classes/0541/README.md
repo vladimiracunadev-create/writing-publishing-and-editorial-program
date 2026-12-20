@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Qué ofrece un editor en línea pensado para producir libros? La clase estudia un entorno que combina escritura, maquetación básica y exportación a formatos de libro, con sus plantillas y límites de personalización. Un ejemplo: subir un manuscrito, elegir un estilo y exportar EPUB y PDF. Cuesta comprobar qué libertad real ofrece. Verificar funciones y condiciones vigentes en el sitio oficial. Se conecta con Atticus, con Vellum y herramientas de maquetación sencillas y con la parte 23, Autopublicación y plataformas online.
+
+**Evidencia sugerida:** Libro de prueba exportado a EPUB y PDF con nota de límites detectados.
+
 ## Propósito
 Construir una competencia utilizable sobre **Reedsy Studio**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

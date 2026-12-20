@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se ordena un libro que informa, explica o argumenta? La clase compara estructuras: por tema, cronológica, por problema y solución, o por casos, y explica cómo guían al lector los títulos, los resúmenes y las llamadas. Un ejemplo: una guía práctica que pasa de cinco capítulos temáticos a un recorrido por etapas porque el lector la consulta con una tarea en mente. Cuesta equilibrar profundidad y navegabilidad. Se conecta con la parte 12, Artículos, ensayo y no ficción, y con Índice, tabla de contenido y paginación.
+
+**Evidencia sugerida:** Esquema de capítulos de un libro de no ficción con el itinerario del lector.
+
 ## Propósito
 Construir una competencia utilizable sobre **Estructura de un libro de no ficción**, dentro de la parte «Construcción integral de un libro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

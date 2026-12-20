@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md)
 
+## Qué se estudia en esta clase
+
+¿Qué debe decir cada cara externa del libro y qué conviene dejar fuera? La clase analiza el título, el subtítulo, el nombre del autor, el texto de contraportada, la biografía de solapa y los elementos comerciales como código de barras o recomendaciones. Un ejemplo: reducir una contraportada de doscientas palabras a un gancho, un resumen breve y una frase de reseña verificable. Cuesta resumir sin destripar ni exagerar. Se conecta con Diseño de cubierta y con la parte 40, Marketing del libro y comunidad.
+
+**Evidencia sugerida:** Textos de portada, contraportada y solapas redactados y revisados.
+
 ## Propósito
 Construir una competencia utilizable sobre **Portada, contraportada y solapas**, dentro de la parte «Construcción integral de un libro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se describe un movimiento literario sin caricaturizarlo? Una ficha de movimiento recoge fechas aproximadas, lugares, contexto histórico, rasgos, figuras, obras clave, controversias y relaciones con otros movimientos. Ejemplo: una ficha de Vanguardias del siglo XX que distingue ramas. Cuesta aceptar límites difusos. Se enfatiza la fecha de consulta y las fuentes. Se conecta con Atlas: cómo construir una ficha de autor y con Atlas de tradiciones, textos y movimientos.
+
+**Evidencia sugerida:** Ficha de movimiento con rasgos, figuras, obras, polémicas y fuentes
+
 ## Propósito
 Construir una competencia utilizable sobre **Atlas: cómo construir una ficha de movimiento**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

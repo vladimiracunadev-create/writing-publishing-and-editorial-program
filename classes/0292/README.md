@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Por qué es tan leída Isabel Allende? Autora chilena de La casa de los espíritus (1982), su obra combina historia familiar, política y elementos fantásticos con una narración clara y accesible. Es una de las escritoras en español más traducidas. Ejemplo: una saga familiar que sigue varias generaciones. Hay debates sobre su relación con el realismo mágico y con la crítica académica. Cuesta separar éxito de valoración. Se conecta con Serie y sagas: continuidad y arcos y Literatura de mujeres.
+
+**Evidencia sugerida:** Ficha de autora con análisis de una saga familiar y datos de circulación verificados
+
 ## Propósito
 Construir una competencia utilizable sobre **Isabel Allende**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

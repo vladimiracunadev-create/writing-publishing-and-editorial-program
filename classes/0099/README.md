@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se pasa de una intuición a un proyecto que se pueda explicar? Una idea es un punto de partida; una premisa dice quién quiere qué y qué lo impide; una propuesta la presenta a un lector, un editor o un encargante. Ejemplo: «un cartero rural debe entregar una carta que nadie quiere recibir» ya contiene deseo y obstáculo. Cuesta renunciar a ideas bonitas pero sin conflicto. La clase prepara el terreno para Investigación previa a escribir y para Planificación: esquema, mapa y tratamiento, y se retoma en Qué es una historia: acontecimiento, conflicto y cambio.
+
+**Evidencia sugerida:** Ficha de premisa de una página y propuesta de cinco líneas
+
 ## Propósito
 Construir una competencia utilizable sobre **Idea, premisa y propuesta**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

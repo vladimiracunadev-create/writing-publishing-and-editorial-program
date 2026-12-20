@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Qué mantiene al lector pendiente? La tensión nace de la incertidumbre sobre algo que importa; el suspenso, de saber algo que el personaje ignora; la sorpresa, de un dato que reorienta lo anterior. Ejemplo clásico: mostrar una bomba bajo la mesa, y luego una conversación trivial. Cuesta dosificar información sin hacer trampa. Se trabaja con Ritmo y estructura del capítulo y se enlaza con Giros, revelaciones y anticlímax.
+
+**Evidencia sugerida:** Escena reescrita en suspenso y en sorpresa, con nota sobre qué cambia
+
 ## Propósito
 Construir una competencia utilizable sobre **Tensión, suspenso y sorpresa**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

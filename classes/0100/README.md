@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿Cuánto hay que saber antes de escribir y cómo se registra? Investigar sirve para evitar errores factuales, encontrar detalles verosímiles y descubrir la historia. Ejemplo: quien escribe sobre una panadería consulta horarios, herramientas y jerga, pero también conversa con un panadero. El riesgo habitual es investigar sin fin para no escribir, o volcar todo lo aprendido en el texto. Se enseña a llevar un cuaderno de fuentes y a decidir qué entra. Se conecta con Idea, premisa y propuesta y con la distinción entre fuente primaria y secundaria vista en Lectura crítica y comprensión.
+
+**Evidencia sugerida:** Cuaderno de investigación con fuentes anotadas y diez detalles útiles
+
 ## Propósito
 Construir una competencia utilizable sobre **Investigación previa a escribir**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

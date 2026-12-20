@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo compra una biblioteca y qué necesita una editorial para venderle? Las compras pasan por catálogos, proveedores y licitaciones; los libros digitales se suelen licenciar con condiciones de uso. Ejemplo: una biblioteca pide un libro con descuento por volumen y metadatos listos para catalogar. Cuesta conocer procesos y plazos de cada país. Las condiciones comerciales cambian: verificar vigencia. Se conecta con Cadena de suministro, distribución y ventas (parte 39).
+
+**Evidencia sugerida:** Dossier de oferta de una editorial para bibliotecas con catálogo, metadatos, precios y licencias
+
 ## Propósito
 Construir una competencia utilizable sobre **Bibliotecas y editoriales: compras y licencias**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

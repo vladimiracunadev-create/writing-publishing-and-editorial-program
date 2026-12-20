@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se decide con qué programas trabajar sin dejarse llevar por la moda? La clase propone criterios: qué producto final necesitas, quién colabora, qué formatos aceptan los destinos, coste, curva de aprendizaje, dependencia de un proveedor y salida de datos. Un ejemplo: comparar dos flujos para una novela, uno con un solo programa y otro con texto plano y maquetación aparte. Cuesta separar lo que te gusta de lo que tu proyecto necesita. Se conecta con Automatización editorial: macros, scripts y plantillas y con Copias de seguridad y gestión de archivos.
+
+**Evidencia sugerida:** Matriz de decisión con criterios ponderados y flujo de trabajo elegido para un proyecto.
+
 ## Propósito
 Construir una competencia utilizable sobre **Elegir herramientas: criterios y flujo de trabajo**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se da a conocer a un personaje? La directa lo describe o lo califica (el narrador dice que es tímido); la indirecta lo revela por acciones, elecciones, objetos, palabras y la reacción de otros. Ejemplo: mostrar generosidad dejando que pague un café a un desconocido sin que nadie lo vea. Cuesta no depender de adjetivos. Se enlaza con Mostrar y contar del bloque anterior y con Voz del personaje.
+
+**Evidencia sugerida:** Presentación de un personaje en 300 palabras solo con caracterización indirecta
+
 ## Propósito
 Construir una competencia utilizable sobre **Caracterización directa e indirecta**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

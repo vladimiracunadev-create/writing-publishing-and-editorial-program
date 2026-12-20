@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md)
 
+## Qué se estudia en esta clase
+
+¿Qué pide cada plataforma y qué se debe preparar antes? Las plataformas de autopublicación piden título, subtítulo, serie, autoría, descripción, categorías, palabras clave, derechos, precios por territorio y datos del archivo. Ejemplo: un subtítulo con palabras de relleno puede ser rechazado por incumplir normas. Cuesta mantener coherencia entre plataformas con campos distintos. Las condiciones cambian, así que hay que verificar vigencia. Se relaciona con Autopublicación y plataformas online (parte 23) y con Metadatos para librerías y distribuidores.
+
+**Evidencia sugerida:** Ficha maestra y tabla de equivalencias campo a campo para dos plataformas
+
 ## Propósito
 Construir una competencia utilizable sobre **Metadatos para plataformas de autopublicación**, dentro de la parte «Metadatos, identificadores y descubribilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

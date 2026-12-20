@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
 
+## Qué se estudia en esta clase
+
+¿Cada cuánto sale y cómo se numera? La periodicidad es el ritmo de salida; el número es cada entrega; el volumen agrupa varios números, normalmente de un año. Ejemplo: una revista semestral publica dos números por volumen. Cuesta elegir un ritmo que el equipo pueda sostener y numerar de forma coherente para que quien cita encuentre el ejemplar. Se conecta con Convocatorias y calendarios y con Archivo y preservación de números anteriores.
+
+**Evidencia sugerida:** Esquema de periodicidad y numeración para tres años, con fechas y un plan de contingencia
+
 ## Propósito
 Construir una competencia utilizable sobre **Periodicidad, números y volúmenes**, dentro de la parte «Revistas y publicaciones seriadas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Qué necesita saber el autor sobre el mundo donde ocurre su historia? Lugares, reglas sociales, economía, creencias, historia y vida cotidiana. No todo se muestra: se conoce más de lo que se cuenta. Ejemplo: un pueblo minero donde el calendario se rige por los turnos. Cuesta evitar el volcado de información. Se usa la técnica de detalle significativo. Prepara Worldbuilding de fantasía y ciencia ficción y Ambientación y atmósfera.
+
+**Evidencia sugerida:** Ficha de mundo con diez reglas y tres detalles de vida cotidiana
+
 ## Propósito
 Construir una competencia utilizable sobre **Construcción de mundo**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

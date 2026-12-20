@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md)
 
+## Qué se estudia en esta clase
+
+¿Qué datos hacen que una biblioteca pueda adquirir y catalogar tu libro? Las bibliotecas esperan datos claros de título, autoría, edición, páginas, materia y, en muchos países, el depósito legal. Ejemplo: una página de créditos ordenada acelera la catalogación. Cuesta entender que la biblioteca puede describir el libro de otra forma que la tienda. Se conecta con Registros MARC, con Depósito legal y bibliotecas nacionales en la parte 30 y con Clasificaciones temáticas: BISAC, Thema, CDU, Dewey.
+
+**Evidencia sugerida:** Página de créditos revisada con los datos que una biblioteca necesita para catalogar
+
 ## Propósito
 Construir una competencia utilizable sobre **Metadatos para bibliotecas**, dentro de la parte «Metadatos, identificadores y descubribilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

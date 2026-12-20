@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../roles/asesor-propiedad-intelectual.md)
 
+## Qué se estudia en esta clase
+
+Dado un título con su ficha y un presupuesto, debes planificar un lanzamiento simultáneo en tres idiomas, uno de ellos con escritura distinta. Tienes que decidir quién traduce, cómo se revisa, qué derechos y metadatos se necesitan, qué tipografía y qué calendario. Criterio de aceptación: no hay conflictos de fechas, derechos ni costos, y cada decisión está justificada. Cuesta coordinar tiempos. Aplica Revisión de traducción y cotejo, Metadatos y precios internacionales y Tipografía multilingüe y codificación Unicode.
+
+**Evidencia sugerida:** Plan de lanzamiento en tres idiomas con calendario, presupuesto, derechos, metadatos y riesgos
+
 ## Propósito
 Construir una competencia utilizable sobre **Simulador: lanzar un título en tres idiomas**, dentro de la parte «Localización, traducción e internacionalización», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

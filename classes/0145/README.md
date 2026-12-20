@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Hasta qué punto podemos creer a quien narra? Un narrador fiable ofrece información verificable; uno no fiable miente, se engaña, omite o interpreta mal. Ejemplo: alguien cuenta su inocencia, pero los detalles lo contradicen. Cuesta sostener la ambigüedad y dar al lector pistas justas. Se apoya en Punto de vista y distancia narrativa y se conecta con Giros, revelaciones y anticlímax.
+
+**Evidencia sugerida:** Fragmento narrado por un narrador no fiable con lista de pistas disponibles
+
 ## Propósito
 Construir una competencia utilizable sobre **Narrador fiable y no fiable**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

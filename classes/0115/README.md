@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo elegir la palabra justa? La precisión no es usar palabras raras, sino la que corresponde al matiz, al registro y al contexto. Ejemplo: distinguir entre «caminar», «arrastrarse» y «deambular». Se revisan verbos débiles, adverbios en -mente y sustantivos genéricos como «cosa». Cuesta no confundir precisión con adorno. Se usa el diccionario como herramienta de trabajo. Se relaciona con Semántica, pragmática y registro y con Descripción: detalle, selección y economía.
+
+**Evidencia sugerida:** Párrafo con veinte sustituciones léxicas justificadas en una tabla de antes y después
+
 ## Propósito
 Construir una competencia utilizable sobre **Precisión léxica**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

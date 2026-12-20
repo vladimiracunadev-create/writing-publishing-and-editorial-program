@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Hay otras maneras de organizar una historia? El esquema de cinco actos, usado en el teatro clásico, divide en exposición, ascenso, clímax, descenso y desenlace. El kishōtenketsu, de tradición del extremo oriente, presenta, desarrolla, introduce un giro sin conflicto central y concilia. El mosaico junta fragmentos que adquieren sentido en conjunto. Ejemplo: un relato donde el giro es un cambio de perspectiva y no un enfrentamiento. Cuesta salir del molde conflicto-clímax. Amplía Estructura en tres actos y Viaje del héroe y monomito.
+
+**Evidencia sugerida:** Una misma anécdota esbozada en tres estructuras distintas con comparación
+
 ## Propósito
 Construir una competencia utilizable sobre **Estructuras alternativas: en cinco actos, kishōtenketsu, mosaico**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

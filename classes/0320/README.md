@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Qué cambia con la narrativa posmoderna? Desconfía de los grandes relatos, mezcla géneros, usa la ironía, la metaficción y el pastiche. Autores como Calvino, Pynchon, Eco o Auster ilustran enfoques variados. Ejemplo: una novela que comenta su propia construcción. El término es discutido y se usa con distintos sentidos. Cuesta definirla sin caer en un listado de rasgos. Se conecta con Cervantes y el Siglo de Oro por su juego metaficcional y con Narrador fiable y no fiable.
+
+**Evidencia sugerida:** Ficha de movimiento con rasgos, autores y una obra con recursos metaficcionales
+
 ## Propósito
 Construir una competencia utilizable sobre **Literatura posmoderna**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

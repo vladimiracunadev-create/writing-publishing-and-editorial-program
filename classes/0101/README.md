@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿Conviene planificar o escribir a ciegas? Esta clase presenta tres herramientas: el esquema (lista ordenada de escenas), el mapa (relaciones visuales entre personajes, lugares y hechos) y el tratamiento (resumen narrado en prosa del texto completo). Ejemplo: un tratamiento de dos páginas revela que el segundo tercio no tiene conflicto. Cuesta aceptar que un plan cambia mientras se escribe, y que eso no lo invalida. Prepara Escribir escenas y bloques y anticipa Estructura en tres actos y Proyecto: sinopsis y escaleta de una novela, de Narrativa, storytelling y personajes.
+
+**Evidencia sugerida:** Esquema por escenas y tratamiento de dos páginas de un proyecto propio
+
 ## Propósito
 Construir una competencia utilizable sobre **Planificación: esquema, mapa y tratamiento**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

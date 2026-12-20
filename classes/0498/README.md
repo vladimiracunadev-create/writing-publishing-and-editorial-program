@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Agente literario](../../roles/agente-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se construye una relación duradera con quienes te leen? La clase trata el contacto directo mediante boletín, clubes de lectura, redes y eventos, con atención a la privacidad y a los límites personales. Un ejemplo: un boletín mensual que comparte avances y lecturas, no solo anuncios de venta. Cuesta mantener una conversación honesta con límites sanos. Se conecta con Plataforma de autor: sitio, boletín y redes, con Community manager editorial, de la parte 21, y con la parte 34, Psicología del lector.
+
+**Evidencia sugerida:** Plan de comunicación con lectores con canal, frecuencia, tipos de contenido y reglas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Relación con lectores y comunidad**, dentro de la parte «Autor profesional y negocio», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

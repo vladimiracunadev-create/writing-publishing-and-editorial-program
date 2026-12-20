@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se cuenta con varios narradores o puntos de vista? Se alternan voces que ven el mismo hecho o hechos distintos que se unen. Requiere distinguir voces, equilibrar el peso de cada una y organizar la entrega de información. Ejemplo: un accidente visto por cuatro testigos. Cuesta evitar la repetición y mantener la tensión. Se conecta con Relaciones entre personajes y Estructura no lineal y flashbacks.
+
+**Evidencia sugerida:** Esquema de una narración con cuatro voces y qué aporta cada una
+
 ## Propósito
 Construir una competencia utilizable sobre **Narración coral y multiperspectiva**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

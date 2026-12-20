@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se pasa de una idea suelta a un manuscrito que otros puedan leer y producir? La clase propone etapas: concepto, esquema, borradores, revisión y cierre del texto, con un criterio para decidir cuándo el manuscrito está final y se congela. Un ejemplo: un autor que entrega el archivo con capítulos mezclados en tres versiones y pierde semanas aclarándolo. Cuesta aceptar que cerrar el texto antes de maquetar ahorra trabajo. Se apoya en Corrección y edición profesional y prepara Estructura de un libro de ficción y el resto del bloque.
+
+**Evidencia sugerida:** Manuscrito congelado con registro de versiones y fecha de cierre.
+
 ## Propósito
 Construir una competencia utilizable sobre **De la idea al manuscrito final**, dentro de la parte «Construcción integral de un libro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Quién compra, vende y controla los derechos de las obras? La clase explica la gestión de derechos de traducción, de adaptaciones y de formatos, el seguimiento de contratos, plazos y reversiones, y la relación con agentes y ferias. Un ejemplo: la editorial vende los derechos de traducción de un título a otro país con una duración limitada. Cuesta llevar el control de qué derechos están disponibles y cuáles no. Se conecta con Contrato de edición, con la parte 36, Propiedad intelectual y derechos, y con Derechos y licencias subsidiarias, de la parte 22.
+
+**Evidencia sugerida:** Registro de derechos de tres títulos con territorio, idioma, plazo y estado.
+
 ## Propósito
 Construir una competencia utilizable sobre **Responsable de derechos**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

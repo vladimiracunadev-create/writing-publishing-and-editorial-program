@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se desarrollan estos géneros en distintas culturas? Desde relatos antiguos de viajes extraordinarios hasta Frankenstein, Verne, Wells, Le Guin, Tolkien, y autores de América Latina, Asia y África. Ejemplo: obras que usan lo fantástico o lo futuro para hablar de política, de tecnología o de identidad, y que cambian de forma según la tradición donde nacen. Se estudia qué preguntas hace cada cultura a través de estos géneros. Cuesta no reducirlos a modelos anglosajones. Se conecta con Worldbuilding de fantasía y ciencia ficción y con Romanticismo.
+
+**Evidencia sugerida:** Ficha comparada de dos obras de culturas distintas con mundo, reglas y tema
+
 ## Propósito
 Construir una competencia utilizable sobre **Ciencia ficción y fantasía en el mundo**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

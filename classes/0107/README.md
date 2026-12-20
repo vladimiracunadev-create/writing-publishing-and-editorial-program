@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿En qué tiempo se cuenta y cómo se maneja el paso del tiempo? Se estudian el pretérito, el presente narrativo y sus efectos, y los recursos para resumir años en una frase o dilatar un segundo en una página. Ejemplo: un accidente narrado en presente se siente inmediato; en pretérito, recordado. Cuesta mantener la coherencia verbal en saltos temporales. Se apoya en lo aprendido en Lengua: gramática, ortografía y puntuación y alimenta Estructura no lineal y flashbacks, de Narrativa, storytelling y personajes.
+
+**Evidencia sugerida:** Fragmento narrado en dos tiempos verbales con nota sobre el efecto
+
 ## Propósito
 Construir una competencia utilizable sobre **Tiempo verbal y manejo del tiempo**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

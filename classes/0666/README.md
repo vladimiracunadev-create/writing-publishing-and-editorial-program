@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se sostiene una publicación periódica por correo o web? Un boletín tiene una promesa clara, un ritmo constante, un formato ligero y una lista de suscripción que se cuida. Ejemplo: un boletín quincenal con tres recomendaciones comentadas y una nota breve de la editora. Cuesta mantener la regularidad y respetar la privacidad de las personas suscriptoras. Se conecta con Marketing del libro y comunidad (parte 40) y con Financiamiento, suscripciones y publicidad.
+
+**Evidencia sugerida:** Boletín piloto de tres números con promesa, formato y política de privacidad
+
 ## Propósito
 Construir una competencia utilizable sobre **Newsletters y boletines**, dentro de la parte «Revistas y publicaciones seriadas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

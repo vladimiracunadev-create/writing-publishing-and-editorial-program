@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se envía la ficha de un libro a muchos clientes sin reescribirla? ONIX es un estándar XML para describir productos del comercio del libro: cada título es un producto con bloques de descripción, colecciones, derechos, suministro y precio. Ejemplo: una editorial envía un feed ONIX semanal a su distribuidor. Lo que suele costar es leer la estructura anidada y las listas de códigos, que se actualizan por versión. Se conecta con Metadatos para librerías y distribuidores y es la base del Simulador: corregir un feed ONIX defectuoso.
+
+**Evidencia sugerida:** Registro ONIX de un título leído y anotado, con cada bloque identificado
+
 ## Propósito
 Construir una competencia utilizable sobre **ONIX para libros**, dentro de la parte «Metadatos, identificadores y descubribilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

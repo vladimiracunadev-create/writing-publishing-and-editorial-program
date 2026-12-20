@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo pasar de una escena, un lugar o un tiempo a otro sin perder al lector? Las transiciones pueden ser explícitas (al día siguiente), por objeto, por eco de una palabra o por corte limpio. Ejemplo: una escena termina con una puerta cerrada y la siguiente empieza con otra puerta, en otra casa. Cuesta decidir cuándo el corte seco funciona mejor que la explicación. Se conecta con Ritmo y estructura del capítulo, con Escena y secuencia y con Estructura no lineal y flashbacks.
+
+**Evidencia sugerida:** Texto con cinco transiciones de tipos distintos, cada una justificada
+
 ## Propósito
 Construir una competencia utilizable sobre **Transiciones y conexión entre partes**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

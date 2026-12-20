@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Qué debe incluir una ficha de autor útil? Datos verificados (vida y obra), contexto, temas, técnicas, recepción, obras clave con edición usada y citas breves con página. Ejemplo: una ficha que separe hecho documentado de interpretación propia. Cuesta no mezclar biografía con juicio. Se reutiliza para el proyecto final. Se conecta con Atlas: cómo construir una ficha de obra y con Cómo estudiar a un autor sin copiarlo.
+
+**Evidencia sugerida:** Plantilla de ficha de autor rellenada con un caso real y fuentes anotadas
+
 ## Propósito
 Construir una competencia utilizable sobre **Atlas: cómo construir una ficha de autor**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

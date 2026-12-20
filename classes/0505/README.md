@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Agente literario](../../roles/agente-literario.md)
 
+## Qué se estudia en esta clase
+
+Esta clase integra el bloque. Se entrega un plan escalonado: metas anuales de escritura, publicación y ingresos, con acciones trimestrales, presupuesto, riesgos y puntos de revisión. Un ejemplo: un autor que fija terminar un manuscrito, enviar propuestas y ahorrar un fondo en el primer año. Criterio de aceptación: metas medibles y realistas, hipótesis explícitas de ingresos sin cifras inventadas, dependencias identificadas y revisión anual escrita. Cuesta no prometer lo que no se controla. Reúne todo el bloque y prepara la parte 50, Carrera, innovación y proyecto final.
+
+**Evidencia sugerida:** Plan quinquenal con metas, acciones trimestrales, presupuesto, riesgos y revisiones.
+
 ## Propósito
 Construir una competencia utilizable sobre **Plan de carrera a cinco años**, dentro de la parte «Autor profesional y negocio», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

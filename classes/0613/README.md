@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md)
 
+## Qué se estudia en esta clase
+
+¿Qué cambia si los registros dejan de ser fichas aisladas y pasan a enlazarse? BIBFRAME es un modelo pensado para sustituir progresivamente a MARC mediante datos enlazados: obra, instancia y ejemplar, con relaciones entre entidades. Ejemplo: una obra traducida se enlaza con su original y con otras ediciones. Cuesta aceptar que una transición así es gradual y que MARC sigue vivo. Se relaciona con Registros MARC y con Dublin Core y esquemas simples, y retoma ideas de Control de autoridades en la parte 30.
+
+**Evidencia sugerida:** Esquema que representa un libro como obra, instancia y ejemplar, con sus enlaces
+
 ## Propósito
 Construir una competencia utilizable sobre **BIBFRAME y datos enlazados**, dentro de la parte «Metadatos, identificadores y descubribilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

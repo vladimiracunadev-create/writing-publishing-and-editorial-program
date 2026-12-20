@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Agente literario](../../roles/agente-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se escribe durante años sin deteriorarse? La clase trata ergonomía, sueño, pausas, aislamiento, bloqueos y presión por producir, y propone hábitos concretos y señales para pedir ayuda profesional. Un ejemplo: una autora con dolor de espalda que reorganiza su puesto y alterna escritura con caminatas. Cuesta tratar el descanso como parte del trabajo. Esto no sustituye atención médica ni psicológica. Se conecta con Gestión del tiempo creativo, con la parte 17, Escritura avanzada y voz propia, y con Plan de carrera a cinco años.
+
+**Evidencia sugerida:** Plan personal de hábitos con señales de alerta y a quién acudir.
+
 ## Propósito
 Construir una competencia utilizable sobre **Salud, hábitos y sostenibilidad del escritor**, dentro de la parte «Autor profesional y negocio», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

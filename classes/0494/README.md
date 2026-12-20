@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Agente literario](../../roles/agente-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo tributa lo que ganas escribiendo? La clase explica la lógica general: distinguir ingresos por derechos de autor, por servicios y por premios, facturar, retenciones, deducción de gastos y obligaciones periódicas, siempre dependiendo del país y de tu situación. Un ejemplo: una autora que guarda facturas y recibos de gastos relacionados con la escritura desde enero. Cuesta que las reglas varían por jurisdicción y cambian; esto no es asesoría tributaria. Se conecta con Ingresos del autor: regalías, becas, talleres, charlas y con Anticipos y flujo de caja.
+
+**Evidencia sugerida:** Carpeta de registro fiscal con modelo de factura y lista de preguntas para un asesor.
+
 ## Propósito
 Construir una competencia utilizable sobre **Fiscalidad del autor**, dentro de la parte «Autor profesional y negocio», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

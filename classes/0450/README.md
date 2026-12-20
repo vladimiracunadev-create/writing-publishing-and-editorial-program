@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se comprueba que el color impreso se parecerá al que se ve en pantalla? La clase explica CMYK frente a RGB, perfiles, pruebas de color o ploteados de la cubierta, y la diferencia entre una prueba de pantalla y una prueba física. Un ejemplo: una cubierta con un azul intenso que en imprenta sale apagado, detectado a tiempo con una prueba. Cuesta aceptar que la pantalla emite luz y el papel la refleja. Se relaciona con Originales para imprenta: PDF/X y con la parte 25, Tipografía, diseño y producción física.
+
+**Evidencia sugerida:** Informe de prueba de color con diferencias detectadas y decisión tomada.
+
 ## Propósito
 Construir una competencia utilizable sobre **Pruebas de color y ploteado**, dentro de la parte «Construcción integral de un libro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Bajo qué condiciones se presta un documento? La circulación registra préstamos, devoluciones y reservas; los derechos de acceso regulan qué puede hacerse con cada material, según licencia o ley. Ejemplo: una biblioteca presta un libro físico por 14 días y un libro digital con límite de copias simultáneas. Cuesta distinguir el préstamo físico del digital, con reglas distintas que dependen de la ley aplicable. Se conecta con Propiedad intelectual y derechos (parte 36).
+
+**Evidencia sugerida:** Política de préstamo con tipos de usuario, plazos y condiciones para material físico y digital
+
 ## Propósito
 Construir una competencia utilizable sobre **Préstamo, circulación y derechos de acceso**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md)
 
+## Qué se estudia en esta clase
+
+¿Qué texto sirve a la vez a una persona lectora y a un buscador? La sinopsis cuenta de qué trata el libro; el texto de ventas ayuda a decidir; el SEO consiste en que la redacción use términos que la gente realmente busca. Ejemplo: una descripción que abre con el problema del público lector rinde más que una que abre con elogios. Cuesta evitar frases publicitarias y spoilers. Se conecta con Palabras clave y categorías en tiendas y con Descubribilidad en buscadores y catálogos.
+
+**Evidencia sugerida:** Sinopsis larga y corta de un título, con una lista de términos buscables incorporados
+
 ## Propósito
 Construir una competencia utilizable sobre **Sinopsis, texto de ventas y SEO**, dentro de la parte «Metadatos, identificadores y descubribilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Qué libros entran, cuáles se mantienen y cuáles salen? La selección elige según misión y presupuesto; el desarrollo equilibra la colección; el expurgo retira materiales obsoletos, dañados o duplicados con criterios escritos. Ejemplo: una biblioteca escolar retira manuales con datos desactualizados. Cuesta tomar decisiones sin sesgos personales y explicar el expurgo. Se conecta con Bibliotecas y editoriales: compras y licencias y con Ética bibliotecaria: censura y libre acceso.
+
+**Evidencia sugerida:** Política de desarrollo de colecciones con criterios de selección y de expurgo
+
 ## Propósito
 Construir una competencia utilizable sobre **Colecciones: selección, desarrollo y expurgo**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

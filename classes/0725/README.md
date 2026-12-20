@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se combina la traducción automática con una persona revisora? Se genera un borrador, se coteja con el original, se corrige y se aprueba. Ejemplo: un borrador omite una negación y el cotejo lo detecta. Cuesta mantener atención en textos que suenan bien. El flujo se documenta y se declara. Se conecta con Traducción con IA: límites y revisión humana y con Revisión de traducción y cotejo en la parte 31, y con Registro de procedencia de intervenciones.
+
+**Evidencia sugerida:** Flujo documentado de un capítulo traducido con borrador, cotejo, correcciones y declaración
+
 ## Propósito
 Construir una competencia utilizable sobre **Traducción + revisión humana**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

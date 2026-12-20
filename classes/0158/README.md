@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Puedes planificar una novela completa? Se entrega una sinopsis de una página y una escaleta de 25 a 40 escenas con objetivo, conflicto y cambio, más fichas de personajes principales y de mundo. Criterio de aceptación: cada escena tiene un propósito; la estructura elegida está justificada; los personajes tienen deseo, necesidad y miedo; hay un diagnóstico de errores de trama aplicado. Reúne todo el bloque y prepara Construcción integral de un libro.
+
+**Evidencia sugerida:** Sinopsis de una página, escaleta de escenas, fichas de personajes y diagnóstico de trama
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: sinopsis y escaleta de una novela**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

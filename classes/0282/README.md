@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Qué ofrece la obra de Mario Vargas Llosa para estudiar? Sus novelas, desde La ciudad y los perros (1963), son ejemplos de construcción técnica: varios planos temporales, voces alternadas y vasos comunicantes. Recibió el Premio Nobel en 2010. También escribió ensayo sobre la novela. Ejemplo: seguir cómo una novela alterna dos tiempos para generar significado. Su postura política fue objeto de debate. Se enlaza con Narración coral y multiperspectiva y Estructura no lineal y flashbacks.
+
+**Evidencia sugerida:** Ficha de autor con mapa de estructura de una novela y comentario sobre su técnica
+
 ## Propósito
 Construir una competencia utilizable sobre **Vargas Llosa**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

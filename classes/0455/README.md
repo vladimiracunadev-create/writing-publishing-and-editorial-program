@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se reúne en un solo documento todo lo necesario para producir el libro? La clase organiza especificaciones, archivos finales, contactos, calendario, costes y responsables, de forma que otra persona pueda continuar sin preguntarte nada. Un ejemplo: un dossier que permite reimprimir tres años después con el mismo papel y las mismas fuentes. Cuesta documentar mientras se trabaja y no al final. Se conecta con Originales para imprenta: PDF/X, con Calendario de producción de la parte 21 y con la plantilla de dossier del repositorio.
+
+**Evidencia sugerida:** Dossier de producción completo con especificaciones, archivos y calendario.
+
 ## Propósito
 Construir una competencia utilizable sobre **Dossier de producción**, dentro de la parte «Construcción integral de un libro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

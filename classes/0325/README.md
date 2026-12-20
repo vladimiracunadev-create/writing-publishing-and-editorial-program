@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Qué escriben y cuentan los pueblos originarios de América? Hay textos de tradición oral, obras coloniales como el Popol Vuh y escritos actuales en quechua, náhuatl, mapudungun y otras lenguas. Ejemplo: poesía mapuche contemporánea bilingüe. Se atiende al contexto, la autoría y el permiso comunitario. Cuesta evitar el folclor. Se conecta con Lenguas originarias de Chile y América y con Literatura de pueblos originarios de Autores, obras y escuelas.
+
+**Evidencia sugerida:** Ficha de una obra o tradición con lengua, voz autoral, traducción y contexto
+
 ## Propósito
 Construir una competencia utilizable sobre **Literatura de pueblos originarios de América**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

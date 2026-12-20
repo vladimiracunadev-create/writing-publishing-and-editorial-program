@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se trabaja con quien crea las imágenes del libro? La clase trata el encargo de ilustración y de portada: briefing, referencias, boceto, rondas de cambio, formato de entrega y cesión de derechos, que depende de la ley aplicable. Un ejemplo: una ilustradora entrega tres bocetos, el editor elige uno y se pacta qué usos autoriza el contrato. Cuesta pactar por escrito el alcance de la cesión. Se conecta con Ilustraciones, figuras y permisos y Cubierta: briefing con el diseñador, de la parte 20, y con la parte 36.
+
+**Evidencia sugerida:** Encargo de ilustración por escrito con alcance, plazos, rondas y cesión.
+
 ## Propósito
 Construir una competencia utilizable sobre **Ilustrador/a y portadista**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

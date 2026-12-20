@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo leer una obra para entender cómo funciona? Se analiza estructura, personajes, mundo, tema, narrador y final con evidencia del texto. Ejemplo: explicar cómo una novela usa un objeto recurrente para sostener un tema. Se cita con brevedad y se distingue descripción de interpretación. Cuesta no resumir en lugar de analizar. Se apoya en Lectura crítica y comprensión y prepara el Proyecto: sinopsis y escaleta de una novela.
+
+**Evidencia sugerida:** Informe de análisis de 1200 palabras con citas breves y conclusiones
+
 ## Propósito
 Construir una competencia utilizable sobre **Análisis narrativo de una obra completa**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

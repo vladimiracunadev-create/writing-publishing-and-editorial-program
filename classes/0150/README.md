@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Se aplican estas técnicas fuera de la ficción? El storytelling usa historias para explicar una marca, convencer en un discurso o enseñar en un aula. Requiere un protagonista identificable, un problema real y un cambio verificable. Ejemplo: contar el caso de un cliente en lugar de listar beneficios. Cuesta no manipular ni inventar datos: la historia debe ser veraz. Se conecta con Oratoria y entrevista y con la ética de Derechos y ética editorial.
+
+**Evidencia sugerida:** Historia de 300 palabras para un contexto no literario con revisión de veracidad
+
 ## Propósito
 Construir una competencia utilizable sobre **Storytelling no literario: marca, discurso y educación**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Qué tradición poética y narrativa nace en China? Incluye el Libro de las Odas, la poesía de las dinastías Tang y Song, textos filosóficos como los de Confucio y Zhuangzi, y novelas de épocas posteriores como Sueño en el pabellón rojo. Ejemplo: un poema breve que sugiere con imágenes. Se estudia la relación entre escritura, caligrafía y examen oficial. Cuesta leer en traducción y entender las alusiones. Se conecta con Escrituras asiáticas de Historia del lenguaje y de la escritura.
+
+**Evidencia sugerida:** Ficha de un poema o texto clásico con autor, época, traducción y recursos
+
 ## Propósito
 Construir una competencia utilizable sobre **Literatura china clásica**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

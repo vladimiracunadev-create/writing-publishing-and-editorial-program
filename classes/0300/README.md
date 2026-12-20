@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se registra una obra para poder volver a ella? Una ficha de obra incluye datos de edición, resumen sin destripar, estructura, voz, temas, técnicas, contexto de publicación, recepción y citas breves. Ejemplo: una ficha de Pedro Páramo con su estructura de fragmentos. Cuesta resumir sin interpretar. Se usa para comparar obras. Se conecta con Atlas: cómo construir una ficha de autor y Análisis narrativo de una obra completa.
+
+**Evidencia sugerida:** Ficha de obra completa de una novela o libro de poemas con evidencias citadas
+
 ## Propósito
 Construir una competencia utilizable sobre **Atlas: cómo construir una ficha de obra**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Qué aporta quien revisa el texto dentro de la editorial y qué límites tiene? La clase distingue al corrector de estilo, al ortotipográfico y al de pruebas, y muestra cómo se integran al flujo con hoja de estilo y consulta al autor. Un ejemplo: el corrector detecta una cronología inconsistente y la devuelve como duda, sin reescribir. Cuesta intervenir lo necesario sin invadir la voz del autor. Se conecta con la parte 19, Corrección y edición profesional, y con Editor de producción y gestor de proyectos.
+
+**Evidencia sugerida:** Ficha del puesto con ejemplo de duda planteada al autor y registro de cambios.
+
 ## Propósito
 Construir una competencia utilizable sobre **Corrector y revisor**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

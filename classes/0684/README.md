@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo ayuda un índice al final del libro a encontrar un tema? Un índice analítico lista nombres, conceptos y lugares con referencias a páginas, ordenados alfabéticamente. Ejemplo: en un libro de historia, la entrada «censura» remite a los capítulos relevantes y a términos relacionados. Cuesta decidir qué entradas merecen estar y cómo agrupar variantes. Se conecta con Indexación automática y asistida y con Construcción integral de un libro (parte 20).
+
+**Evidencia sugerida:** Índice analítico de un capítulo con al menos treinta entradas y referencias cruzadas
+
 ## Propósito
 Construir una competencia utilizable sobre **Indexación de libros: índices analíticos**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

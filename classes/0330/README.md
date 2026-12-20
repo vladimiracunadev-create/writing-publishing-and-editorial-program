@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Qué es una literatura pensada para la pantalla? Incluye hipertexto, poesía animada, narrativa interactiva, ficción en redes y obras que usan código. Ejemplo: afternoon, a story de Michael Joyce (1990), considerada pionera del hipertexto. Se discute la preservación de obras que dependen de programas obsoletos. Cuesta valorar sin confundir novedad con calidad. Se conecta con Narrativa interactiva y ramificada y con Escritura digital y nuevas formas de Historia del lenguaje y de la escritura.
+
+**Evidencia sugerida:** Ficha de una obra digital con plataforma, forma de lectura y estado de conservación
+
 ## Propósito
 Construir una competencia utilizable sobre **Literatura digital y electrónica**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

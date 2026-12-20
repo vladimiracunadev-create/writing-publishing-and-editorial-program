@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Qué aportó Roma y cómo se relacionó con Grecia? Los autores latinos adaptaron géneros griegos y crearon otros: Virgilio escribió la Eneida, Ovidio las Metamorfosis, Horacio odas y epístolas, Cicerón oratoria, Séneca teatro y filosofía. Ejemplo: la Eneida organiza un origen nacional con modelo homérico. El latín fue lengua de cultura durante siglos. Cuesta apreciar la imitación como arte. Se conecta con Del latín al español de Historia del lenguaje y de la escritura.
+
+**Evidencia sugerida:** Ficha de una obra latina con modelo griego, propósito político y recepción
+
 ## Propósito
 Construir una competencia utilizable sobre **Literatura latina**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

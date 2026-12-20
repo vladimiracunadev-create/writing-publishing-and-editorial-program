@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Por qué una editorial debe entregar ejemplares a una institución? En muchos países, la ley obliga a depositar copias de lo publicado para que la biblioteca nacional constituya la memoria bibliográfica del país. Ejemplo: se entregan cuatro ejemplares y se obtiene un número de registro. Las reglas, los plazos y los materiales cubiertos dependen de cada país; no es asesoría legal. Se conecta con Metadatos para bibliotecas en la parte 27 y con Revistas y publicaciones seriadas.
+
+**Evidencia sugerida:** Lista de comprobación de depósito legal para tu país, con fuentes oficiales y plazos
+
 ## Propósito
 Construir una competencia utilizable sobre **Depósito legal y bibliotecas nacionales**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

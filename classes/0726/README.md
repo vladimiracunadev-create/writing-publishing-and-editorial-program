@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Qué se debe considerar al usar imágenes generadas para una portada? Calidad, coherencia con el género, derechos, política de la plataforma y reacción del público. Ejemplo: una portada generada contiene detalles anatómicos erróneos que obligan a rehacerla. Cuesta saber qué derechos se obtienen y cómo afecta a ilustradoras e ilustradores. Se conecta con Tipografía, diseño y producción física (parte 25), con Copyright, procedencia y privacidad y con Políticas de plataformas sobre IA.
+
+**Evidencia sugerida:** Brief de portada, tres opciones con y sin IA y comparación con criterios de derechos y calidad
+
 ## Propósito
 Construir una competencia utilizable sobre **Imagen y portada con IA**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

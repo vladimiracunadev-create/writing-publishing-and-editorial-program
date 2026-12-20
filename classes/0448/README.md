@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md)
 
+## Qué se estudia en esta clase
+
+¿Qué hace que una cubierta funcione? La clase analiza el género, la lectura en miniatura, la jerarquía entre título y autor, el color, la imagen y la coherencia con el contenido, además de las medidas con lomo y sangrado. Un ejemplo: comparar cubiertas de novela negra para ver las convenciones del género y decidir cuáles seguir o romper. Cuesta separar el gusto personal de lo que ayuda al lector a reconocer el libro. Se relaciona con Portada, contraportada y solapas y prepara Cubierta: briefing con el diseñador.
+
+**Evidencia sugerida:** Boceto de cubierta con medidas, lomo y justificación de decisiones.
+
 ## Propósito
 Construir una competencia utilizable sobre **Diseño de cubierta**, dentro de la parte «Construcción integral de un libro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

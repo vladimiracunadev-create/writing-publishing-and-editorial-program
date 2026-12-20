@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
 
+## Qué se estudia en esta clase
+
+¿Qué pasos separan el texto aceptado del número publicado? Edición, corrección, maquetación, revisión de pruebas, aprobación, impresión o exportación digital, y distribución. Ejemplo: un número de 64 páginas organizado por pliegos y con una semana de margen para pruebas. Cuesta coordinar a quienes colaboran y respetar el cierre. Se conecta con Corrección y edición profesional (parte 19), con Diseño de revista y con Software y producción editorial (parte 24).
+
+**Evidencia sugerida:** Cronograma de producción de un número con tareas, responsables y puntos de control
+
 ## Propósito
 Construir una competencia utilizable sobre **Producción de un número**, dentro de la parte «Revistas y publicaciones seriadas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

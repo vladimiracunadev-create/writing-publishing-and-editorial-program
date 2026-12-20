@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Por qué sigue siendo leído Pablo Neruda? Recibió el Premio Nobel en 1971 y su obra recorre el amor, la política y las cosas del mundo, desde Veinte poemas de amor y una canción desesperada (1924) hasta Canto general y las Odas elementales. Ejemplo: una oda a un objeto cotidiano. Se estudian la imagen, el ritmo y la voz. Cuesta separar obra y debates sobre su vida. Se conecta con Poesía y antipoesía y Literatura latinoamericana: panorama.
+
+**Evidencia sugerida:** Ficha de autor con una oda analizada y una cronología de sus etapas
+
 ## Propósito
 Construir una competencia utilizable sobre **Pablo Neruda**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

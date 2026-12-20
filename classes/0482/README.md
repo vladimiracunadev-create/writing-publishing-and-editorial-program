@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Qué cambia al editar un conjunto de libros y no un título aislado? La clase trata la coherencia entre volúmenes, la numeración, la reedición de obras completas, la gestión de autores múltiples y la continuidad de diseño. Un ejemplo: una serie de ensayos breves con la misma estructura de capítulos y un prólogo común. Cuesta mantener criterio y calendario cuando un volumen se retrasa. Se conecta con Líneas y colecciones editoriales, con Edición de coediciones y con la parte 29, Revistas y publicaciones seriadas.
+
+**Evidencia sugerida:** Manual de serie con reglas de diseño, estructura, numeración y calendario.
+
 ## Propósito
 Construir una competencia utilizable sobre **Edición de colecciones y series**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

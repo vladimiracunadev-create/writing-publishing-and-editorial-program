@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Qué buscan los poetas de finales del siglo XIX? El simbolismo, con Baudelaire, Verlaine, Rimbaud y Mallarmé, sugiere más que nombra y trabaja la musicalidad y la correspondencia entre sentidos. El modernismo hispanoamericano, con Darío, renueva la lengua. En lengua inglesa y alemana, el modernismo se vincula a obras como las de Joyce, Woolf, Eliot y Kafka. Ejemplo: un poema que evoca por sonidos. Cuesta distinguir términos que se usan con sentidos distintos. Se conecta con Modernismo y generación del 98.
+
+**Evidencia sugerida:** Cuadro que distingue simbolismo, modernismo hispano y modernismo angloeuropeo
+
 ## Propósito
 Construir una competencia utilizable sobre **Simbolismo y modernismo**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

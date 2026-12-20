@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../roles/asesor-propiedad-intelectual.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se trabaja con cirílico, griego, devanagari u otros alfabetos? Se cuida la transliteración, la ordenación alfabética, las fuentes y los nombres propios. Ejemplo: un nombre ruso puede transliterarse de varias formas y conviene fijar una norma y mantenerla. Cuesta la coherencia en transliteraciones y la revisión sin dominar la escritura. Se conecta con Escrituras de derecha a izquierda (RTL), con Datos de autoridad y control de nombres en la parte 27 y con Tipografía multilingüe y codificación Unicode.
+
+**Evidencia sugerida:** Guía de transliteración para un idioma con tabla de equivalencias y ejemplos de nombres
+
 ## Propósito
 Construir una competencia utilizable sobre **Idiomas con alfabetos no latinos**, dentro de la parte «Localización, traducción e internacionalización», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

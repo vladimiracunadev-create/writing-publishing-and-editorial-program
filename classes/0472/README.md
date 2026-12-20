@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se consigue que un libro aparezca en medios y eventos? La clase trata el dossier de prensa, la nota de prensa, el envío de ejemplares, las entrevistas y la gestión de presentaciones, con el trato honesto hacia periodistas. Un ejemplo: una nota de prensa de una sola página con un dato noticioso en el primer párrafo. Cuesta ofrecer algo útil al periodista y no solo pedir espacio. Se conecta con Responsable de marketing y comunicación, con la parte 11, Periodismo, y con Reseñas, prensa y reputación, de la parte 22.
+
+**Evidencia sugerida:** Nota de prensa y lista de medios para un título, con enfoque por medio.
+
 ## Propósito
 Construir una competencia utilizable sobre **Prensa y relaciones públicas**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Para qué existe una biblioteca más allá de guardar libros? Reúne, organiza, conserva y pone a disposición recursos de información para una comunidad. Ejemplo: una biblioteca universitaria selecciona, cataloga, presta y orienta a quienes investigan. Cuesta ver que lo central es el servicio y no el edificio. Se conecta con Tipos de bibliotecas y repositorios y con Catálogos en línea (OPAC) y descubrimiento, y da contexto a Metadatos para bibliotecas, vista en la parte 27.
+
+**Evidencia sugerida:** Esquema de las funciones de una biblioteca con un ejemplo real de cada una
+
 ## Propósito
 Construir una competencia utilizable sobre **Qué es una biblioteca y qué hace**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

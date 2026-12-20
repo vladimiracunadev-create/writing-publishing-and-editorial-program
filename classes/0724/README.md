@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Por qué una IA afirma cosas falsas con seguridad? Porque genera texto verosímil y no comprueba hechos; puede inventar citas, datos y referencias. Ejemplo: atribuye una frase famosa a otra persona. Cuesta detectar errores en temas que no conoces. El fact-checking contrasta cada dato con fuentes primarias y deja registro. Se conecta con Periodismo (parte 11), con Investigación con IA y con Edición con verificación de datos en Artículos, ensayo y no ficción (parte 12).
+
+**Evidencia sugerida:** Hoja de verificación de veinte datos generados con IA, con fuente y veredicto
+
 ## Propósito
 Construir una competencia utilizable sobre **Alucinaciones y fact-checking**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

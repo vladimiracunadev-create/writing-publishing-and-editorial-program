@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Qué lugar tiene esta literatura y cómo se estudia con rigor? Incluye obras que tratan deseo, identidad y comunidad, escritas en contextos de censura o de apertura. Ejemplo: obras que debieron circular de forma reservada y fueron leídas más tarde. Se evita proyectar categorías actuales sobre autores del pasado sin matices. Cuesta equilibrar biografía y obra. Se respeta la manera en que cada autor o autora se identificó. Se conecta con Literatura de mujeres y con Canon, canonicidad y debates sobre el canon.
+
+**Evidencia sugerida:** Ficha de una obra con contexto de censura o apertura, recepción y fuentes verificadas
+
 ## Propósito
 Construir una competencia utilizable sobre **Literatura LGBTQ+**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

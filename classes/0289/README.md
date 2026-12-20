@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Qué ofrece la narrativa de Manuel Rojas? Autor chileno de Hijo de ladrón (1951), retrató la vida de trabajadores, vagabundos y marginados con una prosa directa y una mirada social. Ejemplo: cómo narra la experiencia del trabajo y la calle sin sentimentalismo. Es una obra clave del realismo chileno del siglo XX. Cuesta ver su modernidad técnica bajo la sencillez. Se conecta con Realismo y naturalismo y con Narrativa chilena actual.
+
+**Evidencia sugerida:** Ficha de autor con una escena analizada y comparada con una escena de otro autor
+
 ## Propósito
 Construir una competencia utilizable sobre **Manuel Rojas**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

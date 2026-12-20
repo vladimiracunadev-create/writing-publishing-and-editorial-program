@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se guarda la historia de un texto y se vuelve a un punto anterior? La clase enseña los conceptos de repositorio, cambio guardado con mensaje, rama y fusión, y su uso en textos en formato plano, con límites con archivos binarios. Un ejemplo: probar una reescritura en una rama y fusionarla o descartarla. Cuesta entender las ramas. Se conecta con Colaboración y control de cambios, con Copias de seguridad y gestión de archivos y con Markdown.
+
+**Evidencia sugerida:** Repositorio de un capítulo con cinco cambios descritos y una rama fusionada.
+
 ## Propósito
 Construir una competencia utilizable sobre **Control de versiones con Git para textos**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

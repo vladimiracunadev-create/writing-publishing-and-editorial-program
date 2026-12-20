@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Qué es la literatura de pueblos originarios y cómo se estudia con respeto? Incluye tradición oral, poesía, relatos y obras actuales en lenguas originarias y en español, como las de autores mapuche. Ejemplo: un poema bilingüe con traducción. Se aprende a citar al autor, la comunidad y la lengua. Cuesta no tratarla como folclor y reconocer la diversidad. Se conecta con Lenguas originarias de Chile y América y con Literatura de pueblos originarios de América en Literatura mundial y tradiciones.
+
+**Evidencia sugerida:** Ficha de una obra con lengua, autoría, contexto y notas sobre traducción
+
 ## Propósito
 Construir una competencia utilizable sobre **Literatura de pueblos originarios**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

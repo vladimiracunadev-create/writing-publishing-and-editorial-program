@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
 
+## Qué se estudia en esta clase
+
+¿Qué hace reconocible a una revista página tras página? El diseño combina formato, retícula, tipografía, color, uso de imagen y sistema de secciones, de modo que cada número sea distinto y a la vez inconfundible. Ejemplo: una retícula de tres columnas con una sección de texto largo y otra de imágenes. Cuesta equilibrar identidad y variedad, y presupuesto con ambición. Se conecta con Tipografía, diseño y producción física (parte 25) y con Producción de un número.
+
+**Evidencia sugerida:** Hoja de estilo con retícula, tipografías, colores y tres páginas maquetadas de muestra
+
 ## Propósito
 Construir una competencia utilizable sobre **Diseño de revista**, dentro de la parte «Revistas y publicaciones seriadas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se distribuye el texto en la página para que se lea con comodidad? La clase define la mancha, o área impresa, los márgenes, el medianil, la retícula y las páginas maestras, y explica cómo el formato determina cuántos caracteres caben por línea. Un ejemplo: ajustar márgenes para que una línea de unas sesenta o setenta letras no canse al lector. Cuesta resistir el impulso de reducir márgenes para ahorrar páginas. Se apoya en Tamaño, formato y papel y se completa con Jerarquía tipográfica interior.
+
+**Evidencia sugerida:** Maqueta de dos páginas enfrentadas con medidas de mancha y márgenes.
+
 ## Propósito
 Construir una competencia utilizable sobre **Maquetación: mancha, márgenes y retícula**, dentro de la parte «Construcción integral de un libro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

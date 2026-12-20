@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Qué aportan estas tres tradiciones? La francesa desarrolló la novela realista con Balzac, Flaubert y Proust; la alemana, la novela de formación y la reflexión filosófica con Goethe y Mann; la rusa, la novela psicológica y social con Tolstói, Dostoievski y Chéjov. Ejemplo: seguir cómo Flaubert cuida el estilo. Cuesta la traducción y la cantidad de nombres. Se conecta con Romanticismo y realismo y con Traducción y circulación de la literatura mundial.
+
+**Evidencia sugerida:** Ficha de movimiento para una tradición con tres autores y una escena comparada
+
 ## Propósito
 Construir una competencia utilizable sobre **Narrativa francesa, alemana y rusa clave**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

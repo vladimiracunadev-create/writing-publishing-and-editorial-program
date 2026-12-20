@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Puedes estudiar a un autor con rigor y producir un material reutilizable? Se elige un autor del bloque o de tu interés, se leen al menos dos obras completas o selección extensa, y se entrega una ficha de autor, dos fichas de obra y una lectura guiada de 800 a 1200 palabras con preguntas y citas breves. Criterios de aceptación: datos verificados con fuente, mecanismos descritos sin copiar, declaración de IA. Reúne todo el bloque.
+
+**Evidencia sugerida:** Ficha de autor, dos fichas de obra y lectura guiada con fuentes y citas breves
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: ficha de autor con lectura guiada**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

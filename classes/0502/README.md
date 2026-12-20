@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Agente literario](../../roles/agente-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Se puede financiar un libro con apoyo directo de lectores? La clase compara campañas puntuales de crowdfunding y apoyo recurrente, con cómo diseñar recompensas, calcular costes reales de cumplirlas y comunicar con transparencia, sabiendo que las condiciones de cada plataforma deben verificarse. Un ejemplo: una campaña con ejemplares firmados cuyo envío casi se come el margen por no calcular el correo. Cuesta prometer solo lo que puedes cumplir. Se conecta con Plataforma de autor: sitio, boletín y redes y con la parte 23, Autopublicación y plataformas online.
+
+**Evidencia sugerida:** Presupuesto de campaña con costes de recompensas, envíos, comisiones y plan de entrega.
+
 ## Propósito
 Construir una competencia utilizable sobre **Crowdfunding y mecenazgo**, dentro de la parte «Autor profesional y negocio», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

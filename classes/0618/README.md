@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md)
 
+## Qué se estudia en esta clase
+
+¿Qué necesitan quienes compran y reciben el libro físico? Librerías y distribuidores trabajan con ISBN, formato, dimensiones, peso, disponibilidad, precio, descuento, fecha de publicación y estado del producto. Ejemplo: un peso mal indicado altera el cálculo de envío. Cuesta anticipar la fecha de publicación y comunicar cambios de precio a tiempo. Se conecta con ONIX para libros, con ISBN: estructura, asignación y errores y con Cadena de suministro, distribución y ventas en la parte 39.
+
+**Evidencia sugerida:** Ficha de producto lista para enviar a un distribuidor, con dimensiones, peso, precio y fecha
+
 ## Propósito
 Construir una competencia utilizable sobre **Metadatos para librerías y distribuidores**, dentro de la parte «Metadatos, identificadores y descubribilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

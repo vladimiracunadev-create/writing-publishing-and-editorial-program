@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo encuentra una persona usuaria lo que busca en una biblioteca? El OPAC es el catálogo público en línea; los sistemas de descubrimiento permiten buscar a la vez en catálogos, bases y repositorios. Ejemplo: una búsqueda por tema que sugiere resultados relacionados mediante encabezamientos. Cuesta lograr que la interfaz sea comprensible y que los datos estén limpios. Se conecta con Descubribilidad en buscadores y catálogos en la parte 27 y con Registros MARC en la práctica.
+
+**Evidencia sugerida:** Informe de uso de un OPAC real con diez búsquedas, resultados y problemas encontrados
+
 ## Propósito
 Construir una competencia utilizable sobre **Catálogos en línea (OPAC) y descubrimiento**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

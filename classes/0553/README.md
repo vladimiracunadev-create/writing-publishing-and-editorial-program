@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Qué tareas repetitivas pueden hacerse solas? La clase enseña a identificar pasos mecánicos, como buscar dobles espacios, aplicar estilos o renombrar archivos, y a resolverlos con macros, scripts simples y plantillas, siempre con copia previa y prueba. Un ejemplo: una macro que sustituye comillas rectas por tipográficas y registra los cambios. Cuesta no automatizar lo que aún no se entiende. Se conecta con Word y estilos, con Pandoc y conversión de formatos y con la parte 32, IA aplicada al ecosistema editorial.
+
+**Evidencia sugerida:** Script o macro documentado con ejemplos de entrada y salida y prueba en copia.
+
 ## Propósito
 Construir una competencia utilizable sobre **Automatización editorial: macros, scripts y plantillas**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

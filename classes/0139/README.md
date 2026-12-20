@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Qué dicen las relaciones de una historia? Los vínculos (alianza, rivalidad, dependencia, deuda) generan conflicto y revelan carácter. Cada relación tiene una historia, un desequilibrio de poder y una evolución. Ejemplo: dos hermanas que se cuidan y se resienten por lo mismo. Cuesta mantener la relación en movimiento y no estática. Se conecta con Protagonista, antagonista y secundarios y con Narración coral y multiperspectiva.
+
+**Evidencia sugerida:** Mapa de relaciones con tipo de vínculo, tensión y evolución prevista
+
 ## Propósito
 Construir una competencia utilizable sobre **Relaciones entre personajes**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

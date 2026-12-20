@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Qué se escribe hoy fuera de Europa y América? Autores como Chinua Achebe, Naguib Mahfuz, Haruki Murakami o Han Kang, entre otros, tratan colonialismo, modernización, familia y memoria. Ejemplo: un autor que narra una comunidad frente al cambio colonial. Cuesta acceder a buenas traducciones y evitar exotismo. Se conecta con Literatura poscolonial, Literatura africana y Literatura de la diáspora en Literatura mundial y tradiciones.
+
+**Evidencia sugerida:** Ficha comparada de dos autores de regiones distintas con contexto y traducción usada
+
 ## Propósito
 Construir una competencia utilizable sobre **Literatura africana, asiática y árabe contemporánea**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Hasta dónde llega el deber de ofrecer información a todas las personas? Los códigos éticos del sector defienden el acceso libre y la confidencialidad de la persona usuaria, pero conviven con leyes, presiones sociales y límites de edad. Ejemplo: una petición de retirar un libro de una biblioteca escolar. Cuesta equilibrar derechos y sensibilidades; la respuesta depende de la ley aplicable y de la política institucional. Se conecta con Ética, sostenibilidad y responsabilidad editorial (parte 48).
+
+**Evidencia sugerida:** Protocolo de respuesta a una solicitud de retirada de un libro, con criterios y pasos
+
 ## Propósito
 Construir una competencia utilizable sobre **Ética bibliotecaria: censura y libre acceso**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

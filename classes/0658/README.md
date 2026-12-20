@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
 
+## Qué se estudia en esta clase
+
+¿Qué distingue una publicación seriada de un libro? Es la que se publica en partes sucesivas, con un título común y sin fecha de cierre prevista: revistas, periódicos, boletines, anuarios. Ejemplo: un boletín mensual de una cooperativa y una revista académica trimestral son seriadas aunque sean muy distintas. Cuesta aceptar que el compromiso de continuidad define la tarea. Se conecta con ISSN, DOI, ORCID y otros identificadores en la parte 27 y prepara Línea editorial y consejo editorial.
+
+**Evidencia sugerida:** Cuadro que compara cuatro publicaciones reales según periodicidad, público, formato y continuidad
+
 ## Propósito
 Construir una competencia utilizable sobre **Qué es una publicación seriada**, dentro de la parte «Revistas y publicaciones seriadas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

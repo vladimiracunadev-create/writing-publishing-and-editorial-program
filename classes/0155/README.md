@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se cuentan las historias sin escritura? La narrativa oral usa repetición, fórmulas, ritmo y memoria colectiva; los mitos explican orígenes y valores de una comunidad. Ejemplo: un relato de origen transmitido por generaciones con variantes. Cuesta no tratar lo oral como primitivo ni ajeno. Se respeta el contexto de cada pueblo. Se conecta con Viaje del héroe y monomito y con Oralidad y epopeya antigua en Literatura mundial y tradiciones.
+
+**Evidencia sugerida:** Ficha de un relato oral con recursos de memoria, variantes y fuente
+
 ## Propósito
 Construir una competencia utilizable sobre **Narrativa oral y mito**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md)
 
+## Qué se estudia en esta clase
+
+¿Qué tamaño y qué papel convienen a este libro y por qué? La clase relaciona el formato con el género, el número de páginas y el coste: tamaños de bolsillo o estándar, gramaje, papel crema o blanco, tapa blanda o dura, y su efecto en el lomo y el peso. Un ejemplo: elegir formato para una novela de 300 páginas que el lector lee en el transporte. Cuesta reconocer que cada elección cambia el precio y la maqueta. Se conecta con Maquetación: mancha, márgenes y retícula y con la parte 25, Tipografía, diseño y producción física.
+
+**Evidencia sugerida:** Ficha técnica con formato, papel, encuadernación y razones de cada elección.
+
 ## Propósito
 Construir una competencia utilizable sobre **Tamaño, formato y papel**, dentro de la parte «Construcción integral de un libro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

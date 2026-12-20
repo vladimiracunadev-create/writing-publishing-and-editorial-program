@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+Se entrega una obra breve o una sección de un libro producida con un flujo humano más IA: plan de uso, registro de procedencia, verificación de datos, declaración de uso, evaluación de calidad y auditoría final. Criterio de aceptación: una persona externa puede reconstruir qué hizo cada parte, los datos están verificados y los riesgos legales y de confidencialidad quedaron tratados. Cuesta mantener el registro. Integra desde IA asistida vs generada hasta Seguridad y confidencialidad de manuscritos.
+
+**Evidencia sugerida:** Obra breve con registro de procedencia, declaración de uso de IA, verificación de datos y auditoría
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto humano+IA auditable**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

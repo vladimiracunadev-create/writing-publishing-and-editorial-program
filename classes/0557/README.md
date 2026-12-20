@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se comprueba que un archivo digital funciona? La clase propone listas de verificación: validación técnica, lectura en varios dispositivos, enlaces, imágenes, tabla de contenido, metadatos y accesibilidad básica, con registro de hallazgos. Un ejemplo: detectar que un EPUB abre en un lector pero falla en otro. Cuesta probar de verdad en varios entornos. Se conecta con Validación con EPUBCheck, de la parte 26, con Lista de verificación final antes de publicar, de la parte 20, y con Proyecto EPUB + PDF.
+
+**Evidencia sugerida:** Informe de QA con casos de prueba, dispositivos, hallazgos y correcciones.
+
 ## Propósito
 Construir una competencia utilizable sobre **QA digital**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

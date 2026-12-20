@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Qué legado dejan estas literaturas? La poesía persa tiene a Ferdousí, autor del Shahnameh, a Rumi, Hafez y Omar Jayam; la árabe, desde la poesía preislámica hasta autores modernos. Las mil y una noches es una colección de cuentos enmarcados con múltiples orígenes y versiones. Ejemplo: Sherezade sostiene la vida contando. Hay diferentes versiones y traducciones, algunas con adiciones. Cuesta separar tradición de exotismo. Se conecta con Literatura india y con Edad Media europea.
+
+**Evidencia sugerida:** Ficha de una obra persa o árabe con origen, versiones y traducciones consultadas
+
 ## Propósito
 Construir una competencia utilizable sobre **Literatura persa y árabe: Las mil y una noches**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

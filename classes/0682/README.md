@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se organizan colecciones que nacen o se convierten en digitales? Se definen formatos, metadatos, políticas de acceso y plan de preservación. Ejemplo: un repositorio universitario recibe tesis con un conjunto de metadatos acordado. Cuesta decidir derechos y versiones de cada documento. Se conecta con Dublin Core y esquemas simples en la parte 27, con ISSN, DOI, ORCID y otros identificadores y con Preservación digital: formatos, migración y OAIS.
+
+**Evidencia sugerida:** Ficha de política de un repositorio con metadatos, formatos aceptados y condiciones de acceso
+
 ## Propósito
 Construir una competencia utilizable sobre **Bibliotecas digitales y repositorios**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

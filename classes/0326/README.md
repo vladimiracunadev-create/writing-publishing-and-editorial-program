@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Por qué se habla de reaparición? Muchas autoras escribieron en cada época, pero la transmisión y el canon las dejaron atrás. Se estudian figuras como Safo, Murasaki Shikibu, Sor Juana, Jane Austen, Virginia Woolf, que en Una habitación propia (1929) analizó las condiciones materiales de la escritura, y autoras contemporáneas. Ejemplo: obras recuperadas por la crítica posterior. Cuesta evitar un listado de nombres sin lectura. Se conecta con Canon, canonicidad y debates sobre el canon.
+
+**Evidencia sugerida:** Ficha comparada de dos autoras de épocas distintas con condiciones de escritura
+
 ## Propósito
 Construir una competencia utilizable sobre **Literatura de mujeres: historia y reaparición**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿De qué se habla cuando se habla de IA en edición? Se distinguen modelos de lenguaje, modelos de imagen, voz sintética y sistemas que combinan herramientas, y se definen términos como instrucción, modelo, alucinación y entrenamiento. Ejemplo: un modelo de lenguaje predice texto verosímil, no consulta una verdad. Cuesta separar lo que hace de lo que parece hacer. Se conecta con IA asistida vs generada y con Alucinaciones y fact-checking, y sirve de base al resto del bloque.
+
+**Evidencia sugerida:** Glosario propio de quince términos con una definición simple y un ejemplo editorial de cada uno
+
 ## Propósito
 Construir una competencia utilizable sobre **IA y edición: panorama y vocabulario**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

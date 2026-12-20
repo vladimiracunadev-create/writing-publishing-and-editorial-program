@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo leer con ojos ajenos lo que acabas de escribir? Dejar reposar el texto días o semanas crea distancia; después se lee en voz alta, en otro formato y con preguntas fijas. Ejemplo: quien relee un cuento a las dos semanas descubre que el primer párrafo sobra. Cuesta separar el cariño por lo escrito del juicio. Se enseña a marcar sin corregir todavía. Prepara Revisión por capas: estructura, escena, frase y alimenta Corrección y edición profesional.
+
+**Evidencia sugerida:** Texto anotado tras un reposo mínimo, con lista priorizada de problemas
+
 ## Propósito
 Construir una competencia utilizable sobre **Edición en frío del propio texto**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

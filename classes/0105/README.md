@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿Qué distingue a un texto escrito por una persona de otro sobre el mismo tema? La voz es el modo de decir; el estilo, el conjunto de elecciones recurrentes de léxico, sintaxis y ritmo; el tono, la actitud hacia lo contado (irónico, grave, tierno). Ejemplo: la misma noticia de una mudanza contada con humor seco o con nostalgia. Se aprende imitando para comprender, no para copiar. Cuesta distinguir voz propia de manías. Se conecta con Semántica, pragmática y registro y con Escritura avanzada y voz propia.
+
+**Evidencia sugerida:** Tres versiones de un mismo párrafo en tonos distintos, con comentario
+
 ## Propósito
 Construir una competencia utilizable sobre **Voz, estilo y tono**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

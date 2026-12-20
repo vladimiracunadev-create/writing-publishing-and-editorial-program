@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Qué escribieron las primeras civilizaciones? Mesopotamia dejó textos en escritura cuneiforme sobre arcilla, entre ellos el Poema de Gilgamesh; Egipto, himnos, cuentos, textos funerarios y sapienciales sobre papiro y piedra. Ejemplo: Gilgamesh explora la amistad y el miedo a la muerte. Muchos textos son fragmentarios y su lectura depende de traducciones y reconstrucciones. Cuesta distinguir texto, copia y edición moderna. Se conecta con Cuneiforme y jeroglíficos de Historia del lenguaje y de la escritura.
+
+**Evidencia sugerida:** Ficha de una obra antigua con soporte, estado del texto y traducción consultada
+
 ## Propósito
 Construir una competencia utilizable sobre **Literatura mesopotámica y egipcia**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

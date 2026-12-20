@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Cuándo conviene romper el orden cronológico? Un flashback entrega pasado en el momento en que ilumina el presente; un salto adelante crea expectativa. Ejemplo: contar el final de una amistad y retroceder para ver cómo empezó. Cuesta no confundir al lector: se usan marcas claras de tiempo. No debe ser un truco. Se conecta con Tiempo verbal y manejo del tiempo y con Giros, revelaciones y anticlímax.
+
+**Evidencia sugerida:** Línea de tiempo cronológica frente a línea de lectura con justificación de cada salto
+
 ## Propósito
 Construir una competencia utilizable sobre **Estructura no lineal y flashbacks**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

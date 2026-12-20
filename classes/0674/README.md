@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se decide en qué estante va un libro? Dewey y la Clasificación Decimal Universal organizan el conocimiento en clases numéricas que se subdividen. Ejemplo: un libro de historia del libro se ubica en un número que lo acerca a otros del mismo tema. Cuesta aceptar que una clasificación impone una visión del saber y que hay que elegir un número principal. Se conecta con Clasificaciones temáticas: BISAC, Thema, CDU, Dewey en la parte 27 y con Encabezamientos de materia y tesauros.
+
+**Evidencia sugerida:** Tres libros clasificados con un número Dewey o CDU y su justificación
+
 ## Propósito
 Construir una competencia utilizable sobre **Sistemas de clasificación: Dewey y CDU**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

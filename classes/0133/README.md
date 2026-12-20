@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Qué mueve a un personaje? El deseo es lo que cree querer; la necesidad, lo que de verdad le falta; el miedo, lo que le impide actuar. La tensión entre los tres genera acción. Ejemplo: un hombre quiere ganar un ascenso, necesita reconciliarse con su familia y teme parecer débil. Cuesta definir un deseo concreto y no abstracto. Se conecta con Conflicto interno y externo, con Arco de transformación y con Construcción de mundo.
+
+**Evidencia sugerida:** Ficha de personaje con deseo, necesidad, miedo y tres escenas que los muestran
+
 ## Propósito
 Construir una competencia utilizable sobre **Personaje: deseo, necesidad y miedo**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

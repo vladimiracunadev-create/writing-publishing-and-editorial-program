@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Qué hacer con el catálogo antiguo de una editorial, sus archivos y su memoria? Se inventaría, se ordena, se protege y se decide qué se digitaliza o dona. Ejemplo: una editorial con cincuenta años de historia encuentra cajas de originales y cartas de autores. Cuesta valorar qué tiene interés histórico y resolver derechos pendientes. Se conecta con Archivística básica para editoriales, con Preservación física: conservación y restauración y con Historia del libro y de la edición (parte 41).
+
+**Evidencia sugerida:** Inventario de un fondo con criterios de valoración, estado de conservación y plan de acción
+
 ## Propósito
 Construir una competencia utilizable sobre **Gestión de fondos editoriales históricos**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

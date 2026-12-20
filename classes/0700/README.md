@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../roles/asesor-propiedad-intelectual.md)
 
+## Qué se estudia en esta clase
+
+¿Quién puede traducir y publicar y bajo qué condiciones? Una traducción es una obra derivada y necesita licencia del titular de la obra original; además, la persona que traduce firma un contrato con la editorial. Ejemplo: un contrato define idioma, territorio, plazo, anticipo y créditos. Cuesta entender que los derechos varían por país; no es asesoría legal. Se conecta con Propiedad intelectual y derechos (parte 36) y con Cómo vender derechos de traducción.
+
+**Evidencia sugerida:** Resumen anotado de un contrato de traducción modelo con cláusulas clave y dudas para asesoría
+
 ## Propósito
 Construir una competencia utilizable sobre **Traducción y derechos: licencias y contratos**, dentro de la parte «Localización, traducción e internacionalización», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

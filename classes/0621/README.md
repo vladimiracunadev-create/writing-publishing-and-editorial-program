@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo declaras qué puede hacer cada persona lectora con tu libro y qué puede hacerse legalmente con él? Los metadatos de accesibilidad indican si hay descripciones de imágenes, navegación estructurada o formato adaptado; los de derechos indican licencia, territorios y restricciones. Ejemplo: un EPUB con textos alternativos declarados facilita su compra por centros educativos. Cuesta no declarar más de lo que el archivo cumple. Se relaciona con Digital publishing, EPUB y accesibilidad (parte 26) y con Propiedad intelectual y derechos (parte 36).
+
+**Evidencia sugerida:** Declaración de accesibilidad y de derechos de un título, con la evidencia de cada afirmación
+
 ## Propósito
 Construir una competencia utilizable sobre **Metadatos de accesibilidad y de derechos**, dentro de la parte «Metadatos, identificadores y descubribilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

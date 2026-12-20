@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Qué aprendemos de Gabriel García Márquez? Su novela Cien años de soledad (1967) hizo célebre el realismo mágico: lo extraordinario narrado con la misma naturalidad que lo cotidiano. Ejemplo: una lluvia de flores amarillas contada sin explicación. Recibió el Premio Nobel en 1982. También escribió periodismo, cuentos y novelas más cortas. Cuesta distinguir realismo mágico de fantasía. Se conecta con Construcción de mundo y con Realismo mágico en Géneros y tipos de libros.
+
+**Evidencia sugerida:** Ficha de autor con análisis de una escena de tono realista-mágico
+
 ## Propósito
 Construir una competencia utilizable sobre **García Márquez**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

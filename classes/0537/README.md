@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Por qué escribir con marcas simples en vez de un procesador gráfico? La clase enseña la sintaxis: encabezados, énfasis, listas, enlaces, imágenes, citas y tablas, y explica su valor: texto plano portable, legible por humanos y convertible a muchos formatos. Un ejemplo: un capítulo en Markdown que se convierte luego a HTML y a PDF. Cuesta aceptar que el aspecto lo define otra herramienta. Se conecta con Pandoc y conversión de formatos, con Obsidian y con HTML/CSS para EPUB.
+
+**Evidencia sugerida:** Capítulo breve en Markdown con encabezados, listas, tabla, nota y verificación de conversión.
+
 ## Propósito
 Construir una competencia utilizable sobre **Markdown**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

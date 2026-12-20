@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Agente literario](../../roles/agente-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se protege el tiempo de escribir cuando hay otras obligaciones? La clase propone medir el tiempo real, fijar bloques, definir metas por proceso y no solo por resultado, y separar el tiempo de crear del de gestionar y promocionar. Un ejemplo: un autor con empleo que reserva tres sesiones de noventa minutos por semana y las defiende. Cuesta tolerar el avance lento. Se conecta con Salud, hábitos y sostenibilidad del escritor, con Plan de carrera a cinco años y con la parte 6, Oficio de escribir.
+
+**Evidencia sugerida:** Semana tipo con bloques de escritura, gestión y descanso, y registro de dos semanas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Gestión del tiempo creativo**, dentro de la parte «Autor profesional y negocio», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

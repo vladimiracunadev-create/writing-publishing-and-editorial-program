@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Qué se pacta entre autor y editorial cuando se acepta un libro? La clase lee un contrato tipo: objeto, derechos cedidos, territorio, duración, formatos, anticipo, porcentajes, obligaciones de publicar, reversión y rescisión. Un ejemplo: subrayar tres cláusulas que cambian mucho el valor del acuerdo y formular preguntas. Cuesta leer con atención lo que parece estándar. Lo jurídico depende de la ley aplicable y esto no es asesoría legal. Se conecta con Contratos: cláusulas clave, de la parte 22, y con la parte 36.
+
+**Evidencia sugerida:** Contrato modelo anotado con cláusulas clave y preguntas para un profesional.
+
 ## Propósito
 Construir una competencia utilizable sobre **Contrato de edición**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

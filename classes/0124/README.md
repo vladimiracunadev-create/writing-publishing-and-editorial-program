@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿Qué has aprendido de verdad? Una evaluación del bloque que combina preguntas de concepto, análisis de un fragmento ajeno y reescritura breve. Ejemplo de tarea: detectar el cambio de punto de vista en un pasaje y corregirlo. No se mide el talento, sino la capacidad de reconocer y aplicar técnicas. Criterio de aceptación: justificar cada respuesta con una cita breve del propio texto. Sirve para decidir si avanzas a Narrativa, storytelling y personajes o repasas clases concretas, y se vincula con las competencias de la Voz y el estilo.
+
+**Evidencia sugerida:** Prueba resuelta con justificación de cada respuesta y plan de repaso
+
 ## Propósito
 Construir una competencia utilizable sobre **Evaluación: oficio narrativo**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

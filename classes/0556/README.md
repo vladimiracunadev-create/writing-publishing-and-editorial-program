@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se trabaja entre varias personas sobre un mismo texto sin perder cambios? La clase trata control de cambios, comentarios, nombres de archivo versionados, ronda única de integración y resolución de conflictos, en procesadores y en repositorios. Un ejemplo: un autor y un corrector intercambian un documento con cambios visibles y se aceptan en una sola pasada. Cuesta acordar quién integra y cuándo. Se conecta con Google Docs, con Control de versiones con Git para textos y con la parte 19, Corrección y edición profesional.
+
+**Evidencia sugerida:** Protocolo de colaboración con reglas de versión, revisión y cierre aplicado a un texto.
+
 ## Propósito
 Construir una competencia utilizable sobre **Colaboración y control de cambios**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

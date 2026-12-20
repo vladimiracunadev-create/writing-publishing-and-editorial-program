@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo reunir lo aprendido en un mapa consultable? El atlas organiza tradiciones, épocas, géneros y obras clave en una tabla navegable con fuentes y fecha de consulta. Ejemplo: una fila por tradición con lengua, soporte, géneros y obras recomendadas. Cuesta mantenerlo actualizado y evitar jerarquías implícitas. Se apoya en las fichas de Autores, obras y escuelas y prepara el Proyecto: mapa comparado de dos tradiciones.
+
+**Evidencia sugerida:** Atlas propio de al menos diez tradiciones con campos comunes y fuentes
+
 ## Propósito
 Construir una competencia utilizable sobre **Atlas de tradiciones, textos y movimientos**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

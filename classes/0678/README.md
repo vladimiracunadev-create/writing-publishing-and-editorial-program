@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se evita que una persona o una entidad aparezca con varias formas de nombre? Se crea un registro de autoridad con la forma preferida, las variantes y las relaciones. Ejemplo: una autora con seudónimo y nombre civil se enlaza en un solo registro. Cuesta decidir la forma preferida con fuentes contradictorias. Se conecta con Datos de autoridad y control de nombres en la parte 27, con ISNI, GTIN y códigos de barras y con Encabezamientos de materia y tesauros.
+
+**Evidencia sugerida:** Tres registros de autoridad con forma preferida, variantes y fuentes consultadas
+
 ## Propósito
 Construir una competencia utilizable sobre **Control de autoridades**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

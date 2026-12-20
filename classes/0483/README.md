@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se publica un libro entre dos o más editoriales? La clase explica los motivos, como compartir costes o llegar a otros mercados, y lo que debe quedar escrito: reparto de costes, ingresos, derechos, identificadores, créditos y responsable de cada tarea. Un ejemplo: dos sellos de países distintos que imprimen una edición común con portadas propias. Cuesta definir quién decide en caso de desacuerdo. Se conecta con Contrato de edición, con Responsable de derechos y con la parte 31, Localización, traducción e internacionalización.
+
+**Evidencia sugerida:** Acuerdo de coedición modelo con reparto de tareas, costes, derechos y créditos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Edición de coediciones**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

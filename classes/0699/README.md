@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../roles/asesor-propiedad-intelectual.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se comprueba que una traducción es fiel y se lee bien? El cotejo compara fuente y traducción para detectar omisiones, errores de sentido y calcos; la revisión pule el texto en español. Ejemplo: un falso amigo cambia el sentido de una frase y solo se detecta al comparar. Cuesta dar observaciones útiles sin reescribir. Se conecta con Corrección y edición profesional (parte 19) y con Traducir ficción.
+
+**Evidencia sugerida:** Informe de cotejo de un capítulo con errores clasificados y propuestas de corrección
+
 ## Propósito
 Construir una competencia utilizable sobre **Revisión de traducción y cotejo**, dentro de la parte «Localización, traducción e internacionalización», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

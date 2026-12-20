@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Qué permite una herramienta profesional de maquetación? La clase presenta páginas maestras, estilos de párrafo y carácter, marcos de texto enlazados, tablas, imágenes vinculadas, preflight y exportación a PDF/X y EPUB. Un ejemplo: maquetar un libro de ensayo con notas, imágenes y un índice. Cuesta la complejidad de la interfaz y el coste de suscripción; verificar vigencia. Se conecta con Maquetación: mancha, márgenes y retícula y Originales para imprenta: PDF/X, de la parte 20, y con la parte 25, Tipografía, diseño y producción física.
+
+**Evidencia sugerida:** Maqueta de ocho páginas con páginas maestras, estilos, PDF/X y informe de preflight.
+
 ## Propósito
 Construir una competencia utilizable sobre **Adobe InDesign**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

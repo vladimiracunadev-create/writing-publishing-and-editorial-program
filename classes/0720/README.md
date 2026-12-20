@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo ayuda la IA a mantener coherencia en un texto largo? Puede detectar variaciones de nombres, fechas, cronologías, ortografía de términos o saltos de tono. Ejemplo: señala que un personaje cambia de color de ojos en el capítulo doce. Cuesta que no detecte todo y que marque falsas alarmas. Se conecta con Corrección y edición profesional (parte 19), con Construcción integral de un libro (parte 20) y con Corrección asistida.
+
+**Evidencia sugerida:** Informe de consistencia de un texto largo con hallazgos confirmados y falsos positivos
+
 ## Propósito
 Construir una competencia utilizable sobre **Consistencia con IA**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

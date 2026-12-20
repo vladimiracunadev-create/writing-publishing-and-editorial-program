@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Qué falla con más frecuencia en una historia? Entre los problemas comunes están los agujeros de lógica, las coincidencias que resuelven el conflicto, los personajes que actúan sin motivo, el ritmo desigual y el final precipitado. Ejemplo: un héroe que se salva por un aliado no presentado antes. Cuesta ver fallos en el propio texto. Se usa una lista de verificación. Se vincula con Tensión, suspenso y sorpresa y con Revisión por capas del bloque anterior.
+
+**Evidencia sugerida:** Diagnóstico de trama de un borrador con errores clasificados y correcciones propuestas
+
 ## Propósito
 Construir una competencia utilizable sobre **Errores de trama frecuentes**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

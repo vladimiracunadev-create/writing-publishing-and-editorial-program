@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Puede la IA ser una herramienta de investigación? Puede orientar, resumir y sugerir términos de búsqueda, pero no es fuente primaria y puede inventar referencias. Ejemplo: se le pide una bibliografía y varias obras no existen. Cuesta resistir la tentación de aceptar lo que suena plausible. Toda afirmación debe contrastarse con una fuente verificable. Se conecta con Investigación y documentación (parte 33), con Alucinaciones y fact-checking y con Bibliotecología, catalogación y preservación (parte 30).
+
+**Evidencia sugerida:** Informe que contrasta diez afirmaciones de una IA con fuentes primarias y señala las inexistentes
+
 ## Propósito
 Construir una competencia utilizable sobre **Investigación con IA**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
 
+## Qué se estudia en esta clase
+
+Se entrega un plan completo para una revista o boletín: público, línea editorial, consejo, periodicidad, convocatoria del primer número, flujo de evaluación, cronograma de producción, diseño básico, presupuesto y plan de archivo. Criterio de aceptación: una persona ajena puede ejecutar el primer número leyendo el plan, y las cifras y fechas son consistentes entre sí. Cuesta cerrar un presupuesto realista. Integra todas las clases anteriores, desde Línea editorial y consejo editorial hasta Archivo y preservación de números anteriores.
+
+**Evidencia sugerida:** Plan editorial de una revista con presupuesto, calendario, línea editorial y piloto del primer número
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: plan editorial de una revista**, dentro de la parte «Revistas y publicaciones seriadas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

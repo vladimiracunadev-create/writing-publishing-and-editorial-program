@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Hay alternativas de pago único a la maquetación profesional? La clase estudia esta aplicación de maquetación: estilos, páginas maestras, integración con editores de imagen y vector de la misma familia, y exportación a PDF. Un ejemplo: maquetar un folleto y un capítulo y comparar el resultado con InDesign. Cuesta evaluar funciones frente a un estándar de la industria y su compatibilidad. Verificar licencia y versión vigentes. Se conecta con Adobe InDesign, con Scribus y alternativas libres y con Illustrator, Inkscape y vectores.
+
+**Evidencia sugerida:** Capítulo maquetado con estilos y exportación PDF más tabla de diferencias con InDesign.
+
 ## Propósito
 Construir una competencia utilizable sobre **Affinity Publisher**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

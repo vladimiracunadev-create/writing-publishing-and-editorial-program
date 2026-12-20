@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Qué documentos de una editorial conviene conservar como archivo? Contratos, originales, pruebas, correspondencia, permisos y cuentas. La archivística distingue el archivo de la biblioteca: guarda documentos generados por una actividad, con su contexto. Ejemplo: un fondo organizado por título conserva contrato, correcciones y archivo final. Cuesta decidir plazos y qué eliminar. Se conecta con Gestión de fondos editoriales históricos y con La editorial como empresa (parte 37).
+
+**Evidencia sugerida:** Cuadro de clasificación y tabla de plazos de conservación para el archivo de una editorial
+
 ## Propósito
 Construir una competencia utilizable sobre **Archivística básica para editoriales**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se identifica de forma única una edición? El ISBN es un número de 13 dígitos dividido en elementos (prefijo, grupo, editor, título y dígito de control) que identifica una edición y formato concretos, no la obra. Ejemplo: el mismo libro en tapa blanda y en EPUB lleva dos ISBN distintos. Lo difícil es saber cuándo una revisión exige un ISBN nuevo y cuándo no, y verificar el dígito de control. Las reglas de asignación dependen de la agencia nacional. Enlaza con ISNI, GTIN y códigos de barras y con Metadatos para librerías y distribuidores.
+
+**Evidencia sugerida:** Hoja con ISBN de cada formato de un título y verificación del dígito de control
+
 ## Propósito
 Construir una competencia utilizable sobre **ISBN: estructura, asignación y errores**, dentro de la parte «Metadatos, identificadores y descubribilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

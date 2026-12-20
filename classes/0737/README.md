@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Se puede saber con certeza si un texto fue generado por IA? Los detectores dan probabilidades, fallan con falsos positivos y negativos y pueden perjudicar a quien escribe en un segundo idioma. Ejemplo: un texto humano marcado como generado. Cuesta no usar un detector como prueba. La mejor evidencia es un registro de proceso. Se conecta con Registro de procedencia de intervenciones y con Ética, sostenibilidad y responsabilidad editorial (parte 48).
+
+**Evidencia sugerida:** Prueba de un detector con textos humanos, generados y mixtos, con tasas de error y conclusión
+
 ## Propósito
 Construir una competencia utilizable sobre **Detección de texto generado: límites**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

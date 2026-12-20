@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo describen los libros las bibliotecas? MARC es un formato de registro con campos numerados, indicadores y subcampos, por ejemplo un campo de título, otro de autoría y otro de materia. Ejemplo: el mismo libro tiene un registro MARC en la biblioteca nacional que otras bibliotecas copian. Cuesta leer los códigos sin tabla a la vista. Prepara Registros MARC en la práctica en la parte 30 y se compara con ONIX para libros, pensado para vender, mientras MARC está pensado para catalogar.
+
+**Evidencia sugerida:** Registro MARC básico de un libro con campos, indicadores y subcampos explicados
+
 ## Propósito
 Construir una competencia utilizable sobre **Registros MARC**, dentro de la parte «Metadatos, identificadores y descubribilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se encarga una cubierta para recibir lo que se necesita? La clase enseña a redactar un briefing: resumen del libro, público, referentes, textos, formatos, plazos, número de rondas de cambios y derechos sobre el resultado. Un ejemplo: un briefing de una página que evita tres rondas de correcciones por malentendidos. Cuesta describir lo que se quiere sin imponer una solución. Se conecta con Diseño de cubierta y con Diseñador/a editorial y maquetador/a, de la parte 21, Editorial tradicional y cargos.
+
+**Evidencia sugerida:** Briefing escrito de cubierta con referentes, textos, plazos y condiciones.
+
 ## Propósito
 Construir una competencia utilizable sobre **Cubierta: briefing con el diseñador**, dentro de la parte «Construcción integral de un libro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

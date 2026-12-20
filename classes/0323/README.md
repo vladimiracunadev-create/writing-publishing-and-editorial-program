@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Qué abarca la literatura africana? Es plural: hay tradiciones orales, obras en lenguas africanas y en lenguas europeas, y autores de muchas regiones, como Achebe, Wole Soyinka, Chimamanda Ngozi Adichie, Ngũgĩ wa Thiong'o o Mia Couto. Ejemplo: debate sobre escribir en lenguas africanas o europeas. Cuesta evitar hablar de África como un bloque. Se conecta con Literatura poscolonial y con Oralidad y epopeya antigua.
+
+**Evidencia sugerida:** Ficha comparada de dos autores de regiones distintas con lengua y contexto
+
 ## Propósito
 Construir una competencia utilizable sobre **Literatura africana**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

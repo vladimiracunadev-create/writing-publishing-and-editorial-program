@@ -6,6 +6,12 @@
 
 **Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
 
+## Qué se estudia en esta clase
+
+¿Qué propone el Romanticismo? Reivindica el sentimiento, la imaginación, la naturaleza, la libertad individual y las culturas populares. Goethe, Byron, Keats, Hugo, Bécquer, Mary Shelley y Poe son parte de su variedad. Ejemplo: Frankenstein como mezcla de ciencia, miedo y ética. Cuesta no reducirlo a lo sentimental, porque incluye lo gótico y lo político. Se conecta con Romanticismo y realismo de Autores, obras y escuelas y con Ciencia ficción y fantasía en el mundo.
+
+**Evidencia sugerida:** Ficha de movimiento con autores, rasgos y un fragmento comparado con la Ilustración
+
 ## Propósito
 Construir una competencia utilizable sobre **Romanticismo**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

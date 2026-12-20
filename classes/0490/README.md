@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Agente literario](../../roles/agente-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Conviene tener un agente y cómo se encuentra uno de confianza? La clase explica qué hace un agente, cómo se comprueba su trayectoria, qué señales de alerta existen, como cobrar por leer originales, y cómo es una carta de consulta. Un ejemplo: comparar dos agencias por títulos representados, condiciones y transparencia. Cuesta distinguir un servicio legítimo de uno que se aprovecha de la ilusión del autor. Se conecta con Agente literario, de la parte 21, con Propuesta de libro y carta a editoriales y con Contratos: cláusulas clave.
+
+**Evidencia sugerida:** Lista comparada de tres agencias con criterios, señales de alerta y carta de consulta.
+
 ## Propósito
 Construir una competencia utilizable sobre **Agentes: cómo buscarlos y qué ofrecen**, dentro de la parte «Autor profesional y negocio», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

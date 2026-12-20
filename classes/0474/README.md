@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Quién se asegura de que el libro esté bien descrito en todos los catálogos? La clase presenta las tareas: mantener la ficha, las categorías, las palabras clave, los identificadores y los envíos a distribuidores y tiendas, con control de calidad. Un ejemplo: corregir un subtítulo que difiere entre dos tiendas y que impide que se agrupen las ediciones. Cuesta mantener la coherencia cuando hay muchos canales. Se conecta con Ficha del libro y metadatos, de la parte 20, y con la parte 27, Metadatos, identificadores y descubribilidad.
+
+**Evidencia sugerida:** Hoja de metadatos de un título validada contra la ficha oficial.
+
 ## Propósito
 Construir una competencia utilizable sobre **Responsable de metadatos**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

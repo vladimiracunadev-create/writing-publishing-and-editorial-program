@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../roles/asesor-propiedad-intelectual.md)
 
+## Qué se estudia en esta clase
+
+¿Qué ocurre en una feria de derechos y cómo se prepara? Son encuentros donde editoriales y agencias presentan catálogos y negocian licencias en citas cortas. Ejemplo: una editorial prepara una agenda de reuniones con una ficha de cada título. Cuesta decidir qué ferias convienen por costo y por mercado, y hacer seguimiento posterior. Las fechas y condiciones cambian: verificar vigencia. Se conecta con Cómo vender derechos de traducción y con Mercados y territorios editoriales.
+
+**Evidencia sugerida:** Plan de participación en una feria con agenda de citas, fichas de título y seguimiento
+
 ## Propósito
 Construir una competencia utilizable sobre **Ferias internacionales de derechos**, dentro de la parte «Localización, traducción e internacionalización», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

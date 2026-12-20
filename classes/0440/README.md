@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md)
 
+## Qué se estudia en esta clase
+
+¿Qué va antes del primer capítulo y en qué orden? La clase describe la anteportada, la portadilla, la página de derechos con créditos, ISBN y depósito legal, la dedicatoria y el epígrafe, y explica por qué la página de derechos es información útil y no un trámite. Un ejemplo: armar los preliminares de un libro de cuentos con créditos de ilustración y traducción. Cuesta decidir qué datos son obligatorios según el país; depende de la normativa aplicable. Se conecta con ISBN y depósito legal y con la parte 36, Propiedad intelectual y derechos.
+
+**Evidencia sugerida:** Bloque de preliminares completo con página de derechos y créditos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Páginas preliminares: portada, legales, dedicatoria**, dentro de la parte «Construcción integral de un libro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

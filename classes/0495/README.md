@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Agente literario](../../roles/agente-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se sostiene un autor entre un pago y otro? La clase trata el calendario real de cobros, el efecto del anticipo repartido en hitos, la liquidación semestral y la necesidad de un fondo de reserva, con una hoja de previsión a doce meses. Un ejemplo: un autor que recibe la mitad del anticipo a la firma y el resto a la entrega, y planifica gastos hasta entonces. Cuesta separar el ingreso esperado del ingreso seguro. Se conecta con Anticipos, regalías y liquidaciones de la parte 21 y con Fiscalidad del autor.
+
+**Evidencia sugerida:** Hoja de flujo de caja a doce meses con ingresos seguros, probables y gastos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Anticipos y flujo de caja**, dentro de la parte «Autor profesional y negocio», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

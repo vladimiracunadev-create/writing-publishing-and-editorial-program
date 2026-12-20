@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Qué necesitas saber de HTML y CSS para controlar el aspecto de un EPUB? La clase explica estructura semántica, etiquetas de encabezado y párrafo, clases, estilos para texto, imágenes y listas, y las propiedades que los lectores suelen respetar. Un ejemplo: definir una hoja de estilo con sangría de primera línea y control de saltos. Cuesta que cada lector interpreta el estilo de manera algo distinta. Se conecta con Markdown, con CSS para ebooks y compatibilidad en lectores, de la parte 26, y con Sigil.
+
+**Evidencia sugerida:** Hoja de estilo para un EPUB con estructura HTML limpia probada en dos lectores.
+
 ## Propósito
 Construir una competencia utilizable sobre **HTML/CSS para EPUB**, dentro de la parte «Software y producción editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

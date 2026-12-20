@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md)
 
+## Qué se estudia en esta clase
+
+¿Qué función cumplen los textos que enmarcan el libro y cuándo conviene cada uno? La clase diferencia el prólogo, escrito a menudo por otra persona, de la introducción del autor, y del epílogo y la nota final, y trata las notas al pie, al final del capítulo y al final del libro. Un ejemplo: pasar notas al pie a notas finales en un ensayo para aligerar la página. Cuesta no repetir en la introducción lo que ya dice el primer capítulo. Se conecta con Bibliografía, glosario y apéndices y con Jerarquía tipográfica interior.
+
+**Evidencia sugerida:** Textos de marco y sistema de notas elegido y justificado.
+
 ## Propósito
 Construir una competencia utilizable sobre **Prólogo, introducción, epílogo y notas**, dentro de la parte «Construcción integral de un libro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

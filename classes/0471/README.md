@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo llega el libro a las librerías y qué se negocia? La clase explica la labor del equipo comercial: presentación de novedades a libreros, descuentos, condiciones de devolución, reposición y relación con el distribuidor. Un ejemplo: un vendedor decide qué títulos destacar en una reunión con una cadena de librerías. Cuesta entender que las condiciones comerciales cambian según el canal y el país. Se conecta con la parte 39, Cadena de suministro, distribución y ventas, y con Responsable de metadatos.
+
+**Evidencia sugerida:** Ficha comercial de un título con canales, condiciones y argumentos de venta.
+
 ## Propósito
 Construir una competencia utilizable sobre **Responsable de ventas y distribución**, dentro de la parte «Editorial tradicional y cargos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

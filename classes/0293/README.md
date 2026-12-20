@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+¿Qué escriben hoy las autoras latinoamericanas? Hay una generación amplia con obras que tratan cuerpo, violencia, memoria y familia, con formas que mezclan crónica, ficción y ensayo. Ejemplo: relatos breves de lo cotidiano con tensión sostenida. Se estudian sin reducirlas a una etiqueta. Cuesta elegir una selección representativa y verificarla. Se conecta con Literatura de mujeres: historia y reaparición y con Postboom y narrativa reciente.
+
+**Evidencia sugerida:** Ficha comparada de dos autoras con obra, tema, técnica y fuente verificada
+
 ## Propósito
 Construir una competencia utilizable sobre **Autoras latinoamericanas contemporáneas**, dentro de la parte «Autores, obras y escuelas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

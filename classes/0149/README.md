@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo termina bien una historia? Un final cierra el conflicto central y da sentido al cambio; puede ser cerrado, abierto o ambiguo, pero siempre responde a lo prometido. La resonancia es lo que queda después de leer. Ejemplo: un final que retoma la imagen inicial con otro sentido. Cuesta no apresurar ni dejar cabos sueltos sin querer. Se vincula con Aperturas y cierres del bloque anterior y con Arco de transformación.
+
+**Evidencia sugerida:** Tres finales alternativos de una misma historia con comparación de efectos
+
 ## Propósito
 Construir una competencia utilizable sobre **Final: cierre, final abierto y resonancia**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

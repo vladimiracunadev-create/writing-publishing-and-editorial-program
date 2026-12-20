@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Qué riesgos legales trae el uso de IA? Intervienen derechos sobre el material de partida, la protección de lo generado, el origen de los datos de entrenamiento y los datos personales en las instrucciones. Ejemplo: subir un manuscrito ajeno a un servicio sin permiso puede violar un contrato. Cuesta que el marco legal difiere por país y cambia; no es asesoría legal. Se conecta con Propiedad intelectual y derechos (parte 36) y con Datos de entrenamiento y licencias.
+
+**Evidencia sugerida:** Lista de verificación legal y de privacidad para un uso de IA con puntos que requieren asesoría
+
 ## Propósito
 Construir una competencia utilizable sobre **Copyright, procedencia y privacidad**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Contra qué lucha un personaje? El conflicto externo es la oposición del entorno, de otras personas o de la naturaleza; el interno, la contradicción dentro del personaje: miedo, creencia, deseo opuesto. Las historias más ricas combinan ambos. Ejemplo: alguien quiere ganar un concurso, pero teme descubrir que no es bueno. Cuesta hacer visible el conflicto interno sin explicarlo. Se conecta con Personaje: deseo, necesidad y miedo y con Arco de transformación.
+
+**Evidencia sugerida:** Cuadro de conflictos internos y externos de un protagonista con su manifestación en escenas
+
 ## Propósito
 Construir una competencia utilizable sobre **Conflicto interno y externo**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
+## Qué se estudia en esta clase
+
+¿Qué dice el modelo del viaje del héroe y qué no? Joseph Campbell propuso el monomito, un patrón de partida, iniciación y regreso hallado en mitos de muchas culturas; después fue adaptado a guiones y novelas. Ejemplo: alguien deja su pueblo, supera pruebas y vuelve cambiado. Cuesta aceptar que el modelo es una generalización con críticas: no todas las culturas ni historias siguen ese camino. Se compara con Estructura en tres actos, con Estructuras alternativas: en cinco actos, kishōtenketsu, mosaico y con Narrativa oral y mito.
+
+**Evidencia sugerida:** Análisis de una historia con etapas del viaje y observaciones donde no encaja
+
 ## Propósito
 Construir una competencia utilizable sobre **Viaje del héroe y monomito**, dentro de la parte «Narrativa, storytelling y personajes», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

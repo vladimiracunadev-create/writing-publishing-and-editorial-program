@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo dar y recibir comentarios útiles? Un taller se organiza con reglas: lectura del texto, escucha sin defensa, observaciones sobre lo que el texto hace y no sobre el autor. Ejemplo: decir «aquí perdí el hilo» en vez de «esto está mal». Cuesta distinguir entre consejo que sirve y gusto personal. Se practica con una rúbrica sencilla y se aprende a responder por escrito. Conecta con Colaborar con coautores y prepara Proyecto: capítulo pulido.
+
+**Evidencia sugerida:** Hoja de retroalimentación aplicada a dos textos y plan de cambios propio
+
 ## Propósito
 Construir una competencia utilizable sobre **Taller de escritura: dinámica y retroalimentación**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo entrar y cómo salir de un texto o de un capítulo? Una apertura promete: tono, conflicto o pregunta. Un cierre responde, resuena o deja una tensión elegida. Ejemplo: abrir con una acción ya iniciada, o con una voz que desafía, y cerrar con una imagen que cambia el sentido de lo anterior. Cuesta no abrir con explicaciones ni cerrar resumiendo. Se comparan comienzos de obras publicadas. Se relaciona con Ritmo y estructura del capítulo y con Final: cierre, final abierto y resonancia.
+
+**Evidencia sugerida:** Cinco aperturas alternativas de un mismo texto con elección razonada
+
 ## Propósito
 Construir una competencia utilizable sobre **Aperturas y cierres**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
