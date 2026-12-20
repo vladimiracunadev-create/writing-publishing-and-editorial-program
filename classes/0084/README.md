@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0083](../0083/README.md) · [0085 →](../0085/README.md)
 
+**Roles que más usan esta parte:** [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Crítico/a literario](../../roles/critico-literario.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Falacias y razonamiento defectuoso**, dentro de la parte «Lectura crítica y comprensión», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

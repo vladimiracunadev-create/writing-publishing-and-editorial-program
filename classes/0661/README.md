@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0660](../0660/README.md) · [0662 →](../0662/README.md)
 
+**Roles que más usan esta parte:** [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Convocatorias y calendarios**, dentro de la parte «Revistas y publicaciones seriadas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

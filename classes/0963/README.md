@@ -1,11 +1,13 @@
-# Clase 0963 — Libros de texto: estructura y didáctica
+# Clase 0963 — Proyecto: lectura crítica de una obra con marco teórico
 
-**Parte 44 · Edición educativa, técnica y especializada · clase 2/17**
+**Parte 43 · Crítica y teoría literaria · clase 18/18**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0962](../0962/README.md) · [0964 →](../0964/README.md)
 
+**Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Libros de texto: estructura y didáctica**, dentro de la parte «Edición educativa, técnica y especializada», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Proyecto: lectura crítica de una obra con marco teórico**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

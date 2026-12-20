@@ -1,11 +1,11 @@
-# Clase 0924 — Qué es la crítica literaria
+# Clase 0924 — Historia de la censura y del índice
 
-**Parte 42 · Crítica y teoría literaria · clase 1/18**
+**Parte 41 · Historia del libro y de la edición · clase 19/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0923](../0923/README.md) · [0925 →](../0925/README.md)
 
 ## Propósito
-Construir una competencia utilizable sobre **Qué es la crítica literaria**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Historia de la censura y del índice**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

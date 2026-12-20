@@ -1,11 +1,11 @@
-# Clase 0911 — Analítica de plataformas de autopublicación
+# Clase 0911 — Incunables y primeros impresores
 
-**Parte 41 · Datos, analítica y economía editorial · clase 6/18**
+**Parte 41 · Historia del libro y de la edición · clase 6/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0910](../0910/README.md) · [0912 →](../0912/README.md)
 
 ## Propósito
-Construir una competencia utilizable sobre **Analítica de plataformas de autopublicación**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Incunables y primeros impresores**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

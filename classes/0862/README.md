@@ -1,11 +1,13 @@
-# Clase 0862 — Dossier de prensa y nota de prensa
+# Clase 0862 — Ética directiva y cumplimiento
 
-**Parte 39 · Marketing del libro y comunidad · clase 5/26**
+**Parte 38 · Dirección y gerencia editorial · clase 21/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0861](../0861/README.md) · [0863 →](../0863/README.md)
 
+**Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Dossier de prensa y nota de prensa**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Ética directiva y cumplimiento**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

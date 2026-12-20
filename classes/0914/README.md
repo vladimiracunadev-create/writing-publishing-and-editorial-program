@@ -1,11 +1,11 @@
-# Clase 0914 — Visualización de datos editoriales
+# Clase 0914 — Imprenta en América
 
-**Parte 41 · Datos, analítica y economía editorial · clase 9/18**
+**Parte 41 · Historia del libro y de la edición · clase 9/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0913](../0913/README.md) · [0915 →](../0915/README.md)
 
 ## Propósito
-Construir una competencia utilizable sobre **Visualización de datos editoriales**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Imprenta en América**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

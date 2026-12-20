@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0698](../0698/README.md) · [0700 →](../0700/README.md)
 
+**Roles que más usan esta parte:** [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../roles/asesor-propiedad-intelectual.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Revisión de traducción y cotejo**, dentro de la parte «Localización, traducción e internacionalización», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

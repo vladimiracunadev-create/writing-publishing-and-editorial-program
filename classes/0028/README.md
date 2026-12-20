@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0027](../0027/README.md) · [0029 →](../0029/README.md)
 
+**Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Portafolio inicial de escritura**, dentro de la parte «Fundamentos de escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

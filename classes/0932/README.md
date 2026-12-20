@@ -1,11 +1,13 @@
-# Clase 0932 — Feminismo y estudios de género
+# Clase 0932 — Panel de control editorial
 
-**Parte 42 · Crítica y teoría literaria · clase 9/18**
+**Parte 42 · Datos, analítica y economía editorial · clase 5/18**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0931](../0931/README.md) · [0933 →](../0933/README.md)
 
+**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Feminismo y estudios de género**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Panel de control editorial**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

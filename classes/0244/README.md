@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0243](../0243/README.md) · [0245 →](../0245/README.md)
 
+**Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Titulares, bajadas y copetes**, dentro de la parte «Periodismo», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

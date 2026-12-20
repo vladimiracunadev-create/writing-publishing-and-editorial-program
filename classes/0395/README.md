@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0394](../0394/README.md) · [0396 →](../0396/README.md)
 
+**Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Entrevista radial, podcast y televisiva**, dentro de la parte «Oratoria y entrevista», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

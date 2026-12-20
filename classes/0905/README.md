@@ -1,11 +1,13 @@
-# Clase 0905 — Futuro del libro: escenarios
+# Clase 0905 — Proyecto: plan de marketing de lanzamiento
 
-**Parte 40 · Historia del libro y de la edición · clase 22/22**
+**Parte 40 · Marketing del libro y comunidad · clase 26/26**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0904](../0904/README.md) · [0906 →](../0906/README.md)
 
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Futuro del libro: escenarios**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Proyecto: plan de marketing de lanzamiento**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

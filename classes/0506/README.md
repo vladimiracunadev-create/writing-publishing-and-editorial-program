@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0505](../0505/README.md) · [0507 →](../0507/README.md)
 
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Autopublicación: panorama y decisiones**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

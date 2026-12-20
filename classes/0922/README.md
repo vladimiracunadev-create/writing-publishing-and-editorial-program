@@ -1,11 +1,11 @@
-# Clase 0922 — Ética y privacidad de datos
+# Clase 0922 — Edición digital y Kindle
 
-**Parte 41 · Datos, analítica y economía editorial · clase 17/18**
+**Parte 41 · Historia del libro y de la edición · clase 17/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0921](../0921/README.md) · [0923 →](../0923/README.md)
 
 ## Propósito
-Construir una competencia utilizable sobre **Ética y privacidad de datos**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Edición digital y Kindle**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

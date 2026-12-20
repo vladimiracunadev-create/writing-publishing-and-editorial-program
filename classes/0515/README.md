@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0514](../0514/README.md) · [0516 →](../0516/README.md)
 
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **KDP Select y exclusividad**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

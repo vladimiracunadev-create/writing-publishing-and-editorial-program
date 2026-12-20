@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0062](../0062/README.md) · [0064 →](../0064/README.md)
 
+**Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Polisemia y ambigüedad**, dentro de la parte «Semántica, pragmática y registro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

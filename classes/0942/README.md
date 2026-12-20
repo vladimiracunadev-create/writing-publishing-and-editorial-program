@@ -1,11 +1,13 @@
-# Clase 0942 — Adaptar no es copiar: fidelidad, transformación y medio
+# Clase 0942 — Economía del autor
 
-**Parte 43 · Adaptación, transmedia y narrativa multiformato · clase 1/20**
+**Parte 42 · Datos, analítica y economía editorial · clase 15/18**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0941](../0941/README.md) · [0943 →](../0943/README.md)
 
+**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Adaptar no es copiar: fidelidad, transformación y medio**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Economía del autor**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

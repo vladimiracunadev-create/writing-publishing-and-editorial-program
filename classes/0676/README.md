@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0675](../0675/README.md) · [0677 →](../0677/README.md)
 
+**Roles que más usan esta parte:** [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Catalogación descriptiva: RDA e ISBD**, dentro de la parte «Bibliotecología, catalogación y preservación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

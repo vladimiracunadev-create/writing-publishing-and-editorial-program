@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0440](../0440/README.md) · [0442 →](../0442/README.md)
 
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Índice, tabla de contenido y paginación**, dentro de la parte «Construcción integral de un libro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

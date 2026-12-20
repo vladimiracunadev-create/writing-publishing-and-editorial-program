@@ -1,11 +1,13 @@
-# Clase 0962 — Edición educativa: currículo, aula y evaluación
+# Clase 0962 — Escribir un ensayo crítico
 
-**Parte 44 · Edición educativa, técnica y especializada · clase 1/17**
+**Parte 43 · Crítica y teoría literaria · clase 17/18**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0961](../0961/README.md) · [0963 →](../0963/README.md)
 
+**Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Edición educativa: currículo, aula y evaluación**, dentro de la parte «Edición educativa, técnica y especializada», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Escribir un ensayo crítico**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

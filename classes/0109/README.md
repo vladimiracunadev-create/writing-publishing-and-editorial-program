@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0108](../0108/README.md) · [0110 →](../0110/README.md)
 
+**Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Aperturas y cierres**, dentro de la parte «Oficio de escribir», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

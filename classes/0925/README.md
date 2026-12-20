@@ -1,11 +1,11 @@
-# Clase 0925 — Teoría literaria: panorama
+# Clase 0925 — Historia de las bibliotecas
 
-**Parte 42 · Crítica y teoría literaria · clase 2/18**
+**Parte 41 · Historia del libro y de la edición · clase 20/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0924](../0924/README.md) · [0926 →](../0926/README.md)
 
 ## Propósito
-Construir una competencia utilizable sobre **Teoría literaria: panorama**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Historia de las bibliotecas**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

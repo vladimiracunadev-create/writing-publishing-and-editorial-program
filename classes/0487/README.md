@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0486](../0486/README.md) · [0488 →](../0488/README.md)
 
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Agente literario](../../roles/agente-literario.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Marca de autor y posicionamiento**, dentro de la parte «Autor profesional y negocio», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

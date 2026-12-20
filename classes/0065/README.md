@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0064](../0064/README.md) · [0066 →](../0066/README.md)
 
+**Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Figuras retóricas y su función**, dentro de la parte «Semántica, pragmática y registro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

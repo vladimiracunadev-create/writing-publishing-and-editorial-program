@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0200](../0200/README.md) · [0202 →](../0202/README.md)
 
+**Roles que más usan esta parte:** [Poeta](../../roles/poeta.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Rima, asonancia y consonancia**, dentro de la parte «Poesía y antipoesía», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

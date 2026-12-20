@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0793](../0793/README.md) · [0795 →](../0795/README.md)
 
+**Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Marketing de audiolibros**, dentro de la parte «Audiolibro y oralidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

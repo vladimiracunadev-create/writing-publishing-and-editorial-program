@@ -1,11 +1,13 @@
-# Clase 0876 — Marketing de fondo y largo plazo
+# Clase 0876 — Gestión de stock y reimpresiones
 
-**Parte 39 · Marketing del libro y comunidad · clase 19/26**
+**Parte 39 · Cadena de suministro, distribución y ventas · clase 13/16**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0875](../0875/README.md) · [0877 →](../0877/README.md)
 
+**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md) · [Librero/a](../../roles/librero.md) · [Organizador/a de ferias y festivales](../../roles/organizador-ferias-festivales.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Marketing de fondo y largo plazo**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Gestión de stock y reimpresiones**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

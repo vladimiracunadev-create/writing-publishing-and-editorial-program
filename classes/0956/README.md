@@ -1,11 +1,13 @@
-# Clase 0956 — Guion: formato, escena y diálogo
+# Clase 0956 — Ecocrítica
 
-**Parte 43 · Adaptación, transmedia y narrativa multiformato · clase 15/20**
+**Parte 43 · Crítica y teoría literaria · clase 11/18**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0955](../0955/README.md) · [0957 →](../0957/README.md)
 
+**Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Guion: formato, escena y diálogo**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Ecocrítica**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

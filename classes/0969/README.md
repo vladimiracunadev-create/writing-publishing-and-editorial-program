@@ -1,11 +1,13 @@
-# Clase 0969 — Edición médica y sanitaria
+# Clase 0969 — Libro a musical, animación y formatos híbridos
 
-**Parte 44 · Edición educativa, técnica y especializada · clase 8/17**
+**Parte 44 · Adaptación, transmedia y narrativa multiformato · clase 6/20**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0968](../0968/README.md) · [0970 →](../0970/README.md)
 
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../roles/productor-transmedia.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Edición médica y sanitaria**, dentro de la parte «Edición educativa, técnica y especializada», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Libro a musical, animación y formatos híbridos**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

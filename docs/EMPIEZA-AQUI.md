@@ -7,7 +7,7 @@ No necesitas instalar nada: el programa es una colección de documentos Markdown
 | Aprender desde cero a leer y escribir con criterio | [Clase 0001](../classes/0001/README.md) | Partes 01–06 |
 | Mejorar tu escritura narrativa | [Clase 0125](../classes/0125/README.md) | Partes 07, 17 |
 | Corregir y editar textos | [Clase 0399](../classes/0399/README.md) | Parte 19 |
-| Trabajar en una editorial | [Clase 0458](../classes/0458/README.md) | [Cargos](../business/CARGOS.md) |
+| Trabajar en una editorial | [Clase 0458](../classes/0458/README.md) | [Roles](../roles/README.md) |
 | Publicar por tu cuenta | [Clase 0506](../classes/0506/README.md) | [Plataformas](PLATAFORMAS.md) |
 | Usar IA con criterio editorial | [Clase 0716](../classes/0716/README.md) | [IA](IA.md) |
 | Llevar tu libro a otros formatos | [Ruta transmedia](../paths/ADAPTACION-AUDIOVISUAL-ESCENICA-TRANSMEDIA.md) | [Guía](ADAPTACION-LIBRO-CINE-SERIE-TEATRO.md) |

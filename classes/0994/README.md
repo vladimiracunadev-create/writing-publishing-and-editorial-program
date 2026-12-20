@@ -1,11 +1,13 @@
-# Clase 0994 — Rúbricas de evidencia
+# Clase 0994 — Guion de animación
 
-**Parte 46 · Evaluación, portafolio y simuladores · clase 2/12**
+**Parte 45 · Guion, dramaturgia y escritura audiovisual · clase 11/24**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0993](../0993/README.md) · [0995 →](../0995/README.md)
 
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Rúbricas de evidencia**, dentro de la parte «Evaluación, portafolio y simuladores», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Guion de animación**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

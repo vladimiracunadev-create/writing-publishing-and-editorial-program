@@ -1,11 +1,13 @@
-# Clase 0943 — Del libro al cine: lenguaje audiovisual y núcleo dramático
+# Clase 0943 — Economía de plataformas y algoritmos
 
-**Parte 43 · Adaptación, transmedia y narrativa multiformato · clase 2/20**
+**Parte 42 · Datos, analítica y economía editorial · clase 16/18**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0942](../0942/README.md) · [0944 →](../0944/README.md)
 
+**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Del libro al cine: lenguaje audiovisual y núcleo dramático**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Economía de plataformas y algoritmos**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

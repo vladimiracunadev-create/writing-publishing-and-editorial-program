@@ -2,12 +2,14 @@
 
 | Etapa | Objetivo | Estado |
 |---|---|---|
-| **R0 — Estructura** | 1.023 clases en 47 partes de tamaño variable, rutas, atlas, datos y auditoría | ✅ |
-| **R1 — Documentación** | Repositorio público y profesional | ✅ |
-| **R2 — Núcleo desarrollado** | Contenido propio en las partes 01–04 (fundamentos y oficio) | ⏳ |
-| **R3 — Atlas** | Fichas individuales de autores, obras y movimientos (núcleo Chile y Latinoamérica primero) | ⏳ |
-| **R4 — Laboratorios** | Simuladores y plantillas de evidencia por ruta | ⏳ |
-| **R5 — Revisión experta** | Validación por editores, correctores y bibliotecólogos | ⏳ |
-| **R6 — Capstone** | Paquete completo: manuscrito → EPUB/PDF → metadatos → plan de lanzamiento | ⏳ |
+| **0.1.0 — Estructura y documentación** | Currículo variable, 57 roles, rutas, atlas, plantillas, gobierno, CI | ✅ |
+| **0.2 — Núcleo de oficio** | Contenido propio de las partes 01–07 (lectura, escritura, lengua, narrativa) | ⏳ |
+| **0.3 — Edición y producción** | Partes 19–27: corrección, libro, plataformas, software, digital y metadatos | ⏳ |
+| **0.4 — Escena, pantalla y gestión** | Partes 37–38 y 44–46: empresa, gerencia, guion, producción | ⏳ |
+| **0.5 — Atlas completo** | Fichas individuales de autores, obras y movimientos (Chile y Latinoamérica primero) | ⏳ |
+| **0.6 — Laboratorios y autoevaluación** | Implementar laboratorios, banco de preguntas y portafolio | ⏳ |
+| **0.7 — Revisión experta** | Validación por editores, correctores, bibliotecólogos, juristas y profesionales de escena | ⏳ |
+| **0.8 — Sitio y manual** | Sitio estático (GitHub Pages) y manual en PDF/EPUB accesible | ⏳ |
+| **1.0 — Programa completo** | Clases desarrolladas y revisadas; rutas y roles validados | ⏳ |
 
-Propón prioridades abriendo un issue de tipo *Propuesta de clase o ruta*.
+Reglas de avance: cada versión menor desarrolla un grupo de partes **completas**, con contenido, ejercicios, evidencia y fuentes (ver [AGENTS.md](AGENTS.md)). Propón prioridades con un issue de tipo *Propuesta*.

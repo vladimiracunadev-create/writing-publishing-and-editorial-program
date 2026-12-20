@@ -1,11 +1,11 @@
-# Clase 0917 — Elasticidad de precios
+# Clase 0917 — Edición moderna: colecciones y bolsillo
 
-**Parte 41 · Datos, analítica y economía editorial · clase 12/18**
+**Parte 41 · Historia del libro y de la edición · clase 12/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0916](../0916/README.md) · [0918 →](../0918/README.md)
 
 ## Propósito
-Construir una competencia utilizable sobre **Elasticidad de precios**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Edición moderna: colecciones y bolsillo**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

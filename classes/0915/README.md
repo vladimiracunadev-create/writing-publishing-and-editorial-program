@@ -1,11 +1,11 @@
-# Clase 0915 — Estadística básica para decisiones editoriales
+# Clase 0915 — Del siglo XVIII al XIX: prensa y alfabetización
 
-**Parte 41 · Datos, analítica y economía editorial · clase 10/18**
+**Parte 41 · Historia del libro y de la edición · clase 10/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0914](../0914/README.md) · [0916 →](../0916/README.md)
 
 ## Propósito
-Construir una competencia utilizable sobre **Estadística básica para decisiones editoriales**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Del siglo XVIII al XIX: prensa y alfabetización**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

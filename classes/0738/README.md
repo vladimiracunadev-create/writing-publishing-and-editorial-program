@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0737](../0737/README.md) · [0739 →](../0739/README.md)
 
+**Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Evaluación y métricas de calidad editorial con IA**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

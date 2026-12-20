@@ -1,0 +1,8 @@
+title = "gitleaks — Programa Integral del Libro y la Edición"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Ejemplos didácticos en documentación (nunca secretos reales)"
+paths = ['''^templates/.*\.md$''']

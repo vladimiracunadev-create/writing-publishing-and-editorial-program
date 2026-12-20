@@ -1,11 +1,13 @@
-# Clase 0894 — Industrialización del libro
+# Clase 0894 — Reseñas y prelectores (ARC)
 
-**Parte 40 · Historia del libro y de la edición · clase 11/22**
+**Parte 40 · Marketing del libro y comunidad · clase 15/26**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0893](../0893/README.md) · [0895 →](../0895/README.md)
 
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Industrialización del libro**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Reseñas y prelectores (ARC)**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

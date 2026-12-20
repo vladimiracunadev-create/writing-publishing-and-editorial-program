@@ -1,11 +1,13 @@
-# Clase 0842 — Cadena del libro: autor a lector
+# Clase 0842 — El rol del gerente editorial: mandato y alcance
 
-**Parte 38 · Cadena de suministro, distribución y ventas · clase 1/16**
+**Parte 38 · Dirección y gerencia editorial · clase 1/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0841](../0841/README.md) · [0843 →](../0843/README.md)
 
+**Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Cadena del libro: autor a lector**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **El rol del gerente editorial: mandato y alcance**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

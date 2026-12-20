@@ -1,11 +1,11 @@
-# Clase 0913 — Hojas de cálculo para editores
+# Clase 0913 — Libro, Reforma y censura
 
-**Parte 41 · Datos, analítica y economía editorial · clase 8/18**
+**Parte 41 · Historia del libro y de la edición · clase 8/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0912](../0912/README.md) · [0914 →](../0914/README.md)
 
 ## Propósito
-Construir una competencia utilizable sobre **Hojas de cálculo para editores**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Libro, Reforma y censura**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

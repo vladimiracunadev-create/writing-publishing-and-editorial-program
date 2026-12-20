@@ -7,6 +7,7 @@ data/manifest.json, docs/PROGRAMA-MAESTRO.md y los bloques marcados del README.
 """
 import csv
 import json
+import unicodedata
 import re
 import shutil
 import sys
@@ -20,6 +21,17 @@ VERSION = (ROOT / "VERSION").read_text().strip()
 TPL = (ROOT / "scripts/templates/clase.md").read_text(encoding="utf-8")
 TAIL = (ROOT / "scripts/templates/maestro-cola.md").read_text(encoding="utf-8")
 W = 4
+ROLES = json.loads((ROOT / "data/roles.json").read_text(encoding="utf-8"))
+role_parts = {}  # parte -> [(slug, nombre)]
+for fam, fname, rs in ROLES:
+    for slug, name, ps in rs:
+        for p in ps.split(","):
+            role_parts.setdefault(int(p), []).append((slug, name))
+
+
+def slug(s):
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")[:60]
 fmt = lambda n: f"{n:0{W}d}"
 
 parts, lessons, n = [], [], 0
@@ -32,6 +44,13 @@ for pi, (title, desc, body) in enumerate(PARTS, 1):
     parts.append(dict(n=pi, title=title, desc=desc, first=first, last=n, count=len(titles)))
 total = n
 
+def roles_line(pn):
+    rs = role_parts.get(pn, [])
+    if not rs:
+        return ""
+    return "**Roles que más usan esta parte:** " + " · ".join(f"[{n}](../../roles/{s}.md)" for s, n in rs[:6]) + "\n\n"
+
+
 # --- clases
 shutil.rmtree(ROOT / "classes", ignore_errors=True)
 for L in lessons:
@@ -42,6 +61,7 @@ for L in lessons:
         f"# Clase {fmt(L['id'])} — {L['title']}\n\n"
         f"**Parte {p['n']:02d} · {p['title']} · clase {L['lesson']}/{p['count']}**\n\n"
         f"[🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · {prev_} · {next_}\n\n"
+        f"{roles_line(L['part'])}"
         f"## Propósito\n"
         f"Construir una competencia utilizable sobre **{L['title']}**, dentro de la parte "
         f"«{p['title']}», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.\n\n"
@@ -70,7 +90,7 @@ with open(ROOT / "data/curriculum.csv", "w", encoding="utf-8", newline="") as f:
 sizes = [p["count"] for p in parts]
 (ROOT / "data/manifest.json").write_text(json.dumps({
     "program": "Programa Integral del Libro y la Edición",
-    "version": VERSION, "classes": total, "parts": len(parts), "routes": 29, "atlas": 3,
+    "version": VERSION, "classes": total, "parts": len(parts), "routes": 29, "atlas": 3, "roles": sum(len(r[2]) for r in ROLES), "role_families": len(ROLES),
     "part_size_min": min(sizes), "part_size_max": max(sizes),
     "part_sizes": sizes,
     "non_regression": ["IA editorial y científica", "adaptación audiovisual/escénica/transmedia",
@@ -92,4 +112,118 @@ rd = (ROOT / "README.md").read_text(encoding="utf-8")
 rd = re.sub(r"<!-- partes:inicio -->.*?<!-- partes:fin -->", lambda m: "<!-- partes:inicio -->\n" + "\n".join(rows) + "\n<!-- partes:fin -->", rd, flags=re.S)
 rd = rd.replace("{TOTAL}", str(total))
 (ROOT / "README.md").write_text(rd, encoding="utf-8")
+
+# --- páginas de parte (mapa de aprendizaje)
+shutil.rmtree(ROOT / "partes", ignore_errors=True)
+(ROOT / "partes").mkdir()
+index = ["# 🗂️ Partes del programa\n", "Cada parte tiene su mapa de aprendizaje: recorrido clase por clase, roles que la usan y evidencia esperada. Total: **%d partes · %d clases**.\n" % (len(parts), total),
+         "| # | Parte | Clases | Horas aprox. |", "|--:|---|--:|--:|"]
+HPC = 2.0  # horas estimadas por clase (estudio + práctica)
+for p in parts:
+    fn = f"{p['n']:02d}-{slug(p['title'])}.md"
+    p["file"] = fn
+    ls = [L for L in lessons if L["part"] == p["n"]]
+    pv = f"[← Parte {p['n']-1:02d}]({parts[p['n']-2]['n']:02d}-{slug(parts[p['n']-2]['title'])}.md)" if p["n"] > 1 else "—"
+    nx = f"[Parte {p['n']+1:02d} →]({parts[p['n']]['n']:02d}-{slug(parts[p['n']]['title'])}.md)" if p["n"] < len(parts) else "—"
+    rl = role_parts.get(p["n"], [])
+    out = [f"# Parte {p['n']:02d} — {p['title']}\n",
+           f"[🏠 Programa](../README.md) · [🗂️ Partes](README.md) · [📋 Clases](../classes/README.md) · {pv} · {nx}\n",
+           f"> {p['desc']}\n",
+           f"**{p['count']} clases** ({fmt(p['first'])}–{fmt(p['last'])}) · **~{int(p['count']*HPC)} h** estimadas (≈{p['count']*HPC/10:.1f} semanas a 10 h/semana).\n",
+           "## 🧭 Recorrido clase por clase\n",
+           "| Orden | Clase | Qué se trabaja | Evidencia |", "|--:|---|---|---|"]
+    for L in ls:
+        ev = "Artefacto de cierre del proyecto" if L["title"].startswith(("Proyecto", "Simulador", "Capstone")) else "Evidencia de clase (ver plantilla)"
+        out.append(f"| {L['lesson']} | [{fmt(L['id'])}](../classes/{fmt(L['id'])}/README.md) | {L['title']} | {ev} |")
+    out += ["", "## 👥 Roles que más usan esta parte\n"]
+    out += [f"- [{n}](../roles/{s}.md)" for s, n in rl] or ["- Formación transversal para todos los roles."]
+    out += ["", "## 📎 Cómo cerrar la parte\n",
+            "1. Reúne la evidencia de cada clase en tu portafolio (plantilla: [evidencia de clase](../templates/evidencia-de-clase.md)).",
+            "2. Autoevalúate con la [rúbrica](../docs/rubrica-evaluacion.md).",
+            "3. Si usaste IA, completa la [declaración de uso de IA](../templates/declaracion-uso-ia.md).", ""]
+    (ROOT / "partes" / fn).write_text("\n".join(out), encoding="utf-8")
+    index.append(f"| {p['n']:02d} | [{p['title']}]({fn}) | {p['count']} | ~{int(p['count']*HPC)} |")
+(ROOT / "partes/README.md").write_text("\n".join(index) + "\n", encoding="utf-8")
+
+# --- syllabus
+hrs = int(total * HPC)
+sy = ["# 📅 Syllabus y cronograma\n",
+      f"Planificación temporal del **Programa Integral del Libro y la Edición** ({total} clases · {len(parts)} partes). Las horas son **estimaciones** de {HPC:g} h por clase (estudio + práctica + evidencia).\n",
+      f"> Ritmo de referencia: **~10 h/semana** → programa completo ≈ **{hrs/10/4.33:.0f} meses** ({hrs} h). A tiempo completo (~30 h/semana): ≈ **{hrs/30/4.33:.0f} meses**. No es obligatorio hacerlo entero: usa las [rutas](../paths/README.md) o los [roles](../roles/README.md).\n",
+      "## Horas por parte\n", "| Parte | Tema | Clases | Horas aprox. | Semanas @10h |", "|--:|---|--:|--:|--:|"]
+for p in parts:
+    h = p["count"] * HPC
+    sy.append(f"| {p['n']:02d} | [{p['title']}](../partes/{p['file']}) | {p['count']} | ~{int(h)} | {h/10:.1f} |")
+sy += ["", f"**Total:** {total} clases · ~{hrs} h", "",
+       "## Plan de 40 semanas (itinerario de formación general, 10 h/semana)\n",
+       "| Semanas | Foco | Partes |", "|---|---|---|",
+       "| 1–6 | Lectura, escritura y lengua | 01–04 |",
+       "| 7–12 | Lectura crítica, oficio y narrativa | 05–07 |",
+       "| 13–18 | Géneros, poesía, humor, periodismo, ensayo | 08–12 |",
+       "| 19–24 | Corrección, edición y construcción del libro | 19–20 |",
+       "| 25–30 | Industria, autor, plataformas, software y producción | 21–25 |",
+       "| 31–36 | Digital, metadatos, derechos, empresa y marketing | 26, 27, 36, 37, 40 |",
+       "| 37–40 | Proyecto final y portafolio | 49–50 |", "",
+       "> Itinerario orientativo: las partes no listadas se cursan según la ruta o el rol elegido.", ""]
+(ROOT / "docs/syllabus.md").write_text("\n".join(sy), encoding="utf-8")
+
+# --- roles/README.md
+pname = {p["n"]: p for p in parts}
+FAM_EMOJI = {"creacion": "✍️", "edicion": "📝", "gestion": "🏢", "produccion": "🎨", "conocimiento": "🗃️", "escena": "🎭", "comunidad": "📣", "legal": "⚖️"}
+nroles = sum(len(r[2]) for r in ROLES)
+ro = ["# 👥 Catálogo de roles profesionales\n",
+      f"**{nroles} roles en {len(ROLES)} familias** del ecosistema del libro, la escritura y la adaptación a escena, pantalla y audio. Cada ficha explica qué es el rol (y qué no), su día a día, qué decide, entregables, competencias, ruta de formación **dentro de este programa**, progresión y errores frecuentes.\n",
+      "> Las fichas **no prometen empleo ni ingresos** y no incluyen cifras salariales: las condiciones varían por país, empleador y modalidad. Ver [ética e integridad](../ETICA_E_INTEGRIDAD.md).\n",
+      "## 🧭 Cómo elegir\n",
+      "1. Busca tu **familia** en las tablas de abajo.",
+      "2. Lee la ficha del rol y su sección *Cómo se diferencia de los roles vecinos*.",
+      "3. Sigue su *Ruta de formación*: enlaza a las partes y clases del programa.",
+      "4. Cierra con el [examen por familia](../docs/examen-final-por-rol.md) y el [portafolio](../templates/README.md).\n",
+      "## 🔄 Del manuscrito al lector: quién interviene\n",
+      "```mermaid",
+      "flowchart LR",
+      "    A[\"✍️ Autor/a<br/>guionista · poeta\"] --> B[\"📝 Edición<br/>desarrollo · línea · corrección\"]",
+      "    B --> C[\"🎨 Diseño y producción<br/>maqueta · cubierta · EPUB\"]",
+      "    C --> D[\"🗃️ Metadatos y catálogo<br/>ONIX · bibliotecas\"]",
+      "    D --> E[\"📣 Marketing y ventas<br/>prensa · libreros · comunidad\"]",
+      "    E --> F[\"📖 Lector/a\"]",
+      "    G[\"🏢 Dirección y gestión<br/>gerencia · derechos · proyectos\"] -.coordina.-> B",
+      "    G -.coordina.-> C",
+      "    G -.coordina.-> E",
+      "    H[\"🎭 Escena, audio y pantalla<br/>dirección · actuación · producción\"] <-.adaptaciones y derechos.-> A",
+      "```\n"]
+for fam, fname, rs in ROLES:
+    ro.append(f"## {FAM_EMOJI.get(fam,'•')} {fname} ({len(rs)})\n")
+    ro.append("| Rol | Partes principales | Ficha |")
+    ro.append("|---|---|---|")
+    for slg, name, ps in rs:
+        pl = " · ".join(f"[{int(x):02d}](../partes/{pname[int(x)]['file']})" for x in ps.split(","))
+        ro.append(f"| **{name}** | {pl} | [Ver ficha](./{slg}.md) |")
+    ro.append("")
+ro += ["## ⚠️ Roles que se confunden\n",
+ "| Si ves… | Distingue… | Fichas |",
+ "|---|---|---|",
+ "| **Editor/a** | Hay al menos cinco: de *adquisiciones* (decide qué se publica), de *desarrollo* (estructura), de *línea* (frase y estilo), de *colección* (catálogo) y *general/gerente* (negocio). No son intercambiables | [Adquisiciones](./editor-adquisiciones.md) · [Desarrollo](./editor-desarrollo.md) · [Línea](./editor-linea-correccion-estilo.md) · [Colección](./editor-coleccion.md) · [Gerente](./gerente-editorial.md) |",
+ "| **Corrector/a** | De estilo (lengua y coherencia) vs. ortotipográfico y de pruebas (último control antes de imprimir) | [Línea](./editor-linea-correccion-estilo.md) · [Ortotipográfico](./corrector-ortotipografico.md) |",
+ "| **Gerente editorial, publisher y editor/a general** | Gerente: opera y responde por la gestión; publisher: define estrategia y negocio de la casa o línea; en editoriales pequeñas una persona hace ambos | [Gerente](./gerente-editorial.md) · [Publisher](./publisher-microeditor.md) |",
+ "| **Productor/a** | En libros: de producción gráfica/editorial. En cine, teatro y audio: productor/a audiovisual o escénico (financia, organiza, contrata). En transmedia: coordina medios | [Prod. editorial](./gerente-produccion-editorial.md) · [Audiovisual/escénico](./productor-audiovisual-escenico.md) · [Transmedia](./productor-transmedia.md) · [Audio](./director-produccion-audio.md) |",
+ "| **Director/a** | De teatro/cine (visión de la obra y actores), de audiolibro (dirige la narración), vs. director/a editorial (gestión de la casa) | [Teatro y cine](./director-teatro-cine.md) · [Audio](./director-produccion-audio.md) · [Editorial](./gerente-editorial.md) |",
+ "| **Actor/actriz vs. narrador/a** | El actor trabaja personaje y escena; el narrador de audiolibros sostiene la voz de toda la obra | [Actor/actriz](./actor-actriz.md) · [Narrador/a](./narrador-audiolibros.md) |",
+ "| **Escritor/a, guionista y ghostwriter** | Autoría propia, escritura para otro medio con trabajo colectivo y escritura firmada por otra persona | [Escritor/a](./escritor-ficcion.md) · [Guionista](./guionista-cine-tv.md) · [Ghostwriter](./escritor-fantasma.md) |",
+ "| **Metadatos, bibliotecario/a e indexador/a** | Metadatos comerciales (venta), catalogación (biblioteca) e indización (índices analíticos) | [Metadatos](./especialista-metadatos-onix.md) · [Catalogador](./bibliotecario-catalogador.md) · [Indexador](./indexador-documentalista.md) |",
+ "",
+ "## 🏠 Sombreros: una misma persona, varios roles\n",
+ "| Tamaño de la organización | Quién suele cubrir qué |",
+ "|---|---|",
+ "| **Autor/a independiente o microeditorial** | Una persona (o dos) asume edición, producción, metadatos, ventas y marketing; contrata por proyecto corrección, diseño e ilustración |",
+ "| **Editorial mediana** | Equipos pequeños: edición (desarrollo y línea), producción, comercial y derechos; freelance para corrección, traducción y diseño |",
+ "| **Gran grupo editorial** | Roles especializados y separados; gerencias por área; procesos formales de comité y control |",
+ "| **Productora audiovisual o teatral** | Dirección, producción y guion como funciones separadas; los libros se licencian mediante derechos de adaptación |",
+ "",
+ "## 📝 Cómo se mantienen estas fichas\n",
+ "El catálogo vive en [`data/roles.json`](../data/roles.json). Para proponer un rol nuevo, abre un issue con la plantilla de propuesta. Cada ficha se revisa cuando cambia el currículo.\n",
+ "[🏠 Programa](../README.md) · [🗂️ Partes](../partes/README.md) · [📅 Syllabus](../docs/syllabus.md)", ""]
+(ROOT / "roles").mkdir(exist_ok=True)
+(ROOT / "roles/README.md").write_text("\n".join(ro), encoding="utf-8")
+
 print(f"{len(parts)} partes, {total} clases, tamaños {min(sizes)}–{max(sizes)} ({len(set(sizes))} distintos)")

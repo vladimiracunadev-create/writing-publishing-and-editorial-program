@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0736](../0736/README.md) · [0738 →](../0738/README.md)
 
+**Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Detección de texto generado: límites**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

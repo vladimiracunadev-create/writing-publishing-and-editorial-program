@@ -1,0 +1,335 @@
+[
+ [
+  "creacion",
+  "Creación y autoría",
+  [
+   [
+    "escritor-ficcion",
+    "Escritor/a de ficción",
+    "6,7,8,13,17"
+   ],
+   [
+    "escritor-no-ficcion-ensayista",
+    "Escritor/a de no ficción y ensayista",
+    "12,33,6,17"
+   ],
+   [
+    "poeta",
+    "Poeta",
+    "9,6,17"
+   ],
+   [
+    "guionista-cine-tv",
+    "Guionista de cine y televisión",
+    "45,7,44"
+   ],
+   [
+    "dramaturgo",
+    "Dramaturgo/a",
+    "45,46,7"
+   ],
+   [
+    "guionista-comic-novela-grafica",
+    "Guionista de cómic y novela gráfica",
+    "45,8"
+   ],
+   [
+    "autor-independiente",
+    "Autor/a independiente (autopublicado)",
+    "22,23,40,20"
+   ],
+   [
+    "escritor-fantasma",
+    "Escritor/a fantasma (ghostwriter)",
+    "6,22,36,48"
+   ],
+   [
+    "redactor-copywriter",
+    "Redactor/a y copywriter",
+    "6,2,40,27"
+   ],
+   [
+    "periodista-cronista",
+    "Periodista y cronista",
+    "11,18,33,48"
+   ],
+   [
+    "divulgador-cientifico",
+    "Divulgador/a científico",
+    "12,28,33"
+   ],
+   [
+    "disenador-narrativo-videojuegos",
+    "Diseñador/a narrativo de videojuegos",
+    "45,44,7"
+   ]
+  ]
+ ],
+ [
+  "edicion",
+  "Edición y texto",
+  [
+   [
+    "editor-adquisiciones",
+    "Editor/a de adquisiciones",
+    "21,19,37,36"
+   ],
+   [
+    "editor-desarrollo",
+    "Editor/a de desarrollo",
+    "19,7,17"
+   ],
+   [
+    "editor-linea-correccion-estilo",
+    "Editor/a de línea y corrector/a de estilo",
+    "19,3,4"
+   ],
+   [
+    "corrector-ortotipografico",
+    "Corrector/a ortotipográfico y de pruebas",
+    "19,3,25"
+   ],
+   [
+    "lector-editorial-dictaminador",
+    "Lector/a editorial y dictaminador/a",
+    "5,19,21"
+   ],
+   [
+    "traductor-literario",
+    "Traductor/a literario",
+    "31,36,3"
+   ],
+   [
+    "editor-coleccion",
+    "Editor/a de colección o serie",
+    "21,37,38"
+   ],
+   [
+    "editor-academico-cientifico",
+    "Editor/a académico y científico",
+    "28,29,33"
+   ],
+   [
+    "editor-revista",
+    "Editor/a de revista y publicaciones seriadas",
+    "29,21,19"
+   ],
+   [
+    "indexador-documentalista",
+    "Indexador/a y documentalista",
+    "30,27,19"
+   ]
+  ]
+ ],
+ [
+  "gestion",
+  "Dirección y gestión",
+  [
+   [
+    "gerente-editorial",
+    "Gerente / director/a editorial",
+    "38,37,21"
+   ],
+   [
+    "gerente-produccion-editorial",
+    "Gerente de producción editorial",
+    "20,25,26,24"
+   ],
+   [
+    "gerente-derechos-licencias",
+    "Gerente de derechos y licencias",
+    "36,31,44"
+   ],
+   [
+    "gerente-comercial-ventas",
+    "Gerente comercial y de ventas",
+    "39,37,42"
+   ],
+   [
+    "gerente-marketing-editorial",
+    "Gerente de marketing editorial",
+    "40,34,42"
+   ],
+   [
+    "publisher-microeditor",
+    "Publisher y fundador/a de microeditorial",
+    "37,23,21,50"
+   ],
+   [
+    "agente-literario",
+    "Agente literario",
+    "22,36,21"
+   ],
+   [
+    "jefe-proyectos-editoriales",
+    "Jefe/a de proyectos editoriales",
+    "24,20,38"
+   ]
+  ]
+ ],
+ [
+  "produccion",
+  "Diseño y producción",
+  [
+   [
+    "disenador-editorial-maquetador",
+    "Diseñador/a editorial y maquetador/a",
+    "25,24,20"
+   ],
+   [
+    "ilustrador",
+    "Ilustrador/a",
+    "25,8,20"
+   ],
+   [
+    "disenador-cubiertas",
+    "Diseñador/a de cubiertas",
+    "25,40,20"
+   ],
+   [
+    "especialista-preprensa",
+    "Especialista en preprensa y producción gráfica",
+    "25,39"
+   ],
+   [
+    "ingeniero-publicacion-digital",
+    "Ingeniero/a de publicación digital (EPUB)",
+    "26,24,27"
+   ],
+   [
+    "especialista-xml-jats",
+    "Especialista en XML/JATS",
+    "28,26,27"
+   ],
+   [
+    "especialista-accesibilidad",
+    "Especialista en accesibilidad editorial",
+    "26,48,25"
+   ]
+  ]
+ ],
+ [
+  "conocimiento",
+  "Datos y conocimiento",
+  [
+   [
+    "especialista-metadatos-onix",
+    "Especialista en metadatos e ONIX",
+    "27,26,40"
+   ],
+   [
+    "bibliotecario-catalogador",
+    "Bibliotecario/a y catalogador/a",
+    "30,27"
+   ],
+   [
+    "archivista-preservacion-digital",
+    "Archivista y especialista en preservación digital",
+    "30,26"
+   ],
+   [
+    "analista-datos-editoriales",
+    "Analista de datos editoriales",
+    "42,40,39"
+   ],
+   [
+    "especialista-ia-editorial",
+    "Especialista en IA editorial",
+    "32,48,27"
+   ]
+  ]
+ ],
+ [
+  "escena",
+  "Audio, escena y pantalla",
+  [
+   [
+    "narrador-audiolibros",
+    "Narrador/a de audiolibros y actor/actriz de voz",
+    "35,46,18"
+   ],
+   [
+    "director-produccion-audio",
+    "Director/a de audiolibro y productor/a de audio",
+    "35,46,24"
+   ],
+   [
+    "actor-actriz",
+    "Actor/actriz (teatro, cámara y adaptaciones)",
+    "46,18,45"
+   ],
+   [
+    "director-teatro-cine",
+    "Director/a de teatro y cine",
+    "46,45,44"
+   ],
+   [
+    "productor-audiovisual-escenico",
+    "Productor/a audiovisual y escénico",
+    "46,36,37"
+   ],
+   [
+    "productor-transmedia",
+    "Productor/a transmedia",
+    "44,46,36,40"
+   ],
+   [
+    "showrunner",
+    "Showrunner y jefe/a de guionistas",
+    "45,46,38"
+   ]
+  ]
+ ],
+ [
+  "comunidad",
+  "Comunidad y difusión",
+  [
+   [
+    "librero",
+    "Librero/a",
+    "39,40,34"
+   ],
+   [
+    "community-manager-booktuber",
+    "Community manager editorial y creador/a de contenido lector",
+    "40,34"
+   ],
+   [
+    "jefe-prensa-relaciones-publicas",
+    "Jefe/a de prensa y relaciones públicas",
+    "40,18,11"
+   ],
+   [
+    "mediador-lector-bibliotecario-escolar",
+    "Mediador/a lector y bibliotecario/a escolar",
+    "30,34,47"
+   ],
+   [
+    "organizador-ferias-festivales",
+    "Organizador/a de ferias y festivales",
+    "40,39,46"
+   ],
+   [
+    "docente-tallerista-escritura",
+    "Docente y tallerista de escritura",
+    "17,47,2"
+   ],
+   [
+    "critico-literario",
+    "Crítico/a literario",
+    "43,5,13"
+   ]
+  ]
+ ],
+ [
+  "legal",
+  "Legal",
+  [
+   [
+    "asesor-propiedad-intelectual",
+    "Asesor/a de propiedad intelectual",
+    "36,31"
+   ]
+  ]
+ ]
+]

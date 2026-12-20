@@ -44,6 +44,42 @@ with open(ROOT / "data/curriculum.csv", encoding="utf-8-sig", newline="") as f:
 if len(rows) != total or any(int(r["id"]) != x["id"] or r["title"] != x["title"] for r, x in zip(rows, data)):
     errors.append("CSV y JSON difieren")
 
+
+# 2b. Roles: catálogo, fichas completas y secciones obligatorias
+roles = json.loads((ROOT / "data/roles.json").read_text(encoding="utf-8"))
+slugs = {s for _, _, rs in roles for s, _, _ in rs}
+if manifest.get("roles") != len(slugs):
+    errors.append("manifest.roles no coincide con data/roles.json")
+SECCIONES = ["Qué es y por qué importa", "Un día en el cargo", "Qué decide", "Entregables", "Competencias",
+             "Cómo se diferencia", "Ruta de formación", "Progresión", "Condiciones de trabajo", "Errores frecuentes",
+             "Señales de que estás listo", "Referencias de partida"]
+for s in sorted(slugs):
+    f = ROOT / "roles" / f"{s}.md"
+    if not f.is_file():
+        errors.append(f"falta la ficha roles/{s}.md")
+        continue
+    txt = f.read_text(encoding="utf-8")
+    for sec in SECCIONES:
+        if sec not in txt:
+            errors.append(f"roles/{s}.md: falta la sección «{sec}»")
+    if re.search(r"\b\d[\d.,]*\s?(USD|CLP|EUR|€|\$)", txt):
+        errors.append(f"roles/{s}.md: parece contener cifras monetarias (prohibido)")
+for f in (ROOT / "roles").glob("*.md"):
+    if f.stem != "README" and f.stem not in slugs:
+        errors.append(f"roles/{f.name} no está en data/roles.json")
+
+# 2c. Codificación UTF-8 y sin mojibake
+for md in ROOT.rglob("*.md"):
+    if ".git" in md.parts:
+        continue
+    try:
+        s = md.read_text(encoding="utf-8")
+    except UnicodeDecodeError:
+        errors.append(f"{md.relative_to(ROOT)}: no es UTF-8")
+        continue
+    if "Ã" in s or "â€" in s:
+        errors.append(f"{md.relative_to(ROOT)}: posible mojibake")
+
 # 3. Enlaces relativos
 link = re.compile(r"\[[^\]]*\]\(([^)#\s]+)(?:#[^)]*)?\)")
 for md in ROOT.rglob("*.md"):

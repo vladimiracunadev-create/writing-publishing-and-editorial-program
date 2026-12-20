@@ -1,11 +1,11 @@
-# Clase 0923 — Proyecto: informe de analítica de un catálogo
+# Clase 0923 — Autopublicación y plataformas
 
-**Parte 41 · Datos, analítica y economía editorial · clase 18/18**
+**Parte 41 · Historia del libro y de la edición · clase 18/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0922](../0922/README.md) · [0924 →](../0924/README.md)
 
 ## Propósito
-Construir una competencia utilizable sobre **Proyecto: informe de analítica de un catálogo**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Autopublicación y plataformas**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

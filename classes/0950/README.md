@@ -1,11 +1,13 @@
-# Clase 0950 — Libro a podcast y ficción sonora
+# Clase 0950 — Estilística y estilometría
 
-**Parte 43 · Adaptación, transmedia y narrativa multiformato · clase 9/20**
+**Parte 43 · Crítica y teoría literaria · clase 5/18**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0949](../0949/README.md) · [0951 →](../0951/README.md)
 
+**Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Libro a podcast y ficción sonora**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Estilística y estilometría**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

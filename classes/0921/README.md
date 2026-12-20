@@ -1,11 +1,11 @@
-# Clase 0921 — Economía de plataformas y algoritmos
+# Clase 0921 — Edición independiente y contracultura
 
-**Parte 41 · Datos, analítica y economía editorial · clase 16/18**
+**Parte 41 · Historia del libro y de la edición · clase 16/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0920](../0920/README.md) · [0922 →](../0922/README.md)
 
 ## Propósito
-Construir una competencia utilizable sobre **Economía de plataformas y algoritmos**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Edición independiente y contracultura**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

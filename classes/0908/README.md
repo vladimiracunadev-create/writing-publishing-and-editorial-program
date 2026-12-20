@@ -1,11 +1,11 @@
-# Clase 0908 — Análisis de mercado del libro
+# Clase 0908 — Scriptoria, copistas y bibliotecas medievales
 
-**Parte 41 · Datos, analítica y economía editorial · clase 3/18**
+**Parte 41 · Historia del libro y de la edición · clase 3/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0907](../0907/README.md) · [0909 →](../0909/README.md)
 
 ## Propósito
-Construir una competencia utilizable sobre **Análisis de mercado del libro**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Scriptoria, copistas y bibliotecas medievales**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

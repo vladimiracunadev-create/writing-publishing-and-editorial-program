@@ -1,11 +1,13 @@
-# Clase 0998 — Registro de errores y mejora continua
+# Clase 0998 — Dramaturgia para el hecho escénico contemporáneo
 
-**Parte 46 · Evaluación, portafolio y simuladores · clase 6/12**
+**Parte 45 · Guion, dramaturgia y escritura audiovisual · clase 15/24**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0997](../0997/README.md) · [0999 →](../0999/README.md)
 
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Registro de errores y mejora continua**, dentro de la parte «Evaluación, portafolio y simuladores», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Dramaturgia para el hecho escénico contemporáneo**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

@@ -1,11 +1,13 @@
-# Clase 0883 — Proyecto: plan de marketing de lanzamiento
+# Clase 0883 — Sinopsis, solapas y textos de venta
 
-**Parte 39 · Marketing del libro y comunidad · clase 26/26**
+**Parte 40 · Marketing del libro y comunidad · clase 4/26**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0882](../0882/README.md) · [0884 →](../0884/README.md)
 
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Proyecto: plan de marketing de lanzamiento**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Sinopsis, solapas y textos de venta**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

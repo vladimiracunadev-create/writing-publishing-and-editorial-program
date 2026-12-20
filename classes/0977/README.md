@@ -1,11 +1,13 @@
-# Clase 0977 — Edición institucional y corporativa
+# Clase 0977 — Pitch de adaptación, dossier, tratamiento y paquete
 
-**Parte 44 · Edición educativa, técnica y especializada · clase 16/17**
+**Parte 44 · Adaptación, transmedia y narrativa multiformato · clase 14/20**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0976](../0976/README.md) · [0978 →](../0978/README.md)
 
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../roles/productor-transmedia.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Edición institucional y corporativa**, dentro de la parte «Edición educativa, técnica y especializada», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Pitch de adaptación, dossier, tratamiento y paquete**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

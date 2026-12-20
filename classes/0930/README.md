@@ -1,11 +1,13 @@
-# Clase 0930 — Psicoanálisis y literatura
+# Clase 0930 — Análisis de mercado del libro
 
-**Parte 42 · Crítica y teoría literaria · clase 7/18**
+**Parte 42 · Datos, analítica y economía editorial · clase 3/18**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0929](../0929/README.md) · [0931 →](../0931/README.md)
 
+**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Psicoanálisis y literatura**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Análisis de mercado del libro**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

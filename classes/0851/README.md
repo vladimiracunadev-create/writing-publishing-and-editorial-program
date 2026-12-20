@@ -1,11 +1,13 @@
-# Clase 0851 — Ebooks y distribución digital
+# Clase 0851 — Gestión de proveedores: imprentas, diseño, traducción
 
-**Parte 38 · Cadena de suministro, distribución y ventas · clase 10/16**
+**Parte 38 · Dirección y gerencia editorial · clase 10/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0850](../0850/README.md) · [0852 →](../0852/README.md)
 
+**Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Ebooks y distribución digital**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Gestión de proveedores: imprentas, diseño, traducción**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

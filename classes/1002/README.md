@@ -1,11 +1,13 @@
-# Clase 1002 — Simulador: lanzamiento de un libro
+# Clase 1002 — Diseño narrativo de videojuegos
 
-**Parte 46 · Evaluación, portafolio y simuladores · clase 10/12**
+**Parte 45 · Guion, dramaturgia y escritura audiovisual · clase 19/24**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 1001](../1001/README.md) · [1003 →](../1003/README.md)
 
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Simulador: lanzamiento de un libro**, dentro de la parte «Evaluación, portafolio y simuladores», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Diseño narrativo de videojuegos**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

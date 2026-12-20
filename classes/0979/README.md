@@ -1,11 +1,13 @@
-# Clase 0979 — Ética editorial: principios
+# Clase 0979 — Storyboard y lenguaje visual
 
-**Parte 45 · Ética, sostenibilidad y responsabilidad editorial · clase 1/14**
+**Parte 44 · Adaptación, transmedia y narrativa multiformato · clase 16/20**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0978](../0978/README.md) · [0980 →](../0980/README.md)
 
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../roles/productor-transmedia.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Ética editorial: principios**, dentro de la parte «Ética, sostenibilidad y responsabilidad editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Storyboard y lenguaje visual**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

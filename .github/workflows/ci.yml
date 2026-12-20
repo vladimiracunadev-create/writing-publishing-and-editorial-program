@@ -7,11 +7,24 @@ permissions:
   contents: read
 jobs:
   auditoria:
+    name: Auditoría estructural
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Auditar currículo y enlaces
+      - name: Currículo, roles, enlaces y codificación
         run: python scripts/audit.py
+      - name: Los archivos generados están al día
+        run: |
+          python scripts/build_curriculum.py
+          git diff --exit-code --stat
+  markdown:
+    name: Markdown (estructura)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: DavidAnson/markdownlint-cli2-action@v16
+        with:
+          globs: "**/*.md"

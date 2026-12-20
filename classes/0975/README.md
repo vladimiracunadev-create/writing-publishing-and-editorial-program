@@ -1,11 +1,13 @@
-# Clase 0975 — Edición de libros ilustrados y álbumes
+# Clase 0975 — Derechos audiovisuales, opción, adaptación y derivados
 
-**Parte 44 · Edición educativa, técnica y especializada · clase 14/17**
+**Parte 44 · Adaptación, transmedia y narrativa multiformato · clase 12/20**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0974](../0974/README.md) · [0976 →](../0976/README.md)
 
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../roles/productor-transmedia.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Edición de libros ilustrados y álbumes**, dentro de la parte «Edición educativa, técnica y especializada», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Derechos audiovisuales, opción, adaptación y derivados**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

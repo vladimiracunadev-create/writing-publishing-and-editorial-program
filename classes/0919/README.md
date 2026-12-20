@@ -1,11 +1,11 @@
-# Clase 0919 — Economía de la industria del libro
+# Clase 0919 — Edición en el siglo XX: grandes casas
 
-**Parte 41 · Datos, analítica y economía editorial · clase 14/18**
+**Parte 41 · Historia del libro y de la edición · clase 14/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0918](../0918/README.md) · [0920 →](../0920/README.md)
 
 ## Propósito
-Construir una competencia utilizable sobre **Economía de la industria del libro**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Edición en el siglo XX: grandes casas**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

@@ -1,11 +1,11 @@
-# Clase 0910 — Panel de control editorial
+# Clase 0910 — Gutenberg y la imprenta de tipos móviles
 
-**Parte 41 · Datos, analítica y economía editorial · clase 5/18**
+**Parte 41 · Historia del libro y de la edición · clase 5/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0909](../0909/README.md) · [0911 →](../0911/README.md)
 
 ## Propósito
-Construir una competencia utilizable sobre **Panel de control editorial**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Gutenberg y la imprenta de tipos móviles**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

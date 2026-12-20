@@ -1,11 +1,13 @@
-# Clase 0959 — Adaptar un clásico: dominio público y reescrituras
+# Clase 0959 — Lingüística de corpus
 
-**Parte 43 · Adaptación, transmedia y narrativa multiformato · clase 18/20**
+**Parte 43 · Crítica y teoría literaria · clase 14/18**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0958](../0958/README.md) · [0960 →](../0960/README.md)
 
+**Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Adaptar un clásico: dominio público y reescrituras**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Lingüística de corpus**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

@@ -1,11 +1,13 @@
-# Clase 0871 — Publicidad paga: Amazon Ads, Meta y otras
+# Clase 0871 — Ferias del libro y eventos
 
-**Parte 39 · Marketing del libro y comunidad · clase 14/26**
+**Parte 39 · Cadena de suministro, distribución y ventas · clase 8/16**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0870](../0870/README.md) · [0872 →](../0872/README.md)
 
+**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md) · [Librero/a](../../roles/librero.md) · [Organizador/a de ferias y festivales](../../roles/organizador-ferias-festivales.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Publicidad paga: Amazon Ads, Meta y otras**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Ferias del libro y eventos**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

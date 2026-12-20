@@ -1,11 +1,13 @@
-# Clase 0966 — Edición técnica: manuales y documentación
+# Clase 0966 — Novela a largometraje: tratamiento, secuencias y guion
 
-**Parte 44 · Edición educativa, técnica y especializada · clase 5/17**
+**Parte 44 · Adaptación, transmedia y narrativa multiformato · clase 3/20**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0965](../0965/README.md) · [0967 →](../0967/README.md)
 
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../roles/productor-transmedia.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Edición técnica: manuales y documentación**, dentro de la parte «Edición educativa, técnica y especializada», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Novela a largometraje: tratamiento, secuencias y guion**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

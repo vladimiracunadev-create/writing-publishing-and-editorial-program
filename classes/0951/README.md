@@ -1,11 +1,13 @@
-# Clase 0951 — Novelización: cine, serie, juego o podcast hacia libro
+# Clase 0951 — Hermenéutica y recepción
 
-**Parte 43 · Adaptación, transmedia y narrativa multiformato · clase 10/20**
+**Parte 43 · Crítica y teoría literaria · clase 6/18**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0950](../0950/README.md) · [0952 →](../0952/README.md)
 
+**Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Novelización: cine, serie, juego o podcast hacia libro**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Hermenéutica y recepción**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

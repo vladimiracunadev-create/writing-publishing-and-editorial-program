@@ -1,15 +1,19 @@
 # 📊 Estado del programa
 
-Resumen verificable y sin adornos. Última revisión: **2026-12-20** · versión **6.0.0**.
+Resumen verificable y sin adornos. Última revisión: **2026-12-20** · versión **0.1.0**.
 
 | Elemento | Estado |
 |---|---|
-| Temario: 1.023 clases en 47 partes de tamaño variable | ✅ completo y auditado (`scripts/audit.py`) |
-| Estructura de cada clase (propósito, taller, errores, ejercicios, evaluación) | ✅ presente en las 1.023 |
-| Rutas 14–29 con ficha propia + ruta transmedia | ✅ |
-| Atlas de autores, obras y tradiciones | 🟡 marco metodológico; fichas individuales por ampliar |
-| Contenido específico y propio por clase | 🟡 las clases comparten una plantilla común; el desarrollo propio avanza por etapas |
+| Temario: 50 partes y 1.097 clases con título propio | ✅ completo y auditado (`scripts/audit.py`) |
+| Estructura de cada clase (propósito, taller, errores, ejercicios, evidencia, evaluación) | ✅ en todas |
+| Catálogo de 57 roles con ficha detallada | ✅ redactado; 🟡 pendiente de revisión por profesionales de cada área |
+| Rutas 14–29 y ruta de adaptación transmedia, con partes y clases | ✅ |
+| Documentación, plantillas y gobierno del repositorio | ✅ |
+| Contenido específico y propio por clase | ⏳ las clases comparten una plantilla; el desarrollo avanza por etapas |
+| Atlas de autores, obras y movimientos | 🟡 fichas-resumen; fichas completas pendientes |
+| Laboratorios y simuladores | 🟡 definidos, no implementados |
+| Banco de autoevaluación | ⏳ pendiente |
 | Revisión por especialistas | ⏳ pendiente |
-| Laboratorios y simuladores | 🟡 definidos; implementación pendiente |
+| Sitio web y manual PDF/EPUB | ⏳ pendiente |
 
 Consulta el [ROADMAP](../ROADMAP.md) para el orden de trabajo.

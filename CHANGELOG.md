@@ -1,30 +1,32 @@
 # Historial de cambios
 
-Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y [Versionado Semántico](https://semver.org/lang/es/).
+Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y [Versionado Semántico](https://semver.org/lang/es/). Mientras la versión sea `0.x`, la estructura puede cambiar entre entregas.
 
-## [6.0.0] — 2026-12-20
-### Cambiado (⚠️ renumeración)
-- El currículo deja de ser un número cerrado: pasa de **25 partes × 20 clases = 500** a **47 partes de tamaño variable (12–39 clases) = 1.023 clases**, con tamaño según el alcance de cada tema.
-- Cada clase tiene ahora un **título temático propio** (antes 20 etiquetas genéricas repetidas en cada parte).
-- Los IDs pasan a 4 dígitos (`0001`–`1023`). Los IDs 001–500 anteriores **no se conservan**; los `PROMPT-MAESTRO-V4/V5` son históricos.
-- `data/manifest.json` alineado a V5/V6: 29 rutas, 3 atlas, versión y distribución de tamaños.
-- Cada ruta enumera las partes y rangos de clases que recorre.
+## [0.1.0] — 2026-12-20
+Primera versión pública del programa.
 
-### Añadido
-- Partes nuevas, antes sin clases propias pese a tener ruta: periodismo, artículos/ensayo, humor, poesía y antipoesía, Biblia como objeto histórico-literario, historia del lenguaje, oratoria y entrevista, tipografía y producción física, EPUB y accesibilidad, metadatos e identificadores, publicación científica, revistas seriadas, bibliotecología, localización, cadena de suministro, marketing, edición educativa/técnica, ética y sostenibilidad, evaluación y simuladores.
-- `scripts/curriculum_source.py` (fuente de verdad) y `scripts/build_curriculum.py` (generador).
-- `classes/README.md`: índice completo de clases.
+### Contenido
+- **Currículo de tamaño variable:** 50 partes de 12 a 39 clases (1.097 clases en total), con título temático propio por clase. No hay un número cerrado: se amplía en [`scripts/curriculum_source.py`](scripts/curriculum_source.py).
+- **57 roles profesionales** en 8 familias ([`roles/`](roles/README.md)), con ficha detallada, ruta de formación y progresión: escritores, guionistas, editores, gerentes editoriales, productores, directores, actores, diseño, datos, comunidad y legal.
+- Partes para los roles de dirección y gerencia editorial, guion y dramaturgia audiovisual, y escena, pantalla y producción de obras, además de periodismo, poesía, humor, metadatos, publicación científica, bibliotecología, localización, accesibilidad, ética y evaluación.
+- 29 rutas con partes y rangos de clases; 3 atlas con fichas-resumen de autores, obras y movimientos.
+- Mapa de aprendizaje por parte ([`partes/`](partes/README.md)).
 
-## [5.0.0] — 2026-12-20
-### Añadido
-- Publicación pública del repositorio con documentación profesional: README con portada y diagramas, índice de documentación, estado, roadmap, guía de contribución, código de conducta, seguridad, soporte, cita (`CITATION.cff`) y licencias.
-- Plantillas de issues y de pull request; CI de auditoría estructural.
-- `scripts/audit.py`: verifica 500 clases, 25 partes, CSV/JSON alineados y enlaces relativos.
+### Documentación y gobierno
+- README, syllabus, rúbrica, examen por familia de roles, glosario, FAQ, estado, roadmap, guía de credenciales y fuentes.
+- 12 plantillas de evidencia y trabajo editorial ([`templates/`](templates/README.md)) y definición de laboratorios.
+- `AGENTS.md`, ética e integridad, `SECURITY`, `SUPPORT`, `CONTRIBUTING`, `CODE_OF_CONDUCT`, `CITATION.cff`.
+- Licencias separadas (MIT para scripts; CC BY-NC-SA 4.0 para contenido), `DATA_LICENSES`, `ASSET_LICENSES`, `LICENSING_AUDIT`, `NOTICE`, `THIRD_PARTY_NOTICES`, `TRADEMARKS`.
 
-### Contenido del programa (V5)
-- 500 clases · 29 rutas · 3 atlas. Se añaden periodismo, artículos/no ficción, marketing del libro, humor/comedia, poesía/antipoesía, Biblia como objeto histórico-literario, historia del lenguaje/escritura y oratoria/entrevista, sin perder IA ni V4.
+### Herramientas
+- `scripts/build_curriculum.py` genera clases, partes, datos, syllabus e índice de roles; `scripts/audit.py` valida estructura, roles, enlaces y UTF-8.
+- CI de auditoría y verificación de archivos generados, `markdownlint`, escaneo de secretos (`gitleaks`) y Dependabot.
 
-## [4.0.0]
-- Rutas 14–22: publicación científica, bibliotecología, metadatos, digital publishing, producción física, seriadas, editorial científica, accesibilidad e internacionalización.
+### Limitaciones conocidas
+- Las clases son fichas de estudio con plantilla común; falta su contenido específico y la revisión por especialistas.
+- Laboratorios y banco de autoevaluación definidos, no implementados.
+- Atlas en formato de fichas-resumen.
 
-[5.0.0]: https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program/releases
+> Las etiquetas internas anteriores (v4/v5/v6 de la planificación) fueron versiones de trabajo previas a la publicación; no se publicaron.
+
+[0.1.0]: https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program/releases

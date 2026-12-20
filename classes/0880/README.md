@@ -1,11 +1,13 @@
-# Clase 0880 — Merchandising y extensiones de marca
+# Clase 0880 — Marketing editorial: principios
 
-**Parte 39 · Marketing del libro y comunidad · clase 23/26**
+**Parte 40 · Marketing del libro y comunidad · clase 1/26**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0879](../0879/README.md) · [0881 →](../0881/README.md)
 
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Merchandising y extensiones de marca**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Marketing editorial: principios**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

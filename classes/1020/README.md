@@ -1,11 +1,13 @@
-# Clase 1020 — Capstone: metadatos, ISBN modelado y costos
+# Clase 1020 — Dirección de producción y plan de rodaje
 
-**Parte 47 · Carrera, innovación y proyecto final · clase 16/19**
+**Parte 46 · Escena, pantalla y producción de obras · clase 13/28**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 1019](../1019/README.md) · [1021 →](../1021/README.md)
 
+**Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Capstone: metadatos, ISBN modelado y costos**, dentro de la parte «Carrera, innovación y proyecto final», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Dirección de producción y plan de rodaje**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

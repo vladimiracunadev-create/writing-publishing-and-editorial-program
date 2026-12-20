@@ -1,11 +1,13 @@
-# Clase 1010 — Formación continua y certificaciones
+# Clase 1010 — Dirección de actores
 
-**Parte 47 · Carrera, innovación y proyecto final · clase 6/19**
+**Parte 46 · Escena, pantalla y producción de obras · clase 3/28**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 1009](../1009/README.md) · [1011 →](../1011/README.md)
 
+**Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Formación continua y certificaciones**, dentro de la parte «Carrera, innovación y proyecto final», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Dirección de actores**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

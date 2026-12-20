@@ -1,11 +1,11 @@
-# Clase 0918 — Análisis de catálogo y portafolio
+# Clase 0918 — Editoriales latinoamericanas y chilenas: historia
 
-**Parte 41 · Datos, analítica y economía editorial · clase 13/18**
+**Parte 41 · Historia del libro y de la edición · clase 13/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0917](../0917/README.md) · [0919 →](../0919/README.md)
 
 ## Propósito
-Construir una competencia utilizable sobre **Análisis de catálogo y portafolio**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Editoriales latinoamericanas y chilenas: historia**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

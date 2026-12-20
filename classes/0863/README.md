@@ -1,11 +1,13 @@
-# Clase 0863 — Relaciones con medios y reseñistas
+# Clase 0863 — Proyecto: plan de dirección editorial a 12 meses
 
-**Parte 39 · Marketing del libro y comunidad · clase 6/26**
+**Parte 38 · Dirección y gerencia editorial · clase 22/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0862](../0862/README.md) · [0864 →](../0864/README.md)
 
+**Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Relaciones con medios y reseñistas**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Proyecto: plan de dirección editorial a 12 meses**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

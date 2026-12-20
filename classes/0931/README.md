@@ -1,11 +1,13 @@
-# Clase 0931 — Crítica marxista y sociología de la literatura
+# Clase 0931 — Estudios de lectura y hábitos
 
-**Parte 42 · Crítica y teoría literaria · clase 8/18**
+**Parte 42 · Datos, analítica y economía editorial · clase 4/18**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0930](../0930/README.md) · [0932 →](../0932/README.md)
 
+**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Crítica marxista y sociología de la literatura**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Estudios de lectura y hábitos**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

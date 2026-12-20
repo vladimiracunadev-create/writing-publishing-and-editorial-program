@@ -1,11 +1,13 @@
-# Clase 0960 — Simulador: adaptar una misma obra a tres medios
+# Clase 0960 — Retórica, argumentación y falacias
 
-**Parte 43 · Adaptación, transmedia y narrativa multiformato · clase 19/20**
+**Parte 43 · Crítica y teoría literaria · clase 15/18**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0959](../0959/README.md) · [0961 →](../0961/README.md)
 
+**Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Simulador: adaptar una misma obra a tres medios**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Retórica, argumentación y falacias**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

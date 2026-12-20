@@ -1,11 +1,13 @@
-# Clase 0982 — Sensibilidad cultural y lectores sensibles
+# Clase 0982 — Simulador: adaptar una misma obra a tres medios
 
-**Parte 45 · Ética, sostenibilidad y responsabilidad editorial · clase 4/14**
+**Parte 44 · Adaptación, transmedia y narrativa multiformato · clase 19/20**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0981](../0981/README.md) · [0983 →](../0983/README.md)
 
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../roles/productor-transmedia.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Sensibilidad cultural y lectores sensibles**, dentro de la parte «Ética, sostenibilidad y responsabilidad editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Simulador: adaptar una misma obra a tres medios**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

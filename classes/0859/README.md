@@ -1,11 +1,13 @@
-# Clase 0859 — Público objetivo y posicionamiento
+# Clase 0859 — Gobernanza de datos y metadatos en la organización
 
-**Parte 39 · Marketing del libro y comunidad · clase 2/26**
+**Parte 38 · Dirección y gerencia editorial · clase 18/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0858](../0858/README.md) · [0860 →](../0860/README.md)
 
+**Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Público objetivo y posicionamiento**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Gobernanza de datos y metadatos en la organización**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

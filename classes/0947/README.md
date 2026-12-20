@@ -1,11 +1,13 @@
-# Clase 0947 — Libro a musical, animación y formatos híbridos
+# Clase 0947 — Teoría literaria: panorama
 
-**Parte 43 · Adaptación, transmedia y narrativa multiformato · clase 6/20**
+**Parte 43 · Crítica y teoría literaria · clase 2/18**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0946](../0946/README.md) · [0948 →](../0948/README.md)
 
+**Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Libro a musical, animación y formatos híbridos**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Teoría literaria: panorama**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

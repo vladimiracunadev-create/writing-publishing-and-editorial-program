@@ -1,11 +1,13 @@
-# Clase 0988 — Condiciones laborales en la cadena editorial
+# Clase 0988 — Diálogo cinematográfico y subtexto
 
-**Parte 45 · Ética, sostenibilidad y responsabilidad editorial · clase 10/14**
+**Parte 45 · Guion, dramaturgia y escritura audiovisual · clase 5/24**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0987](../0987/README.md) · [0989 →](../0989/README.md)
 
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Condiciones laborales en la cadena editorial**, dentro de la parte «Ética, sostenibilidad y responsabilidad editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Diálogo cinematográfico y subtexto**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

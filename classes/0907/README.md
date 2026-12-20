@@ -1,11 +1,11 @@
-# Clase 0907 — Indicadores de ventas y rotación
+# Clase 0907 — Códice y libro manuscrito
 
-**Parte 41 · Datos, analítica y economía editorial · clase 2/18**
+**Parte 41 · Historia del libro y de la edición · clase 2/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0906](../0906/README.md) · [0908 →](../0908/README.md)
 
 ## Propósito
-Construir una competencia utilizable sobre **Indicadores de ventas y rotación**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Códice y libro manuscrito**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

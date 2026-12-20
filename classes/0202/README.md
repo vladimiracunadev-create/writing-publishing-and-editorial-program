@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0201](../0201/README.md) · [0203 →](../0203/README.md)
 
+**Roles que más usan esta parte:** [Poeta](../../roles/poeta.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Verso libre y prosa poética**, dentro de la parte «Poesía y antipoesía», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

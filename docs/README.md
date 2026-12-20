@@ -4,7 +4,7 @@ Punto de entrada a las guías del programa. Volver al [README principal](../READ
 
 ## Núcleo
 - [Empieza aquí](EMPIEZA-AQUI.md) · [Programa maestro](PROGRAMA-MAESTRO.md) · [Estado](ESTADO.md)
-- [Rutas](../paths/README.md) · [Cargos](../business/CARGOS.md) · [Fuentes](../sources/FUENTES.md) · [Estándares V4](../sources/ESTANDARES-V4.md) · [Laboratorios](../labs/README.md)
+- [Rutas](../paths/README.md) · [Roles](../roles/README.md) · [Fuentes](../sources/FUENTES.md) · [Estándares V4](../sources/ESTANDARES-V4.md) · [Laboratorios](../labs/README.md)
 
 ## Atlas
 - [Autores](../atlas/AUTORES.md) · [Obras](../atlas/OBRAS.md) · [Tradiciones, textos y movimientos](../atlas/TRADICIONES-TEXTOS-MOVIMIENTOS.md)

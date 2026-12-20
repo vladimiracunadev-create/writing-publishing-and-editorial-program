@@ -1,11 +1,13 @@
-# Clase 0954 — Industria y cargos de cine, TV, teatro y transmedia
+# Clase 0954 — Feminismo y estudios de género
 
-**Parte 43 · Adaptación, transmedia y narrativa multiformato · clase 13/20**
+**Parte 43 · Crítica y teoría literaria · clase 9/18**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0953](../0953/README.md) · [0955 →](../0955/README.md)
 
+**Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Industria y cargos de cine, TV, teatro y transmedia**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Feminismo y estudios de género**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

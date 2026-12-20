@@ -1,11 +1,13 @@
-# Clase 0958 — Adaptación y lengua: subtítulos y doblaje
+# Clase 0958 — Intertextualidad y teoría del canon
 
-**Parte 43 · Adaptación, transmedia y narrativa multiformato · clase 17/20**
+**Parte 43 · Crítica y teoría literaria · clase 13/18**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0957](../0957/README.md) · [0959 →](../0959/README.md)
 
+**Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Adaptación y lengua: subtítulos y doblaje**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Intertextualidad y teoría del canon**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

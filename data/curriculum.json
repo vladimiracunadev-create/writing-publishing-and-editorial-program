@@ -5890,1272 +5890,1790 @@
     "id": 842,
     "part": 38,
     "lesson": 1,
-    "title": "Cadena del libro: autor a lector",
-    "part_title": "Cadena de suministro, distribución y ventas"
+    "title": "El rol del gerente editorial: mandato y alcance",
+    "part_title": "Dirección y gerencia editorial"
   },
   {
     "id": 843,
     "part": 38,
     "lesson": 2,
-    "title": "Distribuidores y mayoristas",
-    "part_title": "Cadena de suministro, distribución y ventas"
+    "title": "Estrategia editorial de tres a cinco años",
+    "part_title": "Dirección y gerencia editorial"
   },
   {
     "id": 844,
     "part": 38,
     "lesson": 3,
-    "title": "Librerías: independientes, cadenas y online",
-    "part_title": "Cadena de suministro, distribución y ventas"
+    "title": "Gestión de portafolio de títulos y colecciones",
+    "part_title": "Dirección y gerencia editorial"
   },
   {
     "id": 845,
     "part": 38,
     "lesson": 4,
-    "title": "Consignación, devolución y descuentos",
-    "part_title": "Cadena de suministro, distribución y ventas"
+    "title": "Comité editorial: diseño, reglas y decisiones",
+    "part_title": "Dirección y gerencia editorial"
   },
   {
     "id": 846,
     "part": 38,
     "lesson": 5,
-    "title": "Logística y almacenaje",
-    "part_title": "Cadena de suministro, distribución y ventas"
+    "title": "Gestión de presupuestos y control de gestión",
+    "part_title": "Dirección y gerencia editorial"
   },
   {
     "id": 847,
     "part": 38,
     "lesson": 6,
-    "title": "Ventas directas y suscripciones",
-    "part_title": "Cadena de suministro, distribución y ventas"
+    "title": "Liderazgo de equipos editoriales",
+    "part_title": "Dirección y gerencia editorial"
   },
   {
     "id": 848,
     "part": 38,
     "lesson": 7,
-    "title": "Ventas institucionales y compras públicas",
-    "part_title": "Cadena de suministro, distribución y ventas"
+    "title": "Contratación, onboarding y desarrollo de talento",
+    "part_title": "Dirección y gerencia editorial"
   },
   {
     "id": 849,
     "part": 38,
     "lesson": 8,
-    "title": "Ferias del libro y eventos",
-    "part_title": "Cadena de suministro, distribución y ventas"
+    "title": "Gestión de autores clave y relaciones de largo plazo",
+    "part_title": "Dirección y gerencia editorial"
   },
   {
     "id": 850,
     "part": 38,
     "lesson": 9,
-    "title": "Exportación e importación de libros",
-    "part_title": "Cadena de suministro, distribución y ventas"
+    "title": "Negociación con autores, agentes y distribuidores",
+    "part_title": "Dirección y gerencia editorial"
   },
   {
     "id": 851,
     "part": 38,
     "lesson": 10,
-    "title": "Ebooks y distribución digital",
-    "part_title": "Cadena de suministro, distribución y ventas"
+    "title": "Gestión de proveedores: imprentas, diseño, traducción",
+    "part_title": "Dirección y gerencia editorial"
   },
   {
     "id": 852,
     "part": 38,
     "lesson": 11,
-    "title": "Comercio electrónico y marketplace",
-    "part_title": "Cadena de suministro, distribución y ventas"
+    "title": "Calendario maestro y gestión de capacidad",
+    "part_title": "Dirección y gerencia editorial"
   },
   {
     "id": 853,
     "part": 38,
     "lesson": 12,
-    "title": "Precios fijos y políticas de descuento",
-    "part_title": "Cadena de suministro, distribución y ventas"
+    "title": "Gestión de riesgos editoriales y legales",
+    "part_title": "Dirección y gerencia editorial"
   },
   {
     "id": 854,
     "part": 38,
     "lesson": 13,
-    "title": "Gestión de stock y reimpresiones",
-    "part_title": "Cadena de suministro, distribución y ventas"
+    "title": "Indicadores de gestión y tablero directivo",
+    "part_title": "Dirección y gerencia editorial"
   },
   {
     "id": 855,
     "part": 38,
     "lesson": 14,
-    "title": "Datos de ventas: fuentes y uso",
-    "part_title": "Cadena de suministro, distribución y ventas"
+    "title": "Transformación digital de la editorial",
+    "part_title": "Dirección y gerencia editorial"
   },
   {
     "id": 856,
     "part": 38,
     "lesson": 15,
-    "title": "Trazabilidad y sostenibilidad logística",
-    "part_title": "Cadena de suministro, distribución y ventas"
+    "title": "Gestión del cambio y comunicación interna",
+    "part_title": "Dirección y gerencia editorial"
   },
   {
     "id": 857,
     "part": 38,
     "lesson": 16,
+    "title": "Gestión de crisis y reputación",
+    "part_title": "Dirección y gerencia editorial"
+  },
+  {
+    "id": 858,
+    "part": 38,
+    "lesson": 17,
+    "title": "Política de calidad editorial y procesos",
+    "part_title": "Dirección y gerencia editorial"
+  },
+  {
+    "id": 859,
+    "part": 38,
+    "lesson": 18,
+    "title": "Gobernanza de datos y metadatos en la organización",
+    "part_title": "Dirección y gerencia editorial"
+  },
+  {
+    "id": 860,
+    "part": 38,
+    "lesson": 19,
+    "title": "Alianzas, coediciones y fusiones",
+    "part_title": "Dirección y gerencia editorial"
+  },
+  {
+    "id": 861,
+    "part": 38,
+    "lesson": 20,
+    "title": "Sucesión, continuidad y gestión del conocimiento",
+    "part_title": "Dirección y gerencia editorial"
+  },
+  {
+    "id": 862,
+    "part": 38,
+    "lesson": 21,
+    "title": "Ética directiva y cumplimiento",
+    "part_title": "Dirección y gerencia editorial"
+  },
+  {
+    "id": 863,
+    "part": 38,
+    "lesson": 22,
+    "title": "Proyecto: plan de dirección editorial a 12 meses",
+    "part_title": "Dirección y gerencia editorial"
+  },
+  {
+    "id": 864,
+    "part": 39,
+    "lesson": 1,
+    "title": "Cadena del libro: autor a lector",
+    "part_title": "Cadena de suministro, distribución y ventas"
+  },
+  {
+    "id": 865,
+    "part": 39,
+    "lesson": 2,
+    "title": "Distribuidores y mayoristas",
+    "part_title": "Cadena de suministro, distribución y ventas"
+  },
+  {
+    "id": 866,
+    "part": 39,
+    "lesson": 3,
+    "title": "Librerías: independientes, cadenas y online",
+    "part_title": "Cadena de suministro, distribución y ventas"
+  },
+  {
+    "id": 867,
+    "part": 39,
+    "lesson": 4,
+    "title": "Consignación, devolución y descuentos",
+    "part_title": "Cadena de suministro, distribución y ventas"
+  },
+  {
+    "id": 868,
+    "part": 39,
+    "lesson": 5,
+    "title": "Logística y almacenaje",
+    "part_title": "Cadena de suministro, distribución y ventas"
+  },
+  {
+    "id": 869,
+    "part": 39,
+    "lesson": 6,
+    "title": "Ventas directas y suscripciones",
+    "part_title": "Cadena de suministro, distribución y ventas"
+  },
+  {
+    "id": 870,
+    "part": 39,
+    "lesson": 7,
+    "title": "Ventas institucionales y compras públicas",
+    "part_title": "Cadena de suministro, distribución y ventas"
+  },
+  {
+    "id": 871,
+    "part": 39,
+    "lesson": 8,
+    "title": "Ferias del libro y eventos",
+    "part_title": "Cadena de suministro, distribución y ventas"
+  },
+  {
+    "id": 872,
+    "part": 39,
+    "lesson": 9,
+    "title": "Exportación e importación de libros",
+    "part_title": "Cadena de suministro, distribución y ventas"
+  },
+  {
+    "id": 873,
+    "part": 39,
+    "lesson": 10,
+    "title": "Ebooks y distribución digital",
+    "part_title": "Cadena de suministro, distribución y ventas"
+  },
+  {
+    "id": 874,
+    "part": 39,
+    "lesson": 11,
+    "title": "Comercio electrónico y marketplace",
+    "part_title": "Cadena de suministro, distribución y ventas"
+  },
+  {
+    "id": 875,
+    "part": 39,
+    "lesson": 12,
+    "title": "Precios fijos y políticas de descuento",
+    "part_title": "Cadena de suministro, distribución y ventas"
+  },
+  {
+    "id": 876,
+    "part": 39,
+    "lesson": 13,
+    "title": "Gestión de stock y reimpresiones",
+    "part_title": "Cadena de suministro, distribución y ventas"
+  },
+  {
+    "id": 877,
+    "part": 39,
+    "lesson": 14,
+    "title": "Datos de ventas: fuentes y uso",
+    "part_title": "Cadena de suministro, distribución y ventas"
+  },
+  {
+    "id": 878,
+    "part": 39,
+    "lesson": 15,
+    "title": "Trazabilidad y sostenibilidad logística",
+    "part_title": "Cadena de suministro, distribución y ventas"
+  },
+  {
+    "id": 879,
+    "part": 39,
+    "lesson": 16,
     "title": "Proyecto: plan de distribución de un título",
     "part_title": "Cadena de suministro, distribución y ventas"
   },
   {
-    "id": 858,
-    "part": 39,
+    "id": 880,
+    "part": 40,
     "lesson": 1,
     "title": "Marketing editorial: principios",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 859,
-    "part": 39,
+    "id": 881,
+    "part": 40,
     "lesson": 2,
     "title": "Público objetivo y posicionamiento",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 860,
-    "part": 39,
+    "id": 882,
+    "part": 40,
     "lesson": 3,
     "title": "Título, subtítulo y portada como marketing",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 861,
-    "part": 39,
+    "id": 883,
+    "part": 40,
     "lesson": 4,
     "title": "Sinopsis, solapas y textos de venta",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 862,
-    "part": 39,
+    "id": 884,
+    "part": 40,
     "lesson": 5,
     "title": "Dossier de prensa y nota de prensa",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 863,
-    "part": 39,
+    "id": 885,
+    "part": 40,
     "lesson": 6,
     "title": "Relaciones con medios y reseñistas",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 864,
-    "part": 39,
+    "id": 886,
+    "part": 40,
     "lesson": 7,
     "title": "Lanzamiento: calendario y plan",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 865,
-    "part": 39,
+    "id": 887,
+    "part": 40,
     "lesson": 8,
     "title": "Presentaciones y eventos",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 866,
-    "part": 39,
+    "id": 888,
+    "part": 40,
     "lesson": 9,
     "title": "Ferias, festivales y circuitos literarios",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 867,
-    "part": 39,
+    "id": 889,
+    "part": 40,
     "lesson": 10,
     "title": "Booktubers, bookstagram y booktok",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 868,
-    "part": 39,
+    "id": 890,
+    "part": 40,
     "lesson": 11,
     "title": "Redes sociales para libros",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 869,
-    "part": 39,
+    "id": 891,
+    "part": 40,
     "lesson": 12,
     "title": "Newsletter y marketing de correo",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 870,
-    "part": 39,
+    "id": 892,
+    "part": 40,
     "lesson": 13,
     "title": "Sitio web y SEO",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 871,
-    "part": 39,
+    "id": 893,
+    "part": 40,
     "lesson": 14,
     "title": "Publicidad paga: Amazon Ads, Meta y otras",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 872,
-    "part": 39,
+    "id": 894,
+    "part": 40,
     "lesson": 15,
     "title": "Reseñas y prelectores (ARC)",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 873,
-    "part": 39,
+    "id": 895,
+    "part": 40,
     "lesson": 16,
     "title": "Comunidad de lectores y clubes",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 874,
-    "part": 39,
+    "id": 896,
+    "part": 40,
     "lesson": 17,
     "title": "Alianzas con librerías y bibliotecas",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 875,
-    "part": 39,
+    "id": 897,
+    "part": 40,
     "lesson": 18,
     "title": "Premios y reconocimientos",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 876,
-    "part": 39,
+    "id": 898,
+    "part": 40,
     "lesson": 19,
     "title": "Marketing de fondo y largo plazo",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 877,
-    "part": 39,
+    "id": 899,
+    "part": 40,
     "lesson": 20,
     "title": "Marketing de no ficción y autoridad",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 878,
-    "part": 39,
+    "id": 900,
+    "part": 40,
     "lesson": 21,
     "title": "Marketing de literatura infantil",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 879,
-    "part": 39,
+    "id": 901,
+    "part": 40,
     "lesson": 22,
     "title": "Marketing de poesía y nichos",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 880,
-    "part": 39,
+    "id": 902,
+    "part": 40,
     "lesson": 23,
     "title": "Merchandising y extensiones de marca",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 881,
-    "part": 39,
+    "id": 903,
+    "part": 40,
     "lesson": 24,
     "title": "Ética del marketing: reseñas falsas y manipulación",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 882,
-    "part": 39,
+    "id": 904,
+    "part": 40,
     "lesson": 25,
     "title": "Medición de campañas",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 883,
-    "part": 39,
+    "id": 905,
+    "part": 40,
     "lesson": 26,
     "title": "Proyecto: plan de marketing de lanzamiento",
     "part_title": "Marketing del libro y comunidad"
   },
   {
-    "id": 884,
-    "part": 40,
+    "id": 906,
+    "part": 41,
     "lesson": 1,
     "title": "Orígenes: tablillas, rollos y papiros",
     "part_title": "Historia del libro y de la edición"
   },
   {
-    "id": 885,
-    "part": 40,
+    "id": 907,
+    "part": 41,
     "lesson": 2,
     "title": "Códice y libro manuscrito",
     "part_title": "Historia del libro y de la edición"
   },
   {
-    "id": 886,
-    "part": 40,
+    "id": 908,
+    "part": 41,
     "lesson": 3,
     "title": "Scriptoria, copistas y bibliotecas medievales",
     "part_title": "Historia del libro y de la edición"
   },
   {
-    "id": 887,
-    "part": 40,
+    "id": 909,
+    "part": 41,
     "lesson": 4,
     "title": "Papel y su difusión",
     "part_title": "Historia del libro y de la edición"
   },
   {
-    "id": 888,
-    "part": 40,
+    "id": 910,
+    "part": 41,
     "lesson": 5,
     "title": "Gutenberg y la imprenta de tipos móviles",
     "part_title": "Historia del libro y de la edición"
   },
   {
-    "id": 889,
-    "part": 40,
+    "id": 911,
+    "part": 41,
     "lesson": 6,
     "title": "Incunables y primeros impresores",
     "part_title": "Historia del libro y de la edición"
   },
   {
-    "id": 890,
-    "part": 40,
+    "id": 912,
+    "part": 41,
     "lesson": 7,
     "title": "Edición renacentista y Aldo Manuzio",
     "part_title": "Historia del libro y de la edición"
   },
   {
-    "id": 891,
-    "part": 40,
+    "id": 913,
+    "part": 41,
     "lesson": 8,
     "title": "Libro, Reforma y censura",
     "part_title": "Historia del libro y de la edición"
   },
   {
-    "id": 892,
-    "part": 40,
+    "id": 914,
+    "part": 41,
     "lesson": 9,
     "title": "Imprenta en América",
     "part_title": "Historia del libro y de la edición"
   },
   {
-    "id": 893,
-    "part": 40,
+    "id": 915,
+    "part": 41,
     "lesson": 10,
     "title": "Del siglo XVIII al XIX: prensa y alfabetización",
     "part_title": "Historia del libro y de la edición"
   },
   {
-    "id": 894,
-    "part": 40,
+    "id": 916,
+    "part": 41,
     "lesson": 11,
     "title": "Industrialización del libro",
     "part_title": "Historia del libro y de la edición"
   },
   {
-    "id": 895,
-    "part": 40,
+    "id": 917,
+    "part": 41,
     "lesson": 12,
     "title": "Edición moderna: colecciones y bolsillo",
     "part_title": "Historia del libro y de la edición"
   },
   {
-    "id": 896,
-    "part": 40,
+    "id": 918,
+    "part": 41,
     "lesson": 13,
     "title": "Editoriales latinoamericanas y chilenas: historia",
     "part_title": "Historia del libro y de la edición"
   },
   {
-    "id": 897,
-    "part": 40,
+    "id": 919,
+    "part": 41,
     "lesson": 14,
     "title": "Edición en el siglo XX: grandes casas",
     "part_title": "Historia del libro y de la edición"
   },
   {
-    "id": 898,
-    "part": 40,
+    "id": 920,
+    "part": 41,
     "lesson": 15,
     "title": "Libro de bolsillo y revolución del paperback",
     "part_title": "Historia del libro y de la edición"
   },
   {
-    "id": 899,
-    "part": 40,
+    "id": 921,
+    "part": 41,
     "lesson": 16,
     "title": "Edición independiente y contracultura",
     "part_title": "Historia del libro y de la edición"
   },
   {
-    "id": 900,
-    "part": 40,
+    "id": 922,
+    "part": 41,
     "lesson": 17,
     "title": "Edición digital y Kindle",
     "part_title": "Historia del libro y de la edición"
   },
   {
-    "id": 901,
-    "part": 40,
+    "id": 923,
+    "part": 41,
     "lesson": 18,
     "title": "Autopublicación y plataformas",
     "part_title": "Historia del libro y de la edición"
   },
   {
-    "id": 902,
-    "part": 40,
+    "id": 924,
+    "part": 41,
     "lesson": 19,
     "title": "Historia de la censura y del índice",
     "part_title": "Historia del libro y de la edición"
   },
   {
-    "id": 903,
-    "part": 40,
+    "id": 925,
+    "part": 41,
     "lesson": 20,
     "title": "Historia de las bibliotecas",
     "part_title": "Historia del libro y de la edición"
   },
   {
-    "id": 904,
-    "part": 40,
+    "id": 926,
+    "part": 41,
     "lesson": 21,
     "title": "Historia de los derechos de autor",
     "part_title": "Historia del libro y de la edición"
   },
   {
-    "id": 905,
-    "part": 40,
+    "id": 927,
+    "part": 41,
     "lesson": 22,
     "title": "Futuro del libro: escenarios",
     "part_title": "Historia del libro y de la edición"
   },
   {
-    "id": 906,
-    "part": 41,
+    "id": 928,
+    "part": 42,
     "lesson": 1,
     "title": "Fuentes de datos editoriales",
     "part_title": "Datos, analítica y economía editorial"
   },
   {
-    "id": 907,
-    "part": 41,
+    "id": 929,
+    "part": 42,
     "lesson": 2,
     "title": "Indicadores de ventas y rotación",
     "part_title": "Datos, analítica y economía editorial"
   },
   {
-    "id": 908,
-    "part": 41,
+    "id": 930,
+    "part": 42,
     "lesson": 3,
     "title": "Análisis de mercado del libro",
     "part_title": "Datos, analítica y economía editorial"
   },
   {
-    "id": 909,
-    "part": 41,
+    "id": 931,
+    "part": 42,
     "lesson": 4,
     "title": "Estudios de lectura y hábitos",
     "part_title": "Datos, analítica y economía editorial"
   },
   {
-    "id": 910,
-    "part": 41,
+    "id": 932,
+    "part": 42,
     "lesson": 5,
     "title": "Panel de control editorial",
     "part_title": "Datos, analítica y economía editorial"
   },
   {
-    "id": 911,
-    "part": 41,
+    "id": 933,
+    "part": 42,
     "lesson": 6,
     "title": "Analítica de plataformas de autopublicación",
     "part_title": "Datos, analítica y economía editorial"
   },
   {
-    "id": 912,
-    "part": 41,
+    "id": 934,
+    "part": 42,
     "lesson": 7,
     "title": "Analítica web y de campañas",
     "part_title": "Datos, analítica y economía editorial"
   },
   {
-    "id": 913,
-    "part": 41,
+    "id": 935,
+    "part": 42,
     "lesson": 8,
     "title": "Hojas de cálculo para editores",
     "part_title": "Datos, analítica y economía editorial"
   },
   {
-    "id": 914,
-    "part": 41,
+    "id": 936,
+    "part": 42,
     "lesson": 9,
     "title": "Visualización de datos editoriales",
     "part_title": "Datos, analítica y economía editorial"
   },
   {
-    "id": 915,
-    "part": 41,
+    "id": 937,
+    "part": 42,
     "lesson": 10,
     "title": "Estadística básica para decisiones editoriales",
     "part_title": "Datos, analítica y economía editorial"
   },
   {
-    "id": 916,
-    "part": 41,
+    "id": 938,
+    "part": 42,
     "lesson": 11,
     "title": "Pronóstico de ventas y de tirada",
     "part_title": "Datos, analítica y economía editorial"
   },
   {
-    "id": 917,
-    "part": 41,
+    "id": 939,
+    "part": 42,
     "lesson": 12,
     "title": "Elasticidad de precios",
     "part_title": "Datos, analítica y economía editorial"
   },
   {
-    "id": 918,
-    "part": 41,
+    "id": 940,
+    "part": 42,
     "lesson": 13,
     "title": "Análisis de catálogo y portafolio",
     "part_title": "Datos, analítica y economía editorial"
   },
   {
-    "id": 919,
-    "part": 41,
+    "id": 941,
+    "part": 42,
     "lesson": 14,
     "title": "Economía de la industria del libro",
     "part_title": "Datos, analítica y economía editorial"
   },
   {
-    "id": 920,
-    "part": 41,
+    "id": 942,
+    "part": 42,
     "lesson": 15,
     "title": "Economía del autor",
     "part_title": "Datos, analítica y economía editorial"
   },
   {
-    "id": 921,
-    "part": 41,
+    "id": 943,
+    "part": 42,
     "lesson": 16,
     "title": "Economía de plataformas y algoritmos",
     "part_title": "Datos, analítica y economía editorial"
   },
   {
-    "id": 922,
-    "part": 41,
+    "id": 944,
+    "part": 42,
     "lesson": 17,
     "title": "Ética y privacidad de datos",
     "part_title": "Datos, analítica y economía editorial"
   },
   {
-    "id": 923,
-    "part": 41,
+    "id": 945,
+    "part": 42,
     "lesson": 18,
     "title": "Proyecto: informe de analítica de un catálogo",
     "part_title": "Datos, analítica y economía editorial"
   },
   {
-    "id": 924,
-    "part": 42,
+    "id": 946,
+    "part": 43,
     "lesson": 1,
     "title": "Qué es la crítica literaria",
     "part_title": "Crítica y teoría literaria"
   },
   {
-    "id": 925,
-    "part": 42,
+    "id": 947,
+    "part": 43,
     "lesson": 2,
     "title": "Teoría literaria: panorama",
     "part_title": "Crítica y teoría literaria"
   },
   {
-    "id": 926,
-    "part": 42,
+    "id": 948,
+    "part": 43,
     "lesson": 3,
     "title": "Formalismo y estructuralismo",
     "part_title": "Crítica y teoría literaria"
   },
   {
-    "id": 927,
-    "part": 42,
+    "id": 949,
+    "part": 43,
     "lesson": 4,
     "title": "Narratología",
     "part_title": "Crítica y teoría literaria"
   },
   {
-    "id": 928,
-    "part": 42,
+    "id": 950,
+    "part": 43,
     "lesson": 5,
     "title": "Estilística y estilometría",
     "part_title": "Crítica y teoría literaria"
   },
   {
-    "id": 929,
-    "part": 42,
+    "id": 951,
+    "part": 43,
     "lesson": 6,
     "title": "Hermenéutica y recepción",
     "part_title": "Crítica y teoría literaria"
   },
   {
-    "id": 930,
-    "part": 42,
+    "id": 952,
+    "part": 43,
     "lesson": 7,
     "title": "Psicoanálisis y literatura",
     "part_title": "Crítica y teoría literaria"
   },
   {
-    "id": 931,
-    "part": 42,
+    "id": 953,
+    "part": 43,
     "lesson": 8,
     "title": "Crítica marxista y sociología de la literatura",
     "part_title": "Crítica y teoría literaria"
   },
   {
-    "id": 932,
-    "part": 42,
+    "id": 954,
+    "part": 43,
     "lesson": 9,
     "title": "Feminismo y estudios de género",
     "part_title": "Crítica y teoría literaria"
   },
   {
-    "id": 933,
-    "part": 42,
+    "id": 955,
+    "part": 43,
     "lesson": 10,
     "title": "Estudios poscoloniales",
     "part_title": "Crítica y teoría literaria"
   },
   {
-    "id": 934,
-    "part": 42,
+    "id": 956,
+    "part": 43,
     "lesson": 11,
     "title": "Ecocrítica",
     "part_title": "Crítica y teoría literaria"
   },
   {
-    "id": 935,
-    "part": 42,
+    "id": 957,
+    "part": 43,
     "lesson": 12,
     "title": "Literatura comparada",
     "part_title": "Crítica y teoría literaria"
   },
   {
-    "id": 936,
-    "part": 42,
+    "id": 958,
+    "part": 43,
     "lesson": 13,
     "title": "Intertextualidad y teoría del canon",
     "part_title": "Crítica y teoría literaria"
   },
   {
-    "id": 937,
-    "part": 42,
+    "id": 959,
+    "part": 43,
     "lesson": 14,
     "title": "Lingüística de corpus",
     "part_title": "Crítica y teoría literaria"
   },
   {
-    "id": 938,
-    "part": 42,
+    "id": 960,
+    "part": 43,
     "lesson": 15,
     "title": "Retórica, argumentación y falacias",
     "part_title": "Crítica y teoría literaria"
   },
   {
-    "id": 939,
-    "part": 42,
+    "id": 961,
+    "part": 43,
     "lesson": 16,
     "title": "Escribir una reseña",
     "part_title": "Crítica y teoría literaria"
   },
   {
-    "id": 940,
-    "part": 42,
+    "id": 962,
+    "part": 43,
     "lesson": 17,
     "title": "Escribir un ensayo crítico",
     "part_title": "Crítica y teoría literaria"
   },
   {
-    "id": 941,
-    "part": 42,
+    "id": 963,
+    "part": 43,
     "lesson": 18,
     "title": "Proyecto: lectura crítica de una obra con marco teórico",
     "part_title": "Crítica y teoría literaria"
   },
   {
-    "id": 942,
-    "part": 43,
+    "id": 964,
+    "part": 44,
     "lesson": 1,
     "title": "Adaptar no es copiar: fidelidad, transformación y medio",
     "part_title": "Adaptación, transmedia y narrativa multiformato"
   },
   {
-    "id": 943,
-    "part": 43,
+    "id": 965,
+    "part": 44,
     "lesson": 2,
     "title": "Del libro al cine: lenguaje audiovisual y núcleo dramático",
     "part_title": "Adaptación, transmedia y narrativa multiformato"
   },
   {
-    "id": 944,
-    "part": 43,
+    "id": 966,
+    "part": 44,
     "lesson": 3,
     "title": "Novela a largometraje: tratamiento, secuencias y guion",
     "part_title": "Adaptación, transmedia y narrativa multiformato"
   },
   {
-    "id": 945,
-    "part": 43,
+    "id": 967,
+    "part": 44,
     "lesson": 4,
     "title": "Libro a serie: biblia, piloto, episodios y temporadas",
     "part_title": "Adaptación, transmedia y narrativa multiformato"
   },
   {
-    "id": 946,
-    "part": 43,
+    "id": 968,
+    "part": 44,
     "lesson": 5,
     "title": "Libro a teatro: dramaturgia, actos, escena y espacio",
     "part_title": "Adaptación, transmedia y narrativa multiformato"
   },
   {
-    "id": 947,
-    "part": 43,
+    "id": 969,
+    "part": 44,
     "lesson": 6,
     "title": "Libro a musical, animación y formatos híbridos",
     "part_title": "Adaptación, transmedia y narrativa multiformato"
   },
   {
-    "id": 948,
-    "part": 43,
+    "id": 970,
+    "part": 44,
     "lesson": 7,
     "title": "Libro a cómic y novela gráfica",
     "part_title": "Adaptación, transmedia y narrativa multiformato"
   },
   {
-    "id": 949,
-    "part": 43,
+    "id": 971,
+    "part": 44,
     "lesson": 8,
     "title": "Libro a videojuego: narrativa interactiva y agencia",
     "part_title": "Adaptación, transmedia y narrativa multiformato"
   },
   {
-    "id": 950,
-    "part": 43,
+    "id": 972,
+    "part": 44,
     "lesson": 9,
     "title": "Libro a podcast y ficción sonora",
     "part_title": "Adaptación, transmedia y narrativa multiformato"
   },
   {
-    "id": 951,
-    "part": 43,
+    "id": 973,
+    "part": 44,
     "lesson": 10,
     "title": "Novelización: cine, serie, juego o podcast hacia libro",
     "part_title": "Adaptación, transmedia y narrativa multiformato"
   },
   {
-    "id": 952,
-    "part": 43,
+    "id": 974,
+    "part": 44,
     "lesson": 11,
     "title": "Transmedia: un universo, múltiples medios",
     "part_title": "Adaptación, transmedia y narrativa multiformato"
   },
   {
-    "id": 953,
-    "part": 43,
+    "id": 975,
+    "part": 44,
     "lesson": 12,
     "title": "Derechos audiovisuales, opción, adaptación y derivados",
     "part_title": "Adaptación, transmedia y narrativa multiformato"
   },
   {
-    "id": 954,
-    "part": 43,
+    "id": 976,
+    "part": 44,
     "lesson": 13,
     "title": "Industria y cargos de cine, TV, teatro y transmedia",
     "part_title": "Adaptación, transmedia y narrativa multiformato"
   },
   {
-    "id": 955,
-    "part": 43,
+    "id": 977,
+    "part": 44,
     "lesson": 14,
     "title": "Pitch de adaptación, dossier, tratamiento y paquete",
     "part_title": "Adaptación, transmedia y narrativa multiformato"
   },
   {
-    "id": 956,
-    "part": 43,
+    "id": 978,
+    "part": 44,
     "lesson": 15,
     "title": "Guion: formato, escena y diálogo",
     "part_title": "Adaptación, transmedia y narrativa multiformato"
   },
   {
-    "id": 957,
-    "part": 43,
+    "id": 979,
+    "part": 44,
     "lesson": 16,
     "title": "Storyboard y lenguaje visual",
     "part_title": "Adaptación, transmedia y narrativa multiformato"
   },
   {
-    "id": 958,
-    "part": 43,
+    "id": 980,
+    "part": 44,
     "lesson": 17,
     "title": "Adaptación y lengua: subtítulos y doblaje",
     "part_title": "Adaptación, transmedia y narrativa multiformato"
   },
   {
-    "id": 959,
-    "part": 43,
+    "id": 981,
+    "part": 44,
     "lesson": 18,
     "title": "Adaptar un clásico: dominio público y reescrituras",
     "part_title": "Adaptación, transmedia y narrativa multiformato"
   },
   {
-    "id": 960,
-    "part": 43,
+    "id": 982,
+    "part": 44,
     "lesson": 19,
     "title": "Simulador: adaptar una misma obra a tres medios",
     "part_title": "Adaptación, transmedia y narrativa multiformato"
   },
   {
-    "id": 961,
-    "part": 43,
+    "id": 983,
+    "part": 44,
     "lesson": 20,
     "title": "Proyecto: biblia transmedia de un universo",
     "part_title": "Adaptación, transmedia y narrativa multiformato"
   },
   {
-    "id": 962,
-    "part": 44,
+    "id": 984,
+    "part": 45,
+    "lesson": 1,
+    "title": "Lenguaje audiovisual para escritores",
+    "part_title": "Guion, dramaturgia y escritura audiovisual"
+  },
+  {
+    "id": 985,
+    "part": 45,
+    "lesson": 2,
+    "title": "Formato de guion cinematográfico",
+    "part_title": "Guion, dramaturgia y escritura audiovisual"
+  },
+  {
+    "id": 986,
+    "part": 45,
+    "lesson": 3,
+    "title": "Estructura del largometraje",
+    "part_title": "Guion, dramaturgia y escritura audiovisual"
+  },
+  {
+    "id": 987,
+    "part": 45,
+    "lesson": 4,
+    "title": "Escena, secuencia y transiciones visuales",
+    "part_title": "Guion, dramaturgia y escritura audiovisual"
+  },
+  {
+    "id": 988,
+    "part": 45,
+    "lesson": 5,
+    "title": "Diálogo cinematográfico y subtexto",
+    "part_title": "Guion, dramaturgia y escritura audiovisual"
+  },
+  {
+    "id": 989,
+    "part": 45,
+    "lesson": 6,
+    "title": "Personaje y casting en el guion",
+    "part_title": "Guion, dramaturgia y escritura audiovisual"
+  },
+  {
+    "id": 990,
+    "part": 45,
+    "lesson": 7,
+    "title": "Guion de cortometraje",
+    "part_title": "Guion, dramaturgia y escritura audiovisual"
+  },
+  {
+    "id": 991,
+    "part": 45,
+    "lesson": 8,
+    "title": "Guion de series: biblia y arco de temporada",
+    "part_title": "Guion, dramaturgia y escritura audiovisual"
+  },
+  {
+    "id": 992,
+    "part": 45,
+    "lesson": 9,
+    "title": "Sala de guionistas y trabajo colaborativo",
+    "part_title": "Guion, dramaturgia y escritura audiovisual"
+  },
+  {
+    "id": 993,
+    "part": 45,
+    "lesson": 10,
+    "title": "Showrunner: rol y responsabilidades",
+    "part_title": "Guion, dramaturgia y escritura audiovisual"
+  },
+  {
+    "id": 994,
+    "part": 45,
+    "lesson": 11,
+    "title": "Guion de animación",
+    "part_title": "Guion, dramaturgia y escritura audiovisual"
+  },
+  {
+    "id": 995,
+    "part": 45,
+    "lesson": 12,
+    "title": "Guion documental",
+    "part_title": "Guion, dramaturgia y escritura audiovisual"
+  },
+  {
+    "id": 996,
+    "part": 45,
+    "lesson": 13,
+    "title": "Guion publicitario y de contenido corporativo",
+    "part_title": "Guion, dramaturgia y escritura audiovisual"
+  },
+  {
+    "id": 997,
+    "part": 45,
+    "lesson": 14,
+    "title": "Dramaturgia teatral: estructura y espacio",
+    "part_title": "Guion, dramaturgia y escritura audiovisual"
+  },
+  {
+    "id": 998,
+    "part": 45,
+    "lesson": 15,
+    "title": "Dramaturgia para el hecho escénico contemporáneo",
+    "part_title": "Guion, dramaturgia y escritura audiovisual"
+  },
+  {
+    "id": 999,
+    "part": 45,
+    "lesson": 16,
+    "title": "Guion radiofónico y audiodrama",
+    "part_title": "Guion, dramaturgia y escritura audiovisual"
+  },
+  {
+    "id": 1000,
+    "part": 45,
+    "lesson": 17,
+    "title": "Guion de podcast narrativo",
+    "part_title": "Guion, dramaturgia y escritura audiovisual"
+  },
+  {
+    "id": 1001,
+    "part": 45,
+    "lesson": 18,
+    "title": "Guion de cómic y novela gráfica",
+    "part_title": "Guion, dramaturgia y escritura audiovisual"
+  },
+  {
+    "id": 1002,
+    "part": 45,
+    "lesson": 19,
+    "title": "Diseño narrativo de videojuegos",
+    "part_title": "Guion, dramaturgia y escritura audiovisual"
+  },
+  {
+    "id": 1003,
+    "part": 45,
+    "lesson": 20,
+    "title": "Narrativa interactiva: ramificación, estados y agencia",
+    "part_title": "Guion, dramaturgia y escritura audiovisual"
+  },
+  {
+    "id": 1004,
+    "part": 45,
+    "lesson": 21,
+    "title": "Reescrituras, notas de producción y desarrollo",
+    "part_title": "Guion, dramaturgia y escritura audiovisual"
+  },
+  {
+    "id": 1005,
+    "part": 45,
+    "lesson": 22,
+    "title": "Registro y protección del guion",
+    "part_title": "Guion, dramaturgia y escritura audiovisual"
+  },
+  {
+    "id": 1006,
+    "part": 45,
+    "lesson": 23,
+    "title": "Pitch, logline y dossier de guion",
+    "part_title": "Guion, dramaturgia y escritura audiovisual"
+  },
+  {
+    "id": 1007,
+    "part": 45,
+    "lesson": 24,
+    "title": "Proyecto: guion de un cortometraje con carpeta de desarrollo",
+    "part_title": "Guion, dramaturgia y escritura audiovisual"
+  },
+  {
+    "id": 1008,
+    "part": 46,
+    "lesson": 1,
+    "title": "Del texto a la puesta en escena",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1009,
+    "part": 46,
+    "lesson": 2,
+    "title": "Dirección teatral: concepto, ensayo y montaje",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1010,
+    "part": 46,
+    "lesson": 3,
+    "title": "Dirección de actores",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1011,
+    "part": 46,
+    "lesson": 4,
+    "title": "Actuación para teatro: voz, cuerpo y texto",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1012,
+    "part": 46,
+    "lesson": 5,
+    "title": "Actuación para cámara",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1013,
+    "part": 46,
+    "lesson": 6,
+    "title": "Actuación de voz y doblaje",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1014,
+    "part": 46,
+    "lesson": 7,
+    "title": "Lectura dramatizada y recital",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1015,
+    "part": 46,
+    "lesson": 8,
+    "title": "Casting y audiciones",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1016,
+    "part": 46,
+    "lesson": 9,
+    "title": "Dirección cinematográfica: decupaje y puesta en cámara",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1017,
+    "part": 46,
+    "lesson": 10,
+    "title": "Dirección de fotografía y arte para adaptaciones",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1018,
+    "part": 46,
+    "lesson": 11,
+    "title": "Montaje y postproducción",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1019,
+    "part": 46,
+    "lesson": 12,
+    "title": "Música, sonido y diseño sonoro",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1020,
+    "part": 46,
+    "lesson": 13,
+    "title": "Dirección de producción y plan de rodaje",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1021,
+    "part": 46,
+    "lesson": 14,
+    "title": "Producción ejecutiva y financiamiento",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1022,
+    "part": 46,
+    "lesson": 15,
+    "title": "Presupuestos audiovisuales y escénicos",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1023,
+    "part": 46,
+    "lesson": 16,
+    "title": "Fondos concursables, coproducción e incentivos",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1024,
+    "part": 46,
+    "lesson": 17,
+    "title": "Contratos de actores, directores y equipo técnico",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1025,
+    "part": 46,
+    "lesson": 18,
+    "title": "Derechos musicales y de imagen en producción",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1026,
+    "part": 46,
+    "lesson": 19,
+    "title": "Seguros, seguridad y gestión de riesgos en rodaje y escena",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1027,
+    "part": 46,
+    "lesson": 20,
+    "title": "Producción de teatro: sala, gira y público",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1028,
+    "part": 46,
+    "lesson": 21,
+    "title": "Producción de podcast y audiodrama",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1029,
+    "part": 46,
+    "lesson": 22,
+    "title": "Producción de audiolibro dirigida",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1030,
+    "part": 46,
+    "lesson": 23,
+    "title": "Festivales, mercados y distribución audiovisual",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1031,
+    "part": 46,
+    "lesson": 24,
+    "title": "Plataformas de streaming y ventas de formato",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1032,
+    "part": 46,
+    "lesson": 25,
+    "title": "Producción transmedia: coordinación de medios",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1033,
+    "part": 46,
+    "lesson": 26,
+    "title": "Accesibilidad en escena y pantalla: subtítulos y audiodescripción",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1034,
+    "part": 46,
+    "lesson": 27,
+    "title": "Ética en el set y la sala de ensayo",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1035,
+    "part": 46,
+    "lesson": 28,
+    "title": "Proyecto: carpeta de producción de una adaptación",
+    "part_title": "Escena, pantalla y producción de obras"
+  },
+  {
+    "id": 1036,
+    "part": 47,
     "lesson": 1,
     "title": "Edición educativa: currículo, aula y evaluación",
     "part_title": "Edición educativa, técnica y especializada"
   },
   {
-    "id": 963,
-    "part": 44,
+    "id": 1037,
+    "part": 47,
     "lesson": 2,
     "title": "Libros de texto: estructura y didáctica",
     "part_title": "Edición educativa, técnica y especializada"
   },
   {
-    "id": 964,
-    "part": 44,
+    "id": 1038,
+    "part": 47,
     "lesson": 3,
     "title": "Material para docentes y recursos digitales",
     "part_title": "Edición educativa, técnica y especializada"
   },
   {
-    "id": 965,
-    "part": 44,
+    "id": 1039,
+    "part": 47,
     "lesson": 4,
     "title": "Edición para lectura inicial y alfabetización",
     "part_title": "Edición educativa, técnica y especializada"
   },
   {
-    "id": 966,
-    "part": 44,
+    "id": 1040,
+    "part": 47,
     "lesson": 5,
     "title": "Edición técnica: manuales y documentación",
     "part_title": "Edición educativa, técnica y especializada"
   },
   {
-    "id": 967,
-    "part": 44,
+    "id": 1041,
+    "part": 47,
     "lesson": 6,
     "title": "Documentación de software y APIs",
     "part_title": "Edición educativa, técnica y especializada"
   },
   {
-    "id": 968,
-    "part": 44,
+    "id": 1042,
+    "part": 47,
     "lesson": 7,
     "title": "Edición jurídica y legislativa",
     "part_title": "Edición educativa, técnica y especializada"
   },
   {
-    "id": 969,
-    "part": 44,
+    "id": 1043,
+    "part": 47,
     "lesson": 8,
     "title": "Edición médica y sanitaria",
     "part_title": "Edición educativa, técnica y especializada"
   },
   {
-    "id": 970,
-    "part": 44,
+    "id": 1044,
+    "part": 47,
     "lesson": 9,
     "title": "Edición de libros de cocina y estilo de vida",
     "part_title": "Edición educativa, técnica y especializada"
   },
   {
-    "id": 971,
-    "part": 44,
+    "id": 1045,
+    "part": 47,
     "lesson": 10,
     "title": "Edición de arte, catálogos y exposiciones",
     "part_title": "Edición educativa, técnica y especializada"
   },
   {
-    "id": 972,
-    "part": 44,
+    "id": 1046,
+    "part": 47,
     "lesson": 11,
     "title": "Edición de libros de música y partituras",
     "part_title": "Edición educativa, técnica y especializada"
   },
   {
-    "id": 973,
-    "part": 44,
+    "id": 1047,
+    "part": 47,
     "lesson": 12,
     "title": "Edición de mapas, atlas y cartografía",
     "part_title": "Edición educativa, técnica y especializada"
   },
   {
-    "id": 974,
-    "part": 44,
+    "id": 1048,
+    "part": 47,
     "lesson": 13,
     "title": "Edición de diccionarios y obras de referencia",
     "part_title": "Edición educativa, técnica y especializada"
   },
   {
-    "id": 975,
-    "part": 44,
+    "id": 1049,
+    "part": 47,
     "lesson": 14,
     "title": "Edición de libros ilustrados y álbumes",
     "part_title": "Edición educativa, técnica y especializada"
   },
   {
-    "id": 976,
-    "part": 44,
+    "id": 1050,
+    "part": 47,
     "lesson": 15,
     "title": "Edición de libros para personas con discapacidad",
     "part_title": "Edición educativa, técnica y especializada"
   },
   {
-    "id": 977,
-    "part": 44,
+    "id": 1051,
+    "part": 47,
     "lesson": 16,
     "title": "Edición institucional y corporativa",
     "part_title": "Edición educativa, técnica y especializada"
   },
   {
-    "id": 978,
-    "part": 44,
+    "id": 1052,
+    "part": 47,
     "lesson": 17,
     "title": "Proyecto: manual técnico o texto educativo completo",
     "part_title": "Edición educativa, técnica y especializada"
   },
   {
-    "id": 979,
-    "part": 45,
+    "id": 1053,
+    "part": 48,
     "lesson": 1,
     "title": "Ética editorial: principios",
     "part_title": "Ética, sostenibilidad y responsabilidad editorial"
   },
   {
-    "id": 980,
-    "part": 45,
+    "id": 1054,
+    "part": 48,
     "lesson": 2,
     "title": "Integridad académica y autoría",
     "part_title": "Ética, sostenibilidad y responsabilidad editorial"
   },
   {
-    "id": 981,
-    "part": 45,
+    "id": 1055,
+    "part": 48,
     "lesson": 3,
     "title": "Representación, diversidad e inclusión",
     "part_title": "Ética, sostenibilidad y responsabilidad editorial"
   },
   {
-    "id": 982,
-    "part": 45,
+    "id": 1056,
+    "part": 48,
     "lesson": 4,
     "title": "Sensibilidad cultural y lectores sensibles",
     "part_title": "Ética, sostenibilidad y responsabilidad editorial"
   },
   {
-    "id": 983,
-    "part": 45,
+    "id": 1057,
+    "part": 48,
     "lesson": 5,
     "title": "Censura, autocensura y libertad de expresión",
     "part_title": "Ética, sostenibilidad y responsabilidad editorial"
   },
   {
-    "id": 984,
-    "part": 45,
+    "id": 1058,
+    "part": 48,
     "lesson": 6,
     "title": "Conflictos de interés",
     "part_title": "Ética, sostenibilidad y responsabilidad editorial"
   },
   {
-    "id": 985,
-    "part": 45,
+    "id": 1059,
+    "part": 48,
     "lesson": 7,
     "title": "Transparencia y trato con autores",
     "part_title": "Ética, sostenibilidad y responsabilidad editorial"
   },
   {
-    "id": 986,
-    "part": 45,
+    "id": 1060,
+    "part": 48,
     "lesson": 8,
     "title": "Transparencia en el uso de IA",
     "part_title": "Ética, sostenibilidad y responsabilidad editorial"
   },
   {
-    "id": 987,
-    "part": 45,
+    "id": 1061,
+    "part": 48,
     "lesson": 9,
     "title": "Sostenibilidad ambiental del libro",
     "part_title": "Ética, sostenibilidad y responsabilidad editorial"
   },
   {
-    "id": 988,
-    "part": 45,
+    "id": 1062,
+    "part": 48,
     "lesson": 10,
     "title": "Condiciones laborales en la cadena editorial",
     "part_title": "Ética, sostenibilidad y responsabilidad editorial"
   },
   {
-    "id": 989,
-    "part": 45,
+    "id": 1063,
+    "part": 48,
     "lesson": 11,
     "title": "Bibliodiversidad y pluralidad editorial",
     "part_title": "Ética, sostenibilidad y responsabilidad editorial"
   },
   {
-    "id": 990,
-    "part": 45,
+    "id": 1064,
+    "part": 48,
     "lesson": 12,
     "title": "Lenguas minoritarias y pueblos originarios en edición",
     "part_title": "Ética, sostenibilidad y responsabilidad editorial"
   },
   {
-    "id": 991,
-    "part": 45,
+    "id": 1065,
+    "part": 48,
     "lesson": 13,
     "title": "Gestión de errores y rectificación pública",
     "part_title": "Ética, sostenibilidad y responsabilidad editorial"
   },
   {
-    "id": 992,
-    "part": 45,
+    "id": 1066,
+    "part": 48,
     "lesson": 14,
     "title": "Política institucional de ética editorial",
     "part_title": "Ética, sostenibilidad y responsabilidad editorial"
   },
   {
-    "id": 993,
-    "part": 46,
+    "id": 1067,
+    "part": 49,
     "lesson": 1,
     "title": "Evaluación por competencias L0–L10",
     "part_title": "Evaluación, portafolio y simuladores"
   },
   {
-    "id": 994,
-    "part": 46,
+    "id": 1068,
+    "part": 49,
     "lesson": 2,
     "title": "Rúbricas de evidencia",
     "part_title": "Evaluación, portafolio y simuladores"
   },
   {
-    "id": 995,
-    "part": 46,
+    "id": 1069,
+    "part": 49,
     "lesson": 3,
     "title": "Portafolio profesional del editor",
     "part_title": "Evaluación, portafolio y simuladores"
   },
   {
-    "id": 996,
-    "part": 46,
+    "id": 1070,
+    "part": 49,
     "lesson": 4,
     "title": "Portafolio profesional del escritor",
     "part_title": "Evaluación, portafolio y simuladores"
   },
   {
-    "id": 997,
-    "part": 46,
+    "id": 1071,
+    "part": 49,
     "lesson": 5,
     "title": "Autoevaluación y coevaluación",
     "part_title": "Evaluación, portafolio y simuladores"
   },
   {
-    "id": 998,
-    "part": 46,
+    "id": 1072,
+    "part": 49,
     "lesson": 6,
     "title": "Registro de errores y mejora continua",
     "part_title": "Evaluación, portafolio y simuladores"
   },
   {
-    "id": 999,
-    "part": 46,
+    "id": 1073,
+    "part": 49,
     "lesson": 7,
     "title": "Simulador: dirigir una editorial por un año",
     "part_title": "Evaluación, portafolio y simuladores"
   },
   {
-    "id": 1000,
-    "part": 46,
+    "id": 1074,
+    "part": 49,
     "lesson": 8,
     "title": "Simulador: crisis editorial",
     "part_title": "Evaluación, portafolio y simuladores"
   },
   {
-    "id": 1001,
-    "part": 46,
+    "id": 1075,
+    "part": 49,
     "lesson": 9,
     "title": "Simulador: manuscrito problemático",
     "part_title": "Evaluación, portafolio y simuladores"
   },
   {
-    "id": 1002,
-    "part": 46,
+    "id": 1076,
+    "part": 49,
     "lesson": 10,
     "title": "Simulador: lanzamiento de un libro",
     "part_title": "Evaluación, portafolio y simuladores"
   },
   {
-    "id": 1003,
-    "part": 46,
+    "id": 1077,
+    "part": 49,
     "lesson": 11,
     "title": "Auditoría de proyecto editorial",
     "part_title": "Evaluación, portafolio y simuladores"
   },
   {
-    "id": 1004,
-    "part": 46,
+    "id": 1078,
+    "part": 49,
     "lesson": 12,
     "title": "Certificación interna de competencias",
     "part_title": "Evaluación, portafolio y simuladores"
   },
   {
-    "id": 1005,
-    "part": 47,
+    "id": 1079,
+    "part": 50,
     "lesson": 1,
     "title": "Mapa de carreras del sector del libro",
     "part_title": "Carrera, innovación y proyecto final"
   },
   {
-    "id": 1006,
-    "part": 47,
+    "id": 1080,
+    "part": 50,
     "lesson": 2,
     "title": "Elegir una ruta de especialización",
     "part_title": "Carrera, innovación y proyecto final"
   },
   {
-    "id": 1007,
-    "part": 47,
+    "id": 1081,
+    "part": 50,
     "lesson": 3,
     "title": "Currículum, portafolio y presencia profesional",
     "part_title": "Carrera, innovación y proyecto final"
   },
   {
-    "id": 1008,
-    "part": 47,
+    "id": 1082,
+    "part": 50,
     "lesson": 4,
     "title": "Búsqueda de trabajo y freelance en edición",
     "part_title": "Carrera, innovación y proyecto final"
   },
   {
-    "id": 1009,
-    "part": 47,
+    "id": 1083,
+    "part": 50,
     "lesson": 5,
     "title": "Redes profesionales y comunidades",
     "part_title": "Carrera, innovación y proyecto final"
   },
   {
-    "id": 1010,
-    "part": 47,
+    "id": 1084,
+    "part": 50,
     "lesson": 6,
     "title": "Formación continua y certificaciones",
     "part_title": "Carrera, innovación y proyecto final"
   },
   {
-    "id": 1011,
-    "part": 47,
+    "id": 1085,
+    "part": 50,
     "lesson": 7,
     "title": "Tendencias: lectura, tecnología y mercados",
     "part_title": "Carrera, innovación y proyecto final"
   },
   {
-    "id": 1012,
-    "part": 47,
+    "id": 1086,
+    "part": 50,
     "lesson": 8,
     "title": "Nuevos formatos: suscripción, serialización, audio, interactivo",
     "part_title": "Carrera, innovación y proyecto final"
   },
   {
-    "id": 1013,
-    "part": 47,
+    "id": 1087,
+    "part": 50,
     "lesson": 9,
     "title": "Innovación editorial y experimentación",
     "part_title": "Carrera, innovación y proyecto final"
   },
   {
-    "id": 1014,
-    "part": 47,
+    "id": 1088,
+    "part": 50,
     "lesson": 10,
     "title": "Emprendimiento editorial",
     "part_title": "Carrera, innovación y proyecto final"
   },
   {
-    "id": 1015,
-    "part": 47,
+    "id": 1089,
+    "part": 50,
     "lesson": 11,
     "title": "Liderazgo y gestión de equipos",
     "part_title": "Carrera, innovación y proyecto final"
   },
   {
-    "id": 1016,
-    "part": 47,
+    "id": 1090,
+    "part": 50,
     "lesson": 12,
     "title": "Capstone: planificación del proyecto",
     "part_title": "Carrera, innovación y proyecto final"
   },
   {
-    "id": 1017,
-    "part": 47,
+    "id": 1091,
+    "part": 50,
     "lesson": 13,
     "title": "Capstone: manuscrito, versiones y fuentes",
     "part_title": "Carrera, innovación y proyecto final"
   },
   {
-    "id": 1018,
-    "part": 47,
+    "id": 1092,
+    "part": 50,
     "lesson": 14,
     "title": "Capstone: informe editorial y corrección",
     "part_title": "Carrera, innovación y proyecto final"
   },
   {
-    "id": 1019,
-    "part": 47,
+    "id": 1093,
+    "part": 50,
     "lesson": 15,
     "title": "Capstone: cubierta, interior, EPUB y PDF de impresión",
     "part_title": "Carrera, innovación y proyecto final"
   },
   {
-    "id": 1020,
-    "part": 47,
+    "id": 1094,
+    "part": 50,
     "lesson": 16,
     "title": "Capstone: metadatos, ISBN modelado y costos",
     "part_title": "Carrera, innovación y proyecto final"
   },
   {
-    "id": 1021,
-    "part": 47,
+    "id": 1095,
+    "part": 50,
     "lesson": 17,
     "title": "Capstone: contrato modelo, plan multicanal y marketing",
     "part_title": "Carrera, innovación y proyecto final"
   },
   {
-    "id": 1022,
-    "part": 47,
+    "id": 1096,
+    "part": 50,
     "lesson": 18,
     "title": "Capstone: accesibilidad, declaración de IA y derechos",
     "part_title": "Carrera, innovación y proyecto final"
   },
   {
-    "id": 1023,
-    "part": 47,
+    "id": 1097,
+    "part": 50,
     "lesson": 19,
     "title": "Capstone: analítica, preservación y presentación final",
     "part_title": "Carrera, innovación y proyecto final"

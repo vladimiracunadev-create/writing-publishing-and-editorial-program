@@ -1,6 +1,6 @@
 # Programa maestro
 
-## 47 partes · 1023 clases
+## 50 partes · 1097 clases
 
 El tamaño de cada parte depende de su alcance; el programa no es un número cerrado y crece añadiendo clases en [`scripts/curriculum_source.py`](../scripts/curriculum_source.py).
 
@@ -41,16 +41,19 @@ El tamaño de cada parte depende de su alcance; el programa no es un número cer
 35. **Audiolibro y oralidad** — clases 0778–0795 (18)
 36. **Propiedad intelectual y derechos** — clases 0796–0817 (22)
 37. **La editorial como empresa** — clases 0818–0841 (24)
-38. **Cadena de suministro, distribución y ventas** — clases 0842–0857 (16)
-39. **Marketing del libro y comunidad** — clases 0858–0883 (26)
-40. **Historia del libro y de la edición** — clases 0884–0905 (22)
-41. **Datos, analítica y economía editorial** — clases 0906–0923 (18)
-42. **Crítica y teoría literaria** — clases 0924–0941 (18)
-43. **Adaptación, transmedia y narrativa multiformato** — clases 0942–0961 (20)
-44. **Edición educativa, técnica y especializada** — clases 0962–0978 (17)
-45. **Ética, sostenibilidad y responsabilidad editorial** — clases 0979–0992 (14)
-46. **Evaluación, portafolio y simuladores** — clases 0993–1004 (12)
-47. **Carrera, innovación y proyecto final** — clases 1005–1023 (19)
+38. **Dirección y gerencia editorial** — clases 0842–0863 (22)
+39. **Cadena de suministro, distribución y ventas** — clases 0864–0879 (16)
+40. **Marketing del libro y comunidad** — clases 0880–0905 (26)
+41. **Historia del libro y de la edición** — clases 0906–0927 (22)
+42. **Datos, analítica y economía editorial** — clases 0928–0945 (18)
+43. **Crítica y teoría literaria** — clases 0946–0963 (18)
+44. **Adaptación, transmedia y narrativa multiformato** — clases 0964–0983 (20)
+45. **Guion, dramaturgia y escritura audiovisual** — clases 0984–1007 (24)
+46. **Escena, pantalla y producción de obras** — clases 1008–1035 (28)
+47. **Edición educativa, técnica y especializada** — clases 1036–1052 (17)
+48. **Ética, sostenibilidad y responsabilidad editorial** — clases 1053–1066 (14)
+49. **Evaluación, portafolio y simuladores** — clases 1067–1078 (12)
+50. **Carrera, innovación y proyecto final** — clases 1079–1097 (19)
 
 ## Competencias
 L0 no iniciado · L1 reconoce · L2 comprende · L3 aplica · L4 analiza · L5 corrige · L6 crea · L7 publica · L8 profesionaliza · L9 enseña · L10 innova.

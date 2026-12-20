@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0209](../0209/README.md) · [0211 →](../0211/README.md)
 
+**Roles que más usan esta parte:** [Poeta](../../roles/poeta.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Poesía latinoamericana contemporánea**, dentro de la parte «Poesía y antipoesía», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -1,11 +1,13 @@
-# Clase 0938 — Retórica, argumentación y falacias
+# Clase 0938 — Pronóstico de ventas y de tirada
 
-**Parte 42 · Crítica y teoría literaria · clase 15/18**
+**Parte 42 · Datos, analítica y economía editorial · clase 11/18**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0937](../0937/README.md) · [0939 →](../0939/README.md)
 
+**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Retórica, argumentación y falacias**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Pronóstico de ventas y de tirada**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

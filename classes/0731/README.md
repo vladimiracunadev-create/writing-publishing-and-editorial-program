@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0730](../0730/README.md) · [0732 →](../0732/README.md)
 
+**Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Copyright, procedencia y privacidad**, dentro de la parte «IA aplicada al ecosistema editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

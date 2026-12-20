@@ -1,11 +1,13 @@
-# Clase 0855 — Datos de ventas: fuentes y uso
+# Clase 0855 — Transformación digital de la editorial
 
-**Parte 38 · Cadena de suministro, distribución y ventas · clase 14/16**
+**Parte 38 · Dirección y gerencia editorial · clase 14/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0854](../0854/README.md) · [0856 →](../0856/README.md)
 
+**Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Datos de ventas: fuentes y uso**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Transformación digital de la editorial**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

@@ -840,185 +840,259 @@ id,part,lesson,title,part_title
 839,37,22,Formación de equipos y cultura editorial,La editorial como empresa
 840,37,23,Plan de negocio editorial,La editorial como empresa
 841,37,24,Proyecto: plan de negocio de una editorial,La editorial como empresa
-842,38,1,Cadena del libro: autor a lector,"Cadena de suministro, distribución y ventas"
-843,38,2,Distribuidores y mayoristas,"Cadena de suministro, distribución y ventas"
-844,38,3,"Librerías: independientes, cadenas y online","Cadena de suministro, distribución y ventas"
-845,38,4,"Consignación, devolución y descuentos","Cadena de suministro, distribución y ventas"
-846,38,5,Logística y almacenaje,"Cadena de suministro, distribución y ventas"
-847,38,6,Ventas directas y suscripciones,"Cadena de suministro, distribución y ventas"
-848,38,7,Ventas institucionales y compras públicas,"Cadena de suministro, distribución y ventas"
-849,38,8,Ferias del libro y eventos,"Cadena de suministro, distribución y ventas"
-850,38,9,Exportación e importación de libros,"Cadena de suministro, distribución y ventas"
-851,38,10,Ebooks y distribución digital,"Cadena de suministro, distribución y ventas"
-852,38,11,Comercio electrónico y marketplace,"Cadena de suministro, distribución y ventas"
-853,38,12,Precios fijos y políticas de descuento,"Cadena de suministro, distribución y ventas"
-854,38,13,Gestión de stock y reimpresiones,"Cadena de suministro, distribución y ventas"
-855,38,14,Datos de ventas: fuentes y uso,"Cadena de suministro, distribución y ventas"
-856,38,15,Trazabilidad y sostenibilidad logística,"Cadena de suministro, distribución y ventas"
-857,38,16,Proyecto: plan de distribución de un título,"Cadena de suministro, distribución y ventas"
-858,39,1,Marketing editorial: principios,Marketing del libro y comunidad
-859,39,2,Público objetivo y posicionamiento,Marketing del libro y comunidad
-860,39,3,"Título, subtítulo y portada como marketing",Marketing del libro y comunidad
-861,39,4,"Sinopsis, solapas y textos de venta",Marketing del libro y comunidad
-862,39,5,Dossier de prensa y nota de prensa,Marketing del libro y comunidad
-863,39,6,Relaciones con medios y reseñistas,Marketing del libro y comunidad
-864,39,7,Lanzamiento: calendario y plan,Marketing del libro y comunidad
-865,39,8,Presentaciones y eventos,Marketing del libro y comunidad
-866,39,9,"Ferias, festivales y circuitos literarios",Marketing del libro y comunidad
-867,39,10,"Booktubers, bookstagram y booktok",Marketing del libro y comunidad
-868,39,11,Redes sociales para libros,Marketing del libro y comunidad
-869,39,12,Newsletter y marketing de correo,Marketing del libro y comunidad
-870,39,13,Sitio web y SEO,Marketing del libro y comunidad
-871,39,14,"Publicidad paga: Amazon Ads, Meta y otras",Marketing del libro y comunidad
-872,39,15,Reseñas y prelectores (ARC),Marketing del libro y comunidad
-873,39,16,Comunidad de lectores y clubes,Marketing del libro y comunidad
-874,39,17,Alianzas con librerías y bibliotecas,Marketing del libro y comunidad
-875,39,18,Premios y reconocimientos,Marketing del libro y comunidad
-876,39,19,Marketing de fondo y largo plazo,Marketing del libro y comunidad
-877,39,20,Marketing de no ficción y autoridad,Marketing del libro y comunidad
-878,39,21,Marketing de literatura infantil,Marketing del libro y comunidad
-879,39,22,Marketing de poesía y nichos,Marketing del libro y comunidad
-880,39,23,Merchandising y extensiones de marca,Marketing del libro y comunidad
-881,39,24,Ética del marketing: reseñas falsas y manipulación,Marketing del libro y comunidad
-882,39,25,Medición de campañas,Marketing del libro y comunidad
-883,39,26,Proyecto: plan de marketing de lanzamiento,Marketing del libro y comunidad
-884,40,1,"Orígenes: tablillas, rollos y papiros",Historia del libro y de la edición
-885,40,2,Códice y libro manuscrito,Historia del libro y de la edición
-886,40,3,"Scriptoria, copistas y bibliotecas medievales",Historia del libro y de la edición
-887,40,4,Papel y su difusión,Historia del libro y de la edición
-888,40,5,Gutenberg y la imprenta de tipos móviles,Historia del libro y de la edición
-889,40,6,Incunables y primeros impresores,Historia del libro y de la edición
-890,40,7,Edición renacentista y Aldo Manuzio,Historia del libro y de la edición
-891,40,8,"Libro, Reforma y censura",Historia del libro y de la edición
-892,40,9,Imprenta en América,Historia del libro y de la edición
-893,40,10,Del siglo XVIII al XIX: prensa y alfabetización,Historia del libro y de la edición
-894,40,11,Industrialización del libro,Historia del libro y de la edición
-895,40,12,Edición moderna: colecciones y bolsillo,Historia del libro y de la edición
-896,40,13,Editoriales latinoamericanas y chilenas: historia,Historia del libro y de la edición
-897,40,14,Edición en el siglo XX: grandes casas,Historia del libro y de la edición
-898,40,15,Libro de bolsillo y revolución del paperback,Historia del libro y de la edición
-899,40,16,Edición independiente y contracultura,Historia del libro y de la edición
-900,40,17,Edición digital y Kindle,Historia del libro y de la edición
-901,40,18,Autopublicación y plataformas,Historia del libro y de la edición
-902,40,19,Historia de la censura y del índice,Historia del libro y de la edición
-903,40,20,Historia de las bibliotecas,Historia del libro y de la edición
-904,40,21,Historia de los derechos de autor,Historia del libro y de la edición
-905,40,22,Futuro del libro: escenarios,Historia del libro y de la edición
-906,41,1,Fuentes de datos editoriales,"Datos, analítica y economía editorial"
-907,41,2,Indicadores de ventas y rotación,"Datos, analítica y economía editorial"
-908,41,3,Análisis de mercado del libro,"Datos, analítica y economía editorial"
-909,41,4,Estudios de lectura y hábitos,"Datos, analítica y economía editorial"
-910,41,5,Panel de control editorial,"Datos, analítica y economía editorial"
-911,41,6,Analítica de plataformas de autopublicación,"Datos, analítica y economía editorial"
-912,41,7,Analítica web y de campañas,"Datos, analítica y economía editorial"
-913,41,8,Hojas de cálculo para editores,"Datos, analítica y economía editorial"
-914,41,9,Visualización de datos editoriales,"Datos, analítica y economía editorial"
-915,41,10,Estadística básica para decisiones editoriales,"Datos, analítica y economía editorial"
-916,41,11,Pronóstico de ventas y de tirada,"Datos, analítica y economía editorial"
-917,41,12,Elasticidad de precios,"Datos, analítica y economía editorial"
-918,41,13,Análisis de catálogo y portafolio,"Datos, analítica y economía editorial"
-919,41,14,Economía de la industria del libro,"Datos, analítica y economía editorial"
-920,41,15,Economía del autor,"Datos, analítica y economía editorial"
-921,41,16,Economía de plataformas y algoritmos,"Datos, analítica y economía editorial"
-922,41,17,Ética y privacidad de datos,"Datos, analítica y economía editorial"
-923,41,18,Proyecto: informe de analítica de un catálogo,"Datos, analítica y economía editorial"
-924,42,1,Qué es la crítica literaria,Crítica y teoría literaria
-925,42,2,Teoría literaria: panorama,Crítica y teoría literaria
-926,42,3,Formalismo y estructuralismo,Crítica y teoría literaria
-927,42,4,Narratología,Crítica y teoría literaria
-928,42,5,Estilística y estilometría,Crítica y teoría literaria
-929,42,6,Hermenéutica y recepción,Crítica y teoría literaria
-930,42,7,Psicoanálisis y literatura,Crítica y teoría literaria
-931,42,8,Crítica marxista y sociología de la literatura,Crítica y teoría literaria
-932,42,9,Feminismo y estudios de género,Crítica y teoría literaria
-933,42,10,Estudios poscoloniales,Crítica y teoría literaria
-934,42,11,Ecocrítica,Crítica y teoría literaria
-935,42,12,Literatura comparada,Crítica y teoría literaria
-936,42,13,Intertextualidad y teoría del canon,Crítica y teoría literaria
-937,42,14,Lingüística de corpus,Crítica y teoría literaria
-938,42,15,"Retórica, argumentación y falacias",Crítica y teoría literaria
-939,42,16,Escribir una reseña,Crítica y teoría literaria
-940,42,17,Escribir un ensayo crítico,Crítica y teoría literaria
-941,42,18,Proyecto: lectura crítica de una obra con marco teórico,Crítica y teoría literaria
-942,43,1,"Adaptar no es copiar: fidelidad, transformación y medio","Adaptación, transmedia y narrativa multiformato"
-943,43,2,Del libro al cine: lenguaje audiovisual y núcleo dramático,"Adaptación, transmedia y narrativa multiformato"
-944,43,3,"Novela a largometraje: tratamiento, secuencias y guion","Adaptación, transmedia y narrativa multiformato"
-945,43,4,"Libro a serie: biblia, piloto, episodios y temporadas","Adaptación, transmedia y narrativa multiformato"
-946,43,5,"Libro a teatro: dramaturgia, actos, escena y espacio","Adaptación, transmedia y narrativa multiformato"
-947,43,6,"Libro a musical, animación y formatos híbridos","Adaptación, transmedia y narrativa multiformato"
-948,43,7,Libro a cómic y novela gráfica,"Adaptación, transmedia y narrativa multiformato"
-949,43,8,Libro a videojuego: narrativa interactiva y agencia,"Adaptación, transmedia y narrativa multiformato"
-950,43,9,Libro a podcast y ficción sonora,"Adaptación, transmedia y narrativa multiformato"
-951,43,10,"Novelización: cine, serie, juego o podcast hacia libro","Adaptación, transmedia y narrativa multiformato"
-952,43,11,"Transmedia: un universo, múltiples medios","Adaptación, transmedia y narrativa multiformato"
-953,43,12,"Derechos audiovisuales, opción, adaptación y derivados","Adaptación, transmedia y narrativa multiformato"
-954,43,13,"Industria y cargos de cine, TV, teatro y transmedia","Adaptación, transmedia y narrativa multiformato"
-955,43,14,"Pitch de adaptación, dossier, tratamiento y paquete","Adaptación, transmedia y narrativa multiformato"
-956,43,15,"Guion: formato, escena y diálogo","Adaptación, transmedia y narrativa multiformato"
-957,43,16,Storyboard y lenguaje visual,"Adaptación, transmedia y narrativa multiformato"
-958,43,17,Adaptación y lengua: subtítulos y doblaje,"Adaptación, transmedia y narrativa multiformato"
-959,43,18,Adaptar un clásico: dominio público y reescrituras,"Adaptación, transmedia y narrativa multiformato"
-960,43,19,Simulador: adaptar una misma obra a tres medios,"Adaptación, transmedia y narrativa multiformato"
-961,43,20,Proyecto: biblia transmedia de un universo,"Adaptación, transmedia y narrativa multiformato"
-962,44,1,"Edición educativa: currículo, aula y evaluación","Edición educativa, técnica y especializada"
-963,44,2,Libros de texto: estructura y didáctica,"Edición educativa, técnica y especializada"
-964,44,3,Material para docentes y recursos digitales,"Edición educativa, técnica y especializada"
-965,44,4,Edición para lectura inicial y alfabetización,"Edición educativa, técnica y especializada"
-966,44,5,Edición técnica: manuales y documentación,"Edición educativa, técnica y especializada"
-967,44,6,Documentación de software y APIs,"Edición educativa, técnica y especializada"
-968,44,7,Edición jurídica y legislativa,"Edición educativa, técnica y especializada"
-969,44,8,Edición médica y sanitaria,"Edición educativa, técnica y especializada"
-970,44,9,Edición de libros de cocina y estilo de vida,"Edición educativa, técnica y especializada"
-971,44,10,"Edición de arte, catálogos y exposiciones","Edición educativa, técnica y especializada"
-972,44,11,Edición de libros de música y partituras,"Edición educativa, técnica y especializada"
-973,44,12,"Edición de mapas, atlas y cartografía","Edición educativa, técnica y especializada"
-974,44,13,Edición de diccionarios y obras de referencia,"Edición educativa, técnica y especializada"
-975,44,14,Edición de libros ilustrados y álbumes,"Edición educativa, técnica y especializada"
-976,44,15,Edición de libros para personas con discapacidad,"Edición educativa, técnica y especializada"
-977,44,16,Edición institucional y corporativa,"Edición educativa, técnica y especializada"
-978,44,17,Proyecto: manual técnico o texto educativo completo,"Edición educativa, técnica y especializada"
-979,45,1,Ética editorial: principios,"Ética, sostenibilidad y responsabilidad editorial"
-980,45,2,Integridad académica y autoría,"Ética, sostenibilidad y responsabilidad editorial"
-981,45,3,"Representación, diversidad e inclusión","Ética, sostenibilidad y responsabilidad editorial"
-982,45,4,Sensibilidad cultural y lectores sensibles,"Ética, sostenibilidad y responsabilidad editorial"
-983,45,5,"Censura, autocensura y libertad de expresión","Ética, sostenibilidad y responsabilidad editorial"
-984,45,6,Conflictos de interés,"Ética, sostenibilidad y responsabilidad editorial"
-985,45,7,Transparencia y trato con autores,"Ética, sostenibilidad y responsabilidad editorial"
-986,45,8,Transparencia en el uso de IA,"Ética, sostenibilidad y responsabilidad editorial"
-987,45,9,Sostenibilidad ambiental del libro,"Ética, sostenibilidad y responsabilidad editorial"
-988,45,10,Condiciones laborales en la cadena editorial,"Ética, sostenibilidad y responsabilidad editorial"
-989,45,11,Bibliodiversidad y pluralidad editorial,"Ética, sostenibilidad y responsabilidad editorial"
-990,45,12,Lenguas minoritarias y pueblos originarios en edición,"Ética, sostenibilidad y responsabilidad editorial"
-991,45,13,Gestión de errores y rectificación pública,"Ética, sostenibilidad y responsabilidad editorial"
-992,45,14,Política institucional de ética editorial,"Ética, sostenibilidad y responsabilidad editorial"
-993,46,1,Evaluación por competencias L0–L10,"Evaluación, portafolio y simuladores"
-994,46,2,Rúbricas de evidencia,"Evaluación, portafolio y simuladores"
-995,46,3,Portafolio profesional del editor,"Evaluación, portafolio y simuladores"
-996,46,4,Portafolio profesional del escritor,"Evaluación, portafolio y simuladores"
-997,46,5,Autoevaluación y coevaluación,"Evaluación, portafolio y simuladores"
-998,46,6,Registro de errores y mejora continua,"Evaluación, portafolio y simuladores"
-999,46,7,Simulador: dirigir una editorial por un año,"Evaluación, portafolio y simuladores"
-1000,46,8,Simulador: crisis editorial,"Evaluación, portafolio y simuladores"
-1001,46,9,Simulador: manuscrito problemático,"Evaluación, portafolio y simuladores"
-1002,46,10,Simulador: lanzamiento de un libro,"Evaluación, portafolio y simuladores"
-1003,46,11,Auditoría de proyecto editorial,"Evaluación, portafolio y simuladores"
-1004,46,12,Certificación interna de competencias,"Evaluación, portafolio y simuladores"
-1005,47,1,Mapa de carreras del sector del libro,"Carrera, innovación y proyecto final"
-1006,47,2,Elegir una ruta de especialización,"Carrera, innovación y proyecto final"
-1007,47,3,"Currículum, portafolio y presencia profesional","Carrera, innovación y proyecto final"
-1008,47,4,Búsqueda de trabajo y freelance en edición,"Carrera, innovación y proyecto final"
-1009,47,5,Redes profesionales y comunidades,"Carrera, innovación y proyecto final"
-1010,47,6,Formación continua y certificaciones,"Carrera, innovación y proyecto final"
-1011,47,7,"Tendencias: lectura, tecnología y mercados","Carrera, innovación y proyecto final"
-1012,47,8,"Nuevos formatos: suscripción, serialización, audio, interactivo","Carrera, innovación y proyecto final"
-1013,47,9,Innovación editorial y experimentación,"Carrera, innovación y proyecto final"
-1014,47,10,Emprendimiento editorial,"Carrera, innovación y proyecto final"
-1015,47,11,Liderazgo y gestión de equipos,"Carrera, innovación y proyecto final"
-1016,47,12,Capstone: planificación del proyecto,"Carrera, innovación y proyecto final"
-1017,47,13,"Capstone: manuscrito, versiones y fuentes","Carrera, innovación y proyecto final"
-1018,47,14,Capstone: informe editorial y corrección,"Carrera, innovación y proyecto final"
-1019,47,15,"Capstone: cubierta, interior, EPUB y PDF de impresión","Carrera, innovación y proyecto final"
-1020,47,16,"Capstone: metadatos, ISBN modelado y costos","Carrera, innovación y proyecto final"
-1021,47,17,"Capstone: contrato modelo, plan multicanal y marketing","Carrera, innovación y proyecto final"
-1022,47,18,"Capstone: accesibilidad, declaración de IA y derechos","Carrera, innovación y proyecto final"
-1023,47,19,"Capstone: analítica, preservación y presentación final","Carrera, innovación y proyecto final"
+842,38,1,El rol del gerente editorial: mandato y alcance,Dirección y gerencia editorial
+843,38,2,Estrategia editorial de tres a cinco años,Dirección y gerencia editorial
+844,38,3,Gestión de portafolio de títulos y colecciones,Dirección y gerencia editorial
+845,38,4,"Comité editorial: diseño, reglas y decisiones",Dirección y gerencia editorial
+846,38,5,Gestión de presupuestos y control de gestión,Dirección y gerencia editorial
+847,38,6,Liderazgo de equipos editoriales,Dirección y gerencia editorial
+848,38,7,"Contratación, onboarding y desarrollo de talento",Dirección y gerencia editorial
+849,38,8,Gestión de autores clave y relaciones de largo plazo,Dirección y gerencia editorial
+850,38,9,"Negociación con autores, agentes y distribuidores",Dirección y gerencia editorial
+851,38,10,"Gestión de proveedores: imprentas, diseño, traducción",Dirección y gerencia editorial
+852,38,11,Calendario maestro y gestión de capacidad,Dirección y gerencia editorial
+853,38,12,Gestión de riesgos editoriales y legales,Dirección y gerencia editorial
+854,38,13,Indicadores de gestión y tablero directivo,Dirección y gerencia editorial
+855,38,14,Transformación digital de la editorial,Dirección y gerencia editorial
+856,38,15,Gestión del cambio y comunicación interna,Dirección y gerencia editorial
+857,38,16,Gestión de crisis y reputación,Dirección y gerencia editorial
+858,38,17,Política de calidad editorial y procesos,Dirección y gerencia editorial
+859,38,18,Gobernanza de datos y metadatos en la organización,Dirección y gerencia editorial
+860,38,19,"Alianzas, coediciones y fusiones",Dirección y gerencia editorial
+861,38,20,"Sucesión, continuidad y gestión del conocimiento",Dirección y gerencia editorial
+862,38,21,Ética directiva y cumplimiento,Dirección y gerencia editorial
+863,38,22,Proyecto: plan de dirección editorial a 12 meses,Dirección y gerencia editorial
+864,39,1,Cadena del libro: autor a lector,"Cadena de suministro, distribución y ventas"
+865,39,2,Distribuidores y mayoristas,"Cadena de suministro, distribución y ventas"
+866,39,3,"Librerías: independientes, cadenas y online","Cadena de suministro, distribución y ventas"
+867,39,4,"Consignación, devolución y descuentos","Cadena de suministro, distribución y ventas"
+868,39,5,Logística y almacenaje,"Cadena de suministro, distribución y ventas"
+869,39,6,Ventas directas y suscripciones,"Cadena de suministro, distribución y ventas"
+870,39,7,Ventas institucionales y compras públicas,"Cadena de suministro, distribución y ventas"
+871,39,8,Ferias del libro y eventos,"Cadena de suministro, distribución y ventas"
+872,39,9,Exportación e importación de libros,"Cadena de suministro, distribución y ventas"
+873,39,10,Ebooks y distribución digital,"Cadena de suministro, distribución y ventas"
+874,39,11,Comercio electrónico y marketplace,"Cadena de suministro, distribución y ventas"
+875,39,12,Precios fijos y políticas de descuento,"Cadena de suministro, distribución y ventas"
+876,39,13,Gestión de stock y reimpresiones,"Cadena de suministro, distribución y ventas"
+877,39,14,Datos de ventas: fuentes y uso,"Cadena de suministro, distribución y ventas"
+878,39,15,Trazabilidad y sostenibilidad logística,"Cadena de suministro, distribución y ventas"
+879,39,16,Proyecto: plan de distribución de un título,"Cadena de suministro, distribución y ventas"
+880,40,1,Marketing editorial: principios,Marketing del libro y comunidad
+881,40,2,Público objetivo y posicionamiento,Marketing del libro y comunidad
+882,40,3,"Título, subtítulo y portada como marketing",Marketing del libro y comunidad
+883,40,4,"Sinopsis, solapas y textos de venta",Marketing del libro y comunidad
+884,40,5,Dossier de prensa y nota de prensa,Marketing del libro y comunidad
+885,40,6,Relaciones con medios y reseñistas,Marketing del libro y comunidad
+886,40,7,Lanzamiento: calendario y plan,Marketing del libro y comunidad
+887,40,8,Presentaciones y eventos,Marketing del libro y comunidad
+888,40,9,"Ferias, festivales y circuitos literarios",Marketing del libro y comunidad
+889,40,10,"Booktubers, bookstagram y booktok",Marketing del libro y comunidad
+890,40,11,Redes sociales para libros,Marketing del libro y comunidad
+891,40,12,Newsletter y marketing de correo,Marketing del libro y comunidad
+892,40,13,Sitio web y SEO,Marketing del libro y comunidad
+893,40,14,"Publicidad paga: Amazon Ads, Meta y otras",Marketing del libro y comunidad
+894,40,15,Reseñas y prelectores (ARC),Marketing del libro y comunidad
+895,40,16,Comunidad de lectores y clubes,Marketing del libro y comunidad
+896,40,17,Alianzas con librerías y bibliotecas,Marketing del libro y comunidad
+897,40,18,Premios y reconocimientos,Marketing del libro y comunidad
+898,40,19,Marketing de fondo y largo plazo,Marketing del libro y comunidad
+899,40,20,Marketing de no ficción y autoridad,Marketing del libro y comunidad
+900,40,21,Marketing de literatura infantil,Marketing del libro y comunidad
+901,40,22,Marketing de poesía y nichos,Marketing del libro y comunidad
+902,40,23,Merchandising y extensiones de marca,Marketing del libro y comunidad
+903,40,24,Ética del marketing: reseñas falsas y manipulación,Marketing del libro y comunidad
+904,40,25,Medición de campañas,Marketing del libro y comunidad
+905,40,26,Proyecto: plan de marketing de lanzamiento,Marketing del libro y comunidad
+906,41,1,"Orígenes: tablillas, rollos y papiros",Historia del libro y de la edición
+907,41,2,Códice y libro manuscrito,Historia del libro y de la edición
+908,41,3,"Scriptoria, copistas y bibliotecas medievales",Historia del libro y de la edición
+909,41,4,Papel y su difusión,Historia del libro y de la edición
+910,41,5,Gutenberg y la imprenta de tipos móviles,Historia del libro y de la edición
+911,41,6,Incunables y primeros impresores,Historia del libro y de la edición
+912,41,7,Edición renacentista y Aldo Manuzio,Historia del libro y de la edición
+913,41,8,"Libro, Reforma y censura",Historia del libro y de la edición
+914,41,9,Imprenta en América,Historia del libro y de la edición
+915,41,10,Del siglo XVIII al XIX: prensa y alfabetización,Historia del libro y de la edición
+916,41,11,Industrialización del libro,Historia del libro y de la edición
+917,41,12,Edición moderna: colecciones y bolsillo,Historia del libro y de la edición
+918,41,13,Editoriales latinoamericanas y chilenas: historia,Historia del libro y de la edición
+919,41,14,Edición en el siglo XX: grandes casas,Historia del libro y de la edición
+920,41,15,Libro de bolsillo y revolución del paperback,Historia del libro y de la edición
+921,41,16,Edición independiente y contracultura,Historia del libro y de la edición
+922,41,17,Edición digital y Kindle,Historia del libro y de la edición
+923,41,18,Autopublicación y plataformas,Historia del libro y de la edición
+924,41,19,Historia de la censura y del índice,Historia del libro y de la edición
+925,41,20,Historia de las bibliotecas,Historia del libro y de la edición
+926,41,21,Historia de los derechos de autor,Historia del libro y de la edición
+927,41,22,Futuro del libro: escenarios,Historia del libro y de la edición
+928,42,1,Fuentes de datos editoriales,"Datos, analítica y economía editorial"
+929,42,2,Indicadores de ventas y rotación,"Datos, analítica y economía editorial"
+930,42,3,Análisis de mercado del libro,"Datos, analítica y economía editorial"
+931,42,4,Estudios de lectura y hábitos,"Datos, analítica y economía editorial"
+932,42,5,Panel de control editorial,"Datos, analítica y economía editorial"
+933,42,6,Analítica de plataformas de autopublicación,"Datos, analítica y economía editorial"
+934,42,7,Analítica web y de campañas,"Datos, analítica y economía editorial"
+935,42,8,Hojas de cálculo para editores,"Datos, analítica y economía editorial"
+936,42,9,Visualización de datos editoriales,"Datos, analítica y economía editorial"
+937,42,10,Estadística básica para decisiones editoriales,"Datos, analítica y economía editorial"
+938,42,11,Pronóstico de ventas y de tirada,"Datos, analítica y economía editorial"
+939,42,12,Elasticidad de precios,"Datos, analítica y economía editorial"
+940,42,13,Análisis de catálogo y portafolio,"Datos, analítica y economía editorial"
+941,42,14,Economía de la industria del libro,"Datos, analítica y economía editorial"
+942,42,15,Economía del autor,"Datos, analítica y economía editorial"
+943,42,16,Economía de plataformas y algoritmos,"Datos, analítica y economía editorial"
+944,42,17,Ética y privacidad de datos,"Datos, analítica y economía editorial"
+945,42,18,Proyecto: informe de analítica de un catálogo,"Datos, analítica y economía editorial"
+946,43,1,Qué es la crítica literaria,Crítica y teoría literaria
+947,43,2,Teoría literaria: panorama,Crítica y teoría literaria
+948,43,3,Formalismo y estructuralismo,Crítica y teoría literaria
+949,43,4,Narratología,Crítica y teoría literaria
+950,43,5,Estilística y estilometría,Crítica y teoría literaria
+951,43,6,Hermenéutica y recepción,Crítica y teoría literaria
+952,43,7,Psicoanálisis y literatura,Crítica y teoría literaria
+953,43,8,Crítica marxista y sociología de la literatura,Crítica y teoría literaria
+954,43,9,Feminismo y estudios de género,Crítica y teoría literaria
+955,43,10,Estudios poscoloniales,Crítica y teoría literaria
+956,43,11,Ecocrítica,Crítica y teoría literaria
+957,43,12,Literatura comparada,Crítica y teoría literaria
+958,43,13,Intertextualidad y teoría del canon,Crítica y teoría literaria
+959,43,14,Lingüística de corpus,Crítica y teoría literaria
+960,43,15,"Retórica, argumentación y falacias",Crítica y teoría literaria
+961,43,16,Escribir una reseña,Crítica y teoría literaria
+962,43,17,Escribir un ensayo crítico,Crítica y teoría literaria
+963,43,18,Proyecto: lectura crítica de una obra con marco teórico,Crítica y teoría literaria
+964,44,1,"Adaptar no es copiar: fidelidad, transformación y medio","Adaptación, transmedia y narrativa multiformato"
+965,44,2,Del libro al cine: lenguaje audiovisual y núcleo dramático,"Adaptación, transmedia y narrativa multiformato"
+966,44,3,"Novela a largometraje: tratamiento, secuencias y guion","Adaptación, transmedia y narrativa multiformato"
+967,44,4,"Libro a serie: biblia, piloto, episodios y temporadas","Adaptación, transmedia y narrativa multiformato"
+968,44,5,"Libro a teatro: dramaturgia, actos, escena y espacio","Adaptación, transmedia y narrativa multiformato"
+969,44,6,"Libro a musical, animación y formatos híbridos","Adaptación, transmedia y narrativa multiformato"
+970,44,7,Libro a cómic y novela gráfica,"Adaptación, transmedia y narrativa multiformato"
+971,44,8,Libro a videojuego: narrativa interactiva y agencia,"Adaptación, transmedia y narrativa multiformato"
+972,44,9,Libro a podcast y ficción sonora,"Adaptación, transmedia y narrativa multiformato"
+973,44,10,"Novelización: cine, serie, juego o podcast hacia libro","Adaptación, transmedia y narrativa multiformato"
+974,44,11,"Transmedia: un universo, múltiples medios","Adaptación, transmedia y narrativa multiformato"
+975,44,12,"Derechos audiovisuales, opción, adaptación y derivados","Adaptación, transmedia y narrativa multiformato"
+976,44,13,"Industria y cargos de cine, TV, teatro y transmedia","Adaptación, transmedia y narrativa multiformato"
+977,44,14,"Pitch de adaptación, dossier, tratamiento y paquete","Adaptación, transmedia y narrativa multiformato"
+978,44,15,"Guion: formato, escena y diálogo","Adaptación, transmedia y narrativa multiformato"
+979,44,16,Storyboard y lenguaje visual,"Adaptación, transmedia y narrativa multiformato"
+980,44,17,Adaptación y lengua: subtítulos y doblaje,"Adaptación, transmedia y narrativa multiformato"
+981,44,18,Adaptar un clásico: dominio público y reescrituras,"Adaptación, transmedia y narrativa multiformato"
+982,44,19,Simulador: adaptar una misma obra a tres medios,"Adaptación, transmedia y narrativa multiformato"
+983,44,20,Proyecto: biblia transmedia de un universo,"Adaptación, transmedia y narrativa multiformato"
+984,45,1,Lenguaje audiovisual para escritores,"Guion, dramaturgia y escritura audiovisual"
+985,45,2,Formato de guion cinematográfico,"Guion, dramaturgia y escritura audiovisual"
+986,45,3,Estructura del largometraje,"Guion, dramaturgia y escritura audiovisual"
+987,45,4,"Escena, secuencia y transiciones visuales","Guion, dramaturgia y escritura audiovisual"
+988,45,5,Diálogo cinematográfico y subtexto,"Guion, dramaturgia y escritura audiovisual"
+989,45,6,Personaje y casting en el guion,"Guion, dramaturgia y escritura audiovisual"
+990,45,7,Guion de cortometraje,"Guion, dramaturgia y escritura audiovisual"
+991,45,8,Guion de series: biblia y arco de temporada,"Guion, dramaturgia y escritura audiovisual"
+992,45,9,Sala de guionistas y trabajo colaborativo,"Guion, dramaturgia y escritura audiovisual"
+993,45,10,Showrunner: rol y responsabilidades,"Guion, dramaturgia y escritura audiovisual"
+994,45,11,Guion de animación,"Guion, dramaturgia y escritura audiovisual"
+995,45,12,Guion documental,"Guion, dramaturgia y escritura audiovisual"
+996,45,13,Guion publicitario y de contenido corporativo,"Guion, dramaturgia y escritura audiovisual"
+997,45,14,Dramaturgia teatral: estructura y espacio,"Guion, dramaturgia y escritura audiovisual"
+998,45,15,Dramaturgia para el hecho escénico contemporáneo,"Guion, dramaturgia y escritura audiovisual"
+999,45,16,Guion radiofónico y audiodrama,"Guion, dramaturgia y escritura audiovisual"
+1000,45,17,Guion de podcast narrativo,"Guion, dramaturgia y escritura audiovisual"
+1001,45,18,Guion de cómic y novela gráfica,"Guion, dramaturgia y escritura audiovisual"
+1002,45,19,Diseño narrativo de videojuegos,"Guion, dramaturgia y escritura audiovisual"
+1003,45,20,"Narrativa interactiva: ramificación, estados y agencia","Guion, dramaturgia y escritura audiovisual"
+1004,45,21,"Reescrituras, notas de producción y desarrollo","Guion, dramaturgia y escritura audiovisual"
+1005,45,22,Registro y protección del guion,"Guion, dramaturgia y escritura audiovisual"
+1006,45,23,"Pitch, logline y dossier de guion","Guion, dramaturgia y escritura audiovisual"
+1007,45,24,Proyecto: guion de un cortometraje con carpeta de desarrollo,"Guion, dramaturgia y escritura audiovisual"
+1008,46,1,Del texto a la puesta en escena,"Escena, pantalla y producción de obras"
+1009,46,2,"Dirección teatral: concepto, ensayo y montaje","Escena, pantalla y producción de obras"
+1010,46,3,Dirección de actores,"Escena, pantalla y producción de obras"
+1011,46,4,"Actuación para teatro: voz, cuerpo y texto","Escena, pantalla y producción de obras"
+1012,46,5,Actuación para cámara,"Escena, pantalla y producción de obras"
+1013,46,6,Actuación de voz y doblaje,"Escena, pantalla y producción de obras"
+1014,46,7,Lectura dramatizada y recital,"Escena, pantalla y producción de obras"
+1015,46,8,Casting y audiciones,"Escena, pantalla y producción de obras"
+1016,46,9,Dirección cinematográfica: decupaje y puesta en cámara,"Escena, pantalla y producción de obras"
+1017,46,10,Dirección de fotografía y arte para adaptaciones,"Escena, pantalla y producción de obras"
+1018,46,11,Montaje y postproducción,"Escena, pantalla y producción de obras"
+1019,46,12,"Música, sonido y diseño sonoro","Escena, pantalla y producción de obras"
+1020,46,13,Dirección de producción y plan de rodaje,"Escena, pantalla y producción de obras"
+1021,46,14,Producción ejecutiva y financiamiento,"Escena, pantalla y producción de obras"
+1022,46,15,Presupuestos audiovisuales y escénicos,"Escena, pantalla y producción de obras"
+1023,46,16,"Fondos concursables, coproducción e incentivos","Escena, pantalla y producción de obras"
+1024,46,17,"Contratos de actores, directores y equipo técnico","Escena, pantalla y producción de obras"
+1025,46,18,Derechos musicales y de imagen en producción,"Escena, pantalla y producción de obras"
+1026,46,19,"Seguros, seguridad y gestión de riesgos en rodaje y escena","Escena, pantalla y producción de obras"
+1027,46,20,"Producción de teatro: sala, gira y público","Escena, pantalla y producción de obras"
+1028,46,21,Producción de podcast y audiodrama,"Escena, pantalla y producción de obras"
+1029,46,22,Producción de audiolibro dirigida,"Escena, pantalla y producción de obras"
+1030,46,23,"Festivales, mercados y distribución audiovisual","Escena, pantalla y producción de obras"
+1031,46,24,Plataformas de streaming y ventas de formato,"Escena, pantalla y producción de obras"
+1032,46,25,Producción transmedia: coordinación de medios,"Escena, pantalla y producción de obras"
+1033,46,26,Accesibilidad en escena y pantalla: subtítulos y audiodescripción,"Escena, pantalla y producción de obras"
+1034,46,27,Ética en el set y la sala de ensayo,"Escena, pantalla y producción de obras"
+1035,46,28,Proyecto: carpeta de producción de una adaptación,"Escena, pantalla y producción de obras"
+1036,47,1,"Edición educativa: currículo, aula y evaluación","Edición educativa, técnica y especializada"
+1037,47,2,Libros de texto: estructura y didáctica,"Edición educativa, técnica y especializada"
+1038,47,3,Material para docentes y recursos digitales,"Edición educativa, técnica y especializada"
+1039,47,4,Edición para lectura inicial y alfabetización,"Edición educativa, técnica y especializada"
+1040,47,5,Edición técnica: manuales y documentación,"Edición educativa, técnica y especializada"
+1041,47,6,Documentación de software y APIs,"Edición educativa, técnica y especializada"
+1042,47,7,Edición jurídica y legislativa,"Edición educativa, técnica y especializada"
+1043,47,8,Edición médica y sanitaria,"Edición educativa, técnica y especializada"
+1044,47,9,Edición de libros de cocina y estilo de vida,"Edición educativa, técnica y especializada"
+1045,47,10,"Edición de arte, catálogos y exposiciones","Edición educativa, técnica y especializada"
+1046,47,11,Edición de libros de música y partituras,"Edición educativa, técnica y especializada"
+1047,47,12,"Edición de mapas, atlas y cartografía","Edición educativa, técnica y especializada"
+1048,47,13,Edición de diccionarios y obras de referencia,"Edición educativa, técnica y especializada"
+1049,47,14,Edición de libros ilustrados y álbumes,"Edición educativa, técnica y especializada"
+1050,47,15,Edición de libros para personas con discapacidad,"Edición educativa, técnica y especializada"
+1051,47,16,Edición institucional y corporativa,"Edición educativa, técnica y especializada"
+1052,47,17,Proyecto: manual técnico o texto educativo completo,"Edición educativa, técnica y especializada"
+1053,48,1,Ética editorial: principios,"Ética, sostenibilidad y responsabilidad editorial"
+1054,48,2,Integridad académica y autoría,"Ética, sostenibilidad y responsabilidad editorial"
+1055,48,3,"Representación, diversidad e inclusión","Ética, sostenibilidad y responsabilidad editorial"
+1056,48,4,Sensibilidad cultural y lectores sensibles,"Ética, sostenibilidad y responsabilidad editorial"
+1057,48,5,"Censura, autocensura y libertad de expresión","Ética, sostenibilidad y responsabilidad editorial"
+1058,48,6,Conflictos de interés,"Ética, sostenibilidad y responsabilidad editorial"
+1059,48,7,Transparencia y trato con autores,"Ética, sostenibilidad y responsabilidad editorial"
+1060,48,8,Transparencia en el uso de IA,"Ética, sostenibilidad y responsabilidad editorial"
+1061,48,9,Sostenibilidad ambiental del libro,"Ética, sostenibilidad y responsabilidad editorial"
+1062,48,10,Condiciones laborales en la cadena editorial,"Ética, sostenibilidad y responsabilidad editorial"
+1063,48,11,Bibliodiversidad y pluralidad editorial,"Ética, sostenibilidad y responsabilidad editorial"
+1064,48,12,Lenguas minoritarias y pueblos originarios en edición,"Ética, sostenibilidad y responsabilidad editorial"
+1065,48,13,Gestión de errores y rectificación pública,"Ética, sostenibilidad y responsabilidad editorial"
+1066,48,14,Política institucional de ética editorial,"Ética, sostenibilidad y responsabilidad editorial"
+1067,49,1,Evaluación por competencias L0–L10,"Evaluación, portafolio y simuladores"
+1068,49,2,Rúbricas de evidencia,"Evaluación, portafolio y simuladores"
+1069,49,3,Portafolio profesional del editor,"Evaluación, portafolio y simuladores"
+1070,49,4,Portafolio profesional del escritor,"Evaluación, portafolio y simuladores"
+1071,49,5,Autoevaluación y coevaluación,"Evaluación, portafolio y simuladores"
+1072,49,6,Registro de errores y mejora continua,"Evaluación, portafolio y simuladores"
+1073,49,7,Simulador: dirigir una editorial por un año,"Evaluación, portafolio y simuladores"
+1074,49,8,Simulador: crisis editorial,"Evaluación, portafolio y simuladores"
+1075,49,9,Simulador: manuscrito problemático,"Evaluación, portafolio y simuladores"
+1076,49,10,Simulador: lanzamiento de un libro,"Evaluación, portafolio y simuladores"
+1077,49,11,Auditoría de proyecto editorial,"Evaluación, portafolio y simuladores"
+1078,49,12,Certificación interna de competencias,"Evaluación, portafolio y simuladores"
+1079,50,1,Mapa de carreras del sector del libro,"Carrera, innovación y proyecto final"
+1080,50,2,Elegir una ruta de especialización,"Carrera, innovación y proyecto final"
+1081,50,3,"Currículum, portafolio y presencia profesional","Carrera, innovación y proyecto final"
+1082,50,4,Búsqueda de trabajo y freelance en edición,"Carrera, innovación y proyecto final"
+1083,50,5,Redes profesionales y comunidades,"Carrera, innovación y proyecto final"
+1084,50,6,Formación continua y certificaciones,"Carrera, innovación y proyecto final"
+1085,50,7,"Tendencias: lectura, tecnología y mercados","Carrera, innovación y proyecto final"
+1086,50,8,"Nuevos formatos: suscripción, serialización, audio, interactivo","Carrera, innovación y proyecto final"
+1087,50,9,Innovación editorial y experimentación,"Carrera, innovación y proyecto final"
+1088,50,10,Emprendimiento editorial,"Carrera, innovación y proyecto final"
+1089,50,11,Liderazgo y gestión de equipos,"Carrera, innovación y proyecto final"
+1090,50,12,Capstone: planificación del proyecto,"Carrera, innovación y proyecto final"
+1091,50,13,"Capstone: manuscrito, versiones y fuentes","Carrera, innovación y proyecto final"
+1092,50,14,Capstone: informe editorial y corrección,"Carrera, innovación y proyecto final"
+1093,50,15,"Capstone: cubierta, interior, EPUB y PDF de impresión","Carrera, innovación y proyecto final"
+1094,50,16,"Capstone: metadatos, ISBN modelado y costos","Carrera, innovación y proyecto final"
+1095,50,17,"Capstone: contrato modelo, plan multicanal y marketing","Carrera, innovación y proyecto final"
+1096,50,18,"Capstone: accesibilidad, declaración de IA y derechos","Carrera, innovación y proyecto final"
+1097,50,19,"Capstone: analítica, preservación y presentación final","Carrera, innovación y proyecto final"

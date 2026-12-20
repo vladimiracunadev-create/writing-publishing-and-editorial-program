@@ -1,11 +1,13 @@
-# Clase 0845 — Consignación, devolución y descuentos
+# Clase 0845 — Comité editorial: diseño, reglas y decisiones
 
-**Parte 38 · Cadena de suministro, distribución y ventas · clase 4/16**
+**Parte 38 · Dirección y gerencia editorial · clase 4/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0844](../0844/README.md) · [0846 →](../0846/README.md)
 
+**Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Consignación, devolución y descuentos**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Comité editorial: diseño, reglas y decisiones**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

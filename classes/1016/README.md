@@ -1,11 +1,13 @@
-# Clase 1016 — Capstone: planificación del proyecto
+# Clase 1016 — Dirección cinematográfica: decupaje y puesta en cámara
 
-**Parte 47 · Carrera, innovación y proyecto final · clase 12/19**
+**Parte 46 · Escena, pantalla y producción de obras · clase 9/28**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 1015](../1015/README.md) · [1017 →](../1017/README.md)
 
+**Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Capstone: planificación del proyecto**, dentro de la parte «Carrera, innovación y proyecto final», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Dirección cinematográfica: decupaje y puesta en cámara**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

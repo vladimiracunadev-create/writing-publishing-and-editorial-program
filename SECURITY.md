@@ -9,8 +9,8 @@ Si encuentras credenciales expuestas, datos personales o material con derechos d
 ## Versiones con soporte
 | Versión | Soporte |
 |---|---|
-| 5.x | ✅ |
-| < 5.0 | ❌ |
+| 0.1.x | ✅ |
+| anteriores | ❌ |
 
 ## Buenas prácticas del proyecto
 - Sin secretos en el repositorio (`.env` ignorado).

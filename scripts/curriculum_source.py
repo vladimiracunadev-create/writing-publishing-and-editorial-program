@@ -921,6 +921,30 @@ Formación de equipos y cultura editorial
 Plan de negocio editorial
 Proyecto: plan de negocio de una editorial
 """),
+("Dirección y gerencia editorial", "Liderar una editorial: estrategia, equipos, portafolio y gobierno.", """
+El rol del gerente editorial: mandato y alcance
+Estrategia editorial de tres a cinco años
+Gestión de portafolio de títulos y colecciones
+Comité editorial: diseño, reglas y decisiones
+Gestión de presupuestos y control de gestión
+Liderazgo de equipos editoriales
+Contratación, onboarding y desarrollo de talento
+Gestión de autores clave y relaciones de largo plazo
+Negociación con autores, agentes y distribuidores
+Gestión de proveedores: imprentas, diseño, traducción
+Calendario maestro y gestión de capacidad
+Gestión de riesgos editoriales y legales
+Indicadores de gestión y tablero directivo
+Transformación digital de la editorial
+Gestión del cambio y comunicación interna
+Gestión de crisis y reputación
+Política de calidad editorial y procesos
+Gobernanza de datos y metadatos en la organización
+Alianzas, coediciones y fusiones
+Sucesión, continuidad y gestión del conocimiento
+Ética directiva y cumplimiento
+Proyecto: plan de dirección editorial a 12 meses
+"""),
 ("Cadena de suministro, distribución y ventas", "Cómo llega el libro al lector.", """
 Cadena del libro: autor a lector
 Distribuidores y mayoristas
@@ -1052,6 +1076,62 @@ Adaptación y lengua: subtítulos y doblaje
 Adaptar un clásico: dominio público y reescrituras
 Simulador: adaptar una misma obra a tres medios
 Proyecto: biblia transmedia de un universo
+"""),
+("Guion, dramaturgia y escritura audiovisual", "Escribir para cine, series, teatro, audio, cómic y videojuegos.", """
+Lenguaje audiovisual para escritores
+Formato de guion cinematográfico
+Estructura del largometraje
+Escena, secuencia y transiciones visuales
+Diálogo cinematográfico y subtexto
+Personaje y casting en el guion
+Guion de cortometraje
+Guion de series: biblia y arco de temporada
+Sala de guionistas y trabajo colaborativo
+Showrunner: rol y responsabilidades
+Guion de animación
+Guion documental
+Guion publicitario y de contenido corporativo
+Dramaturgia teatral: estructura y espacio
+Dramaturgia para el hecho escénico contemporáneo
+Guion radiofónico y audiodrama
+Guion de podcast narrativo
+Guion de cómic y novela gráfica
+Diseño narrativo de videojuegos
+Narrativa interactiva: ramificación, estados y agencia
+Reescrituras, notas de producción y desarrollo
+Registro y protección del guion
+Pitch, logline y dossier de guion
+Proyecto: guion de un cortometraje con carpeta de desarrollo
+"""),
+("Escena, pantalla y producción de obras", "Dirigir, actuar y producir obras escénicas, audiovisuales y sonoras.", """
+Del texto a la puesta en escena
+Dirección teatral: concepto, ensayo y montaje
+Dirección de actores
+Actuación para teatro: voz, cuerpo y texto
+Actuación para cámara
+Actuación de voz y doblaje
+Lectura dramatizada y recital
+Casting y audiciones
+Dirección cinematográfica: decupaje y puesta en cámara
+Dirección de fotografía y arte para adaptaciones
+Montaje y postproducción
+Música, sonido y diseño sonoro
+Dirección de producción y plan de rodaje
+Producción ejecutiva y financiamiento
+Presupuestos audiovisuales y escénicos
+Fondos concursables, coproducción e incentivos
+Contratos de actores, directores y equipo técnico
+Derechos musicales y de imagen en producción
+Seguros, seguridad y gestión de riesgos en rodaje y escena
+Producción de teatro: sala, gira y público
+Producción de podcast y audiodrama
+Producción de audiolibro dirigida
+Festivales, mercados y distribución audiovisual
+Plataformas de streaming y ventas de formato
+Producción transmedia: coordinación de medios
+Accesibilidad en escena y pantalla: subtítulos y audiodescripción
+Ética en el set y la sala de ensayo
+Proyecto: carpeta de producción de una adaptación
 """),
 ("Edición educativa, técnica y especializada", "Libros de texto, manuales y ediciones de nicho.", """
 Edición educativa: currículo, aula y evaluación

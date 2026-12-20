@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0199](../0199/README.md) · [0201 →](../0201/README.md)
 
+**Roles que más usan esta parte:** [Poeta](../../roles/poeta.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Métrica española: medida y acentuación**, dentro de la parte «Poesía y antipoesía», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

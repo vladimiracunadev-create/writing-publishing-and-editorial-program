@@ -1,11 +1,13 @@
-# Clase 0948 — Libro a cómic y novela gráfica
+# Clase 0948 — Formalismo y estructuralismo
 
-**Parte 43 · Adaptación, transmedia y narrativa multiformato · clase 7/20**
+**Parte 43 · Crítica y teoría literaria · clase 3/18**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0947](../0947/README.md) · [0949 →](../0949/README.md)
 
+**Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Libro a cómic y novela gráfica**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Formalismo y estructuralismo**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

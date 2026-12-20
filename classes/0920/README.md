@@ -1,11 +1,11 @@
-# Clase 0920 — Economía del autor
+# Clase 0920 — Libro de bolsillo y revolución del paperback
 
-**Parte 41 · Datos, analítica y economía editorial · clase 15/18**
+**Parte 41 · Historia del libro y de la edición · clase 15/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0919](../0919/README.md) · [0921 →](../0921/README.md)
 
 ## Propósito
-Construir una competencia utilizable sobre **Economía del autor**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Libro de bolsillo y revolución del paperback**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

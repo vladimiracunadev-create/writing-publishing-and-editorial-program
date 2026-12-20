@@ -1,11 +1,13 @@
-# Clase 0858 — Marketing editorial: principios
+# Clase 0858 — Política de calidad editorial y procesos
 
-**Parte 39 · Marketing del libro y comunidad · clase 1/26**
+**Parte 38 · Dirección y gerencia editorial · clase 17/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0857](../0857/README.md) · [0859 →](../0859/README.md)
 
+**Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Marketing editorial: principios**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Política de calidad editorial y procesos**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

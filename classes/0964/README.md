@@ -1,11 +1,13 @@
-# Clase 0964 — Material para docentes y recursos digitales
+# Clase 0964 — Adaptar no es copiar: fidelidad, transformación y medio
 
-**Parte 44 · Edición educativa, técnica y especializada · clase 3/17**
+**Parte 44 · Adaptación, transmedia y narrativa multiformato · clase 1/20**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0963](../0963/README.md) · [0965 →](../0965/README.md)
 
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../roles/productor-transmedia.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Material para docentes y recursos digitales**, dentro de la parte «Edición educativa, técnica y especializada», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Adaptar no es copiar: fidelidad, transformación y medio**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

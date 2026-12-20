@@ -1,11 +1,13 @@
-# Clase 0886 — Scriptoria, copistas y bibliotecas medievales
+# Clase 0886 — Lanzamiento: calendario y plan
 
-**Parte 40 · Historia del libro y de la edición · clase 3/22**
+**Parte 40 · Marketing del libro y comunidad · clase 7/26**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0885](../0885/README.md) · [0887 →](../0887/README.md)
 
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Scriptoria, copistas y bibliotecas medievales**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Lanzamiento: calendario y plan**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

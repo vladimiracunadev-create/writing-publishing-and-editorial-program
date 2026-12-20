@@ -1,11 +1,13 @@
-# Clase 0843 — Distribuidores y mayoristas
+# Clase 0843 — Estrategia editorial de tres a cinco años
 
-**Parte 38 · Cadena de suministro, distribución y ventas · clase 2/16**
+**Parte 38 · Dirección y gerencia editorial · clase 2/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0842](../0842/README.md) · [0844 →](../0844/README.md)
 
+**Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Distribuidores y mayoristas**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Estrategia editorial de tres a cinco años**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

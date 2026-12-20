@@ -1,11 +1,13 @@
-# Clase 0981 — Representación, diversidad e inclusión
+# Clase 0981 — Adaptar un clásico: dominio público y reescrituras
 
-**Parte 45 · Ética, sostenibilidad y responsabilidad editorial · clase 3/14**
+**Parte 44 · Adaptación, transmedia y narrativa multiformato · clase 18/20**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0980](../0980/README.md) · [0982 →](../0982/README.md)
 
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../roles/productor-transmedia.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Representación, diversidad e inclusión**, dentro de la parte «Ética, sostenibilidad y responsabilidad editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Adaptar un clásico: dominio público y reescrituras**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

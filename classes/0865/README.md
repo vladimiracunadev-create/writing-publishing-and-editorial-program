@@ -1,11 +1,13 @@
-# Clase 0865 — Presentaciones y eventos
+# Clase 0865 — Distribuidores y mayoristas
 
-**Parte 39 · Marketing del libro y comunidad · clase 8/26**
+**Parte 39 · Cadena de suministro, distribución y ventas · clase 2/16**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0864](../0864/README.md) · [0866 →](../0866/README.md)
 
+**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md) · [Librero/a](../../roles/librero.md) · [Organizador/a de ferias y festivales](../../roles/organizador-ferias-festivales.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Presentaciones y eventos**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Distribuidores y mayoristas**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

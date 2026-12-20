@@ -1,11 +1,13 @@
-# Clase 0934 — Ecocrítica
+# Clase 0934 — Analítica web y de campañas
 
-**Parte 42 · Crítica y teoría literaria · clase 11/18**
+**Parte 42 · Datos, analítica y economía editorial · clase 7/18**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0933](../0933/README.md) · [0935 →](../0935/README.md)
 
+**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Ecocrítica**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Analítica web y de campañas**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

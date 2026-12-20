@@ -1,11 +1,13 @@
-# Clase 0890 — Edición renacentista y Aldo Manuzio
+# Clase 0890 — Redes sociales para libros
 
-**Parte 40 · Historia del libro y de la edición · clase 7/22**
+**Parte 40 · Marketing del libro y comunidad · clase 11/26**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0889](../0889/README.md) · [0891 →](../0891/README.md)
 
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Edición renacentista y Aldo Manuzio**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Redes sociales para libros**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

@@ -1,11 +1,11 @@
-# Clase 0912 — Analítica web y de campañas
+# Clase 0912 — Edición renacentista y Aldo Manuzio
 
-**Parte 41 · Datos, analítica y economía editorial · clase 7/18**
+**Parte 41 · Historia del libro y de la edición · clase 7/22**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0911](../0911/README.md) · [0913 →](../0913/README.md)
 
 ## Propósito
-Construir una competencia utilizable sobre **Analítica web y de campañas**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Edición renacentista y Aldo Manuzio**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

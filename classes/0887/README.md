@@ -1,11 +1,13 @@
-# Clase 0887 — Papel y su difusión
+# Clase 0887 — Presentaciones y eventos
 
-**Parte 40 · Historia del libro y de la edición · clase 4/22**
+**Parte 40 · Marketing del libro y comunidad · clase 8/26**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0886](../0886/README.md) · [0888 →](../0888/README.md)
 
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Papel y su difusión**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Presentaciones y eventos**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

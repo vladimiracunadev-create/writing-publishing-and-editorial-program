@@ -1,11 +1,13 @@
-# Clase 0874 — Alianzas con librerías y bibliotecas
+# Clase 0874 — Comercio electrónico y marketplace
 
-**Parte 39 · Marketing del libro y comunidad · clase 17/26**
+**Parte 39 · Cadena de suministro, distribución y ventas · clase 11/16**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0873](../0873/README.md) · [0875 →](../0875/README.md)
 
+**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md) · [Librero/a](../../roles/librero.md) · [Organizador/a de ferias y festivales](../../roles/organizador-ferias-festivales.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Alianzas con librerías y bibliotecas**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Comercio electrónico y marketplace**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:

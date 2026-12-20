@@ -1,11 +1,13 @@
-# Clase 0991 — Gestión de errores y rectificación pública
+# Clase 0991 — Guion de series: biblia y arco de temporada
 
-**Parte 45 · Ética, sostenibilidad y responsabilidad editorial · clase 13/14**
+**Parte 45 · Guion, dramaturgia y escritura audiovisual · clase 8/24**
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0990](../0990/README.md) · [0992 →](../0992/README.md)
 
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
+
 ## Propósito
-Construir una competencia utilizable sobre **Gestión de errores y rectificación pública**, dentro de la parte «Ética, sostenibilidad y responsabilidad editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
+Construir una competencia utilizable sobre **Guion de series: biblia y arco de temporada**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
 ## Resultados de aprendizaje verificables
 Al finalizar, el estudiante deberá poder:
