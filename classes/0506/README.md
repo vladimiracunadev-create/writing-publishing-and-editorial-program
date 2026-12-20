@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0505](../0505/README.md) · [0507 →](../0507/README.md)
 
+**Bloque:** [23 · Autopublicación y plataformas online](../../partes/23-autopublicacion-y-plataformas-online.md)
+
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
+## Qué se estudia en esta clase
+
+¿Qué significa publicar por cuenta propia y cuándo conviene? La clase compara autopublicación, edición tradicional y edición híbrida o de servicios, y muestra qué asume el autor: edición, diseño, precio, distribución, promoción y obligaciones legales. Ejemplo: un autor que decide no esperar respuestas de editoriales y lanza su novela con un equipo contratado. Cuesta evaluar con honestidad el tiempo y el capital que exige. Se conecta con Autor profesional y negocio y con la revisión de servicios en Amazon KDP: flujo, políticas, ventajas y desventajas.
+
+**Evidencia sugerida:** Matriz de decisión con tres vías de publicación para un título propio
 
 ## Propósito
 Construir una competencia utilizable sobre **Autopublicación: panorama y decisiones**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

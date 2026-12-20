@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0019](../0019/README.md) · [0021 →](../0021/README.md)
 
+**Bloque:** [02 · Fundamentos de escritura](../../partes/02-fundamentos-de-escritura.md)
+
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
+
+## Qué se estudia en esta clase
+
+Tres virtudes que se entrenan distinto. Claridad es que el lector entienda a la primera; concisión, que no sobren palabras; precisión, que cada palabra diga lo que quieres decir. Verás cómo «hizo una mejora de los procesos» pasa a «mejoró los procesos» y cuándo recortar empobrece. Lo que suele costar es detectar relleno propio. Trabaja sobre La frase, el párrafo y el texto y anticipa Tono, registro y destinatario; la teoría de la ambigüedad aparece en la parte 4.
+
+**Evidencia sugerida:** Un párrafo de 150 palabras reducido con la lista de cambios justificados
 
 ## Propósito
 Construir una competencia utilizable sobre **Claridad, concisión y precisión**, dentro de la parte «Fundamentos de escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

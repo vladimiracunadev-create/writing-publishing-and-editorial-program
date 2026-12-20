@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0385](../0385/README.md) · [0387 →](../0387/README.md)
 
+**Bloque:** [18 · Oratoria y entrevista](../../partes/18-oratoria-y-entrevista.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+Responde a cómo presentar una obra y leer fragmentos ante un público. Una presentación equilibra contexto, lectura breve y conversación. Ejemplo: abrir con la historia del libro, leer dos minutos y dejar tiempo para preguntas. Cuesta elegir el fragmento: debe funcionar oído, sin la página delante. Se conecta con Marketing del libro y comunidad y con Lectura dramatizada y recital de Escena, pantalla y producción de obras. Se cuida el tiempo y la logística de la sala.
+
+**Evidencia sugerida:** Guion de una presentación de 20 minutos con fragmento elegido y plan de preguntas del público.
 
 ## Propósito
 Construir una competencia utilizable sobre **Presentación de libros y lecturas públicas**, dentro de la parte «Oratoria y entrevista», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

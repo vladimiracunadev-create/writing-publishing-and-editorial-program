@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0334](../0334/README.md) · [0336 →](../0336/README.md)
 
+**Bloque:** [15 · La Biblia y los textos sagrados como objeto histórico-literario](../../partes/15-la-biblia-y-los-textos-sagrados-como-objeto-historico-litera.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se estudia un texto que para muchos es sagrado sin ofender ni proselitizar? La idea central es separar tres planos: lo que el texto dice, lo que una tradición enseña sobre él y lo que la investigación puede documentar. Un ejemplo: afirmar que un manuscrito del siglo cuarto contiene cierto pasaje es un dato verificable; afirmar su origen divino es una creencia que este bloque no evalúa. Cuesta mantener ese lenguaje neutral cuando el tema es personal. Se conecta con Oralidad y epopeya antigua, de la parte 14, y con Hermenéutica y recepción, de la parte 43.
+
+**Evidencia sugerida:** Hoja de método con tres planos (texto, tradición, investigación) y lenguaje neutral de ejemplo.
+
 ## Propósito
 Construir una competencia utilizable sobre **Cómo estudiar un texto sagrado como objeto histórico**, dentro de la parte «La Biblia y los textos sagrados como objeto histórico-literario», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

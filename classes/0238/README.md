@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0237](../0237/README.md) · [0239 →](../0239/README.md)
 
+**Bloque:** [11 · Periodismo](../../partes/11-periodismo.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+El perfil retrata a una persona o institución a través de hechos, voces y detalles. No es un elogio ni un currículo: busca comprender qué la hace singular y qué tensiones tiene. Un ejemplo: el perfil de una correctora que trabaja treinta años en una editorial, con su rutina y opiniones distintas de colegas. Lo difícil es mantener distancia crítica con alguien que te cae bien. Se apoya en Entrevista periodística y en Fuentes: tipos, verificación y protección.
+
+**Evidencia sugerida:** Perfil de 700 palabras con al menos tres fuentes distintas del retratado.
 
 ## Propósito
 Construir una competencia utilizable sobre **Perfil**, dentro de la parte «Periodismo», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

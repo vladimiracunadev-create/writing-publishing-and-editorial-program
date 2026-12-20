@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0923](../0923/README.md) · [0925 →](../0925/README.md)
 
+**Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Historia de la censura y del índice**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

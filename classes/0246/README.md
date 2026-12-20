@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0245](../0245/README.md) · [0247 →](../0247/README.md)
 
+**Bloque:** [11 · Periodismo](../../partes/11-periodismo.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+La fotografía informa por sí misma. La clase explica el fotoperiodismo: composición, contexto, pie de foto, ética de la imagen y límites de la edición. Un ejemplo: una imagen de una protesta que, sin pie ni fecha, puede inducir a error. Lo difícil es no manipular ni descontextualizar y respetar derechos de imagen y de autor. Se conecta con Ética, errores y rectificaciones y con la parte 25, Tipografía, diseño y producción física.
+
+**Evidencia sugerida:** Selección de tres fotografías con pies de foto completos y nota sobre los derechos de uso.
 
 ## Propósito
 Construir una competencia utilizable sobre **Fotografía y fotoperiodismo**, dentro de la parte «Periodismo», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

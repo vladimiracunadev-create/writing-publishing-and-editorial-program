@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0344](../0344/README.md) · [0346 →](../0346/README.md)
 
+**Bloque:** [15 · La Biblia y los textos sagrados como objeto histórico-literario](../../partes/15-la-biblia-y-los-textos-sagrados-como-objeto-historico-litera.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se edita hoy un texto sagrado? Se decide texto de base, traducción, notas, tipografía, papel fino, formato de estudio o de uso devocional y versión digital con búsqueda. Un ejemplo: la misma traducción en edición de bolsillo, de estudio y en aplicación. Cuesta equilibrar fidelidad, legibilidad y respeto de las comunidades lectoras, y verificar derechos: algunas traducciones tienen titulares vigentes, depende de la ley aplicable y de la licencia; no es asesoría legal. Se conecta con Traducciones modernas de la Biblia al español y con Aparato crítico y ediciones de estudio.
+
+**Evidencia sugerida:** Hoja de decisiones editoriales para una edición hipotética: texto base, formato, notas, derechos por verificar.
+
 ## Propósito
 Construir una competencia utilizable sobre **Edición contemporánea de textos sagrados**, dentro de la parte «La Biblia y los textos sagrados como objeto histórico-literario», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

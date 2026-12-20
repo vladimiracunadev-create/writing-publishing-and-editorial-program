@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0246](../0246/README.md) · [0248 →](../0248/README.md)
 
+**Bloque:** [11 · Periodismo](../../partes/11-periodismo.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+En línea cambian el ritmo, el soporte y la forma de ser encontrado. La clase trata la escritura web, las actualizaciones, los enlaces, los metadatos y las bases del SEO (optimización para buscadores) sin sacrificar rigor. Un ejemplo: un título claro con la palabra clave real, sin trucos engañosos. Cuesta equilibrar la visibilidad con la calidad. Se conecta con Titulares, bajadas y copetes, con la parte 27, Metadatos, identificadores y descubribilidad, y con la parte 40, Marketing del libro y comunidad.
+
+**Evidencia sugerida:** Una nota web con título, descripción, enlaces y una lista de decisiones SEO justificadas.
 
 ## Propósito
 Construir una competencia utilizable sobre **Periodismo digital y SEO**, dentro de la parte «Periodismo», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

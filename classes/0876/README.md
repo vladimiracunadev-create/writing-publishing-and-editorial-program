@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0875](../0875/README.md) · [0877 →](../0877/README.md)
 
+**Bloque:** [39 · Cadena de suministro, distribución y ventas](../../partes/39-cadena-de-suministro-distribucion-y-ventas.md)
+
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md) · [Librero/a](../../roles/librero.md) · [Organizador/a de ferias y festivales](../../roles/organizador-ferias-festivales.md)
 
 ## Propósito

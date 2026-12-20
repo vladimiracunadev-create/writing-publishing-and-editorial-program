@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0310](../0310/README.md) · [0312 →](../0312/README.md)
 
+**Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Literatura persa y árabe: Las mil y una noches**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

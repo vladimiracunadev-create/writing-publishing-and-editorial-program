@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0216](../0216/README.md) · [0218 →](../0218/README.md)
 
+**Bloque:** [09 · Poesía y antipoesía](../../partes/09-poesia-y-antipoesia.md)
+
 **Roles que más usan esta parte:** [Poeta](../../roles/poeta.md)
+
+## Qué se estudia en esta clase
+
+El proyecto integra todo el bloque. Se entrega un poemario de entre 15 y 25 poemas propios o una antología comentada, con título, orden justificado, epígrafe si corresponde, nota del autor o editor y ficha de edición con créditos y declaración de uso de IA. Criterio de aceptación: cada poema tiene versión final revisada en métrica, ritmo y ortografía; el orden tiene lógica explicada; y hay un plan de circulación. Se evalúa con la rúbrica del programa.
+
+**Evidencia sugerida:** Manuscrito del poemario con índice, nota, ficha de edición y plan de circulación.
 
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: poemario breve con criterio editorial**, dentro de la parte «Poesía y antipoesía», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

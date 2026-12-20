@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0079](../0079/README.md) · [0081 →](../0081/README.md)
 
+**Bloque:** [05 · Lectura crítica y comprensión](../../partes/05-lectura-critica-y-comprension.md)
+
 **Roles que más usan esta parte:** [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Crítico/a literario](../../roles/critico-literario.md)
+
+## Qué se estudia en esta clase
+
+Muestra cómo se organiza un texto: introducción, desarrollo y cierre, o patrones como causa y efecto, comparación, problema y solución, cronología. Los organizadores (títulos, conectores, listas) guían al lector. Ejemplo: reconocer que un capítulo sigue un patrón de problema y solución facilita resumirlo. Cuesta ver la estructura cuando está oculta. Apoya a Lectura de textos expositivos y se conecta con Coherencia y cohesión textual de la parte 4.
+
+**Evidencia sugerida:** Mapa de estructura de un capítulo con sus organizadores señalados
 
 ## Propósito
 Construir una competencia utilizable sobre **Estructura textual y organizadores**, dentro de la parte «Lectura crítica y comprensión», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0432](../0432/README.md) · [0434 →](../0434/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Eres capaz de detectar y clasificar errores en un texto realista? Se entrega un manuscrito con errores de distintos niveles: ortografía, estilo, consistencia, datos y estructura. Ejemplo: una fecha contradictoria y un párrafo repetido. El criterio de aceptación es marcar y clasificar la mayoría, con justificación y sin introducir errores nuevos. Reúne Corrección ortotipográfica, Consistencia: nombres, cronología, datos y Marcas de corrección y símbolos.
+
+**Evidencia sugerida:** Manuscrito corregido, registro de errores clasificados y autoevaluación del porcentaje hallado.
 
 ## Propósito
 Construir una competencia utilizable sobre **Simulador: corregir un manuscrito con errores sembrados**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

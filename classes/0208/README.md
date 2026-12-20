@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0207](../0207/README.md) · [0209 →](../0209/README.md)
 
+**Bloque:** [09 · Poesía y antipoesía](../../partes/09-poesia-y-antipoesia.md)
+
 **Roles que más usan esta parte:** [Poeta](../../roles/poeta.md)
+
+## Qué se estudia en esta clase
+
+¿Qué es una poesía que desconfía de la poesía? Estudiarás la antipoesía de Nicanor Parra: lenguaje coloquial, ironía, humor y rechazo a la grandilocuencia, y su influencia en poetas posteriores. Ejemplo: reescribir un poema solemne con voz cotidiana y comparar. Lo difícil es no confundir lo coloquial con lo descuidado. Dialoga con Humor y comedia, con Poesía chilena: Mistral, Neruda, Huidobro, De Rokha y con la ficha de autor de Parra en Autores, obras y escuelas.
+
+**Evidencia sugerida:** Antipoema propio y un comentario de una página sobre cómo dialoga con Parra.
 
 ## Propósito
 Construir una competencia utilizable sobre **Antipoesía: Nicanor Parra y su legado**, dentro de la parte «Poesía y antipoesía», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

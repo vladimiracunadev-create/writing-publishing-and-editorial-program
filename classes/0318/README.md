@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0317](../0317/README.md) · [0319 →](../0319/README.md)
 
+**Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Simbolismo y modernismo**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

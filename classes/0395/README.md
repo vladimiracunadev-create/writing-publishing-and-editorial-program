@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0394](../0394/README.md) · [0396 →](../0396/README.md)
 
+**Bloque:** [18 · Oratoria y entrevista](../../partes/18-oratoria-y-entrevista.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+Responde a cómo se adapta la entrevista a cada medio. En radio y podcast el oído lo es todo y las respuestas deben ser claras y breves; en televisión además se cuida la imagen y el tiempo. Ejemplo: preparar tres versiones de la misma pregunta para formatos de duración distinta. Cuesta ajustar el ritmo al tiempo disponible. Se conecta con Hablar ante cámara y micrófono, con Producción de podcast y audiodrama de Escena, pantalla y producción de obras y con Audiolibro y oralidad.
+
+**Evidencia sugerida:** Tres guiones de la misma entrevista adaptados a radio, podcast y televisión, con tiempos.
 
 ## Propósito
 Construir una competencia utilizable sobre **Entrevista radial, podcast y televisiva**, dentro de la parte «Oratoria y entrevista», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

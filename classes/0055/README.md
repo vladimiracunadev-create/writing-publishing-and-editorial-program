@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0054](../0054/README.md) · [0056 →](../0056/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Dónde está la norma y cómo se lee? Se presentan las obras principales: Diccionario de la lengua española, Ortografía de la lengua española, Nueva gramática de la lengua española, Diccionario panhispánico de dudas y el Libro de estilo de la lengua española. Ejemplo: buscar «solo» y su tilde en la Ortografía. Cuesta distinguir norma, recomendación y uso. Se enseña a citar la edición consultada. Alimenta Diccionarios, corpus y manuales de estilo.
+
+**Evidencia sugerida:** Ficha de consulta con cinco dudas resueltas y la obra y edición citadas
 
 ## Propósito
 Construir una competencia utilizable sobre **Normas de la RAE y ASALE: cómo consultarlas**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

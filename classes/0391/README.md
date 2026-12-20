@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0390](../0390/README.md) · [0392 →](../0392/README.md)
 
+**Bloque:** [18 · Oratoria y entrevista](../../partes/18-oratoria-y-entrevista.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+Responde a cómo llegar a una conversación sabiendo qué buscas. Se define el propósito, se investiga a la persona y su obra, se redacta una guía de temas y se organizan lo técnico y lo logístico. Ejemplo: preparar una entrevista a una traductora leyendo sus libros y artículos previos. Cuesta investigar lo justo y no convertir la guía en un guion rígido. Se apoya en Investigación y documentación y prepara Tipos de pregunta y escucha en entrevista.
+
+**Evidencia sugerida:** Dossier previo con objetivo, ficha biográfica, guía de temas y plan técnico.
 
 ## Propósito
 Construir una competencia utilizable sobre **Preparar una entrevista**, dentro de la parte «Oratoria y entrevista», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

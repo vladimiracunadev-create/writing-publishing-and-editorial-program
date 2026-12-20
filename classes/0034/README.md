@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0033](../0033/README.md) · [0035 →](../0035/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Cuándo va una inicial mayúscula? Se revisan los usos obligatorios (nombres propios, inicio de oración, tras punto) y los casos que suelen exagerarse, como cargos, meses, días y puntos cardinales. Ejemplo: se escribe «el director de la editorial», pero «Dirección Editorial» solo si es el nombre oficial de un área. Cuesta resistir la mayúscula de respeto o de énfasis. También se ven títulos de obras y de colecciones, útiles para portadas y catálogos. Se conecta con Abreviaturas, siglas y acrónimos y con Diccionarios, corpus y manuales de estilo.
+
+**Evidencia sugerida:** Tabla de decisiones de mayúscula con ejemplos sacados de un catálogo real
 
 ## Propósito
 Construir una competencia utilizable sobre **Mayúsculas y minúsculas**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

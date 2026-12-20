@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0380](../0380/README.md) · [0382 →](../0382/README.md)
 
+**Bloque:** [18 · Oratoria y entrevista](../../partes/18-oratoria-y-entrevista.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+Responde a qué es hablar bien en público y qué lo distingue de hablar en una conversación. La oratoria combina contenido, organización, voz y presencia para lograr que un auditorio entienda y recuerde. Ejemplo: presentar en tres minutos un libro a un público que no lo conoce. Lo que suele costar es aceptar que se trata de una destreza entrenable, no de un talento innato. Esta clase prepara todo el bloque y se conecta con Fundamentos de escritura, porque el discurso nace de ideas bien ordenadas.
+
+**Evidencia sugerida:** Un discurso de tres minutos grabado y una autoevaluación con tres fortalezas y tres mejoras.
 
 ## Propósito
 Construir una competencia utilizable sobre **Fundamentos de la oratoria**, dentro de la parte «Oratoria y entrevista», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

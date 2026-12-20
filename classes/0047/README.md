@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0046](../0046/README.md) · [0048 →](../0048/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo suena un texto al leerlo? La clase relaciona longitud de oración, puntuación y ritmo, y explica cuándo una frase larga es elegante y cuándo es un obstáculo. Ejemplo: alternar frases breves con una larga para dar tensión narrativa. Cuesta oír el propio texto: se recomienda leer en voz alta, como se practicó en Fundamentos de lectura y escucha. Se apoya en Signos de puntuación: punto, coma y punto y coma y en Sintaxis de la oración compuesta.
+
+**Evidencia sugerida:** Página propia con mapa de longitudes de oración y versión reequilibrada
 
 ## Propósito
 Construir una competencia utilizable sobre **Oraciones largas, cortas y ritmo**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0527](../0527/README.md) · [0529 →](../0529/README.md)
 
+**Bloque:** [23 · Autopublicación y plataformas online](../../partes/23-autopublicacion-y-plataformas-online.md)
+
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo influyen reseñas y ventas en la visibilidad? Se explica de forma general cómo las tiendas ordenan resultados con señales de ventas, reseñas y relevancia, y qué prácticas están prohibidas, como reseñas compradas. Ejemplo: pedir reseñas honestas a lectores de avance. Cuesta no caer en tácticas que ponen en riesgo la cuenta. Se conecta con Lectura social: reseñas y recomendaciones y con Marketing del libro y comunidad.
+
+**Evidencia sugerida:** Plan ético de reseñas con lista de lectores de avance y normas de cada tienda
 
 ## Propósito
 Construir una competencia utilizable sobre **Reseñas, ranking y algoritmos**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

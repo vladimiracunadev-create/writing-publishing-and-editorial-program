@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0075](../0075/README.md) · [0077 →](../0077/README.md)
 
+**Bloque:** [04 · Semántica, pragmática y registro](../../partes/04-semantica-pragmatica-y-registro.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md)
+
+## Qué se estudia en esta clase
+
+Cierre del bloque: eliges un texto real y breve (una contraportada, una carta editorial, un correo de rechazo, una cláusula) y lo analizas con todo lo aprendido. Entregas un informe de dos o tres páginas que identifique significados y connotaciones, figuras, implicaturas y actos de habla, registro, cohesión y referencias dudosas, y proponga una versión mejorada. Criterio de aceptación: cada observación debe señalar la frase exacta y explicar su efecto, y la reescritura debe resolver al menos tres problemas detectados. Usa las clases anteriores como lista de comprobación.
+
+**Evidencia sugerida:** Informe de análisis de 2 a 3 páginas y versión reescrita del texto elegido.
 
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: análisis pragmático de un texto**, dentro de la parte «Semántica, pragmática y registro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

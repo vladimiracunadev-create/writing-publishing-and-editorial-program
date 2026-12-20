@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0006](../0006/README.md) · [0008 →](../0008/README.md)
 
+**Bloque:** [01 · Fundamentos de lectura y escucha](../../partes/01-fundamentos-de-lectura-y-escucha.md)
+
+## Qué se estudia en esta clase
+
+Subrayar todo es no subrayar nada. La clase propone un sistema simple de marcas (idea central, duda, cita, desacuerdo) y distingue anotar en el margen de registrar fuera del libro. Un ejemplo: ante un capítulo de ensayo, subrayas solo la tesis y los argumentos y resumes el resto en tus palabras. Cuesta resistir el subrayado decorativo. Es la base de Bitácora de lectura y ficha de obra, y de la parte 33, Investigación y documentación.
+
+**Evidencia sugerida:** Una página anotada con tu sistema de marcas y una leyenda que lo explique.
+
 ## Propósito
 Construir una competencia utilizable sobre **Anotar, subrayar y registrar lo leído**, dentro de la parte «Fundamentos de lectura y escucha», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

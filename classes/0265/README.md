@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0264](../0264/README.md) · [0266 →](../0266/README.md)
 
+**Bloque:** [12 · Artículos, ensayo y no ficción](../../partes/12-articulos-ensayo-y-no-ficcion.md)
+
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md)
+
+## Qué se estudia en esta clase
+
+Responde a qué sistema usar y cómo aplicarlo sin mezclar. APA, muy usado en ciencias sociales, cita por autoría y fecha. Chicago ofrece notas y bibliografía o autoría y fecha. MLA, común en humanidades, usa autoría y página. Vancouver, en biomedicina, numera las fuentes. Ejemplo: la misma obra escrita en los cuatro estilos. Cuesta la constancia: elegir uno y mantenerlo. Verifica la edición vigente de cada manual. Se une a Publicación científica y editorial académica.
+
+**Evidencia sugerida:** Tabla con una misma fuente referenciada en los cuatro estilos y una lista de diferencias.
 
 ## Propósito
 Construir una competencia utilizable sobre **Estilos de citación: APA, Chicago, MLA, Vancouver**, dentro de la parte «Artículos, ensayo y no ficción», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

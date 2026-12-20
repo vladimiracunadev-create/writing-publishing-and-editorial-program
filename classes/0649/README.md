@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0648](../0648/README.md) · [0650 →](../0650/README.md)
 
+**Bloque:** [28 · Publicación científica y editorial académica](../../partes/28-publicacion-cientifica-y-editorial-academica.md)
+
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
 ## Propósito

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0577](../0577/README.md) · [0579 →](../0579/README.md)
 
+**Bloque:** [25 · Tipografía, diseño y producción física](../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+
 **Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md)
+
+## Qué se estudia en esta clase
+
+¿Cuánto cuesta realmente fabricar un libro? La clase desglosa papel, impresión, encuadernación, acabados, fletes y mermas, y enseña a calcular un costo unitario y su sensibilidad a la tirada. Un ejemplo: aumentar de 500 a 1.000 ejemplares reduce el costo unitario pero amplía el capital inmovilizado. Los valores del ejemplo son ilustrativos y deben verificarse. Se conecta con la parte 37, La editorial como empresa, y con Cotización y trato con imprentas.
+
+**Evidencia sugerida:** Hoja de cálculo con desglose de costos y tres escenarios de tirada con supuestos.
 
 ## Propósito
 Construir una competencia utilizable sobre **Cálculo de costos de producción**, dentro de la parte «Tipografía, diseño y producción física», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

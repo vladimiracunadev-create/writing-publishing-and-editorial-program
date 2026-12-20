@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0408](../0408/README.md) · [0410 →](../0410/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se explican los cambios propuestos para que el autor los entienda y los use? El informe de edición ordena problemas por prioridad, da ejemplos y sugiere soluciones, con tono profesional. Ejemplo: «El personaje cambia de motivación entre los capítulos 3 y 9; propongo dos vías». Cuesta equilibrar honestidad y tacto, y no abrumar. Se alimenta de Edición de desarrollo y de estructura y es la base del Proyecto: informe de edición completo.
+
+**Evidencia sugerida:** Un informe de edición de tres a cinco páginas con problemas priorizados y ejemplos.
 
 ## Propósito
 Construir una competencia utilizable sobre **Informe de edición para el autor**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

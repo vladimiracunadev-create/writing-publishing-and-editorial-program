@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0265](../0265/README.md) · [0267 →](../0267/README.md)
 
+**Bloque:** [12 · Artículos, ensayo y no ficción](../../partes/12-articulos-ensayo-y-no-ficcion.md)
+
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md)
+
+## Qué se estudia en esta clase
+
+Responde a qué va en el cuerpo del texto y qué se relega a notas. Las notas amplían, aclaran, remiten o discuten sin interrumpir el hilo. El aparato crítico agrupa notas, citas, bibliografía, índices y variantes textuales. Ejemplo: una nota que explica un término técnico y otra que remite a una fuente secundaria. Cuesta no abusar: una nota que contiene la idea principal pertenece al cuerpo. Se relaciona con Corrección y edición profesional y con Edición educativa, técnica y especializada.
+
+**Evidencia sugerida:** Texto con diez notas clasificadas por función y comprobación de numeración y remisiones.
 
 ## Propósito
 Construir una competencia utilizable sobre **Notas al pie y aparato crítico**, dentro de la parte «Artículos, ensayo y no ficción», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

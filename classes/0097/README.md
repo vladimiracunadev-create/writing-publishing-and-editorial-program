@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0096](../0096/README.md) · [0098 →](../0098/README.md)
 
+**Bloque:** [05 · Lectura crítica y comprensión](../../partes/05-lectura-critica-y-comprension.md)
+
 **Roles que más usan esta parte:** [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Crítico/a literario](../../roles/critico-literario.md)
+
+## Qué se estudia en esta clase
+
+Entregable que reúne el bloque. Eliges una obra y su contexto, y preparas un dossier con ficha de lectura, análisis de tesis o estructura, evaluación de fuentes citadas, lectura de paratextos, una reseña y un cuadro de limitaciones. Criterio de aceptación: cada afirmación se apoya en evidencia del texto, las fuentes están valoradas y se declara cualquier ayuda externa. Integra todas las clases anteriores y es insumo del portafolio de la parte 49.
+
+**Evidencia sugerida:** Dossier de 8 a 12 páginas con ficha, análisis, reseña y fuentes evaluadas
 
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: dossier de lectura crítica**, dentro de la parte «Lectura crítica y comprensión», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

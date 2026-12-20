@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0037](../0037/README.md) · [0039 →](../0039/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se introduce, se interrumpe o se cita? La clase compara dos puntos, raya, paréntesis, corchetes y comillas, e indica la norma para cada uno: los dos puntos anuncian, la raya aísla incisos y marca el diálogo, las comillas señalan cita o uso especial. Ejemplo: diálogo con raya en una novela. Se ven las comillas angulares, inglesas y simples, y su jerarquía. Cuesta mezclar convenciones de otros idiomas. Se relaciona con Signos de interrogación, exclamación y puntos suspensivos y con la edición de diálogos.
+
+**Evidencia sugerida:** Texto con diálogo y citas marcado con una jerarquía de comillas definida
 
 ## Propósito
 Construir una competencia utilizable sobre **Dos puntos, raya, paréntesis y comillas**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

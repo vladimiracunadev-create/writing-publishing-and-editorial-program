@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0138](../0138/README.md) · [0140 →](../0140/README.md)
 
+**Bloque:** [07 · Narrativa, storytelling y personajes](../../partes/07-narrativa-storytelling-y-personajes.md)
+
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md)
 
 ## Propósito

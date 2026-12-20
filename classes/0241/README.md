@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0240](../0240/README.md) · [0242 →](../0242/README.md)
 
+**Bloque:** [11 · Periodismo](../../partes/11-periodismo.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+Investigar es sacar a la luz lo que alguien quiere mantener oculto y que importa al público. La clase presenta el ciclo: hipótesis, documentos, fuentes, verificación, contraste con los implicados y publicación. Un ejemplo: rastrear contratos públicos de compra de libros para encontrar sobreprecios. Cuesta la paciencia, la prudencia legal y resistir las presiones. Se apoya en Fuentes: tipos, verificación y protección y se conecta con Periodismo de datos y Derecho a la información y límites legales.
+
+**Evidencia sugerida:** Proyecto de investigación con hipótesis, cronograma, documentos buscados y riesgos legales.
 
 ## Propósito
 Construir una competencia utilizable sobre **Periodismo de investigación**, dentro de la parte «Periodismo», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

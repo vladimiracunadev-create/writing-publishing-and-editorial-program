@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0409](../0409/README.md) · [0411 →](../0411/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se comunican las correcciones de forma que cualquiera las entienda? Las marcas normalizadas indican inserción, supresión, cambio, transposición o conservación mediante signos en el texto y en el margen. Ejemplo: un signo de párrafo nuevo y una llamada al margen con la corrección. Cuesta memorizarlas y marcar con claridad. Es el lenguaje común entre corrector, autor y maquetador, y conecta con Corrección de pruebas y con Corrección sobre papel y en pantalla.
+
+**Evidencia sugerida:** Una hoja de símbolos propia y una página corregida usándolos.
 
 ## Propósito
 Construir una competencia utilizable sobre **Marcas de corrección y símbolos**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

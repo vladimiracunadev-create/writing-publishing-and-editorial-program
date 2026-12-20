@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0041](../0041/README.md) · [0043 →](../0043/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Qué hacen las palabras que no se conjugan ni se declinan? El adverbio modifica, la preposición conecta con un complemento y la conjunción une elementos u oraciones. Ejemplo: «ni siquiera» frente a «ni si quiera». Cuesta que son piezas pequeñas y por eso se descuidan, aunque su mala elección cambia el sentido. Se ven locuciones y errores como «de acuerdo a». Prepara Concordancia y régimen preposicional y Sintaxis de la oración compuesta.
+
+**Evidencia sugerida:** Lista de diez locuciones frecuentes con su uso correcto y un error común
 
 ## Propósito
 Construir una competencia utilizable sobre **Morfología: adverbio, preposición y conjunción**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

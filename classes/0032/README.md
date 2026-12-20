@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0031](../0031/README.md) · [0033 →](../0033/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Cuándo lleva tilde una palabra? Se parte de la sílaba tónica y se clasifican las palabras en agudas, llanas, esdrújulas y sobresdrújulas para aplicar las reglas generales. Luego se ven diptongos, hiatos y la tilde diacrítica, que distingue «tú» de «tu» o «sí» de «si». Ejemplo: «examen» es llana y no lleva tilde; «exámenes» sí. Cuesta recordar los cambios de la Ortografía de 2010, como «solo» sin tilde en casi todos los casos. Se conecta con Fonética y fonología para escribir mejor.
+
+**Evidencia sugerida:** Ficha de reglas de tilde con veinte palabras clasificadas y justificadas
 
 ## Propósito
 Construir una competencia utilizable sobre **Ortografía: acentuación y tilde diacrítica**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

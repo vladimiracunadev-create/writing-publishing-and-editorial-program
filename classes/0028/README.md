@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0027](../0027/README.md) · [0029 →](../0029/README.md)
 
+**Bloque:** [02 · Fundamentos de escritura](../../partes/02-fundamentos-de-escritura.md)
+
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
+
+## Qué se estudia en esta clase
+
+Muestra cómo reunir tu trabajo para ver tu progreso. Un portafolio no es una carpeta de textos sueltos: incluye piezas seleccionadas, versiones, una reflexión breve sobre cada una y un criterio de selección explícito. Un ejemplo: cuatro textos de géneros distintos con una nota de media página sobre qué aprendiste. Cuesta elegir y justificar. Es el germen del Portafolio profesional del escritor de la parte 49 y reúne lo producido desde Por qué escribir y para quién.
+
+**Evidencia sugerida:** Portafolio con cuatro piezas, sus versiones y una reflexión por pieza
 
 ## Propósito
 Construir una competencia utilizable sobre **Portafolio inicial de escritura**, dentro de la parte «Fundamentos de escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

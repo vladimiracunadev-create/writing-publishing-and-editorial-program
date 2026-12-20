@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0257](../0257/README.md) · [0259 →](../0259/README.md)
 
+**Bloque:** [12 · Artículos, ensayo y no ficción](../../partes/12-articulos-ensayo-y-no-ficcion.md)
+
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md)
+
+## Qué se estudia en esta clase
+
+Responde a cómo explicar algo complejo a quien no es especialista sin falsearlo. Divulgar es traducir, no simplificar hasta el error. Ejemplo: explicar cómo funciona un número ISBN a lectores de librería usando analogías y un caso real. Se cuida la precisión, se define cada término técnico y se evita la jerga. Lo difícil es decidir qué dejar fuera sin distorsionar. Se relaciona con Artículo científico: estructura IMRyD, que suele ser su fuente, y con Lectura crítica y comprensión.
+
+**Evidencia sugerida:** Artículo de 700 palabras que traduce una fuente técnica, con glosario de términos y revisión de un lector no experto.
 
 ## Propósito
 Construir una competencia utilizable sobre **Artículo de divulgación**, dentro de la parte «Artículos, ensayo y no ficción», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

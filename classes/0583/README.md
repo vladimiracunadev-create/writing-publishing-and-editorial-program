@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0582](../0582/README.md) · [0584 →](../0584/README.md)
 
+**Bloque:** [25 · Tipografía, diseño y producción física](../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+
 **Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md)
+
+## Qué se estudia en esta clase
+
+Proyecto de cierre. Se entrega la especificación técnica completa de un libro: formato, mancha y márgenes, tipografías y estilos, papel y gramaje, encuadernación, acabados, color, tirada, archivos (PDF/X, sangrado), plazos y una solicitud de cotización. Criterio de aceptación: una imprenta podría cotizar y fabricar el libro sin hacer preguntas, y un tercero puede calcular el costo unitario con los supuestos declarados. Reúne todas las clases del bloque y conecta con la parte 39.
+
+**Evidencia sugerida:** Documento de especificación técnica con maqueta de muestra y solicitud de cotización completa.
 
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: especificación técnica para imprenta**, dentro de la parte «Tipografía, diseño y producción física», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

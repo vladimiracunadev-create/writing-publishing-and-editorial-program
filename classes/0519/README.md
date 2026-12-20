@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0518](../0518/README.md) · [0520 →](../0520/README.md)
 
+**Bloque:** [23 · Autopublicación y plataformas online](../../partes/23-autopublicacion-y-plataformas-online.md)
+
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
+## Qué se estudia en esta clase
+
+¿Qué ofrecen los agregadores y qué riesgos tienen? Un agregador distribuye tu libro a varias tiendas y bibliotecas a cambio de una comisión. Se comparan servicios, formatos aceptados, pagos y reportes. Ejemplo: elegir un agregador por su cobertura en bibliotecas. Cuesta que el estado de los servicios cambia por fusiones o cierres, por lo que hay que verificar la vigencia. Se relaciona con Draft2Digital y con Ebooks y distribución digital en Cadena de suministro, distribución y ventas.
+
+**Evidencia sugerida:** Cuadro comparativo de agregadores con cobertura, comisión y fecha de verificación
 
 ## Propósito
 Construir una competencia utilizable sobre **Smashwords, Streetlib y otros agregadores**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

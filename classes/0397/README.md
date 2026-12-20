@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0396](../0396/README.md) · [0398 →](../0398/README.md)
 
+**Bloque:** [18 · Oratoria y entrevista](../../partes/18-oratoria-y-entrevista.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+Responde a qué se debe a la persona entrevistada. Se informa el propósito y el uso, se obtiene consentimiento, se respetan los acuerdos sobre lo que se publica y se citan sus palabras con fidelidad. Ejemplo: enviar al entrevistado las citas textuales para su verificación factual cuando se haya acordado. Cuesta equilibrar independencia y cortesía. Las reglas legales varían por país y por medio; consúltalas, esto no es asesoría legal. Se vincula con Propiedad intelectual y derechos y con Ética, sostenibilidad y responsabilidad editorial.
+
+**Evidencia sugerida:** Formulario de consentimiento adaptado y lista de acuerdos con el entrevistado antes de publicar.
 
 ## Propósito
 Construir una competencia utilizable sobre **Ética de la entrevista: consentimiento y citas**, dentro de la parte «Oratoria y entrevista», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

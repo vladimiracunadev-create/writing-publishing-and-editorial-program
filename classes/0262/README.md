@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0261](../0261/README.md) · [0263 →](../0263/README.md)
 
+**Bloque:** [12 · Artículos, ensayo y no ficción](../../partes/12-articulos-ensayo-y-no-ficcion.md)
+
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md)
+
+## Qué se estudia en esta clase
+
+Responde a cómo contar hechos reales con recursos de la narración sin inventar nada. Usa escenas, personajes reales, tensión y ritmo, pero cada dato debe tener fuente. Ejemplo: reconstruir la jornada de una imprenta que cierra, con entrevistas y archivo. Lo que más cuesta es resistir la tentación de rellenar huecos con imaginación; lo que no consta se declara. Conecta con Narrativa, storytelling y personajes, con Periodismo y con Ética de la entrevista: consentimiento y citas.
+
+**Evidencia sugerida:** Texto narrativo de 1.000 palabras con tabla de verificación que enlaza cada afirmación con su fuente.
 
 ## Propósito
 Construir una competencia utilizable sobre **Texto de no ficción narrativa**, dentro de la parte «Artículos, ensayo y no ficción», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

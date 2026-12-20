@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0513](../0513/README.md) · [0515 →](../0515/README.md)
 
+**Bloque:** [23 · Autopublicación y plataformas online](../../partes/23-autopublicacion-y-plataformas-online.md)
+
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
+## Qué se estudia en esta clase
+
+¿Cuánto cobra el autor por cada venta? Se calcula el costo de impresión, la comisión de la plataforma y la regalía neta, y se discute la fijación de precio según formato, mercado y competencia. Ejemplo: simular tres precios para un paperback y comparar el ingreso por ejemplar. Cuesta que las condiciones y los porcentajes cambian y deben verificarse en la fuente oficial. Se conecta con Paperback y POD, KDP Select y exclusividad y Comparativa de plataformas.
+
+**Evidencia sugerida:** Hoja de cálculo de costos y regalías con tres escenarios de precio
 
 ## Propósito
 Construir una competencia utilizable sobre **Precio, impresión y regalías**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0510](../0510/README.md) · [0512 →](../0512/README.md)
 
+**Bloque:** [23 · Autopublicación y plataformas online](../../partes/23-autopublicacion-y-plataformas-online.md)
+
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
+## Qué se estudia en esta clase
+
+¿Qué identificadores necesita cada edición y quién figura como editor? El ISBN identifica una edición y un formato; el ASIN es el identificador interno de Amazon. Se ve la diferencia entre ISBN propio y gratuito de plataforma, qué implica cada uno para el sello editorial y por qué cada formato requiere el suyo. Ejemplo: un ebook y un paperback del mismo título con ISBN distintos. Cuesta entender quién queda como editor. Se profundiza en Metadatos, identificadores y descubribilidad.
+
+**Evidencia sugerida:** Tabla de identificadores por formato con sello y agencia ISBN elegidos
 
 ## Propósito
 Construir una competencia utilizable sobre **ISBN, ASIN, sello y ediciones**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

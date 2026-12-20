@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0212](../0212/README.md) · [0214 →](../0214/README.md)
 
+**Bloque:** [09 · Poesía y antipoesía](../../partes/09-poesia-y-antipoesia.md)
+
 **Roles que más usan esta parte:** [Poeta](../../roles/poeta.md)
+
+## Qué se estudia en esta clase
+
+¿Qué se conserva al traducir un poema: el sentido, el sonido o la forma? Verás las opciones y pérdidas inevitables, y el trabajo con versiones literales, notas y revisión. Ejemplo: traducir cuatro versos de un poema breve y justificar tres decisiones. Cuesta aceptar que no existe la versión perfecta. Se relaciona con Imagen y metáfora poética y con Métrica española: medida y acentuación, y abre la puerta a Localización, traducción e internacionalización. Los derechos de traducción dependen de la ley aplicable.
+
+**Evidencia sugerida:** Traducción comentada de un poema breve con tres decisiones justificadas.
 
 ## Propósito
 Construir una competencia utilizable sobre **Traducir poesía**, dentro de la parte «Poesía y antipoesía», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

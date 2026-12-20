@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0532](../0532/README.md) · [0534 →](../0534/README.md)
 
+**Bloque:** [24 · Software y producción editorial](../../partes/24-software-y-produccion-editorial.md)
+
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
 ## Propósito

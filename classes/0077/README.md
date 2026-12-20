@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0076](../0076/README.md) · [0078 →](../0078/README.md)
 
+**Bloque:** [05 · Lectura crítica y comprensión](../../partes/05-lectura-critica-y-comprension.md)
+
 **Roles que más usan esta parte:** [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Crítico/a literario](../../roles/critico-literario.md)
+
+## Qué se estudia en esta clase
+
+Presenta tres niveles de lectura que se apoyan unos en otros. El literal recoge lo que el texto dice; el inferencial, lo que sugiere sin decir; el crítico, lo que valoras de ello. Ejemplo: de una noticia sobre cierre de librerías sacas el dato, deduces la causa probable y juzgas si la evidencia alcanza. Cuesta saltar al juicio sin haber leído literalmente. Es la base de todas las clases siguientes y se conecta con Qué es leer: decodificar, comprender, interpretar de la parte 1.
+
+**Evidencia sugerida:** Preguntas de los tres niveles aplicadas a un mismo texto
 
 ## Propósito
 Construir una competencia utilizable sobre **Niveles de comprensión: literal, inferencial, crítico**, dentro de la parte «Lectura crítica y comprensión», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0622](../0622/README.md) · [0624 →](../0624/README.md)
 
+**Bloque:** [27 · Metadatos, identificadores y descubribilidad](../../partes/27-metadatos-identificadores-y-descubribilidad.md)
+
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../roles/bibliotecario-catalogador.md)
 
 ## Propósito

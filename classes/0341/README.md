@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0340](../0340/README.md) · [0342 →](../0342/README.md)
 
+**Bloque:** [15 · La Biblia y los textos sagrados como objeto histórico-literario](../../partes/15-la-biblia-y-los-textos-sagrados-como-objeto-historico-litera.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo pasó la Biblia de rollos y códices copiados a mano a libros impresos? Se sigue el soporte, desde el rollo hasta el códice, que permitió reunir muchos libros en un volumen; el trabajo de scriptoria y universidades, y las primeras ediciones impresas y poliglotas. Un ejemplo: una edición que presenta varias lenguas en columnas paralelas. Cuesta no tratar la imprenta como corte brusco, porque convivió décadas con la copia manual. Se conecta con Scriptoria, copistas y bibliotecas medievales y Gutenberg y la imprenta de tipos móviles, de la parte 41.
+
+**Evidencia sugerida:** Esquema de cuatro etapas de la edición bíblica con soporte, agentes y ejemplo conservado.
+
 ## Propósito
 Construir una competencia utilizable sobre **Historia de la edición bíblica: del códice a la imprenta**, dentro de la parte «La Biblia y los textos sagrados como objeto histórico-literario», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

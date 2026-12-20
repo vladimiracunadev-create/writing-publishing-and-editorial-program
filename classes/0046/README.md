@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0045](../0045/README.md) · [0047 →](../0047/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Qué cambia cuando se mueven las palabras de lugar? El español admite un orden flexible, pero cada orden pone el foco en algo distinto. Se ven el orden no marcado, la anteposición, la dislocación y los efectos del tema y el rema. Ejemplo: «Llegó tarde Pedro» frente a «Pedro llegó tarde». Cuesta que un orden raro suene a traducción. Se conecta con Sintaxis de la oración simple y con Oraciones largas, cortas y ritmo.
+
+**Evidencia sugerida:** Cinco frases reordenadas de tres maneras con el efecto de cada una comentado
 
 ## Propósito
 Construir una competencia utilizable sobre **Orden de palabras y énfasis**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0907](../0907/README.md) · [0909 →](../0909/README.md)
 
+**Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Scriptoria, copistas y bibliotecas medievales**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

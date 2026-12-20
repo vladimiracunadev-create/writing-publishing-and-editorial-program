@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0048](../0048/README.md) · [0050 →](../0050/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Cuándo sobra o falta una preposición, o se usa mal un pronombre? El queísmo omite una preposición necesaria («me alegro que») y el dequeísmo añade una sobrante («pienso de que»). Los pronombres «le», «la» y «lo» se asignan según el complemento: el leísmo de persona se admite en ciertos casos. Cuesta que estos fenómenos son frecuentes en el habla. Ejemplo de prueba: sustituir por «eso». Se conecta con Concordancia y régimen preposicional.
+
+**Evidencia sugerida:** Diez oraciones diagnosticadas con la prueba aplicada y la forma correcta
 
 ## Propósito
 Construir una competencia utilizable sobre **Queísmo, dequeísmo, laísmo, leísmo y loísmo**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

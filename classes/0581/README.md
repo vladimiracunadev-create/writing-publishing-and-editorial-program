@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0580](../0580/README.md) · [0582 →](../0582/README.md)
 
+**Bloque:** [25 · Tipografía, diseño y producción física](../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+
 **Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md)
+
+## Qué se estudia en esta clase
+
+Producir un libro tiene impacto ambiental. La clase repasa papeles con certificaciones forestales, papeles reciclados, tintas, desperdicio, transporte y devoluciones, y qué decisiones de diseño reducen el impacto. Un ejemplo: ajustar el formato para aprovechar mejor el pliego. Cuesta evitar el lavado verde: verificar certificaciones y afirmaciones. Se conecta con la parte 48, Ética, sostenibilidad y responsabilidad editorial, y Papel: tipos, gramaje y volumen.
+
+**Evidencia sugerida:** Lista de cinco decisiones de producción que reducen impacto y la evidencia que las respalda.
 
 ## Propósito
 Construir una competencia utilizable sobre **Sostenibilidad: papel, tintas y logística**, dentro de la parte «Tipografía, diseño y producción física», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

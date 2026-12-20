@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0215](../0215/README.md) · [0217 →](../0217/README.md)
 
+**Bloque:** [09 · Poesía y antipoesía](../../partes/09-poesia-y-antipoesia.md)
+
 **Roles que más usan esta parte:** [Poeta](../../roles/poeta.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo llega un poemario a sus lectores? Verás el panorama de editoriales pequeñas e independientes, concursos, premios, revistas, ferias, lecturas y autopublicación, con sus costos y alcances. Ejemplo: elegir tres destinos posibles para un manuscrito y justificar cuál conviene primero. Cuesta que las tiradas y condiciones cambian por país y año, y deben verificarse. Conecta con Editar un poemario: orden, ciclos y ritmo, con Autopublicación y plataformas online y con Metadatos, identificadores y descubribilidad.
+
+**Evidencia sugerida:** Plan de circulación con tres destinos, requisitos verificados y calendario.
 
 ## Propósito
 Construir una competencia utilizable sobre **Mercado de la poesía: editoriales, premios y circulación**, dentro de la parte «Poesía y antipoesía», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

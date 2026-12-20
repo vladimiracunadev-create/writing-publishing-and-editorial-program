@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0061](../0061/README.md) · [0063 →](../0063/README.md)
 
+**Bloque:** [04 · Semántica, pragmática y registro](../../partes/04-semantica-pragmatica-y-registro.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md)
+
+## Qué se estudia en esta clase
+
+¿Hay palabras que significan lo mismo? Casi nunca del todo. La clase enseña que los sinónimos comparten parte del significado pero difieren en registro, intensidad o uso: «terminar», «concluir» y «acabar» no siempre son intercambiables. Aprendes también a ordenar el vocabulario en campos semánticos (todo lo relativo al mar, al libro, a la edición) y a ver que los antónimos pueden ser graduales («frío–caliente») o excluyentes («vivo–muerto»). Lo difícil es resistir la tentación de cambiar una palabra repetida por cualquier sinónimo. Prepara Precisión léxica, en Oficio de escribir.
+
+**Evidencia sugerida:** Un campo semántico propio de 20 palabras con matices anotados entre sinónimos.
 
 ## Propósito
 Construir una competencia utilizable sobre **Sinonimia, antonimia y campos semánticos**, dentro de la parte «Semántica, pragmática y registro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

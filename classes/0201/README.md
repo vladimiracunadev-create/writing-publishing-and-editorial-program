@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0200](../0200/README.md) · [0202 →](../0202/README.md)
 
+**Bloque:** [09 · Poesía y antipoesía](../../partes/09-poesia-y-antipoesia.md)
+
 **Roles que más usan esta parte:** [Poeta](../../roles/poeta.md)
+
+## Qué se estudia en esta clase
+
+¿Qué hace la repetición de sonidos al final del verso? Distinguirás rima consonante, asonante y verso suelto, y aprenderás a anotar esquemas como ABBA. Ejemplo: reescribir un cuarteto consonante en rima asonante y comparar el efecto. Lo que más cuesta es evitar la rima forzada que sacrifica el sentido. La clase conecta con Métrica española: medida y acentuación, porque rima y medida se piensan juntas, y prepara el terreno para Verso libre y prosa poética, donde la rima se vuelve opcional.
+
+**Evidencia sugerida:** Cuarteto en rima consonante y su versión asonante con esquema anotado.
 
 ## Propósito
 Construir una competencia utilizable sobre **Rima, asonancia y consonancia**, dentro de la parte «Poesía y antipoesía», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

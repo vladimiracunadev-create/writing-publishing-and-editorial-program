@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0011](../0011/README.md) · [0013 →](../0013/README.md)
 
+**Bloque:** [01 · Fundamentos de lectura y escucha](../../partes/01-fundamentos-de-lectura-y-escucha.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo recuerdas dentro de un año lo que leíste hoy? La clase presenta dos herramientas. La bitácora es el diario cronológico: fecha, título, impresión, ideas. La ficha de obra es el registro estable de una obra: autoría, edición, tema, estructura y citas útiles. Un ejemplo: la ficha de una novela con tres escenas clave y dos frases memorables con su página. Cuesta mantener el registro constante. Será material para la parte 5, Lectura crítica y comprensión, y la parte 43, Crítica y teoría literaria.
+
+**Evidencia sugerida:** Una bitácora de dos semanas y tres fichas de obra completas con la plantilla.
+
 ## Propósito
 Construir una competencia utilizable sobre **Bitácora de lectura y ficha de obra**, dentro de la parte «Fundamentos de lectura y escucha», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

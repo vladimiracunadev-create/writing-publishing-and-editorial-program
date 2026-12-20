@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0565](../0565/README.md) · [0567 →](../0567/README.md)
 
+**Bloque:** [25 · Tipografía, diseño y producción física](../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+
 **Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md)
+
+## Qué se estudia en esta clase
+
+Una página legible deja ver qué importa más. La clase enseña a definir niveles de títulos, cuerpo, citas, listas y notas con estilos de párrafo y carácter, de modo que el diseño sea coherente y modificable. Un ejemplo: cambiar el cuerpo de todos los subtítulos con un solo ajuste de estilo. Cuesta evitar formatear a mano. Se conecta con Tipografía para texto, títulos y notas y con la parte 26, Digital publishing, EPUB y accesibilidad, donde los estilos son estructura.
+
+**Evidencia sugerida:** Guía de estilos con niveles, parámetros y un capítulo de prueba maquetado con ellos.
 
 ## Propósito
 Construir una competencia utilizable sobre **Jerarquías y estilos de párrafo**, dentro de la parte «Tipografía, diseño y producción física», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0561](../0561/README.md) · [0563 →](../0563/README.md)
 
+**Bloque:** [25 · Tipografía, diseño y producción física](../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+
 **Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md)
+
+## Qué se estudia en esta clase
+
+¿Por qué algunas páginas se leen sin esfuerzo? La clase distingue legibilidad (reconocer letras) de lectura continua (seguir un texto largo) y analiza el tamaño, la longitud de línea, el interlineado y el contraste. Un ejemplo: líneas de más de cien caracteres cansan al volver al inicio de la siguiente. Cuesta aceptar que lo vistoso suele ser menos legible. Se apoya en Anatomía de la letra y familias tipográficas y se conecta con la parte 1, Fundamentos de lectura y escucha.
+
+**Evidencia sugerida:** Prueba de lectura con dos composiciones de un mismo texto y tus observaciones.
 
 ## Propósito
 Construir una competencia utilizable sobre **Legibilidad y lectura continua**, dentro de la parte «Tipografía, diseño y producción física», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0205](../0205/README.md) · [0207 →](../0207/README.md)
 
+**Bloque:** [09 · Poesía y antipoesía](../../partes/09-poesia-y-antipoesia.md)
+
 **Roles que más usan esta parte:** [Poeta](../../roles/poeta.md)
+
+## Qué se estudia en esta clase
+
+¿Y si el poema también se ve? La clase estudia caligramas, poesía concreta y experimentos tipográficos, donde la disposición en la página es parte del sentido. Ejemplo: maquetar un poema para que su forma refuerce su tema, y compararlo con la versión lineal. Lo difícil es que el efecto visual no tape el contenido. Conecta con Vanguardias: creacionismo, surrealismo, ultraísmo y, en lo editorial, con las decisiones de maqueta que se verán en Editar un poemario: orden, ciclos y ritmo.
+
+**Evidencia sugerida:** Poema visual propio con su versión lineal y una nota de intención.
 
 ## Propósito
 Construir una competencia utilizable sobre **Poesía visual y concreta**, dentro de la parte «Poesía y antipoesía», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

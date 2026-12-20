@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0058](../0058/README.md) · [0060 →](../0060/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+Entrega una guía de estilo de entre cinco y diez páginas con tus decisiones sobre ortografía dudosa, mayúsculas, números, puntuación, comillas, extranjerismos, género y variedad del español. Criterio de aceptación: cada decisión cita su fuente normativa o justifica la elección, incluye ejemplos y no se contradice. Ejemplo: regla sobre el uso de la raya en diálogos. Cuesta ser consistente y no copiar un manual ajeno. Usa lo visto desde Diccionarios, corpus y manuales de estilo.
+
+**Evidencia sugerida:** Guía de estilo personal revisada, con fuentes y ejemplos de cada regla
 
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: guía de estilo personal**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

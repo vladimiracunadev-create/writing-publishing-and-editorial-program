@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0515](../0515/README.md) · [0517 →](../0517/README.md)
 
+**Bloque:** [23 · Autopublicación y plataformas online](../../partes/23-autopublicacion-y-plataformas-online.md)
+
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se llega a librerías y bibliotecas con impresión bajo demanda? La clase presenta IngramSpark como plataforma de impresión y distribución que conecta con redes de librerías y bibliotecas. Se ven requisitos de archivos, ISBN propio, descuentos y política de devoluciones. Ejemplo: elegir descuento para librerías sin perder regalía. Cuesta entender que alcanzar librerías implica costos y reglas comerciales. Se conecta con Distribuidores y mayoristas en Cadena de suministro, distribución y ventas.
+
+**Evidencia sugerida:** Ficha técnica de IngramSpark con descuento, devoluciones y costos para un título
 
 ## Propósito
 Construir una competencia utilizable sobre **IngramSpark**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

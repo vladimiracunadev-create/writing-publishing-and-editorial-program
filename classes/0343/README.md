@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0342](../0342/README.md) · [0344 →](../0344/README.md)
 
+**Bloque:** [15 · La Biblia y los textos sagrados como objeto histórico-literario](../../partes/15-la-biblia-y-los-textos-sagrados-como-objeto-historico-litera.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se lee la parte técnica de una edición? El aparato crítico reúne, normalmente al pie, las variantes de los manuscritos y las decisiones del editor, con siglas que se explican en una lista inicial. Las ediciones de estudio añaden introducciones, notas históricas y mapas. Un ejemplo: descifrar una nota que indica que un manuscrito omite una frase. Cuesta aprender el sistema de siglas, que varía entre editoriales. Se conecta con Manuscritos antiguos y crítica textual y con Edición contemporánea de textos sagrados, y con la práctica de edición crítica de otras partes.
+
+**Evidencia sugerida:** Lectura anotada de una página con aparato crítico: siglas explicadas y decisiones identificadas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Aparato crítico y ediciones de estudio**, dentro de la parte «La Biblia y los textos sagrados como objeto histórico-literario», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0360](../0360/README.md) · [0362 →](../0362/README.md)
 
+**Bloque:** [16 · Historia del lenguaje y de la escritura](../../partes/16-historia-del-lenguaje-y-de-la-escritura.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Escritura digital y nuevas formas**, dentro de la parte «Historia del lenguaje y de la escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

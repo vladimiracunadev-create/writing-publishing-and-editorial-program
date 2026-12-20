@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0415](../0415/README.md) · [0417 →](../0417/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Dónde se resuelve una duda con autoridad? Esta clase presenta diccionarios generales, de dudas, de sinónimos, de uso, enciclopedias y bases de datos lingüísticas. Ejemplo: consultar la duda de un plural poco usual en una obra de dudas académica y anotar la fuente. Cuesta jerarquizar fuentes cuando discrepan. Se complementa con Normas de la RAE y consultas lingüísticas y con Verificación de datos y citas.
+
+**Evidencia sugerida:** Una lista de recursos propios con uso recomendado y tres dudas resueltas con fuente.
 
 ## Propósito
 Construir una competencia utilizable sobre **Diccionarios y recursos de consulta del corrector**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

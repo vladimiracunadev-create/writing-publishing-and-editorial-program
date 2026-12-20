@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0252](../0252/README.md) · [0254 →](../0254/README.md)
 
+**Bloque:** [11 · Periodismo](../../partes/11-periodismo.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+Proyecto de cierre. Se entrega un reportaje original de 1.200 a 2.000 palabras y un dossier que respalde cada afirmación: lista de fuentes, entrevistas con consentimiento, documentos, ficha de verificación, declaración de uso de IA y una bitácora de decisiones éticas. Criterio de aceptación: una persona ajena puede rastrear cada dato clave hasta su fuente y encuentra un contraste con los implicados. Integra todas las clases del bloque y conecta con la parte 12, Artículos, ensayo y no ficción.
+
+**Evidencia sugerida:** Reportaje de 1.200 a 2.000 palabras con dossier de fuentes y verificación completo.
 
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: reportaje con dossier de fuentes**, dentro de la parte «Periodismo», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

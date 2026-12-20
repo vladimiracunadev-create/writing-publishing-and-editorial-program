@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0570](../0570/README.md) · [0572 →](../0572/README.md)
 
+**Bloque:** [25 · Tipografía, diseño y producción física](../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+
 **Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md)
+
+## Qué se estudia en esta clase
+
+El formato afecta el uso, el aprovechamiento del papel y el costo. La clase presenta tamaños habituales, la relación entre pliego y formato, y cómo elegir según género y público. Un ejemplo: un formato de bolsillo para novela frente a uno mayor para un libro ilustrado. Cuesta equilibrar estética y desperdicio de papel. Se conecta con Papel: tipos, gramaje y volumen, Retícula, mancha y márgenes y con la parte 39, Cadena de suministro, distribución y ventas, porque el formato afecta el almacenamiento.
+
+**Evidencia sugerida:** Cuadro comparativo de tres formatos para un mismo título con ventajas y costos aproximados por verificar.
 
 ## Propósito
 Construir una competencia utilizable sobre **Formatos y tamaños de libro**, dentro de la parte «Tipografía, diseño y producción física», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

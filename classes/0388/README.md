@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0387](../0387/README.md) · [0389 →](../0389/README.md)
 
+**Bloque:** [18 · Oratoria y entrevista](../../partes/18-oratoria-y-entrevista.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+Responde a cómo convivir con el miedo a hablar en público. El nervio es una reacción normal que se puede encauzar: preparación sólida, respiración, calentamiento corporal y una apertura memorizada. Ejemplo: practicar los primeros treinta segundos hasta que salgan solos. Lo difícil es creer que el público percibe todo lo que tú sientes, cuando suele notar mucho menos. No sustituye la atención profesional si la ansiedad es intensa. Se une a Voz, respiración y dicción.
+
+**Evidencia sugerida:** Protocolo personal de preparación de cinco pasos y registro de dos exposiciones aplicándolo.
 
 ## Propósito
 Construir una competencia utilizable sobre **Gestión del nervio escénico**, dentro de la parte «Oratoria y entrevista», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

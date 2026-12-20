@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0042](../0042/README.md) · [0044 →](../0044/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Qué debe coincidir y qué preposición pide cada palabra? La concordancia exige acuerdo de género y número entre sujeto y verbo, sustantivo y adjetivo, y el régimen preposicional fija qué preposición acompaña a ciertos verbos y adjetivos. Ejemplo: «la mayoría de los lectores prefiere» o «prefieren», con matices. Cuesta la concordancia con sujetos colectivos y con coordinaciones largas. Se conecta con Morfología: sustantivo, adjetivo y artículo y con Queísmo, dequeísmo, laísmo, leísmo y loísmo.
+
+**Evidencia sugerida:** Diez oraciones con error de concordancia o régimen, corregidas y explicadas
 
 ## Propósito
 Construir una competencia utilizable sobre **Concordancia y régimen preposicional**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0068](../0068/README.md) · [0070 →](../0070/README.md)
 
+**Bloque:** [04 · Semántica, pragmática y registro](../../partes/04-semantica-pragmatica-y-registro.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se ajusta lo que decimos a quien lo recibe? La clase estudia el registro (formal, informal, técnico, coloquial) y las estrategias de cortesía: atenuar una crítica, pedir sin imponer, rechazar sin herir. Compara un mismo mensaje a una autora novel, a un jefe de producción y a un amigo. Hay diferencias por país: el «usted» y el «tú» no se reparten igual en todos los lugares. Lo que más cuesta es mantener el registro estable a lo largo del texto. Se conecta con Tono, registro y destinatario, de Fundamentos de escritura.
+
+**Evidencia sugerida:** Mismo mensaje redactado en tres registros, con una nota sobre qué cambió y por qué.
 
 ## Propósito
 Construir una competencia utilizable sobre **Cortesía y registro formal e informal**, dentro de la parte «Semántica, pragmática y registro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

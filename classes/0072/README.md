@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0071](../0071/README.md) · [0073 →](../0073/README.md)
 
+**Bloque:** [04 · Semántica, pragmática y registro](../../partes/04-semantica-pragmatica-y-registro.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md)
+
+## Qué se estudia en esta clase
+
+¿A quién se refiere ese «él»? La anáfora usa pronombres y otras palabras para retomar lo ya dicho; la deixis señala desde el punto de vista de quien habla: «aquí», «ahora», «yo», «este». Cuando la referencia es difusa, el lector tiene que adivinar. La clase enseña a rastrear cadenas de referencia y a arreglarlas. Un ejemplo típico: «Marta le dijo a Laura que había ganado el premio», ¿quién ganó? Esto es especialmente delicado en traducción y en textos legales. Complementa Concordancia y régimen preposicional y prepara Punto de vista y distancia narrativa.
+
+**Evidencia sugerida:** Texto con cadenas de referencia marcadas con colores y tres ambigüedades resueltas.
 
 ## Propósito
 Construir una competencia utilizable sobre **Anáfora, deixis y referencia textual**, dentro de la parte «Semántica, pragmática y registro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

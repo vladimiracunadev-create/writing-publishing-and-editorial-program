@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0566](../0566/README.md) · [0568 →](../0568/README.md)
 
+**Bloque:** [25 · Tipografía, diseño y producción física](../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+
 **Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md)
+
+## Qué se estudia en esta clase
+
+La cubierta tiene que atraer y también informar. La clase explica sus partes (tapa, lomo, contratapa, solapas), el equilibrio entre título, imagen y autoría, y la legibilidad en miniatura. Un ejemplo: un título que se pierde en la miniatura de una tienda en línea. Cuesta mantener la coherencia con el género y el público. Se conecta con Color: RGB, CMYK y Pantone, con la parte 40, Marketing del libro y comunidad, y con Cálculo de costos de producción.
+
+**Evidencia sugerida:** Tres propuestas de cubierta evaluadas en tamaño real y en miniatura con una elección argumentada.
 
 ## Propósito
 Construir una competencia utilizable sobre **Cubierta: composición, color y lectura**, dentro de la parte «Tipografía, diseño y producción física», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

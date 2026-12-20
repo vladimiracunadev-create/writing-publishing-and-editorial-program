@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0332](../0332/README.md) · [0334 →](../0334/README.md)
 
+**Bloque:** [14 · Literatura mundial y tradiciones](../../partes/14-literatura-mundial-y-tradiciones.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Atlas de tradiciones, textos y movimientos**, dentro de la parte «Literatura mundial y tradiciones», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

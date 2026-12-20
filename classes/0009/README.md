@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0008](../0008/README.md) · [0010 →](../0010/README.md)
 
+**Bloque:** [01 · Fundamentos de lectura y escucha](../../partes/01-fundamentos-de-lectura-y-escucha.md)
+
+## Qué se estudia en esta clase
+
+El soporte influye en cómo lees. La clase compara pantalla, papel y audio en atención, retención, comodidad y accesibilidad. Un ejemplo: un artículo largo leído en el móvil entre notificaciones frente al mismo texto impreso. No hay un soporte ganador: depende del texto y del propósito, y de si tienes una discapacidad visual o de lectura. Lo que cuesta es probar sin prejuicios. Prepara el camino a la parte 26, Digital publishing, EPUB y accesibilidad, y a la parte 35, Audiolibro y oralidad.
+
+**Evidencia sugerida:** Registro de una misma lectura en dos soportes con tu valoración de atención y comprensión.
+
 ## Propósito
 Construir una competencia utilizable sobre **Lectura en pantalla, papel y audio**, dentro de la parte «Fundamentos de lectura y escucha», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

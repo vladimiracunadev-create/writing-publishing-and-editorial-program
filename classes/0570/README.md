@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0569](../0569/README.md) · [0571 →](../0571/README.md)
 
+**Bloque:** [25 · Tipografía, diseño y producción física](../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+
 **Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md)
+
+## Qué se estudia en esta clase
+
+El papel define el tacto y el costo. La clase explica tipos (offset, estucado, reciclado, ahuesado), gramaje, volumen (grosor por peso), opacidad y dirección de fibra. Un ejemplo: un papel ahuesado de volumen alto engrosa un libro sin añadir páginas. Cuesta imaginar el grosor del lomo. Se conecta con Formatos y tamaños de libro, Encuadernación: rústica, tapa dura, cosido, hot-melt y Sostenibilidad: papel, tintas y logística.
+
+**Evidencia sugerida:** Muestras de tres papeles con tipo, gramaje y volumen, y su cálculo de grosor para un libro.
 
 ## Propósito
 Construir una competencia utilizable sobre **Papel: tipos, gramaje y volumen**, dentro de la parte «Tipografía, diseño y producción física», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

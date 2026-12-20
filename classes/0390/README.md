@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0389](../0389/README.md) · [0391 →](../0391/README.md)
 
+**Bloque:** [18 · Oratoria y entrevista](../../partes/18-oratoria-y-entrevista.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+Responde a cómo contar una historia para que se escuche y se recuerde. La narración oral necesita imágenes concretas, un conflicto claro, repeticiones útiles y un ritmo que respete la respiración del público. Ejemplo: contar en cinco minutos cómo un libro llegó a una persona. Cuesta usar el cuerpo y las pausas sin recitar de memoria. Se vincula con Narrativa, storytelling y personajes y con Audiolibro y oralidad.
+
+**Evidencia sugerida:** Relato oral de cinco minutos con esquema de escenas y grabación comentada.
 
 ## Propósito
 Construir una competencia utilizable sobre **Storytelling oral**, dentro de la parte «Oratoria y entrevista», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

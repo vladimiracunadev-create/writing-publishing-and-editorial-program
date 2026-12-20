@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0430](../0430/README.md) · [0432 →](../0432/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Qué pueden hacer los correctores automáticos y qué no? Revisores ortográficos, comparadores y herramientas de IA detectan patrones, pero fallan con contexto, ironía y términos propios. Ejemplo: un corrector que propone cambiar un nombre propio. Se usan como apoyo, nunca como sustituto del criterio. Si se usa IA, se declara. Cuesta no confiarse. Se conecta con IA aplicada al ecosistema editorial (parte 32) y con Control de cambios en Word y Google Docs.
+
+**Evidencia sugerida:** Una comparación de lo detectado por herramientas y por revisión humana en un mismo texto.
 
 ## Propósito
 Construir una competencia utilizable sobre **Corrección asistida por herramientas**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0025](../0025/README.md) · [0027 →](../0027/README.md)
 
+**Bloque:** [02 · Fundamentos de escritura](../../partes/02-fundamentos-de-escritura.md)
+
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
+
+## Qué se estudia en esta clase
+
+Enseña que revisar no es corregir erratas, sino volver a pensar el texto. Se trabaja por capas: primero contenido y orden, luego párrafos, luego frases y palabras, al final ortografía. Un ejemplo: tomar un borrador, mover un párrafo al inicio, cortar un tercio y comprobar que se entiende mejor. Cuesta soltar frases que nos gustan pero no sirven. Es el método central del bloque y base de la Corrección y edición profesional de la parte 19.
+
+**Evidencia sugerida:** Una pieza reescrita en tres pasadas, con cada versión guardada
 
 ## Propósito
 Construir una competencia utilizable sobre **Reescritura como método**, dentro de la parte «Fundamentos de escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

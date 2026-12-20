@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0005](../0005/README.md) · [0007 →](../0007/README.md)
 
+**Bloque:** [01 · Fundamentos de lectura y escucha](../../partes/01-fundamentos-de-lectura-y-escucha.md)
+
+## Qué se estudia en esta clase
+
+Leer en voz alta obliga a decidir cómo suena el texto: dónde pausar, qué subir, qué bajar. La clase explica la prosodia (ritmo, entonación, énfasis) y cómo la puntuación la guía. Un ejemplo: la misma frase con una coma desplazada cambia de sentido al leerla en voz alta. Suele costar el pudor de oírse y mantener un ritmo natural. Sirve a quien corrige, porque el oído detecta tropiezos que el ojo perdona, y prepara para la parte 35, Audiolibro y oralidad.
+
+**Evidencia sugerida:** Grabación breve leyendo un texto y una nota con tres decisiones de pausa o énfasis.
+
 ## Propósito
 Construir una competencia utilizable sobre **Lectura en voz alta y prosodia**, dentro de la parte «Fundamentos de lectura y escucha», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

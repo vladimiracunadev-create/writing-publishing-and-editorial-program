@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0423](../0423/README.md) · [0425 →](../0425/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se corrige un texto que viene de otra lengua? Hay que detectar calcos, falsos amigos, sintaxis forzada y pérdida de matiz, y decidir cuándo cotejar con el original. Ejemplo: «realizar una decisión» calca el inglés «make a decision»; en español se toma una decisión. Cuesta no reescribir al traductor. Se coordina con él. Se conecta con Revisión de traducción y cotejo (parte 31) y con Cotejo y lectura de confrontación.
+
+**Evidencia sugerida:** Una traducción revisada con calcos señalados y propuestas consultadas con el traductor.
 
 ## Propósito
 Construir una competencia utilizable sobre **Corrección de traducciones**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

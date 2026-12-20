@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0201](../0201/README.md) · [0203 →](../0203/README.md)
 
+**Bloque:** [09 · Poesía y antipoesía](../../partes/09-poesia-y-antipoesia.md)
+
 **Roles que más usan esta parte:** [Poeta](../../roles/poeta.md)
+
+## Qué se estudia en esta clase
+
+¿Se puede escribir poesía sin medida ni rima fija? Verás cómo el verso libre construye ritmo con sintaxis, cortes y repetición, y cómo la prosa poética lo hace dentro del párrafo. Ejemplo: convertir un párrafo lírico en versos y luego devolverlo a prosa, comparando qué cambia. Lo difícil es que la libertad no se vuelva arbitrariedad. Se conecta con Qué es poesía: definiciones y debates y con Vanguardias: creacionismo, surrealismo, ultraísmo, donde nace buena parte de esta libertad.
+
+**Evidencia sugerida:** Dos versiones del mismo texto, en verso libre y en prosa poética, con comentario.
 
 ## Propósito
 Construir una competencia utilizable sobre **Verso libre y prosa poética**, dentro de la parte «Poesía y antipoesía», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 1049](../1049/README.md) · [1051 →](../1051/README.md)
 
+**Bloque:** [47 · Edición educativa, técnica y especializada](../../partes/47-edicion-educativa-tecnica-y-especializada.md)
+
 **Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
 ## Propósito

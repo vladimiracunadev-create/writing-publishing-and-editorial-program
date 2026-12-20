@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0230](../0230/README.md) · [0232 →](../0232/README.md)
 
+**Bloque:** [10 · Humor y comedia](../../partes/10-humor-y-comedia.md)
+
+## Qué se estudia en esta clase
+
+Integra todo el bloque. Entregas una pieza cómica original (texto breve, de unas 600 a 1500 palabras, viñetas o monólogo) y un análisis donde nombras los mecanismos que usa: la teoría, el tipo de humor, el timing y el remate. El criterio de aceptación es que cada mecanismo señalado se pueda ver en el texto y que al menos dos lectores hayan probado la pieza. Debe incluir una nota ética sobre el público y los límites. Reúne lo visto en todas las clases anteriores.
+
+**Evidencia sugerida:** Pieza cómica terminada, análisis de mecanismos y resultado de dos lecturas de prueba.
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: pieza cómica con análisis de mecanismos**, dentro de la parte «Humor y comedia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0085](../0085/README.md) · [0087 →](../0087/README.md)
 
+**Bloque:** [05 · Lectura crítica y comprensión](../../partes/05-lectura-critica-y-comprension.md)
+
 **Roles que más usan esta parte:** [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Crítico/a literario](../../roles/critico-literario.md)
+
+## Qué se estudia en esta clase
+
+Aborda cómo circulan los contenidos falsos o engañosos y cómo verificarlos. Se distinguen error, rumor, manipulación y desinformación deliberada, y se practican pasos de comprobación: buscar la fuente original, verificar fecha y contexto, contrastar con otras fuentes, revisar imágenes. Ejemplo: rastrear una cita atribuida a un escritor hasta su origen. Cuesta frenar el impulso de compartir. Se conecta con Evaluar fuentes y su fiabilidad y con Periodismo (parte 11).
+
+**Evidencia sugerida:** Informe de verificación de una afirmación dudosa con rastro de fuentes
 
 ## Propósito
 Construir una competencia utilizable sobre **Desinformación, noticias falsas y verificación**, dentro de la parte «Lectura crítica y comprensión», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

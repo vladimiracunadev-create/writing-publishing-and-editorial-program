@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0219](../0219/README.md) · [0221 →](../0221/README.md)
 
+**Bloque:** [10 · Humor y comedia](../../partes/10-humor-y-comedia.md)
+
+## Qué se estudia en esta clase
+
+Se ocupa de cuándo y cuánto decir. En un texto escrito, el timing se logra con la longitud de las frases, la puntuación y el lugar donde cae la palabra clave. Un ejemplo: «Tenía tres virtudes: era puntual, discreto y, según los vecinos, inexistente» funciona porque el golpe llega al final. Cuesta resistir la tentación de explicar la broma y de añadir adornos que la diluyen. Aquí practicas recortar hasta que cada palabra pague su lugar. Prepara Estructura del chiste y del remate y vuelve en Escribir monólogos y stand-up, donde el ritmo también es voz.
+
+**Evidencia sugerida:** Un mismo chiste en tres versiones, con la más breve justificada por escrito.
+
 ## Propósito
 Construir una competencia utilizable sobre **Timing, ritmo y economía cómica**, dentro de la parte «Humor y comedia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

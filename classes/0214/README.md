@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0213](../0213/README.md) · [0215 →](../0215/README.md)
 
+**Bloque:** [09 · Poesía y antipoesía](../../partes/09-poesia-y-antipoesia.md)
+
 **Roles que más usan esta parte:** [Poeta](../../roles/poeta.md)
+
+## Qué se estudia en esta clase
+
+¿En qué orden van los poemas de un libro? Aprenderás a seleccionar, descartar y ordenar poemas en secciones, ciclos o recorridos, cuidando el ritmo de lectura, las repeticiones y los poemas que abren y cierran. Ejemplo: partir de treinta poemas y llegar a un libro de veinte con tres secciones. Cuesta descartar textos queridos. Usa Poesía visual y concreta para decisiones de maqueta y prepara Mercado de la poesía: editoriales, premios y circulación y el proyecto final.
+
+**Evidencia sugerida:** Índice de poemario con secciones, justificación del orden y lista de descartes.
 
 ## Propósito
 Construir una competencia utilizable sobre **Editar un poemario: orden, ciclos y ritmo**, dentro de la parte «Poesía y antipoesía», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

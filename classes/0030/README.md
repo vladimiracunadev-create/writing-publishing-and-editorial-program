@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0029](../0029/README.md) · [0031 →](../0031/README.md)
 
+**Bloque:** [02 · Fundamentos de escritura](../../partes/02-fundamentos-de-escritura.md)
+
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
+
+## Qué se estudia en esta clase
+
+Cierra el bloque con un entregable. Eliges un propósito y un lector, y escribes un texto de entre 400 y 800 palabras en tres versiones: borrador, versión revisada tras feedback y versión final. Entregas las tres, un registro de cambios y una reflexión corta. El criterio de aceptación: cada versión es claramente distinta y mejor, el cambio se justifica con ejemplos y las fuentes y ayudas están declaradas. Reúne todo lo anterior y alimenta el Portafolio de la parte 49.
+
+**Evidencia sugerida:** Tres versiones fechadas, registro de cambios y reflexión final de una página
 
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: texto breve con tres versiones**, dentro de la parte «Fundamentos de escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

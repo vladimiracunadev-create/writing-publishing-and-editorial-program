@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0238](../0238/README.md) · [0240 →](../0240/README.md)
 
+**Bloque:** [11 · Periodismo](../../partes/11-periodismo.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+La opinión argumenta; no informa. La clase distingue opinión, columna y artículo de análisis, y explica cómo sostener una tesis con razones y datos verificables. Un ejemplo: una columna sobre el precio del libro que separa los hechos citados de la valoración personal. Suele costar marcar la frontera entre un hecho y un juicio. Se conecta con Editorial y línea editorial y con la parte 12, Artículos, ensayo y no ficción.
+
+**Evidencia sugerida:** Columna de 500 palabras con tesis, dos argumentos y una fuente para cada hecho citado.
 
 ## Propósito
 Construir una competencia utilizable sobre **Opinión y columna**, dentro de la parte «Periodismo», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

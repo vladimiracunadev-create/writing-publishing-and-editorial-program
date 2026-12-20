@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0517](../0517/README.md) · [0519 →](../0519/README.md)
 
+**Bloque:** [23 · Autopublicación y plataformas online](../../partes/23-autopublicacion-y-plataformas-online.md)
+
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
+## Qué se estudia en esta clase
+
+¿Conviene publicar directamente en estas tiendas? Se revisan los programas para editores y autores de cada una, sus requisitos de archivos y de metadatos, y su alcance geográfico. Ejemplo: un libro con buena acogida en Kobo en ciertos países. Cuesta mantener varias cuentas, pagos y reportes. La clase ayuda a decidir entre publicar directo o por agregador. Se conecta con Territorios e idiomas y con Comparativa de plataformas.
+
+**Evidencia sugerida:** Tabla de requisitos y cobertura de las tres tiendas con decisión directa o agregador
 
 ## Propósito
 Construir una competencia utilizable sobre **Apple Books, Kobo y Google Play Books**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

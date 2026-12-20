@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0039](../0039/README.md) · [0041 →](../0041/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se forman y se combinan estas tres clases de palabras? Se ven género y número, el sustantivo común y propio, el adjetivo y su posición, y el artículo definido e indefinido. Ejemplo: «el agua fría» lleva «el» por razones de pronunciación, aunque «agua» es femenino. Cuesta el género de profesiones y de palabras con doble forma. Esta clase sirve de base para Concordancia y régimen preposicional y para Lenguaje inclusivo y decisiones editoriales.
+
+**Evidencia sugerida:** Cuadro de veinte palabras con su clase, género, número y uso del artículo
 
 ## Propósito
 Construir una competencia utilizable sobre **Morfología: sustantivo, adjetivo y artículo**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

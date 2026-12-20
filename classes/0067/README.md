@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0066](../0066/README.md) · [0068 →](../0068/README.md)
 
+**Bloque:** [04 · Semántica, pragmática y registro](../../partes/04-semantica-pragmatica-y-registro.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md)
+
+## Qué se estudia en esta clase
+
+Muchas veces comunicamos más de lo que decimos. Si alguien pregunta «¿tienes hora?» no espera un «sí». Y si a la pregunta «¿cómo está el libro?» alguien responde «tiene una portada bonita», entendemos que el resto no es tan bueno. A eso se le llama implicatura: un significado que se deduce del contexto y de las expectativas de la conversación. La clase enseña a detectarlas en diálogos, reseñas y correos. Lo difícil es no sobreinterpretar. Se conecta con Inferencias y supuestos implícitos, en Lectura crítica y comprensión, y con Subtexto y sugerencia.
+
+**Evidencia sugerida:** Seis diálogos breves con el mensaje implícito de cada uno explicado en una frase.
 
 ## Propósito
 Construir una competencia utilizable sobre **Implicaturas e intención del hablante**, dentro de la parte «Semántica, pragmática y registro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

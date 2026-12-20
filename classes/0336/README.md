@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0335](../0335/README.md) · [0337 →](../0337/README.md)
 
+**Bloque:** [15 · La Biblia y los textos sagrados como objeto histórico-literario](../../partes/15-la-biblia-y-los-textos-sagrados-como-objeto-historico-litera.md)
+
+## Qué se estudia en esta clase
+
+¿Quién decidió qué libros forman la Biblia y cuándo? Canon significa lista de libros que una comunidad reconoce como autorizados. No hay un único canon: las tradiciones judía, católica, ortodoxa y protestante difieren en el número y orden de los libros. Por ejemplo, ciertos libros llamados deuterocanónicos están en unas ediciones y no en otras. El proceso fue gradual y se documenta en listas antiguas, concilios y códices. Lo difícil es no proyectar el canon final hacia atrás. Se conecta con Literatura hebrea y bíblica, de la parte 14, y con Septuaginta, Vulgata y versiones antiguas.
+
+**Evidencia sugerida:** Cuadro comparativo de los libros incluidos en al menos tres cánones, con fuente de cada uno.
+
 ## Propósito
 Construir una competencia utilizable sobre **Formación del canon bíblico**, dentro de la parte «La Biblia y los textos sagrados como objeto histórico-literario», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

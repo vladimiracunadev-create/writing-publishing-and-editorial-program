@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0520](../0520/README.md) · [0522 →](../0522/README.md)
 
+**Bloque:** [23 · Autopublicación y plataformas online](../../partes/23-autopublicacion-y-plataformas-online.md)
+
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
+## Qué se estudia en esta clase
+
+¿Se puede construir público publicando capítulo a capítulo? Se estudian plataformas de lectura social y de newsletters, el ritmo de entregas y las posibilidades de monetizar. Ejemplo: publicar una novela por entregas semanales y luego reunirla en libro. Cuesta sostener el ritmo y definir derechos al migrar el texto. Se conecta con Lectura social: reseñas y recomendaciones en Psicología del lector y con Marketing del libro y comunidad.
+
+**Evidencia sugerida:** Plan editorial de una serie por entregas con calendario y criterios de salida a libro
 
 ## Propósito
 Construir una competencia utilizable sobre **Wattpad, Substack y publicación por entregas**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

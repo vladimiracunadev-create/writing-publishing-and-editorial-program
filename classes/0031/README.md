@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0030](../0030/README.md) · [0032 →](../0032/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Por qué se escribe como se escribe? La clase distingue sonido (fonética) de unidad que cambia el significado (fonología) y muestra dónde la escritura del español coincide con la pronunciación y dónde no. Ejemplo: «casa» y «caza» suenan igual en gran parte de América, pero se escriben distinto. Cuesta aceptar que pronunciar bien no garantiza escribir bien. Introduce sílabas, acento de intensidad, diptongos, triptongos e hiatos, base de la tilde. Prepara Ortografía: acentuación y tilde diacrítica y las grafías dudosas de la clase siguiente.
+
+**Evidencia sugerida:** Tabla propia de sonidos y letras con diez casos de desajuste
 
 ## Propósito
 Construir una competencia utilizable sobre **Fonética y fonología para escribir mejor**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0426](../0426/README.md) · [0428 →](../0428/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se calcula cuánto cuesta y cuánto tarda una corrección? Se estima por extensión, estado del texto, nivel de intervención y urgencia. Ejemplo: dos textos de igual longitud pueden requerir esfuerzos muy distintos; una muestra ayuda a presupuestar. Las tarifas orientativas cambian según país y mercado: verificar vigencia en fuentes actuales. Cuesta fijar plazos realistas. Se conecta con Contratos y condiciones de trabajo freelance y con Carrera, innovación y proyecto final (parte 50).
+
+**Evidencia sugerida:** Un presupuesto modelo con método de estimación y plazos, a partir de una muestra.
 
 ## Propósito
 Construir una competencia utilizable sobre **Tarifas, plazos y presupuesto del corrector**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

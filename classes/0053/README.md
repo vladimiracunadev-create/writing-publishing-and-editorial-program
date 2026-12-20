@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0052](../0052/README.md) · [0054 →](../0054/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo decide una editorial sobre género gramatical y representación? La clase expone recursos (sustantivos colectivos, perífrasis, desdoblamiento) y la postura normativa actual de la RAE, que no recomienda el uso de @, x o e como marcas de género. Ejemplo: «el profesorado» como colectivo. Cuesta separar la discusión social de la técnica editorial. Se enseña a fijar un criterio y a documentarlo en la guía de estilo, sin imponerlo al autor. Se conecta con Morfología: sustantivo, adjetivo y artículo.
+
+**Evidencia sugerida:** Criterio escrito de la editorial sobre género con ejemplos de aplicación
 
 ## Propósito
 Construir una competencia utilizable sobre **Lenguaje inclusivo y decisiones editoriales**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

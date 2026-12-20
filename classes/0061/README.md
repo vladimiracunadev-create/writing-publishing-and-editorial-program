@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0060](../0060/README.md) · [0062 →](../0062/README.md)
 
+**Bloque:** [04 · Semántica, pragmática y registro](../../partes/04-semantica-pragmatica-y-registro.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md)
+
+## Qué se estudia en esta clase
+
+¿Qué quiere decir una palabra? La clase separa tres cosas que solemos mezclar: el significado (lo que registra el diccionario), el sentido (lo que la palabra quiere decir en esta frase concreta) y la referencia (la cosa o persona a la que apunta). «Capital» puede significar ciudad principal, dinero o letra mayúscula; en «la capital de Chile» su sentido es uno solo y su referencia, una ciudad. Suele costar porque en la vida diaria no notamos la diferencia. Es la base de todas las clases siguientes, y se retoma en Polisemia y ambigüedad.
+
+**Evidencia sugerida:** Tabla con diez palabras: significado, sentido en una frase y referencia.
 
 ## Propósito
 Construir una competencia utilizable sobre **Significado, sentido y referencia**, dentro de la parte «Semántica, pragmática y registro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0401](../0401/README.md) · [0403 →](../0403/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Cada frase dice lo que quiere con claridad y ritmo? La edición de línea mejora la prosa: precisión, tono, repeticiones, transiciones y voz. Ejemplo: «Fue un hecho que sucedió de manera inesperada» se convierte en «Ocurrió sin aviso», sin cambiar el sentido. El riesgo es sustituir la voz del autor por la del editor. Se trabaja después de cerrar la estructura y antes de la corrección de estilo, y se conecta con Escritura avanzada y voz propia (parte 17).
+
+**Evidencia sugerida:** Un fragmento de cinco páginas editado con cambios visibles y criterio anotado.
 
 ## Propósito
 Construir una competencia utilizable sobre **Edición de línea**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

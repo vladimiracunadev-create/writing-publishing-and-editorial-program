@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0337](../0337/README.md) · [0339 →](../0339/README.md)
 
+**Bloque:** [15 · La Biblia y los textos sagrados como objeto histórico-literario](../../partes/15-la-biblia-y-los-textos-sagrados-como-objeto-historico-litera.md)
+
+## Qué se estudia en esta clase
+
+¿Por qué existen traducciones antiguas y qué aportan? La Septuaginta es la traducción al griego de textos hebreos; la Vulgata, la versión latina asociada a Jerónimo; además hay versiones siriacas, coptas y otras. Sirven a la vez como traducciones históricas y como testigos de textos hebreos más antiguos que algunos manuscritos conservados. Un ejemplo: una versión antigua apoya una lectura que otro manuscrito no tiene. Cuesta no confundir versión con edición. Se conecta con Literatura latina, de la parte 14, y con Traducciones modernas de la Biblia al español.
+
+**Evidencia sugerida:** Línea de tiempo de versiones antiguas con lengua, fecha aproximada y función para la crítica textual.
+
 ## Propósito
 Construir una competencia utilizable sobre **Septuaginta, Vulgata y versiones antiguas**, dentro de la parte «La Biblia y los textos sagrados como objeto histórico-literario», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

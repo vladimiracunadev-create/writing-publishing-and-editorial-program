@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0067](../0067/README.md) · [0069 →](../0069/README.md)
 
+**Bloque:** [04 · Semántica, pragmática y registro](../../partes/04-semantica-pragmatica-y-registro.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md)
+
+## Qué se estudia en esta clase
+
+Decir algo es, a menudo, hacer algo: prometer, ordenar, pedir disculpas, bautizar, declarar. La clase presenta los actos de habla y su dependencia del contexto: «te declaro socio» solo funciona si quien lo dice tiene autoridad para hacerlo. Verás ejemplos de la vida editorial: una oferta de contrato, un rechazo, una invitación a un taller, una cláusula. Aprendes a identificar qué acto realiza una frase y si lo hace con éxito o de manera ambigua. Suele costar ver que una pregunta puede ser en realidad una orden. Es la base de Cortesía y registro formal e informal.
+
+**Evidencia sugerida:** Análisis de seis mensajes editoriales reales o simulados: acto realizado y condiciones de éxito.
 
 ## Propósito
 Construir una competencia utilizable sobre **Actos de habla**, dentro de la parte «Semántica, pragmática y registro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

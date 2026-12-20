@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0249](../0249/README.md) · [0251 →](../0251/README.md)
 
+**Bloque:** [11 · Periodismo](../../partes/11-periodismo.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+La libertad de informar convive con límites: honor, intimidad, secreto, protección de datos y reserva de fuentes. La clase ofrece un mapa general y muestra que las reglas dependen de cada país. Un ejemplo: publicar el nombre de un menor de edad involucrado en un hecho suele estar restringido en muchos lugares. No es asesoría legal; ante un caso real consulta a una persona abogada. Se conecta con Periodismo de investigación y con la parte 36, Propiedad intelectual y derechos.
+
+**Evidencia sugerida:** Cuadro con tres límites legales de tu país, la norma aplicable y un caso práctico.
 
 ## Propósito
 Construir una competencia utilizable sobre **Derecho a la información y límites legales**, dentro de la parte «Periodismo», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0191](../0191/README.md) · [0193 →](../0193/README.md)
 
+**Bloque:** [08 · Géneros y tipos de libros](../../partes/08-generos-y-tipos-de-libros.md)
+
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
 ## Propósito

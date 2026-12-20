@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0339](../0339/README.md) · [0341 →](../0341/README.md)
 
+**Bloque:** [15 · La Biblia y los textos sagrados como objeto histórico-literario](../../partes/15-la-biblia-y-los-textos-sagrados-como-objeto-historico-litera.md)
+
+## Qué se estudia en esta clase
+
+¿Se lee igual un relato, un poema, una ley y una carta? No. La Biblia reúne narrativa, poesía, textos legales, sabiduría, profecía, evangelios y epístolas, y cada género tiene sus convenciones. Reconocer el género evita lecturas anacrónicas: un salmo usa paralelismo y metáfora, no pretende ser crónica. Un ejemplo: comparar un salmo, un relato y una carta a una comunidad. Cuesta separar género de interpretación teológica. Se conecta con Géneros literarios en la parte de teoría y con Estilística y estilometría y Narratología, de la parte 43.
+
+**Evidencia sugerida:** Ficha de cinco pasajes clasificados por género con rasgos formales que lo justifican.
+
 ## Propósito
 Construir una competencia utilizable sobre **Géneros literarios bíblicos**, dentro de la parte «La Biblia y los textos sagrados como objeto histórico-literario», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

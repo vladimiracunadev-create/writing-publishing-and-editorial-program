@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0236](../0236/README.md) · [0238 →](../0238/README.md)
 
+**Bloque:** [11 · Periodismo](../../partes/11-periodismo.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+El reportaje es un género de profundidad: investiga un tema con varias fuentes, datos y escenas y lo explica en conjunto. Se plantea con una pregunta, una hipótesis de trabajo y un plan de fuentes. Un ejemplo: por qué cierran las librerías de barrio en una ciudad, con entrevistas, cifras de distintas fuentes y casos. Cuesta delimitar el tema y evitar el exceso de datos. Es la base de Periodismo de investigación y del Proyecto: reportaje con dossier de fuentes.
+
+**Evidencia sugerida:** Plan de reportaje con pregunta, hipótesis, lista de fuentes y esquema de estructura.
 
 ## Propósito
 Construir una competencia utilizable sobre **Reportaje**, dentro de la parte «Periodismo», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

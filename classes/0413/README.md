@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0412](../0412/README.md) · [0414 →](../0414/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Se mantiene lo mismo de principio a fin? La consistencia revisa nombres, fechas, edades, lugares, cifras y rasgos de personajes. Ejemplo: un personaje que cambia de ojos verdes a castaños, o una fecha que no cuadra con la cronología. Se resuelve con tablas de seguimiento. Cuesta porque los errores están separados por cientos de páginas. Se conecta con Verificación de datos y citas y con Uso de la hoja de estilo editorial.
+
+**Evidencia sugerida:** Una tabla de consistencia con personajes, fechas y datos, y las incoherencias halladas.
 
 ## Propósito
 Construir una competencia utilizable sobre **Consistencia: nombres, cronología, datos**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -103,6 +103,17 @@ for q in bank:
 if len({q["id"] for q in bank}) != len(bank):
     errors.append("autoevaluaciones: ids repetidos")
 
+
+# 2f. Guías pedagógicas de los bloques (data/partes/NN.json)
+sys.path.insert(0, str(ROOT / "scripts"))
+from partes_schema import validar as _validar_bloque  # noqa: E402
+con_guia = 0
+for n_ in parts:
+    if (ROOT / "data/partes" / f"{n_:02d}.json").is_file():
+        con_guia += 1
+        for e_ in _validar_bloque(n_):
+            errors.append(f"data/partes/{n_:02d}.json: {e_}")
+
 # 3. Enlaces relativos
 link = re.compile(r"\[[^\]]*\]\(([^)#\s]+)(?:#[^)]*)?\)")
 for md in ROOT.rglob("*.md"):
@@ -118,4 +129,4 @@ if errors:
     print("\n".join(errors[:50]))
     print(f"\n{len(errors)} problema(s)")
     sys.exit(1)
-print(f"OK: {total} clases en {len(parts)} partes (tamaños {min(sizes)}-{max(sizes)}), datos alineados, enlaces válidos.")
+print(f"OK: {total} clases en {len(parts)} partes (tamaños {min(sizes)}-{max(sizes)}), datos alineados, {con_guia}/{len(parts)} bloques con guía completa, enlaces válidos.")

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0263](../0263/README.md) · [0265 →](../0265/README.md)
 
+**Bloque:** [12 · Artículos, ensayo y no ficción](../../partes/12-articulos-ensayo-y-no-ficcion.md)
+
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md)
+
+## Qué se estudia en esta clase
+
+Responde a cómo reconocer el trabajo ajeno de modo que otros puedan hallarlo. Citar es incorporar palabras o ideas con atribución; referenciar es dar los datos para localizar la fuente; la bibliografía las reúne. Ejemplo: una cita textual breve entre comillas con autoría, año y página, y su entrada completa al final. Lo habitual es mezclar cita con paráfrasis y omitir páginas. Prepara Estilos de citación: APA, Chicago, MLA, Vancouver y enlaza con Propiedad intelectual y derechos, sobre cita lícita.
+
+**Evidencia sugerida:** Cinco citas correctas, dos paráfrasis atribuidas y una bibliografía coherente con ellas.
 
 ## Propósito
 Construir una competencia utilizable sobre **Citas, referencias y bibliografía**, dentro de la parte «Artículos, ensayo y no ficción», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

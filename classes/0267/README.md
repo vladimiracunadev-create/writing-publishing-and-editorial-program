@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0266](../0266/README.md) · [0268 →](../0268/README.md)
 
+**Bloque:** [12 · Artículos, ensayo y no ficción](../../partes/12-articulos-ensayo-y-no-ficcion.md)
+
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md)
+
+## Qué se estudia en esta clase
+
+Responde a cómo convencer a una editorial de que un libro de no ficción merece existir. La propuesta presenta tema, tesis, público, comparables, estructura por capítulos, plan de trabajo y un capítulo de muestra. Ejemplo: propuesta para un libro sobre la historia del libro de bolsillo en tu país. Cuesta justificar el público y comparar con honestidad. Se conecta con Editorial tradicional y cargos, Autor profesional y negocio y Construcción integral de un libro.
+
+**Evidencia sugerida:** Propuesta de 5 a 8 páginas con sinopsis, público, comparables, índice comentado y capítulo de muestra.
 
 ## Propósito
 Construir una competencia utilizable sobre **Escribir una propuesta de libro de no ficción**, dentro de la parte «Artículos, ensayo y no ficción», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

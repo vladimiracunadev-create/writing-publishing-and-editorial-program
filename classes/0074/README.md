@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0073](../0073/README.md) · [0075 →](../0075/README.md)
 
+**Bloque:** [04 · Semántica, pragmática y registro](../../partes/04-semantica-pragmatica-y-registro.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md)
+
+## Qué se estudia en esta clase
+
+La ironía dice lo contrario de lo que se piensa y confía en que el lector lo note. El sarcasmo es una ironía con intención de herir. El humor verbal juega con la polisemia, la ambigüedad o el doble sentido. La clase estudia cómo se construyen y por qué se pierden por escrito, donde faltan el tono de voz y el gesto. Una ironía mal calibrada en un correo editorial puede arruinar una relación profesional. Se apoya en Implicaturas e intención del hablante y en Polisemia y ambigüedad, y prepara Humor y comedia, otro bloque del programa.
+
+**Evidencia sugerida:** Cinco mensajes con ironía reescritos para que no se malinterpreten, y uno al revés.
 
 ## Propósito
 Construir una competencia utilizable sobre **Ironía, sarcasmo y humor verbal**, dentro de la parte «Semántica, pragmática y registro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0508](../0508/README.md) · [0510 →](../0510/README.md)
 
+**Bloque:** [23 · Autopublicación y plataformas online](../../partes/23-autopublicacion-y-plataformas-online.md)
+
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se publica un libro de tapa blanda sin imprimir una tirada? La impresión bajo demanda (POD) fabrica cada ejemplar cuando alguien lo compra. Se ven formatos de corte, papel, márgenes, sangrado, lomo y plantillas de portada. Ejemplo: calcular el ancho de lomo según páginas y papel. Cuesta que los errores de márgenes o de resolución se descubren tarde. Se conecta con Hardcover y POD y con Pruebas físicas y QA, donde se verifica el resultado real.
+
+**Evidencia sugerida:** Archivo interior y cubierta de un paperback con medidas calculadas y comprobadas
 
 ## Propósito
 Construir una competencia utilizable sobre **Paperback y POD**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0345](../0345/README.md) · [0347 →](../0347/README.md)
 
+**Bloque:** [15 · La Biblia y los textos sagrados como objeto histórico-literario](../../partes/15-la-biblia-y-los-textos-sagrados-como-objeto-historico-litera.md)
+
+## Qué se estudia en esta clase
+
+Se entrega una ficha comparada de dos ediciones de un mismo texto sagrado o de dos traducciones de un mismo pasaje. Debe incluir datos bibliográficos completos, texto de base declarado, criterio de traducción, aparato y notas, formato y público destinatario, con una conclusión descriptiva sin juicios de fe. Criterio de aceptación: cada afirmación tiene su fuente, se distingue dato de interpretación y se declara el uso de IA si lo hubo. Cuesta mantener la neutralidad. Se conecta con todas las clases del bloque y con la ficha bibliográfica de las partes de edición.
+
+**Evidencia sugerida:** Ficha comparada de dos ediciones con datos verificables, fuentes y conclusión descriptiva.
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: ficha comparada de dos ediciones**, dentro de la parte «La Biblia y los textos sagrados como objeto histórico-literario», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

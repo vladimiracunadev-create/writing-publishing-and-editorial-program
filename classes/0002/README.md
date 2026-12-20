@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0001](../0001/README.md) · [0003 →](../0003/README.md)
 
+**Bloque:** [01 · Fundamentos de lectura y escucha](../../partes/01-fundamentos-de-lectura-y-escucha.md)
+
+## Qué se estudia en esta clase
+
+Escuchar no es oír. La clase explica qué distingue a quien escucha activamente: sigue el hilo, anticipa, pregunta y retiene lo esencial. Un ejemplo práctico: oír una conferencia de veinte minutos y escribir después tres ideas principales sin mirar apuntes. Lo difícil suele ser sostener la atención cuando el tema no te atrae o cuando el ruido compite. Prepara el terreno para Lectura en voz alta y prosodia y para la parte 18, Oratoria y entrevista, donde escuchar bien es una herramienta de trabajo.
+
+**Evidencia sugerida:** Resumen de tres ideas de una charla escuchada, con una pregunta que quedó abierta.
+
 ## Propósito
 Construir una competencia utilizable sobre **Escucha activa y atención sostenida**, dentro de la parte «Fundamentos de lectura y escucha», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

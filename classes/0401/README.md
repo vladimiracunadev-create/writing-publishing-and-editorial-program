@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0400](../0400/README.md) · [0402 →](../0402/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿El orden de las partes sostiene lo que el libro promete? Esta clase trabaja capítulos, secuencia, ritmo, repeticiones y vacíos. Ejemplo: una novela cuyo giro principal aparece en el capítulo veinte cuando el lector ya lo sospecha desde el cinco; se propone adelantar pistas o reordenar. Cuesta porque exige mirar el libro entero y no la frase. Se apoya en Edición de desarrollo, se relaciona con Estructura de un libro de ficción y Estructura de un libro de no ficción de la parte 20, y precede a la edición de línea.
+
+**Evidencia sugerida:** Un mapa de capítulos con la propuesta de reordenación justificada.
 
 ## Propósito
 Construir una competencia utilizable sobre **Edición de estructura**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

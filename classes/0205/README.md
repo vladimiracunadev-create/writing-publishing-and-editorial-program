@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0204](../0204/README.md) · [0206 →](../0206/README.md)
 
+**Bloque:** [09 · Poesía y antipoesía](../../partes/09-poesia-y-antipoesia.md)
+
 **Roles que más usan esta parte:** [Poeta](../../roles/poeta.md)
+
+## Qué se estudia en esta clase
+
+¿Qué se puede decir en muy pocas palabras? Verás el haiku y el tanka japoneses, su relación con la estación y el instante, y cómo se adaptan al español, donde la cuenta silábica no es la misma. Ejemplo: escribir un haiku partiendo de una escena observada, sin explicar la emoción. Cuesta resistir la tentación de comentar lo que la imagen ya dice. Se apoya en Imagen y metáfora poética y anticipa la economía de Poesía visual y concreta.
+
+**Evidencia sugerida:** Seis poemas breves nacidos de observaciones reales, con la fecha y el lugar anotados.
 
 ## Propósito
 Construir una competencia utilizable sobre **Haiku, tanka y formas breves**, dentro de la parte «Poesía y antipoesía», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

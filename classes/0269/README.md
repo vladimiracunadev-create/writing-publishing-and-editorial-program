@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0268](../0268/README.md) · [0270 →](../0270/README.md)
 
+**Bloque:** [12 · Artículos, ensayo y no ficción](../../partes/12-articulos-ensayo-y-no-ficcion.md)
+
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md)
+
+## Qué se estudia en esta clase
+
+Es la clase que reúne todo el bloque. Entregas un ensayo de unas 3.000 palabras con tesis explícita, argumento ordenado, al menos ocho fuentes verificables, estilo de citación consistente, notas con función y bibliografía. Criterio de aceptación: una persona ajena debe poder localizar cada cita, y la tesis debe resumirse en una frase sin perder fidelidad. Se declara cualquier uso de IA. Cuesta cerrar a tiempo y mantener la coherencia del aparato. Retoma todas las clases anteriores.
+
+**Evidencia sugerida:** Ensayo final de 3.000 palabras, bibliografía, ficha de fuentes y declaración de procedencia.
 
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: ensayo de 3.000 palabras con aparato crítico**, dentro de la parte «Artículos, ensayo y no ficción», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

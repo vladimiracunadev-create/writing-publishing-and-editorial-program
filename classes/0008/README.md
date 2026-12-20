@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0007](../0007/README.md) · [0009 →](../0009/README.md)
 
+**Bloque:** [01 · Fundamentos de lectura y escucha](../../partes/01-fundamentos-de-lectura-y-escucha.md)
+
+## Qué se estudia en esta clase
+
+Un cuento y un informe piden contratos de lectura distintos. En ficción aceptas un mundo inventado y atiendes a voz, trama y personajes. En no ficción buscas afirmaciones que se puedan comprobar. La clase compara ambos modos con un mismo tema tratado en novela y en ensayo. Lo difícil es no exigir a la ficción lo que se exige a un informe, ni al revés. Se conecta con la parte 7, Narrativa, storytelling y personajes, y con la parte 12, Artículos, ensayo y no ficción.
+
+**Evidencia sugerida:** Tabla comparativa de dos lecturas (una ficción, una no ficción) con qué buscaste en cada una.
+
 ## Propósito
 Construir una competencia utilizable sobre **Lectura de ficción versus lectura de no ficción**, dentro de la parte «Fundamentos de lectura y escucha», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

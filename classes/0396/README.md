@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0395](../0395/README.md) · [0397 →](../0397/README.md)
 
+**Bloque:** [18 · Oratoria y entrevista](../../partes/18-oratoria-y-entrevista.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+Responde a cómo convertir una conversación hablada en un texto legible y fiel. Se transcribe con exactitud, se decide el nivel de limpieza, se reordena sin cambiar el sentido y se verifica contra el audio. Ejemplo: eliminar muletillas y repeticiones pero conservar una duda significativa. Cuesta editar sin manipular. Se conecta con Corrección y edición profesional, con Edición de no ficción: verificación y estructura y con Ética de la entrevista: consentimiento y citas. Declara el uso de IA en la transcripción.
+
+**Evidencia sugerida:** Transcripción completa, versión editada y registro de cambios con minutos del audio.
 
 ## Propósito
 Construir una competencia utilizable sobre **Transcribir y editar una entrevista**, dentro de la parte «Oratoria y entrevista», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

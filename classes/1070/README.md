@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 1069](../1069/README.md) · [1071 →](../1071/README.md)
 
+**Bloque:** [49 · Evaluación, portafolio y simuladores](../../partes/49-evaluacion-portafolio-y-simuladores.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Portafolio profesional del escritor**, dentro de la parte «Evaluación, portafolio y simuladores», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

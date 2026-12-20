@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0015](../0015/README.md) · [0017 →](../0017/README.md)
 
+**Bloque:** [02 · Fundamentos de escritura](../../partes/02-fundamentos-de-escritura.md)
+
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
+
+## Qué se estudia en esta clase
+
+Trata de cómo conseguir que escribir ocurra con regularidad, no solo cuando hay ganas. Una rutina viable es pequeña: por ejemplo, quince minutos a la misma hora, con una meta de tiempo y no de calidad. Se explica cómo elegir lugar, cómo registrar lo hecho y cómo recuperar el ritmo tras una semana perdida sin culparse. Lo difícil es sostener la constancia cuando falla la motivación. Se apoya en Hábito lector: tiempo, lugar y metas de la parte 1 y alimenta Portafolio inicial de escritura.
+
+**Evidencia sugerida:** Plan de rutina semanal y registro de dos semanas de práctica
 
 ## Propósito
 Construir una competencia utilizable sobre **Hábito de escritura y rutinas sostenibles**, dentro de la parte «Fundamentos de escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

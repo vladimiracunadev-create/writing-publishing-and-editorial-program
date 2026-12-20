@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0226](../0226/README.md) · [0228 →](../0228/README.md)
 
+**Bloque:** [10 · Humor y comedia](../../partes/10-humor-y-comedia.md)
+
+## Qué se estudia en esta clase
+
+Trata de escribir humor pensado para decirse en voz alta ante un público. El monólogo se apoya en la voz personal, en la repetición y en la reacción del público. Un ejemplo: un relato sobre una mudanza desastrosa con retornos al mismo detalle absurdo. Lo difícil es que lo escrito suene hablado y que aguante pausas. Se aprende a medir tiempos, a probar frente a gente y a reescribir con lo aprendido. Se conecta con Timing, ritmo y economía cómica y con Oratoria y entrevista.
+
+**Evidencia sugerida:** Monólogo de tres minutos con guion y registro de una prueba ante público.
+
 ## Propósito
 Construir una competencia utilizable sobre **Escribir monólogos y stand-up**, dentro de la parte «Humor y comedia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

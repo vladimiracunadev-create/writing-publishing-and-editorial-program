@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0013](../0013/README.md) · [0015 →](../0015/README.md)
 
+**Bloque:** [01 · Fundamentos de lectura y escucha](../../partes/01-fundamentos-de-lectura-y-escucha.md)
+
+## Qué se estudia en esta clase
+
+Proyecto de cierre. Reúnes lo aprendido en un diagnóstico de ti mismo como lector: qué tipo de lector eres según el momento, qué ritmos usas, qué soportes te sirven, qué vocabulario te falta, qué hábitos sostienes. Se entrega un documento de dos a tres páginas con evidencia (tu bitácora, tres fichas, un texto desmontado) y un plan de mejora a tres meses. Criterio de aceptación: cada afirmación sobre ti tiene un ejemplo concreto tomado de tus registros. Conecta con todas las clases anteriores y con la parte 2, Fundamentos de escritura.
+
+**Evidencia sugerida:** Documento de diagnóstico de dos a tres páginas con evidencia y plan de mejora a tres meses.
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: diagnóstico personal de lector**, dentro de la parte «Fundamentos de lectura y escucha», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0231](../0231/README.md) · [0233 →](../0233/README.md)
 
+**Bloque:** [11 · Periodismo](../../partes/11-periodismo.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+¿Qué distingue al periodismo de otras formas de contar? La clase define el oficio como la búsqueda, comprobación y difusión de información de interés público, con compromiso con la verdad y la verificación. Un ejemplo: un rumor en redes no es noticia hasta que alguien lo contrasta. Suele costar separar periodismo de comunicación institucional y de opinión. Explica su función social y sus límites, y es el punto de partida para Noticia: valor noticioso y pirámide invertida y para Ética, errores y rectificaciones.
+
+**Evidencia sugerida:** Definición propia del periodismo con tres ejemplos de qué sí lo es y qué no.
 
 ## Propósito
 Construir una competencia utilizable sobre **Qué es el periodismo y para qué sirve**, dentro de la parte «Periodismo», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

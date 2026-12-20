@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0094](../0094/README.md) · [0096 →](../0096/README.md)
 
+**Bloque:** [05 · Lectura crítica y comprensión](../../partes/05-lectura-critica-y-comprension.md)
+
 **Roles que más usan esta parte:** [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Crítico/a literario](../../roles/critico-literario.md)
+
+## Qué se estudia en esta clase
+
+Introduce cómo leer un contrato editorial: partes, objeto, derechos cedidos, territorio, duración, remuneración, plazos y cláusulas de salida. Ejemplo: leer un contrato de ejemplo y subrayar qué derechos se ceden y por cuánto tiempo. Cuesta el lenguaje jurídico y la tentación de firmar sin entender. Esta clase enseña a leer y a hacer preguntas; no es asesoría legal y depende de la ley aplicable. Se amplía en Propiedad intelectual y derechos (parte 36) y Autor profesional y negocio (parte 22).
+
+**Evidencia sugerida:** Resumen anotado de un contrato de ejemplo con preguntas para un profesional
 
 ## Propósito
 Construir una competencia utilizable sobre **Lectura de contratos y condiciones editoriales**, dentro de la parte «Lectura crítica y comprensión», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

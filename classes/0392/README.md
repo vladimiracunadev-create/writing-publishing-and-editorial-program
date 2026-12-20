@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0391](../0391/README.md) · [0393 →](../0393/README.md)
 
+**Bloque:** [18 · Oratoria y entrevista](../../partes/18-oratoria-y-entrevista.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+Responde a qué preguntar y cómo oír lo que contestan. Las preguntas abiertas generan relato, las cerradas confirman datos, las de seguimiento profundizan. Escuchar es notar lo que se dice, lo que se evita y lo que merece repreguntarse. Ejemplo: tras «fue difícil», preguntar «¿qué fue lo más difícil?». Cuesta soltar la guía para seguir lo que aparece. Se conecta con Fundamentos de lectura y escucha y con Entrevistar a autores.
+
+**Evidencia sugerida:** Lote de 20 preguntas clasificadas por tipo y una grabación de práctica con repreguntas marcadas.
 
 ## Propósito
 Construir una competencia utilizable sobre **Tipos de pregunta y escucha en entrevista**, dentro de la parte «Oratoria y entrevista», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

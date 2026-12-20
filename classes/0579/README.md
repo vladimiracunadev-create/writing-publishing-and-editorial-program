@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0578](../0578/README.md) · [0580 →](../0580/README.md)
 
+**Bloque:** [25 · Tipografía, diseño y producción física](../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+
 **Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md)
+
+## Qué se estudia en esta clase
+
+Pedir bien un presupuesto evita sorpresas. La clase enseña a elaborar una solicitud clara con especificaciones, tiradas alternativas, plazos y condiciones de pago, y a comparar cotizaciones sobre la misma base. Un ejemplo: dos imprentas parecen distintas hasta que se nota que una cotiza otro papel. Cuesta negociar sin sacrificar la calidad. Se conecta con Cálculo de costos de producción, la parte 37, La editorial como empresa y la parte 39.
+
+**Evidencia sugerida:** Solicitud de cotización con especificaciones y un cuadro comparativo de dos presupuestos.
 
 ## Propósito
 Construir una competencia utilizable sobre **Cotización y trato con imprentas**, dentro de la parte «Tipografía, diseño y producción física», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0070](../0070/README.md) · [0072 →](../0072/README.md)
 
+**Bloque:** [04 · Semántica, pragmática y registro](../../partes/04-semantica-pragmatica-y-registro.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md)
+
+## Qué se estudia en esta clase
+
+Un texto coherente tiene sentido global: cada parte aporta al conjunto y no se contradice. Un texto cohesionado está bien atado en su superficie: repeticiones, pronombres y conectores enlazan las frases. Pueden darse por separado: un texto puede estar muy cohesionado y ser incoherente, o al revés. La clase te da una lista de verificación para diagnosticar ambos problemas en un borrador y repararlos. Suele costar porque quien escribe «ve» la coherencia que tiene en la cabeza. Se retoma en Revisión por capas: estructura, escena, frase, de Oficio de escribir.
+
+**Evidencia sugerida:** Diagnóstico de un texto defectuoso en dos columnas, coherencia y cohesión, con su versión corregida.
 
 ## Propósito
 Construir una competencia utilizable sobre **Coherencia y cohesión textual**, dentro de la parte «Semántica, pragmática y registro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

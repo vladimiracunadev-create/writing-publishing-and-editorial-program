@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0946](../0946/README.md) · [0948 →](../0948/README.md)
 
+**Bloque:** [43 · Crítica y teoría literaria](../../partes/43-critica-y-teoria-literaria.md)
+
 **Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
 
 ## Propósito

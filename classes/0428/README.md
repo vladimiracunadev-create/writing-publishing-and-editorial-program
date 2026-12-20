@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0427](../0427/README.md) · [0429 →](../0429/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Qué se pone por escrito al trabajar por cuenta propia? Alcance del trabajo, plazos, pagos, número de revisiones, confidencialidad, créditos y qué ocurre si hay retrasos. Ejemplo: aclarar si una segunda ronda de correcciones está incluida. Depende de la ley aplicable; no es asesoría legal. Cuesta negociar sin sentirse incómodo. Se conecta con Tarifas, plazos y presupuesto del corrector y con Propiedad intelectual y derechos (parte 36).
+
+**Evidencia sugerida:** Un modelo de acuerdo de servicio con cláusulas explicadas, para revisión legal posterior.
 
 ## Propósito
 Construir una competencia utilizable sobre **Contratos y condiciones de trabajo freelance**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

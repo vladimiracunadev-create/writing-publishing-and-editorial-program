@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0050](../0050/README.md) · [0052 →](../0052/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Cuándo una palabra o construcción de otro idioma es aceptable? Se distinguen el barbarismo (forma incorrecta), el extranjerismo crudo, el adaptado y el calco semántico o sintáctico. Ejemplo: «realizar una reunión» en vez de «celebrar» es un calco, mientras que «fútbol» está adaptado. Cuesta decidir cuando el extranjerismo es de uso técnico del oficio, como «copyright». La clase enseña a usar el Diccionario panhispánico de dudas y la Fundéu. Se enlaza con Neologismos y préstamos.
+
+**Evidencia sugerida:** Glosario de veinte extranjerismos con la opción elegida y su fuente
 
 ## Propósito
 Construir una competencia utilizable sobre **Barbarismos, extranjerismos y calcos**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0523](../0523/README.md) · [0525 →](../0525/README.md)
 
+**Bloque:** [23 · Autopublicación y plataformas online](../../partes/23-autopublicacion-y-plataformas-online.md)
+
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
+## Qué se estudia en esta clase
+
+¿Dónde y en qué idioma se vende el libro? Se revisan derechos territoriales, tiendas por país, moneda, precios regionales y publicación de varias versiones lingüísticas. Ejemplo: vender en español para Latinoamérica y España con precios distintos. Cuesta respetar acuerdos de derechos previos y las diferencias de variedad del español. Se conecta con Variedades del español: Chile, Latinoamérica, España y con Localización, traducción e internacionalización.
+
+**Evidencia sugerida:** Mapa de territorios e idiomas con derechos disponibles y precios por región
 
 ## Propósito
 Construir una competencia utilizable sobre **Territorios e idiomas**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

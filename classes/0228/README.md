@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0227](../0227/README.md) · [0229 →](../0229/README.md)
 
+**Bloque:** [10 · Humor y comedia](../../partes/10-humor-y-comedia.md)
+
+## Qué se estudia en esta clase
+
+Plantea hasta dónde puede llegar el humor y a quién puede lastimar. No hay una regla única: depende del contexto, del público, de quién habla y de a quién apunta el chiste. Un ejemplo: una burla sobre el poder y una burla sobre un grupo vulnerable no son equivalentes aunque usen el mismo recurso. Lo difícil es separar la incomodidad útil del daño real. Aquí aprendes a hacerte preguntas antes de publicar. No es asesoría legal. Se conecta con Sátira política y social y con Ética, sostenibilidad y responsabilidad editorial.
+
+**Evidencia sugerida:** Lista de verificación ética aplicada a una pieza propia, con decisiones razonadas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Límites, ética y daño en el humor**, dentro de la parte «Humor y comedia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

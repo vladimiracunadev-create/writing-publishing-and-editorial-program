@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0512](../0512/README.md) · [0514 →](../0514/README.md)
 
+**Bloque:** [23 · Autopublicación y plataformas online](../../partes/23-autopublicacion-y-plataformas-online.md)
+
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo encuentra el lector un libro entre millones? La clase trabaja título, subtítulo, descripción, categorías, palabras clave y datos de serie, y muestra cómo cada plataforma los usa. Ejemplo: reescribir una descripción para que diga a quién sirve el libro desde la primera línea. Cuesta no engañar al lector con palabras clave ajenas al contenido, algo que las plataformas sancionan. Se conecta con Metadatos, identificadores y descubribilidad y con Reseñas, ranking y algoritmos.
+
+**Evidencia sugerida:** Ficha de metadatos completa con descripción, categorías y palabras clave justificadas
 
 ## Propósito
 Construir una competencia utilizable sobre **Metadatos y descubribilidad**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

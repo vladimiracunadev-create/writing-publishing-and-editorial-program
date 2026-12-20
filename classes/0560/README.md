@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0559](../0559/README.md) · [0561 →](../0561/README.md)
 
+**Bloque:** [25 · Tipografía, diseño y producción física](../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+
 **Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md)
+
+## Qué se estudia en esta clase
+
+¿De qué está hecha una letra y qué es una familia? La clase nombra las partes (asta, ojo, remate, altura de x, ascendente, descendente) y explica familia, estilo, peso y cuerpo. Un ejemplo: la altura de x grande hace que un cuerpo 10 parezca mayor que otro. Suele costar distinguir fuente de familia y estilo. Da el vocabulario para Clasificación tipográfica, Legibilidad y lectura continua y para hablar con quien diseña.
+
+**Evidencia sugerida:** Esquema rotulado de una letra y tabla de una familia con sus estilos y pesos.
 
 ## Propósito
 Construir una competencia utilizable sobre **Anatomía de la letra y familias tipográficas**, dentro de la parte «Tipografía, diseño y producción física», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

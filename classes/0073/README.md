@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0072](../0072/README.md) · [0074 →](../0074/README.md)
 
+**Bloque:** [04 · Semántica, pragmática y registro](../../partes/04-semantica-pragmatica-y-registro.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md)
+
+## Qué se estudia en esta clase
+
+Un texto es una unidad de comunicación; un discurso es ese texto situado en un contexto y con un propósito; un género discursivo es una forma estable que reconocemos: carta, reseña, contraportada, informe, cláusula. La clase te enseña a reconocer los rasgos típicos de cada género y a ver qué se espera de ti cuando escribes uno. Una solicitud de beca y un poema no se juzgan con los mismos criterios. Suele costar entender que romper un género es posible, pero solo si se conoce. Se continúa en Tipos de texto: narrar, describir, exponer, argumentar y en Géneros y tipos de libros.
+
+**Evidencia sugerida:** Ficha comparativa de cuatro géneros editoriales: propósito, estructura, registro y errores típicos.
 
 ## Propósito
 Construir una competencia utilizable sobre **Texto, discurso y género discursivo**, dentro de la parte «Semántica, pragmática y registro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

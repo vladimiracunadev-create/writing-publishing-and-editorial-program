@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0343](../0343/README.md) · [0345 →](../0345/README.md)
 
+**Bloque:** [15 · La Biblia y los textos sagrados como objeto histórico-literario](../../partes/15-la-biblia-y-los-textos-sagrados-como-objeto-historico-litera.md)
+
+## Qué se estudia en esta clase
+
+¿Qué cambia cuando el texto no es la Biblia? El Corán se transmitió con énfasis en la recitación y en la fijación de un texto; los Vedas, con una larga tradición oral y mnemotécnica; el Tripiṭaka, la colección de textos budistas, existe en varias tradiciones y lenguas. Cada caso plantea preguntas distintas de oralidad, canon, traducción y edición. Un ejemplo: comparar cómo cada tradición distingue texto, recitación y comentario. Cuesta evitar generalizaciones. Se conecta con Literatura india: Mahabharata, Ramayana y Panchatantra y Literatura persa y árabe, de la parte 14. Describir sin juzgar.
+
+**Evidencia sugerida:** Cuadro comparativo de tres tradiciones: transmisión, canon, lenguas y ediciones modernas, con fuentes.
+
 ## Propósito
 Construir una competencia utilizable sobre **Otros textos fundacionales: Corán, Vedas, Tripiṭaka**, dentro de la parte «La Biblia y los textos sagrados como objeto histórico-literario», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

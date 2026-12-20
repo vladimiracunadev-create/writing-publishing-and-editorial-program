@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0091](../0091/README.md) · [0093 →](../0093/README.md)
 
+**Bloque:** [05 · Lectura crítica y comprensión](../../partes/05-lectura-critica-y-comprension.md)
+
 **Roles que más usan esta parte:** [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Crítico/a literario](../../roles/critico-literario.md)
+
+## Qué se estudia en esta clase
+
+Muestra cómo registrar una lectura de modo reutilizable: datos bibliográficos completos, tema, resumen, citas con página, valoración y utilidad para un proyecto. Ejemplo: una ficha que permite, meses después, recordar por qué un ensayo importa para tu investigación. Cuesta ser breve sin perder lo esencial. Retoma la Bitácora de lectura y ficha de obra de la parte 1 con más rigor, y es insumo de Investigación y documentación (parte 33).
+
+**Evidencia sugerida:** Cinco fichas de lectura completas con cita y valoración fundamentada
 
 ## Propósito
 Construir una competencia utilizable sobre **Ficha de lectura profesional**, dentro de la parte «Lectura crítica y comprensión», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

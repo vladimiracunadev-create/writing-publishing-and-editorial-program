@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0506](../0506/README.md) · [0508 →](../0508/README.md)
 
+**Bloque:** [23 · Autopublicación y plataformas online](../../partes/23-autopublicacion-y-plataformas-online.md)
+
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se publica en Kindle Direct Publishing y qué reglas hay que respetar? Se recorre el flujo: cuenta, datos del libro, archivos, derechos, precio, revisión y publicación. Se leen las políticas de contenido, de calidad y de uso de IA, y se pesan ventajas (alcance, rapidez) frente a desventajas (dependencia de una sola plataforma, cambios de política). Ejemplo: un libro rechazado por contenido de baja calidad. Cuesta que las reglas cambian; hay que verificar vigencia. Se enlaza con Kindle y ebook.
+
+**Evidencia sugerida:** Ficha de plataforma KDP con políticas relevantes, fecha de consulta y riesgos anotados
 
 ## Propósito
 Construir una competencia utilizable sobre **Amazon KDP: flujo, políticas, ventajas y desventajas**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

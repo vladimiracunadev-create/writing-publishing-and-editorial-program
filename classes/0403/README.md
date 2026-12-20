@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0402](../0402/README.md) · [0404 →](../0404/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿El texto es correcto, coherente y adecuado a su público? La corrección de estilo ajusta léxico, sintaxis, registro y uniformidad, sin reescribir. Ejemplo: eliminar un gerundio de posterioridad («salió cerrando la puerta» cuando primero cerró y luego salió) o unificar «correo electrónico» y «e-mail». Cuesta decidir qué es error y qué es preferencia. Se apoya en Semántica, pragmática y registro (parte 4) y se enlaza con Uso de la hoja de estilo editorial, que registra las decisiones.
+
+**Evidencia sugerida:** Un texto corregido con lista de decisiones de estilo y su justificación.
 
 ## Propósito
 Construir una competencia utilizable sobre **Corrección de estilo**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

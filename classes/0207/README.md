@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0206](../0206/README.md) · [0208 →](../0208/README.md)
 
+**Bloque:** [09 · Poesía y antipoesía](../../partes/09-poesia-y-antipoesia.md)
+
 **Roles que más usan esta parte:** [Poeta](../../roles/poeta.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo rompieron las vanguardias con la tradición? Recorrerás tres movimientos, el creacionismo de Huidobro, el surrealismo y el ultraísmo, con sus manifiestos, sus técnicas como la escritura automática y su desconfianza en la lógica. Ejemplo: practicar una asociación libre y luego editarla con criterio. Cuesta distinguir ruptura real de mero desorden. Prepara Antipoesía: Nicanor Parra y su legado y Poesía chilena: Mistral, Neruda, Huidobro, De Rokha.
+
+**Evidencia sugerida:** Ficha comparativa de tres movimientos con un fragmento de ejercicio propio por cada uno.
 
 ## Propósito
 Construir una competencia utilizable sobre **Vanguardias: creacionismo, surrealismo, ultraísmo**, dentro de la parte «Poesía y antipoesía», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

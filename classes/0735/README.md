@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0734](../0734/README.md) · [0736 →](../0736/README.md)
 
+**Bloque:** [32 · IA aplicada al ecosistema editorial](../../partes/32-ia-aplicada-al-ecosistema-editorial.md)
+
 **Roles que más usan esta parte:** [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
 ## Propósito

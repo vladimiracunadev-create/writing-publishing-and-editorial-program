@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0234](../0234/README.md) · [0236 →](../0236/README.md)
 
+**Bloque:** [11 · Periodismo](../../partes/11-periodismo.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se consigue información útil de una persona? La clase explica la preparación, el guion flexible, las preguntas abiertas y de repregunta, y el cierre. Distingue entrevista informativa, de perfil y de declaraciones, y trata el consentimiento y la fidelidad de las citas. Un ejemplo: preguntar «¿qué pasó después?» en lugar de «¿fue difícil?». Suele costar escuchar y no leer el guion. Se conecta con la parte 18, Oratoria y entrevista, y con Perfil.
+
+**Evidencia sugerida:** Guion de entrevista, grabación o notas y una transcripción con tres citas verificadas.
 
 ## Propósito
 Construir una competencia utilizable sobre **Entrevista periodística**, dentro de la parte «Periodismo», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

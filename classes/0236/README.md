@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0235](../0235/README.md) · [0237 →](../0237/README.md)
 
+**Bloque:** [11 · Periodismo](../../partes/11-periodismo.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+La crónica cuenta un hecho en orden temporal, con voz del cronista y atención a la escena. A diferencia de la noticia, admite el ritmo, la descripción y el punto de vista, sin inventar. Un ejemplo: la jornada de una feria del libro contada desde el pasillo, con diálogos reales. Lo difícil es mantener la subjetividad sin falsear los hechos. Prepara para Reportaje y Periodismo narrativo y no ficción creativa.
+
+**Evidencia sugerida:** Crónica de unas 600 palabras sobre un hecho presenciado, con notas de campo adjuntas.
 
 ## Propósito
 Construir una competencia utilizable sobre **Crónica**, dentro de la parte «Periodismo», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

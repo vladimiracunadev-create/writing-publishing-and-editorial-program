@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0403](../0403/README.md) · [0405 →](../0405/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿La ortografía, la acentuación, la puntuación y la tipografía siguen la norma? Esta pasada trata tildes, mayúsculas, signos, comillas, rayas, espacios y cursivas. Ejemplo: distinguir «sino» de «si no», o usar raya de diálogo en vez de guion. Lo que cuesta es la atención sostenida y conocer los casos dudosos. Se conecta con Normas de la RAE y consultas lingüísticas y con Tipografía para correctores: comillas, rayas, espacios. Es el nivel más cercano a la prueba final.
+
+**Evidencia sugerida:** Un texto con ortografía y tipografía corregidas y un listado de dudas resueltas con fuente.
 
 ## Propósito
 Construir una competencia utilizable sobre **Corrección ortotipográfica**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

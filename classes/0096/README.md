@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0095](../0095/README.md) · [0097 →](../0097/README.md)
 
+**Bloque:** [05 · Lectura crítica y comprensión](../../partes/05-lectura-critica-y-comprension.md)
+
 **Roles que más usan esta parte:** [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Crítico/a literario](../../roles/critico-literario.md)
+
+## Qué se estudia en esta clase
+
+Enseña a leer y entender los informes que una editorial elabora sobre un original: resumen, análisis, valoración de mercado y recomendación. Ejemplo: contrastar dos informes sobre un mismo manuscrito y ver por qué recomiendan cosas distintas. Cuesta leer entre líneas el criterio editorial. Se conecta con Lectura de manuscritos ajenos y con el trabajo de comité de Editorial tradicional y cargos (parte 21).
+
+**Evidencia sugerida:** Análisis de dos informes de lectura con las diferencias explicadas
 
 ## Propósito
 Construir una competencia utilizable sobre **Lectura de informes de lectura editorial**, dentro de la parte «Lectura crítica y comprensión», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

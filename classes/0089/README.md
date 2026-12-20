@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0088](../0088/README.md) · [0090 →](../0090/README.md)
 
+**Bloque:** [05 · Lectura crítica y comprensión](../../partes/05-lectura-critica-y-comprension.md)
+
 **Roles que más usan esta parte:** [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Crítico/a literario](../../roles/critico-literario.md)
+
+## Qué se estudia en esta clase
+
+Explica que un libro es más que su texto principal. Prólogo, índice, notas, epígrafe, dedicatoria, solapa, contraportada y créditos orientan la lectura y dicen cómo se hizo la obra. Ejemplo: la página de créditos revela editorial, edición, ISBN y traductor. Cuesta saltarse estas partes por costumbre. Se relaciona con Metadatos, identificadores y descubribilidad (parte 27) y con la anatomía del libro de Construcción integral de un libro (parte 20).
+
+**Evidencia sugerida:** Inventario de los paratextos de un libro con la función de cada uno
 
 ## Propósito
 Construir una competencia utilizable sobre **Lectura de paratextos: prólogos, notas y epígrafes**, dentro de la parte «Lectura crítica y comprensión», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

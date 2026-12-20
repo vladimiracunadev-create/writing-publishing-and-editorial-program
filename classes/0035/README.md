@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0034](../0034/README.md) · [0036 →](../0036/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se acorta sin confundir? Se distinguen abreviatura (pág.), sigla (ONU), acrónimo (ovni) y símbolo (kg), y se ve cómo cada uno se escribe, se pluraliza y se lee. Ejemplo: las siglas no llevan -s en plural escrito: «las ONG». Cuesta separar lo que es abreviatura con punto de lo que es símbolo sin punto. En libros importa la coherencia: una lista de abreviaturas ayuda al lector. Se conecta con Mayúsculas y minúsculas y con Números, cifras y fechas, donde también abundan los símbolos.
+
+**Evidencia sugerida:** Lista de siglas y abreviaturas de un texto con la forma elegida y su plural
 
 ## Propósito
 Construir una competencia utilizable sobre **Abreviaturas, siglas y acrónimos**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

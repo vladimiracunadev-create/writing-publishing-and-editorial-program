@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0218](../0218/README.md) · [0220 →](../0220/README.md)
 
+**Bloque:** [10 · Humor y comedia](../../partes/10-humor-y-comedia.md)
+
+## Qué se estudia en esta clase
+
+Pregunta qué distingue unas formas cómicas de otras. La ironía dice una cosa para dar a entender otra; la parodia imita para exagerar; la sátira critica algo real mediante la burla; el absurdo rompe la lógica a propósito. Un ejemplo: elogiar un clima horrible con «qué día tan agradable» es ironía; reescribir un manual de instrucciones como si fuera un poema épico es parodia. Lo difícil es no confundirlas, porque suelen mezclarse. Se conecta con Sátira política y social y con Parodia y pastiche, que desarrollan cada una a fondo.
+
+**Evidencia sugerida:** Glosario ilustrado con un ejemplo propio y un ejemplo ajeno de cada tipo.
+
 ## Propósito
 Construir una competencia utilizable sobre **Tipos de humor: ironía, parodia, sátira, absurdo**, dentro de la parte «Humor y comedia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

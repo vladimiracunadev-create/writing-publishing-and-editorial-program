@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0519](../0519/README.md) · [0521 →](../0521/README.md)
 
+**Bloque:** [23 · Autopublicación y plataformas online](../../partes/23-autopublicacion-y-plataformas-online.md)
+
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se gana dinero cuando el lector paga una cuota y no por libro? La clase explica modelos por suscripción y por páginas leídas, su impacto en el ingreso por lectura y en la visibilidad. Ejemplo: comparar ingreso por venta frente a ingreso por páginas. Cuesta predecir el ingreso y que los modelos de pago cambian. Se conecta con KDP Select y exclusividad y con Reseñas, ranking y algoritmos.
+
+**Evidencia sugerida:** Simulación de ingreso por suscripción frente a venta directa con supuestos explícitos
 
 ## Propósito
 Construir una competencia utilizable sobre **Plataformas de lectura por suscripción**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

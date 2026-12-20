@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0036](../0036/README.md) · [0038 →](../0038/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Dónde respira el texto y dónde se separa una idea de otra? Se explica el punto y sus tipos, la coma en enumeraciones, incisos, vocativos y conectores, y el punto y coma como pausa intermedia. Ejemplo: «Mi hermano, que vive en Chile, llegó» no dice lo mismo que sin comas. Lo que más cuesta es la coma entre sujeto y verbo, que no debe ir. Anticipa Dos puntos, raya, paréntesis y comillas y la lectura de Oraciones largas, cortas y ritmo.
+
+**Evidencia sugerida:** Párrafo propio puntuado de dos formas distintas con explicación del cambio
 
 ## Propósito
 Construir una competencia utilizable sobre **Signos de puntuación: punto, coma y punto y coma**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

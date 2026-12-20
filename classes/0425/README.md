@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0424](../0424/README.md) · [0426 →](../0426/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se trata un texto con lenguaje inclusivo o temas delicados? La clase aborda criterios de claridad, respeto y coherencia, sin imponer una postura. Ejemplo: revisar si se usan términos ofensivos o estereotipos sin necesidad, y proponer alternativas. Hay debate en la comunidad hispanohablante y las normas académicas son parte del marco. Cuesta decidir con el autor y respetar la línea de la casa. Se conecta con Ética, sostenibilidad y responsabilidad editorial (parte 48).
+
+**Evidencia sugerida:** Una nota de criterios de lenguaje con ejemplos revisados y el acuerdo con el autor.
 
 ## Propósito
 Construir una competencia utilizable sobre **Corrección en lengua inclusiva y sensible**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

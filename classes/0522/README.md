@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0521](../0521/README.md) · [0523 →](../0523/README.md)
 
+**Bloque:** [23 · Autopublicación y plataformas online](../../partes/23-autopublicacion-y-plataformas-online.md)
+
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
+## Qué se estudia en esta clase
+
+¿Cuándo imprimir bajo demanda y cuándo hacer una tirada? Se compara el costo unitario, el riesgo de inventario, la calidad, los plazos y el acceso a librerías. Ejemplo: una tirada pequeña para presentación frente a POD para venta continua. Cuesta calcular el punto de equilibrio con datos reales. Se conecta con Precio, impresión y regalías y con Gestión de stock y reimpresiones en Cadena de suministro, distribución y ventas.
+
+**Evidencia sugerida:** Análisis de punto de equilibrio entre POD y tirada para un título
 
 ## Propósito
 Construir una competencia utilizable sobre **POD versus tirada**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

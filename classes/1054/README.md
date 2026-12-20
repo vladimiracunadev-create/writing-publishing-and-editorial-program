@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 1053](../1053/README.md) · [1055 →](../1055/README.md)
 
+**Bloque:** [48 · Ética, sostenibilidad y responsabilidad editorial](../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md)
+
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
 ## Propósito

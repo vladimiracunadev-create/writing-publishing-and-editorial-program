@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0097](../0097/README.md) · [0099 →](../0099/README.md)
 
+**Bloque:** [05 · Lectura crítica y comprensión](../../partes/05-lectura-critica-y-comprension.md)
+
 **Roles que más usan esta parte:** [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Crítico/a literario](../../roles/critico-literario.md)
+
+## Qué se estudia en esta clase
+
+Prueba de cierre del bloque. Se lee un texto nuevo y se responde por escrito: niveles de comprensión, tesis y argumentos, supuestos, sesgos, falacias, calidad de fuentes y lectura de un dato. Se evalúa con la rúbrica del programa. Lo que cuesta es sostener el análisis en un tiempo limitado. Sirve para decidir si pasas a las partes siguientes o repasas clases concretas, y retoma lo trabajado desde Niveles de comprensión: literal, inferencial, crítico.
+
+**Evidencia sugerida:** Prueba resuelta con rúbrica aplicada y plan de repaso si procede
 
 ## Propósito
 Construir una competencia utilizable sobre **Evaluación: comprensión crítica**, dentro de la parte «Lectura crítica y comprensión», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

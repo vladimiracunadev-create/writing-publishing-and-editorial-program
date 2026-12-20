@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0241](../0241/README.md) · [0243 →](../0243/README.md)
 
+**Bloque:** [11 · Periodismo](../../partes/11-periodismo.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+El periodismo de datos usa bases de datos y estadísticas como materia prima. La clase enseña a obtener datos, limpiarlos, preguntarles algo concreto y contarlos con claridad, incluida la visualización. Un ejemplo: analizar la cantidad de títulos publicados por año en un país con fuentes oficiales. Lo difícil es no confundir correlación con causa ni mostrar más de lo que los datos permiten. Se conecta con la parte 42, Datos, analítica y economía editorial.
+
+**Evidencia sugerida:** Hoja de datos limpia, una pregunta, un gráfico y una nota de método y límites.
 
 ## Propósito
 Construir una competencia utilizable sobre **Periodismo de datos**, dentro de la parte «Periodismo», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0575](../0575/README.md) · [0577 →](../0577/README.md)
 
+**Bloque:** [25 · Tipografía, diseño y producción física](../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+
 **Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md)
+
+## Qué se estudia en esta clase
+
+La preprensa prepara el archivo para la imprenta. La clase explica el sangrado, las marcas de corte, la zona de seguridad, el trapping o trazado, la imposición y el troquel. Un ejemplo: una imagen que no llega al borde deja una línea blanca tras el corte. Cuesta recordar márgenes de seguridad. Se conecta con Resolución, formatos de imagen y PDF/X, Pruebas de color y pruebas de máquina y Proyecto: especificación técnica para imprenta.
+
+**Evidencia sugerida:** Un archivo de cubierta con sangrado y marcas correctas y una lista de revisión de preprensa.
 
 ## Propósito
 Construir una competencia utilizable sobre **Preprensa: sangrado, trazado y troquel**, dentro de la parte «Tipografía, diseño y producción física», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

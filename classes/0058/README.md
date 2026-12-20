@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0057](../0057/README.md) · [0059 →](../0059/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se lleva un texto heterogéneo a un solo criterio? Se toma un texto con inconsistencias de ortografía, mayúsculas, números, comillas y estilo, y se normaliza con una hoja de decisiones. Ejemplo: unificar «e-book», «ebook» y «libro electrónico». Cuesta distinguir corregir de reescribir: la norma se aplica sin tocar la voz del autor. Se conecta con Errores frecuentes del español escrito y con la futura práctica de Corrección y edición profesional.
+
+**Evidencia sugerida:** Texto normalizado, hoja de decisiones y registro de cambios con criterio
 
 ## Propósito
 Construir una competencia utilizable sobre **Ejercicio de normalización de un texto**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

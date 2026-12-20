@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0381](../0381/README.md) · [0383 →](../0383/README.md)
 
+**Bloque:** [18 · Oratoria y entrevista](../../partes/18-oratoria-y-entrevista.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+Responde a cómo usar el cuerpo para que la voz se oiga, se entienda y no se canse. Se trabaja la respiración abdominal, el volumen, el ritmo, las pausas y la articulación. Ejemplo: leer un párrafo variando velocidad y pausas para ver cómo cambia su sentido. Cuesta el hábito de hablar muy rápido o con la voz tensa. Se vincula con Gestión del nervio escénico, porque respirar es la primera herramienta para calmarse, y con Audiolibro y oralidad.
+
+**Evidencia sugerida:** Grabación de un texto de un minuto con ejercicio de respiración y registro de pausas marcadas.
 
 ## Propósito
 Construir una competencia utilizable sobre **Voz, respiración y dicción**, dentro de la parte «Oratoria y entrevista», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

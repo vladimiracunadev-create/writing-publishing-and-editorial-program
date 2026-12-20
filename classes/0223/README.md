@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0222](../0222/README.md) · [0224 →](../0224/README.md)
 
+**Bloque:** [10 · Humor y comedia](../../partes/10-humor-y-comedia.md)
+
+## Qué se estudia en esta clase
+
+Distingue dos fuentes de risa: la situación (un malentendido, un enredo, una trampa de la que no se puede salir) y el personaje (una manía, una obsesión, una contradicción). Un ejemplo: una persona que se jacta de ser puntual y llega tarde a su propia boda genera comedia de personaje; dos personas que creen hablar del mismo asunto, y hablan de cosas distintas, generan comedia de situación. Lo difícil es mantener la lógica interna del enredo. Se conecta con Humor en la narrativa y con Guion, dramaturgia y escritura audiovisual.
+
+**Evidencia sugerida:** Esquema de una escena con el malentendido o la obsesión que mueve la comedia.
+
 ## Propósito
 Construir una competencia utilizable sobre **Comedia de situación y de personajes**, dentro de la parte «Humor y comedia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

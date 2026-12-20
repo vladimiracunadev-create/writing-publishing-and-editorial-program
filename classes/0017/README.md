@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0016](../0016/README.md) · [0018 →](../0018/README.md)
 
+**Bloque:** [02 · Fundamentos de escritura](../../partes/02-fundamentos-de-escritura.md)
+
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
+
+## Qué se estudia en esta clase
+
+Distingue tres estados de un texto que suelen confundirse. La escritura libre es escribir sin parar ni corregir, para encontrar ideas. El borrador es un primer intento ordenado, aún imperfecto. La versión es una etapa cerrada que podrías entregar. Un ejemplo: diez minutos de escritura libre sobre tu barrio, un borrador con tres ideas ordenadas y una versión pulida de un párrafo. Cuesta no corregir mientras se escribe. Prepara Proceso de escritura: planificar, escribir, revisar.
+
+**Evidencia sugerida:** Un texto en sus tres estados: escritura libre, borrador y versión
 
 ## Propósito
 Construir una competencia utilizable sobre **Escritura libre, borrador y versión**, dentro de la parte «Fundamentos de escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

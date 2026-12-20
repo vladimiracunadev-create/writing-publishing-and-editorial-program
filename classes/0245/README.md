@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0244](../0244/README.md) · [0246 →](../0246/README.md)
 
+**Bloque:** [11 · Periodismo](../../partes/11-periodismo.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+El estilo periodístico busca claridad, precisión y economía. La clase explica qué es un manual de estilo (reglas de redacción, uso de términos, citas, mayúsculas, siglas) y cómo se aplica. Un ejemplo: cómo escribir cifras, cargos y nombres propios de forma coherente en todo un medio. Cuesta aceptar la regla común sobre el gusto personal. Se conecta con la parte 19, Corrección y edición profesional, y con la parte 3, Lengua: gramática, ortografía y puntuación.
+
+**Evidencia sugerida:** Un mini manual de estilo de una página con diez reglas y ejemplos aplicados.
 
 ## Propósito
 Construir una competencia utilizable sobre **Estilo periodístico y manual de estilo**, dentro de la parte «Periodismo», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

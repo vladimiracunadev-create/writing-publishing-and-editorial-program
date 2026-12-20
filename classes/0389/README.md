@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0388](../0388/README.md) · [0390 →](../0390/README.md)
 
+**Bloque:** [18 · Oratoria y entrevista](../../partes/18-oratoria-y-entrevista.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+Responde a cómo participar en una discusión organizada y cómo conducirla. El debate exige tiempos, turnos y respeto a las reglas; el moderador cuida el ritmo, equilibra las intervenciones y devuelve el foco. Ejemplo: moderar un panel sobre autopublicación con tres invitados y preguntas del público. Cuesta intervenir sin imponer opinión. Se apoya en Argumentación oral y refutación y se conecta con Artículo de opinión y con Entrevistar a autores.
+
+**Evidencia sugerida:** Guía de moderación con reglas, tiempos, preguntas de arranque y plan para un invitado que acapara.
 
 ## Propósito
 Construir una competencia utilizable sobre **Debate y moderación**, dentro de la parte «Oratoria y entrevista», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

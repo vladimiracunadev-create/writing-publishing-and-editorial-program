@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0220](../0220/README.md) · [0222 →](../0222/README.md)
 
+**Bloque:** [10 · Humor y comedia](../../partes/10-humor-y-comedia.md)
+
+## Qué se estudia en esta clase
+
+Describe cómo se arma un chiste: una preparación que crea una expectativa, un remate que la rompe y, a veces, una vuelta final. Un ejemplo: preparas a la persona lectora para pensar que «el jefe» es una persona y el remate revela que es un gato. Lo que suele costar es esconder bien la información clave sin hacer trampa. Aprendes a señalar la preparación, el giro y el punto de quiebre, y a probar si el giro es justo. Se conecta con Timing, ritmo y economía cómica y con Humor en la narrativa, donde el chiste se integra en una historia.
+
+**Evidencia sugerida:** Tres chistes propios con la preparación, el giro y el remate marcados.
+
 ## Propósito
 Construir una competencia utilizable sobre **Estructura del chiste y del remate**, dentro de la parte «Humor y comedia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

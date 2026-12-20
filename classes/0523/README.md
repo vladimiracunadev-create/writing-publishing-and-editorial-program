@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0522](../0522/README.md) · [0524 →](../0524/README.md)
 
+**Bloque:** [23 · Autopublicación y plataformas online](../../partes/23-autopublicacion-y-plataformas-online.md)
+
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se comprueba que el libro impreso se ve como se diseñó? Se piden pruebas, se revisan márgenes, sangrado, lomo, color, corte, legibilidad y encuadernación, y se documentan defectos. Ejemplo: descubrir que el texto queda muy cerca del lomo. Cuesta pagar y esperar por una prueba, pero evita errores caros. Se conecta con Paperback y POD y con Auditoría prepublicación.
+
+**Evidencia sugerida:** Informe de prueba física con fotos, defectos detectados y correcciones aplicadas
 
 ## Propósito
 Construir una competencia utilizable sobre **Pruebas físicas y QA**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

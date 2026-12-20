@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0421](../0421/README.md) · [0423 →](../0423/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se corrige un texto para niños? Hay que cuidar vocabulario, longitud de frases, claridad, tipografía legible y la relación entre texto e imagen. Ejemplo: en un álbum ilustrado, una línea que se corta mal al pasar de página rompe la sorpresa. Cuesta no empobrecer el lenguaje ni sermonear. Conviene probar con lectores reales. Se conecta con Edición de libros ilustrados y álbumes (parte 47) y con Géneros y tipos de libros (parte 8).
+
+**Evidencia sugerida:** Un texto infantil corregido con nota sobre vocabulario, ritmo y relación con imágenes.
 
 ## Propósito
 Construir una competencia utilizable sobre **Corrección de literatura infantil**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

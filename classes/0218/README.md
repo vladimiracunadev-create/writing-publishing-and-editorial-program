@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0217](../0217/README.md) · [0219 →](../0219/README.md)
 
+**Bloque:** [10 · Humor y comedia](../../partes/10-humor-y-comedia.md)
+
+## Qué se estudia en esta clase
+
+Responde a la pregunta de por qué nos reímos. Presenta las tres familias clásicas: la incongruencia (algo no encaja con lo esperado), la superioridad (nos sentimos por encima de alguien) y el alivio (se descarga una tensión). Un ejemplo: un bibliotecario que pide silencio a gritos mezcla incongruencia y ligera superioridad. Cuesta aceptar que ninguna teoría lo explica todo; sirven como lentes, no como leyes. Aquí aprendes a elegir la lente adecuada para analizar un texto. Se conecta con Tipos de humor: ironía, parodia, sátira, absurdo, que baja la teoría a formas concretas, y con Límites, ética y daño en el humor, donde la superioridad se vuelve problema.
+
+**Evidencia sugerida:** Cuadro que clasifica diez textos cómicos según la teoría que mejor los explica.
+
 ## Propósito
 Construir una competencia utilizable sobre **Teorías del humor: incongruencia, superioridad, alivio**, dentro de la parte «Humor y comedia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

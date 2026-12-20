@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0198](../0198/README.md) · [0200 →](../0200/README.md)
 
+**Bloque:** [09 · Poesía y antipoesía](../../partes/09-poesia-y-antipoesia.md)
+
 **Roles que más usan esta parte:** [Poeta](../../roles/poeta.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se organiza un poema en el espacio y en el tiempo? Verás qué es un verso, cómo se agrupan en estrofas con nombre y cómo el ritmo nace de pausas, acentos y repeticiones. Un ejemplo: tomar cuatro líneas de un poema conocido y marcar dónde respira la voz. Lo difícil es separar el corte visual del ritmo oral. Prepara el terreno para Métrica española: medida y acentuación, que cuenta sílabas con precisión, y para Rima, asonancia y consonancia.
+
+**Evidencia sugerida:** Poema ajeno segmentado en versos y estrofas con las pausas marcadas.
 
 ## Propósito
 Construir una competencia utilizable sobre **Verso, estrofa y ritmo**, dentro de la parte «Poesía y antipoesía», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · — · [0002 →](../0002/README.md)
 
+**Bloque:** [01 · Fundamentos de lectura y escucha](../../partes/01-fundamentos-de-lectura-y-escucha.md)
+
+## Qué se estudia en esta clase
+
+¿Qué ocurre exactamente cuando lees? La clase separa tres niveles: decodificar (convertir signos en palabras), comprender (entender lo que el texto dice) e interpretar (decidir qué quiere decir y para qué). Un ejemplo: puedes leer en voz alta una cláusula de contrato sin errores y no haber comprendido sus consecuencias. Suele costar aceptar que se puede decodificar sin comprender. Sirve de mapa para el resto del bloque y se conecta con Desmontar un texto: estructura, voz y propósito y con la parte 5, Lectura crítica y comprensión.
+
+**Evidencia sugerida:** Un cuadro propio con los tres niveles ilustrados con fragmentos que hayas leído.
+
 ## Propósito
 Construir una competencia utilizable sobre **Qué es leer: decodificar, comprender, interpretar**, dentro de la parte «Fundamentos de lectura y escucha», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

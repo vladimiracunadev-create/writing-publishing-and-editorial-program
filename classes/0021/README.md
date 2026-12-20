@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0020](../0020/README.md) · [0022 →](../0022/README.md)
 
+**Bloque:** [02 · Fundamentos de escritura](../../partes/02-fundamentos-de-escritura.md)
+
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
+
+## Qué se estudia en esta clase
+
+Muestra cómo el mismo contenido se escribe distinto según a quién te diriges. El tono es la actitud (cercana, seria, irónica); el registro, el nivel de formalidad. Un ejemplo: avisar de un retraso a un amigo y al cliente de una editorial. Se enseña a elegir y mantener un registro sin saltar de uno a otro. Cuesta calibrar la formalidad cuando no conoces al lector. Se apoya en Por qué escribir y para quién y se amplía en Cortesía y registro formal e informal (parte 4).
+
+**Evidencia sugerida:** El mismo mensaje reescrito para tres destinatarios con el registro justificado
 
 ## Propósito
 Construir una competencia utilizable sobre **Tono, registro y destinatario**, dentro de la parte «Fundamentos de escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

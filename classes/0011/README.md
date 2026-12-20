@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0010](../0010/README.md) · [0012 →](../0012/README.md)
 
+**Bloque:** [01 · Fundamentos de lectura y escucha](../../partes/01-fundamentos-de-lectura-y-escucha.md)
+
+## Qué se estudia en esta clase
+
+Un hábito se construye con condiciones concretas, no con propósitos vagos. La clase propone fijar un horario realista, un lugar estable y una meta pequeña y medible, por ejemplo veinte minutos diarios o un libro al mes según tu vida. Un ejemplo: atar la lectura a una rutina que ya tienes, como el café de la mañana. Lo difícil es sostenerlo cuando falla un día; se explica cómo retomar sin culpa. Alimenta la Bitácora de lectura y ficha de obra.
+
+**Evidencia sugerida:** Plan de lectura de cuatro semanas con horario, lugar, meta y regla para días fallidos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Hábito lector: tiempo, lugar y metas**, dentro de la parte «Fundamentos de lectura y escucha», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

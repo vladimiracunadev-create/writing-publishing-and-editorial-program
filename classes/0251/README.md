@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0250](../0250/README.md) · [0252 →](../0252/README.md)
 
+**Bloque:** [11 · Periodismo](../../partes/11-periodismo.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+Una nota atraviesa varias manos antes de publicarse. La clase describe roles como reportero, editor de sección, corrector, fotógrafo, jefe de redacción y director, y el flujo desde la idea hasta la publicación y la actualización. Un ejemplo: una nota pasa de reportero a editor, a corrección y a publicación con revisión legal. Cuesta cumplir cierres y coordinar. Se conecta con la parte 21, Editorial tradicional y cargos, y con la parte 24, Software y producción editorial.
+
+**Evidencia sugerida:** Diagrama del flujo de una nota con responsables, plazos y puntos de control.
 
 ## Propósito
 Construir una competencia utilizable sobre **Redacción: roles y flujo de trabajo**, dentro de la parte «Periodismo», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0243](../0243/README.md) · [0245 →](../0245/README.md)
 
+**Bloque:** [11 · Periodismo](../../partes/11-periodismo.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+El titular, la bajada y el copete son la puerta del texto. La clase explica la función de cada uno: anunciar, ampliar y resumir. Distingue titular informativo de uno apelativo y alerta sobre el titular engañoso o clickbait. Un ejemplo: reescribir «Escándalo en la feria» como «La feria suspende 12 stands por falta de permisos», si el dato es verificable. Cuesta ser breve sin falsear. Se conecta con Periodismo digital y SEO y con Estilo periodístico y manual de estilo.
+
+**Evidencia sugerida:** Tres titulares con bajada y copete para una misma noticia, con una nota de cuál es más fiel.
 
 ## Propósito
 Construir una competencia utilizable sobre **Titulares, bajadas y copetes**, dentro de la parte «Periodismo», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

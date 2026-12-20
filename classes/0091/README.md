@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0090](../0090/README.md) · [0092 →](../0092/README.md)
 
+**Bloque:** [05 · Lectura crítica y comprensión](../../partes/05-lectura-critica-y-comprension.md)
+
 **Roles que más usan esta parte:** [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Crítico/a literario](../../roles/critico-literario.md)
+
+## Qué se estudia en esta clase
+
+Distingue tres productos escritos. El resumen reduce un texto fiel a su orden; la síntesis integra varios textos en una visión propia; la reseña informa y valora para un lector que decide si leer. Ejemplo: resumir un capítulo en cien palabras y reseñar una novela en trescientas. Cuesta mantener la fidelidad sin copiar. Se conecta con Claridad, concisión y precisión de la parte 2 y prepara Ficha de lectura profesional.
+
+**Evidencia sugerida:** Un resumen, una síntesis y una reseña breve de textos distintos
 
 ## Propósito
 Construir una competencia utilizable sobre **Resumen, síntesis y reseña breve**, dentro de la parte «Lectura crítica y comprensión», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

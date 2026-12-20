@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0062](../0062/README.md) · [0064 →](../0064/README.md)
 
+**Bloque:** [04 · Semántica, pragmática y registro](../../partes/04-semantica-pragmatica-y-registro.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md)
+
+## Qué se estudia en esta clase
+
+Una palabra con varios sentidos (polisemia) no es lo mismo que dos palabras distintas que suenan igual (homonimia), y ninguna de las dos es lo mismo que una frase ambigua. La clase da herramientas para reconocer cada caso y decidir cuándo conviene aclarar. «Vi al hombre con el telescopio» tiene dos lecturas; en una novela puede ser un juego, en unas instrucciones, un riesgo. Costará distinguir la ambigüedad léxica de la sintáctica, que se apoya en lo visto en Lengua: gramática, ortografía y puntuación. Conecta con Significado, sentido y referencia.
+
+**Evidencia sugerida:** Diez frases ambiguas con dos lecturas explícitas y una versión reescrita sin ambigüedad.
 
 ## Propósito
 Construir una competencia utilizable sobre **Polisemia y ambigüedad**, dentro de la parte «Semántica, pragmática y registro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

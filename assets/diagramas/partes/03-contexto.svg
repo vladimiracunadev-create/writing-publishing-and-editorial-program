@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 234" role="img">
+<title>Lugar del bloque 03 en el programa</title>
+<desc>Bloques previos recomendados, el bloque 03 y el bloque siguiente.</desc>
+<defs><marker id="fl2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cff"/></marker></defs>
+<rect width="900" height="234" rx="14" fill="#fbfaff" stroke="#7c5cff"/>
+<text x="24" y="38" font-size="20" font-weight="bold" fill="#2b1f6b" font-family="Helvetica,Arial,sans-serif">Lugar del bloque en el programa</text>
+<rect x="340" y="89.0" width="230" height="84" rx="12" fill="#ece6ff" stroke="#7c5cff" stroke-width="3"/>
+<text x="354" y="119.0" font-size="12" fill="#555" font-family="Helvetica,Arial,sans-serif">Este bloque · 03</text>
+<text x="354" y="139.0" font-size="14.5" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">Lengua: gramática,</text>
+<text x="354" y="156.0" font-size="14.5" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">ortografía y puntuación</text>
+<rect x="24" y="66" width="236" height="50" rx="9" fill="#dcebff" stroke="#1f6feb"/>
+<text x="34" y="84" font-size="11.5" fill="#555" font-family="Helvetica,Arial,sans-serif">Antes · 01</text>
+<text x="34" y="102" font-size="12.5" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">Fundamentos de lectura y escucha</text>
+<line x1="262" y1="91" x2="336" y2="131.0" stroke="#7c5cff" stroke-width="2" marker-end="url(#fl2)"/>
+<rect x="24" y="128" width="236" height="50" rx="9" fill="#dcebff" stroke="#1f6feb"/>
+<text x="34" y="146" font-size="11.5" fill="#555" font-family="Helvetica,Arial,sans-serif">Antes · 02</text>
+<text x="34" y="164" font-size="12.5" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">Fundamentos de escritura</text>
+<line x1="262" y1="153" x2="336" y2="131.0" stroke="#7c5cff" stroke-width="2" marker-end="url(#fl2)"/>
+<rect x="640" y="106.0" width="236" height="50" rx="9" fill="#d9f2e3" stroke="#2e8b57"/>
+<text x="650" y="124.0" font-size="11.5" fill="#555" font-family="Helvetica,Arial,sans-serif">Después · 04</text>
+<text x="650" y="142.0" font-size="12.5" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">Semántica, pragmática y registro</text>
+<line x1="572" y1="131.0" x2="636" y2="131.0" stroke="#7c5cff" stroke-width="2.5" marker-end="url(#fl2)"/>
+</svg>

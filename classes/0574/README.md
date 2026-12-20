@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0573](../0573/README.md) · [0575 →](../0575/README.md)
 
+**Bloque:** [25 · Tipografía, diseño y producción física](../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+
 **Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se imprime y cuándo conviene cada método? La clase compara offset (alta tirada, costo unitario bajo con preparación) y digital (sin placas, ideal para tiradas cortas), y explica el punto en que conviene cambiar. Un ejemplo: 300 ejemplares de un poemario suelen ser candidatos a digital. Cuesta calcular el punto de equilibrio. Se conecta con Impresión bajo demanda, Cotización y trato con imprentas y la parte 42, Datos, analítica y economía editorial.
+
+**Evidencia sugerida:** Comparación de costos entre offset y digital para tres tiradas con supuestos declarados.
 
 ## Propósito
 Construir una competencia utilizable sobre **Offset, digital y tirada corta**, dentro de la parte «Tipografía, diseño y producción física», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

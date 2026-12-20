@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0433](../0433/README.md) · [0435 →](../0435/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Puedes entregar un trabajo editorial completo sobre un original? Se elige un texto de unas veinte páginas y se entrega: informe de edición priorizado, texto corregido con cambios visibles, hoja de estilo y lista de verificación de datos. El criterio de aceptación es que otra persona pueda continuar el trabajo sin preguntarte nada. Cierra el bloque y reúne Informe de edición para el autor, Uso de la hoja de estilo editorial y Verificación de datos y citas.
+
+**Evidencia sugerida:** Paquete completo: informe, texto corregido, hoja de estilo y verificación de datos.
 
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: informe de edición completo**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

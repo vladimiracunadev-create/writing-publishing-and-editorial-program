@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0528](../0528/README.md) · [0530 →](../0530/README.md)
 
+**Bloque:** [23 · Autopublicación y plataformas online](../../partes/23-autopublicacion-y-plataformas-online.md)
+
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
+## Qué se estudia en esta clase
+
+¿Está el libro listo para salir? Se recorre una lista de verificación que cubre texto, corrección, archivos, portada, metadatos, identificadores, derechos de imágenes, precios, políticas de plataforma y pruebas físicas. Ejemplo: descubrir en la auditoría que falta el permiso de una imagen. Cuesta dedicar tiempo a revisar cuando uno quiere publicar. Integra Pruebas físicas y QA y Propiedad intelectual y derechos.
+
+**Evidencia sugerida:** Lista de verificación prepublicación completada y firmada con hallazgos resueltos
 
 ## Propósito
 Construir una competencia utilizable sobre **Auditoría prepublicación**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

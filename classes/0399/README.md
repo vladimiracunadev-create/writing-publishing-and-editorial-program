@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0398](../0398/README.md) · [0400 →](../0400/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Qué significa «editar» y por qué la palabra se usa para tareas tan distintas? La clase ordena el mapa: edición de desarrollo, de estructura, de línea, corrección de estilo, ortotipográfica y de pruebas, y muestra en qué orden suelen aplicarse. Ejemplo: en un libro de crónicas, mover capítulos es estructura, acortar una frase pesada es línea y arreglar una coma es corrección. Cuesta aceptar que no se corrige todo a la vez: mezclar niveles produce trabajo repetido. Prepara todo el bloque y conecta con Edición de desarrollo y con Corrección de pruebas.
+
+**Evidencia sugerida:** Un esquema propio de niveles de edición con ejemplos tomados de un texto real.
 
 ## Propósito
 Construir una competencia utilizable sobre **Qué es editar: tipos de edición**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

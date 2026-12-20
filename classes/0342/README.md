@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0341](../0341/README.md) · [0343 →](../0343/README.md)
 
+**Bloque:** [15 · La Biblia y los textos sagrados como objeto histórico-literario](../../partes/15-la-biblia-y-los-textos-sagrados-como-objeto-historico-litera.md)
+
+## Qué se estudia en esta clase
+
+¿Qué fue la Biblia de Gutenberg y por qué se estudia? Es uno de los primeros grandes libros impresos en Europa con tipos móviles, hacia mediados del siglo quince, en latín y en dos volúmenes. Interesa por su técnica, por su imitación de la caligrafía de manuscritos y por los ejemplares conservados, descritos en catálogos de bibliotecas. Un ejemplo: ver cómo el impresor dejó espacios para iniciales decoradas a mano. Cuesta separar el mito del dato. Se conecta con Incunables y primeros impresores y Gutenberg y la imprenta de tipos móviles, de la parte 41.
+
+**Evidencia sugerida:** Ficha de un ejemplar o facsímil: ubicación, rasgos materiales y fuente de cada dato.
+
 ## Propósito
 Construir una competencia utilizable sobre **Biblia de Gutenberg y la imprenta**, dentro de la parte «La Biblia y los textos sagrados como objeto histórico-literario», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0002](../0002/README.md) · [0004 →](../0004/README.md)
 
+**Bloque:** [01 · Fundamentos de lectura y escucha](../../partes/01-fundamentos-de-lectura-y-escucha.md)
+
+## Qué se estudia en esta clase
+
+¿Cuándo conviene leer despacio, cuándo saltar y cuándo volver atrás? La clase presenta tres modos y los asocia a propósitos. Leer rápido sirve para ubicar un tema o decidir si un libro vale la pena. Leer lento sirve para poesía, contratos o pruebas de imprenta. Releer sirve para ver lo que la primera vez se escapó. Suele costar renunciar a la idea de que más rápido siempre es mejor. Se conecta con Anotar, subrayar y registrar lo leído y con la corrección de pruebas de la parte 19.
+
+**Evidencia sugerida:** Tres fragmentos leídos a distinto ritmo, con nota de qué ganaste y perdiste en cada uno.
+
 ## Propósito
 Construir una competencia utilizable sobre **Lectura lenta, lectura rápida y relectura**, dentro de la parte «Fundamentos de lectura y escucha», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

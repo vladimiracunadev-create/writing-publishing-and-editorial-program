@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0082](../0082/README.md) · [0084 →](../0084/README.md)
 
+**Bloque:** [05 · Lectura crítica y comprensión](../../partes/05-lectura-critica-y-comprension.md)
+
 **Roles que más usan esta parte:** [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Crítico/a literario](../../roles/critico-literario.md)
+
+## Qué se estudia en esta clase
+
+Todo texto se escribe desde un lugar. Se aprende a ver qué se omite, qué adjetivos cargan la información, qué voces se citan y cuáles no, y qué intereses puede tener quien escribe. Ejemplo: comparar cómo dos medios titulan la misma noticia. Un sesgo no invalida un texto, pero obliga a leerlo con contexto. Cuesta ver el propio sesgo al leer. Se conecta con Connotación y denotación de la parte 4 y con Periodismo (parte 11).
+
+**Evidencia sugerida:** Análisis comparado de dos tratamientos de un mismo hecho
 
 ## Propósito
 Construir una competencia utilizable sobre **Detectar sesgos y posicionamiento del autor**, dentro de la parte «Lectura crítica y comprensión», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

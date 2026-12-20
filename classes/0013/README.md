@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0012](../0012/README.md) · [0014 →](../0014/README.md)
 
+**Bloque:** [01 · Fundamentos de lectura y escucha](../../partes/01-fundamentos-de-lectura-y-escucha.md)
+
+## Qué se estudia en esta clase
+
+Desmontar es abrir el texto como un mecanismo. La clase enseña a identificar su estructura (partes y orden), su voz (quién habla y con qué tono) y su propósito (qué busca provocar en el lector). Un ejemplo: una columna de opinión de 600 palabras reducida a un esquema de párrafos con la función de cada uno. Lo difícil es separar lo que el texto dice de lo que tú esperabas. Es la herramienta central de la parte 6, Oficio de escribir, y de la crítica y la edición posteriores.
+
+**Evidencia sugerida:** Esquema de un texto de tu elección con estructura, voz, propósito y una frase de evidencia por cada uno.
+
 ## Propósito
 Construir una competencia utilizable sobre **Desmontar un texto: estructura, voz y propósito**, dentro de la parte «Fundamentos de lectura y escucha», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

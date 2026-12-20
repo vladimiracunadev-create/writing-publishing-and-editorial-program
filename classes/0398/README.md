@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0397](../0397/README.md) · [0399 →](../0399/README.md)
 
+**Bloque:** [18 · Oratoria y entrevista](../../partes/18-oratoria-y-entrevista.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+Es la clase que reúne el bloque. Entregas una entrevista a una persona real, publicada en un medio o formato propio, con su dossier: objetivo, investigación previa, guía de preguntas, consentimiento firmado, grabación, transcripción, versión editada y registro de cambios. Criterio de aceptación: cada cita publicada debe coincidir con el audio y el entrevistado debe haber conocido el uso previsto. Se declara cualquier uso de IA. Retoma todo el bloque, desde preparar hasta publicar con ética.
+
+**Evidencia sugerida:** Entrevista publicada y dossier completo con consentimiento, transcripción, edición y declaración de procedencia.
 
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: entrevista publicada con dossier**, dentro de la parte «Oratoria y entrevista», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

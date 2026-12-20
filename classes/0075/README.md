@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0074](../0074/README.md) · [0076 →](../0076/README.md)
 
+**Bloque:** [04 · Semántica, pragmática y registro](../../partes/04-semantica-pragmatica-y-registro.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md)
+
+## Qué se estudia en esta clase
+
+Cada oficio tiene su vocabulario: en edición, «galerada», «colofón», «tirada» o «cuadernillo» designan cosas precisas. La clase distingue entre jerga, tecnicismo y término normalizado, y explica cómo se construye un glosario fiable. Verás cuándo conviene usar el término técnico y cuándo explicarlo, según quién lee. Lo difícil es mantener coherencia: si una vez dices «prueba» y otra «galerada», el lector no sabrá si hablas de lo mismo. Se vincula con Diccionarios, corpus y manuales de estilo y con la gestión de glosarios en la edición profesional.
+
+**Evidencia sugerida:** Glosario de 25 términos de un ámbito elegido, con definición propia y fuente consultada.
 
 ## Propósito
 Construir una competencia utilizable sobre **Léxico especializado y terminología**, dentro de la parte «Semántica, pragmática y registro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

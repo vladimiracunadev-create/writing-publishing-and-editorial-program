@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0018](../0018/README.md) · [0020 →](../0020/README.md)
 
+**Bloque:** [02 · Fundamentos de escritura](../../partes/02-fundamentos-de-escritura.md)
+
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
+
+## Qué se estudia en esta clase
+
+Explica las tres escalas del texto y cómo se construyen unas sobre otras. La frase expresa una idea completa; el párrafo reúne frases en torno a una sola idea principal; el texto organiza párrafos con un hilo. Un ejemplo: un párrafo sobre por qué leer, con una frase tema, dos de apoyo y una de cierre. Cuesta mantener una idea por párrafo y no mezclar varias. Es la base de Claridad, concisión y precisión y de la sintaxis de la parte 3.
+
+**Evidencia sugerida:** Tres párrafos de una sola idea cada uno, con su frase tema marcada
 
 ## Propósito
 Construir una competencia utilizable sobre **La frase, el párrafo y el texto**, dentro de la parte «Fundamentos de escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

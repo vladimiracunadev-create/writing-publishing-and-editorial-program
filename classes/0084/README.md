@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0083](../0083/README.md) · [0085 →](../0085/README.md)
 
+**Bloque:** [05 · Lectura crítica y comprensión](../../partes/05-lectura-critica-y-comprension.md)
+
 **Roles que más usan esta parte:** [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Crítico/a literario](../../roles/critico-literario.md)
+
+## Qué se estudia en esta clase
+
+Trata de errores de razonamiento que parecen válidos: ataque a la persona, falso dilema, generalización apresurada, apelación a la autoridad, pendiente resbaladiza. Ejemplo: «Es un autor exitoso, así que su opinión sobre edición debe ser correcta». Lo importante es describir el fallo con precisión y no usar la etiqueta como insulto. Cuesta distinguir un argumento débil de uno falaz. Se apoya en Inferencias y supuestos implícitos y prepara Evaluar fuentes y su fiabilidad.
+
+**Evidencia sugerida:** Catálogo de cinco falacias halladas en textos reales, con análisis
 
 ## Propósito
 Construir una competencia utilizable sobre **Falacias y razonamiento defectuoso**, dentro de la parte «Lectura crítica y comprensión», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

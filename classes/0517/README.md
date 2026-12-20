@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0516](../0516/README.md) · [0518 →](../0518/README.md)
 
+**Bloque:** [23 · Autopublicación y plataformas online](../../partes/23-autopublicacion-y-plataformas-online.md)
+
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se distribuye un ebook a muchas tiendas con un solo proceso? La clase estudia Draft2Digital como distribuidor que convierte y envía el archivo a varias tiendas y bibliotecas, y que cobra una comisión por venta. Ejemplo: subir un manuscrito en Word y obtener un EPUB listo. Cuesta controlar la calidad de la conversión automática. Se compara con otros agregadores y se conecta con Smashwords, Streetlib y otros agregadores y Distribución multicanal.
+
+**Evidencia sugerida:** Informe de prueba de conversión con revisión del EPUB generado
 
 ## Propósito
 Construir una competencia utilizable sobre **Draft2Digital**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

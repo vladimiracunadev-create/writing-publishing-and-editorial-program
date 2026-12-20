@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0511](../0511/README.md) · [0513 →](../0513/README.md)
 
+**Bloque:** [23 · Autopublicación y plataformas online](../../partes/23-autopublicacion-y-plataformas-online.md)
+
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
+## Qué se estudia en esta clase
+
+¿Qué archivo se sube a cada plataforma? Se comparan EPUB para ebook, PDF para interior de impresión y los archivos de cubierta, con sus requisitos técnicos. Ejemplo: un PDF con fuentes incrustadas y sin errores de sangrado. Cuesta que una plataforma acepte el archivo y aun así muestre defectos al lector. Se enseña a validar con herramientas y a revisar en vista previa. Se enlaza con Kindle y ebook y con Digital publishing, EPUB y accesibilidad.
+
+**Evidencia sugerida:** Paquete de archivos finales validados con informe de verificación
 
 ## Propósito
 Construir una competencia utilizable sobre **EPUB, PDF y archivos**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

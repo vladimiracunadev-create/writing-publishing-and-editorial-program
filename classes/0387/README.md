@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0386](../0386/README.md) · [0388 →](../0388/README.md)
 
+**Bloque:** [18 · Oratoria y entrevista](../../partes/18-oratoria-y-entrevista.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+Responde a cómo cambia el habla cuando no hay público presente sino un aparato. Ante el micrófono la voz es lo único que llega, así que se cuida la cercanía y el ritmo; ante la cámara, además, cuentan la mirada, el encuadre y el gesto. Ejemplo: grabar un anuncio de libro de 60 segundos mirando al lente. Cuesta hablar con naturalidad a un objeto. Se relaciona con Entrevista radial, podcast y televisiva y con Actuación para cámara de Escena, pantalla y producción de obras.
+
+**Evidencia sugerida:** Un video de un minuto y una grabación de audio del mismo texto, con comparación de ambos.
 
 ## Propósito
 Construir una competencia utilizable sobre **Hablar ante cámara y micrófono**, dentro de la parte «Oratoria y entrevista», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

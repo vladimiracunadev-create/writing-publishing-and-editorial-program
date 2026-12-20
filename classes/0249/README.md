@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0248](../0248/README.md) · [0250 →](../0250/README.md)
 
+**Bloque:** [11 · Periodismo](../../partes/11-periodismo.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+¿Qué haces cuando te equivocas o cuando un principio choca con otro? La clase presenta códigos deontológicos, el conflicto de intereses, la presunción de inocencia, la separación entre información y publicidad y la política de correcciones. Un ejemplo: publicar una rectificación visible, rápida y clara, sin esconder el error. Cuesta asumir el error. Se conecta con Derecho a la información y límites legales y con la parte 48, Ética, sostenibilidad y responsabilidad editorial.
+
+**Evidencia sugerida:** Caso resuelto de un dilema ético y un texto de rectificación para un error simulado.
 
 ## Propósito
 Construir una competencia utilizable sobre **Ética, errores y rectificaciones**, dentro de la parte «Periodismo», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

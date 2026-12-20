@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0017](../0017/README.md) · [0019 →](../0019/README.md)
 
+**Bloque:** [02 · Fundamentos de escritura](../../partes/02-fundamentos-de-escritura.md)
+
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
+
+## Qué se estudia en esta clase
+
+Presenta el proceso como tres actividades que se repiten, no como un camino recto. Planificar es decidir propósito, lector e ideas; escribir es producir texto; revisar es juzgarlo y mejorarlo. Por ejemplo, para una carta de reclamación planificas los hechos y lo que pides, escribes el cuerpo y revisas el tono. El error habitual es mezclar las tres a la vez y bloquearse. Se conecta con Escritura libre, borrador y versión, y se profundiza en Planificación en Oficio de escribir (parte 6).
+
+**Evidencia sugerida:** Mapa personal del proceso aplicado a un texto real de una página
 
 ## Propósito
 Construir una competencia utilizable sobre **Proceso de escritura: planificar, escribir, revisar**, dentro de la parte «Fundamentos de escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

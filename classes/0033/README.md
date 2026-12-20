@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0032](../0032/README.md) · [0034 →](../0034/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se decide entre letras que suenan igual? La clase organiza las grafías dudosas por familias de palabras y por reglas con excepciones, y enseña a razonar con la etimología y con palabras de la misma familia. Ejemplo: «hervir» y «hierba» llevan h, igual que sus derivados. Lo difícil es que muchas reglas tienen excepciones y la memoria visual falla. Se enseña a consultar el Diccionario de la lengua española antes de dudar dos veces. Apoya Errores frecuentes del español escrito y Ejercicio de normalización de un texto.
+
+**Evidencia sugerida:** Lista personal de grafías dudosas con regla o fuente para cada una
 
 ## Propósito
 Construir una competencia utilizable sobre **Ortografía: b/v, g/j, h, c/s/z, ll/y**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

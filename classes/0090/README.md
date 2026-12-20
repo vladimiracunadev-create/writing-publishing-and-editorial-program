@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0089](../0089/README.md) · [0091 →](../0091/README.md)
 
+**Bloque:** [05 · Lectura crítica y comprensión](../../partes/05-lectura-critica-y-comprension.md)
+
 **Roles que más usan esta parte:** [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Crítico/a literario](../../roles/critico-literario.md)
+
+## Qué se estudia en esta clase
+
+Enseña a leer dos obras a la luz una de la otra. Se eligen criterios (tema, estructura, voz, público) y se contrastan con evidencias concretas. Ejemplo: dos novelas sobre migración, comparadas por punto de vista y final. Lo difícil es no derivar en una lista de parecidos y diferencias sin conclusión. Se apoya en Lectura de ficción versus lectura de no ficción de la parte 1 y prepara Resumen, síntesis y reseña breve.
+
+**Evidencia sugerida:** Cuadro comparativo de dos obras con una conclusión argumentada
 
 ## Propósito
 Construir una competencia utilizable sobre **Lectura comparada de dos obras**, dentro de la parte «Lectura crítica y comprensión», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

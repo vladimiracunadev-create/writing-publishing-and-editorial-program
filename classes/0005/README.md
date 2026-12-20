@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0004](../0004/README.md) · [0006 →](../0006/README.md)
 
+**Bloque:** [01 · Fundamentos de lectura y escucha](../../partes/01-fundamentos-de-lectura-y-escucha.md)
+
+## Qué se estudia en esta clase
+
+Entiendes un texto en la medida en que conoces sus palabras y las ideas que hay detrás. La clase muestra cómo el vocabulario y los conocimientos previos funcionan como un andamio: dos personas leen el mismo párrafo sobre imprenta y una entiende «tipo móvil» y la otra no. Aprenderás a detectar palabras que bloquean, a inferirlas por contexto y a buscarlas con criterio. Lo difícil es no saltarse lo que no se entiende. Se conecta con la parte 4, Semántica, pragmática y registro, y con Lectura en lengua materna y en segunda lengua.
+
+**Evidencia sugerida:** Lista de veinte palabras nuevas de una lectura, con significado por contexto y verificación en diccionario.
+
 ## Propósito
 Construir una competencia utilizable sobre **Vocabulario y mundo conceptual del lector**, dentro de la parte «Fundamentos de lectura y escucha», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0259](../0259/README.md) · [0261 →](../0261/README.md)
 
+**Bloque:** [12 · Artículos, ensayo y no ficción](../../partes/12-articulos-ensayo-y-no-ficcion.md)
+
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md)
+
+## Qué se estudia en esta clase
+
+Responde a cómo se ordena un informe de investigación para que otro pueda juzgarlo y replicarlo. IMRyD significa introducción, métodos, resultados y discusión. Cada parte responde una pregunta: qué se preguntó, cómo se averiguó, qué se halló y qué significa. Ejemplo: un estudio sobre hábitos de lectura de estudiantes, con muestra, instrumento y límites declarados. Cuesta mantener los resultados separados de su interpretación. Es la base de Publicación científica y editorial académica y se entiende mejor tras Tesis, argumento y estructura.
+
+**Evidencia sugerida:** Esquema IMRyD de un estudio imaginario o real, con una oración que resuma cada sección.
 
 ## Propósito
 Construir una competencia utilizable sobre **Artículo científico: estructura IMRyD**, dentro de la parte «Artículos, ensayo y no ficción», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

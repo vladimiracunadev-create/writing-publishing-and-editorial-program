@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0003](../0003/README.md) · [0005 →](../0005/README.md)
 
+**Bloque:** [01 · Fundamentos de lectura y escucha](../../partes/01-fundamentos-de-lectura-y-escucha.md)
+
+## Qué se estudia en esta clase
+
+No todos leemos con el mismo fin. La clase describe cuatro perfiles: el lector curioso, que explora; el estudiante, que debe retener; el crítico, que evalúa; y el profesional, que lee para producir algo (corregir, editar, traducir). Un ejemplo: la misma novela la lee distinto quien disfruta del viaje y quien debe redactar un informe de lectura. Lo que cuesta es reconocer que cambias de perfil según el encargo. Se conecta con Proyecto: diagnóstico personal de lector y con la parte 34, Psicología del lector.
+
+**Evidencia sugerida:** Mapa personal que ubica tus lecturas recientes en uno o más de los cuatro perfiles.
+
 ## Propósito
 Construir una competencia utilizable sobre **Tipos de lector: curioso, estudiante, crítico, profesional**, dentro de la parte «Fundamentos de lectura y escucha», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

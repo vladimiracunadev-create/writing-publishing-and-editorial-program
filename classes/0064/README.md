@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0063](../0063/README.md) · [0065 →](../0065/README.md)
 
+**Bloque:** [04 · Semántica, pragmática y registro](../../partes/04-semantica-pragmatica-y-registro.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md)
+
+## Qué se estudia en esta clase
+
+Además de lo que una palabra nombra (denotación), carga asociaciones, valoraciones y emociones (connotación). «Delgado», «flaco» y «esbelto» denotan algo parecido, pero connotan cosas muy distintas. En un texto informativo conviene vigilar la connotación para no sesgar; en uno literario se usa a propósito. Esta clase te entrena a leer con las dos capas y a elegir la palabra según el efecto que buscas. Suele costar porque las connotaciones varían entre países y generaciones. Es previa a Figuras retóricas y su función y a Ironía, sarcasmo y humor verbal.
+
+**Evidencia sugerida:** Texto neutral reescrito en tres tonos mediante cambio de léxico, con comentario de cada elección.
 
 ## Propósito
 Construir una competencia utilizable sobre **Denotación y connotación**, dentro de la parte «Semántica, pragmática y registro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

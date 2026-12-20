@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0262](../0262/README.md) · [0264 →](../0264/README.md)
 
+**Bloque:** [12 · Artículos, ensayo y no ficción](../../partes/12-articulos-ensayo-y-no-ficcion.md)
+
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md)
+
+## Qué se estudia en esta clase
+
+Responde a cómo argumentar combinando imagen y texto. En un fotoensayo la secuencia de imágenes sostiene la tesis y el texto guía, contextualiza o contrasta. Ejemplo: seis fotografías de fachadas de librerías con pies breves que muestren una transformación del barrio. Cuesta que las imágenes dejen de ser ilustración y se conviertan en argumento, y obtener permisos de uso. Se relaciona con Tipografía, diseño y producción física y con Propiedad intelectual y derechos, por los derechos de imagen.
+
+**Evidencia sugerida:** Fotoensayo de 6 a 10 imágenes con secuencia justificada, pies de foto y registro de permisos.
 
 ## Propósito
 Construir una competencia utilizable sobre **Ensayo visual y fotoensayo**, dentro de la parte «Artículos, ensayo y no ficción», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0092](../0092/README.md) · [0094 →](../0094/README.md)
 
+**Bloque:** [05 · Lectura crítica y comprensión](../../partes/05-lectura-critica-y-comprension.md)
+
 **Roles que más usan esta parte:** [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Crítico/a literario](../../roles/critico-literario.md)
+
+## Qué se estudia en esta clase
+
+Trata de leer en conjunto. Se diseñan preguntas abiertas, se modera para que hablen todos y se cuida que la discusión parta del texto y no de impresiones sueltas. Ejemplo: preparar cinco preguntas sobre una novela corta y dirigir una sesión de cuarenta minutos. Cuesta escuchar posturas distintas sin zanjarlas. Se conecta con Feedback: pedirlo, recibirlo y usarlo de la parte 2 y con la comunidad lectora de Marketing del libro y comunidad (parte 40).
+
+**Evidencia sugerida:** Guía de discusión con preguntas y registro de la sesión realizada
 
 ## Propósito
 Construir una competencia utilizable sobre **Club de lectura y discusión guiada**, dentro de la parte «Lectura crítica y comprensión», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

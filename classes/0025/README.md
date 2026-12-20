@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0024](../0024/README.md) · [0026 →](../0026/README.md)
 
+**Bloque:** [02 · Fundamentos de escritura](../../partes/02-fundamentos-de-escritura.md)
+
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
+
+## Qué se estudia en esta clase
+
+Defiende que se aprende a escribir observando cómo escriben otros. Copiar un párrafo ayuda a notar el ritmo; imitar su estructura con otro contenido enseña la forma; transformarlo lo lleva a tu voz. Un ejemplo: copiar el arranque de un cuento, imitarlo con tu propia escena y luego cambiarlo. Lo delicado es distinguir ejercicio de plagio, por eso se cita siempre la fuente. Se apoya en lo leído en la parte 1 y enlaza con Ética básica: autoría, citas y plagio.
+
+**Evidencia sugerida:** Un modelo copiado, una imitación y una transformación, con la fuente citada
 
 ## Propósito
 Construir una competencia utilizable sobre **Copiar, imitar y transformar: aprendizaje por modelos**, dentro de la parte «Fundamentos de escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

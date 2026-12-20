@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0047](../0047/README.md) · [0049 →](../0049/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Quién hace la acción y cuánto importa decirlo? Se compara la voz activa con la pasiva perifrástica, la pasiva refleja con «se» y las oraciones impersonales. Ejemplo: «Se vendieron mil ejemplares» frente a «Se vende libros», error de concordancia. Cuesta el abuso de pasivas en textos administrativos y la confusión entre pasiva refleja e impersonal. Se apoya en Sintaxis de la oración simple y mejora la claridad trabajada en Fundamentos de escritura.
+
+**Evidencia sugerida:** Texto administrativo reescrito en voz activa con lista de cambios y criterios
 
 ## Propósito
 Construir una competencia utilizable sobre **Voz activa, voz pasiva y construcciones impersonales**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

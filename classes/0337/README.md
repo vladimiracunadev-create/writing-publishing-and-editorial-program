@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0336](../0336/README.md) · [0338 →](../0338/README.md)
 
+**Bloque:** [15 · La Biblia y los textos sagrados como objeto histórico-literario](../../partes/15-la-biblia-y-los-textos-sagrados-como-objeto-historico-litera.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo sabemos qué decía un texto si solo conservamos copias tardías con diferencias? La crítica textual compara manuscritos, agrupa variantes y propone la lectura más probable según criterios explícitos, como la antigüedad del testimonio o la lectura más difícil. Un ejemplo: dos códices difieren en una palabra y el editor anota la variante al pie. Cuesta entender que variante no significa falsificación: la mayoría son errores de copia menores. Se conecta con Orígenes: tablillas, rollos y papiros y con Códice y libro manuscrito, de la parte 41, y con Aparato crítico y ediciones de estudio.
+
+**Evidencia sugerida:** Tabla de tres variantes de un pasaje con testimonios, tipo de cambio y decisión editorial.
+
 ## Propósito
 Construir una competencia utilizable sobre **Manuscritos antiguos y crítica textual**, dentro de la parte «La Biblia y los textos sagrados como objeto histórico-literario», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

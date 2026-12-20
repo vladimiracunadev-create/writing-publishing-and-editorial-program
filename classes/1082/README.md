@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 1081](../1081/README.md) · [1083 →](../1083/README.md)
 
+**Bloque:** [50 · Carrera, innovación y proyecto final](../../partes/50-carrera-innovacion-y-proyecto-final.md)
+
 **Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
 ## Propósito

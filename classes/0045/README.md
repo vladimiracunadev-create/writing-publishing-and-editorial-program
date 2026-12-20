@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0044](../0044/README.md) · [0046 →](../0046/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se combinan varias oraciones en una? Se estudian la coordinación, la subordinación y la yuxtaposición, con subordinadas sustantivas, adjetivas y adverbiales. Ejemplo: «Dijo que vendría cuando terminara» contiene dos subordinadas encadenadas. Cuesta controlar la longitud y no perder el hilo del sujeto. Es la base para detectar oraciones enredadas y se enlaza con Oraciones largas, cortas y ritmo y con Queísmo, dequeísmo, laísmo, leísmo y loísmo.
+
+**Evidencia sugerida:** Oración larga real descompuesta en cláusulas y reescrita en dos versiones claras
 
 ## Propósito
 Construir una competencia utilizable sobre **Sintaxis de la oración compuesta**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0576](../0576/README.md) · [0578 →](../0578/README.md)
 
+**Bloque:** [25 · Tipografía, diseño y producción física](../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+
 **Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md)
+
+## Qué se estudia en esta clase
+
+Antes de imprimir toda la tirada se comprueba cómo saldrá. La clase distingue pruebas de pantalla, pruebas de color certificadas (contract proof) y pruebas de máquina, y explica qué se aprueba en cada una. Un ejemplo: aprobar la prueba firmada para respaldar un reclamo si el resultado difiere. Cuesta saber qué mirar. Se conecta con Color: RGB, CMYK y Pantone y con Autopsia de un libro físico defectuoso.
+
+**Evidencia sugerida:** Hoja de aprobación de prueba con lista de puntos revisados y firma o fecha.
 
 ## Propósito
 Construir una competencia utilizable sobre **Pruebas de color y pruebas de máquina**, dentro de la parte «Tipografía, diseño y producción física», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

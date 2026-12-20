@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0197](../0197/README.md) · [0199 →](../0199/README.md)
 
+**Bloque:** [09 · Poesía y antipoesía](../../partes/09-poesia-y-antipoesia.md)
+
 **Roles que más usan esta parte:** [Poeta](../../roles/poeta.md)
+
+## Qué se estudia en esta clase
+
+¿Qué distingue un poema de un texto en prosa cortado en líneas? La clase presenta varias definiciones históricas, desde la que pone el acento en el ritmo hasta la que lo pone en la intensidad del lenguaje, y muestra que ninguna cierra el debate. Compararás un poema, un aviso publicitario y un párrafo narrativo para ver qué rasgos se repiten. Suele costar aceptar que no hay una respuesta única. Sirve de base para Verso, estrofa y ritmo y para Verso libre y prosa poética, donde el límite entre géneros vuelve a ponerse a prueba.
+
+**Evidencia sugerida:** Texto breve que defiende una definición de poesía con tres ejemplos comparados.
 
 ## Propósito
 Construir una competencia utilizable sobre **Qué es poesía: definiciones y debates**, dentro de la parte «Poesía y antipoesía», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

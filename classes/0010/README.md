@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0009](../0009/README.md) · [0011 →](../0011/README.md)
 
+**Bloque:** [01 · Fundamentos de lectura y escucha](../../partes/01-fundamentos-de-lectura-y-escucha.md)
+
+## Qué se estudia en esta clase
+
+Leer en otro idioma exige más recursos: vocabulario, gramática y referencias culturales. La clase explica estrategias para no ahogarse: leer por gist primero, inferir palabras, usar diccionario con moderación y releer. Un ejemplo: un artículo en inglés sobre derechos de autor, leído en dos pasadas. Suele costar la paciencia y el miedo a no entenderlo todo. Es útil para la parte 31, Localización, traducción e internacionalización, y para consultar fuentes que no están en tu lengua.
+
+**Evidencia sugerida:** Resumen en español de un texto breve en otra lengua, con las palabras clave que te frenaron.
+
 ## Propósito
 Construir una competencia utilizable sobre **Lectura en lengua materna y en segunda lengua**, dentro de la parte «Fundamentos de lectura y escucha», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

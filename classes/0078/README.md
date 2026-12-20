@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0077](../0077/README.md) · [0079 →](../0079/README.md)
 
+**Bloque:** [05 · Lectura crítica y comprensión](../../partes/05-lectura-critica-y-comprension.md)
+
 **Roles que más usan esta parte:** [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Crítico/a literario](../../roles/critico-literario.md)
+
+## Qué se estudia en esta clase
+
+Enseña a separar de qué trata un texto, qué afirma y con qué razones. La idea principal resume el contenido; la tesis es la afirmación que el autor defiende; los argumentos son las razones que la sostienen. Ejemplo: en una columna sobre bibliotecas, la tesis es que deben ampliar horarios y los argumentos son datos de uso y comparaciones. Cuesta no confundir tema con tesis. Prepara Estructura textual y organizadores y Lectura de textos argumentativos.
+
+**Evidencia sugerida:** Esquema de un texto con idea principal, tesis y argumentos numerados
 
 ## Propósito
 Construir una competencia utilizable sobre **Idea principal, tesis y argumentos**, dentro de la parte «Lectura crítica y comprensión», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

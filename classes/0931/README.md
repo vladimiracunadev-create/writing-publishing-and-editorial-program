@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0930](../0930/README.md) · [0932 →](../0932/README.md)
 
+**Bloque:** [42 · Datos, analítica y economía editorial](../../partes/42-datos-analitica-y-economia-editorial.md)
+
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
 ## Propósito

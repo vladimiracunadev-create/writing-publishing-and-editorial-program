@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0861](../0861/README.md) · [0863 →](../0863/README.md)
 
+**Bloque:** [38 · Dirección y gerencia editorial](../../partes/38-direccion-y-gerencia-editorial.md)
+
 **Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
 
 ## Propósito

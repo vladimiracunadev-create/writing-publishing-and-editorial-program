@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0562](../0562/README.md) · [0564 →](../0564/README.md)
 
+**Bloque:** [25 · Tipografía, diseño y producción física](../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+
 **Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md)
+
+## Qué se estudia en esta clase
+
+No se elige la misma letra para todo. La clase explica cómo escoger y combinar tipografías para el cuerpo de texto, los títulos, las notas al pie, los pies de foto y las citas. Un ejemplo: una romana para el texto y un palo seco para los pies de foto, con pocos pesos para mantener sobriedad. Cuesta limitar la cantidad de familias. Se conecta con Jerarquías y estilos de párrafo y con la parte 28 cuando hay aparato crítico o notas.
+
+**Evidencia sugerida:** Hoja de estilos tipográficos con familia, cuerpo y uso para cinco elementos del libro.
 
 ## Propósito
 Construir una competencia utilizable sobre **Tipografía para texto, títulos y notas**, dentro de la parte «Tipografía, diseño y producción física», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

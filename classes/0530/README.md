@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0529](../0529/README.md) · [0531 →](../0531/README.md)
 
+**Bloque:** [23 · Autopublicación y plataformas online](../../partes/23-autopublicacion-y-plataformas-online.md)
+
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
+## Qué se estudia en esta clase
+
+Entrega un plan completo de autopublicación para un título real o simulado. Debe incluir decisión de formatos, identificadores, archivos finales, metadatos, precios y regalías, canales, territorios, tratamiento fiscal, plan de reseñas y calendario. Criterio de aceptación: cada decisión justificada con la política oficial consultada y fecha, auditoría prepublicación aprobada y prueba física documentada. Cuesta no omitir los costos ocultos. Usa todo lo visto desde Autopublicación: panorama y decisiones.
+
+**Evidencia sugerida:** Dossier de autopublicación con plan, archivos, auditoría y calendario de lanzamiento
 
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto de autopublicación**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

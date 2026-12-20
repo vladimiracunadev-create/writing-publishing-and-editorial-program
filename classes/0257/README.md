@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0256](../0256/README.md) · [0258 →](../0258/README.md)
 
+**Bloque:** [12 · Artículos, ensayo y no ficción](../../partes/12-articulos-ensayo-y-no-ficcion.md)
+
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md)
+
+## Qué se estudia en esta clase
+
+Responde a cómo discutir una obra o una teoría con evidencia y mesura. El ensayo crítico evalúa; el académico además se inserta en una conversación previa de especialistas y la cita. Ejemplo: sostener que una novela reformula el motivo del viaje, apoyándose en pasajes y en dos lecturas críticas anteriores. Cuesta distinguir el resumen del análisis y no atribuir al autor lo que es interpretación tuya. Se conecta con Crítica y teoría literaria y con Citas, referencias y bibliografía.
+
+**Evidencia sugerida:** Ensayo breve con pregunta de investigación, estado de la cuestión en un párrafo y análisis citado.
 
 ## Propósito
 Construir una competencia utilizable sobre **Ensayo crítico y académico**, dentro de la parte «Artículos, ensayo y no ficción», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

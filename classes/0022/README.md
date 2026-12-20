@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0021](../0021/README.md) · [0023 →](../0023/README.md)
 
+**Bloque:** [02 · Fundamentos de escritura](../../partes/02-fundamentos-de-escritura.md)
+
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
+
+## Qué se estudia en esta clase
+
+Presenta cuatro modos básicos de escribir y la pregunta que responde cada uno: narrar cuenta qué pasó, describir muestra cómo es algo, exponer explica y argumentar defiende una postura. Un mismo tema, el mercado de libros usados, puede abordarse de los cuatro modos. Lo que cuesta es notar que casi todo texto real los mezcla y decidir cuál manda. Conecta con Lectura de textos expositivos y argumentativos de la parte 5 y con el Oficio de escribir de la parte 6.
+
+**Evidencia sugerida:** Cuatro textos breves sobre un mismo tema, uno por cada modo
 
 ## Propósito
 Construir una competencia utilizable sobre **Tipos de texto: narrar, describir, exponer, argumentar**, dentro de la parte «Fundamentos de escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

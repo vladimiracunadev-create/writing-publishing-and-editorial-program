@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0239](../0239/README.md) · [0241 →](../0241/README.md)
 
+**Bloque:** [11 · Periodismo](../../partes/11-periodismo.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+El editorial expresa la posición del medio, no de una persona. La clase explica qué es la línea editorial, cómo se decide y cómo se distingue del contenido informativo. Un ejemplo: un diario publica un editorial sobre una ley de libro sin que esa postura contamine sus noticias. Lo difícil es sostener la separación entre información y posición. Se conecta con Opinión y columna, Ética, errores y rectificaciones y con la parte 38, Dirección y gerencia editorial.
+
+**Evidencia sugerida:** Un editorial redactado y un breve texto que explica su línea editorial y sus límites.
 
 ## Propósito
 Construir una competencia utilizable sobre **Editorial y línea editorial**, dentro de la parte «Periodismo», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

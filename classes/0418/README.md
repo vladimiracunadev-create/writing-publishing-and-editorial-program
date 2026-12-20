@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0417](../0417/README.md) · [0419 →](../0419/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Qué signo va en cada lugar? La tipografía corregible incluye comillas latinas y altas, raya de diálogo, guion, espacios finos, cursivas y versalitas. Ejemplo: una raya de diálogo pegada al texto y una incisa con raya de cierre. Cuesta porque el procesador de textos a veces cambia signos solo. Se relaciona con Corrección ortotipográfica y con Tipografía, diseño y producción física (parte 25), donde se profundiza el diseño.
+
+**Evidencia sugerida:** Una guía personal de signos con ejemplos y una página corregida con ella.
 
 ## Propósito
 Construir una competencia utilizable sobre **Tipografía para correctores: comillas, rayas, espacios**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

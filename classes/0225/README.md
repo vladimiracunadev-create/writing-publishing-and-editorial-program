@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0224](../0224/README.md) · [0226 →](../0226/README.md)
 
+**Bloque:** [10 · Humor y comedia](../../partes/10-humor-y-comedia.md)
+
+## Qué se estudia en esta clase
+
+Explica dos formas de imitar. La parodia exagera un original para burlarse o comentar; el pastiche imita el estilo sin necesariamente burlarse, a veces como homenaje. Un ejemplo: escribir una receta de cocina con el tono de una novela negra es parodia; un cuento nuevo con la voz de un autor clásico es pastiche. Lo difícil es conocer tan bien el modelo que se pueda desmontar. Aquí también se toca el límite del plagio y la cita. Se conecta con Tipos de humor: ironía, parodia, sátira, absurdo y con Propiedad intelectual y derechos.
+
+**Evidencia sugerida:** Parodia y pastiche de un mismo modelo, con una nota sobre el uso lícito.
+
 ## Propósito
 Construir una competencia utilizable sobre **Parodia y pastiche**, dentro de la parte «Humor y comedia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

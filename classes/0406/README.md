@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0405](../0405/README.md) · [0407 →](../0407/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿El texto nuevo reproduce fielmente el original? El cotejo compara dos versiones, por ejemplo el original corregido y la prueba maquetada, y marca toda diferencia. Ejemplo: comprobar que la maquetación no perdió un párrafo. Se puede leer entre dos personas, una dictando y otra siguiendo. Cuesta por lo monótono y por la fatiga. Es clave en ediciones críticas y de textos jurídicos, y conecta con Corrección de pruebas y con Verificación de datos y citas.
+
+**Evidencia sugerida:** Un informe de cotejo con las diferencias halladas entre dos versiones de un texto.
 
 ## Propósito
 Construir una competencia utilizable sobre **Cotejo y lectura de confrontación**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

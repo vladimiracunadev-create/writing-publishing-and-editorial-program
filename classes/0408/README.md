@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0407](../0407/README.md) · [0409 →](../0409/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se comunica a una casa editorial si un original merece publicarse? El informe de lectura resume la obra, evalúa calidad, público y viabilidad, y recomienda. Ejemplo: un informe de dos páginas que concluye «publicar con cambios» y lista cuáles. Debe ser claro, argumentado y respetuoso. Cuesta evitar el resumen sin juicio. Es el documento de entrada del trabajo editorial y se conecta con Editorial tradicional y cargos (parte 21) y con Informe de edición para el autor.
+
+**Evidencia sugerida:** Un informe de lectura de un original con resumen, valoración y recomendación.
 
 ## Propósito
 Construir una competencia utilizable sobre **Informe de lectura editorial**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0214](../0214/README.md) · [0216 →](../0216/README.md)
 
+**Bloque:** [09 · Poesía y antipoesía](../../partes/09-poesia-y-antipoesia.md)
+
 **Roles que más usan esta parte:** [Poeta](../../roles/poeta.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se prepara una lectura en vivo? La clase trata voz, respiración, silencios, elección de textos, presentación del poema y trato con el público. Ejemplo: armar una lectura de diez minutos con tres poemas y una introducción breve. Cuesta controlar el nervio y no leer demasiado rápido. Se apoya en Poesía oral, performance y slam y en Oratoria y entrevista, y sirve para dar visibilidad al libro que se arma en Editar un poemario: orden, ciclos y ritmo.
+
+**Evidencia sugerida:** Guion de lectura de diez minutos con orden de poemas, tiempos y ensayo grabado.
 
 ## Propósito
 Construir una competencia utilizable sobre **Lectura pública y recitación**, dentro de la parte «Poesía y antipoesía», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

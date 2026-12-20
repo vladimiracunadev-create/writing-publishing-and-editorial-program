@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0581](../0581/README.md) · [0583 →](../0583/README.md)
 
+**Bloque:** [25 · Tipografía, diseño y producción física](../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+
 **Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md)
+
+## Qué se estudia en esta clase
+
+Un libro físico también puede ser accesible. La clase presenta la letra grande (tamaño, contraste, espaciado), el braille y los libros táctiles, y cómo planificar estas ediciones y trabajar con organizaciones especializadas. Un ejemplo: una edición en letra grande necesita más páginas y cambia el costo. Cuesta anticipar la producción y la distribución. Se conecta con la parte 26, Digital publishing, EPUB y accesibilidad, y con Legibilidad y lectura continua.
+
+**Evidencia sugerida:** Especificación de una edición en letra grande con tamaño, contraste y estimación de páginas.
 
 ## Propósito
 Construir una competencia utilizable sobre **Libros accesibles impresos: braille y letra grande**, dentro de la parte «Tipografía, diseño y producción física», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0084](../0084/README.md) · [0086 →](../0086/README.md)
 
+**Bloque:** [05 · Lectura crítica y comprensión](../../partes/05-lectura-critica-y-comprension.md)
+
 **Roles que más usan esta parte:** [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Crítico/a literario](../../roles/critico-literario.md)
+
+## Qué se estudia en esta clase
+
+Enseña a decidir cuánto confiar en una fuente. Se miran la autoría, el organismo que respalda, la fecha, el método, la existencia de revisión y la transparencia sobre fines o financiamiento. Ejemplo: comparar un artículo revisado por pares, una nota periodística y un blog sobre el mismo dato. Cuesta evitar la regla simplista de que una fuente siempre es buena o mala. Alimenta Desinformación, noticias falsas y verificación y Investigación y documentación de la parte 33.
+
+**Evidencia sugerida:** Ficha de evaluación de tres fuentes con criterios y decisión final
 
 ## Propósito
 Construir una competencia utilizable sobre **Evaluar fuentes y su fiabilidad**, dentro de la parte «Lectura crítica y comprensión», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

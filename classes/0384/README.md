@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0383](../0383/README.md) · [0385 →](../0385/README.md)
 
+**Bloque:** [18 · Oratoria y entrevista](../../partes/18-oratoria-y-entrevista.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+Responde a qué herramientas dejó la tradición antigua para preparar un discurso. Inventio es hallar qué decir; dispositio, ordenarlo; elocutio, expresarlo con el estilo adecuado. A ellas se suman la memoria y la acción, es decir, retener y pronunciar. Ejemplo: planificar un brindis recorriendo las tres primeras. Cuesta aplicarlo sin que suene artificial. Se conecta con Estructura de un discurso y con Argumentación oral y refutación, y con Crítica y teoría literaria.
+
+**Evidencia sugerida:** Plan de un discurso dividido en inventio, dispositio y elocutio, con una nota por cada etapa.
 
 ## Propósito
 Construir una competencia utilizable sobre **Retórica clásica: inventio, dispositio, elocutio**, dentro de la parte «Oratoria y entrevista», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

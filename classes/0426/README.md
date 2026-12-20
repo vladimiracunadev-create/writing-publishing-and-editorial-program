@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0425](../0425/README.md) · [0427 →](../0427/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se llega a acuerdo cuando el autor no acepta un cambio? Se trata de explicar el porqué, ofrecer alternativas, distinguir errores de preferencias y respetar la decisión final del autor en lo que le corresponde. Ejemplo: proponer dos redacciones y justificar la preferida. Cuesta mantener el tono y no personalizar. Documentar acuerdos evita malentendidos. Se conecta con Informe de edición para el autor y con Control de cambios en Word y Google Docs.
+
+**Evidencia sugerida:** Un guion de conversación con el autor y registro de acuerdos sobre cambios discutidos.
 
 ## Propósito
 Construir una competencia utilizable sobre **Cómo negociar cambios con el autor**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

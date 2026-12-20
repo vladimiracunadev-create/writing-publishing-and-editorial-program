@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0695](../0695/README.md) · [0697 →](../0697/README.md)
 
+**Bloque:** [31 · Localización, traducción e internacionalización](../../partes/31-localizacion-traduccion-e-internacionalizacion.md)
+
 **Roles que más usan esta parte:** [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../roles/asesor-propiedad-intelectual.md)
 
 ## Propósito

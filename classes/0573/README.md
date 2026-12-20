@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0572](../0572/README.md) · [0574 →](../0574/README.md)
 
+**Bloque:** [25 · Tipografía, diseño y producción física](../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+
 **Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md)
+
+## Qué se estudia en esta clase
+
+Los acabados protegen y decoran la cubierta. La clase presenta laminado mate y brillante, barniz selectivo, estampado en caliente, relieve y troquelado, con sus costos y riesgos. Un ejemplo: un laminado mate mejora el tacto pero puede marcar rayones en colores oscuros. Cuesta pedir acabados sin encarecer en exceso. Se conecta con Cubierta: composición, color y lectura y Cálculo de costos de producción.
+
+**Evidencia sugerida:** Ficha con dos acabados para una cubierta, su efecto, su riesgo y su impacto en costo.
 
 ## Propósito
 Construir una competencia utilizable sobre **Acabados: laminado, barniz, estampado**, dentro de la parte «Tipografía, diseño y producción física», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

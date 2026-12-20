@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0051](../0051/README.md) · [0053 →](../0053/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo entra una palabra nueva en la lengua? Se estudian formación (derivación, composición, siglas), préstamo y cambio de sentido. Ejemplo: «bloguear» se forma por derivación a partir de un préstamo. Cuesta decidir cuándo conviene aceptar una palabra o proponer una alternativa. La clase enseña a observar frecuencia y registro en corpus. Complementa Barbarismos, extranjerismos y calcos y prepara Normas de la RAE y ASALE: cómo consultarlas.
+
+**Evidencia sugerida:** Informe breve sobre cinco neologismos con evidencia de uso y decisión editorial
 
 ## Propósito
 Construir una competencia utilizable sobre **Neologismos y préstamos**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

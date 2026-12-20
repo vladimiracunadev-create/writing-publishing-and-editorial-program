@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0093](../0093/README.md) · [0095 →](../0095/README.md)
 
+**Bloque:** [05 · Lectura crítica y comprensión](../../partes/05-lectura-critica-y-comprension.md)
+
 **Roles que más usan esta parte:** [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Crítico/a literario](../../roles/critico-literario.md)
+
+## Qué se estudia en esta clase
+
+Enseña a leer un manuscrito que no es tuyo, con respeto al autor y método. Se lee primero entero, sin corregir, para captar el conjunto; luego se evalúa estructura, voz, ritmo y público. Ejemplo: devolver a un autor tres fortalezas, tres problemas principales y sugerencias priorizadas. Cuesta separar el gusto personal del juicio de oficio. Prepara Lectura de informes de lectura editorial y la evaluación de originales de Editorial tradicional y cargos (parte 21).
+
+**Evidencia sugerida:** Informe de lectura de un manuscrito breve con fortalezas y problemas priorizados
 
 ## Propósito
 Construir una competencia utilizable sobre **Lectura de manuscritos ajenos**, dentro de la parte «Lectura crítica y comprensión», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

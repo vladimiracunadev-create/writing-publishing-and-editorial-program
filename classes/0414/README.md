@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0413](../0413/README.md) · [0415 →](../0415/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Es verdad lo que el texto afirma y están bien atribuidas las citas? La verificación contrasta datos, nombres, cifras y citas con fuentes fiables. Ejemplo: comprobar que una frase atribuida a un autor realmente aparece en su obra. Cuesta decidir cuándo basta una fuente. Si no se confirma, se consulta al autor o se matiza. Se conecta con Investigación y documentación (parte 33) y con Errores graves: riesgos legales y de integridad.
+
+**Evidencia sugerida:** Una lista de datos verificados con su fuente y los pendientes marcados.
 
 ## Propósito
 Construir una competencia utilizable sobre **Verificación de datos y citas**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

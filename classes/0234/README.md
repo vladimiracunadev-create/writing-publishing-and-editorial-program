@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0233](../0233/README.md) · [0235 →](../0235/README.md)
 
+**Bloque:** [11 · Periodismo](../../partes/11-periodismo.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+Una noticia vale lo que valen sus fuentes. La clase distingue fuentes primarias y secundarias, oficiales y no oficiales, documentales y personales, y explica cómo contrastarlas. También trata la protección de fuentes y el off the record, con sus acuerdos previos. Un ejemplo: un dato de una gacetilla se contrasta con el documento original. Lo difícil es no depender de una sola fuente interesada. Es la base de Entrevista periodística, Periodismo de investigación y Verificación de hechos (fact-checking).
+
+**Evidencia sugerida:** Mapa de fuentes de una noticia con tipo, grado de fiabilidad y cómo se contrastó cada una.
 
 ## Propósito
 Construir una competencia utilizable sobre **Fuentes: tipos, verificación y protección**, dentro de la parte «Periodismo», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

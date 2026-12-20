@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0567](../0567/README.md) · [0569 →](../0569/README.md)
 
+**Bloque:** [25 · Tipografía, diseño y producción física](../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+
 **Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md)
+
+## Qué se estudia en esta clase
+
+El color en pantalla y en papel no es el mismo. La clase explica RGB (luz), CMYK (tintas de cuatricromía) y los colores directos tipo Pantone, y las diferencias de gama. Un ejemplo: un azul muy vivo en pantalla se ve apagado al imprimir en CMYK. Cuesta aceptar que lo visto en el monitor no es lo que saldrá. Se conecta con Pruebas de color y pruebas de máquina y con Resolución, formatos de imagen y PDF/X.
+
+**Evidencia sugerida:** Tabla de un mismo color en RGB, CMYK y directo con observaciones del cambio visual.
 
 ## Propósito
 Construir una competencia utilizable sobre **Color: RGB, CMYK y Pantone**, dentro de la parte «Tipografía, diseño y producción física», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

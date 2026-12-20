@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0232](../0232/README.md) · [0234 →](../0234/README.md)
 
+**Bloque:** [11 · Periodismo](../../partes/11-periodismo.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+¿Qué convierte un hecho en noticia y cómo se cuenta? La clase presenta los criterios de valor noticioso (actualidad, proximidad, impacto, interés humano, novedad) y la pirámide invertida, que pone lo esencial al inicio. Un ejemplo: la inauguración de una biblioteca se escribe con quién, qué, cuándo, dónde y por qué en el primer párrafo. Cuesta resistir el impulso de empezar por el contexto. Se conecta con Titulares, bajadas y copetes y con Estilo periodístico y manual de estilo.
+
+**Evidencia sugerida:** Una noticia de 250 palabras con pirámide invertida y una nota que justifica su valor noticioso.
 
 ## Propósito
 Construir una competencia utilizable sobre **Noticia: valor noticioso y pirámide invertida**, dentro de la parte «Periodismo», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

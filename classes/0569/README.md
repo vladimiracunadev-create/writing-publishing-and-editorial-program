@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0568](../0568/README.md) · [0570 →](../0570/README.md)
 
+**Bloque:** [25 · Tipografía, diseño y producción física](../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+
 **Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md)
+
+## Qué se estudia en esta clase
+
+Una imagen mala se nota al imprimir. La clase explica resolución, píxeles y ppp, formatos (JPEG, TIFF, PNG, vectoriales), incrustación de fuentes y el estándar PDF/X para enviar archivos a imprenta. Un ejemplo: una imagen de 72 ppp ampliada se ve pixelada. Cuesta calcular la resolución según el tamaño final. Se conecta con Preprensa: sangrado, trazado y troquel y con la parte 26, para contrastar con imágenes de pantalla.
+
+**Evidencia sugerida:** Lista de verificación de un PDF/X con resolución de imágenes y fuentes incrustadas.
 
 ## Propósito
 Construir una competencia utilizable sobre **Resolución, formatos de imagen y PDF/X**, dentro de la parte «Tipografía, diseño y producción física», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

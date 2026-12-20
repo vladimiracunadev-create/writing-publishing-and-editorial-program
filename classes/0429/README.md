@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0428](../0428/README.md) · [0430 →](../0430/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Qué se revisa en la prueba que va a imprenta y cómo se da el visto bueno? Se comprueban folios, cabeceras, imposición, color, cortes y que se aplicaron las correcciones anteriores. Ejemplo: un cambio pedido en la ronda anterior que no se aplicó. Cuesta porque el visto bueno tiene consecuencias económicas. Se conecta con Corrección de pruebas, con Pruebas de color y ploteado (parte 20) y con Tipografía, diseño y producción física (parte 25).
+
+**Evidencia sugerida:** Una lista de comprobación de prueba de imprenta aplicada a un pliego de ejemplo.
 
 ## Propósito
 Construir una competencia utilizable sobre **Corrección de pruebas de imprenta**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0258](../0258/README.md) · [0260 →](../0260/README.md)
 
+**Bloque:** [12 · Artículos, ensayo y no ficción](../../partes/12-articulos-ensayo-y-no-ficcion.md)
+
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md)
+
+## Qué se estudia en esta clase
+
+Responde a cómo sostener una postura con autoridad sin caer en el desahogo. El artículo de opinión toma partido, pero se apoya en hechos verificables y reconoce la mejor objeción contraria. Ejemplo: defender que las bibliotecas escolares deben abrir por la tarde, con datos de uso y un contraargumento sobre costos. Cuesta separar lo que se sabe de lo que se cree. Se vincula con Periodismo, por la distinción entre información y opinión, y con Debate y moderación en Oratoria y entrevista.
+
+**Evidencia sugerida:** Artículo de opinión de 600 palabras con postura, tres razones comprobadas y una objeción respondida.
 
 ## Propósito
 Construir una competencia utilizable sobre **Artículo de opinión**, dentro de la parte «Artículos, ensayo y no ficción», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

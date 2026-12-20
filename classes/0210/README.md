@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0209](../0209/README.md) · [0211 →](../0211/README.md)
 
+**Bloque:** [09 · Poesía y antipoesía](../../partes/09-poesia-y-antipoesia.md)
+
 **Roles que más usan esta parte:** [Poeta](../../roles/poeta.md)
+
+## Qué se estudia en esta clase
+
+¿Qué se escribe hoy en poesía en América Latina? La clase propone un mapa abierto de voces recientes, con sus temas, su relación con la ciudad, el cuerpo, la memoria y la política, y con las lenguas originarias y el español en contacto. Ejemplo: armar una mini antología de cinco poetas de países distintos con un criterio explícito. Cuesta que cualquier selección es parcial. Se conecta con Poesía chilena: Mistral, Neruda, Huidobro, De Rokha y con Literatura de pueblos originarios.
+
+**Evidencia sugerida:** Mini antología de cinco poetas con criterio de selección y nota introductoria.
 
 ## Propósito
 Construir una competencia utilizable sobre **Poesía latinoamericana contemporánea**, dentro de la parte «Poesía y antipoesía», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

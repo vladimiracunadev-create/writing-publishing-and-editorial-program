@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0065](../0065/README.md) · [0067 →](../0067/README.md)
 
+**Bloque:** [04 · Semántica, pragmática y registro](../../partes/04-semantica-pragmatica-y-registro.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md)
+
+## Qué se estudia en esta clase
+
+Son las dos figuras más productivas de la lengua. La metáfora identifica dos cosas por semejanza («el tiempo es oro»); la metonimia sustituye una cosa por otra cercana («leer a Cervantes» por leer su obra, «la corona» por la monarquía). La clase muestra que muchas expresiones cotidianas son metáforas ya gastadas y enseña a reconocer cuándo una metáfora aclara y cuándo confunde. Suele costar separar metáfora de comparación y de metonimia. Se aplica después en Metáforas propias y clichés y en la lectura de Poesía y antipoesía.
+
+**Evidencia sugerida:** Veinte expresiones clasificadas como metáfora o metonimia, con tres metáforas nuevas propias.
 
 ## Propósito
 Construir una competencia utilizable sobre **Metáfora y metonimia**, dentro de la parte «Semántica, pragmática y registro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

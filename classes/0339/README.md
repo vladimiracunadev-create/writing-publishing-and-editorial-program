@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0338](../0338/README.md) · [0340 →](../0340/README.md)
 
+**Bloque:** [15 · La Biblia y los textos sagrados como objeto histórico-literario](../../partes/15-la-biblia-y-los-textos-sagrados-como-objeto-historico-litera.md)
+
+## Qué se estudia en esta clase
+
+¿Qué diferencia a una traducción de otra y cómo elegir una para estudio? Hay traducciones más literales, más dinámicas, con base confesional o académica interconfesional. Cada una declara su texto de base y su criterio. Un ejemplo: comparar un mismo versículo en tres versiones muestra decisiones sobre sintaxis, vocabulario y registro. Cuesta juzgar sin caer en preferencias confesionales; conviene describir criterios y no calificar. Se conecta con Traducción y circulación de la literatura mundial, de la parte 14, y con Edición contemporánea de textos sagrados. Verificar siempre la edición y año concretos.
+
+**Evidencia sugerida:** Comparación de un pasaje en tres traducciones con criterio, texto de base y editorial declarados.
+
 ## Propósito
 Construir una competencia utilizable sobre **Traducciones modernas de la Biblia al español**, dentro de la parte «La Biblia y los textos sagrados como objeto histórico-literario», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

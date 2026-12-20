@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0563](../0563/README.md) · [0565 →](../0565/README.md)
 
+**Bloque:** [25 · Tipografía, diseño y producción física](../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+
 **Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md)
+
+## Qué se estudia en esta clase
+
+El espacio es parte del diseño. La clase trata el espaciado entre letras y entre palabras, el interlineado y la justificación, y explica por qué una justificación forzada produce ríos de blanco y cortes de palabra malos. Un ejemplo: ajustar la tracking en un título sin deformar la letra. Cuesta tolerar las bandas irregulares. Se conecta con Legibilidad y lectura continua, con Retícula, mancha y márgenes y con la parte 3, Lengua: gramática, ortografía y puntuación, para la partición de palabras.
+
+**Evidencia sugerida:** Comparación de un párrafo justificado y en bandera con ajustes de espaciado anotados.
 
 ## Propósito
 Construir una competencia utilizable sobre **Espaciado: interletra, interlínea, justificación**, dentro de la parte «Tipografía, diseño y producción física», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0087](../0087/README.md) · [0089 →](../0089/README.md)
 
+**Bloque:** [05 · Lectura crítica y comprensión](../../partes/05-lectura-critica-y-comprension.md)
+
 **Roles que más usan esta parte:** [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Crítico/a literario](../../roles/critico-literario.md)
+
+## Qué se estudia en esta clase
+
+Trata la imagen como texto. Una portada comunica género, tono y público antes de que leas una línea; una ilustración añade o contradice lo escrito. Se analizan composición, color, tipografía y relación con el contenido. Ejemplo: comparar dos portadas de la misma novela y decir a qué lector apunta cada una. Cuesta describir antes de interpretar. Se conecta con Tipografía, diseño y producción física (parte 25) y con Libros de imágenes y primeros lectores de la parte 8.
+
+**Evidencia sugerida:** Análisis escrito de dos portadas con descripción, lectura y valoración
 
 ## Propósito
 Construir una competencia utilizable sobre **Lectura de imágenes, portadas e ilustraciones**, dentro de la parte «Lectura crítica y comprensión», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

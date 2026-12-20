@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0210](../0210/README.md) · [0212 →](../0212/README.md)
 
+**Bloque:** [09 · Poesía y antipoesía](../../partes/09-poesia-y-antipoesia.md)
+
 **Roles que más usan esta parte:** [Poeta](../../roles/poeta.md)
+
+## Qué se estudia en esta clase
+
+¿Qué cambia cuando el poema se dice en voz alta ante público? Verás la tradición oral, la performance y el slam, con sus reglas de tiempo y su relación con el cuerpo y la escena. Ejemplo: preparar un poema para tres minutos y ensayar con cronómetro. Cuesta que un buen poema escrito no siempre funciona dicho. Se vincula con Formas clásicas: soneto, décima, romance por la tradición de la décima cantada, y prepara Lectura pública y recitación.
+
+**Evidencia sugerida:** Poema versionado para voz, con marcas de pausa y énfasis, y grabación de ensayo.
 
 ## Propósito
 Construir una competencia utilizable sobre **Poesía oral, performance y slam**, dentro de la parte «Poesía y antipoesía», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

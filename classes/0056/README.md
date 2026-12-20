@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0055](../0055/README.md) · [0057 →](../0057/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Qué herramienta resuelve cada duda? Se comparan diccionarios generales, de uso, de dudas y especializados; corpus como CORPES XXI o CREA para comprobar frecuencia real; y manuales de estilo de editoriales y medios. Ejemplo: comprobar con un corpus si «contra más» alterna con «cuanto más». Cuesta confiar en un solo recurso. La clase enseña a contrastar. Prepara Proyecto: guía de estilo personal y se apoya en Normas de la RAE y ASALE: cómo consultarlas.
+
+**Evidencia sugerida:** Mapa de herramientas con una duda real resuelta en cada tipo de fuente
 
 ## Propósito
 Construir una competencia utilizable sobre **Diccionarios, corpus y manuales de estilo**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

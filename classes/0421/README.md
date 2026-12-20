@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0420](../0420/README.md) · [0422 →](../0422/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Qué cambia cuando el texto no es prosa continua? En poesía importan el verso, la mancha, la puntuación deliberada y el blanco; en teatro, las acotaciones, los nombres de personajes y el formato. Ejemplo: un verso cortado en distinta línea cambia el ritmo y el sentido. Se corrige con prudencia: lo raro puede ser intencional. Se conecta con Poesía y antipoesía (parte 9) y con Guion, dramaturgia y escritura audiovisual (parte 45).
+
+**Evidencia sugerida:** Un poema y una escena teatral corregidos con criterios anotados de qué se respeta.
 
 ## Propósito
 Construir una competencia utilizable sobre **Corrección de poesía y teatro**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

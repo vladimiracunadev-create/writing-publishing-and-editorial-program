@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0086](../0086/README.md) · [0088 →](../0088/README.md)
 
+**Bloque:** [05 · Lectura crítica y comprensión](../../partes/05-lectura-critica-y-comprension.md)
+
 **Roles que más usan esta parte:** [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Crítico/a literario](../../roles/critico-literario.md)
+
+## Qué se estudia en esta clase
+
+Enseña a leer la información numérica que acompaña a muchos textos. Se revisan ejes, escalas, unidades, fuente del dato y lo que el gráfico no muestra. Ejemplo: un gráfico de ventas de libros con eje truncado que exagera una caída. Lo que cuesta es desconfiar de la imagen sin descartarla. Es la base de lectura de cifras que se amplía en Datos, analítica y economía editorial (parte 42) y que apoya Evaluar fuentes y su fiabilidad.
+
+**Evidencia sugerida:** Lectura anotada de una tabla y un gráfico con sus límites señalados
 
 ## Propósito
 Construir una competencia utilizable sobre **Lectura de datos, tablas y gráficos**, dentro de la parte «Lectura crítica y comprensión», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

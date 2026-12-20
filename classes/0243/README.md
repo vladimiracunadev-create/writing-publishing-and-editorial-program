@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0242](../0242/README.md) · [0244 →](../0244/README.md)
 
+**Bloque:** [11 · Periodismo](../../partes/11-periodismo.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+Verificar es comprobar una afirmación antes o después de publicarla. La clase distingue verificación interna (los datos de tu propio texto) y externa (los dichos de terceros), y propone un método: identificar la afirmación, buscar la fuente primaria, contrastar y calificar. Un ejemplo: comprobar una cifra citada en un discurso. Cuesta aceptar que lo viral puede ser falso. Se conecta con Fuentes: tipos, verificación y protección y con la parte 33, Investigación y documentación.
+
+**Evidencia sugerida:** Ficha de verificación de cinco afirmaciones con fuente primaria y calificación argumentada.
 
 ## Propósito
 Construir una competencia utilizable sobre **Verificación de hechos (fact-checking)**, dentro de la parte «Periodismo», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0228](../0228/README.md) · [0230 →](../0230/README.md)
 
+**Bloque:** [10 · Humor y comedia](../../partes/10-humor-y-comedia.md)
+
+## Qué se estudia en esta clase
+
+Aborda por qué el humor es de lo más difícil de traducir. Los juegos de palabras, las referencias locales y el ritmo dependen de la lengua. Un ejemplo: un calambur que solo funciona por el sonido de dos palabras en el idioma original. La persona traductora debe decidir entre fidelidad al sentido o fidelidad al efecto, y casi siempre elige el efecto. Aprendes a identificar qué se puede conservar y qué hay que recrear. Se conecta con Localización, traducción e internacionalización y con Editar libros de humor.
+
+**Evidencia sugerida:** Traducción comentada de un fragmento cómico, con las decisiones justificadas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Humor y traducción**, dentro de la parte «Humor y comedia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

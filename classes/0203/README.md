@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0202](../0202/README.md) · [0204 →](../0204/README.md)
 
+**Bloque:** [09 · Poesía y antipoesía](../../partes/09-poesia-y-antipoesia.md)
+
 **Roles que más usan esta parte:** [Poeta](../../roles/poeta.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se dice algo nuevo con palabras gastadas? La clase explica imagen, comparación, metáfora, símbolo y alegoría, y muestra cómo una imagen funciona por tensión entre dos términos distantes. Ejemplo: partir de un tópico como «tus ojos son estrellas» y reemplazarlo por una imagen propia y precisa. Cuesta evitar el cliché y mezclar metáforas incoherentes. Se retoma en Haiku, tanka y formas breves, donde casi todo el poema es una imagen, y en Vanguardias: creacionismo, surrealismo, ultraísmo.
+
+**Evidencia sugerida:** Cinco imágenes originales con su análisis frente al cliché que reemplazan.
 
 ## Propósito
 Construir una competencia utilizable sobre **Imagen y metáfora poética**, dentro de la parte «Poesía y antipoesía», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

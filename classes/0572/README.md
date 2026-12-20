@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0571](../0571/README.md) · [0573 →](../0573/README.md)
 
+**Bloque:** [25 · Tipografía, diseño y producción física](../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+
 **Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md)
+
+## Qué se estudia en esta clase
+
+La encuadernación decide la durabilidad y la apertura del libro. La clase compara rústica con adhesivo hot-melt, rústica cosida, tapa dura, espiral y otras, y los criterios de elección. Un ejemplo: un libro de cocina que debe quedar abierto pide una encuadernación que abra plano. Cuesta predecir el desgaste. Se conecta con Acabados: laminado, barniz, estampado y con Autopsia de un libro físico defectuoso.
+
+**Evidencia sugerida:** Tabla de cuatro tipos de encuadernación con ventajas, límites y un caso de uso para cada uno.
 
 ## Propósito
 Construir una competencia utilizable sobre **Encuadernación: rústica, tapa dura, cosido, hot-melt**, dentro de la parte «Tipografía, diseño y producción física», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

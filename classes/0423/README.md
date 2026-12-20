@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0422](../0422/README.md) · [0424 →](../0424/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se corrige un manual o un texto especializado sin ser experto? Se cuida la terminología, la consistencia de términos, las unidades, las siglas y la claridad de instrucciones. Ejemplo: una unidad escrita de dos formas distintas en un mismo capítulo. Cuesta saber cuándo consultar al especialista. Se trabaja con glosario propio. Se conecta con Edición técnica: manuales y documentación (parte 47) y con Corrección de tablas, listas y elementos gráficos.
+
+**Evidencia sugerida:** Un glosario de términos y unidades de un texto técnico y su corrección aplicada.
 
 ## Propósito
 Construir una competencia utilizable sobre **Corrección de textos técnicos**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

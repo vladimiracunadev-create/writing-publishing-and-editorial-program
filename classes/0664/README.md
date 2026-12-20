@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0663](../0663/README.md) · [0665 →](../0665/README.md)
 
+**Bloque:** [29 · Revistas y publicaciones seriadas](../../partes/29-revistas-y-publicaciones-seriadas.md)
+
 **Roles que más usan esta parte:** [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
 
 ## Propósito

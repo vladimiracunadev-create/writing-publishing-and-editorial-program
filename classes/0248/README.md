@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0247](../0247/README.md) · [0249 →](../0249/README.md)
 
+**Bloque:** [11 · Periodismo](../../partes/11-periodismo.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+Este género aplica técnicas de la narrativa (escena, diálogo, ritmo, personajes) a hechos reales. La clase explica qué se puede hacer sin inventar y qué no: reconstruir con base documental, declarar lo que se supone y marcar las lagunas. Un ejemplo: reconstruir una escena a partir de entrevistas y documentos, citando de dónde sale cada detalle. Lo difícil es el pacto de verdad con el lector. Se conecta con Crónica, con Reportaje y con la parte 12, Artículos, ensayo y no ficción.
+
+**Evidencia sugerida:** Un texto narrativo de 800 palabras con una tabla que respalda cada escena con una fuente.
 
 ## Propósito
 Construir una competencia utilizable sobre **Periodismo narrativo y no ficción creativa**, dentro de la parte «Periodismo», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

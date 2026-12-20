@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0292](../0292/README.md) · [0294 →](../0294/README.md)
 
+**Bloque:** [13 · Autores, obras y escuelas](../../partes/13-autores-obras-y-escuelas.md)
+
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Crítico/a literario](../../roles/critico-literario.md)
 
 ## Propósito

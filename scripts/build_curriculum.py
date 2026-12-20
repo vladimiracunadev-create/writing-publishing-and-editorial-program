@@ -16,6 +16,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from curriculum_source import PARTS  # noqa: E402
+from render_parte import render as render_bloque, svg_mapa, svg_fases, svg_contexto  # noqa: E402
+from partes_schema import validar as validar_bloque  # noqa: E402
 
 VERSION = (ROOT / "VERSION").read_text().strip()
 TPL = (ROOT / "scripts/templates/clase.md").read_text(encoding="utf-8")
@@ -44,12 +46,34 @@ for pi, (title, desc, body) in enumerate(PARTS, 1):
     parts.append(dict(n=pi, title=title, desc=desc, first=first, last=n, count=len(titles)))
 total = n
 
+def que_se_estudia(L):
+    d = BLOQUES.get(L["part"])
+    if not d:
+        return ""
+    c = d["clases"][L["lesson"] - 1]
+    return f"## Qué se estudia en esta clase\n\n{c['d']}\n\n**Evidencia sugerida:** {c['e']}\n\n"
+
+
 def roles_line(pn):
     rs = role_parts.get(pn, [])
     if not rs:
         return ""
     return "**Roles que más usan esta parte:** " + " · ".join(f"[{n}](../../roles/{s}.md)" for s, n in rs[:6]) + "\n\n"
 
+
+# --- contenido pedagógico por bloque (data/partes/NN.json), si existe
+BLOQUES = {}
+for p_ in parts:
+    f_ = ROOT / "data/partes" / f"{p_['n']:02d}.json"
+    if f_.is_file():
+        d_ = json.loads(f_.read_text(encoding="utf-8"))
+        errs_ = validar_bloque(p_["n"], d_)
+        if errs_:
+            print(f"AVISO parte {p_['n']:02d}: contenido pedagógico no válido, se omite: {errs_[:2]}")
+        else:
+            BLOQUES[p_["n"]] = d_
+for p_ in parts:
+    p_["file"] = f"{p_['n']:02d}-{slug(p_['title'])}.md"
 
 # --- clases
 shutil.rmtree(ROOT / "classes", ignore_errors=True)
@@ -61,7 +85,9 @@ for L in lessons:
         f"# Clase {fmt(L['id'])} — {L['title']}\n\n"
         f"**Parte {p['n']:02d} · {p['title']} · clase {L['lesson']}/{p['count']}**\n\n"
         f"[🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · {prev_} · {next_}\n\n"
+        f"**Bloque:** [{p['n']:02d} · {p['title']}](../../partes/{p['file']})\n\n"
         f"{roles_line(L['part'])}"
+        f"{que_se_estudia(L)}"
         f"## Propósito\n"
         f"Construir una competencia utilizable sobre **{L['title']}**, dentro de la parte "
         f"«{p['title']}», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.\n\n"
@@ -105,9 +131,10 @@ for p in parts:
 (ROOT / "docs/PROGRAMA-MAESTRO.md").write_text("\n".join(pm) + "\n\n" + TAIL, encoding="utf-8")
 
 # --- README: tabla de partes y cifras
-rows = ["| # | Parte | Clases | Total |", "|--:|---|---|--:|"]
+rows = ["| Bloque | Tema | Qué se aprende | Clases | Guía |", "|--:|---|---|--:|---|"]
 for p in parts:
-    rows.append(f"| {p['n']:02d} | {p['title']} | [{fmt(p['first'])}–{fmt(p['last'])}](classes/{fmt(p['first'])}/README.md) | {p['count']} |")
+    resumen = BLOQUES[p["n"]]["resumen"] if p["n"] in BLOQUES else p["desc"]
+    rows.append(f"| **{p['n']:02d}** | [{p['title']}](partes/{p['file']}) | {resumen} | [{p['count']}](classes/{fmt(p['first'])}/README.md) | {'📘' if p['n'] in BLOQUES else '📝'} |")
 rd = (ROOT / "README.md").read_text(encoding="utf-8")
 rd = re.sub(r"<!-- partes:inicio -->.*?<!-- partes:fin -->", lambda m: "<!-- partes:inicio -->\n" + "\n".join(rows) + "\n<!-- partes:fin -->", rd, flags=re.S)
 rd = rd.replace("{TOTAL}", str(total))
@@ -115,9 +142,10 @@ rd = rd.replace("{TOTAL}", str(total))
 
 # --- páginas de parte (mapa de aprendizaje)
 shutil.rmtree(ROOT / "partes", ignore_errors=True)
+shutil.rmtree(ROOT / "assets/diagramas/partes", ignore_errors=True)
 (ROOT / "partes").mkdir()
-index = ["# 🗂️ Partes del programa\n", "Cada parte tiene su mapa de aprendizaje: recorrido clase por clase, roles que la usan y evidencia esperada. Total: **%d partes · %d clases**.\n" % (len(parts), total),
-         "| # | Parte | Clases | Horas aprox. |", "|--:|---|--:|--:|"]
+index = ["# 🗂️ Los bloques del programa\n", "Cada **bloque** (parte) tiene su guía: de qué trata, por qué está en ese lugar, mapa de clases en SVG, clase por clase, conceptos, ejemplos, errores, glosario, cierre y fuentes. Total: **%d bloques · %d clases**.\n\n[🏠 README principal](../README.md) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md)\n" % (len(parts), total),
+         "| # | Bloque | Clases | Horas aprox. | Guía |", "|--:|---|--:|--:|---|"]
 HPC = 2.0  # horas estimadas por clase (estudio + práctica)
 for p in parts:
     fn = f"{p['n']:02d}-{slug(p['title'])}.md"
@@ -141,8 +169,22 @@ for p in parts:
             "1. Reúne la evidencia de cada clase en tu portafolio (plantilla: [evidencia de clase](../templates/evidencia-de-clase.md)).",
             "2. Autoevalúate con la [rúbrica](../docs/rubrica-evaluacion.md).",
             "3. Si usaste IA, completa la [declaración de uso de IA](../templates/declaracion-uso-ia.md).", ""]
-    (ROOT / "partes" / fn).write_text("\n".join(out), encoding="utf-8")
-    index.append(f"| {p['n']:02d} | [{p['title']}]({fn}) | {p['count']} | ~{int(p['count']*HPC)} |")
+    page = "\n".join(out)
+    estado = "📝 resumen"
+    if p["n"] in BLOQUES:
+        d = BLOQUES[p["n"]]
+        prev_ = parts[p["n"] - 2] if p["n"] > 1 else None
+        next_ = parts[p["n"]] if p["n"] < len(parts) else None
+        page = render_bloque(p, parts, lessons, d, rl, fmt, {"prev": prev_, "next": next_, "total": total, "version": VERSION})
+        sv = ROOT / "assets/diagramas/partes"
+        sv.mkdir(parents=True, exist_ok=True)
+        cl_ = [{"t": L["title"]} for L in ls]
+        (sv / f"{p['n']:02d}-mapa.svg").write_text(svg_mapa(p["n"], p["title"], cl_, d["fases"]), encoding="utf-8")
+        (sv / f"{p['n']:02d}-fases.svg").write_text(svg_fases(p["n"], p["title"], d["fases"]), encoding="utf-8")
+        (sv / f"{p['n']:02d}-contexto.svg").write_text(svg_contexto(p["n"], p["title"], d["prerrequisitos"], next_, {x["n"]: x for x in parts}), encoding="utf-8")
+        estado = "📘 guía completa"
+    (ROOT / "partes" / fn).write_text(page, encoding="utf-8")
+    index.append(f"| {p['n']:02d} | [{p['title']}]({fn}) | {p['count']} | ~{int(p['count']*HPC)} | {estado} |")
 (ROOT / "partes/README.md").write_text("\n".join(index) + "\n", encoding="utf-8")
 
 # --- syllabus

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0035](../0035/README.md) · [0037 →](../0037/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Cuándo se escribe con letras y cuándo con cifras? La clase propone criterios: letras para cifras pequeñas y cifras para cantidades exactas o técnicas, siempre con coherencia. Se ven separación de miles y decimales, ordinales, números romanos, horas y fechas. Ejemplo: «3 de marzo de 2025» y no «3 de Marzo». Cuesta que las convenciones difieren entre países, sobre todo en el separador decimal. Se enlaza con Abreviaturas, siglas y acrónimos y con la normalización final de Ejercicio de normalización de un texto.
+
+**Evidencia sugerida:** Hoja de criterios numéricos con diez casos resueltos y justificados
 
 ## Propósito
 Construir una competencia utilizable sobre **Números, cifras y fechas**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

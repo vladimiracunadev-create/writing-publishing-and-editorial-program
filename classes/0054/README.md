@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0053](../0053/README.md) · [0055 →](../0055/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Existe un solo español correcto? La clase muestra que la norma culta admite variedades: voseo, seseo, léxico propio y usos verbales diversos. Ejemplo: «computador» en Chile frente a «ordenador» en España. Cuesta no tratar la variedad propia como estándar. Para editar se decide el público y se mantiene coherencia, con atención especial a traducciones y coediciones. Se conecta con Normas de la RAE y ASALE: cómo consultarlas y con la localización en Localización, traducción e internacionalización.
+
+**Evidencia sugerida:** Cuadro comparativo de diez términos y usos en tres variedades
 
 ## Propósito
 Construir una competencia utilizable sobre **Variedades del español: Chile, Latinoamérica, España**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

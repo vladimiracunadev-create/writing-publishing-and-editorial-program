@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0203](../0203/README.md) · [0205 →](../0205/README.md)
 
+**Bloque:** [09 · Poesía y antipoesía](../../partes/09-poesia-y-antipoesia.md)
+
 **Roles que más usan esta parte:** [Poeta](../../roles/poeta.md)
+
+## Qué se estudia en esta clase
+
+¿Por qué siguen vivas formas de siglos atrás? Estudiarás la estructura del soneto, la décima espinela y el romance, con su rima, su medida y su función en la tradición hispánica. Ejemplo: escribir un cuarteto de soneto respetando endecasílabos y rima consonante. Lo difícil es mantener naturalidad bajo la restricción. Usa lo visto en Métrica española: medida y acentuación y en Rima, asonancia y consonancia. La décima además enlaza con la tradición oral que se retoma en Poesía oral, performance y slam.
+
+**Evidencia sugerida:** Un soneto, una décima o un romance breve con su análisis métrico.
 
 ## Propósito
 Construir una competencia utilizable sobre **Formas clásicas: soneto, décima, romance**, dentro de la parte «Poesía y antipoesía», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

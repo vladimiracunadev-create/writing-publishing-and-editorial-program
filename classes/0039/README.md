@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0038](../0038/README.md) · [0040 →](../0040/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se marcan la pregunta, la emoción y la pausa? El español usa signos de apertura y de cierre, y eso lo distingue de otras lenguas. Se revisa su combinación, su posición con otros signos y el uso de los puntos suspensivos, que son tres y no más. Ejemplo: «¿Vienes?» frente a «Dime si vienes». Cuesta abusar de la exclamación en narrativa. Cierra la serie de signos y conecta con Orden de palabras y énfasis, donde el énfasis se logra sin signos.
+
+**Evidencia sugerida:** Texto breve revisado con registro de cada signo cambiado y su motivo
 
 ## Propósito
 Construir una competencia utilizable sobre **Signos de interrogación, exclamación y puntos suspensivos**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

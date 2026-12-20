@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0254](../0254/README.md) · [0256 →](../0256/README.md)
 
+**Bloque:** [12 · Artículos, ensayo y no ficción](../../partes/12-articulos-ensayo-y-no-ficcion.md)
+
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md)
+
+## Qué se estudia en esta clase
+
+Responde a qué afirmas, por qué y en qué orden. La tesis es la afirmación central que alguien podría discutir; el argumento es la cadena de razones y pruebas que la sostiene; la estructura es el orden que hace esa cadena legible. Ejemplo: «los libros de bolsillo ampliaron el público lector» necesita datos, un caso y una objeción atendida. Lo que suele costar es formular una tesis discutible en lugar de un tema. Prepara el terreno para todas las clases de formas siguientes y para Argumentación oral y refutación en Oratoria y entrevista.
+
+**Evidencia sugerida:** Una tesis en una frase, esquema de argumento con tres razones y una objeción prevista.
 
 ## Propósito
 Construir una competencia utilizable sobre **Tesis, argumento y estructura**, dentro de la parte «Artículos, ensayo y no ficción», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0399](../0399/README.md) · [0401 →](../0401/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Tiene este manuscrito un proyecto que funcione? La edición de desarrollo evalúa la idea, el público, el enfoque y lo que falta o sobra antes de tocar una frase. Ejemplo: un ensayo sobre cocina familiar que en realidad es una memoria; el editor ayuda a decidir qué libro es. Lo difícil es proponer sin imponer y hablar de fondo sin herir. Se hace antes que cualquier otra intervención y se conecta con Edición de estructura y con Informe de edición para el autor, donde se documentan las propuestas.
+
+**Evidencia sugerida:** Una nota de desarrollo de una página con diagnóstico del proyecto y tres propuestas.
 
 ## Propósito
 Construir una competencia utilizable sobre **Edición de desarrollo**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0431](../0431/README.md) · [0433 →](../0433/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Qué errores de corrección tienen consecuencias serias? Atribuciones falsas, citas alteradas, datos de personas, plagio, difamación o cambios no autorizados. Ejemplo: cambiar una cita textual «para mejorarla» altera lo que alguien dijo. Es una introducción; depende de la ley aplicable y no es asesoría legal. Cuesta reconocer el límite entre corregir y alterar. Se conecta con Verificación de datos y citas y con Propiedad intelectual y derechos (parte 36).
+
+**Evidencia sugerida:** Un cuadro de riesgos con ejemplos, señales de alerta y a quién consultar en cada caso.
 
 ## Propósito
 Construir una competencia utilizable sobre **Errores graves: riesgos legales y de integridad**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

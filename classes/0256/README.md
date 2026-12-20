@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0255](../0255/README.md) · [0257 →](../0257/README.md)
 
+**Bloque:** [12 · Artículos, ensayo y no ficción](../../partes/12-articulos-ensayo-y-no-ficcion.md)
+
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md)
+
+## Qué se estudia en esta clase
+
+Responde a cómo usar la experiencia propia sin que el texto se vuelva un diario. El ensayo personal parte de un episodio vivido para llegar a una idea que interese a otros. Ejemplo: contar la mudanza de tu biblioteca para pensar qué significa conservar. El riesgo habitual es quedarse en la anécdota sin extraer sentido, o exagerar el yo. Se apoya en Tesis, argumento y estructura y dialoga con Escritura avanzada y voz propia, donde se afina el estilo. Pide honestidad: lo narrado debe ser verdadero.
+
+**Evidencia sugerida:** Ensayo personal de 800 palabras con anécdota, giro reflexivo y cierre que generalice.
 
 ## Propósito
 Construir una competencia utilizable sobre **Ensayo personal**, dentro de la parte «Artículos, ensayo y no ficción», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

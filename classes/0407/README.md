@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0406](../0406/README.md) · [0408 →](../0408/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo reacciona un lector real, y cómo decide una editorial si publica? La lectura beta recoge opiniones de lectores previos a la publicación; la lectura de dictamen es una evaluación profesional para aceptar o rechazar un original. Ejemplo: tres lectores beta marcan que el capítulo cuarto aburre; el dictamen lo confirma y propone recorte. Cuesta separar gusto personal de criterio. Prepara el Informe de lectura editorial y conecta con Psicología del lector (parte 34).
+
+**Evidencia sugerida:** Una guía de preguntas para lectores beta y un dictamen breve de un texto.
 
 ## Propósito
 Construir una competencia utilizable sobre **Lectura beta y lectura de dictamen**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0223](../0223/README.md) · [0225 →](../0225/README.md)
 
+**Bloque:** [10 · Humor y comedia](../../partes/10-humor-y-comedia.md)
+
+## Qué se estudia en esta clase
+
+Trata de usar la burla para criticar el poder y las costumbres. La sátira necesita un blanco claro y una posición reconocible; si no, se queda en simple insulto. Un ejemplo: un falso comunicado oficial que explica con tono solemne por qué un servicio público dejó de funcionar. Lo que cuesta es evitar la caricatura fácil y no atacar a quien no tiene poder. Aprendes a escoger el blanco, a documentarte bien y a prever las consecuencias. Se conecta con Tipos de humor: ironía, parodia, sátira, absurdo y con Límites, ética y daño en el humor.
+
+**Evidencia sugerida:** Texto satírico breve con el blanco, la crítica y los hechos que lo sostienen.
+
 ## Propósito
 Construir una competencia utilizable sobre **Sátira política y social**, dentro de la parte «Humor y comedia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

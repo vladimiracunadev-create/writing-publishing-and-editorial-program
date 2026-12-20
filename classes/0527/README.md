@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0526](../0526/README.md) · [0528 →](../0528/README.md)
 
+**Bloque:** [23 · Autopublicación y plataformas online](../../partes/23-autopublicacion-y-plataformas-online.md)
+
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se declaran los ingresos de plataformas extranjeras? Se explican formularios fiscales de plataformas, retenciones en origen, convenios para evitar la doble tributación y obligaciones locales como boleta o factura. Ejemplo: un autor chileno que recibe pagos de una plataforma de Estados Unidos. Depende de la ley aplicable; no es asesoría legal ni tributaria, y se recomienda consultar a un contador. Se conecta con Autor profesional y negocio.
+
+**Evidencia sugerida:** Hoja de ruta fiscal con preguntas para un contador y documentos de cada plataforma
 
 ## Propósito
 Construir una competencia utilizable sobre **Impuestos y retenciones en plataformas**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

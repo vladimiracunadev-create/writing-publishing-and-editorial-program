@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0267](../0267/README.md) · [0269 →](../0269/README.md)
 
+**Bloque:** [12 · Artículos, ensayo y no ficción](../../partes/12-articulos-ensayo-y-no-ficcion.md)
+
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md)
+
+## Qué se estudia en esta clase
+
+Responde a cómo revisar un original de no ficción antes de publicarlo. Se edita en dos planos: la estructura, que decide si el argumento avanza, y la verificación, que comprueba datos, citas y nombres. Ejemplo: detectar que un capítulo adelanta su conclusión y que una fecha no coincide con la fuente. Cuesta decidir qué verificar primero, y por eso se prioriza lo que más daño haría si fuera falso. Enlaza con Corrección y edición profesional y con Ética, sostenibilidad y responsabilidad editorial.
+
+**Evidencia sugerida:** Informe de edición de una página con mapa de estructura y lista de verificación de datos.
 
 ## Propósito
 Construir una competencia utilizable sobre **Edición de no ficción: verificación y estructura**, dentro de la parte «Artículos, ensayo y no ficción», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

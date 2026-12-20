@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0022](../0022/README.md) · [0024 →](../0024/README.md)
 
+**Bloque:** [02 · Fundamentos de escritura](../../partes/02-fundamentos-de-escritura.md)
+
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
+
+## Qué se estudia en esta clase
+
+Aborda lo que ocurre cuando no sale nada y qué hacer. Se distinguen causas frecuentes: perfeccionismo, miedo al juicio, falta de plan, cansancio. Cada una tiene una respuesta distinta: bajar la exigencia con escritura libre, definir el siguiente paso mínimo, cambiar de lugar o descansar. Un ejemplo: pasar de «escribir el capítulo» a «escribir tres frases malas sobre la escena». Lo difícil es reconocer la causa. Se relaciona con Hábito de escritura y rutinas sostenibles y con Escritura libre, borrador y versión.
+
+**Evidencia sugerida:** Protocolo personal de tres pasos para desbloquearte, probado una vez
 
 ## Propósito
 Construir una competencia utilizable sobre **Bloqueo de escritor y cómo trabajarlo**, dentro de la parte «Fundamentos de escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

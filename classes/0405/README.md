@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0404](../0404/README.md) · [0406 →](../0406/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Qué quedó mal después de maquetar? La corrección de pruebas revisa el texto ya compuesto: erratas nuevas, saltos de línea, viudas, títulos, folios y numeración. Ejemplo: un capítulo que empieza en página par cuando la maqueta lo exigía en impar. Se compara con la prueba anterior para detectar lo que cambió sin querer. Cuesta porque es la última barrera. Conecta con Marcas de corrección y símbolos y con Corrección de pruebas de imprenta, que añade la parte física.
+
+**Evidencia sugerida:** Una prueba marcada con erratas, cada una con su símbolo y página.
 
 ## Propósito
 Construir una competencia utilizable sobre **Corrección de pruebas**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

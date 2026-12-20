@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0418](../0418/README.md) · [0420 →](../0420/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se revisa el aparato crítico de un libro? Las notas, la bibliografía y los índices tienen sus propias reglas: orden, sistema de cita, enlaces entre llamada y nota, y coherencia con el texto. Ejemplo: una nota cuya llamada apunta a otra página o una referencia sin entrada bibliográfica. Cuesta porque se revisa tras cambios de maquetación. Se conecta con Bibliografía, glosario y apéndices (parte 20) y con Publicación científica y editorial académica (parte 28).
+
+**Evidencia sugerida:** Un cotejo de llamadas, notas y bibliografía de un capítulo con incidencias.
 
 ## Propósito
 Construir una competencia utilizable sobre **Corrección de notas, bibliografía e índices**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

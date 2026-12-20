@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0909](../0909/README.md) · [0911 →](../0911/README.md)
 
+**Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Gutenberg y la imprenta de tipos móviles**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0028](../0028/README.md) · [0030 →](../0030/README.md)
 
+**Bloque:** [02 · Fundamentos de escritura](../../partes/02-fundamentos-de-escritura.md)
+
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
+
+## Qué se estudia en esta clase
+
+Define qué significa firmar un texto y cuándo hay que citar. Copiar sin decirlo es plagio; parafrasear sin fuente también puede serlo; usar ayuda de una herramienta de inteligencia artificial exige declararlo. Un ejemplo: citar entre comillas una frase ajena con autor y obra, y señalar qué parte de un resumen fue asistida. Cuesta saber dónde acaba la influencia y empieza la copia. Es la base de Propiedad intelectual y derechos (parte 36) y Ética, sostenibilidad y responsabilidad editorial (parte 48). No es asesoría legal.
+
+**Evidencia sugerida:** Ficha de fuentes con citas correctas y declaración de uso de ayudas
 
 ## Propósito
 Construir una competencia utilizable sobre **Ética básica: autoría, citas y plagio**, dentro de la parte «Fundamentos de escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

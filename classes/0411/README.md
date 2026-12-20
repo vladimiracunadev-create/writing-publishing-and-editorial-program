@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0410](../0410/README.md) · [0412 →](../0412/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Cambia la corrección según el soporte? Sí: en papel se ve mejor el conjunto y se marca a mano; en pantalla se usan herramientas, búsquedas y control de cambios. Ejemplo: errores de espaciado que en papel pasan desapercibidos se detectan con símbolos de formato visibles en pantalla. Cuesta combinar ambos y no depender de uno. Prepara Control de cambios en Word y Google Docs y se relaciona con Marcas de corrección y símbolos.
+
+**Evidencia sugerida:** Una comparación de errores hallados en papel y en pantalla sobre el mismo texto.
 
 ## Propósito
 Construir una competencia utilizable sobre **Corrección sobre papel y en pantalla**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

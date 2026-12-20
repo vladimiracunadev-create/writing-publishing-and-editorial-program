@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0078](../0078/README.md) · [0080 →](../0080/README.md)
 
+**Bloque:** [05 · Lectura crítica y comprensión](../../partes/05-lectura-critica-y-comprension.md)
+
 **Roles que más usan esta parte:** [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Crítico/a literario](../../roles/critico-literario.md)
+
+## Qué se estudia en esta clase
+
+Trata de lo que un texto da por hecho sin decirlo. Una inferencia es una conclusión razonable a partir de lo dicho; un supuesto implícito es una idea que el autor necesita para que su argumento funcione. Ejemplo: «Como las ventas bajaron, hay que despedir» supone que no existe otra solución. Cuesta explicitar lo obvio para el autor. Se conecta con Implicaturas e intención del hablante de la parte 4 y con Falacias y razonamiento defectuoso.
+
+**Evidencia sugerida:** Lista de supuestos implícitos de un texto, cada uno con su evidencia
 
 ## Propósito
 Construir una competencia utilizable sobre **Inferencias y supuestos implícitos**, dentro de la parte «Lectura crítica y comprensión», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

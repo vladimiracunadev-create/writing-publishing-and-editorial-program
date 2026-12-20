@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0525](../0525/README.md) · [0527 →](../0527/README.md)
 
+**Bloque:** [23 · Autopublicación y plataformas online](../../partes/23-autopublicacion-y-plataformas-online.md)
+
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se vende en varios canales sin perder el control? La clase organiza un esquema de distribución: qué canal para ebook, cuál para impresión y cuál para librerías, cuidando precios, identificadores y metadatos coherentes. Ejemplo: usar KDP para ebook y paperback y IngramSpark para librerías. Cuesta evitar conflictos de ISBN y de precios entre canales. Se conecta con Distribuidores y mayoristas en Cadena de suministro, distribución y ventas.
+
+**Evidencia sugerida:** Esquema de distribución por formato y canal con reglas de precios y metadatos
 
 ## Propósito
 Construir una competencia utilizable sobre **Distribución multicanal**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0056](../0056/README.md) · [0058 →](../0058/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Qué fallos se repiten en casi todos los manuscritos? Se agrupan por tipo: ortográficos, de puntuación, de concordancia, de léxico y de sintaxis. Ejemplo: «a nivel de» usado como muletilla. Cuesta aceptar que los errores propios son sistemáticos y no aleatorios. La clase propone una lista de verificación y una lectura por pasadas. Reúne lo visto en el bloque y prepara Ejercicio de normalización de un texto.
+
+**Evidencia sugerida:** Lista de verificación de errores con frecuencia observada en textos propios
 
 ## Propósito
 Construir una competencia utilizable sobre **Errores frecuentes del español escrito**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

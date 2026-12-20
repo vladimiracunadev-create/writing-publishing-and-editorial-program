@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0199](../0199/README.md) · [0201 →](../0201/README.md)
 
+**Bloque:** [09 · Poesía y antipoesía](../../partes/09-poesia-y-antipoesia.md)
+
 **Roles que más usan esta parte:** [Poeta](../../roles/poeta.md)
+
+## Qué se estudia en esta clase
+
+¿Cuántas sílabas tiene un verso y por qué no siempre coinciden con las gramaticales? Aprenderás a contar sílabas métricas, con sinalefa, hiato, diéresis y la regla del último acento, y a reconocer versos de arte menor y de arte mayor. Ejemplo: escandir un endecasílabo y comprobar sus acentos. Cuesta la sinalefa y el cambio de cuenta entre palabras agudas, llanas y esdrújulas. Se apoya en Verso, estrofa y ritmo y se usa luego en Formas clásicas: soneto, décima, romance.
+
+**Evidencia sugerida:** Tabla de escansión de diez versos con sílabas, licencias y acentos.
 
 ## Propósito
 Construir una competencia utilizable sobre **Métrica española: medida y acentuación**, dentro de la parte «Poesía y antipoesía», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

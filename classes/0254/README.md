@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0253](../0253/README.md) · [0255 →](../0255/README.md)
 
+**Bloque:** [12 · Artículos, ensayo y no ficción](../../partes/12-articulos-ensayo-y-no-ficcion.md)
+
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md)
+
+## Qué se estudia en esta clase
+
+Responde a la pregunta de cómo se diferencian dos textos que parecen primos. El artículo suele informar o persuadir a un público delimitado y se organiza alrededor de un hecho o tema. El ensayo explora una idea con voz propia y admite el rodeo. Ejemplo: una nota sobre el cierre de librerías barriales es artículo; una reflexión sobre qué perdemos cuando una calle ya no tiene librería es ensayo. Cuesta aceptar que la frontera es de grado, no tajante. Conecta con Tesis, argumento y estructura, donde se concreta el esqueleto de ambos, y con Periodismo.
+
+**Evidencia sugerida:** Cuadro comparativo propio de artículo y ensayo con dos textos reales clasificados y justificados.
 
 ## Propósito
 Construir una competencia utilizable sobre **Qué es un artículo y qué es un ensayo**, dentro de la parte «Artículos, ensayo y no ficción», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

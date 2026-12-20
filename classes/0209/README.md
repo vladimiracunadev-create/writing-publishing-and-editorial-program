@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0208](../0208/README.md) · [0210 →](../0210/README.md)
 
+**Bloque:** [09 · Poesía y antipoesía](../../partes/09-poesia-y-antipoesia.md)
+
 **Roles que más usan esta parte:** [Poeta](../../roles/poeta.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se relacionan cuatro voces muy distintas de una misma tradición? Leerás a Gabriela Mistral, Pablo Neruda, Vicente Huidobro y Pablo de Rokha, con atención a sus temas, sus formas y sus polémicas. Ejemplo: comparar cómo cada uno trata la tierra o el amor en un fragmento breve. Cuesta evitar la lectura de manual y leer los textos mismos. Se profundiza en Autores, obras y escuelas y se contrasta con Poesía latinoamericana contemporánea.
+
+**Evidencia sugerida:** Cuadro comparativo de cuatro poetas con un fragmento comentado de cada uno.
 
 ## Propósito
 Construir una competencia utilizable sobre **Poesía chilena: Mistral, Neruda, Huidobro, De Rokha**, dentro de la parte «Poesía y antipoesía», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

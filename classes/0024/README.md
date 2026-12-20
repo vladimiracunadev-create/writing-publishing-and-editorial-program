@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0023](../0023/README.md) · [0025 →](../0025/README.md)
 
+**Bloque:** [02 · Fundamentos de escritura](../../partes/02-fundamentos-de-escritura.md)
+
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
+
+## Qué se estudia en esta clase
+
+Compara soportes sin dogmas. La mano ralentiza y puede favorecer la reflexión; el teclado permite velocidad, reordenar y guardar versiones. Se revisan ventajas prácticas de cada uno: cuándo conviene planificar a mano y redactar en pantalla, cómo organizar archivos y copias de seguridad. El ejemplo es escribir el mismo párrafo por ambas vías y notar las diferencias. Cuesta dejar de depender de un solo hábito. Anticipa herramientas de la parte 24, Software y producción editorial.
+
+**Evidencia sugerida:** Registro comparativo de la misma tarea hecha a mano y en pantalla
 
 ## Propósito
 Construir una competencia utilizable sobre **Escritura a mano y escritura digital**, dentro de la parte «Fundamentos de escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

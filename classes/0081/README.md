@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0080](../0080/README.md) · [0082 →](../0082/README.md)
 
+**Bloque:** [05 · Lectura crítica y comprensión](../../partes/05-lectura-critica-y-comprension.md)
+
 **Roles que más usan esta parte:** [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Crítico/a literario](../../roles/critico-literario.md)
+
+## Qué se estudia en esta clase
+
+Enseña a leer textos que explican: manuales, divulgación, entradas de enciclopedia. El objetivo es captar conceptos, relaciones y definiciones. Se practica con subrayado selectivo, glosario propio y preguntas previas. Ejemplo: leer un capítulo sobre cómo se imprime un libro y reconstruir las etapas en orden. Cuesta no perder el hilo con vocabulario técnico. Se relaciona con Tipos de texto: narrar, describir, exponer, argumentar de la parte 2 y con la divulgación de la parte 8.
+
+**Evidencia sugerida:** Resumen estructurado y glosario de un texto expositivo
 
 ## Propósito
 Construir una competencia utilizable sobre **Lectura de textos expositivos**, dentro de la parte «Lectura crítica y comprensión», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

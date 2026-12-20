@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0251](../0251/README.md) · [0253 →](../0253/README.md)
 
+**Bloque:** [11 · Periodismo](../../partes/11-periodismo.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+El periodismo cultural informa y analiza libros, cine, música y arte. La clase explica la reseña: describir la obra, situarla, valorarla con criterios explícitos y orientar al lector. Un ejemplo: una reseña de un libro que resume sin destripar, explica a quién le servirá y fundamenta la valoración. Cuesta separar el gusto personal del juicio argumentado. Se conecta con Opinión y columna, con la parte 43, Crítica y teoría literaria, y con la parte 40, Marketing del libro y comunidad.
+
+**Evidencia sugerida:** Reseña de 500 palabras con criterios declarados y una cita fiel de la obra.
 
 ## Propósito
 Construir una competencia utilizable sobre **Periodismo cultural y reseña**, dentro de la parte «Periodismo», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

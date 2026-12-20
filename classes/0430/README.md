@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0429](../0429/README.md) · [0431 →](../0431/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Qué cambia al corregir un libro digital? Hay que revisar enlaces, índice navegable, imágenes con texto alternativo, saltos de página y cómo se ve en distintos lectores. Ejemplo: un enlace de nota que lleva a la nota equivocada. Cuesta probar en varios dispositivos. Se conecta con Archivos digitales: EPUB y PDF (parte 20) y con Digital publishing, EPUB y accesibilidad (parte 26).
+
+**Evidencia sugerida:** Un informe de revisión de un EPUB con enlaces, índice y renderizado comprobados.
 
 ## Propósito
 Construir una competencia utilizable sobre **Corrección de ebooks y archivos digitales**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

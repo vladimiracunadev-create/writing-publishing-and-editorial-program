@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0382](../0382/README.md) · [0384 →](../0384/README.md)
 
+**Bloque:** [18 · Oratoria y entrevista](../../partes/18-oratoria-y-entrevista.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+Responde a cómo ordenar lo que se dice para que el público no se pierda. Un discurso suele tener apertura que capta, desarrollo con pocos puntos claros y cierre que deja una idea memorable. Ejemplo: abrir con una pregunta, desarrollar tres razones y cerrar con una imagen. Cuesta decir menos: cada punto extra compite con los demás. Se apoya en Tesis, argumento y estructura de Artículos, ensayo y no ficción y prepara Retórica clásica: inventio, dispositio, elocutio.
+
+**Evidencia sugerida:** Guion de discurso con apertura, tres puntos, cierre y tiempo estimado por sección.
 
 ## Propósito
 Construir una competencia utilizable sobre **Estructura de un discurso**, dentro de la parte «Oratoria y entrevista», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

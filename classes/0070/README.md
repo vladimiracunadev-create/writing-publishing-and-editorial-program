@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0069](../0069/README.md) · [0071 →](../0071/README.md)
 
+**Bloque:** [04 · Semántica, pragmática y registro](../../partes/04-semantica-pragmatica-y-registro.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md)
+
+## Qué se estudia en esta clase
+
+Palabras como «sin embargo», «por ejemplo», «en cambio» o «así pues» no añaden información, pero dicen cómo se relaciona lo que viene con lo anterior: contraste, ejemplo, consecuencia, cierre. La clase los agrupa por función y enseña a elegir el correcto. Un «además» donde debía ir un «sin embargo» cambia el sentido del párrafo. También se muestra el error contrario, el exceso de conectores que vuelve pesado el texto. Es un puente hacia Coherencia y cohesión textual y se pone en práctica al reescribir en Reescritura como método.
+
+**Evidencia sugerida:** Un párrafo propio con cinco marcadores de funciones distintas, justificado uno por uno.
 
 ## Propósito
 Construir una competencia utilizable sobre **Marcadores discursivos**, dentro de la parte «Semántica, pragmática y registro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

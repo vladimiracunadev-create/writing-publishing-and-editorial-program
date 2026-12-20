@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0064](../0064/README.md) · [0066 →](../0066/README.md)
 
+**Bloque:** [04 · Semántica, pragmática y registro](../../partes/04-semantica-pragmatica-y-registro.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md)
+
+## Qué se estudia en esta clase
+
+Una figura retórica es un uso especial del lenguaje que busca un efecto: comparar, exagerar, repetir, contrastar. La clase no pide memorizar listas, sino preguntarse para qué sirve cada figura. La hipérbole de «te lo dije mil veces» enfatiza; el paralelismo da ritmo y memorabilidad en un eslogan o un discurso. Verás figuras de sentido, de construcción y de repetición, con ejemplos del lenguaje cotidiano y publicitario. Lo difícil es no adornar por adornar. Abre el camino a Metáfora y metonimia y se reutiliza en Metáforas propias y clichés, de Oficio de escribir.
+
+**Evidencia sugerida:** Inventario de ocho figuras halladas en textos reales, con su función en cada caso.
 
 ## Propósito
 Construir una competencia utilizable sobre **Figuras retóricas y su función**, dentro de la parte «Semántica, pragmática y registro», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

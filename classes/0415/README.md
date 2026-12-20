@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0414](../0414/README.md) · [0416 →](../0416/README.md)
 
+**Bloque:** [19 · Corrección y edición profesional](../../partes/19-correccion-y-edicion-profesional.md)
+
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Editor/a de revista y publicaciones seriadas](../../roles/editor-revista.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se decide una vez y se aplica siempre? La hoja de estilo reúne criterios sobre grafías, mayúsculas, números, siglas, citas y tratamiento de extranjerismos. Ejemplo: decidir «internet» en minúscula y anotarlo para no dudar después. Cuesta mantenerla viva y comunicarla al equipo. Puede ser de la casa o del proyecto. Se conecta con Corrección de estilo, con Consistencia: nombres, cronología, datos y con Proyecto: informe de edición completo.
+
+**Evidencia sugerida:** Una hoja de estilo de dos páginas aplicada a un texto concreto.
 
 ## Propósito
 Construir una competencia utilizable sobre **Uso de la hoja de estilo editorial**, dentro de la parte «Corrección y edición profesional», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0384](../0384/README.md) · [0386 →](../0386/README.md)
 
+**Bloque:** [18 · Oratoria y entrevista](../../partes/18-oratoria-y-entrevista.md)
+
 **Roles que más usan esta parte:** [Periodista y cronista](../../roles/periodista-cronista.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Jefe/a de prensa y relaciones públicas](../../roles/jefe-prensa-relaciones-publicas.md)
+
+## Qué se estudia en esta clase
+
+Responde a cómo defender una idea en directo y cómo responder a quien la discute. Oralmente el argumento debe ser más simple y repetirse con claridad; la refutación atiende la objeción sin atacar a la persona. Ejemplo: defender que los libros digitales complementan a los impresos y responder a la objeción sobre la atención. Cuesta escuchar la objeción completa antes de responder. Se apoya en Tesis, argumento y estructura y prepara Debate y moderación.
+
+**Evidencia sugerida:** Esquema de un argumento oral con una objeción prevista y su respuesta, ensayado ante otra persona.
 
 ## Propósito
 Construir una competencia utilizable sobre **Argumentación oral y refutación**, dentro de la parte «Oratoria y entrevista», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

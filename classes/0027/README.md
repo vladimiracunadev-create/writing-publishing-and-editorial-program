@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0026](../0026/README.md) · [0028 →](../0028/README.md)
 
+**Bloque:** [02 · Fundamentos de escritura](../../partes/02-fundamentos-de-escritura.md)
+
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
+
+## Qué se estudia en esta clase
+
+Trata del intercambio con lectores como herramienta de mejora. Se enseña a pedir una lectura útil con preguntas concretas (¿dónde te perdiste?, ¿qué entendiste?), a escuchar sin defenderse y a decidir qué comentarios aplicar. Un ejemplo: darle un texto a una persona y anotar solo sus dudas, sin explicar nada. Lo difícil es separar el comentario sobre el texto del juicio sobre uno mismo. Se apoya en Reescritura como método y conecta con Club de lectura y discusión guiada de la parte 5.
+
+**Evidencia sugerida:** Hoja de feedback con tres preguntas, respuestas recibidas y decisiones tomadas
 
 ## Propósito
 Construir una competencia utilizable sobre **Feedback: pedirlo, recibirlo y usarlo**, dentro de la parte «Fundamentos de escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

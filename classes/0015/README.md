@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0014](../0014/README.md) · [0016 →](../0016/README.md)
 
+**Bloque:** [02 · Fundamentos de escritura](../../partes/02-fundamentos-de-escritura.md)
+
 **Roles que más usan esta parte:** [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
+
+## Qué se estudia en esta clase
+
+Responde la pregunta que ordena todo lo demás: ¿para qué escribo y quién me va a leer? Un mensaje de aviso a un vecino, un diario íntimo y una propuesta a una editorial piden decisiones distintas de contenido y de forma. Verás que el propósito (informar, convencer, contar, recordarse algo) y el lector previsto fijan qué incluir y qué dejar fuera. Lo que cuesta es escribir pensando en un público vago. Prepara el terreno para Tono, registro y destinatario y para el diagnóstico de lector de la parte 1.
+
+**Evidencia sugerida:** Ficha con tres textos propios, su propósito y su lector previsto
 
 ## Propósito
 Construir una competencia utilizable sobre **Por qué escribir y para quién**, dentro de la parte «Fundamentos de escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

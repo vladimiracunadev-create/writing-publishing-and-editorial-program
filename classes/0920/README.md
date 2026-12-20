@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0919](../0919/README.md) · [0921 →](../0921/README.md)
 
+**Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
+
 ## Propósito
 Construir una competencia utilizable sobre **Libro de bolsillo y revolución del paperback**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0043](../0043/README.md) · [0045 →](../0045/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se organiza una oración con un solo verbo? Se identifican sujeto, predicado, complementos directo, indirecto y circunstancial, y atributo. Ejemplo: en «Ana le entregó el manuscrito al editor» se reconocen los tres complementos. Cuesta pasar del análisis escolar a la utilidad editorial: ver el sujeto escondido que hace confusa una frase. Base de Sintaxis de la oración compuesta y de Voz activa, voz pasiva y construcciones impersonales.
+
+**Evidencia sugerida:** Análisis de diez oraciones propias con sujeto, verbo y complementos señalados
 
 ## Propósito
 Construir una competencia utilizable sobre **Sintaxis de la oración simple**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

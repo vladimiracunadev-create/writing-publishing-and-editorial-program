@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0049](../0049/README.md) · [0051 →](../0051/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Qué hacen las formas no personales del verbo y cuándo se usan mal? Se revisan el gerundio de posterioridad («Salió cerrando la puerta» en vez de una acción simultánea), el infinitivo con valor de orden y los participios irregulares. Ejemplo: «un decreto estableciendo» es error, mejor «que establece». Cuesta eliminar los calcos del inglés. Se conecta con Morfología: verbo, tiempos y modos y con Barbarismos, extranjerismos y calcos.
+
+**Evidencia sugerida:** Texto con gerundios problemáticos corregidos y tabla de formas alternativas
 
 ## Propósito
 Construir una competencia utilizable sobre **Gerundio, infinitivo y participio: usos y abusos**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

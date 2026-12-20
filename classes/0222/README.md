@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0221](../0221/README.md) · [0223 →](../0223/README.md)
 
+**Bloque:** [10 · Humor y comedia](../../partes/10-humor-y-comedia.md)
+
+## Qué se estudia en esta clase
+
+Plantea cómo incluir humor dentro de un relato sin que parezca un parche. La comedia puede venir de la voz del narrador, de una situación o de un detalle del personaje. Un ejemplo: en una novela triste, una escena de velorio con una discusión absurda sobre el menú alivia sin traicionar el tono. Cuesta mantener el equilibrio para que el chiste no rompa la emoción. Aquí aprendes a decidir cuándo la risa ayuda a la historia. Se apoya en Narrativa, storytelling y personajes y abre paso a Comedia de situación y de personajes.
+
+**Evidencia sugerida:** Escena breve con un momento cómico y una nota que explica por qué sirve a la historia.
+
 ## Propósito
 Construir una competencia utilizable sobre **Humor en la narrativa**, dentro de la parte «Humor y comedia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

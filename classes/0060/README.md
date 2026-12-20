@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0059](../0059/README.md) · [0061 →](../0061/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+Prueba de cierre que mide si dominas las normas del bloque. Incluye un texto con errores de ortografía, puntuación, concordancia y sintaxis para corregir, preguntas de criterio y una consulta a una obra normativa. Criterio de aceptación: detectar y corregir la gran mayoría de errores y justificar al menos cinco decisiones con fuente. Cuesta la gestión del tiempo y distinguir error de variante legítima. Los resultados orientan qué repasar antes de Semántica, pragmática y registro y de Corrección y edición profesional.
+
+**Evidencia sugerida:** Informe del diagnóstico con aciertos, fallos y plan de repaso
 
 ## Propósito
 Construir una competencia utilizable sobre **Evaluación: diagnóstico lingüístico**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0211](../0211/README.md) · [0213 →](../0213/README.md)
 
+**Bloque:** [09 · Poesía y antipoesía](../../partes/09-poesia-y-antipoesia.md)
+
 **Roles que más usan esta parte:** [Poeta](../../roles/poeta.md)
+
+## Qué se estudia en esta clase
+
+¿Es una letra de canción poesía? La clase compara texto y música: cómo la melodía impone ritmo, repetición y estribillo, y qué se pierde o se gana al leer la letra sola. Ejemplo: tomar una letra y leerla como poema, y tomar un poema y adaptarlo a una melodía sencilla. Cuesta separar el valor del texto del de la interpretación. Dialoga con Poesía oral, performance y slam y con Antipoesía: Nicanor Parra y su legado por el uso de la voz cotidiana.
+
+**Evidencia sugerida:** Letra analizada como poema y poema adaptado a canción, con comparación escrita.
 
 ## Propósito
 Construir una competencia utilizable sobre **Poesía y música: canción y letra**, dentro de la parte «Poesía y antipoesía», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

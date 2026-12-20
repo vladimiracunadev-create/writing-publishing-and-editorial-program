@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0507](../0507/README.md) · [0509 →](../0509/README.md)
 
+**Bloque:** [23 · Autopublicación y plataformas online](../../partes/23-autopublicacion-y-plataformas-online.md)
+
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
+## Qué se estudia en esta clase
+
+¿Cómo se prepara un libro digital para lectores de pantalla y aplicaciones? La clase explica el ebook como archivo reflowable, sus ventajas (costo bajo, entrega inmediata) y sus límites (maquetación, libros muy ilustrados). Ejemplo: una novela con capítulos y enlaces internos que funciona en cualquier tamaño de pantalla. Cuesta aceptar que no se controla el diseño de página como en papel. Se prepara Metadatos y descubribilidad y se retoma en EPUB, PDF y archivos y en Digital publishing, EPUB y accesibilidad.
+
+**Evidencia sugerida:** Ebook de prueba revisado en tres aplicaciones o dispositivos de lectura distintos
 
 ## Propósito
 Construir una competencia utilizable sobre **Kindle y ebook**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0225](../0225/README.md) · [0227 →](../0227/README.md)
 
+**Bloque:** [10 · Humor y comedia](../../partes/10-humor-y-comedia.md)
+
+## Qué se estudia en esta clase
+
+Se centra en el humor que combina imagen y texto. La viñeta tiene muy poco espacio, así que cada elemento cuenta: el dibujo, el pie de texto, el silencio. Un ejemplo: una viñeta de una oficina donde el pie contradice lo que muestra el dibujo. Cuesta decidir qué dice la imagen y qué dice la palabra para no repetirse. Aprendes a escribir guiones de viñeta y a trabajar con una persona ilustradora. Se conecta con Estructura del chiste y del remate y con el trabajo de diseño de Tipografía, diseño y producción física.
+
+**Evidencia sugerida:** Guion de tres viñetas con la distribución entre imagen y texto explicada.
+
 ## Propósito
 Construir una competencia utilizable sobre **Humor gráfico y viñeta**, dentro de la parte «Humor y comedia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0514](../0514/README.md) · [0516 →](../0516/README.md)
 
+**Bloque:** [23 · Autopublicación y plataformas online](../../partes/23-autopublicacion-y-plataformas-online.md)
+
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
+
+## Qué se estudia en esta clase
+
+¿Qué se gana y qué se pierde al dar exclusividad digital a una plataforma? Se explican los programas de exclusividad, los beneficios de promoción y de lectura por suscripción, y la obligación de no vender el ebook en otros canales durante el periodo. Ejemplo: un autor que lanza en exclusiva y luego pasa a distribución amplia. Cuesta decidir cuándo conviene. Hay que verificar vigencia de condiciones. Se contrasta con Distribución multicanal y con Plataformas de lectura por suscripción.
+
+**Evidencia sugerida:** Análisis de pros y contras con decisión justificada para un título propio
 
 ## Propósito
 Construir una competencia utilizable sobre **KDP Select y exclusividad**, dentro de la parte «Autopublicación y plataformas online», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

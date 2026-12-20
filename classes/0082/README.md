@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0081](../0081/README.md) · [0083 →](../0083/README.md)
 
+**Bloque:** [05 · Lectura crítica y comprensión](../../partes/05-lectura-critica-y-comprension.md)
+
 **Roles que más usan esta parte:** [Lector/a editorial y dictaminador/a](../../roles/lector-editorial-dictaminador.md) · [Crítico/a literario](../../roles/critico-literario.md)
+
+## Qué se estudia en esta clase
+
+Se dedica a textos que buscan convencer: editoriales, ensayos, cartas al director. Se aprende a identificar la tesis, el tipo de argumento (datos, ejemplos, autoridad, analogía) y la fuerza de cada uno. Ejemplo: separar en una columna qué es opinión, qué es dato y qué es apelación emocional. Cuesta evaluar sin dejarse llevar por la forma. Se apoya en Idea principal, tesis y argumentos y anticipa Falacias y razonamiento defectuoso y Artículos, ensayo y no ficción de la parte 12.
+
+**Evidencia sugerida:** Tabla de argumentos de un texto con tipo y valoración de cada uno
 
 ## Propósito
 Construir una competencia utilizable sobre **Lectura de textos argumentativos**, dentro de la parte «Lectura crítica y comprensión», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.

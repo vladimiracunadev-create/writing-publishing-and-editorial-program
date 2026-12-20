@@ -4,6 +4,14 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0229](../0229/README.md) · [0231 →](../0231/README.md)
 
+**Bloque:** [10 · Humor y comedia](../../partes/10-humor-y-comedia.md)
+
+## Qué se estudia en esta clase
+
+Explica cómo se edita un libro cuyo objetivo es hacer reír. La persona editora lee con un oído distinto: busca el ritmo, quita explicaciones, detecta chistes repetidos y cuida que el tono se sostenga. Un ejemplo: un libro de columnas cómicas cansa si todas usan el mismo truco; conviene alternar. Cuesta ser honesto cuando algo ya no hace gracia por haberlo leído diez veces. Se aprende a usar lectores de prueba. Se conecta con Corrección y edición profesional y con Humor y traducción.
+
+**Evidencia sugerida:** Informe de edición con cortes, reordenamientos y comentarios de dos lectores de prueba.
+
 ## Propósito
 Construir una competencia utilizable sobre **Editar libros de humor**, dentro de la parte «Humor y comedia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

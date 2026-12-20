@@ -4,6 +4,8 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0487](../0487/README.md) · [0489 →](../0489/README.md)
 
+**Bloque:** [22 · Autor profesional y negocio](../../partes/22-autor-profesional-y-negocio.md)
+
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Agente literario](../../roles/agente-literario.md)
 
 ## Propósito

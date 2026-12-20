@@ -4,7 +4,15 @@
 
 [🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · [← 0040](../0040/README.md) · [0042 →](../0042/README.md)
 
+**Bloque:** [03 · Lengua: gramática, ortografía y puntuación](../../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
+
 **Roles que más usan esta parte:** [Editor/a de línea y corrector/a de estilo](../../roles/editor-linea-correccion-estilo.md) · [Corrector/a ortotipográfico y de pruebas](../../roles/corrector-ortotipografico.md) · [Traductor/a literario](../../roles/traductor-literario.md)
+
+## Qué se estudia en esta clase
+
+¿Qué información codifica una forma verbal? Persona, número, tiempo, modo y aspecto. La clase recorre indicativo, subjuntivo e imperativo, los tiempos simples y compuestos y los verbos irregulares más frecuentes. Ejemplo: «si tuviera tiempo, leería» frente a «si tengo tiempo, leeré». Cuesta el subjuntivo y el voseo, tan presente en Chile. Es clave para Gerundio, infinitivo y participio: usos y abusos y para la coherencia de tiempos en narrativa.
+
+**Evidencia sugerida:** Conjugación comentada de cinco verbos irregulares en tres modos
 
 ## Propósito
 Construir una competencia utilizable sobre **Morfología: verbo, tiempos y modos**, dentro de la parte «Lengua: gramática, ortografía y puntuación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
