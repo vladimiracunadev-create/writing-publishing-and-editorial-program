@@ -10,7 +10,7 @@ Primera versión pública del programa.
 - **57 roles profesionales** en 8 familias ([`roles/`](roles/README.md)), con ficha detallada, ruta de formación y progresión: escritores, guionistas, editores, gerentes editoriales, productores, directores, actores, diseño, datos, comunidad y legal.
 - Partes para los roles de dirección y gerencia editorial, guion y dramaturgia audiovisual, y escena, pantalla y producción de obras, además de periodismo, poesía, humor, metadatos, publicación científica, bibliotecología, localización, accesibilidad, ética y evaluación.
 - 29 rutas numeradas (01–29, de 150 a 170 líneas cada una: objetivo, perfiles, etapas con clases, proyectos con criterio de aceptación, errores y cierre) más la ruta de adaptación transmedia; 3 atlas con fichas-resumen de autores, obras y movimientos.
-- Mapa de aprendizaje por parte ([`partes/`](partes/README.md)).
+- **50 bloques navegables** ([`partes/`](partes/README.md)): cada parte tiene guía propia con de qué trata, lugar en la ruta, mapa de clases en SVG, qué se estudia en cada clase, conceptos, ejemplos guiados, errores frecuentes, glosario, criterio de cierre, propuestas de clases nuevas y fuentes (estado «sugerida» u «oficial»). Contenido en `data/partes/NN.json`, validado por `scripts/partes_schema.py` (mínimo de 5.000 caracteres de narrativa por bloque).
 
 ### Documentación y gobierno
 - 39 guías temáticas en `docs/` (de 100 a 140 líneas) y banco inicial de 51 preguntas con `scripts/quiz.py`.

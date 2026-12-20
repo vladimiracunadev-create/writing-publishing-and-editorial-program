@@ -3,6 +3,7 @@
 | Etapa | Objetivo | Estado |
 |---|---|---|
 | **0.1.0 — Estructura y documentación** | Currículo variable, 57 roles, rutas, atlas, plantillas, gobierno, CI | ✅ |
+| **0.1.x — Revisión de bloques** | Verificar las referencias «sugerida» de los 50 bloques, ampliar descripciones cortas y decidir qué propuestas de clases nuevas entran al currículo | ⏳ |
 | **0.2 — Núcleo de oficio** | Contenido propio de las partes 01–07 (lectura, escritura, lengua, narrativa) | ⏳ |
 | **0.3 — Edición y producción** | Partes 19–27: corrección, libro, plataformas, software, digital y metadatos | ⏳ |
 | **0.4 — Escena, pantalla y gestión** | Partes 37–38 y 44–46: empresa, gerencia, guion, producción | ⏳ |
