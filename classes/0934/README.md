@@ -10,7 +10,7 @@
 
 ## Qué se estudia en esta clase
 
-Responde a cómo medir si una web, un boletín o una campaña funcionan. Se trabajan visitas, fuentes de tráfico, conversión, costo por resultado y pruebas A/B sencillas. Un ejemplo: dos correos con distinto asunto se envían a mitades de la lista para ver cuál tiene más clics. Cuesta distinguir correlación de causa y respetar la privacidad en el seguimiento. Se une a Marketing del libro y comunidad, a Metadatos, identificadores y descubribilidad y a Ética y privacidad de datos.
+Responde a cómo medir si una web, un boletín o una campaña funcionan. Se trabajan visitas, fuentes de tráfico, conversión, costo por resultado y pruebas A/B sencillas. Un ejemplo: dos correos con distinto asunto se envían a mitades de la lista para ver cuál tiene más clics. Cuesta distinguir correlación de causa, no sacar conclusiones con listas muy pequeñas y respetar la privacidad en el seguimiento de lectores. Se une a Marketing del libro y comunidad, a Metadatos, identificadores y descubribilidad y a Ética y privacidad de datos.
 
 **Evidencia sugerida:** Plan de medición de una campaña con objetivo, métricas, fuente de datos y criterio de éxito.
 

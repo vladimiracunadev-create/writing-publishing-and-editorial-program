@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Qué se pierde cuando el mercado se concentra? La bibliodiversidad se refiere a la variedad de títulos, voces, temas, lenguas y editoriales disponibles. La clase examina concentración, algoritmos, visibilidad de editoriales independientes y políticas públicas, sin tratar la concentración como mala por definición. Ejemplo: analizar qué porcentaje de un escaparate procede de pocos grupos, con datos declarados. Cuesta medirla. Se une a Panorama de la industria editorial, a Representación, diversidad e inclusión y a Lenguas minoritarias y pueblos originarios en edición.
+
+**Evidencia sugerida:** Análisis de variedad de un catálogo o escaparate con datos y conclusiones prudentes
+
 ## Propósito
 Construir una competencia utilizable sobre **Bibliodiversidad y pluralidad editorial**, dentro de la parte «Ética, sostenibilidad y responsabilidad editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

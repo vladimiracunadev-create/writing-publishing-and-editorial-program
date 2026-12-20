@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se interpreta un texto y cómo cambia su sentido con los lectores y las épocas. La hermenéutica estudia el acto de comprender; la estética de la recepción pregunta por las expectativas del público y su horizonte histórico. Un ejemplo: una novela escandalosa en su época se lee hoy con otros ojos. Cuesta evitar dos extremos: que el texto significa lo que el autor quiso o que significa cualquier cosa. Se relaciona con Psicología del lector, con Historia del libro y de la edición y con Intertextualidad y teoría del canon.
+
+**Evidencia sugerida:** Comparación de dos lecturas de una misma obra, de épocas distintas, con las expectativas que explican cada una.
+
 ## Propósito
 Construir una competencia utilizable sobre **Hermenéutica y recepción**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

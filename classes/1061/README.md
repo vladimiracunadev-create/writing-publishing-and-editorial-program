@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Cuál es el impacto ambiental de un libro y cómo se reduce? Papel, tintas, transporte, devoluciones y desperdicio de ejemplares impactan; lo digital también tiene costos de energía. La clase enseña a preguntar por origen del papel, certificaciones, tirajes ajustados, impresión bajo demanda y logística. Ejemplo: comparar dos opciones de producción con criterios declarados. Cuesta comparar con datos fiables y evitar afirmaciones vagas. Las certificaciones y cifras deben verificarse. Se vincula con Tipografía, diseño y producción física, con Cadena de suministro, distribución y ventas y con Costos de producción de un libro.
+
+**Evidencia sugerida:** Ficha de impacto de un libro con decisiones de papel, tiraje y logística justificadas
+
 ## Propósito
 Construir una competencia utilizable sobre **Sostenibilidad ambiental del libro**, dentro de la parte «Ética, sostenibilidad y responsabilidad editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

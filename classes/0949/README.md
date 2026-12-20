@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se estudia el relato como forma. Se trabajan conceptos como narrador, focalización, tiempo (orden, duración, frecuencia), relato y historia, y niveles narrativos. Un ejemplo: una novela cuenta con saltos al pasado, y el análisis muestra qué se retrasa y por qué. Cuesta mantener las categorías claras y no usarlas como simple vocabulario. Se apoya en Narrativa, storytelling y personajes y en Formalismo y estructuralismo, y se vincula con Adaptación, transmedia y narrativa multiformato, donde cambia el modo de narrar al cambiar de medio.
+
+**Evidencia sugerida:** Ficha narratológica de un capítulo con narrador, focalización, orden temporal y efectos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Narratología**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

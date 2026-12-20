@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Quién aparece en los libros y cómo? La clase examina qué voces se publican, cómo se representan personas y colectivos y qué sesgos tiene el propio catálogo. Propone revisar autoría, personajes, imágenes y equipos editoriales con criterios explícitos, sin cuotas simplistas ni estereotipos. Ejemplo: auditar un catálogo por género, origen y temas. Cuesta pasar de la buena intención a la medición honesta. Hay debate sobre métodos. Se une a Sensibilidad cultural y lectores sensibles, a Bibliodiversidad y pluralidad editorial y a Personaje y casting en el guion.
+
+**Evidencia sugerida:** Auditoría de un catálogo o colección con criterios, resultados y acciones propuestas
+
 ## Propósito
 Construir una competencia utilizable sobre **Representación, diversidad e inclusión**, dentro de la parte «Ética, sostenibilidad y responsabilidad editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se publica con respeto en lenguas con pocas hablantes? Implica trabajar con comunidades, reconocer autoría colectiva, tratar el consentimiento y la propiedad de saberes tradicionales y cuidar la ortografía y los sistemas de escritura. La clase explica modelos de colaboración y los riesgos de extractivismo cultural. Ejemplo: acordar con una comunidad quién aprueba la versión final. Cuesta la falta de normas ortográficas comunes. Se vincula con Lenguas originarias de la parte de historia del lenguaje, con Sensibilidad cultural y lectores sensibles y con Edición de mapas, atlas y cartografía.
+
+**Evidencia sugerida:** Protocolo de colaboración con una comunidad con consentimiento, autoría y aprobación
+
 ## Propósito
 Construir una competencia utilizable sobre **Lenguas minoritarias y pueblos originarios en edición**, dentro de la parte «Ética, sostenibilidad y responsabilidad editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

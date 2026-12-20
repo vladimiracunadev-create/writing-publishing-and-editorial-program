@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo la literatura representa la naturaleza, el paisaje y la relación entre humanos y entorno. Se examinan la descripción del paisaje, la idea de naturaleza como fondo o como agente, y las obras sobre crisis ambiental. Un ejemplo: comparar un poema pastoral con una novela sobre un territorio contaminado. Cuesta no caer en lecturas moralizantes y mantener la atención a la forma. Se vincula con Poesía y antipoesía, con Narrativa, storytelling y personajes y con Ética, sostenibilidad y responsabilidad editorial, que también mira la huella material del libro.
+
+**Evidencia sugerida:** Lectura ecocrítica de un texto con la representación del entorno y una nota sobre la forma literaria.
+
 ## Propósito
 Construir una competencia utilizable sobre **Ecocrítica**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

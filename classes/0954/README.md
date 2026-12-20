@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se lee la literatura atendiendo a las relaciones de género. Se revisan la representación de mujeres y de identidades diversas, la autoría femenina y su acceso a la publicación, el canon y la lectura crítica de estereotipos. Un ejemplo: comparar cómo una novela retrata a un personaje femenino con cómo lo hace una autora contemporánea. Cuesta evitar anacronismos y generalizaciones, y reconocer la variedad interna de estos enfoques. Se une a Intertextualidad y teoría del canon, a Estudios poscoloniales y a Ética, sostenibilidad y responsabilidad editorial.
+
+**Evidencia sugerida:** Lectura de un texto con atención al género: representación, voz, silencios y una pregunta abierta.
+
 ## Propósito
 Construir una competencia utilizable sobre **Feminismo y estudios de género**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

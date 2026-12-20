@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se revisa un texto sobre una experiencia que quien escribe no vive? Los lectores sensibles aportan una lectura informada sobre cómo un texto puede representar, o dañar, a un colectivo. La clase explica su función, su remuneración, sus límites y su relación con la autonomía de la autoría. Ejemplo: señalar un estereotipo y proponer alternativas sin imponer una. Cuesta que no se convierta en censura ni en trámite. Es un tema debatido. Se une a Representación, diversidad e inclusión, a Censura, autocensura y libertad de expresión y a Lenguas minoritarias y pueblos originarios en edición.
+
+**Evidencia sugerida:** Informe de lectura sensible con observaciones, justificación y decisión de la editorial
+
 ## Propósito
 Construir una competencia utilizable sobre **Sensibilidad cultural y lectores sensibles**, dentro de la parte «Ética, sostenibilidad y responsabilidad editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

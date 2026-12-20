@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se relacionan literatura, clases sociales, economía e ideología. Se estudia cómo una obra refleja, disimula o discute condiciones materiales, y cómo el mercado del libro condiciona lo que se escribe y se lee. Un ejemplo: una novela por entregas se vincula con el público y el precio del periódico. Cuesta no reducir la obra a su contexto ni convertirla en simple síntoma. Se conecta con Historia del libro y de la edición, con Economía de la industria del libro y con Crítica marxista aplicada a los casos del bloque; se presenta como una perspectiva teórica debatida.
+
+**Evidencia sugerida:** Análisis de una obra con tres relaciones entre texto y condiciones sociales, con evidencia textual y fuentes.
+
 ## Propósito
 Construir una competencia utilizable sobre **Crítica marxista y sociología de la literatura**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

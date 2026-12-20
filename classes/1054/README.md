@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Quién figura como autor y por qué? La clase trata plagio, autoplagio, fabricación de datos, autoría fantasma y de cortesía, y los criterios de autoría usados en publicaciones académicas. Explica cómo se detectan problemas y qué hace una editorial ante sospecha. Ejemplo: una persona que aporta datos pero no redacta, y cómo se reconoce su contribución. Cuesta distinguir cita legítima de apropiación. Se apoya en Revisión por pares de la parte científica y en Derechos morales y patrimoniales, y se completa con Gestión de errores y rectificación pública y Transparencia en el uso de IA.
+
+**Evidencia sugerida:** Tabla de contribuciones de un libro colectivo con criterio de autoría aplicado
+
 ## Propósito
 Construir una competencia utilizable sobre **Integridad académica y autoría**, dentro de la parte «Ética, sostenibilidad y responsabilidad editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

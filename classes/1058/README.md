@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Qué pasa cuando quien decide tiene un interés propio? Un conflicto de interés existe cuando una relación o beneficio puede influir en un juicio profesional, aunque nadie actúe mal. La clase enseña a identificarlos, declararlos y gestionarlos: abstención, revisión independiente, separación de funciones. Ejemplo: una persona que dirige una colección y publica en ella. Cuesta aceptar que declarar no equivale a culpa. Se une a Transparencia y trato con autores, a Edición institucional y corporativa y a Integridad académica y autoría.
+
+**Evidencia sugerida:** Registro de intereses de un equipo editorial con medidas de gestión
+
 ## Propósito
 Construir una competencia utilizable sobre **Conflictos de interés**, dentro de la parte «Ética, sostenibilidad y responsabilidad editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Qué debe saber una persona que publica contigo? Condiciones del contrato, calendario, costos, liquidaciones, uso de su obra, cambios al texto y alcance de la promoción. La clase enseña a comunicar con claridad, evitar promesas vacías y reconocer prácticas abusivas, como cobros opacos o presión para renunciar a derechos. Ejemplo: una carta de condiciones comprensible. Cuesta equilibrar entusiasmo y honestidad. No es asesoría legal. Se une a Conflictos de interés y a Propiedad intelectual y derechos, y a Autor profesional y negocio.
+
+**Evidencia sugerida:** Carta de condiciones a una persona autora con plazos, costos y derechos en lenguaje claro
+
 ## Propósito
 Construir una competencia utilizable sobre **Transparencia y trato con autores**, dentro de la parte «Ética, sostenibilidad y responsabilidad editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

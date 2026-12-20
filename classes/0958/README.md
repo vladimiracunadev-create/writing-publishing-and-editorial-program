@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo los textos dialogan entre sí y quién decide cuáles se consideran centrales. Se estudian alusión, cita, parodia y reescritura, y los debates sobre el canon: criterios de valor, instituciones, escuela, mercado y exclusiones. Un ejemplo: una obra olvidada se recupera tras una reedición crítica. Cuesta evitar las posturas extremas de defender el canon sin crítica o rechazar toda valoración. Se une a Intertextualidad, cita y apropiación, a Edición en el siglo XX: grandes casas y a Feminismo y estudios de género.
+
+**Evidencia sugerida:** Informe sobre la presencia de una obra en antologías, programas o catálogos con los criterios que se infieren.
+
 ## Propósito
 Construir una competencia utilizable sobre **Intertextualidad y teoría del canon**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se lee la literatura desde las relaciones de poder entre colonias e imperios y sus huellas. Se atiende a quién narra, quién es representado, qué lenguas se usan y cómo circula la obra. Un ejemplo: comparar la mirada de un relato de viajes europeo con la de un autor del lugar descrito. Cuesta evitar simplificar a las culturas y reconocer que los contextos regionales difieren. Se relaciona con Literatura mundial y tradiciones, con Imprenta en América y con Literatura comparada, y plantea preguntas sobre traducción y edición en Localización, traducción e internacionalización.
+
+**Evidencia sugerida:** Análisis de un texto con la voz narrativa, la representación del otro y el contexto de producción y circulación.
+
 ## Propósito
 Construir una competencia utilizable sobre **Estudios poscoloniales**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

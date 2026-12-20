@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se convierte la ética en práctica del equipo? Una política institucional recoge principios, procedimientos y responsables: declaración de conflictos, uso de IA, trato con autores, representación, sostenibilidad, condiciones laborales y rectificación. La clase enseña a redactarla, difundirla, formar al equipo y revisarla. Criterio de aceptación: es breve, aplicable, asigna responsables y fija un procedimiento de queja. Ejemplo: un documento de tres páginas con anexos. Cuesta que no quede como adorno. Integra todas las clases de la parte y se usa en el portafolio final.
+
+**Evidencia sugerida:** Política de ética editorial de una editorial ficticia con procedimientos y responsables
+
 ## Propósito
 Construir una competencia utilizable sobre **Política institucional de ética editorial**, dentro de la parte «Ética, sostenibilidad y responsabilidad editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

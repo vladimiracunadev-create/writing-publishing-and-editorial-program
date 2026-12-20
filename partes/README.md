@@ -48,11 +48,11 @@ Cada **bloque** (parte) tiene su guía: de qué trata, por qué está en ese lug
 | 40 | [Marketing del libro y comunidad](40-marketing-del-libro-y-comunidad.md) | 26 | ~52 | 📘 guía completa |
 | 41 | [Historia del libro y de la edición](41-historia-del-libro-y-de-la-edicion.md) | 22 | ~44 | 📘 guía completa |
 | 42 | [Datos, analítica y economía editorial](42-datos-analitica-y-economia-editorial.md) | 18 | ~36 | 📘 guía completa |
-| 43 | [Crítica y teoría literaria](43-critica-y-teoria-literaria.md) | 18 | ~36 | 📝 resumen |
+| 43 | [Crítica y teoría literaria](43-critica-y-teoria-literaria.md) | 18 | ~36 | 📘 guía completa |
 | 44 | [Adaptación, transmedia y narrativa multiformato](44-adaptacion-transmedia-y-narrativa-multiformato.md) | 20 | ~40 | 📘 guía completa |
 | 45 | [Guion, dramaturgia y escritura audiovisual](45-guion-dramaturgia-y-escritura-audiovisual.md) | 24 | ~48 | 📘 guía completa |
 | 46 | [Escena, pantalla y producción de obras](46-escena-pantalla-y-produccion-de-obras.md) | 28 | ~56 | 📘 guía completa |
 | 47 | [Edición educativa, técnica y especializada](47-edicion-educativa-tecnica-y-especializada.md) | 17 | ~34 | 📘 guía completa |
-| 48 | [Ética, sostenibilidad y responsabilidad editorial](48-etica-sostenibilidad-y-responsabilidad-editorial.md) | 14 | ~28 | 📝 resumen |
+| 48 | [Ética, sostenibilidad y responsabilidad editorial](48-etica-sostenibilidad-y-responsabilidad-editorial.md) | 14 | ~28 | 📘 guía completa |
 | 49 | [Evaluación, portafolio y simuladores](49-evaluacion-portafolio-y-simuladores.md) | 12 | ~24 | 📘 guía completa |
 | 50 | [Carrera, innovación y proyecto final](50-carrera-innovacion-y-proyecto-final.md) | 19 | ~38 | 📘 guía completa |

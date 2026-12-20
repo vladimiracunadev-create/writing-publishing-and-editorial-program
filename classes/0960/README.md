@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se construye un argumento sólido y cómo se reconocen los débiles. Se estudian tesis, premisas, evidencias, refutaciones, recursos retóricos y falacias comunes, como el ataque a la persona o la generalización apresurada. Un ejemplo: una reseña afirma que una novela es mala porque la escribió una autora joven, y se reconoce la falacia. Cuesta evitar usar las falacias como armas y aplicar el análisis a los propios textos. Se apoya en Lectura crítica y comprensión y prepara Escribir un ensayo crítico.
+
+**Evidencia sugerida:** Análisis de un texto argumentativo con tesis, premisas, evidencias y dos falacias identificadas y corregidas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Retórica, argumentación y falacias**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

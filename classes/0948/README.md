@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+Responde a qué ocurre cuando se analiza el texto como un sistema de elementos y relaciones. El formalismo se fija en los procedimientos que producen efecto literario, como la desautomatización del lenguaje; el estructuralismo busca estructuras y oposiciones subyacentes. Un ejemplo: describir un cuento por sus funciones narrativas, sin hablar de su autor. Cuesta que el análisis puede volverse mecánico y olvidar el sentido o la historia. Se relaciona con Narratología, con Estilística y estilometría y con Intertextualidad y teoría del canon, que cuestionan o amplían sus límites.
+
+**Evidencia sugerida:** Análisis formal de un cuento breve con procedimientos identificados y su efecto en el lector.
+
 ## Propósito
 Construir una competencia utilizable sobre **Formalismo y estructuralismo**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

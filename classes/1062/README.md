@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Quién trabaja en la cadena del libro y en qué condiciones? Traductoras, correctoras, ilustradores, diseñadoras y editores externos suelen ser freelance; las condiciones incluyen tarifas, plazos, derechos y estabilidad. La clase analiza prácticas justas: cartas de encargo, pago puntual, plazos razonables y créditos. Ejemplo: revisar un encargo con plazo imposible. Cuesta ajustar presupuestos. Las normas laborales y tarifas dependen del país. Se une a Ética en el set y la sala de ensayo, a Transparencia y trato con autores y a La editorial como empresa.
+
+**Evidencia sugerida:** Modelo de carta de encargo con tarifa, plazo, derechos y crédito
+
 ## Propósito
 Construir una competencia utilizable sobre **Condiciones laborales en la cadena editorial**, dentro de la parte «Ética, sostenibilidad y responsabilidad editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

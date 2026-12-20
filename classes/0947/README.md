@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se organizan las grandes familias de teoría y qué preguntas plantea cada una. Se ofrece un mapa: teorías centradas en el autor, en el texto, en el lector y en el contexto, con su evolución en el siglo XX. Un ejemplo: ante un mismo poema, un enfoque pregunta por la biografía, otro por el lenguaje y otro por sus lectores. Cuesta evitar la lista de nombres y entender las escuelas como respuestas a problemas. Se une a Qué es la crítica literaria y prepara todo el resto del bloque, desde Formalismo y estructuralismo hasta Ecocrítica.
+
+**Evidencia sugerida:** Mapa conceptual con seis enfoques, su pregunta guía, un ejemplo de aplicación y un límite de cada uno.
+
 ## Propósito
 Construir una competencia utilizable sobre **Teoría literaria: panorama**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

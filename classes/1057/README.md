@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Qué límites tiene lo que se publica y quién los pone? La clase distingue censura estatal, presión privada y autocensura editorial o de autoría, y repasa criterios habituales de límite, como la protección de la intimidad, la incitación a la violencia o la difamación, que dependen de cada país. Ejemplo: decidir qué hacer ante una amenaza de demanda. Cuesta separar prudencia de miedo. No es asesoría legal. Se vincula con Ética editorial: principios, con Sensibilidad cultural y lectores sensibles y con Gestión de errores y rectificación pública.
+
+**Evidencia sugerida:** Registro de un caso con riesgos, alternativas y decisión motivada
+
 ## Propósito
 Construir una competencia utilizable sobre **Censura, autocensura y libertad de expresión**, dentro de la parte «Ética, sostenibilidad y responsabilidad editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se estudian los rasgos de lengua de un autor, un género o una época. La estilística describe recursos de léxico, sintaxis y figuras; la estilometría usa recuentos y métodos estadísticos para comparar textos, por ejemplo en problemas de atribución. Un ejemplo: contar la frecuencia de ciertas palabras funcionales en dos novelas. Cuesta no sobreinterpretar cifras y reconocer que los métodos tienen márgenes de error. Se une a Estilo: sintaxis, léxico y música de la prosa, a Lingüística de corpus y a Estadística básica para decisiones editoriales.
+
+**Evidencia sugerida:** Comparación de dos fragmentos con cinco rasgos estilísticos medidos y una conclusión con sus límites.
+
 ## Propósito
 Construir una competencia utilizable sobre **Estilística y estilometría**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

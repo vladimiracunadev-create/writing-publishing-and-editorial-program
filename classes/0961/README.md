@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se informa y se valora una obra para un público lector. Se trabaja la estructura de una reseña (datos de la obra, resumen sin destripar, análisis, valoración razonada), el tono, la extensión y el respeto por el lector. Un ejemplo: una reseña de quinientas palabras describe el libro, destaca un acierto y una debilidad con citas breves, y concluye a quién se lo recomendaría. Cuesta no resumir de más y no pasar del elogio a la descalificación. Se une a Qué es la crítica literaria y a Periodismo, y prepara Escribir un ensayo crítico.
+
+**Evidencia sugerida:** Reseña de unas quinientas palabras con datos, análisis, citas breves y valoración argumentada.
+
 ## Propósito
 Construir una competencia utilizable sobre **Escribir una reseña**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

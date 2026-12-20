@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Qué obliga a una persona o una editorial a actuar bien, más allá de lo que la ley exige? La clase presenta principios como veracidad, respeto a las personas, independencia, transparencia, responsabilidad y cuidado del lector, y cómo se traducen en decisiones. Ejemplo: decidir si se publica un testimonio con riesgo para terceros. Cuesta cuando dos principios chocan, por ejemplo libertad de expresión y daño. No ofrece fórmula, sino método de razonamiento. Es la base de Integridad académica y autoría, Conflictos de interés y Política institucional de ética editorial.
+
+**Evidencia sugerida:** Análisis de un caso con principios en conflicto, decisión y justificación
+
 ## Propósito
 Construir una competencia utilizable sobre **Ética editorial: principios**, dentro de la parte «Ética, sostenibilidad y responsabilidad editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

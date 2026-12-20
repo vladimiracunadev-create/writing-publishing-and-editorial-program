@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Qué se hace cuando una publicación contiene un error? La clase distingue errata, error de hecho y problema grave, y describe pasos: reconocer, corregir, informar a quien se vio afectado, anotar la versión y prevenir. Ejemplo: una fe de erratas en una edición digital con fecha y descripción del cambio. Cuesta superar el miedo a reconocer. La rectificación puede tener efectos legales y depende del país. Se une a Integridad académica y autoría, a Censura, autocensura y libertad de expresión y a Política institucional de ética editorial.
+
+**Evidencia sugerida:** Protocolo de rectificación con niveles de gravedad, responsables y modelo de aviso
+
 ## Propósito
 Construir una competencia utilizable sobre **Gestión de errores y rectificación pública**, dentro de la parte «Ética, sostenibilidad y responsabilidad editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

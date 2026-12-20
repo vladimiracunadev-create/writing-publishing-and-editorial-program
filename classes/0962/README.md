@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se sostiene una tesis sobre una obra con evidencia. Se enseñan la formulación de la tesis, el plan de argumentación, la integración de citas, el uso de bibliografía y la revisión del texto. Un ejemplo: un ensayo propone que una novela usa la fragmentación para mostrar la memoria rota, y respalda la idea con pasajes y un marco teórico. Cuesta mantener la tesis a lo largo de todo el texto y no resumir la obra. Se vincula con Artículos, ensayo y no ficción, con Retórica, argumentación y falacias y con Teoría literaria: panorama.
+
+**Evidencia sugerida:** Ensayo de unas mil quinientas palabras con tesis, citas, bibliografía y lista de verificación de argumentos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Escribir un ensayo crítico**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

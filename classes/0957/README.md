@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se comparan obras, autores o tradiciones sin forzar semejanzas. Se enseñan criterios de comparación (tema, forma, influencia, contexto), la traducción como mediación y los riesgos de comparar sin conocer los contextos. Un ejemplo: comparar dos novelas de países distintos que tratan el exilio, definiendo qué se compara y por qué. Cuesta justificar la comparación y no reducir una obra a modelo de otra. Se conecta con Literatura mundial y tradiciones, con Estudios poscoloniales y con Intertextualidad y teoría del canon.
+
+**Evidencia sugerida:** Ensayo comparativo breve de dos obras con criterio de comparación, hallazgos y límites.
+
 ## Propósito
 Construir una competencia utilizable sobre **Literatura comparada**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

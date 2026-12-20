@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en IA editorial](../../roles/especialista-ia-editorial.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se informa que se usó inteligencia artificial? La clase propone declarar qué herramienta se usó, para qué tarea, con qué supervisión humana y qué datos se compartieron. Distingue asistencia, generación y análisis, y trata riesgos de errores, sesgos, confidencialidad y derechos. Ejemplo: usar la declaración de uso de IA del repositorio en un capítulo. Cuesta definir un umbral razonable. Las políticas de plataformas y editoriales cambian y deben verificarse. Se une a la parte IA aplicada al ecosistema editorial, a Integridad académica y autoría y a Transparencia y trato con autores.
+
+**Evidencia sugerida:** Declaración de uso de IA completa de un proyecto con tareas, supervisión y datos
+
 ## Propósito
 Construir una competencia utilizable sobre **Transparencia en el uso de IA**, dentro de la parte «Ética, sostenibilidad y responsabilidad editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+Es la entrega final del bloque. Consiste en un ensayo crítico sobre una obra elegida, con un marco teórico justificado, una pregunta de lectura, análisis con citas textuales verificadas, discusión de al menos una lectura alternativa, bibliografía y declaración de uso de IA. Criterio de aceptación: la tesis es clara, la teoría se usa como instrumento y no como adorno, cada afirmación importante se apoya en el texto, y se señalan los límites de la lectura. Integra todas las clases anteriores.
+
+**Evidencia sugerida:** Ensayo crítico de dos mil a tres mil palabras con marco teórico, citas verificadas, bibliografía y declaración de IA.
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: lectura crítica de una obra con marco teórico**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

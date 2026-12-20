@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+Responde a qué hace un crítico y en qué se distingue de un lector aficionado, un reseñista o un académico. La idea central es que la crítica describe, interpreta y valora un texto con razones verificables. Un ejemplo: decir que una novela es aburrida es una impresión; mostrar con ejemplos que su estructura repite escenas sin avance es crítica. Cuesta separar gusto de juicio fundado y aceptar que dos críticos sensatos pueden discrepar. Se conecta con Lectura crítica y comprensión, con Teoría literaria: panorama y con Escribir una reseña, donde la crítica se hace pública.
+
+**Evidencia sugerida:** Análisis de una página sobre un texto breve con descripción, interpretación y valoración separadas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Qué es la crítica literaria**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

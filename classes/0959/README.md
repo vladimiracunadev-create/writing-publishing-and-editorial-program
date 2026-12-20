@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se estudian grandes colecciones de textos con ayuda informática. Se explican qué es un corpus, cómo se representa, cómo se buscan palabras y concordancias y qué dicen las frecuencias. Un ejemplo: comparar con qué palabras aparece un término en novelas de dos épocas. Cuesta valorar la representatividad del corpus y no confundir frecuencia con importancia. Se relaciona con Estilística y estilometría, con Semántica, pragmática y registro y con Fuentes de datos editoriales, por el manejo de datos; se verifica siempre la composición y licencia del corpus.
+
+**Evidencia sugerida:** Mini estudio con un corpus pequeño, preguntas, método y hallazgos con sus límites.
+
 ## Propósito
 Construir una competencia utilizable sobre **Lingüística de corpus**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

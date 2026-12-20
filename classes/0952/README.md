@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Crítico/a literario](../../roles/critico-literario.md)
 
+## Qué se estudia en esta clase
+
+Responde a qué puede aportar la teoría psicoanalítica a la lectura de una obra. Se ven ideas como el deseo, lo reprimido, el símbolo y la lectura de lo no dicho, aplicadas a personajes, narradores y a la relación con el lector. Un ejemplo: un personaje que repite una escena traumática puede leerse como un retorno de lo reprimido. Cuesta evitar el diagnóstico del autor y no tratar una hipótesis como prueba. Se une a Hermenéutica y recepción, a Psicología del lector y a Narrativa, storytelling y personajes; se presenta como una lectura posible entre varias.
+
+**Evidencia sugerida:** Lectura psicoanalítica de un personaje en una página, con evidencia textual y una reserva sobre sus límites.
+
 ## Propósito
 Construir una competencia utilizable sobre **Psicoanálisis y literatura**, dentro de la parte «Crítica y teoría literaria», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
