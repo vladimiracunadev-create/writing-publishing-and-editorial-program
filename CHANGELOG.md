@@ -9,10 +9,11 @@ Primera versión pública del programa.
 - **Currículo de tamaño variable:** 50 partes de 12 a 39 clases (1.097 clases en total), con título temático propio por clase. No hay un número cerrado: se amplía en [`scripts/curriculum_source.py`](scripts/curriculum_source.py).
 - **57 roles profesionales** en 8 familias ([`roles/`](roles/README.md)), con ficha detallada, ruta de formación y progresión: escritores, guionistas, editores, gerentes editoriales, productores, directores, actores, diseño, datos, comunidad y legal.
 - Partes para los roles de dirección y gerencia editorial, guion y dramaturgia audiovisual, y escena, pantalla y producción de obras, además de periodismo, poesía, humor, metadatos, publicación científica, bibliotecología, localización, accesibilidad, ética y evaluación.
-- 29 rutas con partes y rangos de clases; 3 atlas con fichas-resumen de autores, obras y movimientos.
+- 29 rutas numeradas (01–29, de 150 a 170 líneas cada una: objetivo, perfiles, etapas con clases, proyectos con criterio de aceptación, errores y cierre) más la ruta de adaptación transmedia; 3 atlas con fichas-resumen de autores, obras y movimientos.
 - Mapa de aprendizaje por parte ([`partes/`](partes/README.md)).
 
 ### Documentación y gobierno
+- 39 guías temáticas en `docs/` (de 100 a 140 líneas) y banco inicial de 51 preguntas con `scripts/quiz.py`.
 - README, syllabus, rúbrica, examen por familia de roles, glosario, FAQ, estado, roadmap, guía de credenciales y fuentes.
 - 12 plantillas de evidencia y trabajo editorial ([`templates/`](templates/README.md)) y definición de laboratorios.
 - `AGENTS.md`, ética e integridad, `SECURITY`, `SUPPORT`, `CONTRIBUTING`, `CODE_OF_CONDUCT`, `CITATION.cff`.

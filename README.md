@@ -165,6 +165,7 @@ Cada ruta ordena las partes que debes recorrer. [Ver todas →](paths/README.md)
 
 | Versión | Rutas | Foco |
 |---|---|---|
+| **Núcleo** | 01–13 | Lector crítico · Escritor/a de ficción · No ficción · Corrección · Edición · Autor independiente · Gerencia editorial · Diseño y maquetación · Producción · IA editorial · Audiolibro y podcast · Derechos · Traducción |
 | **V4** | 14–22 | Publicación científica · Bibliotecología · Metadatos · Digital Publishing · Producción física · Seriadas · Editorial científica · Accesibilidad · Internacionalización |
 | **V5** | 23–29 | Periodismo · Artículos/no ficción · Marketing del libro · Humor/comedia · Poesía/antipoesía · Historia del lenguaje/escritura · Oratoria/entrevista |
 | **Destacada** | — | **Libro → cine → serie → teatro → cómic → audio → videojuego → transmedia**, con camino inverso de novelización: [ruta](paths/ADAPTACION-AUDIOVISUAL-ESCENICA-TRANSMEDIA.md) |

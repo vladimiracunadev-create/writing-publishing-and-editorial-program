@@ -1,0 +1,670 @@
+{
+ "version": "0.1.0",
+ "licencia": "CC BY-NC-SA 4.0",
+ "nota": "Banco inicial; se amplía por parte.",
+ "preguntas": [
+  {
+   "id": 1,
+   "parte": 3,
+   "pregunta": "Según la Ortografía de la lengua española (2010), el adverbio «solo» se escribe…",
+   "opciones": [
+    "Siempre con tilde",
+    "Sin tilde en todos los casos; la ambigüedad se resuelve reformulando",
+    "Con tilde solo al inicio de oración",
+    "Con tilde ante verbos"
+   ],
+   "respuesta": 1,
+   "explicacion": "La RAE eliminó la tilde diacrítica en «solo» y en los demostrativos incluso en caso de ambigüedad; se recomienda reformular."
+  },
+  {
+   "id": 2,
+   "parte": 3,
+   "pregunta": "¿Qué oración evita el dequeísmo?",
+   "opciones": [
+    "Pienso de que vendrá",
+    "Pienso que vendrá",
+    "Me alegro que vengas",
+    "Dudo de que sea cierto y pienso de que no"
+   ],
+   "respuesta": 1,
+   "explicacion": "El verbo «pensar» en este uso rige complemento directo sin preposición: «pienso que»."
+  },
+  {
+   "id": 3,
+   "parte": 3,
+   "pregunta": "En un diálogo narrativo en español, la intervención de un personaje se introduce con…",
+   "opciones": [
+    "Un guion corto (-)",
+    "Una raya (—)",
+    "Dos puntos",
+    "Un asterisco"
+   ],
+   "respuesta": 1,
+   "explicacion": "La raya (—) es el signo que introduce las intervenciones en el diálogo."
+  },
+  {
+   "id": 4,
+   "parte": 3,
+   "pregunta": "¿Cuál es la grafía correcta?",
+   "opciones": [
+    "guión",
+    "guion",
+    "güion",
+    "guíon"
+   ],
+   "respuesta": 1,
+   "explicacion": "«Guion» es monosílabo a efectos ortográficos desde 2010 y no lleva tilde."
+  },
+  {
+   "id": 5,
+   "parte": 3,
+   "pregunta": "¿Se escribe coma entre el sujeto y el verbo en una oración enunciativa normal?",
+   "opciones": [
+    "Sí, siempre",
+    "No, salvo incisos u otros casos especiales",
+    "Solo en oraciones largas",
+    "Solo si el sujeto es plural"
+   ],
+   "respuesta": 1,
+   "explicacion": "No se separa el sujeto del verbo con coma, salvo que haya un inciso o enumeración que la exija."
+  },
+  {
+   "id": 6,
+   "parte": 19,
+   "pregunta": "¿Qué distingue a la edición de desarrollo?",
+   "opciones": [
+    "Corrige tildes y comas",
+    "Trabaja la estructura, el argumento y la eficacia del conjunto",
+    "Revisa solo la maquetación",
+    "Verifica el ISBN"
+   ],
+   "respuesta": 1,
+   "explicacion": "La edición de desarrollo opera sobre la estructura y el planteamiento; la corrección de estilo y la ortotipográfica vienen después."
+  },
+  {
+   "id": 7,
+   "parte": 19,
+   "pregunta": "El cotejo consiste en…",
+   "opciones": [
+    "Traducir el texto",
+    "Comparar un texto con su original o con una versión anterior",
+    "Calcular la tirada",
+    "Registrar la obra"
+   ],
+   "respuesta": 1,
+   "explicacion": "Cotejar es confrontar un texto con su fuente o versión previa para detectar diferencias."
+  },
+  {
+   "id": 8,
+   "parte": 19,
+   "pregunta": "¿Cuál es el orden habitual de las intervenciones de edición sobre un manuscrito?",
+   "opciones": [
+    "Corrección ortotipográfica, desarrollo, línea",
+    "Desarrollo, línea o estilo, ortotipográfica y de pruebas",
+    "Maquetación, desarrollo, estilo",
+    "Estilo, desarrollo, ISBN"
+   ],
+   "respuesta": 1,
+   "explicacion": "Se va de lo estructural a lo fino: desarrollo → línea/estilo → ortotipografía y pruebas."
+  },
+  {
+   "id": 9,
+   "parte": 27,
+   "pregunta": "El ISBN vigente desde 2007 tiene…",
+   "opciones": [
+    "10 dígitos",
+    "13 dígitos",
+    "8 dígitos",
+    "15 dígitos"
+   ],
+   "respuesta": 1,
+   "explicacion": "El ISBN-13 sustituyó al ISBN-10 en 2007."
+  },
+  {
+   "id": 10,
+   "parte": 27,
+   "pregunta": "¿Una edición impresa y su edición en ebook comparten ISBN?",
+   "opciones": [
+    "Sí, siempre",
+    "No, cada formato o edición diferenciada requiere su identificador",
+    "Solo si es la misma editorial",
+    "Solo en autopublicación"
+   ],
+   "respuesta": 1,
+   "explicacion": "Cada formato comercialmente distinto se identifica con su propio ISBN."
+  },
+  {
+   "id": 11,
+   "parte": 27,
+   "pregunta": "El ISSN identifica…",
+   "opciones": [
+    "Libros",
+    "Publicaciones seriadas",
+    "Autores",
+    "Artículos individuales"
+   ],
+   "respuesta": 1,
+   "explicacion": "El ISSN identifica publicaciones seriadas, como revistas."
+  },
+  {
+   "id": 12,
+   "parte": 27,
+   "pregunta": "Un DOI es…",
+   "opciones": [
+    "Un código de barras",
+    "Un identificador persistente de objetos digitales",
+    "Una clasificación temática",
+    "Un tipo de licencia"
+   ],
+   "respuesta": 1,
+   "explicacion": "El DOI es un identificador persistente, muy usado en artículos científicos."
+  },
+  {
+   "id": 13,
+   "parte": 27,
+   "pregunta": "ONIX para libros es…",
+   "opciones": [
+    "Un formato de imagen",
+    "Un estándar XML para intercambiar metadatos comerciales de libros",
+    "Una licencia",
+    "Un tipo de papel"
+   ],
+   "respuesta": 1,
+   "explicacion": "ONIX (EDItEUR) permite transmitir metadatos entre editoriales, distribuidores y librerías."
+  },
+  {
+   "id": 14,
+   "parte": 27,
+   "pregunta": "¿Qué es Thema?",
+   "opciones": [
+    "Una plataforma de venta",
+    "Un esquema internacional de clasificación temática de libros",
+    "Un formato de archivo",
+    "Un contrato"
+   ],
+   "respuesta": 1,
+   "explicacion": "Thema es el esquema de materias de EDItEUR para clasificar libros internacionalmente."
+  },
+  {
+   "id": 15,
+   "parte": 26,
+   "pregunta": "Un archivo EPUB es, en esencia…",
+   "opciones": [
+    "Un PDF cifrado",
+    "Un paquete comprimido con contenido HTML/CSS y metadatos",
+    "Una imagen",
+    "Un documento de Word"
+   ],
+   "respuesta": 1,
+   "explicacion": "EPUB es un contenedor ZIP con XHTML, CSS, imágenes y metadatos de paquete."
+  },
+  {
+   "id": 16,
+   "parte": 26,
+   "pregunta": "¿Para qué sirve EPUBCheck?",
+   "opciones": [
+    "Para diseñar portadas",
+    "Para validar que un EPUB cumple la especificación",
+    "Para vender ebooks",
+    "Para convertir a PDF"
+   ],
+   "respuesta": 1,
+   "explicacion": "EPUBCheck es la herramienta de validación de referencia."
+  },
+  {
+   "id": 17,
+   "parte": 26,
+   "pregunta": "El texto alternativo de una imagen sirve principalmente para…",
+   "opciones": [
+    "Reducir el peso del archivo",
+    "Que personas que no ven la imagen accedan a su contenido",
+    "Mejorar el color",
+    "Evitar la copia"
+   ],
+   "respuesta": 1,
+   "explicacion": "Es un pilar de la accesibilidad: lectores de pantalla lo leen en voz alta."
+  },
+  {
+   "id": 18,
+   "parte": 26,
+   "pregunta": "¿Cuándo conviene un EPUB de maquetación fija (fixed layout)?",
+   "opciones": [
+    "En novelas de solo texto",
+    "En libros muy ilustrados donde la composición de página es esencial",
+    "Nunca",
+    "Solo en poesía"
+   ],
+   "respuesta": 1,
+   "explicacion": "El fixed layout preserva la composición en álbumes, cómics o libros de arte, a costa de flexibilidad de lectura."
+  },
+  {
+   "id": 19,
+   "parte": 36,
+   "pregunta": "Los derechos morales del autor…",
+   "opciones": [
+    "Se venden siempre con la obra",
+    "En la mayoría de los sistemas de tradición continental son personales e inalienables",
+    "No existen",
+    "Duran solo un año"
+   ],
+   "respuesta": 1,
+   "explicacion": "En muchas legislaciones los derechos morales (paternidad, integridad) no pueden cederse; verifica la ley aplicable."
+  },
+  {
+   "id": 20,
+   "parte": 36,
+   "pregunta": "La licencia CC BY-NC-SA 4.0 exige…",
+   "opciones": [
+    "Solo no comercializar",
+    "Atribución, uso no comercial y compartir las obras derivadas bajo la misma licencia",
+    "Pagar regalías",
+    "Pedir permiso siempre"
+   ],
+   "respuesta": 1,
+   "explicacion": "BY = atribución, NC = no comercial, SA = compartir igual."
+  },
+  {
+   "id": 21,
+   "parte": 36,
+   "pregunta": "Un contrato de opción de adaptación…",
+   "opciones": [
+    "Cede la obra para siempre",
+    "Da por un tiempo el derecho exclusivo de adquirir los derechos de adaptación",
+    "Obliga a producir la película",
+    "Prohíbe adaptar"
+   ],
+   "respuesta": 1,
+   "explicacion": "La opción reserva en exclusiva la posibilidad de comprar los derechos durante un plazo, normalmente a cambio de un pago."
+  },
+  {
+   "id": 22,
+   "parte": 36,
+   "pregunta": "Una obra de dominio público es aquella…",
+   "opciones": [
+    "Que nadie puede citar",
+    "Cuyos derechos patrimoniales han expirado o que no están protegidos",
+    "Publicada en internet",
+    "Sin autor conocido siempre"
+   ],
+   "respuesta": 1,
+   "explicacion": "El dominio público depende de la ley: plazos, país y casos de obras no protegidas."
+  },
+  {
+   "id": 23,
+   "parte": 36,
+   "pregunta": "Citar un fragmento breve de una obra ajena, con atribución…",
+   "opciones": [
+    "Es siempre plagio",
+    "Puede ser lícito dentro del derecho de cita, según la ley y la extensión justificada",
+    "Es obligatorio pedir permiso siempre",
+    "Solo vale en libros académicos"
+   ],
+   "respuesta": 1,
+   "explicacion": "El derecho de cita existe en la mayoría de las leyes, con condiciones de finalidad, extensión y atribución."
+  },
+  {
+   "id": 24,
+   "parte": 22,
+   "pregunta": "Un anticipo editorial es…",
+   "opciones": [
+    "Un regalo",
+    "Un pago adelantado que se descuenta de las regalías futuras del autor",
+    "Un impuesto",
+    "Un descuento al lector"
+   ],
+   "respuesta": 1,
+   "explicacion": "El anticipo se recupera con las regalías generadas por las ventas."
+  },
+  {
+   "id": 25,
+   "parte": 37,
+   "pregunta": "El punto de equilibrio de un título es…",
+   "opciones": [
+    "El precio de portada",
+    "El nivel de ventas en que ingresos y costos son iguales",
+    "La tirada máxima",
+    "El número de reseñas"
+   ],
+   "respuesta": 1,
+   "explicacion": "Es el volumen de ventas a partir del cual el título deja de dar pérdida."
+  },
+  {
+   "id": 26,
+   "parte": 25,
+   "pregunta": "Para imprimir en offset se trabaja normalmente en modo de color…",
+   "opciones": [
+    "RGB",
+    "CMYK",
+    "Solo escala de grises",
+    "Indexado"
+   ],
+   "respuesta": 1,
+   "explicacion": "CMYK modela la mezcla de tintas de impresión; RGB es para pantallas."
+  },
+  {
+   "id": 27,
+   "parte": 25,
+   "pregunta": "El sangrado (bleed) es…",
+   "opciones": [
+    "El margen interior",
+    "El área extra que se extiende más allá del corte para evitar bordes blancos",
+    "Un tipo de papel",
+    "Una tinta"
+   ],
+   "respuesta": 1,
+   "explicacion": "Se añade para que el refilado no deje filos sin imprimir."
+  },
+  {
+   "id": 28,
+   "parte": 25,
+   "pregunta": "PDF/X es…",
+   "opciones": [
+    "Un PDF accesible",
+    "Un subconjunto del PDF pensado para el intercambio fiable de originales de imprenta",
+    "Un formato de ebook",
+    "Un cifrado"
+   ],
+   "respuesta": 1,
+   "explicacion": "PDF/X (ISO 15930) reduce variables en la entrega a imprenta."
+  },
+  {
+   "id": 29,
+   "parte": 28,
+   "pregunta": "IMRyD significa…",
+   "opciones": [
+    "Introducción, Métodos, Resultados y Discusión",
+    "Idea, Marco, Revisión y Diseño",
+    "Impacto, Medición, Revisión y Datos",
+    "Índice, Mapa, Referencias y Documento"
+   ],
+   "respuesta": 0,
+   "explicacion": "Es la estructura habitual del artículo científico."
+  },
+  {
+   "id": 30,
+   "parte": 28,
+   "pregunta": "Un preprint es…",
+   "opciones": [
+    "Un artículo ya retractado",
+    "Una versión de un trabajo difundida antes de la revisión por pares",
+    "Un libro de bolsillo",
+    "Una licencia"
+   ],
+   "respuesta": 1,
+   "explicacion": "Los preprints se publican en repositorios antes (o sin) revisión formal."
+  },
+  {
+   "id": 31,
+   "parte": 28,
+   "pregunta": "Es una señal de alerta de revista depredadora…",
+   "opciones": [
+    "Un comité editorial identificable",
+    "Promesas de publicación inmediata con cobro y sin revisión real",
+    "Estar en DOAJ",
+    "Tener ISSN"
+   ],
+   "respuesta": 1,
+   "explicacion": "Aceptación casi inmediata, cobros opacos y revisión inexistente son señales de alerta."
+  },
+  {
+   "id": 32,
+   "parte": 28,
+   "pregunta": "En la revisión por pares «doble ciego»…",
+   "opciones": [
+    "Autores y revisores se conocen",
+    "Ni autores ni revisores conocen la identidad del otro",
+    "Solo el editor revisa",
+    "No hay revisión"
+   ],
+   "respuesta": 1,
+   "explicacion": "El doble ciego oculta identidades para reducir sesgos."
+  },
+  {
+   "id": 33,
+   "parte": 32,
+   "pregunta": "La IA generativa, como fuente de un dato en una obra publicada, debe tratarse como…",
+   "opciones": [
+    "Fuente primaria",
+    "Una herramienta cuyos resultados hay que verificar con fuente primaria",
+    "Autoridad final",
+    "Cita válida por sí sola"
+   ],
+   "respuesta": 1,
+   "explicacion": "Los modelos pueden «alucinar»; todo dato se contrasta."
+  },
+  {
+   "id": 34,
+   "parte": 32,
+   "pregunta": "Una «alucinación» de un modelo de lenguaje es…",
+   "opciones": [
+    "Un error de impresión",
+    "Contenido plausible pero falso o inexistente generado por el modelo",
+    "Un tipo de licencia",
+    "Una función de edición"
+   ],
+   "respuesta": 1,
+   "explicacion": "Puede incluir citas o referencias inventadas."
+  },
+  {
+   "id": 35,
+   "parte": 32,
+   "pregunta": "Una buena práctica de transparencia en el uso de IA es…",
+   "opciones": [
+    "Ocultarlo siempre",
+    "Registrar herramienta, propósito, verificación humana y decisión final",
+    "Usarla sin revisar",
+    "Citarla como autora primaria"
+   ],
+   "respuesta": 1,
+   "explicacion": "La declaración de uso de IA documenta la intervención y la responsabilidad humana."
+  },
+  {
+   "id": 36,
+   "parte": 30,
+   "pregunta": "MARC 21 es…",
+   "opciones": [
+    "Un formato de registro bibliográfico legible por máquina",
+    "Una editorial",
+    "Un lector de pantalla",
+    "Un tipo de ISBN"
+   ],
+   "respuesta": 0,
+   "explicacion": "MARC 21 estructura la información bibliográfica para catálogos."
+  },
+  {
+   "id": 37,
+   "parte": 30,
+   "pregunta": "El control de autoridades sirve para…",
+   "opciones": [
+    "Imprimir libros",
+    "Unificar las formas de nombres y términos en un catálogo",
+    "Registrar el copyright",
+    "Cobrar regalías"
+   ],
+   "respuesta": 1,
+   "explicacion": "Evita que un mismo autor o tema aparezca bajo formas distintas."
+  },
+  {
+   "id": 38,
+   "parte": 30,
+   "pregunta": "La Clasificación Decimal Dewey organiza…",
+   "opciones": [
+    "Libros por orden alfabético de autor",
+    "El conocimiento en clases numéricas por materia",
+    "Autores por país",
+    "Editoriales"
+   ],
+   "respuesta": 1,
+   "explicacion": "Dewey asigna números por materia para ubicar los documentos."
+  },
+  {
+   "id": 39,
+   "parte": 7,
+   "pregunta": "En la estructura clásica en tres actos, el primer giro suele…",
+   "opciones": [
+    "Cerrar la historia",
+    "Lanzar al protagonista al conflicto principal al final del primer acto",
+    "Ocurrir en el epílogo",
+    "No existir"
+   ],
+   "respuesta": 1,
+   "explicacion": "El primer acto plantea el mundo y termina con un punto de giro que compromete al protagonista."
+  },
+  {
+   "id": 40,
+   "parte": 7,
+   "pregunta": "Un narrador no fiable es aquel…",
+   "opciones": [
+    "Que no existe",
+    "Cuyo relato el lector tiene motivos para cuestionar",
+    "Que narra en tercera persona siempre",
+    "Que usa diálogo"
+   ],
+   "respuesta": 1,
+   "explicacion": "La falta de fiabilidad crea ambigüedad e interpretación."
+  },
+  {
+   "id": 41,
+   "parte": 7,
+   "pregunta": "«Mostrar y contar» se refiere a…",
+   "opciones": [
+    "Elegir entre texto e imagen",
+    "Equilibrar la dramatización de escenas y el resumen narrativo",
+    "Dos tipos de portada",
+    "Dos formatos de libro"
+   ],
+   "respuesta": 1,
+   "explicacion": "Se dramatiza lo importante y se resume lo secundario; no es una regla absoluta."
+  },
+  {
+   "id": 42,
+   "parte": 11,
+   "pregunta": "La pirámide invertida organiza una noticia…",
+   "opciones": [
+    "De lo menos a lo más importante",
+    "Con lo más relevante al comienzo y los detalles después",
+    "En orden cronológico estricto",
+    "Solo con opinión"
+   ],
+   "respuesta": 1,
+   "explicacion": "Permite leer lo esencial primero y recortar desde el final."
+  },
+  {
+   "id": 43,
+   "parte": 11,
+   "pregunta": "Ante una fuente única y anónima, el criterio periodístico básico es…",
+   "opciones": [
+    "Publicar sin más",
+    "Contrastar con otra fuente independiente antes de publicar",
+    "Citarla como oficial",
+    "Ignorarla siempre"
+   ],
+   "respuesta": 1,
+   "explicacion": "La verificación y el contraste son la base de la ética periodística."
+  },
+  {
+   "id": 44,
+   "parte": 45,
+   "pregunta": "Un logline es…",
+   "opciones": [
+    "Un registro de edición",
+    "Una frase que resume el conflicto central de una historia",
+    "Una escena larga",
+    "Un contrato"
+   ],
+   "respuesta": 1,
+   "explicacion": "El logline condensa protagonista, objetivo y obstáculo en una o dos frases."
+  },
+  {
+   "id": 45,
+   "parte": 45,
+   "pregunta": "La «biblia» de una serie contiene…",
+   "opciones": [
+    "El texto sagrado del canal",
+    "El mundo, personajes, tono y arcos para guiar la escritura de la serie",
+    "Solo el presupuesto",
+    "Las críticas"
+   ],
+   "respuesta": 1,
+   "explicacion": "Es el documento de referencia del universo y la dirección narrativa de la serie."
+  },
+  {
+   "id": 46,
+   "parte": 41,
+   "pregunta": "Se llama incunables a los libros…",
+   "opciones": [
+    "Escritos a mano",
+    "Impresos antes de 1501",
+    "Impresos en el siglo XX",
+    "Sin autor"
+   ],
+   "respuesta": 1,
+   "explicacion": "Incunable: impreso en Europa desde Gutenberg hasta el año 1500."
+  },
+  {
+   "id": 47,
+   "parte": 41,
+   "pregunta": "El códice supuso respecto al rollo…",
+   "opciones": [
+    "Menor capacidad",
+    "Un formato con páginas encuadernadas más práctico para consultar",
+    "El fin de la escritura",
+    "El invento de la imprenta"
+   ],
+   "respuesta": 1,
+   "explicacion": "El códice, de hojas cosidas, facilitó el acceso aleatorio y sustituyó progresivamente al rollo."
+  },
+  {
+   "id": 48,
+   "parte": 12,
+   "pregunta": "APA y Chicago (autor-fecha) comparten la idea de…",
+   "opciones": [
+    "No citar",
+    "Citar con autor y año en el texto y remitir a una lista de referencias",
+    "Usar solo notas al pie",
+    "No incluir bibliografía"
+   ],
+   "respuesta": 1,
+   "explicacion": "El sistema autor-fecha remite a una lista de referencias final."
+  },
+  {
+   "id": 49,
+   "parte": 12,
+   "pregunta": "Parafrasear un texto ajeno sin citar la fuente es…",
+   "opciones": [
+    "Una buena práctica",
+    "Plagio",
+    "Legal siempre",
+    "Edición"
+   ],
+   "respuesta": 1,
+   "explicacion": "Parafrasear exige atribuir la idea a su fuente."
+  },
+  {
+   "id": 50,
+   "parte": 35,
+   "pregunta": "Al adaptar un texto para audiolibro hay que tener presente que…",
+   "opciones": [
+    "El oyente puede releer fácilmente",
+    "El oyente no ve la puntuación ni las notas, así que ciertos recursos deben resolverse por la voz",
+    "Todo es igual al libro impreso",
+    "Las notas se leen siempre"
+   ],
+   "respuesta": 1,
+   "explicacion": "La oralidad exige decisiones sobre notas, tablas, diálogos y ritmo."
+  },
+  {
+   "id": 51,
+   "parte": 48,
+   "pregunta": "¿Qué es un lector de sensibilidad?",
+   "opciones": [
+    "Un editor de estilo",
+    "Una persona que revisa representaciones de comunidades para detectar estereotipos o errores",
+    "Un corrector ortotipográfico",
+    "Un agente"
+   ],
+   "respuesta": 1,
+   "explicacion": "Aporta una mirada informada sobre representación; no sustituye la decisión editorial."
+  }
+ ]
+}

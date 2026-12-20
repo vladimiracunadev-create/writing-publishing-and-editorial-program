@@ -240,4 +240,21 @@ for name, ps in PATHS.items():
         txt = re.sub(r"\n## (Partes del programa que recorre|Recorrido recomendado)\n(?:- .*\n?)+", "\n", txt).rstrip("\n") + "\n\n" + block + "\n"
     f.write_text(txt, encoding="utf-8")
 
+# --- paths/README.md
+pr = ["# 🧭 Rutas por especialización\n",
+      "Cada ruta ordena un subconjunto de las [partes](../partes/README.md) del programa para una especialización: objetivo, perfiles, recorrido por etapas, proyectos con evidencia y criterio de cierre. Todas parten de los fundamentos (partes 01–06) salvo que ya los domines.\n",
+      "> Las rutas son itinerarios orientativos; para elegir según un puesto concreto, ve al [catálogo de roles](../roles/README.md).\n",
+      "| Ruta | Partes que recorre | Horas aprox. |", "|---|---|--:|"]
+for name, ps in PATHS.items():
+    h1 = (ROOT / "paths" / f"{name}.md").read_text(encoding="utf-8").splitlines()[0].lstrip("# ").replace("Ruta — ", "").strip()
+    hrs_r = int(sum(pname[x]["count"] for x in ps) * HPC)
+    pr.append(f"| [{h1}](./{name}.md) | " + " · ".join(f"[{x:02d}](../partes/{pname[x]['file']})" for x in ps) + f" | ~{hrs_r} |")
+pr += ["", "## Versiones de las rutas", "",
+       "- **V4 (14–22):** Publicación científica · Bibliotecología · Metadatos · Digital Publishing · Producción física · Seriadas · Editorial científica · Accesibilidad · Internacionalización.",
+       "- **V5 (23–29):** Periodismo · Artículos/no ficción · Marketing del libro · Humor/comedia · Poesía/antipoesía · Historia del lenguaje/escritura · Oratoria/entrevista.",
+       "- **Destacada:** libro → cine → serie → teatro → cómic → audio → videojuego → transmedia, con camino inverso de novelización.",
+       "",
+       "[🏠 Programa](../README.md)", ""]
+(ROOT / "paths/README.md").write_text("\n".join(pr), encoding="utf-8")
+
 print(f"{len(parts)} partes, {total} clases, tamaños {min(sizes)}–{max(sizes)} ({len(set(sizes))} distintos)")

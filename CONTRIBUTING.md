@@ -8,6 +8,17 @@
 - ✍️ Desarrollar una clase o ficha de atlas con contenido propio.
 - 🧭 Proponer rutas, cargos o ejercicios.
 
+## Dónde se edita cada cosa
+| Quieres cambiar… | Edita | Luego |
+|---|---|---|
+| Una clase nueva, un título o el orden | `scripts/curriculum_source.py` | `python3 scripts/build_curriculum.py` |
+| Un rol (ficha) | `roles/<slug>.md`; catálogo en `data/roles.json` | `python3 scripts/audit.py` |
+| Las partes que recorre una ruta | `data/paths.json` | `python3 scripts/build_curriculum.py` |
+| Una pregunta de autoevaluación | `autoevaluaciones/preguntas.json` | `python3 scripts/audit.py` |
+| Guías, rutas (texto), plantillas, atlas | El archivo correspondiente | `python3 scripts/audit.py` |
+
+> No edites a mano `classes/`, `partes/`, `data/curriculum.*`, `data/manifest.json`, `docs/syllabus.md`, `docs/PROGRAMA-MAESTRO.md`, `roles/README.md` ni `paths/README.md`: se regeneran. El CI falla si hay diferencias sin regenerar.
+
 ## Flujo
 1. Abre un *issue* (usa las plantillas) o comenta uno existente.
 2. Haz un *fork* y crea una rama: `git checkout -b mejora/clase-123`.

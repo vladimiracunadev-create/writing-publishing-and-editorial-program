@@ -1,4 +1,101 @@
 {
+ "01-lector-critico": [
+  1,
+  5,
+  13,
+  14,
+  43
+ ],
+ "02-escritor-ficcion": [
+  2,
+  3,
+  6,
+  7,
+  8,
+  17,
+  13
+ ],
+ "03-escritor-no-ficcion": [
+  2,
+  3,
+  12,
+  33,
+  6,
+  17
+ ],
+ "04-correccion": [
+  3,
+  4,
+  19,
+  20,
+  24
+ ],
+ "05-edicion-editorial": [
+  19,
+  20,
+  21,
+  37,
+  36,
+  27
+ ],
+ "06-autor-independiente": [
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  39,
+  40
+ ],
+ "07-gerencia-editorial": [
+  21,
+  37,
+  38,
+  39,
+  40,
+  42,
+  36
+ ],
+ "08-diseno-maquetacion": [
+  25,
+  24,
+  20,
+  26
+ ],
+ "09-produccion-editorial": [
+  20,
+  24,
+  25,
+  26,
+  38
+ ],
+ "10-ia-editorial": [
+  32,
+  48,
+  27,
+  33
+ ],
+ "11-audiolibro-podcast": [
+  35,
+  18,
+  46,
+  45,
+  36
+ ],
+ "12-derechos-propiedad-intelectual": [
+  36,
+  31,
+  44,
+  22
+ ],
+ "13-traduccion-literaria": [
+  31,
+  3,
+  4,
+  36,
+  19
+ ],
  "14-publicacion-cientifica": [
   28,
   12,

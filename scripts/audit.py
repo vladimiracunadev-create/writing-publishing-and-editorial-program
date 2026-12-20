@@ -94,6 +94,15 @@ for md in ROOT.rglob("*.md"):
         if n not in ptitle or not ptitle[n].startswith(name.strip().rstrip(".,;:")):
             errors.append(f"{md.relative_to(ROOT)}: «Parte {num} · {name.strip()}» no coincide con el currículo")
 
+
+# 2e. Banco de autoevaluación
+bank = json.loads((ROOT / "autoevaluaciones/preguntas.json").read_text(encoding="utf-8"))["preguntas"]
+for q in bank:
+    if len(q["opciones"]) != 4 or q["respuesta"] not in range(4) or q["parte"] not in ptitle or not q["explicacion"]:
+        errors.append(f"autoevaluaciones: pregunta {q.get('id')} mal formada")
+if len({q["id"] for q in bank}) != len(bank):
+    errors.append("autoevaluaciones: ids repetidos")
+
 # 3. Enlaces relativos
 link = re.compile(r"\[[^\]]*\]\(([^)#\s]+)(?:#[^)]*)?\)")
 for md in ROOT.rglob("*.md"):
