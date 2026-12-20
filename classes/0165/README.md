@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Trata del género que busca provocar miedo o inquietud. El gótico aporta ambientes opresivos, secretos y pasado que persiste; el terror moderno trabaja lo cotidiano que se vuelve amenaza. Ejemplo: una casa heredada que guarda un secreto familiar. Cuesta que el miedo no dependa solo de sustos. Se distingue de Thriller y suspenso por su foco en lo sobrenatural o lo perturbador, y dialoga con Realismo mágico y literatura fantástica.
+
+**Evidencia sugerida:** Descripción de una escena de tensión con recursos de ambiente identificados
+
 ## Propósito
 Construir una competencia utilizable sobre **Terror y gótico**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

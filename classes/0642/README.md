@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+Las figuras y tablas comunican resultados. La clase trata cómo diseñarlas, numerarlas, titularlas y citarlas, qué calidad necesitan, qué derechos hay que gestionar y qué pasa con el material suplementario. Un ejemplo: una figura sin unidades en los ejes que no se entiende por sí sola. Cuesta la autonomía de cada figura. Se conecta con Estructura de un artículo científico, Resolución, formatos de imagen y PDF/X (parte 25) y Datos abiertos y reproducibilidad.
+
+**Evidencia sugerida:** Tres figuras y dos tablas con títulos y notas autosuficientes y un permiso de uso.
+
 ## Propósito
 Construir una competencia utilizable sobre **Figuras, tablas y datos suplementarios**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

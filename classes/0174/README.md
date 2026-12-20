@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Trata de libros para quienes aún no leen o dan sus primeros pasos: cartonés, libros sin palabras, abecedarios y lectores iniciales. El diseño, el formato y la seguridad del objeto importan tanto como el texto. Ejemplo: un libro de formas con solapas. Cuesta pensar en el niño y en el adulto que media. Se apoya en Literatura infantil y álbum ilustrado y en Tipografía, diseño y producción física (parte 25).
+
+**Evidencia sugerida:** Ficha de un libro para primera infancia con formato, materiales y uso
+
 ## Propósito
 Construir una competencia utilizable sobre **Libros de imágenes y primeros lectores**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

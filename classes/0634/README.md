@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+Antes de enviar, el manuscrito debe cumplir lo que pide la revista. La clase revisa guía de autores, formato, anonimización, declaraciones (conflictos, financiación, ética, uso de IA), carta de presentación y lista de verificación. Un ejemplo: un envío rechazado por no seguir el formato aunque la ciencia sea buena. Cuesta tomar las reglas en serio. Se conecta con Estructura de un artículo científico y Plataformas editoriales: OJS y otras.
+
+**Evidencia sugerida:** Paquete de envío con manuscrito, carta de presentación y lista de verificación completa.
+
 ## Propósito
 Construir una competencia utilizable sobre **Preparar un manuscrito para revisión**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

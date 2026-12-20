@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+¿Quién puede reutilizar un artículo? La clase explica cesión y licencia, derechos del autor y de la editorial, las licencias Creative Commons y sus condiciones, y cómo elegir según la política de acceso abierto. Un ejemplo: elegir CC BY permite reutilizar citando la autoría. Depende de la ley aplicable; no es asesoría legal. Se conecta con Acceso abierto: vías, licencias y políticas y con la parte 36, Propiedad intelectual y derechos.
+
+**Evidencia sugerida:** Cuadro de licencias CC con condiciones y un acuerdo de publicación analizado.
+
 ## Propósito
 Construir una competencia utilizable sobre **Derechos de autor y licencias Creative Commons en ciencia**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

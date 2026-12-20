@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md) · [Librero/a](../../roles/librero.md) · [Organizador/a de ferias y festivales](../../roles/organizador-ferias-festivales.md)
 
+## Qué se estudia en esta clase
+
+¿Dónde está el libro y cómo se mueve? Se revisan almacenaje, embalaje, despacho, transporte, costos por pallet o por pedido y plazos de entrega. Ejemplo: un pedido pequeño con costo de envío mayor que su margen. Cuesta estimar costos ocultos, como el seguro o el almacenaje prolongado. Se conecta con Distribuidores y mayoristas y con Trazabilidad y sostenibilidad logística. Para decidir, conviene medir el costo por ejemplar enviado y no solo el costo total del mes.
+
+**Evidencia sugerida:** Cálculo de costo logístico por ejemplar para dos tipos de pedido
+
 ## Propósito
 Construir una competencia utilizable sobre **Logística y almacenaje**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

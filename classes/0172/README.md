@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Trata de libros dirigidos a lectores adolescentes, que abordan identidad, pertenencia y primeras decisiones. Ejemplo: una historia de cambio de colegio contada con voz cercana. No es un género literario sino una categoría de público que alberga muchos géneros. Cuesta no caer en paternalismo ni en moralina. Se relaciona con Literatura infantil y álbum ilustrado y con Psicología del lector (parte 34), donde se estudia la lectura según edad.
+
+**Evidencia sugerida:** Perfil de lector joven con temas, voz y límites de contenido razonados
+
 ## Propósito
 Construir una competencia utilizable sobre **Novela juvenil (Young Adult)**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

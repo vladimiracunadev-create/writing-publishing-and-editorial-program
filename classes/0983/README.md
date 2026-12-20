@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../roles/productor-transmedia.md)
 
+## Qué se estudia en esta clase
+
+Entregable final del bloque. Diseñas la biblia de un universo para varios medios: premisa, reglas, personajes, cronología, tono, medios previstos, aporte de cada pieza, estrategia de coherencia y plan de derechos. Criterio de aceptación: una persona ajena puede entender el universo y producir una pieza sin contradecir lo establecido, y las decisiones de derechos están anotadas. Integra todo el bloque y alimenta el portafolio de la parte 49.
+
+**Evidencia sugerida:** Biblia transmedia de 12 a 20 páginas con mapa de medios y plan de derechos
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: biblia transmedia de un universo**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+Un artículo sigue una estructura reconocible. La clase explica el modelo IMRyD (introducción, métodos, resultados y discusión), el resumen, las palabras clave y el título, y las variantes según el área. Un ejemplo: un resumen que permite entender el trabajo sin leer el cuerpo. Cuesta mantener cada sección en su función. Se conecta con Preparar un manuscrito para revisión, Figuras, tablas y datos suplementarios y la parte 12, Artículos, ensayo y no ficción.
+
+**Evidencia sugerida:** Esquema de un artículo real con la función de cada sección y su resumen reescrito.
+
 ## Propósito
 Construir una competencia utilizable sobre **Estructura de un artículo científico**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

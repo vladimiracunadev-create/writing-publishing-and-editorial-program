@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Librero/a](../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo cambia la lectura a lo largo de la adultez? Se estudian el tiempo disponible, la lectura por trabajo, por placer y por consuelo, y los cambios de la vejez, como la visión y la memoria. Ejemplo: letra grande y audiolibros para adultos mayores. Cuesta pensar al lector adulto como alguien constante. Se conecta con Lectura digital: atención y pantallas y con Audiolibro y oralidad, y orienta decisiones de formato y de accesibilidad.
+
+**Evidencia sugerida:** Mapa de momentos de lectura adulta con necesidades editoriales de cada uno
+
 ## Propósito
 Construir una competencia utilizable sobre **Lectura adulta y de por vida**, dentro de la parte «Psicología del lector», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

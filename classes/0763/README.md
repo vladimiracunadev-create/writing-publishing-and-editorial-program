@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Librero/a](../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Por qué se lee y qué mantiene la costumbre? Se distinguen motivación intrínseca y extrínseca, el papel de la elección libre, del tiempo y de los referentes. Ejemplo: un joven lee más cuando elige sus libros que cuando le imponen una lista. Cuesta que los hábitos se rompen con facilidad ante cambios de vida. Retoma Hábito lector: tiempo, lugar y metas y se conecta con Lectura adolescente y con Bibliotecas, escuela y mediación lectora.
+
+**Evidencia sugerida:** Plan de fomento de hábito lector para un perfil concreto con tres acciones medibles
+
 ## Propósito
 Construir una competencia utilizable sobre **Motivación y hábito lector**, dentro de la parte «Psicología del lector», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

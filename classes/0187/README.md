@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Trata de libros donde la imagen es protagonista. Importan la calidad de reproducción, el papel, la secuencia y los derechos de las obras reproducidas. Ejemplo: un catálogo de exposición con textos críticos y créditos de cada imagen. Cuesta el costo de producción y el trámite de permisos. Se apoya en Tipografía, diseño y producción física (parte 25) y en Propiedad intelectual y derechos (parte 36). No es asesoría legal.
+
+**Evidencia sugerida:** Presupuesto básico y lista de permisos de imágenes para un libro ilustrado
+
 ## Propósito
 Construir una competencia utilizable sobre **Libros de arte y fotografía**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Hacia dónde va el sector? La clase enseña a observar tendencias con método: distinguir moda de cambio sostenido, usar fuentes comparables y formular hipótesis en lugar de predicciones. Un ejemplo: analizar cómo cambian los hábitos de lectura con informes de organismos y encuestas de lectura. Cuesta no extrapolar de un dato aislado. Se conecta con la parte 34, Psicología del lector, la parte 42, Datos, analítica y economía editorial, y Nuevos formatos: suscripción, serialización, audio, interactivo.
+
+**Evidencia sugerida:** Informe de tendencias de tres páginas con fuentes, hipótesis y límites del análisis.
+
 ## Propósito
 Construir una competencia utilizable sobre **Tendencias: lectura, tecnología y mercados**, dentro de la parte «Carrera, innovación y proyecto final», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

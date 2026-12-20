@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Trata de libros que explican ciencia a público no especialista. Exige precisión rigurosa con lenguaje claro y ejemplos. Ejemplo: explicar un descubrimiento con una analogía y señalar dónde la analogía falla. Cuesta simplificar sin falsear. Se apoya en Evaluar fuentes y su fiabilidad de la parte 5 y se conecta con Publicación científica y editorial académica (parte 28) y con Libros de divulgación histórica.
+
+**Evidencia sugerida:** Explicación de un concepto científico en 500 palabras con límites señalados
+
 ## Propósito
 Construir una competencia utilizable sobre **Divulgación científica**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

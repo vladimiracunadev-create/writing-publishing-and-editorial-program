@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Distingue dos tradiciones cercanas. El policial plantea un crimen y una investigación con resolución; la novela negra pone el foco en el mundo social que lo rodea, con corrupción y ambigüedad moral. Ejemplo: un caso resuelto por un detective frente a otro donde el culpable queda impune pero el sistema queda expuesto. Cuesta dosificar pistas sin hacer trampa. Se conecta con Misterio clásico y Thriller y suspenso.
+
+**Evidencia sugerida:** Esquema de caso con pistas, falsas pistas y resolución justificada
+
 ## Propósito
 Construir una competencia utilizable sobre **Novela policial y negra**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

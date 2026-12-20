@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Librero/a](../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo influyen otros lectores en lo que leemos? La clase estudia reseñas, recomendaciones de amistades, redes de lectores y clubes, y sus sesgos. Ejemplo: un libro que se vuelve popular por recomendaciones en redes. Cuesta confiar en reseñas sin saber su origen. Se trata el riesgo de reseñas falsas o pagadas. Se conecta con Reseñas, ranking y algoritmos en Autopublicación y plataformas online y con Crítica y reseña en el programa.
+
+**Evidencia sugerida:** Análisis de veinte reseñas de un libro con tipos de argumento y sesgos
+
 ## Propósito
 Construir una competencia utilizable sobre **Lectura social: reseñas y recomendaciones**, dentro de la parte «Psicología del lector», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

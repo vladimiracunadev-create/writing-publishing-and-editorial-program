@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Agente literario](../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Hasta cuándo dura la protección y qué pasa después? En muchos países el plazo general es la vida del autor más un número de años que varía por ley, y luego la obra pasa al dominio público. Ejemplo: reeditar una novela cuyo autor falleció hace muchas décadas. Cuesta que traducciones, ediciones críticas e ilustraciones pueden tener titulares distintos. Hay que verificar el plazo en el país correspondiente. Se conecta con Excepciones y límites: cita, parodia, educación y con Copyright, copyleft y Creative Commons.
+
+**Evidencia sugerida:** Tabla de plazos de tres países para un mismo autor con fuente legal citada
+
 ## Propósito
 Construir una competencia utilizable sobre **Plazos de protección y dominio público**, dentro de la parte «Propiedad intelectual y derechos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

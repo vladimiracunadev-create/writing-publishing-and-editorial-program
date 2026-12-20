@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Aborda el género que se construye sobre la tensión y la amenaza. El lector sabe o intuye que algo malo puede ocurrir, y el ritmo se organiza para mantener esa expectativa. Ejemplo: un capítulo que termina antes de que el protagonista abra la puerta. Cuesta sostener el suspenso sin abusar de giros inverosímiles. Se relaciona con Novela policial y negra y con Guion, dramaturgia y escritura audiovisual (parte 45), donde el suspenso es herramienta central.
+
+**Evidencia sugerida:** Gráfico de tensión de una historia breve con los giros marcados
+
 ## Propósito
 Construir una competencia utilizable sobre **Thriller y suspenso**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

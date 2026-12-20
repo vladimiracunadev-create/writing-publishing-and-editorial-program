@@ -6,6 +6,12 @@
 
 **Bloque:** [49 · Evaluación, portafolio y simuladores](../../partes/49-evaluacion-portafolio-y-simuladores.md)
 
+## Qué se estudia en esta clase
+
+Ejercicio de respuesta ante un incidente simulado: un error grave en una tirada, una polémica pública o un retraso de imprenta. Debes evaluar el problema, decidir con información incompleta, comunicar y registrar lo aprendido. Criterio de aceptación: un plan de respuesta por fases, mensajes claros para los públicos afectados y un informe posterior. Se apoya en Ética, sostenibilidad y responsabilidad editorial (parte 48) y Cadena de suministro, distribución y ventas (parte 39).
+
+**Evidencia sugerida:** Plan de respuesta, comunicados y informe posterior de una crisis simulada
+
 ## Propósito
 Construir una competencia utilizable sobre **Simulador: crisis editorial**, dentro de la parte «Evaluación, portafolio y simuladores», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../roles/productor-transmedia.md)
 
+## Qué se estudia en esta clase
+
+Plantea la pregunta de fondo de toda adaptación: ¿qué significa ser fiel? La fidelidad puede ser a la trama, al tono, al sentido o a la experiencia, y no siempre coinciden. Ejemplo: una novela de monólogo interior no se adapta filmando las frases, sino encontrando imágenes que hagan sentir lo mismo. Cuesta aceptar que cambiar puede ser respetar. Es el marco de todo el bloque y se apoya en Géneros y tipos de libros (parte 8).
+
+**Evidencia sugerida:** Ensayo breve con criterios de fidelidad aplicados a una adaptación conocida
+
 ## Propósito
 Construir una competencia utilizable sobre **Adaptar no es copiar: fidelidad, transformación y medio**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

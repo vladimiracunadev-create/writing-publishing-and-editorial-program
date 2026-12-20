@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Explica cómo se ambienta una ficción en un pasado documentado. Exige investigar época, lenguaje y costumbres, y decidir qué se inventa y qué se respeta. Ejemplo: una novela sobre una imprenta del siglo XV que mezcla personajes inventados con hechos reales. Lo difícil es el anacronismo y el exceso de datos que frena el relato. Se apoya en Investigación y documentación (parte 33) y en Historia del libro y de la edición (parte 41).
+
+**Evidencia sugerida:** Plan de documentación para una escena histórica con fuentes y licencias
+
 ## Propósito
 Construir una competencia utilizable sobre **Novela histórica**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

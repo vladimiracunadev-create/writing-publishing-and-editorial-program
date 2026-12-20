@@ -6,6 +6,12 @@
 
 **Bloque:** [49 · Evaluación, portafolio y simuladores](../../partes/49-evaluacion-portafolio-y-simuladores.md)
 
+## Qué se estudia en esta clase
+
+Enseña a revisar un proyecto, propio o ajeno, con criterios explícitos. Se mira calidad del texto, proceso, plazos, costos, metadatos, derechos, accesibilidad y cumplimiento de acuerdos. Ejemplo: auditar un libro ya publicado y listar hallazgos, riesgos y mejoras priorizadas. Cuesta ser riguroso y constructivo. Utiliza rúbricas y el registro de errores, y alimenta Certificación interna de competencias. Cada hallazgo se redacta con evidencia, impacto y recomendación, y se separan los problemas urgentes de las mejoras deseables.
+
+**Evidencia sugerida:** Informe de auditoría con hallazgos, riesgos y acciones priorizadas
+
 ## Propósito
 Construir una competencia utilizable sobre **Auditoría de proyecto editorial**, dentro de la parte «Evaluación, portafolio y simuladores», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

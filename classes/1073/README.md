@@ -6,6 +6,12 @@
 
 **Bloque:** [49 · Evaluación, portafolio y simuladores](../../partes/49-evaluacion-portafolio-y-simuladores.md)
 
+## Qué se estudia en esta clase
+
+Ejercicio de gestión: diriges una editorial ficticia durante doce meses con un catálogo, un presupuesto y un equipo definidos. Tomas decisiones de títulos, calendario, producción, ventas y finanzas, y justificas cada una. Criterio de aceptación: un plan anual coherente, un registro de decisiones y un cierre con lecciones. Los datos son ficticios y no sirven como proyección real. Integra La editorial como empresa (parte 37) y Dirección y gerencia editorial (parte 38).
+
+**Evidencia sugerida:** Plan anual, registro de decisiones y balance final de la editorial simulada
+
 ## Propósito
 Construir una competencia utilizable sobre **Simulador: dirigir una editorial por un año**, dentro de la parte «Evaluación, portafolio y simuladores», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

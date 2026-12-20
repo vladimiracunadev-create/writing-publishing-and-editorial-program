@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Librero/a](../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Por qué lees lo que lees? Los gustos se forman por familia, escuela, pares y cultura, y los libros ayudan a construir identidad y pertenencia. Ejemplo: clubes de lectura de un género. Cuesta separar gusto y estatus, ya que algunas lecturas se valoran más socialmente. Se examinan comunidades de lectores, fandoms y clubes. Se conecta con Lectura social: reseñas y recomendaciones y con Marketing del libro y comunidad.
+
+**Evidencia sugerida:** Mapa de comunidades lectoras de un género con espacios, rituales y lenguaje propio
+
 ## Propósito
 Construir una competencia utilizable sobre **Gustos, identidad y comunidad lectora**, dentro de la parte «Psicología del lector», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

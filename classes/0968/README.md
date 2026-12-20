@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../roles/productor-transmedia.md)
 
+## Qué se estudia en esta clase
+
+Trata de llevar una obra al escenario. El teatro trabaja con cuerpos en un espacio y un tiempo compartidos, así que se ordena en escenas y actos y se apoya en el diálogo y la acción. Ejemplo: convertir un capítulo narrado en una escena con tres personajes y un solo lugar. Cuesta decidir cómo mostrar lo que en el libro se piensa o se describe. Se conecta con Teatro y dramaturgia publicada de la parte 8 y con Escena, pantalla y producción de obras (parte 46).
+
+**Evidencia sugerida:** Adaptación de una escena a texto teatral con acotaciones y espacio definido
+
 ## Propósito
 Construir una competencia utilizable sobre **Libro a teatro: dramaturgia, actos, escena y espacio**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

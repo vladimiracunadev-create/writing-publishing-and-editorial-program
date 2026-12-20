@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Librero/a](../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo leen las personas con dislexia, TDAH, autismo u otras condiciones? La clase muestra que no hay una forma única de leer y qué decisiones editoriales ayudan: tipografía, espaciado, estructura clara, formatos alternativos. Ejemplo: un texto con párrafos cortos y títulos claros beneficia a muchos lectores. Cuesta no generalizar ni estereotipar. Se trabaja con lenguaje respetuoso y se consulta a personas del grupo. Se conecta con Accesibilidad y con Digital publishing, EPUB y accesibilidad.
+
+**Evidencia sugerida:** Lista de verificación editorial para lectores neurodivergentes aplicada a un libro
+
 ## Propósito
 Construir una competencia utilizable sobre **Neurodiversidad y lectura**, dentro de la parte «Psicología del lector», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../roles/productor-transmedia.md)
 
+## Qué se estudia en esta clase
+
+Ejercicio integrador. Eliges una obra de dominio público o propia y la adaptas a tres medios, por ejemplo película, cómic y podcast. Entregas un documento por medio con núcleo, decisiones y un fragmento, y una comparación final. Criterio de aceptación: cada adaptación aprovecha el lenguaje de su medio y la comparación justifica qué cambió. Reúne desde Adaptar no es copiar hasta Podcast y ficción sonora.
+
+**Evidencia sugerida:** Tres piezas adaptadas con un documento comparativo de decisiones
+
 ## Propósito
 Construir una competencia utilizable sobre **Simulador: adaptar una misma obra a tres medios**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

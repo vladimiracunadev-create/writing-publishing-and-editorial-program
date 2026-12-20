@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md) · [Librero/a](../../roles/librero.md) · [Organizador/a de ferias y festivales](../../roles/organizador-ferias-festivales.md)
 
+## Qué se estudia en esta clase
+
+¿Qué hace un distribuidor y por qué una editorial pequeña lo necesita? Se estudian funciones: almacenar, vender a librerías, facturar, cobrar, gestionar devoluciones, y los acuerdos de exclusividad por territorio. Ejemplo: comparar un distribuidor que cobra comisión alta con otro que exige mínimos de catálogo. Cuesta evaluar la oferta sin conocer el mercado. Se conecta con Consignación, devolución y descuentos y con Distribución multicanal en Autopublicación y plataformas online.
+
+**Evidencia sugerida:** Comparación de dos ofertas de distribución con condiciones, costos y riesgos señalados
+
 ## Propósito
 Construir una competencia utilizable sobre **Distribuidores y mayoristas**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

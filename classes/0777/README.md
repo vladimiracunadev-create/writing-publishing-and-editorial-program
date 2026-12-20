@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Librero/a](../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+Entrega un estudio de lector para un título real o simulado. Debe incluir objetivo, método, instrumentos, muestra, consentimiento, resultados, dos perfiles de lector, hallazgos sobre portada, título o sinopsis y recomendaciones editoriales con sus límites. Criterio de aceptación: conclusiones sostenidas por datos, supuestos declarados y protección de datos personales. Cuesta no sobreinterpretar una muestra pequeña. Reúne todo lo visto desde Cognición de la lectura.
+
+**Evidencia sugerida:** Informe de estudio de lector con datos, perfiles, recomendaciones y limitaciones
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: estudio de lector para un título**, dentro de la parte «Psicología del lector», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

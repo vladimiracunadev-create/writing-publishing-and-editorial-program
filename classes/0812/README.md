@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Agente literario](../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se aplican los derechos en tiendas, redes y servicios de contenido? Se tratan términos de servicio, licencias que el autor otorga a la plataforma, filtros, mecanismos de notificación y retirada, y responsabilidad de intermediarios. Ejemplo: leer qué licencia concede un autor al subir un texto a una plataforma de lectura. Cuesta que los términos cambian. Hay que verificar vigencia. Se conecta con Autopublicación y plataformas online.
+
+**Evidencia sugerida:** Resumen de los términos de dos plataformas con licencias concedidas y fecha de consulta
+
 ## Propósito
 Construir una competencia utilizable sobre **Derechos y plataformas digitales**, dentro de la parte «Propiedad intelectual y derechos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

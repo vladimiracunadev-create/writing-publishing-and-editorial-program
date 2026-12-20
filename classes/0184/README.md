@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Aborda libros de gestión, emprendimiento y liderazgo. Suelen combinar un marco central, casos y herramientas. Ejemplo: un modelo en cuatro pasos ilustrado con ejemplos de empresas. Cuesta distinguir un buen marco de una lista de consejos obvios y evitar el sesgo de elegir solo casos exitosos. Se conecta con Autor profesional y negocio (parte 22) y con La editorial como empresa (parte 37).
+
+**Evidencia sugerida:** Esquema de un libro de negocios con marco central, casos y herramientas
+
 ## Propósito
 Construir una competencia utilizable sobre **Negocios y liderazgo**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

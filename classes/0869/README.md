@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md) · [Librero/a](../../roles/librero.md) · [Organizador/a de ferias y festivales](../../roles/organizador-ferias-festivales.md)
 
+## Qué se estudia en esta clase
+
+¿Cuándo conviene vender sin intermediarios? Se estudian la tienda propia, la venta en eventos, las preventas, los clubes y las suscripciones, con sus ventajas de margen y de relación con el lector, y sus costos de atención, envío y pago. Ejemplo: una editorial pequeña que financia un libro con preventa. Cuesta asumir tareas de logística y de atención. Se relaciona con Protección de datos de autores y lectores en Propiedad intelectual y derechos.
+
+**Evidencia sugerida:** Propuesta de oferta directa o suscripción con precios, costos y plan operativo
+
 ## Propósito
 Construir una competencia utilizable sobre **Ventas directas y suscripciones**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Agente literario](../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Qué protege el derecho de autor y qué no? Se explica que protege la expresión original de una obra, no las ideas, los hechos ni los métodos, y que la protección nace con la creación en la mayoría de los sistemas. Ejemplo: dos novelas pueden tratar de un naufragio, pero solo cada texto concreto está protegido. Cuesta separar idea de expresión. Se presentan el Convenio de Berna y las leyes nacionales como marco. Abre el bloque y se conecta con Derechos morales y patrimoniales.
+
+**Evidencia sugerida:** Resumen propio de principios con cinco ejemplos de lo protegido y lo no protegido
+
 ## Propósito
 Construir una competencia utilizable sobre **Derecho de autor: principios**, dentro de la parte «Propiedad intelectual y derechos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

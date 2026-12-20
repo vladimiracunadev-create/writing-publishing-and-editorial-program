@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../roles/productor-transmedia.md)
 
+## Qué se estudia en esta clase
+
+Introduce cómo se gestionan los derechos de adaptación: la opción como derecho temporal para desarrollar, la cesión de derechos de adaptación, y los derechos de derivados como merchandising. Se revisan conceptos como territorio, plazo, reserva de derechos y crédito. Ejemplo: una opción de dieciocho meses con precio y renovación. Depende de la ley aplicable y de cada contrato; no es asesoría legal y se necesita un profesional. Se apoya en Propiedad intelectual y derechos (parte 36).
+
+**Evidencia sugerida:** Tabla de derechos de una obra con cedidos, reservados y plazos de ejemplo
+
 ## Propósito
 Construir una competencia utilizable sobre **Derechos audiovisuales, opción, adaptación y derivados**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

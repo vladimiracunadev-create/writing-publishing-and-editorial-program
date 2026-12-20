@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+Se entrega un plan de analítica con las medidas que seguirías tras el lanzamiento, un plan de preservación de los archivos y la presentación final del proyecto. Criterio de aceptación: las métricas responden preguntas concretas, la preservación indica formatos, copias y ubicación, y la presentación expone decisiones, resultados, aprendizajes y límites con evidencia. Se apoya en la parte 42, Datos, analítica y economía editorial, y la parte 30, Bibliotecología, catalogación y preservación.
+
+**Evidencia sugerida:** Plan de analítica, plan de preservación y presentación final con el expediente completo.
+
 ## Propósito
 Construir una competencia utilizable sobre **Capstone: analítica, preservación y presentación final**, dentro de la parte «Carrera, innovación y proyecto final», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

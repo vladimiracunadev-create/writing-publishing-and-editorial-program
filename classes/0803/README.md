@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Agente literario](../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Qué otros derechos tiene una obra además de la edición impresa? Se tratan traducción, audiolibro, edición digital, club de lectores, extractos y adaptación. Ejemplo: vender los derechos de traducción a una editorial extranjera mediante una agencia. Cuesta decidir qué derechos ceder con el contrato principal y cuáles reservar. Se conecta con Localización, traducción e internacionalización y con Audiolibro y oralidad.
+
+**Evidencia sugerida:** Inventario de derechos subsidiarios de un título con estado, titular y posible comprador
+
 ## Propósito
 Construir una competencia utilizable sobre **Derechos subsidiarios: traducción, audio, adaptación**, dentro de la parte «Propiedad intelectual y derechos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

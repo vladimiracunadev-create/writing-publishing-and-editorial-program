@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+Las humanidades digitales aplican herramientas informáticas a textos y fuentes. La clase presenta ediciones digitales, codificación con TEI, corpus, bases de datos y publicaciones en línea, y cómo se evalúan y preservan. Un ejemplo: una edición digital con facsímil, transcripción y notas enlazadas. Cuesta la sostenibilidad técnica a largo plazo. Se conecta con la parte 26, Digital publishing, EPUB y accesibilidad, JATS XML: fundamentos y la parte 30, Bibliotecología, catalogación y preservación.
+
+**Evidencia sugerida:** Ficha de un proyecto de edición digital con estándares, publicación y plan de preservación.
+
 ## Propósito
 Construir una competencia utilizable sobre **Humanidades digitales y edición digital académica**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

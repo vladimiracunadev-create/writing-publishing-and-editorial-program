@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Aborda libros que cuentan el pasado a lectores generales. Mezclan narración, contexto y fuentes, y pueden ser más narrativos o más analíticos. Ejemplo: un libro sobre la historia de las bibliotecas con relatos y notas. Cuesta distinguir divulgación de simplificación o de mito. Se relaciona con Novela histórica en su método de documentación y con Historia del libro y de la edición (parte 41).
+
+**Evidencia sugerida:** Esquema de un libro de divulgación con fuentes y tratamiento narrativo
+
 ## Propósito
 Construir una competencia utilizable sobre **Libros de divulgación histórica**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

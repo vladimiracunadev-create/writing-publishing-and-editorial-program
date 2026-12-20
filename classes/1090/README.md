@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+Se entrega un plan de proyecto editorial: propuesta del libro, público, alcance, cronograma, hitos, equipo, presupuesto inicial, riesgos y criterios de aceptación de cada entregable. Un ejemplo: un libro corto de crónicas con seis hitos y fechas realistas. Criterio de aceptación: otra persona puede entender qué se hará, cuándo y cómo se sabrá que está bien. Se apoya en la parte 20, Construcción integral de un libro, y abre las demás clases del capstone.
+
+**Evidencia sugerida:** Plan de proyecto con alcance, cronograma, riesgos, presupuesto inicial y criterios de aceptación.
+
 ## Propósito
 Construir una competencia utilizable sobre **Capstone: planificación del proyecto**, dentro de la parte «Carrera, innovación y proyecto final», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

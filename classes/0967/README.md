@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../roles/productor-transmedia.md)
 
+## Qué se estudia en esta clase
+
+Aborda cómo una obra se extiende a un formato seriado. Una serie necesita una biblia con mundo, personajes, tono y arcos, un piloto que presente la premisa y una estructura de episodios y temporadas. Ejemplo: repartir en ocho episodios una novela con varias líneas de trama. Se gana espacio para personajes, pero se exige sostener el interés semana a semana. Cuesta definir qué se queda para temporadas futuras. Se conecta con Guion, dramaturgia y escritura audiovisual (parte 45).
+
+**Evidencia sugerida:** Biblia de serie con premisa, personajes, arco de temporada y episodio piloto esbozado
+
 ## Propósito
 Construir una competencia utilizable sobre **Libro a serie: biblia, piloto, episodios y temporadas**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

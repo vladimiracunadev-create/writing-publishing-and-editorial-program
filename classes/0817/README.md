@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Agente literario](../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+Entrega una matriz de derechos de un título real o simulado. Debe listar cada elemento (texto, traducción, portada, ilustraciones, citas, fotos, música, datos personales), su titular, la base jurídica del uso, el permiso o contrato, el territorio, el plazo, las licencias y los riesgos pendientes. Criterio de aceptación: cada fila con fuente o documento de respaldo y un resumen de pasos antes de publicar. Cuesta ser exhaustivo. Usa todo lo visto desde Derecho de autor: principios.
+
+**Evidencia sugerida:** Matriz de derechos completa con documentos de respaldo y plan de riesgos
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: matriz de derechos de un título**, dentro de la parte «Propiedad intelectual y derechos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

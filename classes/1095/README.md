@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+Se entregan un contrato modelo de edición (como ejercicio, no asesoría legal), un plan de distribución multicanal y un plan de marketing. Criterio de aceptación: el contrato tiene cláusulas de cesión, plazo, territorio, retribución y rescisión claramente redactadas y marcadas para revisión profesional; el plan define canales, calendario y medidas de resultado. Se apoya en la parte 36, Propiedad intelectual y derechos, la parte 39, Cadena de suministro, distribución y ventas, y la parte 40, Marketing del libro y comunidad.
+
+**Evidencia sugerida:** Contrato modelo anotado, plan de distribución por canales y plan de marketing con indicadores.
+
 ## Propósito
 Construir una competencia utilizable sobre **Capstone: contrato modelo, plan multicanal y marketing**, dentro de la parte «Carrera, innovación y proyecto final», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

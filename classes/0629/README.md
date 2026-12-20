@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+No toda publicación académica es igual. La clase distingue revistas científicas, de divulgación y profesionales, monografías, libros colectivos, manuales y actas de congresos, con su peso y su público. Un ejemplo: en algunas áreas se valoran los libros y en otras los artículos. Cuesta que cada comunidad académica pondera distinto. Se conecta con Libros académicos: propuesta, evaluación y producción, Edición de actas y volúmenes colectivos y Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc.
+
+**Evidencia sugerida:** Cuadro de tipos de publicación con función, público y criterios de evaluación.
+
 ## Propósito
 Construir una competencia utilizable sobre **Tipos de revistas, libros y actas**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

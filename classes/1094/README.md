@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+Se entrega la ficha de metadatos del libro, un ISBN modelado (con estructura correcta y marcado como ejemplo, no asignado) y la hoja de costos de producción y precio. Criterio de aceptación: los metadatos son coherentes entre formatos, el ISBN modelado no se presenta como real, y los costos tienen supuestos declarados y tres escenarios de tirada. Se apoya en la parte 27, Metadatos, identificadores y descubribilidad, y en la parte 42, Datos, analítica y economía editorial.
+
+**Evidencia sugerida:** Ficha de metadatos, ISBN modelado rotulado como ejemplo y hoja de costos con tres escenarios.
+
 ## Propósito
 Construir una competencia utilizable sobre **Capstone: metadatos, ISBN modelado y costos**, dentro de la parte «Carrera, innovación y proyecto final», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

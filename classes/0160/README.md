@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Trata de la novela que busca verosimilitud y profundidad, con atención al lenguaje, a los personajes y a la mirada. La llamada novela literaria prioriza la forma y la voz sobre la trama. Ejemplo: una novela familiar donde lo que importa es cómo se cuenta lo cotidiano. Lo difícil es no confundir lentitud con calidad. Se conecta con Narrativa, storytelling y personajes (parte 7) y con Autores, obras y escuelas (parte 13).
+
+**Evidencia sugerida:** Ficha de una novela realista con voz, tema, estructura y público
+
 ## Propósito
 Construir una competencia utilizable sobre **Novela realista y literaria**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

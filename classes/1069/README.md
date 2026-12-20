@@ -6,6 +6,12 @@
 
 **Bloque:** [49 · Evaluación, portafolio y simuladores](../../partes/49-evaluacion-portafolio-y-simuladores.md)
 
+## Qué se estudia en esta clase
+
+Muestra cómo reunir evidencias del oficio editorial: informes de lectura, correcciones, dictámenes, planes de producción, presupuestos, metadatos y cronogramas. Se acompaña de reflexión sobre decisiones y resultados, y de una selección con criterio. Ejemplo: un caso donde se explica por qué se rechazó un manuscrito y qué se propuso al autor. Cuesta mostrar sin vulnerar la confidencialidad de autores y clientes. Se conecta con Corrección y edición profesional (parte 19) y Editorial tradicional y cargos (parte 21).
+
+**Evidencia sugerida:** Portafolio de editor con cinco evidencias, reflexión y criterio de selección
+
 ## Propósito
 Construir una competencia utilizable sobre **Portafolio profesional del editor**, dentro de la parte «Evaluación, portafolio y simuladores», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

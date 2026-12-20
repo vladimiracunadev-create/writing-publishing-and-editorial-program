@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md) · [Librero/a](../../roles/librero.md) · [Organizador/a de ferias y festivales](../../roles/organizador-ferias-festivales.md)
 
+## Qué se estudia en esta clase
+
+¿Se puede saber dónde está cada lote y reducir el impacto de moverlo? Se estudian identificadores de lote, seguimiento de envíos, impacto del transporte, devoluciones, embalajes y política de excedentes. Ejemplo: reducir envíos pequeños y consolidar pedidos. Cuesta medir el impacto con datos reales. Se conecta con Logística y almacenaje y con Ética, sostenibilidad y responsabilidad editorial. Empieza por registrar lotes y envíos, porque sin esos registros no hay nada que mejorar ni medir.
+
+**Evidencia sugerida:** Propuesta de mejoras logísticas con indicadores de impacto y trazabilidad
+
 ## Propósito
 Construir una competencia utilizable sobre **Trazabilidad y sostenibilidad logística**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

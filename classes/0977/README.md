@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../roles/productor-transmedia.md)
 
+## Qué se estudia en esta clase
+
+Enseña a presentar una adaptación a quien puede producirla. El pitch es una exposición breve; el dossier reúne premisa, público, referencias y equipo; el tratamiento cuenta la historia en prosa; el paquete suma elementos atractivos como equipo o financiación. Ejemplo: un pitch de tres minutos con logline y público objetivo. Cuesta ser claro y concreto sin exagerar. Se relaciona con Novela a largometraje y con Marketing del libro y comunidad (parte 40).
+
+**Evidencia sugerida:** Pitch de tres minutos y dossier de cuatro páginas de una adaptación propuesta
+
 ## Propósito
 Construir una competencia utilizable sobre **Pitch de adaptación, dossier, tratamiento y paquete**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

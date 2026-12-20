@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+Cuando un artículo publicado tiene un problema, hay que actuar. La clase distingue fe de erratas, corrección, expresión de preocupación y retractación, y sigue las pautas generales de organismos como COPE. Un ejemplo: retractar un artículo con datos fabricados dejando visible el aviso y el motivo. Cuesta la presión de proteger la reputación. Se conecta con Integridad: plagio, fabricación y revistas depredadoras y con la parte 11, Ética, errores y rectificaciones.
+
+**Evidencia sugerida:** Aviso de corrección y de retractación redactados para dos casos simulados.
+
 ## Propósito
 Construir una competencia utilizable sobre **Retractaciones y correcciones**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Librero/a](../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Por qué un libro puede conmovernos? La clase trata cómo los textos generan emociones, identificación con personajes y perspectiva de otros. Se presentan investigaciones sobre ficción y empatía, y se advierte que los resultados se discuten y no son definitivos. Ejemplo: llorar con un personaje no existente. Cuesta no afirmar que leer ficción siempre vuelve mejores a las personas. Se conecta con Lectura de ficción versus lectura de no ficción en Fundamentos de lectura y escucha y con Gustos, identidad y comunidad lectora.
+
+**Evidencia sugerida:** Registro de tres lecturas con emociones sentidas, causa en el texto y reflexión
+
 ## Propósito
 Construir una competencia utilizable sobre **Emoción y empatía en la lectura**, dentro de la parte «Psicología del lector», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

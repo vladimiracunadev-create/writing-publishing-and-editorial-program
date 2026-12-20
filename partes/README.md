@@ -13,7 +13,7 @@ Cada **bloque** (parte) tiene su guía: de qué trata, por qué está en ese lug
 | 05 | [Lectura crítica y comprensión](05-lectura-critica-y-comprension.md) | 22 | ~44 | 📘 guía completa |
 | 06 | [Oficio de escribir](06-oficio-de-escribir.md) | 26 | ~52 | 📝 resumen |
 | 07 | [Narrativa, storytelling y personajes](07-narrativa-storytelling-y-personajes.md) | 34 | ~68 | 📝 resumen |
-| 08 | [Géneros y tipos de libros](08-generos-y-tipos-de-libros.md) | 39 | ~78 | 📝 resumen |
+| 08 | [Géneros y tipos de libros](08-generos-y-tipos-de-libros.md) | 39 | ~78 | 📘 guía completa |
 | 09 | [Poesía y antipoesía](09-poesia-y-antipoesia.md) | 20 | ~40 | 📘 guía completa |
 | 10 | [Humor y comedia](10-humor-y-comedia.md) | 14 | ~28 | 📘 guía completa |
 | 11 | [Periodismo](11-periodismo.md) | 22 | ~44 | 📘 guía completa |
@@ -33,26 +33,26 @@ Cada **bloque** (parte) tiene su guía: de qué trata, por qué está en ese lug
 | 25 | [Tipografía, diseño y producción física](25-tipografia-diseno-y-produccion-fisica.md) | 24 | ~48 | 📘 guía completa |
 | 26 | [Digital publishing, EPUB y accesibilidad](26-digital-publishing-epub-y-accesibilidad.md) | 22 | ~44 | 📝 resumen |
 | 27 | [Metadatos, identificadores y descubribilidad](27-metadatos-identificadores-y-descubribilidad.md) | 22 | ~44 | 📝 resumen |
-| 28 | [Publicación científica y editorial académica](28-publicacion-cientifica-y-editorial-academica.md) | 30 | ~60 | 📝 resumen |
+| 28 | [Publicación científica y editorial académica](28-publicacion-cientifica-y-editorial-academica.md) | 30 | ~60 | 📘 guía completa |
 | 29 | [Revistas y publicaciones seriadas](29-revistas-y-publicaciones-seriadas.md) | 14 | ~28 | 📝 resumen |
 | 30 | [Bibliotecología, catalogación y preservación](30-bibliotecologia-catalogacion-y-preservacion.md) | 24 | ~48 | 📝 resumen |
 | 31 | [Localización, traducción e internacionalización](31-localizacion-traduccion-e-internacionalizacion.md) | 20 | ~40 | 📝 resumen |
 | 32 | [IA aplicada al ecosistema editorial](32-ia-aplicada-al-ecosistema-editorial.md) | 26 | ~52 | 📝 resumen |
 | 33 | [Investigación y documentación](33-investigacion-y-documentacion.md) | 18 | ~36 | 📝 resumen |
-| 34 | [Psicología del lector](34-psicologia-del-lector.md) | 18 | ~36 | 📝 resumen |
+| 34 | [Psicología del lector](34-psicologia-del-lector.md) | 18 | ~36 | 📘 guía completa |
 | 35 | [Audiolibro y oralidad](35-audiolibro-y-oralidad.md) | 18 | ~36 | 📝 resumen |
-| 36 | [Propiedad intelectual y derechos](36-propiedad-intelectual-y-derechos.md) | 22 | ~44 | 📝 resumen |
+| 36 | [Propiedad intelectual y derechos](36-propiedad-intelectual-y-derechos.md) | 22 | ~44 | 📘 guía completa |
 | 37 | [La editorial como empresa](37-la-editorial-como-empresa.md) | 24 | ~48 | 📝 resumen |
 | 38 | [Dirección y gerencia editorial](38-direccion-y-gerencia-editorial.md) | 22 | ~44 | 📝 resumen |
-| 39 | [Cadena de suministro, distribución y ventas](39-cadena-de-suministro-distribucion-y-ventas.md) | 16 | ~32 | 📝 resumen |
+| 39 | [Cadena de suministro, distribución y ventas](39-cadena-de-suministro-distribucion-y-ventas.md) | 16 | ~32 | 📘 guía completa |
 | 40 | [Marketing del libro y comunidad](40-marketing-del-libro-y-comunidad.md) | 26 | ~52 | 📝 resumen |
 | 41 | [Historia del libro y de la edición](41-historia-del-libro-y-de-la-edicion.md) | 22 | ~44 | 📝 resumen |
 | 42 | [Datos, analítica y economía editorial](42-datos-analitica-y-economia-editorial.md) | 18 | ~36 | 📝 resumen |
 | 43 | [Crítica y teoría literaria](43-critica-y-teoria-literaria.md) | 18 | ~36 | 📝 resumen |
-| 44 | [Adaptación, transmedia y narrativa multiformato](44-adaptacion-transmedia-y-narrativa-multiformato.md) | 20 | ~40 | 📝 resumen |
+| 44 | [Adaptación, transmedia y narrativa multiformato](44-adaptacion-transmedia-y-narrativa-multiformato.md) | 20 | ~40 | 📘 guía completa |
 | 45 | [Guion, dramaturgia y escritura audiovisual](45-guion-dramaturgia-y-escritura-audiovisual.md) | 24 | ~48 | 📝 resumen |
 | 46 | [Escena, pantalla y producción de obras](46-escena-pantalla-y-produccion-de-obras.md) | 28 | ~56 | 📝 resumen |
 | 47 | [Edición educativa, técnica y especializada](47-edicion-educativa-tecnica-y-especializada.md) | 17 | ~34 | 📝 resumen |
 | 48 | [Ética, sostenibilidad y responsabilidad editorial](48-etica-sostenibilidad-y-responsabilidad-editorial.md) | 14 | ~28 | 📝 resumen |
-| 49 | [Evaluación, portafolio y simuladores](49-evaluacion-portafolio-y-simuladores.md) | 12 | ~24 | 📝 resumen |
-| 50 | [Carrera, innovación y proyecto final](50-carrera-innovacion-y-proyecto-final.md) | 19 | ~38 | 📝 resumen |
+| 49 | [Evaluación, portafolio y simuladores](49-evaluacion-portafolio-y-simuladores.md) | 12 | ~24 | 📘 guía completa |
+| 50 | [Carrera, innovación y proyecto final](50-carrera-innovacion-y-proyecto-final.md) | 19 | ~38 | 📘 guía completa |

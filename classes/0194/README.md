@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Aborda libros que no nacen de una idea del autor, sino de una necesidad de una institución: libros corporativos, conmemorativos, informes ilustrados. Ejemplo: un libro por los cien años de una empresa. Hay brief, plazos, aprobaciones y un cliente. Cuesta equilibrar independencia editorial y expectativas del cliente. Se conecta con La editorial como empresa (parte 37) y con Dirección y gerencia editorial (parte 38).
+
+**Evidencia sugerida:** Brief y presupuesto de un libro institucional con aprobaciones y plazos
+
 ## Propósito
 Construir una competencia utilizable sobre **Libros por encargo e institucionales**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

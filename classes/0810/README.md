@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Agente literario](../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Se puede proteger un título o un nombre de personaje? Los títulos sueltos suelen tener protección limitada por derecho de autor, pero pueden protegerse como marca o por competencia desleal en ciertos casos. Ejemplo: una colección con nombre registrado como marca. Cuesta que la protección depende del país y de la clase de producto. Se conecta con Derechos audiovisuales y derivados y con Metadatos, identificadores y descubribilidad.
+
+**Evidencia sugerida:** Búsqueda previa de un título y nombre de colección con resultados y riesgos
+
 ## Propósito
 Construir una competencia utilizable sobre **Marcas, títulos y nombres**, dentro de la parte «Propiedad intelectual y derechos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

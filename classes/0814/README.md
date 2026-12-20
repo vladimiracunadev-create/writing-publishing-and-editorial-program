@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Agente literario](../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se manejan los datos personales en una editorial? Se tratan principios de legalidad, finalidad, consentimiento, minimización, seguridad y derechos de las personas, y casos como listas de correo, ventas directas y contratos con autores. Ejemplo: recoger correos para un boletín con consentimiento claro. Cuesta que la ley varía según el país y que algunas se aplican fuera de su territorio. Se conecta con Ventas directas y suscripciones y con Investigación de lectores y encuestas.
+
+**Evidencia sugerida:** Registro de tratamientos de datos de una editorial con finalidad, base y plazo
+
 ## Propósito
 Construir una competencia utilizable sobre **Protección de datos de autores y lectores**, dentro de la parte «Propiedad intelectual y derechos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

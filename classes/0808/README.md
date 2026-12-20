@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Agente literario](../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se pide autorización para incluir material ajeno? Se identifica el titular, se define uso, territorio, plazo, medios y formato, se negocia el precio y se guarda constancia. Ejemplo: pedir permiso para reproducir un poema entero en un libro. Cuesta rastrear titulares y reconocer que el permiso de una imagen no siempre incluye su uso comercial. Se conecta con Obra, titularidad y obra por encargo y con la Auditoría prepublicación en Autopublicación y plataformas online.
+
+**Evidencia sugerida:** Carta de solicitud de permiso y registro de permisos para un libro con material ajeno
+
 ## Propósito
 Construir una competencia utilizable sobre **Permisos de imágenes, textos y música**, dentro de la parte «Propiedad intelectual y derechos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

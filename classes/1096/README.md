@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+Se entrega una auditoría de accesibilidad del libro, una declaración del uso de IA a lo largo del proyecto y un inventario de derechos. Criterio de aceptación: la auditoría revisa estructura, texto alternativo, contraste y navegación; la declaración indica herramienta, tarea, datos y verificación humana; el inventario muestra la licencia o permiso de cada elemento de terceros. Se apoya en la parte 26, Digital publishing, EPUB y accesibilidad, la parte 32, IA aplicada al ecosistema editorial, y la parte 36, Propiedad intelectual y derechos.
+
+**Evidencia sugerida:** Informe de accesibilidad, declaración de uso de IA e inventario de derechos y permisos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Capstone: accesibilidad, declaración de IA y derechos**, dentro de la parte «Carrera, innovación y proyecto final», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

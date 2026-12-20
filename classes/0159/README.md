@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Define el género como un pacto de expectativas entre autor, editor y lector, más que como una caja cerrada. Un lector de policial espera un enigma y una resolución; si no llegan, se siente engañado. Se ven los géneros, subgéneros y etiquetas de librería, y cómo las fronteras cambian con épocas y mercados. Lo que cuesta es distinguir convención útil de fórmula vacía. Es la base de todo el bloque y se conecta con Metadatos, identificadores y descubribilidad (parte 27).
+
+**Evidencia sugerida:** Mapa de tres géneros con sus promesas, convenciones y ejemplos reales
+
 ## Propósito
 Construir una competencia utilizable sobre **Qué es un género y cómo se negocia**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md) · [Librero/a](../../roles/librero.md) · [Organizador/a de ferias y festivales](../../roles/organizador-ferias-festivales.md)
 
+## Qué se estudia en esta clase
+
+¿Cuántos ejemplares hay y cuándo imprimir más? Se revisan inventario, rotación, cobertura, punto de pedido, tirada mínima y costos de almacenamiento. Ejemplo: agotar un título sin reimprimir a tiempo y perder ventas. Cuesta predecir la demanda. Se conecta con POD versus tirada en Autopublicación y plataformas online y con Consignación, devolución y descuentos. Una hoja simple con ventas mensuales, existencias y plazo de la imprenta basta para tomar una buena decisión.
+
+**Evidencia sugerida:** Tabla de control de stock de un título con punto de reimpresión y justificación
+
 ## Propósito
 Construir una competencia utilizable sobre **Gestión de stock y reimpresiones**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

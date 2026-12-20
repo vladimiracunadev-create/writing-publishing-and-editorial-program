@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Trata de libros que prometen una mejora práctica de la vida. Se analizan su estructura habitual, el uso de casos y ejercicios, y la responsabilidad ante afirmaciones sobre salud o resultados. Ejemplo: separar lo que es experiencia personal de lo que está respaldado por evidencia. Cuesta evitar promesas excesivas. Se conecta con Ética, sostenibilidad y responsabilidad editorial (parte 48) y con Marketing del libro y comunidad (parte 40).
+
+**Evidencia sugerida:** Análisis de un libro con promesas, evidencia ofrecida y límites declarados
+
 ## Propósito
 Construir una competencia utilizable sobre **Autoayuda y desarrollo personal**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

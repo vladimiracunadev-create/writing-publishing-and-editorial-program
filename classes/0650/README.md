@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+Un preprint es una versión pública previa a la revisión formal. La clase explica sus ventajas (rapidez, prioridad) y riesgos (versiones sin revisar), la relación con las revistas y el movimiento más amplio de ciencia abierta. Un ejemplo: publicar un preprint y citarlo marcado como no revisado. Cuesta comunicar su estatus. Se conecta con Acceso abierto: vías, licencias y políticas, Datos abiertos y reproducibilidad y Comunicación científica y divulgación.
+
+**Evidencia sugerida:** Nota comparativa de ciclo con y sin preprint y las políticas de dos revistas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Preprints y ciencia abierta**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

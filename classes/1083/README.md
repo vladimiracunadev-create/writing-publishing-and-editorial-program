@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+El sector se mueve por relaciones. La clase trata asociaciones, ferias, encuentros, comunidades en línea y mentorías, y cómo participar de forma útil y honesta. Un ejemplo: aportar a una comunidad de correctores respondiendo con fuentes, no solo pidiendo ayuda. Cuesta mantener contactos sin transformarlos en simple promoción. Se conecta con Formación continua y certificaciones, con la parte 40, Marketing del libro y comunidad, y con Currículum, portafolio y presencia profesional.
+
+**Evidencia sugerida:** Lista de diez comunidades o asociaciones relevantes con una acción concreta para cada una.
+
 ## Propósito
 Construir una competencia utilizable sobre **Redes profesionales y comunidades**, dentro de la parte «Carrera, innovación y proyecto final», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

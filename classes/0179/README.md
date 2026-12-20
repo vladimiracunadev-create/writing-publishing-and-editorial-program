@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Trata de la no ficción narrativa que cuenta hechos reales con técnicas de relato. Se apoya en reporteo, escenas y voz del autor. Ejemplo: un reportaje sobre una comunidad que pierde su biblioteca, escrito con escenas y datos. Cuesta no inventar para mejorar la historia. Se conecta con Periodismo (parte 11) y con Artículos, ensayo y no ficción (parte 12), donde se desarrollan sus técnicas.
+
+**Evidencia sugerida:** Esquema de crónica con escenas, fuentes y cita de verificación
+
 ## Propósito
 Construir una competencia utilizable sobre **Crónica y reportaje largo**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

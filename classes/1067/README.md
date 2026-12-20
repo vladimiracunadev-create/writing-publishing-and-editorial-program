@@ -6,6 +6,12 @@
 
 **Bloque:** [49 · Evaluación, portafolio y simuladores](../../partes/49-evaluacion-portafolio-y-simuladores.md)
 
+## Qué se estudia en esta clase
+
+Explica cómo el programa describe lo que sabes hacer en una escala de niveles, de L0 a L10. Un nivel no mide cuánto has estudiado sino qué puedes hacer, con qué autonomía y con qué calidad. Ejemplo: en edición, un nivel bajo corrige erratas con guía y uno alto dirige una línea editorial. Cuesta evaluarse con honestidad, sin inflar ni subestimar. Es la base de todo el bloque y se conecta con Rúbricas de evidencia y Autoevaluación y coevaluación.
+
+**Evidencia sugerida:** Tabla de tus competencias con nivel estimado y evidencia que lo respalda
+
 ## Propósito
 Construir una competencia utilizable sobre **Evaluación por competencias L0–L10**, dentro de la parte «Evaluación, portafolio y simuladores», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

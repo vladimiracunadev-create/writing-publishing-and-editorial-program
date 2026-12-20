@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../roles/productor-transmedia.md)
 
+## Qué se estudia en esta clase
+
+Explica contar un mismo universo en varios medios de forma que cada uno aporte algo distinto, sin repetir. No es adaptar lo mismo cinco veces. Ejemplo: la novela cuenta el conflicto, un cómic muestra el pasado de un personaje y un podcast amplía el entorno. Cuesta mantener coherencia entre equipos y medios. Se conecta con Libro a videojuego y con Marketing del libro y comunidad (parte 40) y prepara Proyecto: biblia transmedia de un universo.
+
+**Evidencia sugerida:** Mapa de un universo con piezas por medio, aporte propio y reglas comunes
+
 ## Propósito
 Construir una competencia utilizable sobre **Transmedia: un universo, múltiples medios**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

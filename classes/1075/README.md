@@ -6,6 +6,12 @@
 
 **Bloque:** [49 · Evaluación, portafolio y simuladores](../../partes/49-evaluacion-portafolio-y-simuladores.md)
 
+## Qué se estudia en esta clase
+
+Recibes un original con problemas variados: estructura floja, voz irregular, posibles fuentes sin citar, tema delicado o autor difícil. Debes leerlo, diagnosticar, decidir y comunicar al autor. Criterio de aceptación: un informe con diagnóstico priorizado, una recomendación argumentada y una carta al autor respetuosa y clara. Retoma Lectura de manuscritos ajenos de la parte 5 y Corrección y edición profesional (parte 19).
+
+**Evidencia sugerida:** Informe de diagnóstico, recomendación y carta al autor sobre un original simulado
+
 ## Propósito
 Construir una competencia utilizable sobre **Simulador: manuscrito problemático**, dentro de la parte «Evaluación, portafolio y simuladores», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

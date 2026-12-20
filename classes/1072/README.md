@@ -6,6 +6,12 @@
 
 **Bloque:** [49 · Evaluación, portafolio y simuladores](../../partes/49-evaluacion-portafolio-y-simuladores.md)
 
+## Qué se estudia en esta clase
+
+Enseña a convertir los errores en información. Se lleva un registro con qué falló, por qué, cómo se detectó y qué se cambió para que no se repita. Ejemplo: una errata en una tirada que lleva a añadir una pasada de revisión de pruebas. Un buen registro evita la culpa y busca causas del proceso. Cuesta anotar con honestidad. Se conecta con Errores frecuentes del español escrito de la parte 3 y con Auditoría de proyecto editorial.
+
+**Evidencia sugerida:** Registro de diez errores con causa, corrección y cambio de proceso
+
 ## Propósito
 Construir una competencia utilizable sobre **Registro de errores y mejora continua**, dentro de la parte «Evaluación, portafolio y simuladores», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

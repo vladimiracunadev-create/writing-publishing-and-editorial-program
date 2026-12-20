@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Trata de relatos de viaje, riesgo y acción donde el movimiento y los obstáculos impulsan la historia. Ejemplo: una expedición con un objetivo claro, un mapa y un rival. Se revisan el ritmo, la economía de la acción y la variedad de escenarios. Cuesta que los episodios no se vuelvan repetitivos. Se relaciona con Libros de viajes y con Novela juvenil (Young Adult) y Literatura infantil y álbum ilustrado, donde es muy frecuente.
+
+**Evidencia sugerida:** Esquema de tres episodios con obstáculo creciente y objetivo común
+
 ## Propósito
 Construir una competencia utilizable sobre **Aventuras**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

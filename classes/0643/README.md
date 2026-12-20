@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+Un resultado debería poder comprobarse. La clase explica datos abiertos, principios FAIR (localizables, accesibles, interoperables y reutilizables), repositorios de datos, código compartido y la reproducibilidad. Un ejemplo: publicar los datos y el código junto con el artículo con una licencia clara. Cuesta anonimizar datos sensibles y documentarlos. Se conecta con Repositorios institucionales, Preprints y ciencia abierta y la parte 33, Investigación y documentación.
+
+**Evidencia sugerida:** Plan de gestión de datos de una página con formato, repositorio, licencia y restricciones.
+
 ## Propósito
 Construir una competencia utilizable sobre **Datos abiertos y reproducibilidad**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

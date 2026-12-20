@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Explica obras que se basan en universos o personajes ajenos, escritas por comunidades de aficionados o publicadas profesionalmente. Plantea la pregunta de la originalidad y de los derechos del universo original. Ejemplo: historias que continúan una saga con nuevos personajes. Cuesta distinguir homenaje, parodia y apropiación. Es un tema legal y ético; depende de la ley aplicable y no es asesoría legal. Se conecta con Adaptar un clásico: dominio público y reescrituras de la parte 44 y con Propiedad intelectual y derechos (parte 36).
+
+**Evidencia sugerida:** Análisis de una obra derivada con relación al original y límites de derechos
+
 ## Propósito
 Construir una competencia utilizable sobre **Fan fiction y literatura derivada**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

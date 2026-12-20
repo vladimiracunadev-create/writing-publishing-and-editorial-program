@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Librero/a](../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Quién acerca los libros a las personas? Se estudia el papel de bibliotecas, docentes, mediadores y programas de lectura, y cómo una buena mediación crea lectores sin imponer. Ejemplo: un bibliotecario que recomienda según los intereses de cada visitante. Cuesta medir resultados de la mediación. Se conecta con Bibliotecología, catalogación y preservación y con Motivación y hábito lector, y con las ventas institucionales de Cadena de suministro, distribución y ventas.
+
+**Evidencia sugerida:** Propuesta de actividad de mediación lectora con objetivo, público y forma de evaluar
+
 ## Propósito
 Construir una competencia utilizable sobre **Bibliotecas, escuela y mediación lectora**, dentro de la parte «Psicología del lector», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

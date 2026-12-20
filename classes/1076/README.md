@@ -6,6 +6,12 @@
 
 **Bloque:** [49 · Evaluación, portafolio y simuladores](../../partes/49-evaluacion-portafolio-y-simuladores.md)
 
+## Qué se estudia en esta clase
+
+Planificas el lanzamiento de un libro ficticio: fecha, metadatos, producción, distribución, comunicación y evento. Debes coordinar plazos y responsables, y prever riesgos. Criterio de aceptación: un cronograma con hitos y dependencias, una ficha de metadatos y un plan de comunicación con mensajes por canal. Integra Metadatos, identificadores y descubribilidad (parte 27) y Marketing del libro y comunidad (parte 40). Se evalúa también que los mensajes sean veraces, que las fechas de distribución sean realistas y que exista un plan alternativo si algo se retrasa.
+
+**Evidencia sugerida:** Cronograma de lanzamiento, ficha de metadatos y plan de comunicación
+
 ## Propósito
 Construir una competencia utilizable sobre **Simulador: lanzamiento de un libro**, dentro de la parte «Evaluación, portafolio y simuladores», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

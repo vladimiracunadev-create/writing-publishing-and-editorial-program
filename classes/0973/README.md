@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../roles/productor-transmedia.md)
 
+## Qué se estudia en esta clase
+
+Analiza el camino inverso: convertir una obra audiovisual o interactiva en libro. Exige reconstruir interioridad, descripciones y contexto que el medio original resolvía con imagen o sonido. Ejemplo: dar voz interior a un personaje que en la película solo miraba por la ventana. Cuesta no limitarse a transcribir. Se asocia con licencias del titular y con Libros por encargo e institucionales de la parte 8.
+
+**Evidencia sugerida:** Capítulo de novelización de una escena con interioridad y descripción añadidas
+
 ## Propósito
 Construir una competencia utilizable sobre **Novelización: cine, serie, juego o podcast hacia libro**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

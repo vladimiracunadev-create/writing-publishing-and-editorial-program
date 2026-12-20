@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Presenta uno de los géneros más leídos y con comunidad más activa. Su promesa central es una relación que se desarrolla y, en gran parte de sus subgéneros, un final satisfactorio. Ejemplo: dos personajes con objetivos opuestos que se ven obligados a colaborar. Cuesta evitar clichés sin romper la promesa del género. Se conecta con Psicología del lector (parte 34) y con la comunidad de Marketing del libro y comunidad (parte 40).
+
+**Evidencia sugerida:** Mapa de arco de relación con obstáculos y momentos de giro
+
 ## Propósito
 Construir una competencia utilizable sobre **Romance y novela sentimental**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

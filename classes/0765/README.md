@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Librero/a](../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Por qué muchos adolescentes dejan de leer o cambian lo que leen? Se estudian la búsqueda de identidad, la influencia de pares, la lectura en pantalla y el peso de las lecturas obligatorias. Ejemplo: un lector que abandona los clásicos pero lee mucho en plataformas. Cuesta reconocer como lectura lo que los jóvenes eligen. Se conecta con Motivación y hábito lector y con Wattpad, Substack y publicación por entregas en Autopublicación y plataformas online.
+
+**Evidencia sugerida:** Informe breve sobre prácticas lectoras de adolescentes con tres entrevistas o fuentes
+
 ## Propósito
 Construir una competencia utilizable sobre **Lectura adolescente**, dentro de la parte «Psicología del lector», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

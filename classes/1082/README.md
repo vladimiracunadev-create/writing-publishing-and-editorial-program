@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+Hay dos caminos frecuentes: empleo y trabajo independiente. La clase compara ambos, explica cómo buscar oportunidades, preparar una propuesta, definir un alcance y condiciones, y cuidar la relación con el cliente. Un ejemplo: una propuesta de corrección que indica qué incluye, cuántas rondas y qué plazo. No se dan cifras de tarifas, que varían por país y mercado. Se conecta con la parte 22, Autor profesional y negocio, y con Currículum, portafolio y presencia profesional.
+
+**Evidencia sugerida:** Propuesta de servicio modelo con alcance, rondas, plazos y condiciones, sin tarifas inventadas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Búsqueda de trabajo y freelance en edición**, dentro de la parte «Carrera, innovación y proyecto final», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

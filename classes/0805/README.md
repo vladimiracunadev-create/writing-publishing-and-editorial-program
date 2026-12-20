@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Agente literario](../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Qué licencias permiten compartir y reutilizar? Se compara el modelo de reserva de derechos, el copyleft que obliga a compartir bajo las mismas condiciones y las licencias Creative Commons con sus condiciones de atribución, uso no comercial, sin obra derivada y compartir igual. Ejemplo: publicar un libro de texto con licencia abierta. Cuesta elegir una licencia sin entender sus efectos. Se conecta con Plazos de protección y dominio público y con Edición educativa, técnica y especializada.
+
+**Evidencia sugerida:** Elección razonada de una licencia para un título con pros, contras y texto de aviso
+
 ## Propósito
 Construir una competencia utilizable sobre **Copyright, copyleft y Creative Commons**, dentro de la parte «Propiedad intelectual y derechos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

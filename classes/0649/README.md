@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+Un repositorio preserva y difunde la producción de una institución. La clase explica su función, el depósito, los metadatos, las políticas de embargo y los identificadores persistentes. Un ejemplo: depositar la versión aceptada de un artículo y obtener un enlace estable. Cuesta lograr que se depositen los trabajos. Se conecta con la parte 30, Bibliotecología, catalogación y preservación, Acceso abierto: vías, licencias y políticas y Datos abiertos y reproducibilidad.
+
+**Evidencia sugerida:** Un depósito simulado con metadatos completos y política de acceso.
+
 ## Propósito
 Construir una competencia utilizable sobre **Repositorios institucionales**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

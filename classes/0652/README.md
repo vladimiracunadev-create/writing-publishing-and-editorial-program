@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+Reunir textos de muchas manos exige coordinación. La clase explica la edición de actas de congreso y de libros colectivos: convocatoria, evaluación, criterios comunes, unificación de estilo, tiempos y responsabilidad de coordinadores. Un ejemplo: unificar referencias de veinte capítulos con estilos distintos. Cuesta lograr coherencia y plazos. Se conecta con Estilos de referencia y normalización, Tipos de revistas, libros y actas y la parte 19, Corrección y edición profesional.
+
+**Evidencia sugerida:** Manual de estilo del volumen y calendario de edición de un libro colectivo.
+
 ## Propósito
 Construir una competencia utilizable sobre **Edición de actas y volúmenes colectivos**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

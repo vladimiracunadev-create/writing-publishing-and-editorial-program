@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Explica dos géneros que usan una sociedad imaginada para pensar la actual. La utopía muestra un orden deseable; la distopía, uno que amenaza. Ejemplo: un mundo donde todo está vigilado y se llama seguridad. Cuesta que el mensaje no sustituya a la historia y a los personajes. Se conecta con Ciencia ficción y con Ensayo, por su carga argumentativa, y con Crítica y teoría literaria (parte 43).
+
+**Evidencia sugerida:** Descripción de una sociedad con reglas, beneficiados y costos humanos
+
 ## Propósito
 Construir una competencia utilizable sobre **Distopía y utopía**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

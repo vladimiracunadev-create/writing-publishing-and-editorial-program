@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+JATS (Journal Article Tag Suite) es un formato XML para describir artículos de revista. La clase explica su lógica: separar contenido y presentación, marcar título, autores, afiliaciones, resumen, secciones, referencias y figuras. Un ejemplo: marcar una referencia para que se extraiga automáticamente a bases de datos. Cuesta pensar en estructura y no en apariencia. Se conecta con Flujo de producción con XML y con la parte 26, Digital publishing, EPUB y accesibilidad.
+
+**Evidencia sugerida:** Un artículo breve marcado en JATS XML y validado con una herramienta.
+
 ## Propósito
 Construir una competencia utilizable sobre **JATS XML: fundamentos**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

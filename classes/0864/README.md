@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md) · [Librero/a](../../roles/librero.md) · [Organizador/a de ferias y festivales](../../roles/organizador-ferias-festivales.md)
 
+## Qué se estudia en esta clase
+
+¿Por qué camino llega un libro a una persona? La clase dibuja la cadena: autor, agente, editorial, imprenta, distribuidor, librería o plataforma, y lector, con bibliotecas y otros intermediarios. Ejemplo: un título que sale de la imprenta, pasa por un distribuidor y llega a veinte librerías. Cuesta ver que cada eslabón se queda con parte del precio y asume riesgos. Da el mapa que se detalla en Distribuidores y mayoristas y en Librerías: independientes, cadenas y online.
+
+**Evidencia sugerida:** Diagrama propio de la cadena de un título con actores, flujos de dinero y de libros
+
 ## Propósito
 Construir una competencia utilizable sobre **Cadena del libro: autor a lector**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Explica el lenguaje de la narrativa secuencial: viñeta, cuadro, globo, elipsis y ritmo de página. Distingue cómic occidental, manga con sus convenciones de lectura y novela gráfica de formato largo. Ejemplo: cómo una elipsis entre dos viñetas oculta una escena. Cuesta trabajar guion y dibujo como un solo relato. Se conecta con Libro a cómic y novela gráfica de la parte 44 y con Storyboard y lenguaje visual.
+
+**Evidencia sugerida:** Guion de una página de cómic de seis viñetas con intención narrativa
+
 ## Propósito
 Construir una competencia utilizable sobre **Cómic, manga y novela gráfica**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

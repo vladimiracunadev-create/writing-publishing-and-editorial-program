@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md) · [Librero/a](../../roles/librero.md) · [Organizador/a de ferias y festivales](../../roles/organizador-ferias-festivales.md)
 
+## Qué se estudia en esta clase
+
+¿Quién decide el precio al que se vende un libro? Algunos países tienen leyes de precio fijo y otros no. La clase explica precio de tapa, descuentos a canales, ofertas y promociones, y su efecto sobre el margen y sobre la relación con las librerías. Ejemplo: rebajar un libro en línea y enojar a las librerías. Cuesta que la ley varía. Verificar la normativa del país. Se conecta con Precio, impresión y regalías.
+
+**Evidencia sugerida:** Política de precios y descuentos de un título con límites y justificación
+
 ## Propósito
 Construir una competencia utilizable sobre **Precios fijos y políticas de descuento**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

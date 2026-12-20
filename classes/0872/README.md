@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md) · [Librero/a](../../roles/librero.md) · [Organizador/a de ferias y festivales](../../roles/organizador-ferias-festivales.md)
 
+## Qué se estudia en esta clase
+
+¿Qué cambia al enviar libros a otro país? Se estudian aranceles, documentos de aduana, transporte, impuestos, distribuidores locales y derechos territoriales. Ejemplo: enviar un contenedor a un distribuidor en otro país. Cuesta prever tiempos y costos de aduana. Se conecta con Territorios e idiomas en Autopublicación y plataformas online y con Localización, traducción e internacionalización. Un buen punto de partida es pedir a un agente de carga una cotización real y compararla con la de un distribuidor local.
+
+**Evidencia sugerida:** Simulación del costo de llegada de un envío internacional con documentos requeridos
+
 ## Propósito
 Construir una competencia utilizable sobre **Exportación e importación de libros**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

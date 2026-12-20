@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Presenta el misterio de enigma, donde la gracia es resolver un puzle con pistas justas, en un círculo cerrado de sospechosos. Ejemplo: una casa aislada, seis invitados y una sola respuesta lógica. Se explica la regla del juego limpio con el lector. Lo difícil es lograr una solución sorprendente y a la vez inevitable. Es la base lógica del policial y se compara con Novela policial y negra, que privilegia el entorno social.
+
+**Evidencia sugerida:** Tabla de sospechosos, coartadas y pistas para un misterio de enigma
+
 ## Propósito
 Construir una competencia utilizable sobre **Misterio clásico**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

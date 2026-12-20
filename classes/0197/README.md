@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Cierra el bloque con libros que mezclan géneros o rompen su forma: ensayo narrativo, novela en fragmentos, libro-objeto, texto con código o imágenes. Ejemplo: un libro de memoria que usa recetas como estructura. Cuesta decidir cómo se clasifica, se describe y se vende algo que no cabe en ninguna categoría. Se conecta con Qué es un género y cómo se negocia, con Metadatos, identificadores y descubribilidad (parte 27) y con Digital publishing, EPUB y accesibilidad (parte 26).
+
+**Evidencia sugerida:** Propuesta de clasificación y de venta para un libro que no encaja en un género
+
 ## Propósito
 Construir una competencia utilizable sobre **Libros híbridos y experimentales**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

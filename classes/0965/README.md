@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../roles/productor-transmedia.md)
 
+## Qué se estudia en esta clase
+
+Trata de qué conserva una película de un libro. Se identifica el núcleo dramático, la pregunta que mueve la historia, y se traduce a un lenguaje de imagen, sonido y montaje. Ejemplo: una novela de cien personajes se reduce a tres que encarnan el conflicto. El cine cuenta con acción visible, no con pensamiento. Cuesta renunciar a subtramas queridas. Prepara Novela a largometraje: tratamiento, secuencias y guion y se conecta con Guion, dramaturgia y escritura audiovisual (parte 45).
+
+**Evidencia sugerida:** Documento de una página con el núcleo dramático y lo que se sacrifica
+
 ## Propósito
 Construir una competencia utilizable sobre **Del libro al cine: lenguaje audiovisual y núcleo dramático**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

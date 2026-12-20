@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se decide si un trabajo merece publicarse? La clase explica la revisión por pares y sus modelos: simple ciego, doble ciego, abierta y posterior a la publicación, con sus ventajas y sesgos. Un ejemplo: un revisor con conflicto de intereses debe declararlo y retirarse. Cuesta equilibrar rigor, rapidez y confidencialidad. Se conecta con Gestión de revisiones y decisiones editoriales, Cartas de respuesta a revisores e Integridad: plagio, fabricación y revistas depredadoras.
+
+**Evidencia sugerida:** Informe de revisión simulado de un artículo con criterios, juicio y declaración de conflictos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Revisión por pares: modelos y ética**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

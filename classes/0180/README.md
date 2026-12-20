@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Explica el género de la reflexión personal argumentada. El ensayo no demuestra como un tratado: piensa en voz alta, con tesis, digresión y estilo. Ejemplo: un ensayo sobre la lentitud de leer que parte de una anécdota. Cuesta equilibrar voz propia y argumento. Se profundiza en Artículos, ensayo y no ficción (parte 12) y se conecta con Lectura de textos argumentativos de la parte 5.
+
+**Evidencia sugerida:** Ficha de un ensayo con tesis, recursos y relación entre voz y argumento
+
 ## Propósito
 Construir una competencia utilizable sobre **Ensayo**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

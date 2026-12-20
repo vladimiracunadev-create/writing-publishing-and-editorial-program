@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+Se entrega el manuscrito del libro con control de versiones y registro de fuentes. Incluye el texto completo, un historial de versiones con fechas y cambios, la lista de fuentes y permisos de uso, y el registro de lo generado con ayuda de IA si corresponde. Criterio de aceptación: cada cita, dato e imagen tiene su origen y su permiso, y se puede volver a una versión anterior. Se apoya en la parte 33, Investigación y documentación, y en la parte 17, Escritura avanzada y voz propia.
+
+**Evidencia sugerida:** Manuscrito completo, historial de versiones y tabla de fuentes y permisos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Capstone: manuscrito, versiones y fuentes**, dentro de la parte «Carrera, innovación y proyecto final», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

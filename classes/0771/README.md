@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Librero/a](../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Por qué la gente deja libros a medias? Se estudian causas: dificultad, ritmo, falta de interés, interrupciones, fatiga digital y expectativas incumplidas. Ejemplo: abandono en el capítulo tres por comienzo lento. Cuesta aceptar que abandonar un libro es normal y no un fracaso. Para quien edita, el abandono entrega pistas sobre estructura y ritmo. Se conecta con Atención, memoria y comprensión y con Lectura digital: atención y pantallas.
+
+**Evidencia sugerida:** Diagnóstico de un posible punto de abandono en un libro con propuesta de ajuste
+
 ## Propósito
 Construir una competencia utilizable sobre **Fatiga y abandono de lectura**, dentro de la parte «Psicología del lector», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

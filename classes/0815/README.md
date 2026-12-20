@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Agente literario](../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Hasta dónde se puede contar la vida de personas reales? Se estudia el equilibrio entre libertad de expresión, derecho a la información, honra, vida privada e imagen. Ejemplo: una biografía o una novela con personajes reconocibles. Cuesta que las reglas y la jurisprudencia varían, y que la verdad no siempre basta. Se recomienda revisión legal previa en casos sensibles. Se conecta con Periodismo y con Ética, sostenibilidad y responsabilidad editorial.
+
+**Evidencia sugerida:** Lista de verificación de riesgo legal para un manuscrito con personas reales
+
 ## Propósito
 Construir una competencia utilizable sobre **Derecho a la información, difamación y privacidad**, dentro de la parte «Propiedad intelectual y derechos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Agente literario](../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Qué ocurre con la autoría y los derechos cuando interviene una IA? La clase presenta preguntas abiertas: entrenamiento con obras protegidas, autoría de textos o imágenes generadas, uso de voces y estilos, y políticas de plataformas. Ejemplo: contrato que prohíbe usar el libro para entrenar modelos. Cuesta que la ley y la jurisprudencia están en evolución y varían por país. Se conecta con IA aplicada al ecosistema editorial y con Plagio, apropiación e inspiración.
+
+**Evidencia sugerida:** Cláusula de IA para un contrato con permisos, prohibiciones y declaración de uso
+
 ## Propósito
 Construir una competencia utilizable sobre **Derechos e inteligencia artificial**, dentro de la parte «Propiedad intelectual y derechos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

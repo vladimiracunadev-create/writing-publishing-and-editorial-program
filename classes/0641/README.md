@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+Cada disciplina y revista usa su estilo: APA, Chicago, Vancouver, ISO 690, MLA y otros. La clase explica sus lógicas (autor-fecha o numérico), cómo normalizar una lista y cómo detectar inconsistencias. Un ejemplo: pasar una bibliografía de APA a Vancouver. Cuesta aceptar el estilo de la revista y no el propio. Se conecta con Citas, referencias y gestores bibliográficos y con la parte 19, Corrección y edición profesional.
+
+**Evidencia sugerida:** La misma lista de diez referencias normalizada en dos estilos con una tabla de diferencias.
+
 ## Propósito
 Construir una competencia utilizable sobre **Estilos de referencia y normalización**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

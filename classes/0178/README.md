@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Distingue tres formas de contar una vida. La autobiografía la cuenta quien la vivió; la memoria recorta un periodo o tema; la biografía la escribe otra persona con documentación. Ejemplo: una memoria sobre un año de enfermedad frente a una biografía de un escritor. Cuesta equilibrar verdad, memoria y privacidad de terceros. Se relaciona con Ética, sostenibilidad y responsabilidad editorial (parte 48) y con Propiedad intelectual y derechos (parte 36). No es asesoría legal.
+
+**Evidencia sugerida:** Plan de una memoria breve con alcance, fuentes y personas implicadas
+
 ## Propósito
 Construir una competencia utilizable sobre **Memoria, autobiografía y biografía**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

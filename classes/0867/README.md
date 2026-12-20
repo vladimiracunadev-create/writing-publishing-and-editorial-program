@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md) · [Librero/a](../../roles/librero.md) · [Organizador/a de ferias y festivales](../../roles/organizador-ferias-festivales.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se acuerda la venta con una librería? En consignación, el libro queda en la tienda y se paga lo vendido; en compra firme, la librería paga el pedido; los descuentos fijan el margen de cada eslabón, y las devoluciones permiten retirar lo no vendido. Ejemplo: una devolución masiva que reduce los ingresos de un trimestre. Cuesta calcular las provisiones. Todas las condiciones deben verificarse según acuerdo vigente. Se conecta con Gestión de stock y reimpresiones.
+
+**Evidencia sugerida:** Simulación de ingresos de una tirada con tres escenarios de devolución y descuento
+
 ## Propósito
 Construir una competencia utilizable sobre **Consignación, devolución y descuentos**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

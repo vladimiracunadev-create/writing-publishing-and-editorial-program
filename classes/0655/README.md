@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+Traducir ciencia exige exactitud y estilo de campo. La clase trata terminología, convenciones de cada disciplina, traducción de artículos y libros, revisión por especialistas y el papel del inglés como lengua franca. Un ejemplo: unificar un término técnico con un glosario del proyecto. Cuesta mantener coherencia terminológica. Se conecta con la parte 31, Localización, traducción e internacionalización, y con Estilos de referencia y normalización.
+
+**Evidencia sugerida:** Glosario de un proyecto de traducción con diez términos y una muestra traducida y revisada.
+
 ## Propósito
 Construir una competencia utilizable sobre **Traducción científica**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+No hace falta saberlo todo, pero sí decidir dónde profundizar. La clase propone un método para elegir: inventario de intereses y fortalezas, revisión de tu evidencia en el programa, exploración de al menos tres rutas y una prueba pequeña de cada una. Un ejemplo: dedicar un mes a probar corrección y otro a producción antes de decidir. Cuesta aceptar que elegir también es renunciar. Se conecta con Mapa de carreras del sector del libro y con la parte 49, Evaluación, portafolio y simuladores.
+
+**Evidencia sugerida:** Documento de decisión con tres rutas comparadas, evidencia propia y un plan de prueba.
+
 ## Propósito
 Construir una competencia utilizable sobre **Elegir una ruta de especialización**, dentro de la parte «Carrera, innovación y proyecto final», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

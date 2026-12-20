@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+El flujo con XML hace que de un único archivo salgan varios productos. La clase muestra el recorrido: manuscrito, marcado, validación, generación de PDF, HTML y EPUB, depósito en indexadores. Un ejemplo: corregir un error en el XML y regenerar todos los formatos. Cuesta la inversión inicial. Se conecta con JATS XML: fundamentos, Plataformas editoriales: OJS y otras e Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc.
+
+**Evidencia sugerida:** Diagrama de un flujo XML con entradas, validaciones y salidas y un caso probado.
+
 ## Propósito
 Construir una competencia utilizable sobre **Flujo de producción con XML**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

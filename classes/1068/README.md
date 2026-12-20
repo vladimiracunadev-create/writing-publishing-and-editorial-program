@@ -6,6 +6,12 @@
 
 **Bloque:** [49 · Evaluación, portafolio y simuladores](../../partes/49-evaluacion-portafolio-y-simuladores.md)
 
+## Qué se estudia en esta clase
+
+Enseña a escribir y usar rúbricas: tablas con criterios y descriptores por nivel que dicen qué evidencia se espera. Una buena rúbrica es observable, no ambigua y aplicable por distintas personas con resultados parecidos. Ejemplo: criterios de un informe de lectura, como claridad del resumen, calidad del análisis y utilidad de la recomendación. Cuesta evitar términos vagos como «bueno». Se aplica al Proyecto: dossier de lectura crítica de la parte 5 y a Portafolio profesional del editor.
+
+**Evidencia sugerida:** Rúbrica propia de cinco criterios y tres niveles aplicada a un trabajo
+
 ## Propósito
 Construir una competencia utilizable sobre **Rúbricas de evidencia**, dentro de la parte «Evaluación, portafolio y simuladores», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

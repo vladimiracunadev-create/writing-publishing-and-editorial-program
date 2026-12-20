@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Explica el género que cuenta lugares, ya sea como relato, guía práctica o mezcla. Una guía exige datos actualizados; un relato de viaje, voz y mirada. Ejemplo: una guía que declara la fecha de revisión de cada dato. Cuesta mantener la información vigente. Se conecta con Aventuras y con Crónica y reportaje largo, y con Metadatos, identificadores y descubribilidad (parte 27) por su clasificación.
+
+**Evidencia sugerida:** Ficha de un libro de viajes con tipo, vigencia de datos y público
+
 ## Propósito
 Construir una competencia utilizable sobre **Libros de viajes**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

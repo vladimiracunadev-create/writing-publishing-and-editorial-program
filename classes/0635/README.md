@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+Responder bien a los revisores decide el resultado. La clase enseña a estructurar la carta: agradecer, responder punto por punto, indicar el cambio con su ubicación y justificar con respeto lo que no se acepta. Un ejemplo: ante una crítica injusta, explicar con datos sin descalificar. Cuesta controlar la reacción emocional. Se conecta con Revisión por pares: modelos y ética y Gestión de revisiones y decisiones editoriales.
+
+**Evidencia sugerida:** Carta de respuesta punto por punto con cambios señalados a tres comentarios simulados.
+
 ## Propósito
 Construir una competencia utilizable sobre **Cartas de respuesta a revisores**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

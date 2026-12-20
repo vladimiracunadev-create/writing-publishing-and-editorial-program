@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Librero/a](../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se pregunta a los lectores sin sesgos? Se diseñan encuestas con preguntas claras, muestras razonables y formas de análisis básico. Ejemplo: preguntar cuánto tiempo leyó la semana pasada, y no cuánto lee en general. Cuesta evitar preguntas que inducen la respuesta y muestras demasiado pequeñas. Se tratan consentimiento y protección de datos. Se apoya en Investigación y documentación y alimenta Perfil de lector: personas objetivo.
+
+**Evidencia sugerida:** Encuesta diseñada y probada con diez participantes y análisis simple de resultados
+
 ## Propósito
 Construir una competencia utilizable sobre **Investigación de lectores y encuestas**, dentro de la parte «Psicología del lector», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

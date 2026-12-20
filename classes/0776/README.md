@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Librero/a](../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se prueba un libro antes de publicarlo? Se estudian lectores beta, pruebas de portada, de título y de sinopsis, y grupos de enfoque. Ejemplo: mostrar tres títulos a quince lectores y registrar cuál entienden mejor. Cuesta que la opinión del grupo no sea una verdad, y que una persona dominante sesga la sesión. Se trata consentimiento, anonimato y devolución. Se conecta con Decisión de compra: portada, título y sinopsis.
+
+**Evidencia sugerida:** Protocolo de prueba con guía de moderación, consentimiento y registro de hallazgos
+
 ## Propósito
 Construir una competencia utilizable sobre **Pruebas con lectores y grupos de enfoque**, dentro de la parte «Psicología del lector», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

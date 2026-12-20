@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md) · [Librero/a](../../roles/librero.md) · [Organizador/a de ferias y festivales](../../roles/organizador-ferias-festivales.md)
 
+## Qué se estudia en esta clase
+
+¿Qué aportan las ferias a la venta y a la visibilidad? Se tratan ferias locales, nacionales e internacionales, ferias de derechos y eventos de autor, con costos de stand, de traslado y de personal. Ejemplo: evaluar si participar en una feria justifica su costo. Cuesta medir retorno más allá de las ventas del día. Se conecta con Marketing del libro y comunidad y con Derechos subsidiarios: traducción, audio, adaptación.
+
+**Evidencia sugerida:** Presupuesto y plan de participación en una feria con metas de venta y contactos
+
 ## Propósito
 Construir una competencia utilizable sobre **Ferias del libro y eventos**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

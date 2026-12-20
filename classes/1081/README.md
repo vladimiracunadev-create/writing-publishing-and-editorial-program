@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+Tu trabajo debe poder verse. La clase enseña a escribir un currículum claro, a armar un portafolio con muestras reales y explicadas (antes y después, decisiones, rol) y a cuidar tu presencia en línea. Un ejemplo: una muestra de corrección con el texto original, el corregido y la razón de cada cambio. Cuesta decidir qué mostrar y respetar la confidencialidad de clientes. Se conecta con la parte 49 y con Búsqueda de trabajo y freelance en edición.
+
+**Evidencia sugerida:** Currículum de una página y portafolio con cinco muestras anotadas y permisos de uso.
+
 ## Propósito
 Construir una competencia utilizable sobre **Currículum, portafolio y presencia profesional**, dentro de la parte «Carrera, innovación y proyecto final», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

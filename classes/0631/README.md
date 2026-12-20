@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+El acceso abierto permite leer sin pago. La clase distingue vía dorada, verde y diamante, el pago por procesamiento de artículos (APC), las licencias y las políticas de financiadores. Un ejemplo: depositar la versión aceptada en un repositorio tras un periodo de embargo, si la política lo permite. Cuesta separar acceso abierto de calidad o gratuidad real. Se conecta con Derechos de autor y licencias Creative Commons en ciencia, Repositorios institucionales y Preprints y ciencia abierta.
+
+**Evidencia sugerida:** Análisis de la política de acceso abierto de una revista con vías, licencia y costos por verificar.
+
 ## Propósito
 Construir una competencia utilizable sobre **Acceso abierto: vías, licencias y políticas**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

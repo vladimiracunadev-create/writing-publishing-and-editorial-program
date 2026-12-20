@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+Las editoriales universitarias publican conocimiento con criterios académicos y no solo comerciales. La clase explica su misión, financiación, comités editoriales, evaluación de originales y distribución, y cómo difieren de una editorial comercial. Un ejemplo: un comité evalúa un manuscrito por su aporte, no por su venta esperada. Cuesta sostenerse con presupuestos limitados. Se conecta con la parte 21, Editorial tradicional y cargos, y la parte 37, La editorial como empresa.
+
+**Evidencia sugerida:** Ficha de una editorial universitaria con misión, comité, flujo de evaluación y financiación.
+
 ## Propósito
 Construir una competencia utilizable sobre **Editorial universitaria y de investigación**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

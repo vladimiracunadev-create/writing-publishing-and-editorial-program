@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+Se entrega un informe editorial del manuscrito (estructura, voz, ritmo, fortalezas, problemas y recomendaciones) y la corrección del texto con registro de cambios. Criterio de aceptación: el informe prioriza los problemas, justifica cada recomendación con ejemplos del texto, y la corrección respeta un manual de estilo declarado, con consultas al autor donde hay duda. Se apoya en la parte 19, Corrección y edición profesional, y en la parte 5, Lectura crítica y comprensión.
+
+**Evidencia sugerida:** Informe editorial priorizado, manual de estilo del proyecto y texto corregido con cambios.
+
 ## Propósito
 Construir una competencia utilizable sobre **Capstone: informe editorial y corrección**, dentro de la parte «Carrera, innovación y proyecto final», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

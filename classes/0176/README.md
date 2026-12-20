@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Trata de la forma breve de ficción y de cómo se reúne en volumen. El cuento se rige por la economía: poca extensión, mucho efecto. Una antología o libro de cuentos necesita un criterio de orden y selección. Ejemplo: ordenar diez cuentos por tono para que el lector avance sin cansarse. Cuesta que el conjunto tenga unidad. Se conecta con Libros de poesía por la selección y con Revistas y publicaciones seriadas (parte 29).
+
+**Evidencia sugerida:** Índice razonado de una antología con criterio de orden y de selección
+
 ## Propósito
 Construir una competencia utilizable sobre **Cuento y antología**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

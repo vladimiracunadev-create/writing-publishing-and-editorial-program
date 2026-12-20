@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+Una edición crítica establece un texto fiable a partir de testimonios. La clase explica el cotejo de testimonios, las variantes, los criterios de edición, el aparato crítico y las notas. Un ejemplo: elegir entre dos lecturas de un manuscrito y justificar la decisión. Cuesta la minuciosidad y la transparencia. Se conecta con la parte 41, Historia del libro y de la edición, la parte 43, Crítica y teoría literaria y la parte 15, La Biblia y los textos sagrados como objeto histórico-literario.
+
+**Evidencia sugerida:** Fragmento editado con aparato de variantes y criterios de edición explicitados.
+
 ## Propósito
 Construir una competencia utilizable sobre **Edición crítica y aparato filológico**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

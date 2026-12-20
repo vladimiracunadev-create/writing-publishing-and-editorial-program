@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Librero/a](../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Se lee distinto en pantalla? La clase revisa lo que se sabe sobre lectura en pantalla frente a papel, la distracción por notificaciones, la lectura en diagonal y el rol de la tipografía y la maquetación. Ejemplo: un ebook con capítulos breves para lectura en movimiento. Cuesta que los estudios no siempre coinciden. Se evita afirmar que un soporte es mejor en general. Retoma Lectura en pantalla, papel y audio y se conecta con Kindle y ebook.
+
+**Evidencia sugerida:** Comparación de una misma lectura en dos soportes con notas de atención y comprensión
+
 ## Propósito
 Construir una competencia utilizable sobre **Lectura digital: atención y pantallas**, dentro de la parte «Psicología del lector», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Agente literario](../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Qué se necesita para llevar un libro al cine, la televisión, el teatro o a productos derivados? Se revisan opciones, cesiones, participación del autor, derechos de personajes y de marca. Ejemplo: un contrato de opción que reserva la obra por un tiempo para desarrollar un proyecto. Cuesta valorar un derecho que aún no se explota. Se conecta con Adaptación libro, cine, serie, teatro y con Adaptación, transmedia y narrativa multiformato.
+
+**Evidencia sugerida:** Esquema de contrato de opción con plazos, pagos y derechos reservados por el autor
+
 ## Propósito
 Construir una competencia utilizable sobre **Derechos audiovisuales y derivados**, dentro de la parte «Propiedad intelectual y derechos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

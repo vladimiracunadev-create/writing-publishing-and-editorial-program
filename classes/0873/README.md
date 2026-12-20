@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md) · [Librero/a](../../roles/librero.md) · [Organizador/a de ferias y festivales](../../roles/organizador-ferias-festivales.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se distribuye un libro digital a tiendas, bibliotecas y plataformas? Se revisan agregadores, formatos, metadatos, precios por territorio, DRM y modelos de venta o préstamo. Ejemplo: enviar un catálogo digital con metadatos en un formato estándar. Cuesta mantener los datos coherentes entre canales. Se conecta con Draft2Digital y Smashwords, Streetlib y otros agregadores en Autopublicación y plataformas online. En la práctica, un solo error en el identificador o en el precio puede dejar el libro fuera de una tienda durante días.
+
+**Evidencia sugerida:** Plan de distribución digital de un título con canales, formatos y metadatos
+
 ## Propósito
 Construir una competencia utilizable sobre **Ebooks y distribución digital**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

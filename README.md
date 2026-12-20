@@ -99,7 +99,7 @@ Cada **bloque** (parte) es una guía navegable: de qué trata, por qué está en
 | **05** | [Lectura crítica y comprensión](partes/05-lectura-critica-y-comprension.md) | Pasas de entender un texto a evaluarlo: argumentos, sesgos, falacias, fuentes, datos, paratextos, y la lectura profesional de manuscritos, contratos e informes. | [22](classes/0077/README.md) | 📘 |
 | **06** | [Oficio de escribir](partes/06-oficio-de-escribir.md) | Técnicas centrales del escritor profesional. | [26](classes/0099/README.md) | 📝 |
 | **07** | [Narrativa, storytelling y personajes](partes/07-narrativa-storytelling-y-personajes.md) | Construcción de historias, mundos y personajes. | [34](classes/0125/README.md) | 📝 |
-| **08** | [Géneros y tipos de libros](partes/08-generos-y-tipos-de-libros.md) | Convenciones, mercado y lectores de cada género. | [39](classes/0159/README.md) | 📝 |
+| **08** | [Géneros y tipos de libros](partes/08-generos-y-tipos-de-libros.md) | Recorres los géneros y tipos de libro, de la novela al manual, y aprendes qué promete cada uno al lector, cómo se hace y cómo se publica. | [39](classes/0159/README.md) | 📘 |
 | **09** | [Poesía y antipoesía](partes/09-poesia-y-antipoesia.md) | Aprenderás a leer, escribir, ordenar y difundir poesía: de la métrica y la imagen a la antipoesía, el poemario y su circulación editorial. | [20](classes/0198/README.md) | 📘 |
 | **10** | [Humor y comedia](partes/10-humor-y-comedia.md) | Aprendes cómo funciona el humor, cómo escribirlo, editarlo y traducirlo, y dónde están sus límites éticos, hasta producir una pieza cómica analizada. | [14](classes/0218/README.md) | 📘 |
 | **11** | [Periodismo](partes/11-periodismo.md) | Aprender los géneros, el método y la ética del periodismo, desde la noticia hasta el reportaje con dossier de fuentes. | [22](classes/0232/README.md) | 📘 |
@@ -119,29 +119,29 @@ Cada **bloque** (parte) es una guía navegable: de qué trata, por qué está en
 | **25** | [Tipografía, diseño y producción física](partes/25-tipografia-diseno-y-produccion-fisica.md) | Entender la tipografía, el diseño y la producción física del libro para decidir, especificar y presupuestar un impreso con criterio. | [24](classes/0560/README.md) | 📘 |
 | **26** | [Digital publishing, EPUB y accesibilidad](partes/26-digital-publishing-epub-y-accesibilidad.md) | Publicación digital y lectura para todas las personas. | [22](classes/0584/README.md) | 📝 |
 | **27** | [Metadatos, identificadores y descubribilidad](partes/27-metadatos-identificadores-y-descubribilidad.md) | Que los libros sean encontrables y trazables. | [22](classes/0606/README.md) | 📝 |
-| **28** | [Publicación científica y editorial académica](partes/28-publicacion-cientifica-y-editorial-academica.md) | Revistas, monografías y comunicación del conocimiento. | [30](classes/0628/README.md) | 📝 |
+| **28** | [Publicación científica y editorial académica](partes/28-publicacion-cientifica-y-editorial-academica.md) | Comprender cómo se evalúa, edita, produce, indexa y conserva la publicación científica y académica, con integridad y acceso abierto. | [30](classes/0628/README.md) | 📘 |
 | **29** | [Revistas y publicaciones seriadas](partes/29-revistas-y-publicaciones-seriadas.md) | Gestión de publicaciones periódicas. | [14](classes/0658/README.md) | 📝 |
 | **30** | [Bibliotecología, catalogación y preservación](partes/30-bibliotecologia-catalogacion-y-preservacion.md) | Organización y conservación del conocimiento. | [24](classes/0672/README.md) | 📝 |
 | **31** | [Localización, traducción e internacionalización](partes/31-localizacion-traduccion-e-internacionalizacion.md) | Llevar un libro a otros idiomas y mercados. | [20](classes/0696/README.md) | 📝 |
 | **32** | [IA aplicada al ecosistema editorial](partes/32-ia-aplicada-al-ecosistema-editorial.md) | Uso crítico y auditable de la inteligencia artificial. | [26](classes/0716/README.md) | 📝 |
 | **33** | [Investigación y documentación](partes/33-investigacion-y-documentacion.md) | Método para investigar, citar y documentar. | [18](classes/0742/README.md) | 📝 |
-| **34** | [Psicología del lector](partes/34-psicologia-del-lector.md) | Cómo leen, deciden y se vinculan las personas con los libros. | [18](classes/0760/README.md) | 📝 |
+| **34** | [Psicología del lector](partes/34-psicologia-del-lector.md) | Comprender cómo leen, sienten, deciden y abandonan los lectores, y usar esa comprensión para editar, publicar y estudiar a un público con método y ética. | [18](classes/0760/README.md) | 📘 |
 | **35** | [Audiolibro y oralidad](partes/35-audiolibro-y-oralidad.md) | Producción, narración y distribución de audio. | [18](classes/0778/README.md) | 📝 |
-| **36** | [Propiedad intelectual y derechos](partes/36-propiedad-intelectual-y-derechos.md) | Autoría, licencias y gestión de derechos. | [22](classes/0796/README.md) | 📝 |
+| **36** | [Propiedad intelectual y derechos](partes/36-propiedad-intelectual-y-derechos.md) | Entender los derechos que recaen sobre una obra y manejarlos con método: titularidad, contratos, licencias, permisos, límites, infracciones y datos personales. | [22](classes/0796/README.md) | 📘 |
 | **37** | [La editorial como empresa](partes/37-la-editorial-como-empresa.md) | Estrategia, finanzas y operación de una editorial. | [24](classes/0818/README.md) | 📝 |
 | **38** | [Dirección y gerencia editorial](partes/38-direccion-y-gerencia-editorial.md) | Liderar una editorial: estrategia, equipos, portafolio y gobierno. | [22](classes/0842/README.md) | 📝 |
-| **39** | [Cadena de suministro, distribución y ventas](partes/39-cadena-de-suministro-distribucion-y-ventas.md) | Cómo llega el libro al lector. | [16](classes/0864/README.md) | 📝 |
+| **39** | [Cadena de suministro, distribución y ventas](partes/39-cadena-de-suministro-distribucion-y-ventas.md) | Entender el recorrido del libro desde el autor hasta el lector y diseñar un plan de distribución con canales, condiciones, logística y datos. | [16](classes/0864/README.md) | 📘 |
 | **40** | [Marketing del libro y comunidad](partes/40-marketing-del-libro-y-comunidad.md) | Visibilidad, lanzamiento y relación con lectores. | [26](classes/0880/README.md) | 📝 |
 | **41** | [Historia del libro y de la edición](partes/41-historia-del-libro-y-de-la-edicion.md) | Del manuscrito a la edición digital. | [22](classes/0906/README.md) | 📝 |
 | **42** | [Datos, analítica y economía editorial](partes/42-datos-analitica-y-economia-editorial.md) | Decidir con evidencia. | [18](classes/0928/README.md) | 📝 |
 | **43** | [Crítica y teoría literaria](partes/43-critica-y-teoria-literaria.md) | Herramientas para analizar y valorar obras. | [18](classes/0946/README.md) | 📝 |
-| **44** | [Adaptación, transmedia y narrativa multiformato](partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) | Del libro a otros medios y de otros medios al libro. | [20](classes/0964/README.md) | 📝 |
+| **44** | [Adaptación, transmedia y narrativa multiformato](partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) | Aprendes a llevar una obra a otros medios, cine, serie, teatro, cómic, juego, podcast, y a construir universos transmedia con sus derechos, pitch y documentos. | [20](classes/0964/README.md) | 📘 |
 | **45** | [Guion, dramaturgia y escritura audiovisual](partes/45-guion-dramaturgia-y-escritura-audiovisual.md) | Escribir para cine, series, teatro, audio, cómic y videojuegos. | [24](classes/0984/README.md) | 📝 |
 | **46** | [Escena, pantalla y producción de obras](partes/46-escena-pantalla-y-produccion-de-obras.md) | Dirigir, actuar y producir obras escénicas, audiovisuales y sonoras. | [28](classes/1008/README.md) | 📝 |
 | **47** | [Edición educativa, técnica y especializada](partes/47-edicion-educativa-tecnica-y-especializada.md) | Libros de texto, manuales y ediciones de nicho. | [17](classes/1036/README.md) | 📝 |
 | **48** | [Ética, sostenibilidad y responsabilidad editorial](partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) | Criterios para publicar bien. | [14](classes/1053/README.md) | 📝 |
-| **49** | [Evaluación, portafolio y simuladores](partes/49-evaluacion-portafolio-y-simuladores.md) | Cómo demostrar y medir competencias. | [12](classes/1067/README.md) | 📝 |
-| **50** | [Carrera, innovación y proyecto final](partes/50-carrera-innovacion-y-proyecto-final.md) | Integrar todo y proyectarse profesionalmente. | [19](classes/1079/README.md) | 📝 |
+| **49** | [Evaluación, portafolio y simuladores](partes/49-evaluacion-portafolio-y-simuladores.md) | Aprendes a evaluar competencias con evidencia, armar portafolios profesionales, mejorar de forma continua y practicar con simuladores y auditorías del oficio editorial. | [12](classes/1067/README.md) | 📘 |
+| **50** | [Carrera, innovación y proyecto final](partes/50-carrera-innovacion-y-proyecto-final.md) | Planificar tu carrera en el mundo del libro, explorar tendencias y emprender, y cerrar el programa con un proyecto editorial completo. | [19](classes/1079/README.md) | 📘 |
 <!-- partes:fin -->
 
 ## 👥 Roles profesionales

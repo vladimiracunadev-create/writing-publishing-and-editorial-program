@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+Una plataforma gestiona envíos, revisiones y publicación. La clase presenta Open Journal Systems (OJS) y otros sistemas, sus roles (autor, editor, revisor, corrector), flujos, metadatos y publicación. Un ejemplo: configurar una sección y un flujo de revisión en una instalación de prueba. Cuesta configurar roles y notificaciones. Se conecta con Flujo de producción con XML, la parte 24, Software y producción editorial, y la parte 27, Metadatos, identificadores y descubribilidad.
+
+**Evidencia sugerida:** Instalación o demo configurada con una revista, secciones, roles y un envío de prueba.
+
 ## Propósito
 Construir una competencia utilizable sobre **Plataformas editoriales: OJS y otras**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

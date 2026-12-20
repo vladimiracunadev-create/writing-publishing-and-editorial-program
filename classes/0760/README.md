@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Librero/a](../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Qué ocurre en la mente cuando se lee? La clase explica de forma sencilla los procesos de reconocer letras y palabras, acceder al significado y construir una representación del texto. Ejemplo: reconocemos «casa» al instante, sin deletrearla. Cuesta recordar que leer no es natural como hablar: se aprende. La neurociencia ofrece modelos, pero no todos son concluyentes. Prepara Atención, memoria y comprensión y retoma lo visto en Fundamentos de lectura y escucha.
+
+**Evidencia sugerida:** Esquema propio del proceso de lectura con un ejemplo en cada paso
+
 ## Propósito
 Construir una competencia utilizable sobre **Cognición de la lectura**, dentro de la parte «Psicología del lector», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+Liderar un proyecto editorial es coordinar personas con ritmos distintos. La clase trata comunicación clara, delegación, retroalimentación, gestión de plazos y conflictos, y cuidado del equipo. Un ejemplo: una reunión de cierre de edición con responsables, plazos y criterios de aceptación escritos. Cuesta dar retroalimentación directa y respetuosa. Se conecta con la parte 38, Dirección y gerencia editorial, y con la parte 21, Editorial tradicional y cargos.
+
+**Evidencia sugerida:** Plan de coordinación de un equipo ficticio con roles, reuniones y reglas de retroalimentación.
+
 ## Propósito
 Construir una competencia utilizable sobre **Liderazgo y gestión de equipos**, dentro de la parte «Carrera, innovación y proyecto final», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

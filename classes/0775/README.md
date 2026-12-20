@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Librero/a](../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Quién es el lector de este libro? Se construye una persona objetivo, una descripción basada en datos y entrevistas que incluye hábitos, necesidades y contextos. Ejemplo: una lectora de divulgación científica que escucha audiolibros en el transporte. Cuesta que el perfil sea un estereotipo inventado. Debe apoyarse en evidencia. Se conecta con Investigación de lectores y encuestas y con Marketing del libro y comunidad.
+
+**Evidencia sugerida:** Dos perfiles de lector con evidencia de apoyo y supuestos marcados
+
 ## Propósito
 Construir una competencia utilizable sobre **Perfil de lector: personas objetivo**, dentro de la parte «Psicología del lector», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

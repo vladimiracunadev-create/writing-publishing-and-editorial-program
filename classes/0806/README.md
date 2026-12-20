@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Agente literario](../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Hay que registrar una obra para protegerla? En general la protección nace sin registro, pero registrar facilita la prueba de autoría y de titularidad, y el depósito legal cumple una función de preservación. Ejemplo: registro en el organismo de derechos intelectuales y depósito en la biblioteca nacional según la ley aplicable. Cuesta distinguir registro de depósito legal e ISBN. Se conecta con ISBN, ASIN, sello y ediciones y con Bibliotecología, catalogación y preservación.
+
+**Evidencia sugerida:** Guía de trámites de registro y depósito de un país con organismos, plazos y costos verificados
+
 ## Propósito
 Construir una competencia utilizable sobre **Registros de obra y depósito**, dentro de la parte «Propiedad intelectual y derechos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

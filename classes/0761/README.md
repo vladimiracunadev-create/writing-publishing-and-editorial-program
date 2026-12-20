@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Librero/a](../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Por qué algunas cosas se entienden y otras se olvidan? Se estudian la atención sostenida, la memoria de trabajo y la de largo plazo, y cómo se construye el sentido a partir de lo que el lector ya sabe. Ejemplo: un capítulo con muchos personajes nuevos desborda la memoria de trabajo. Cuesta separar lo difícil del texto de lo que el lector no sabe. De aquí salen decisiones editoriales: glosarios, recapitulaciones, resúmenes. Se conecta con Cognición de la lectura y con Fatiga y abandono de lectura.
+
+**Evidencia sugerida:** Análisis de un capítulo con puntos donde la carga de memoria es alta y propuestas de ayuda
+
 ## Propósito
 Construir una competencia utilizable sobre **Atención, memoria y comprensión**, dentro de la parte «Psicología del lector», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

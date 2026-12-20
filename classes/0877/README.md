@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md) · [Librero/a](../../roles/librero.md) · [Organizador/a de ferias y festivales](../../roles/organizador-ferias-festivales.md)
 
+## Qué se estudia en esta clase
+
+¿De dónde salen los números de ventas y cómo se leen? Se tratan reportes de distribuidores, de plataformas y de librerías, y servicios de seguimiento de mercado. Ejemplo: comparar ventas y devoluciones por canal. Cuesta que los datos llegan tarde y con formatos distintos. Se conecta con Datos, analítica y economía editorial y con Metadatos, identificadores y descubribilidad. Antes de sacar conclusiones, anota qué mide cada fuente, cada cuánto llega y qué periodo cubre.
+
+**Evidencia sugerida:** Reporte unificado de ventas por canal para un título con notas de calidad de datos
+
 ## Propósito
 Construir una competencia utilizable sobre **Datos de ventas: fuentes y uso**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

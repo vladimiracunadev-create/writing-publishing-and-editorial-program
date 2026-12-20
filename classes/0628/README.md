@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+¿Quiénes intervienen para que un resultado de investigación llegue a ser una publicación? La clase presenta autores, revisores, editores, editoriales, sociedades científicas, bibliotecas, indexadores y financiadores, y cómo se relacionan. Un ejemplo: el recorrido de un artículo desde la idea hasta su cita en otro trabajo. Cuesta ver el sistema completo y sus incentivos. Es el mapa para todas las clases y se conecta con la parte 21, Editorial tradicional y cargos, y la parte 29, Revistas y publicaciones seriadas.
+
+**Evidencia sugerida:** Diagrama del ecosistema con actores, funciones y flujos de un artículo concreto.
+
 ## Propósito
 Construir una competencia utilizable sobre **Ecosistema de la publicación científica**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

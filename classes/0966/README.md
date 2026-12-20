@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../roles/productor-transmedia.md)
 
+## Qué se estudia en esta clase
+
+Explica el recorrido práctico de convertir una novela en película: sinopsis, tratamiento narrado en prosa, escaleta de secuencias y guion. Ejemplo: de cuatrocientas páginas a una estructura de unas diez secuencias principales. Se analiza qué se condensa, qué se funde y qué se inventa. Cuesta mantener el tono con muchos recortes. Se relaciona con Guion: formato, escena y diálogo y con Pitch de adaptación, dossier, tratamiento y paquete.
+
+**Evidencia sugerida:** Tratamiento de 5 a 8 páginas y escaleta de secuencias de una novela breve
+
 ## Propósito
 Construir una competencia utilizable sobre **Novela a largometraje: tratamiento, secuencias y guion**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

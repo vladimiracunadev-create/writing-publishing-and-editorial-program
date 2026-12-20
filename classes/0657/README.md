@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+Proyecto de cierre. Se sigue un artículo real o simulado desde la recepción hasta la publicación y se entrega un dossier: lista de verificación de envío, informes de revisión, carta de respuesta, decisión editorial, marcado XML o plantilla, referencias normalizadas, licencias y metadatos, declaración de uso de IA y plan de depósito. Criterio de aceptación: cada decisión tiene su documento y un tercero puede reconstruir la historia editorial del artículo. Reúne todo el bloque.
+
+**Evidencia sugerida:** Dossier completo del recorrido de un artículo con documentos, decisiones y metadatos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: dossier editorial de un artículo hasta su publicación**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

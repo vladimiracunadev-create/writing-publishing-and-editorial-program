@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Trata de libros cuya promesa es hacer reír: sátira, parodia, humor gráfico o ensayo humorístico. El humor depende de contexto, época y público, y envejece de forma desigual. Ejemplo: una colección de viñetas con un hilo temático. Cuesta sostener el efecto en un libro entero. Se conecta con Humor y comedia (parte 10) y con Ironía, sarcasmo y humor verbal de la parte 4.
+
+**Evidencia sugerida:** Ficha de un libro de humor con mecanismo, público y vigencia
+
 ## Propósito
 Construir una competencia utilizable sobre **Libros de humor**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

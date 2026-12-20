@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Librero/a](../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Qué mira alguien antes de elegir un libro? Se analizan la portada, el título, la sinopsis, la contraportada, las reseñas y el precio como señales que ayudan a decidir. Ejemplo: dos portadas para el mismo libro que sugieren géneros distintos. Cuesta que los datos de compra son contextuales y que la portada promete lo que el libro debe cumplir. Se evita la manipulación y se busca la honestidad. Se conecta con Metadatos y descubribilidad en Autopublicación y plataformas online.
+
+**Evidencia sugerida:** Análisis comparativo de tres portadas y sinopsis con la promesa de cada una
+
 ## Propósito
 Construir una competencia utilizable sobre **Decisión de compra: portada, título y sinopsis**, dentro de la parte «Psicología del lector», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

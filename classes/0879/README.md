@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md) · [Librero/a](../../roles/librero.md) · [Organizador/a de ferias y festivales](../../roles/organizador-ferias-festivales.md)
 
+## Qué se estudia en esta clase
+
+Entrega un plan de distribución de un título real o simulado. Debe incluir canales elegidos, condiciones comerciales con fecha de consulta, precio y descuentos, simulación de ingresos con devoluciones, logística, plan de stock, datos que se medirán y riesgos. Criterio de aceptación: cada número con su fuente o supuesto marcado, y un calendario de lanzamiento. Cuesta mantener la coherencia entre canales y precios. Reúne todo lo visto desde Cadena del libro: autor a lector.
+
+**Evidencia sugerida:** Plan de distribución completo con simulación de ingresos y calendario de lanzamiento
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: plan de distribución de un título**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

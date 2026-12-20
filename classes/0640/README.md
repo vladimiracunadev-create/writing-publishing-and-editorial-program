@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+Citar da crédito y permite comprobar. La clase explica la diferencia entre cita y referencia, cuándo citar, cómo evitar la cita descuidada y cómo usar gestores bibliográficos (Zotero y similares) para guardar, anotar y generar referencias. Un ejemplo: un cambio de estilo aplicado a cien referencias en un clic. Cuesta mantener la biblioteca limpia. Se conecta con Estilos de referencia y normalización y la parte 33, Investigación y documentación.
+
+**Evidencia sugerida:** Biblioteca de veinte referencias en un gestor y un documento con citas generadas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Citas, referencias y gestores bibliográficos**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

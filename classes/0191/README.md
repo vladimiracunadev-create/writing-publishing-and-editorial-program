@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Trata de libros que abordan lo sagrado, la fe y la vida interior, con públicos y tradiciones diversos. Se considera el respeto a las comunidades de lectores y la distinción entre texto devocional y estudio histórico. Ejemplo: una edición comentada de un texto sagrado para lectores creyentes. Cuesta tratar el tema con rigor y sin proselitismo ni desdén. Se conecta con La Biblia y los textos sagrados como objeto histórico-literario (parte 15).
+
+**Evidencia sugerida:** Ficha de un libro con tradición, público y enfoque devocional o histórico
+
 ## Propósito
 Construir una competencia utilizable sobre **Libros religiosos y espirituales**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

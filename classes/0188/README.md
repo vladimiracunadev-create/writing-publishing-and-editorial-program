@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Aborda libros diseñados para enseñar. Se organizan por objetivos, secuencia, ejercicios y evaluación, y suelen estar ligados a currículos oficiales. Ejemplo: una unidad con objetivo, explicación, práctica y comprobación. Cuesta equilibrar rigor pedagógico y claridad. Se conecta con Edición educativa, técnica y especializada (parte 47) y con Psicología del lector (parte 34). Un error frecuente es llenar de contenido sin pensar en cómo se practica y se comprueba lo aprendido. Se vincula además con la accesibilidad y con la validación de contenidos por docentes.
+
+**Evidencia sugerida:** Unidad didáctica de ejemplo con objetivo, contenido, práctica y evaluación
+
 ## Propósito
 Construir una competencia utilizable sobre **Libros de texto y educativos**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

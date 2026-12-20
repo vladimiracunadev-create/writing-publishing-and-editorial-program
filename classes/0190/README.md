@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Explica libros dirigidos a un público especializado: tesis, monografías, volúmenes colectivos. Se apoyan en un aparato crítico de citas y bibliografía y pasan por revisión de pares en muchos casos. Ejemplo: una monografía con índice analítico. Cuesta llegar también a lectores no expertos. Se conecta con Publicación científica y editorial académica (parte 28). Importan el rigor de las citas, la claridad de la tesis central y un índice que permita consultar el libro por temas. Los plazos de evaluación son largos y las tiradas suelen ser pequeñas.
+
+**Evidencia sugerida:** Ficha de una monografía con aparato crítico y proceso de evaluación
+
 ## Propósito
 Construir una competencia utilizable sobre **Libros académicos y monografías**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

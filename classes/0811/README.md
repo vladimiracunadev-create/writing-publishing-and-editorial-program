@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Agente literario](../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Qué se hace cuando alguien copia o distribuye un libro sin permiso? Se revisan formas de infracción, avisos de retirada a plataformas, cartas de requerimiento y acciones legales, y el costo y el efecto real de cada una. Ejemplo: solicitar la baja de un archivo en un sitio de descargas. Cuesta decidir cuándo vale la pena actuar. Se conecta con Derechos y plataformas digitales y con Cadena de suministro, distribución y ventas.
+
+**Evidencia sugerida:** Protocolo de respuesta a una infracción con pasos, plantillas y criterios de escalada
+
 ## Propósito
 Construir una competencia utilizable sobre **Piratería y gestión de infracciones**, dentro de la parte «Propiedad intelectual y derechos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

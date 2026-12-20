@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md) · [Librero/a](../../roles/librero.md) · [Organizador/a de ferias y festivales](../../roles/organizador-ferias-festivales.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se vende a bibliotecas, escuelas, universidades y organismos públicos? Se revisan licitaciones, convenios, catálogos aprobados y programas de compra, con requisitos de documentación, precio y plazos de pago. Ejemplo: participar en una compra de libros para bibliotecas escolares. Cuesta la burocracia y los pagos diferidos. Las reglas dependen de cada país. Se conecta con Bibliotecas, escuela y mediación lectora en Psicología del lector.
+
+**Evidencia sugerida:** Ficha de un proceso de compra pública con requisitos, plazos y documentos
+
 ## Propósito
 Construir una competencia utilizable sobre **Ventas institucionales y compras públicas**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

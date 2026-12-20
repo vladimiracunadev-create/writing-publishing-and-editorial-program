@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+Un libro puede ser otras cosas. La clase compara suscripción, serialización por entregas, audio, libros interactivos y modelos híbridos, y cuándo tiene sentido cada uno según contenido y público. Un ejemplo: una novela por entregas semanales con comunidad de lectores. Cuesta evaluar costos de producción y derechos adicionales. Las condiciones de plataformas deben verificarse. Se conecta con la parte 35, Audiolibro y oralidad, la parte 44, Adaptación, transmedia y narrativa multiformato, y Innovación editorial y experimentación.
+
+**Evidencia sugerida:** Ficha de dos formatos nuevos aplicados a un título con costos, derechos y riesgos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Nuevos formatos: suscripción, serialización, audio, interactivo**, dentro de la parte «Carrera, innovación y proyecto final», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

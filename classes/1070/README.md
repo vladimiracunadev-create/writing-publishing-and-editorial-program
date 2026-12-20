@@ -6,6 +6,12 @@
 
 **Bloque:** [49 · Evaluación, portafolio y simuladores](../../partes/49-evaluacion-portafolio-y-simuladores.md)
 
+## Qué se estudia en esta clase
+
+Enseña a armar un portafolio de escritura: piezas seleccionadas de distintos géneros, versiones que muestran el proceso, reseñas o devoluciones recibidas y una presentación de tu voz. Ejemplo: un texto con su borrador y su versión final, y una nota sobre lo que cambió. Cuesta decidir qué mostrar y adaptarlo al lector del portafolio, sea una editorial, un concurso o un cliente. Se apoya en Portafolio inicial de escritura de la parte 2 y en Escritura avanzada y voz propia (parte 17).
+
+**Evidencia sugerida:** Portafolio de escritor con piezas, versiones y nota de presentación
+
 ## Propósito
 Construir una competencia utilizable sobre **Portafolio profesional del escritor**, dentro de la parte «Evaluación, portafolio y simuladores», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

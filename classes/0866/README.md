@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md) · [Librero/a](../../roles/librero.md) · [Organizador/a de ferias y festivales](../../roles/organizador-ferias-festivales.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo compran las librerías y qué esperan de las editoriales? Se comparan librerías independientes, cadenas y tiendas en línea, con sus políticas de selección, de compra, de exhibición y de descuento. Ejemplo: una librería de barrio que compra pocos ejemplares en consignación. Cuesta que cada canal exige materiales, plazos y atención distintos. Se conecta con Consignación, devolución y descuentos y con Comercio electrónico y marketplace.
+
+**Evidencia sugerida:** Ficha de tres librerías con política de compra, descuento esperado y materiales requeridos
+
 ## Propósito
 Construir una competencia utilizable sobre **Librerías: independientes, cadenas y online**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

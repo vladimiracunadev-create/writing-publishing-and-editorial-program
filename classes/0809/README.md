@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Agente literario](../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Dónde termina la influencia y empieza la copia? Se distinguen plagio, copia sustancial, apropiación artística, homenaje e inspiración, y se muestran criterios habituales de análisis. Ejemplo: dos textos con una trama parecida pero distinta expresión. Cuesta separar el ámbito jurídico del ético y del académico. Se conecta con Ética básica: autoría, citas y plagio en Fundamentos de escritura y con Derecho de autor: principios.
+
+**Evidencia sugerida:** Informe comparativo de dos textos con criterios de similitud y conclusión prudente
+
 ## Propósito
 Construir una competencia utilizable sobre **Plagio, apropiación e inspiración**, dentro de la parte «Propiedad intelectual y derechos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

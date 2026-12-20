@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+Los indicadores miden citas, pero no calidad. La clase explica el factor de impacto, el índice h, las métricas por artículo y las alternativas, y sus críticas: sesgos por disciplina, manipulación y uso indebido para evaluar personas. Un ejemplo: comparar áreas con distinta cultura de citación es engañoso. Cuesta usar los números sin idolatrarlos. Se conecta con Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc y la parte 42, Datos, analítica y economía editorial.
+
+**Evidencia sugerida:** Análisis de tres indicadores de una revista con sus límites y una nota crítica.
+
 ## Propósito
 Construir una competencia utilizable sobre **Indicadores bibliométricos y su crítica**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

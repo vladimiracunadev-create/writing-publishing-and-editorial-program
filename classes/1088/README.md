@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+Montar una editorial o un servicio editorial exige modelo, capital y constancia. La clase presenta cómo definir propuesta de valor, público, catálogo, canales, costos y puntos de equilibrio, y los riesgos. Un ejemplo: un sello de poesía que parte de tiradas cortas y ventas directas. Cuesta calcular con realismo. Los aspectos legales y tributarios dependen del país y requieren asesoría. Se conecta con la parte 37, La editorial como empresa, y la parte 23, Autopublicación y plataformas online.
+
+**Evidencia sugerida:** Plan de negocio de una página con propuesta de valor, costos, ingresos y supuestos de riesgo.
+
 ## Propósito
 Construir una competencia utilizable sobre **Emprendimiento editorial**, dentro de la parte «Carrera, innovación y proyecto final», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

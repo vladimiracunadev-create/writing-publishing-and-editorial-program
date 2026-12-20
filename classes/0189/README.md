@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Trata de libros que enseñan a usar una herramienta o a resolver un problema técnico. Valoran exactitud, orden y actualización. Ejemplo: un manual con versión del software indicada y ejercicios reproducibles. Cuesta que el contenido envejece rápido. Se relaciona con Libros prácticos y de cocina por su carácter de uso y con Edición educativa, técnica y especializada (parte 47). Conviene indicar la versión de la herramienta, probar cada paso en un entorno limpio y planificar actualizaciones. Un manual desactualizado es peor que ninguno, porque el lector confía en él.
+
+**Evidencia sugerida:** Estructura de un manual con versión indicada y ejercicios reproducibles
+
 ## Propósito
 Construir una competencia utilizable sobre **Libros técnicos y manuales**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

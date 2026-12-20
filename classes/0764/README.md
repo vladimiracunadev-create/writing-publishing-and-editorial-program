@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Librero/a](../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se acerca un niño a los libros? La clase recorre la lectura compartida, la conciencia fonológica, el vocabulario y el papel del álbum ilustrado, y cómo cambian las necesidades con la edad. Ejemplo: un libro con rimas y repeticiones para primeras edades. Cuesta confundir enseñar a decodificar con formar lectores. Se relaciona con Bibliotecas, escuela y mediación lectora y con Edición educativa, técnica y especializada, donde se aplican estas ideas al libro.
+
+**Evidencia sugerida:** Ficha de análisis de un libro infantil con edad objetivo, recursos y justificación
+
 ## Propósito
 Construir una competencia utilizable sobre **Lectura infantil y desarrollo**, dentro de la parte «Psicología del lector», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

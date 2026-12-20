@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md) · [Librero/a](../../roles/librero.md) · [Organizador/a de ferias y festivales](../../roles/organizador-ferias-festivales.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se vende en tiendas en línea y marketplaces? Se estudian cuentas de vendedor, comisiones, cumplimiento, devoluciones, reseñas y posicionamiento. Ejemplo: vender en un marketplace con envío propio y gestionar quejas. Cuesta depender de reglas ajenas y competir con muchos vendedores. Verificar vigencia de condiciones. Se conecta con Reseñas, ranking y algoritmos en Autopublicación y plataformas online. Conviene empezar con un solo marketplace, aprender sus reglas y medir resultados antes de abrir otros.
+
+**Evidencia sugerida:** Análisis de dos marketplaces con comisiones, requisitos y riesgos para un título
+
 ## Propósito
 Construir una competencia utilizable sobre **Comercio electrónico y marketplace**, dentro de la parte «Cadena de suministro, distribución y ventas», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

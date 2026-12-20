@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Agente literario](../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se prepara y se negocia un contrato? Se revisan modelos de contratos de edición, de cesión, de traducción y de ilustración, y se enseña a identificar puntos negociables, a priorizar y a documentar acuerdos. Ejemplo: negociar plazo de reversión y territorio. Cuesta separar lo irrenunciable de lo flexible. Un modelo no reemplaza el asesoramiento de un abogado. Retoma Contrato de edición: cláusulas y Cesión, licencia y reversión de derechos.
+
+**Evidencia sugerida:** Contrato modelo comentado con puntos negociables y propuesta alternativa
+
 ## Propósito
 Construir una competencia utilizable sobre **Contratos modelo y negociación**, dentro de la parte «Propiedad intelectual y derechos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

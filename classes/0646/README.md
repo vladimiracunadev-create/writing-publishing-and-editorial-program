@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+La confianza científica se protege. La clase trata plagio, autoplagio, fabricación y falsificación de datos, manipulación de imágenes, autoría ficticia, compra de autorías y revistas depredadoras, y cómo detectarlos y actuar. Un ejemplo: revisar señales de una revista depredadora antes de enviar un artículo. Cuesta ser prudente sin acusar sin prueba. Se conecta con Retractaciones y correcciones y con la parte 48, Ética, sostenibilidad y responsabilidad editorial.
+
+**Evidencia sugerida:** Lista de verificación para evaluar una revista y un caso de integridad analizado.
+
 ## Propósito
 Construir una competencia utilizable sobre **Integridad: plagio, fabricación y revistas depredadoras**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

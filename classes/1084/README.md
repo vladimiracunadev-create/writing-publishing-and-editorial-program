@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+El sector cambia y conviene seguir aprendiendo. La clase explica cómo evaluar cursos, diplomados, certificaciones y comunidades de práctica, qué valor tienen en cada contexto y cómo distinguir una credencial útil de una vacía. Un ejemplo: elegir un curso por lo que te permitirá producir, no por el nombre. Cuesta el costo de tiempo y dinero; los precios deben verificarse. Se conecta con Elegir una ruta de especialización y con la parte 49.
+
+**Evidencia sugerida:** Plan de formación a doce meses con objetivos, recursos evaluados y criterio de éxito.
+
 ## Propósito
 Construir una competencia utilizable sobre **Formación continua y certificaciones**, dentro de la parte «Carrera, innovación y proyecto final», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

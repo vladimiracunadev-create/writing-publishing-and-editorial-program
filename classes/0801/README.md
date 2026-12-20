@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Agente literario](../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Qué dice un contrato entre autor y editorial? Se estudian objeto, derechos cedidos, territorio, idioma, plazo, remuneración, anticipo, entrega, obligaciones de publicar, cuentas, devoluciones y terminación. Ejemplo: una cláusula de territorio que limita la venta a un país. Cuesta leer con atención y no firmar bajo presión. Los contratos se negocian y la ley fija mínimos en algunos países. Es la base de Cesión, licencia y reversión de derechos y de Contratos modelo y negociación.
+
+**Evidencia sugerida:** Lista comentada de cláusulas de un contrato con riesgos y preguntas para el autor
+
 ## Propósito
 Construir una competencia utilizable sobre **Contrato de edición: cláusulas**, dentro de la parte «Propiedad intelectual y derechos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Agente literario](../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Cuándo se puede usar una obra sin permiso? La ley establece excepciones, como la cita con fines de crítica o estudio, usos educativos, parodia y accesibilidad para personas con discapacidad, siempre con condiciones. Ejemplo: citar un párrafo breve con su fuente en un ensayo. Cuesta que la extensión, el fin y el país cambian lo permitido. No hay un número mágico de palabras. Se conecta con Plagio, apropiación e inspiración y con Permisos de imágenes, textos y música.
+
+**Evidencia sugerida:** Análisis de cinco casos de uso con decisión, fundamento y duda pendiente
+
 ## Propósito
 Construir una competencia utilizable sobre **Excepciones y límites: cita, parodia, educación**, dentro de la parte «Propiedad intelectual y derechos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

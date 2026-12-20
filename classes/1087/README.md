@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+Innovar no es adoptar lo último, sino resolver mejor un problema real. La clase propone un método de experimentos pequeños: definir una hipótesis, probarla con pocos recursos, medir y decidir si se sigue. Un ejemplo: probar una tirada corta con una cubierta alternativa para ver cuál recibe más consultas. Cuesta aceptar el fracaso como dato. Se conecta con Tendencias: lectura, tecnología y mercados, Emprendimiento editorial y la parte 32, IA aplicada al ecosistema editorial.
+
+**Evidencia sugerida:** Diseño de un experimento con hipótesis, medida, plazo, criterio de decisión y resultados.
+
 ## Propósito
 Construir una competencia utilizable sobre **Innovación editorial y experimentación**, dentro de la parte «Carrera, innovación y proyecto final», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

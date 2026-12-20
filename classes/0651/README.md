@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md)
 
+## Qué se estudia en esta clase
+
+El libro académico sigue un camino distinto al del artículo. La clase trata la propuesta editorial, la evaluación por especialistas, los contratos, el trabajo con el autor, la producción y la difusión. Un ejemplo: una tesis doctoral se reescribe para convertirse en monografía. Cuesta ajustar la escritura a un lector más amplio. Se conecta con la parte 20, Construcción integral de un libro, la parte 22, Autor profesional y negocio, y Editorial universitaria y de investigación.
+
+**Evidencia sugerida:** Propuesta editorial de un libro académico con público, aporte, estructura y plan de evaluación.
+
 ## Propósito
 Construir una competencia utilizable sobre **Libros académicos: propuesta, evaluación y producción**, dentro de la parte «Publicación científica y editorial académica», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

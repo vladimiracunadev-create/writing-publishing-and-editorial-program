@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Distingue dos formas de introducir lo extraordinario. El realismo mágico lo presenta como natural dentro de un mundo cotidiano; lo fantástico lo vive como irrupción que desconcierta. Ejemplo: personajes que aceptan sin sorpresa un hecho imposible. Es un terreno de tradición latinoamericana con ejemplos muy citados. Lo difícil es no usarlo como decoración. Se conecta con Literatura mundial y tradiciones (parte 14) y con Fantasía.
+
+**Evidencia sugerida:** Comparación de dos pasajes de lo extraordinario, uno mágico y otro fantástico
+
 ## Propósito
 Construir una competencia utilizable sobre **Realismo mágico y literatura fantástica**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

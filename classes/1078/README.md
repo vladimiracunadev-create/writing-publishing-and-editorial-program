@@ -6,6 +6,12 @@
 
 **Bloque:** [49 · Evaluación, portafolio y simuladores](../../partes/49-evaluacion-portafolio-y-simuladores.md)
 
+## Qué se estudia en esta clase
+
+Cierra el bloque con una revisión integral de tus evidencias frente a las competencias del programa. Reúnes portafolio, rúbricas aplicadas, simuladores y auditoría, y obtienes un informe de nivel por competencia. Criterio de aceptación: cada nivel declarado tiene evidencia revisable. Es una certificación interna del programa, sin valor de título oficial ni de acreditación externa. Prepara Carrera, innovación y proyecto final (parte 50).
+
+**Evidencia sugerida:** Informe de certificación con nivel por competencia y evidencia enlazada
+
 ## Propósito
 Construir una competencia utilizable sobre **Certificación interna de competencias**, dentro de la parte «Evaluación, portafolio y simuladores», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

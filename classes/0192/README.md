@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Presenta cómo se concibe y se publica un poemario: selección, orden, silencios y diseño de página. Ejemplo: un libro con secciones que marcan un recorrido emocional. La poesía tiene un mercado pequeño pero activo, con editoriales especializadas y premios. Cuesta que el conjunto sea más que una suma de poemas. Se profundiza en Poesía y antipoesía (parte 9). Conviene pensar el título, la secuencia y el espacio en blanco como parte del sentido, y decidir cuánto texto cabe por página. Las tiradas suelen ser breves y la circulación depende de lecturas, premios y librerías especializadas.
+
+**Evidencia sugerida:** Índice de poemario con sección, orden y justificación del recorrido
+
 ## Propósito
 Construir una competencia utilizable sobre **Libros de poesía**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

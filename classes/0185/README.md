@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Trata de libros de uso: recetas, manualidades, jardinería, bienestar. Lo esencial es que el lector pueda hacer lo que el libro dice, así que importan la claridad de los pasos y la probada replicabilidad. Ejemplo: una receta con cantidades, tiempos y fotografía útil. Cuesta probar todo y mantener coherencia de formato. Se conecta con Tipografía, diseño y producción física (parte 25) y con Libros de arte y fotografía.
+
+**Evidencia sugerida:** Tres fichas de receta o procedimiento con prueba de replicabilidad
+
 ## Propósito
 Construir una competencia utilizable sobre **Libros prácticos y de cocina**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

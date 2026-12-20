@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Trata del género que imagina futuros, tecnologías o mundos alternativos desde una premisa «y si…». Distingue ciencia ficción dura, social y especulativa. Ejemplo: una ciudad donde la memoria se compra y se vende, y lo que eso dice del presente. Cuesta mantener el rigor sin convertir el texto en conferencia. Se acerca a Distopía y utopía y se separa de Fantasía en que busca justificar lo imposible por la ciencia o la razón.
+
+**Evidencia sugerida:** Premisa especulativa con consecuencias sociales desarrolladas en una página
+
 ## Propósito
 Construir una competencia utilizable sobre **Ciencia ficción**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

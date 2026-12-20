@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+Se entregan los archivos finales: cubierta, interior maquetado, EPUB y PDF de impresión. Incluyen guía de estilos, formato, márgenes y tipografías documentados, EPUB validado y PDF preparado para imprenta con sangrado. Criterio de aceptación: el EPUB pasa una validación de formato, la accesibilidad básica está verificada y el PDF cumple la lista de revisión de preprensa. Se apoya en la parte 25, Tipografía, diseño y producción física, y la parte 26, Digital publishing, EPUB y accesibilidad.
+
+**Evidencia sugerida:** Cubierta, interior, EPUB validado y PDF de impresión con listas de revisión completas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Capstone: cubierta, interior, EPUB y PDF de impresión**, dentro de la parte «Carrera, innovación y proyecto final», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

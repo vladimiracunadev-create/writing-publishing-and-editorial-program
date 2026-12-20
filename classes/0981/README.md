@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../roles/productor-transmedia.md)
 
+## Qué se estudia en esta clase
+
+Aborda adaptar obras cuyo plazo de protección ha vencido, con libertad para reescribirlas en nuevos contextos. Ejemplo: trasladar un clásico a un entorno actual. Importa saber que el dominio público depende de cada país y fecha de fallecimiento del autor, y que traducciones y ediciones concretas pueden estar protegidas aparte. Cuesta decidir qué hace nueva a una reescritura. No es asesoría legal. Se conecta con Fan fiction y literatura derivada de la parte 8.
+
+**Evidencia sugerida:** Ficha de un clásico con situación de dominio público verificada y concepto de reescritura
+
 ## Propósito
 Construir una competencia utilizable sobre **Adaptar un clásico: dominio público y reescrituras**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

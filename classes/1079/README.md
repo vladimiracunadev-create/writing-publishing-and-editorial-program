@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md)
 
+## Qué se estudia en esta clase
+
+¿Qué trabajos existen alrededor de un libro? La clase presenta funciones como autoría, edición, corrección, traducción, diseño, producción, derechos, ventas, marketing, bibliotecas, librerías y gestión editorial, y cómo cambian entre editoriales grandes, pequeñas e independientes. Un ejemplo: la persona que corrige y la que gestiona derechos trabajan en lugares y ritmos distintos. Cuesta ver más allá de la edición literaria. Se conecta con la parte 21, Editorial tradicional y cargos, y con Elegir una ruta de especialización.
+
+**Evidencia sugerida:** Mapa de al menos diez funciones del sector con tareas, habilidades y entornos de trabajo.
+
 ## Propósito
 Construir una competencia utilizable sobre **Mapa de carreras del sector del libro**, dentro de la parte «Carrera, innovación y proyecto final», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

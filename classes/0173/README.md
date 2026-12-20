@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Aborda libros para niños, en los que texto e ilustración trabajan juntos. En el álbum, la imagen cuenta lo que el texto calla. Ejemplo: un libro donde la ilustración revela que el personaje miente. Se considera la mediación de adultos que compran y leen en voz alta. Cuesta escribir sencillo sin ser simple. Se conecta con Libros de imágenes y primeros lectores y con Lectura en voz alta y prosodia de la parte 1.
+
+**Evidencia sugerida:** Maqueta de un álbum de 12 páginas con relación texto-imagen explicada
+
 ## Propósito
 Construir una competencia utilizable sobre **Literatura infantil y álbum ilustrado**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

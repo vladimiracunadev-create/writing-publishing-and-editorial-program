@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../roles/productor-transmedia.md)
 
+## Qué se estudia en esta clase
+
+Explica qué cambia cuando el público actúa. En un juego, la historia se cuenta también con reglas, decisiones y exploración, y la agencia del jugador pesa. Ejemplo: convertir un conflicto de la novela en una elección con consecuencias. Cuesta que la historia no se rompa cuando el jugador hace lo inesperado. Se conecta con Transmedia: un universo, múltiples medios y con Narrativa, storytelling y personajes (parte 7).
+
+**Evidencia sugerida:** Mapa de decisiones de una escena con ramas, consecuencias y objetivo
+
 ## Propósito
 Construir una competencia utilizable sobre **Libro a videojuego: narrativa interactiva y agencia**, dentro de la parte «Adaptación, transmedia y narrativa multiformato», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

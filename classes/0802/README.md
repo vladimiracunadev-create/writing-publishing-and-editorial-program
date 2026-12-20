@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../roles/gerente-derechos-licencias.md) · [Agente literario](../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Se vende la obra o se autoriza su uso? La cesión transfiere derechos y la licencia autoriza usos concretos, con alcance, plazo y territorio. La reversión devuelve los derechos al autor, por ejemplo si el libro se agota o no se explota. Ejemplo: licencia exclusiva por cinco años. Cuesta distinguir exclusiva de no exclusiva y entender qué queda con el autor. Se conecta con Derechos subsidiarios: traducción, audio, adaptación.
+
+**Evidencia sugerida:** Redacción de una cláusula de reversión con condiciones y plazos justificados
+
 ## Propósito
 Construir una competencia utilizable sobre **Cesión, licencia y reversión de derechos**, dentro de la parte «Propiedad intelectual y derechos», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

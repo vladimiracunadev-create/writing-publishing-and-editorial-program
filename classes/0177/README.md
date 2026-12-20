@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Explica cómo se publica el teatro, una forma pensada para ser representada que también se lee. El texto incluye acotaciones, diálogos y estructura de actos. Ejemplo: una obra publicada con notas de puesta en escena. Cuesta que la lectura no pierda lo que daba la representación. Se conecta con Libro a teatro: dramaturgia, actos, escena y espacio de la parte 44 y con Escena, pantalla y producción de obras (parte 46).
+
+**Evidencia sugerida:** Ficha de una obra publicada con estructura, acotaciones y público lector
+
 ## Propósito
 Construir una competencia utilizable sobre **Teatro y dramaturgia publicada**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

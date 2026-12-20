@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Trata de libros cuyo valor incluye el objeto: formato cuidado, papel, encuadernación y estacionalidad. Se venden por impulso en temporadas. Ejemplo: un libro de aforismos en tapa dura con ilustraciones. Cuesta que el contenido no quede sacrificado a la apariencia. Se conecta con Tipografía, diseño y producción física (parte 25) y con Cadena de suministro, distribución y ventas (parte 39).
+
+**Evidencia sugerida:** Ficha de producto con formato, materiales, costo y temporada de venta
+
 ## Propósito
 Construir una competencia utilizable sobre **Libros de regalo y beautiful books**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

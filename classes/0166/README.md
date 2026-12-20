@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Ilustrador/a](../../roles/ilustrador.md)
 
+## Qué se estudia en esta clase
+
+Explica el género que construye mundos con elementos imposibles según la realidad. Se revisan subgéneros como alta fantasía, urbana o épica y la importancia de reglas internas coherentes. Ejemplo: un sistema de magia con coste claro que limita las soluciones fáciles. Lo difícil es no volcar la construcción del mundo sobre el lector. Se conecta con Ciencia ficción, con Narrativa, storytelling y personajes (parte 7) y con los universos de Adaptación, transmedia y narrativa multiformato (parte 44).
+
+**Evidencia sugerida:** Ficha de un mundo con reglas, límites y conflictos que generan
+
 ## Propósito
 Construir una competencia utilizable sobre **Fantasía**, dentro de la parte «Géneros y tipos de libros», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

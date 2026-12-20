@@ -6,6 +6,12 @@
 
 **Bloque:** [49 · Evaluación, portafolio y simuladores](../../partes/49-evaluacion-portafolio-y-simuladores.md)
 
+## Qué se estudia en esta clase
+
+Trata de evaluar el propio trabajo y el de pares con criterios compartidos. La autoevaluación compara tu trabajo con la rúbrica; la coevaluación suma una mirada ajena y exige dar y recibir comentarios con respeto. Ejemplo: intercambiar dos informes con otra persona y puntuarlos con la misma rúbrica. Cuesta separar el juicio del trabajo del juicio de la persona. Se conecta con Feedback: pedirlo, recibirlo y usarlo de la parte 2.
+
+**Evidencia sugerida:** Autoevaluación con rúbrica y una coevaluación con sus comentarios registrados
+
 ## Propósito
 Construir una competencia utilizable sobre **Autoevaluación y coevaluación**, dentro de la parte «Evaluación, portafolio y simuladores», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
