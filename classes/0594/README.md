@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se describe una imagen para quien no la ve? La clase distingue imágenes decorativas, informativas y complejas como gráficos, y enseña a escribir descripciones breves, útiles y adaptadas al contexto, con descripciones largas cuando haga falta. Un ejemplo: describir un gráfico de barras con su tendencia y no con cada color. Cuesta decidir cuánto decir y no repetir la leyenda. Se conecta con Imágenes, fuentes y multimedia en EPUB, con Ilustraciones, figuras y permisos, de la parte 20, y con la parte 32, IA aplicada al ecosistema editorial.
+
+**Evidencia sugerida:** Conjunto de descripciones de diez imágenes de distinto tipo con criterio de cada una.
+
 ## Propósito
 Construir una competencia utilizable sobre **Texto alternativo y descripciones de imágenes**, dentro de la parte «Digital publishing, EPUB y accesibilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

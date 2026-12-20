@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se informa al lector y a las tiendas de qué accesibilidad ofrece un libro? La clase explica los metadatos de accesibilidad del EPUB: modos de acceso, características, peligros, resumen y conformidad, y por qué deben ser veraces y no una etiqueta publicitaria. Un ejemplo: declarar que las imágenes tienen alternativa solo si las tienen todas. Cuesta no sobredeclarar. Se conecta con Ficha del libro y metadatos, de la parte 20, con la parte 27, Metadatos, identificadores y descubribilidad, y con Accesibilidad: principios WCAG y EPUB Accessibility.
+
+**Evidencia sugerida:** Bloque de metadatos de accesibilidad completo y respaldado por pruebas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Metadatos de accesibilidad**, dentro de la parte «Digital publishing, EPUB y accesibilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

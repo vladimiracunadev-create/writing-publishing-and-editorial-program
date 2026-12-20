@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md)
 
+## Qué se estudia en esta clase
+
+¿Qué se debe vigilar al incluir imágenes, tipografías, audio o vídeo? La clase trata formatos de imagen, peso y resolución, SVG, incrustación de fuentes con sus licencias, y multimedia con alternativas. Un ejemplo: una imagen de varios megabytes que ralentiza la carga y se sustituye por una versión optimizada. Cuesta equilibrar calidad y tamaño. Se conecta con Photoshop, GIMP y tratamiento de imagen y con Illustrator, Inkscape y vectores, de la parte 24, con Texto alternativo y descripciones de imágenes y con la parte 36.
+
+**Evidencia sugerida:** EPUB con imágenes optimizadas, fuente incrustada con licencia y ficha de pesos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Imágenes, fuentes y multimedia en EPUB**, dentro de la parte «Digital publishing, EPUB y accesibilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

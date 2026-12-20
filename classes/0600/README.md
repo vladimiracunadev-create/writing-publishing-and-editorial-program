@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se combinan el sonido y el texto? La clase trata los audiolibros, las narraciones sincronizadas con el texto, los formatos y metadatos relacionados, y cómo un audiolibro bien construido ayuda a personas con discapacidad visual o dislexia. Un ejemplo: un EPUB con narración sincronizada que resalta cada frase. Cuesta producir y probar la sincronía. Verificar la compatibilidad de lectores y plataformas. Se conecta con la parte 35, Audiolibro y oralidad, con Libros interactivos y enriquecidos y con Metadatos de accesibilidad.
+
+**Evidencia sugerida:** Plan de un audiolibro accesible con formato, estructura, sincronización y pruebas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Audiolibros accesibles y sincronización**, dentro de la parte «Digital publishing, EPUB y accesibilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

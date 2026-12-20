@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md)
 
+## Qué se estudia en esta clase
+
+¿Qué cambia cuando un libro deja de ser una página fija? La clase compara papel, PDF y EPUB: paginación frente a flujo, control del autor frente a control del lector, tipografía ajustable, búsqueda y enlaces. Un ejemplo: una novela cuyo diseño depende de números de página que no existen en un lector que cambia el tamaño de letra. Cuesta aceptar que el autor deja de controlar el aspecto exacto. Se conecta con Archivos digitales: EPUB y PDF, de la parte 20, con EPUB: estructura y paquete y con Accesibilidad: principios WCAG y EPUB Accessibility.
+
+**Evidencia sugerida:** Cuadro comparativo de un mismo capítulo en papel, PDF y EPUB con ventajas y límites.
+
 ## Propósito
 Construir una competencia utilizable sobre **Del libro físico al libro digital**, dentro de la parte «Digital publishing, EPUB y accesibilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

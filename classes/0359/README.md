@@ -6,6 +6,12 @@
 
 **Bloque:** [16 · Historia del lenguaje y de la escritura](../../partes/16-historia-del-lenguaje-y-de-la-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se fijó la forma de escribir las palabras? La ortografía no es natural: se decide, se enseña y cambia. En español, Nebrija publicó en 1492 su Gramática, la Real Academia Española se fundó en 1713 y aprobó normas a lo largo de los siglos; en América, Andrés Bello propuso reformas que se adoptaron en Chile durante algún tiempo. Ejemplo: palabras con grafías vacilantes antes de normarse. Cuesta separar norma de uso. Se conecta con Lengua: gramática, ortografía y puntuación.
+
+**Evidencia sugerida:** Cronología de tres reformas ortográficas con propósito y resultado
+
 ## Propósito
 Construir una competencia utilizable sobre **Ortografía y estandarización**, dentro de la parte «Historia del lenguaje y de la escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

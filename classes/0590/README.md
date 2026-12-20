@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se sabe si un EPUB cumple la especificación? La clase enseña a ejecutar EPUBCheck, a leer sus mensajes de error y advertencia, y a distinguir problemas que impiden publicar de avisos menores. Un ejemplo: un identificador duplicado que invalida el archivo y se corrige. Cuesta interpretar mensajes técnicos. Validar no basta: hay que abrir el archivo en lectores. Se conecta con QA digital, de la parte 24, con EPUB: estructura y paquete y con Proyecto: EPUB3 accesible validado.
+
+**Evidencia sugerida:** Informe de EPUBCheck con errores clasificados, correcciones aplicadas y segunda validación.
+
 ## Propósito
 Construir una competencia utilizable sobre **Validación con EPUBCheck**, dentro de la parte «Digital publishing, EPUB y accesibilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

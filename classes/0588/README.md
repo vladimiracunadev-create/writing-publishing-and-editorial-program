@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se mueve el lector dentro del libro? La clase explica el documento de navegación, la tabla de contenido, la lista de páginas, los landmarks que indican portada, inicio de lectura o índice, y los enlaces internos y de notas. Un ejemplo: una tabla de contenido que lista solo capítulos y omite apartados necesarios para consulta. Cuesta mantener los enlaces correctos tras editar. Se conecta con Índice, tabla de contenido y paginación, de la parte 20, con EPUB: estructura y paquete y con Estructura semántica y orden de lectura.
+
+**Evidencia sugerida:** Documento de navegación con tabla de contenido, landmarks y prueba de enlaces.
+
 ## Propósito
 Construir una competencia utilizable sobre **Navegación, tabla de contenido y landmarks**, dentro de la parte «Digital publishing, EPUB y accesibilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

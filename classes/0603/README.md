@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md)
 
+## Qué se estudia en esta clase
+
+¿Dónde y cómo leen los lectores los libros digitales? La clase repasa aplicaciones de lectura, tiendas, suscripciones y plataformas de préstamo bibliotecario, con sus formatos, condiciones y diferencias de soporte. Un ejemplo: un EPUB que funciona en una app pero pierde estilos en otra. Cuesta que las condiciones comerciales cambian; verificar vigencia. Se conecta con la parte 30, Bibliotecología, catalogación y preservación, con la parte 39, Cadena de suministro, distribución y ventas, y con Ebooks en Kindle y conversión.
+
+**Evidencia sugerida:** Matriz de apps y plataformas con formatos admitidos, condiciones y pruebas realizadas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Apps de lectura y plataformas de préstamo digital**, dentro de la parte «Digital publishing, EPUB y accesibilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

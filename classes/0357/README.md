@@ -6,6 +6,12 @@
 
 **Bloque:** [16 · Historia del lenguaje y de la escritura](../../partes/16-historia-del-lenguaje-y-de-la-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se pasó de enrollar el texto a encuadernarlo? El rollo se leía desenrollándolo y era incómodo para buscar pasajes; el códice, de hojas cosidas, permitía acceso rápido, escribir por ambas caras y más contenido en menos espacio. Se generalizó en los primeros siglos de nuestra era, con adopción temprana en textos cristianos. Ejemplo: encontrar un capítulo directamente. Cuesta imaginar un libro sin páginas. Se conecta con Escribas, copistas y scriptoria y con Soportes de la escritura.
+
+**Evidencia sugerida:** Esquema comparativo rollo-códice y cinco ventajas con ejemplo de uso
+
 ## Propósito
 Construir una competencia utilizable sobre **Del rollo al códice**, dentro de la parte «Historia del lenguaje y de la escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

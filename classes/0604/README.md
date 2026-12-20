@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md)
 
+## Qué se estudia en esta clase
+
+Esta clase integra la técnica y la accesibilidad. Se entrega un EPUB3 de un libro breve con estructura semántica, navegación, hoja de estilo, imágenes con texto alternativo, metadatos de accesibilidad y metadatos generales. Criterio de aceptación: pasa EPUBCheck sin errores, se lee con un lector de pantalla en un recorrido de tareas, funciona en al menos tres lectores, los metadatos son veraces y se adjunta un informe y la declaración de IA. Cuesta cerrar todos los detalles. Reúne EPUB: estructura y paquete, Validación con EPUBCheck, Texto alternativo y descripciones de imágenes y Metadatos de accesibilidad.
+
+**Evidencia sugerida:** EPUB3 validado con informe de pruebas, metadatos de accesibilidad y declaración de IA.
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: EPUB3 accesible validado**, dentro de la parte «Digital publishing, EPUB y accesibilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo llega un libro a los dispositivos y aplicaciones de Kindle? La clase explica cómo se procesan y convierten los archivos, qué formatos admite la plataforma y qué problemas son frecuentes, como estilos ignorados o imágenes mal ajustadas. Un ejemplo: subir un EPUB y comparar la vista previa con el original. Cuesta que las especificaciones cambian; verificar la documentación oficial vigente. Se conecta con Kindle Create y Calibre, de la parte 24, con la parte 23, Autopublicación y plataformas online, y con Apps de lectura y plataformas de préstamo digital.
+
+**Evidencia sugerida:** Registro de una conversión a Kindle con vista previa, diferencias y correcciones.
+
 ## Propósito
 Construir una competencia utilizable sobre **Ebooks en Kindle y conversión**, dentro de la parte «Digital publishing, EPUB y accesibilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

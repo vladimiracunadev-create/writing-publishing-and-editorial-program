@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md)
 
+## Qué se estudia en esta clase
+
+¿Qué necesitan distintos lectores para leer con comodidad? La clase repasa dislexia, baja visión, daltonismo, discapacidad motriz y cognitiva, y fatiga visual, y propone decisiones: texto ajustable, contraste, espaciado, ancho de línea y no depender solo del color. Un ejemplo: permitir que el lector cambie fuente y tamaño sin que el libro lo anule. Cuesta evitar recetas únicas, pues las necesidades varían de persona a persona. Se conecta con CSS para ebooks y compatibilidad en lectores, con Tipografía de la parte 25 y con la parte 34, Psicología del lector.
+
+**Evidencia sugerida:** Guía de decisiones de diseño con necesidades, efecto y ajuste aplicado a un EPUB.
+
 ## Propósito
 Construir una competencia utilizable sobre **Dislexia, baja visión y otras necesidades**, dentro de la parte «Digital publishing, EPUB y accesibilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

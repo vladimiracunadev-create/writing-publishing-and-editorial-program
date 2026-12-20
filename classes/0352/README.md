@@ -6,6 +6,12 @@
 
 **Bloque:** [16 · Historia del lenguaje y de la escritura](../../partes/16-historia-del-lenguaje-y-de-la-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo empezó a representarse gráficamente el pensamiento? Un pictograma dibuja el objeto; un ideograma representa una idea. Ejemplo: señales modernas de baño o peligro, que se entienden sin leer. Estos signos tienen límites: no siempre expresan tiempos, verbos o relaciones. Cuesta entender que dibujar no es lo mismo que escribir una lengua. Se conecta con Cuneiforme y jeroglíficos, donde los signos pasan a representar sonidos, y con Escrituras asiáticas.
+
+**Evidencia sugerida:** Tabla de diez signos con tipo, significado y límites de lo que pueden expresar
+
 ## Propósito
 Construir una competencia utilizable sobre **Pictogramas e ideogramas**, dentro de la parte «Historia del lenguaje y de la escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

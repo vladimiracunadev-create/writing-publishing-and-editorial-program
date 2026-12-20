@@ -6,6 +6,12 @@
 
 **Bloque:** [16 · Historia del lenguaje y de la escritura](../../partes/16-historia-del-lenguaje-y-de-la-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Sobre qué se ha escrito y por qué importa? La arcilla era barata y duradera; el papiro, ligero pero frágil; el pergamino, de piel animal, resistente; el papel, de origen chino, llegó a Europa por el mundo árabe. Ejemplo: cómo cambia lo que se puede escribir según el soporte. Cuesta no pensar que un soporte reemplaza a otro del todo. Se conecta con Del rollo al códice y con Tipografía, diseño y producción física.
+
+**Evidencia sugerida:** Tabla de cuatro soportes con material, ventajas, límites y época de auge
+
 ## Propósito
 Construir una competencia utilizable sobre **Soportes de la escritura: arcilla, papiro, pergamino, papel**, dentro de la parte «Historia del lenguaje y de la escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -6,6 +6,12 @@
 
 **Bloque:** [16 · Historia del lenguaje y de la escritura](../../partes/16-historia-del-lenguaje-y-de-la-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Qué lenguas se hablan o se hablaron en este territorio? En Chile, entre otras, el mapudungun, el quechua, el aimara, el rapanui, el kawésqar y el yagán, algunas en situación de riesgo. En América hay cientos de lenguas de muchas familias. Ejemplo: topónimos chilenos de origen mapuche. Se estudian sus hablantes, escritura y revitalización. Cuesta evitar visiones folclóricas. Se conecta con Literatura de pueblos originarios en Autores, obras y escuelas y con Familias lingüísticas.
+
+**Evidencia sugerida:** Ficha de una lengua originaria con hablantes, familia, escritura y estado de vitalidad
+
 ## Propósito
 Construir una competencia utilizable sobre **Lenguas originarias de Chile y América**, dentro de la parte «Historia del lenguaje y de la escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -6,6 +6,12 @@
 
 **Bloque:** [16 · Historia del lenguaje y de la escritura](../../partes/16-historia-del-lenguaje-y-de-la-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Cuándo y cómo surgió el lenguaje humano? No hay registros directos: se infiere desde la anatomía, la arqueología, la comparación con otros primates y el desarrollo infantil. Existen hipótesis como el gesto, la imitación de sonidos o la cooperación social, ninguna aceptada por todos. Ejemplo: por qué se discute si el lenguaje apareció gradualmente o de golpe. Cuesta distinguir hipótesis de hecho. Se conecta con Familias lingüísticas y con Pictogramas e ideogramas, donde ya hay registro escrito.
+
+**Evidencia sugerida:** Cuadro de tres hipótesis sobre el origen del lenguaje con evidencia y límites
+
 ## Propósito
 Construir una competencia utilizable sobre **Origen del lenguaje**, dentro de la parte «Historia del lenguaje y de la escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

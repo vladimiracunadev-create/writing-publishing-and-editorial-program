@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se protege un libro digital y a qué precio? La clase compara el DRM, que restringe el uso con cifrado y licencias, y la marca de agua social, que identifica sin restringir, y expone sus efectos sobre accesibilidad, préstamo y experiencia del lector. Un ejemplo: un DRM que impide el uso de un lector de pantalla preferido. Cuesta decidir entre protección y libertad de uso. Depende de la plataforma y la ley aplicable. Se conecta con la parte 36, Propiedad intelectual y derechos, con Apps de lectura y plataformas de préstamo digital y con Normativa de accesibilidad.
+
+**Evidencia sugerida:** Análisis de pros y contras de tres modelos de protección para un título concreto.
+
 ## Propósito
 Construir una competencia utilizable sobre **DRM, marca de agua y protección**, dentro de la parte «Digital publishing, EPUB y accesibilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

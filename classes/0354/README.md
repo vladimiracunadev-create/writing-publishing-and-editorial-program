@@ -6,6 +6,12 @@
 
 **Bloque:** [16 · Historia del lenguaje y de la escritura](../../partes/16-historia-del-lenguaje-y-de-la-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Qué cambió con el alfabeto? Un alfabeto usa pocos signos para representar sonidos. Se atribuye a escrituras del Mediterráneo oriental en el segundo milenio a. C. el origen de la tradición que pasó por el fenicio, el griego, que añadió vocales, y el latino, base del que usamos. Ejemplo: la A viene de un signo que representaba una cabeza de buey. Cuesta separar mito y evidencia. Se conecta con Literatura griega y con Ortografía y estandarización.
+
+**Evidencia sugerida:** Cuadro de evolución de cinco letras entre fenicio, griego y latino
+
 ## Propósito
 Construir una competencia utilizable sobre **Alfabetos: fenicio, griego, latino**, dentro de la parte «Historia del lenguaje y de la escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

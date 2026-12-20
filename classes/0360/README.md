@@ -6,6 +6,12 @@
 
 **Bloque:** [16 · Historia del lenguaje y de la escritura](../../partes/16-historia-del-lenguaje-y-de-la-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Qué cambió con la imprenta de tipos móviles? Hacia mediados del siglo XV, Gutenberg desarrolló en Europa un sistema que abarató libros y favoreció la uniformidad de grafías, la difusión de normas y la consolidación de lenguas escritas estándar. Ejemplo: cómo la Biblia en lengua vulgar fortaleció idiomas nacionales. También hubo censura y control. Cuesta pensar el cambio como inmediato. Se conecta con Renacimiento y humanismo y con Tipografía, diseño y producción física.
+
+**Evidencia sugerida:** Ficha de tres efectos de la imprenta en lengua, mercado y control del texto
+
 ## Propósito
 Construir una competencia utilizable sobre **Imprenta y lengua estándar**, dentro de la parte «Historia del lenguaje y de la escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

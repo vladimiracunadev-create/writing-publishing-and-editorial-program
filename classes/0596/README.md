@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se comprueba que el libro funciona de verdad? La clase enseña a probar con un lector de pantalla, con teclado y con ampliación, y a organizar pruebas con personas que usan tecnologías de apoyo, con consentimiento, tareas claras y compensación justa. Un ejemplo: pedir a una persona usuaria que encuentre un capítulo y una nota y observar dónde se atasca. Cuesta escuchar sin defender el trabajo propio. Se conecta con QA digital, de la parte 24, con la parte 34, Psicología del lector, y con Auditoría de accesibilidad de un libro existente.
+
+**Evidencia sugerida:** Protocolo y resultados de una sesión de prueba con tareas, hallazgos y correcciones.
+
 ## Propósito
 Construir una competencia utilizable sobre **Lectores de pantalla y pruebas con usuarios**, dentro de la parte «Digital publishing, EPUB y accesibilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

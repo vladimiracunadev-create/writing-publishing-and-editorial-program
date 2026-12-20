@@ -6,6 +6,12 @@
 
 **Bloque:** [16 · Historia del lenguaje y de la escritura](../../partes/16-historia-del-lenguaje-y-de-la-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo cambia la escritura con pantallas y redes? Aparecen la mensajería, los emojis, el hipertexto, el texto editable, el uso de código y nuevas normas de registro. Unicode permite representar escrituras de todo el mundo en un mismo sistema. Ejemplo: abreviaturas en mensajes frente al lenguaje formal. Cuesta evaluar sin prejuicio los cambios. También hay riesgo de pérdida de archivos. Se conecta con Literatura digital y electrónica y con Digital publishing, ePub y accesibilidad.
+
+**Evidencia sugerida:** Análisis de cinco rasgos de la escritura digital con ejemplos reales y su registro
+
 ## Propósito
 Construir una competencia utilizable sobre **Escritura digital y nuevas formas**, dentro de la parte «Historia del lenguaje y de la escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -21,7 +21,7 @@ Cada **bloque** (parte) tiene su guía: de qué trata, por qué está en ese lug
 | 13 | [Autores, obras y escuelas](13-autores-obras-y-escuelas.md) | 33 | ~66 | 📘 guía completa |
 | 14 | [Literatura mundial y tradiciones](14-literatura-mundial-y-tradiciones.md) | 32 | ~64 | 📘 guía completa |
 | 15 | [La Biblia y los textos sagrados como objeto histórico-literario](15-la-biblia-y-los-textos-sagrados-como-objeto-historico-litera.md) | 12 | ~24 | 📘 guía completa |
-| 16 | [Historia del lenguaje y de la escritura](16-historia-del-lenguaje-y-de-la-escritura.md) | 16 | ~32 | 📝 resumen |
+| 16 | [Historia del lenguaje y de la escritura](16-historia-del-lenguaje-y-de-la-escritura.md) | 16 | ~32 | 📘 guía completa |
 | 17 | [Escritura avanzada y voz propia](17-escritura-avanzada-y-voz-propia.md) | 18 | ~36 | 📝 resumen |
 | 18 | [Oratoria y entrevista](18-oratoria-y-entrevista.md) | 18 | ~36 | 📘 guía completa |
 | 19 | [Corrección y edición profesional](19-correccion-y-edicion-profesional.md) | 36 | ~72 | 📘 guía completa |
@@ -31,7 +31,7 @@ Cada **bloque** (parte) tiene su guía: de qué trata, por qué está en ese lug
 | 23 | [Autopublicación y plataformas online](23-autopublicacion-y-plataformas-online.md) | 25 | ~50 | 📘 guía completa |
 | 24 | [Software y producción editorial](24-software-y-produccion-editorial.md) | 29 | ~58 | 📘 guía completa |
 | 25 | [Tipografía, diseño y producción física](25-tipografia-diseno-y-produccion-fisica.md) | 24 | ~48 | 📘 guía completa |
-| 26 | [Digital publishing, EPUB y accesibilidad](26-digital-publishing-epub-y-accesibilidad.md) | 22 | ~44 | 📝 resumen |
+| 26 | [Digital publishing, EPUB y accesibilidad](26-digital-publishing-epub-y-accesibilidad.md) | 22 | ~44 | 📘 guía completa |
 | 27 | [Metadatos, identificadores y descubribilidad](27-metadatos-identificadores-y-descubribilidad.md) | 22 | ~44 | 📘 guía completa |
 | 28 | [Publicación científica y editorial académica](28-publicacion-cientifica-y-editorial-academica.md) | 30 | ~60 | 📘 guía completa |
 | 29 | [Revistas y publicaciones seriadas](29-revistas-y-publicaciones-seriadas.md) | 14 | ~28 | 📘 guía completa |

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se da estilo a un libro que cada lector interpreta a su manera? La clase presenta un CSS mínimo robusto: unidades relativas, sangrías, saltos de página, control de viudas y huérfanas y respeto a las preferencias del lector. Un ejemplo: reemplazar tamaños en píxeles por unidades relativas para que la letra se pueda ampliar. Cuesta que lo que funciona en un lector falla en otro; hay que probar. Se conecta con HTML/CSS para EPUB, de la parte 24, con EPUB reflowable y fixed layout y con Dislexia, baja visión y otras necesidades.
+
+**Evidencia sugerida:** Hoja de estilo para ebook probada en tres lectores con tabla de diferencias.
+
 ## Propósito
 Construir una competencia utilizable sobre **CSS para ebooks y compatibilidad en lectores**, dentro de la parte «Digital publishing, EPUB y accesibilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

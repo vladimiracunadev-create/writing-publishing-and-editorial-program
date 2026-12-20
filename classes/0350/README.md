@@ -6,6 +6,12 @@
 
 **Bloque:** [16 · Historia del lenguaje y de la escritura](../../partes/16-historia-del-lenguaje-y-de-la-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo llegó y se transformó el español en América? Desde 1492, convivió con lenguas indígenas y recibió préstamos, como canoa o tomate; se diversificó por regiones, con rasgos como el voseo. Ejemplo: variaciones de pronunciación y vocabulario entre países. La norma no es única: la Academia Chilena y otras academias trabajan junto a la RAE. Cuesta evitar valorar unas variedades sobre otras. Se conecta con Registro y variación en Semántica, pragmática y registro y con Lenguas originarias de Chile y América.
+
+**Evidencia sugerida:** Cuadro de cinco rasgos del español americano con ejemplos y región donde se usan
+
 ## Propósito
 Construir una competencia utilizable sobre **Historia del español en América**, dentro de la parte «Historia del lenguaje y de la escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

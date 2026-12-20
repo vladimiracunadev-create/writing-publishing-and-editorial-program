@@ -6,6 +6,12 @@
 
 **Bloque:** [16 · Historia del lenguaje y de la escritura](../../partes/16-historia-del-lenguaje-y-de-la-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo escriben las lenguas de Asia? El chino usa caracteres que combinan elementos de significado y de sonido; el japonés mezcla caracteres adoptados con dos silabarios; el coreano usa el hangul, un alfabeto diseñado en el siglo XV bajo el rey Sejong; el árabe y el hebreo se escriben de derecha a izquierda; las escrituras de la India derivan de la brahmi. Ejemplo: un mismo carácter en lenguas distintas. Cuesta no hablar de «el asiático». Se conecta con Literatura china clásica y Literatura japonesa.
+
+**Evidencia sugerida:** Cuadro comparativo de cuatro escrituras: principio, dirección, número de signos y ejemplo
+
 ## Propósito
 Construir una competencia utilizable sobre **Escrituras asiáticas**, dentro de la parte «Historia del lenguaje y de la escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

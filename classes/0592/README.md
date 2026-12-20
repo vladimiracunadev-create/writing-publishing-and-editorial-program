@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md)
 
+## Qué se estudia en esta clase
+
+¿Qué hace que un PDF se pueda leer con tecnología de apoyo? La clase trata el PDF etiquetado, el orden de lectura, los encabezados, el texto alternativo, el idioma, las tablas y los formularios, y las comprobaciones de accesibilidad. Un ejemplo: un PDF escaneado como imagen que no se puede leer en voz alta y se rehace con texto real. Cuesta que lo accesible empieza en el archivo de origen. Se conecta con Adobe InDesign, de la parte 24, con Estructura semántica y orden de lectura y con la parte 28, Publicación científica y editorial académica.
+
+**Evidencia sugerida:** PDF etiquetado con informe de comprobación de accesibilidad y correcciones registradas.
+
 ## Propósito
 Construir una competencia utilizable sobre **PDF accesible**, dentro de la parte «Digital publishing, EPUB y accesibilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

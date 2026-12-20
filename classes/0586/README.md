@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md)
 
+## Qué se estudia en esta clase
+
+¿Cuándo el texto debe fluir y cuándo la página debe fijarse? La clase distingue el EPUB reflowable, que se adapta al dispositivo, del de diseño fijo, que conserva la maqueta, y explica sus usos: novela y ensayo en el primero, libro ilustrado o cómic en el segundo. Un ejemplo: un álbum infantil que necesita fixed layout y por ello pierde adaptabilidad. Cuesta ver que fixed layout complica la accesibilidad y la compatibilidad. Se conecta con CSS para ebooks y compatibilidad en lectores, con Libros interactivos y enriquecidos y con la parte 8, Géneros y tipos de libros.
+
+**Evidencia sugerida:** Criterio de decisión por tipo de libro con ejemplo de cada formato probado.
+
 ## Propósito
 Construir una competencia utilizable sobre **EPUB reflowable y fixed layout**, dentro de la parte «Digital publishing, EPUB y accesibilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

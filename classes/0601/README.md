@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md)
 
+## Qué se estudia en esta clase
+
+¿Cuándo aporta valor añadir interacción a un libro? La clase evalúa audio, vídeo, animación, cuestionarios y scripts dentro de EPUB, y sus riesgos de accesibilidad y compatibilidad. Un ejemplo: un libro de texto con ejercicios interactivos que necesita alternativas operables con teclado. Cuesta justificar la interacción por el aprendizaje y no por el efecto. Se conecta con EPUB reflowable y fixed layout, con la parte 44, Adaptación, transmedia y narrativa multiformato, y con la parte 47, Edición educativa, técnica y especializada.
+
+**Evidencia sugerida:** Prototipo de un elemento interactivo con alternativa accesible y pruebas en dos lectores.
+
 ## Propósito
 Construir una competencia utilizable sobre **Libros interactivos y enriquecidos**, dentro de la parte «Digital publishing, EPUB y accesibilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

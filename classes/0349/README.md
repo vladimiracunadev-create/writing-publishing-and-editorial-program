@@ -6,6 +6,12 @@
 
 **Bloque:** [16 · Historia del lenguaje y de la escritura](../../partes/16-historia-del-lenguaje-y-de-la-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se transformó el latín en español? Del latín hablado, no del clásico, surgieron las lenguas romances por cambios graduales de sonido, gramática y vocabulario, con influencias del sustrato prerromano, del germánico y del árabe. Ejemplo: de FILIUM a hijo, pasando por cambios regulares. Las Glosas Emilianenses se consideran de las primeras anotaciones en romance peninsular. Cuesta aceptar que no hay un día de nacimiento. Se conecta con Literatura latina y con Edad Media europea.
+
+**Evidencia sugerida:** Ficha de diez palabras del latín al español con cambios de sonido explicados
+
 ## Propósito
 Construir una competencia utilizable sobre **Del latín al español**, dentro de la parte «Historia del lenguaje y de la escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

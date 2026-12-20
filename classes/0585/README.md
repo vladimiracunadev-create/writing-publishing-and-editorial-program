@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md)
 
+## Qué se estudia en esta clase
+
+¿Qué hay dentro de un archivo EPUB? La clase abre un EPUB como archivo comprimido y recorre el contenedor, el documento del paquete, el manifiesto, el orden de lectura o spine, los documentos de contenido en XHTML, las hojas de estilo y el documento de navegación. Un ejemplo: encontrar por qué un capítulo no aparece, porque falta en el spine. Cuesta leer la estructura sin miedo al código. Se conecta con Sigil, de la parte 24, con Navegación, tabla de contenido y landmarks y con Validación con EPUBCheck.
+
+**Evidencia sugerida:** Diagrama anotado de un EPUB real con contenedor, manifiesto, spine y navegación.
+
 ## Propósito
 Construir una competencia utilizable sobre **EPUB: estructura y paquete**, dentro de la parte «Digital publishing, EPUB y accesibilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md)
 
+## Qué se estudia en esta clase
+
+¿Qué obligaciones legales afectan a los libros digitales? La clase presenta, a modo de panorama, el European Accessibility Act y otras normas nacionales o internacionales sobre accesibilidad de productos y servicios, y qué suelen implicar para editores y plataformas, sin sustituir la lectura del texto legal. Un ejemplo: un sello que revisa si su catálogo digital entra en el ámbito de la norma. Cuesta la variación por país y los plazos. Depende de la ley aplicable; no es asesoría legal. Se conecta con la parte 36 y la parte 48.
+
+**Evidencia sugerida:** Resumen de normas aplicables a un caso con fecha de consulta y fuente oficial.
+
 ## Propósito
 Construir una competencia utilizable sobre **Normativa de accesibilidad: European Accessibility Act y otras**, dentro de la parte «Digital publishing, EPUB y accesibilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

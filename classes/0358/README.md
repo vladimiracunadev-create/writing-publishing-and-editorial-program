@@ -6,6 +6,12 @@
 
 **Bloque:** [16 · Historia del lenguaje y de la escritura](../../partes/16-historia-del-lenguaje-y-de-la-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Quién copiaba los libros antes de la imprenta? Escribas en las civilizaciones antiguas y copistas en monasterios y talleres, en salas llamadas scriptoria. Copiar a mano generaba errores y variantes, que luego los filólogos comparan para reconstruir un texto. Ejemplo: el scriptorium de Alfonso X en Toledo, con traducciones y obras históricas. Cuesta valorar el trabajo anónimo. Se conecta con Edad Media europea, con Literatura hebrea y bíblica y con Corrección y edición profesional.
+
+**Evidencia sugerida:** Ficha de un scriptorium o taller con función, producción y tipos de errores de copia
+
 ## Propósito
 Construir una competencia utilizable sobre **Escribas, copistas y scriptoria**, dentro de la parte «Historia del lenguaje y de la escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -6,6 +6,12 @@
 
 **Bloque:** [16 · Historia del lenguaje y de la escritura](../../partes/16-historia-del-lenguaje-y-de-la-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se pasó de dibujar objetos a escribir lenguas? El cuneiforme mesopotámico, impreso en arcilla con cañas, y los jeroglíficos egipcios combinan signos que representan cosas, sílabas y sonidos. Ejemplo: la Piedra de Rosetta, descubierta en 1799, permitió descifrar los jeroglíficos, trabajo asociado a Champollion hacia 1822. Cuesta entender que un mismo sistema mezcla principios. Se conecta con Literatura mesopotámica y egipcia y con Soportes de la escritura.
+
+**Evidencia sugerida:** Ficha de un sistema con principios que combina, soporte y episodio de desciframiento
+
 ## Propósito
 Construir una competencia utilizable sobre **Cuneiforme y jeroglíficos**, dentro de la parte «Historia del lenguaje y de la escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

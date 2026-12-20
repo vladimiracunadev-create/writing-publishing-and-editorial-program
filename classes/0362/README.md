@@ -6,6 +6,12 @@
 
 **Bloque:** [16 · Historia del lenguaje y de la escritura](../../partes/16-historia-del-lenguaje-y-de-la-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Puedes contar en una sola línea la historia de lenguas y escritura? Se construye una línea de tiempo con al menos 25 hitos, que combine lenguas, sistemas de escritura, soportes, normas y tecnologías, con una frase de comentario y una fuente para cada uno. Criterios de aceptación: fechas aproximadas marcadas como tales, distinción entre hecho y teoría, al menos tres hitos de América y declaración de IA. Reúne todo el bloque.
+
+**Evidencia sugerida:** Línea de tiempo de 25 hitos con comentarios, fuentes y marcas de incertidumbre
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: línea de tiempo comentada**, dentro de la parte «Historia del lenguaje y de la escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

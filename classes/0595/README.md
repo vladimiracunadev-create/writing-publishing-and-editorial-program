@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente de producción editorial](../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../roles/archivista-preservacion-digital.md)
 
+## Qué se estudia en esta clase
+
+¿Por qué importa que el libro esté marcado según su significado? La clase explica encabezados jerárquicos, listas, tablas con cabeceras, notas, citas, roles de navegación y un orden de lectura lógico, de modo que un lector de pantalla recorra el libro con sentido. Un ejemplo: títulos hechos con negrita y tamaño que el lector de pantalla no reconoce como títulos. Cuesta resistir el formato visual sin estructura. Se conecta con Word y estilos y HTML/CSS para EPUB, de la parte 24, con Navegación, tabla de contenido y landmarks y con PDF accesible.
+
+**Evidencia sugerida:** Capítulo con semántica verificada y mapa de encabezados y orden de lectura.
+
 ## Propósito
 Construir una competencia utilizable sobre **Estructura semántica y orden de lectura**, dentro de la parte «Digital publishing, EPUB y accesibilidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

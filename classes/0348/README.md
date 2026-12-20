@@ -6,6 +6,12 @@
 
 **Bloque:** [16 · Historia del lenguaje y de la escritura](../../partes/16-historia-del-lenguaje-y-de-la-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se agrupan las lenguas? Una familia reúne lenguas que descienden de un antecesor común, lo que se demuestra con correspondencias regulares de sonidos y vocabulario, no por simple parecido. Ejemplo: el español pertenece a la familia indoeuropea, rama romance. Hay lenguas aisladas, como el vasco. Cuesta no confundir parentesco con préstamo. Se conecta con Del latín al español y con Lenguas originarias de Chile y América, que pertenecen a otras familias.
+
+**Evidencia sugerida:** Árbol de familias con diez lenguas ubicadas y criterio de parentesco explicado
+
 ## Propósito
 Construir una competencia utilizable sobre **Familias lingüísticas**, dentro de la parte «Historia del lenguaje y de la escritura», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
