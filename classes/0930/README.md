@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo es el espacio donde se compite: tamaño, segmentos, canales, tendencias y competidores. Se enseña a delimitar el mercado (género, idioma, formato, país), a estimar su tamaño con fuentes citadas y a ubicar la oferta propia. Un ejemplo: una editorial de divulgación científica compara sus títulos con los de otras casas en las mismas categorías. Cuesta distinguir mercado total de mercado alcanzable y evitar cifras sin fuente. Se vincula con Fuentes de datos editoriales, con Géneros y tipos de libros y con Marketing del libro y comunidad.
+
+**Evidencia sugerida:** Informe de una página sobre un segmento con tamaño estimado, competidores, canales y fuentes citadas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Análisis de mercado del libro**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

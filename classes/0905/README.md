@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Es la integración del bloque. Entregas el plan de marketing de lanzamiento de un libro real o hipotético: público y posicionamiento, paquete de textos, título y portada probados, dossier de prensa, calendario semanal, selección de canales con presupuesto, plan de prelectores, código de ética y sistema de medición con metas. Criterio de aceptación: cada acción tiene responsable, fecha, costo y manera de medirse, y ninguna afirmación del texto de venta carece de sustento. Se declara el uso de IA. Reúne Público objetivo y posicionamiento, Lanzamiento: calendario y plan y Medición de campañas.
+
+**Evidencia sugerida:** Plan de lanzamiento con calendario, presupuesto, textos, código ético, metas medibles y declaración de IA.
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: plan de marketing de lanzamiento**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

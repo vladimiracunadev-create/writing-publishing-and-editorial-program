@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+Responde a la pregunta de qué hace que un texto suene a su autor. La idea central es que la voz no es una cualidad mística sino un patrón de decisiones: qué detalles se notan, qué distancia se toma, cuánta ironía o cuánta emoción se permite. Un ejemplo: dos personas describen la misma estación de tren, una enumera sonidos y la otra mide tiempos de espera; ya hay dos voces. Lo que suele costar es confundir voz con imitación o con rareza forzada. Se conecta con Estilo: sintaxis, léxico y música de la prosa y con Influencias y diálogo con la tradición, que bajan la idea a lo observable.
+
+**Evidencia sugerida:** Dos páginas propias analizadas con una lista de tus diez decisiones de voz más repetidas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Qué es la voz y cómo se encuentra**, dentro de la parte «Escritura avanzada y voz propia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se escribe algo que debe sostenerse durante muchos episodios? Una serie necesita premisa repetible, personajes con conflicto renovable y una biblia que fije tono, mundo, reglas y arcos. La clase distingue episodio autoconclusivo, serializado y mixto, y enseña a repartir giros en una temporada. Ejemplo: biblia de seis episodios con una pregunta central por episodio. Lo difícil es que la premisa no se agote. Se vincula con Estructura del largometraje, con Sala de guionistas y trabajo colaborativo y con Plataformas de streaming y ventas de formato.
+
+**Evidencia sugerida:** Biblia de serie de cuatro páginas con premisa, personajes y arco de temporada
+
 ## Propósito
 Construir una competencia utilizable sobre **Guion de series: biblia y arco de temporada**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

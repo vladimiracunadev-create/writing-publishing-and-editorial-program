@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Qué trabaja una actriz o un actor para que el público escuche al fondo de una sala? La clase presenta voz, respiración, presencia corporal, análisis de texto y escucha del compañero. Ejemplo: decir un mismo parlamento con tres objetivos y observar qué cambia. Lo difícil es sostener la energía repetida de cada función sin mecanizarla. Se articula con Dirección de actores y con Lectura dramatizada y recital, y contrasta con Actuación para cámara, donde la escala cambia. No sustituye el entrenamiento con un docente.
+
+**Evidencia sugerida:** Grabación y bitácora de un monólogo trabajado durante tres sesiones
+
 ## Propósito
 Construir una competencia utilizable sobre **Actuación para teatro: voz, cuerpo y texto**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Los lectores previos reciben el libro antes de salir y pueden ofrecer reseñas honestas. La clase trata cómo reunir un grupo de prelectores, qué enviar, qué plazos pedir, cómo pedir reseña sin condicionar el sentido de la opinión y cómo agradecer. Ejemplo: enviar el archivo a veinte lectores del género seis semanas antes. Se declara la gratuidad del ejemplar según la norma de cada plataforma. Lo difícil es no presionar. Se relaciona con Ética del marketing: reseñas falsas y manipulación.
+
+**Evidencia sugerida:** Programa de prelectores con lista, plazo, mensaje de solicitud y política de reseñas honestas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Reseñas y prelectores (ARC)**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -6,6 +6,12 @@
 
 **Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo pensar el futuro del libro sin adivinar. Propone construir escenarios: cambios posibles en soportes, hábitos de lectura, inteligencia artificial, distribución y regulación, con señales a vigilar y supuestos explícitos. Un ejemplo: un escenario donde la lectura se fragmenta y otro donde se concentra en pocos formatos premium. Cuesta evitar profecías definitivas; la historia del bloque muestra que casi todas fallan. Se une a IA aplicada al ecosistema editorial, a Datos, analítica y economía editorial y a Carrera, innovación y proyecto final.
+
+**Evidencia sugerida:** Documento de tres escenarios con supuestos, señales observables, riesgos y oportunidades para un oficio editorial.
+
 ## Propósito
 Construir una competencia utilizable sobre **Futuro del libro: escenarios**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

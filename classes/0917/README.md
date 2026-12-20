@@ -6,6 +6,12 @@
 
 **Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo la edición se organizó en colecciones con identidad. Se explican las colecciones temáticas, la serie con diseño reconocible, el director de colección y la selección de obras con criterio. Un ejemplo: una colección de clásicos con diseño uniforme se vende como conjunto y fideliza lectores. Cuesta distinguir línea editorial real de simple etiqueta. Se conecta con Dirección y gerencia editorial, donde se decide el catálogo, con Marketing del libro y comunidad y con Libro de bolsillo y revolución del paperback, que continúa la historia.
+
+**Evidencia sugerida:** Análisis de una colección histórica con criterio de selección, diseño y público al que apuntaba.
+
 ## Propósito
 Construir una competencia utilizable sobre **Edición moderna: colecciones y bolsillo**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

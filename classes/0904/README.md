@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Sin medición, no se sabe qué funcionó. La clase enseña a fijar una meta antes de actuar, a elegir indicadores como alcance, visitas, suscripciones, ventas y costo por venta, y a leer resultados con cautela: correlación no es causa. Ejemplo: comparar ventas de las semanas con y sin campaña, teniendo en cuenta otros factores. Los datos de plataformas son parciales. Lo difícil es resistirse a medir solo lo fácil. Se une con Datos, analítica y economía editorial (parte 42).
+
+**Evidencia sugerida:** Informe de una campaña con meta, indicadores, resultados, costos y conclusiones sobre qué repetir.
+
 ## Propósito
 Construir una competencia utilizable sobre **Medición de campañas**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

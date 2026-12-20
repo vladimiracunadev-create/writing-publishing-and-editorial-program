@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
 
+## Qué se estudia en esta clase
+
+El tablero reúne pocos indicadores que permiten decidir. La clase enseña a elegir indicadores por objetivo estratégico, a definirlos de modo inequívoco, a fijar umbrales y a presentar tendencias, no solo cifras. Ejemplo: seguir ventas, margen, plazos de producción, devoluciones y satisfacción de autores. Lo difícil es que el tablero no se convierta en fin en sí mismo. Se actualiza con una frecuencia fija. Se apoya en Indicadores clave de una editorial (KPI) de la parte 37 y en Datos, analítica y economía editorial (parte 42).
+
+**Evidencia sugerida:** Tablero de seis indicadores con definición, fuente, umbral y lectura de una tendencia de tres meses.
+
 ## Propósito
 Construir una competencia utilizable sobre **Indicadores de gestión y tablero directivo**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

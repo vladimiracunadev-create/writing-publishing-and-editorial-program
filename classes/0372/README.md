@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+Responde a qué cambia cuando una historia se extiende en varios libros o en un mundo compartido. Se estudian la biblia de serie, la continuidad, el control de la información que el lector ya tiene y el equilibrio entre cada entrega autónoma y el arco general. Un ejemplo: una saga policial mantiene personajes fijos, pero cada novela resuelve un caso distinto. Lo difícil es la coherencia a lo largo de años, y no contradecirse con detalles olvidados. Se apoya en Narrativa, storytelling y personajes y en Géneros y tipos de libros, y se vincula con Adaptación, transmedia y narrativa multiformato, donde los universos viajan a otros medios.
+
+**Evidencia sugerida:** Biblia de serie con personajes, cronología, reglas del mundo y esquema de tres entregas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Escribir para series y universos**, dentro de la parte «Escritura avanzada y voz propia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

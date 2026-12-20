@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+Lo que se lee bien no siempre se escucha bien. La clase muestra cómo preparar el texto: frases largas con incisos que el oído pierde, notas al pie, tablas, listas e imágenes que no se pueden oír, y cifras o siglas difíciles de pronunciar. Un ejemplo: una nota al pie se convierte en una frase integrada o se omite con acuerdo del autor. Lo difícil es respetar la obra al cambiarla. Conviene tener el permiso del titular. Enlaza con Guion de grabación y preparación del texto y con Accesibilidad en audio.
+
+**Evidencia sugerida:** Versión adaptada de un capítulo con lista de cambios, justificación y aprobación del autor.
+
 ## Propósito
 Construir una competencia utilizable sobre **Adaptar un texto para el oído**, dentro de la parte «Audiolibro y oralidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

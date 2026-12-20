@@ -6,6 +6,12 @@
 
 **Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
 
+## Qué se estudia en esta clase
+
+Responde a qué inventó realmente Gutenberg y por qué importó. La idea central es que la imprenta de tipos móviles combinó piezas metálicas reutilizables, tinta adecuada y prensa, lo que permitió producir muchos ejemplares iguales. Un ejemplo: un taller que antes copiaba una Biblia en años podía producir una edición mayor en menos tiempo. Cuesta separar el mito del inventor solitario de la historia de una técnica con antecedentes, en Asia y en Europa. Se une a Papel y su difusión y abre Incunables y primeros impresores, donde se ve el negocio.
+
+**Evidencia sugerida:** Diagrama del proceso de impresión con tipos móviles y un párrafo que separa hechos documentados de leyenda.
+
 ## Propósito
 Construir una competencia utilizable sobre **Gutenberg y la imprenta de tipos móviles**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

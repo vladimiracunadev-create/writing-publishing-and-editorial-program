@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se sostiene una historia durante unas dos horas de pantalla? La clase compara modelos como los tres actos, la secuencia y los puntos de giro, y los trata como herramientas de diagnóstico, no como recetas obligatorias. Ejemplo: se analiza una película conocida y se marcan incidente, primer giro, punto medio y clímax con sus minutos. Lo difícil es el segundo acto, donde la historia se diluye si el conflicto no escala. Retoma Estructura en tres actos de la parte de narrativa y alimenta Escena, secuencia y transiciones visuales y Reescrituras, notas de producción y desarrollo.
+
+**Evidencia sugerida:** Escaleta de largometraje de una página con giros y minutos aproximados
+
 ## Propósito
 Construir una competencia utilizable sobre **Estructura del largometraje**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

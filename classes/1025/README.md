@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Puede sonar esa canción o aparecer ese rostro? La música, la imagen de las personas, las marcas y los espacios tienen derechos que se licencian. La clase distingue obra, interpretación y fonograma, y explica la sincronización, el consentimiento de imagen y los riesgos del material de terceros. Ejemplo: una música de fondo en una escena de bar. Cuesta rastrear titulares. Depende de la ley aplicable; no es asesoría legal. Se relaciona con Música, sonido y diseño sonoro y con Seguros, seguridad y gestión de riesgos en rodaje y escena.
+
+**Evidencia sugerida:** Matriz de licencias de música, imágenes y locaciones con titular y estado
+
 ## Propósito
 Construir una competencia utilizable sobre **Derechos musicales y de imagen en producción**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

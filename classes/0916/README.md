@@ -6,6 +6,12 @@
 
 **Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo la máquina transformó la producción. Se tratan la prensa mecánica, el papel de pulpa, la composición mecánica, la encuadernación en serie, el ferrocarril y la reducción del precio. Un ejemplo: una editorial puede pasar de tiradas de cientos a miles con costos unitarios menores. Cuesta ver que la industrialización cambió también el oficio: aparecen departamentos, jornadas y catálogos masivos. Se une a Tipografía, diseño y producción física, a Cadena de suministro, distribución y ventas y a La editorial como empresa, que formalizan lo que aquí surge.
+
+**Evidencia sugerida:** Esquema comparativo de producción artesanal e industrial con costos, tiradas y consecuencias para el lector.
+
 ## Propósito
 Construir una competencia utilizable sobre **Industrialización del libro**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

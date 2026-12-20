@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
 
+## Qué se estudia en esta clase
+
+Los datos de títulos, contratos, ventas y metadatos son un activo que debe cuidarse. La clase enseña a definir quién es responsable de cada dato, dónde está la fuente única de verdad, cómo se corrige y quién accede. Ejemplo: un solo registro maestro de títulos evita que el sitio web, la distribuidora y el contrato tengan datos distintos. Se contemplan privacidad y respaldo. Se relaciona con Metadatos, identificadores y descubribilidad (parte 27).
+
+**Evidencia sugerida:** Política de datos con responsables, registro maestro de títulos, reglas de acceso y plan de respaldo.
+
 ## Propósito
 Construir una competencia utilizable sobre **Gobernanza de datos y metadatos en la organización**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

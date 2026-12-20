@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se construye una obra para consultar? Los diccionarios, enciclopedias y repertorios exigen criterios de selección, estructura de entrada, definiciones sin circularidad y un sistema de remisiones. La clase enseña a diseñar una microestructura y una macroestructura y a revisar la coherencia. Ejemplo: escribir cinco entradas con el mismo esquema. Cuesta decidir qué incluir y cómo actualizar. Se apoya en Semántica, pragmática y registro, en Historia del lenguaje y de la escritura y en Metadatos, identificadores y descubribilidad.
+
+**Evidencia sugerida:** Cinco entradas de un diccionario con esquema uniforme y guía de estilo
+
 ## Propósito
 Construir una competencia utilizable sobre **Edición de diccionarios y obras de referencia**, dentro de la parte «Edición educativa, técnica y especializada», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Responde a qué números describen la salud de un título o de un catálogo. Se definen unidades vendidas, ingresos, devoluciones, ventas netas, rotación de inventario, días de stock y margen por título. Un ejemplo: dos títulos venden lo mismo, pero uno tiene devoluciones altas y deja menos ingreso neto. Cuesta no confundir ventas brutas con netas ni comparar periodos distintos. Se une a Cadena de suministro, distribución y ventas, a La editorial como empresa y a Panel de control editorial, que reúne estos indicadores.
+
+**Evidencia sugerida:** Tabla de indicadores para tres títulos con fórmulas, valores y una lectura de cada diferencia.
+
 ## Propósito
 Construir una competencia utilizable sobre **Indicadores de ventas y rotación**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

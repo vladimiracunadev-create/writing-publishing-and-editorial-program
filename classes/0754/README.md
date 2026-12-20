@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md)
 
+## Qué se estudia en esta clase
+
+Una entrevista es una fuente que se construye en el momento, y por eso se prepara. La clase cubre cómo elegir a quién entrevistar, qué preguntar, cómo escuchar, cómo grabar con consentimiento y cómo transcribir sin deformar. Ejemplo: contrastar el relato de un testigo con documentos para saber qué recuerda bien y qué reconstruye. Lo habitual es dirigir las respuestas con preguntas cerradas. También se tratan el anonimato, la citación y la verificación posterior. Se conecta con Archivos, hemerotecas y fuentes orales y con Oratoria y entrevista (parte 18).
+
+**Evidencia sugerida:** Guion de entrevista, formulario de consentimiento y transcripción anotada de un fragmento con verificaciones.
+
 ## Propósito
 Construir una competencia utilizable sobre **Entrevistas como fuente**, dentro de la parte «Investigación y documentación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

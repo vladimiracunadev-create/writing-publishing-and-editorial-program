@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
 
+## Qué se estudia en esta clase
+
+Una editorial vive de sus personas. La clase explica cómo definir un perfil, cómo evaluar candidatos con tareas reales, cómo incorporar a alguien en sus primeras semanas y cómo planificar su crecimiento. Ejemplo: una prueba de corrección de cuatro páginas dice más que una entrevista general. Las condiciones laborales dependen de la ley aplicable y esto no es asesoría legal. Lo difícil es retener a quienes aprenden rápido. Se conecta con Liderazgo de equipos editoriales.
+
+**Evidencia sugerida:** Perfil de puesto, prueba de selección y plan de incorporación de treinta días para un cargo.
+
 ## Propósito
 Construir una competencia utilizable sobre **Contratación, onboarding y desarrollo de talento**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se presenta un manuscrito a quien no te conoce. Explica la carta (quién eres, qué envías, por qué a esa editorial o agente), la sinopsis (qué ocurre, incluido el final, en pocas líneas) y el resumen de una frase que sirve de gancho. Un ejemplo: una sinopsis de una página cuenta la historia en presente, sin adjetivos de elogio, y deja clara la tensión central. Cuesta resumir sin trivializar y sin vender de más. Se relaciona con Concursos, convocatorias y becas, con Autor profesional y negocio y con Narrativa, storytelling y personajes; las normas de envío varían, así que se verifican.
+
+**Evidencia sugerida:** Carta de una página, sinopsis de una página y resumen de una frase, listos para enviar.
+
 ## Propósito
 Construir una competencia utilizable sobre **Escribir carta de presentación y sinopsis**, dentro de la parte «Escritura avanzada y voz propia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

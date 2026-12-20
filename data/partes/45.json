@@ -1,0 +1,406 @@
+{
+ "parte": 45,
+ "resumen": "Aprendes a escribir guiones y textos para cine, series, teatro, audio, cómic y videojuegos, y a presentarlos, protegerlos y desarrollarlos.",
+ "trata": [
+  "Esta parte enseña a escribir para medios en los que la historia no se lee, sino que se ve, se oye o se juega. Un guion no es una obra terminada, es un plano de trabajo: otras personas lo convertirán en imágenes, voces, escenas o niveles. Por eso exige claridad, economía y una forma que los demás puedan usar sin adivinar.",
+  "La primera mitad se centra en el guion audiovisual. Empieza por el lenguaje de la imagen y el sonido, sigue con el formato profesional y con la estructura del largometraje, y baja al nivel de la escena, el diálogo y el personaje. Después amplía a formatos más cortos o más largos: cortometraje, series, sala de guionistas, showrunner, animación, documental y publicidad.",
+  "La segunda mitad sale de la pantalla. Cubre dramaturgia teatral clásica y contemporánea, audiodrama y podcast narrativo, cómic y novela gráfica, y diseño narrativo de videojuegos y de historias interactivas. Cada medio cambia las reglas: en el teatro cuenta el espacio compartido, en la radio el sonido lo es todo, en el juego la persona participa.",
+  "El tramo final trata del oficio que rodea al texto: reescribir con notas, registrar y proteger la obra, y presentarla con logline, pitch y dossier. Cierra con un proyecto integrador, un cortometraje con carpeta de desarrollo, que obliga a usar lo aprendido en un solo entregable.",
+  "Es una guía de estudio y no sustituye a las clases. No promete que tu guion se produzca ni que vivas de él; enseña el oficio y los criterios para juzgarlo. Lo jurídico se explica de forma general: depende de la ley aplicable y no es asesoría legal."
+ ],
+ "lugar": [
+  "Esta parte llega después de haber trabajado la escritura y la narrativa. Da por sabido lo visto en Oficio de escribir y en Narrativa, storytelling y personajes: premisa, conflicto, estructura y construcción de personajes. También usa la corrección de Corrección y edición profesional, porque reescribir un guion exige las mismas habilidades de diagnóstico.",
+  "Se apoya en Adaptación, transmedia y narrativa multiformato, donde se plantea cómo una obra cambia al pasar de un medio a otro, y en Propiedad intelectual y derechos, que da el marco para entender el registro y la cesión del guion. Si vienes de ahí, aquí pasas de analizar a escribir directamente en cada formato.",
+  "Habilita la parte siguiente, Escena, pantalla y producción de obras, donde los textos de esta parte se dirigen, se actúan y se producen. También sirve a Audiolibro y oralidad en cuanto al texto para el oído, y a la parte final de evaluación y portafolio, que usará tus guiones como evidencia."
+ ],
+ "prerrequisitos": [
+  6,
+  7,
+  36,
+  44
+ ],
+ "antes": [
+  "No necesitas experiencia previa en cine ni teatro, pero sí haber escrito escenas y personajes. Te hará falta un procesador de texto o un programa de guion con formato profesional, un cuaderno para escaletas y acceso a algunos guiones publicados para leerlos con lápiz en mano. Si puedes ver las películas o escuchar los audios que se analicen en clase, mejor: leer un guion sin conocer el resultado enseña poco.",
+  "Adopta tres hábitos. Primero, lee en voz alta tus diálogos y escenas. Segundo, guarda cada versión con fecha para poder volver atrás. Tercero, usa las plantillas del repositorio para la ficha de personaje, la escaleta y el dossier. Si usas inteligencia artificial para generar ideas o variantes, decláralo con la plantilla de declaración de uso de IA; la IA no es fuente primaria ni sustituye tu decisión creativa."
+ ],
+ "fases": [
+  {
+   "nombre": "Núcleo del guion audiovisual",
+   "desde": 1,
+   "hasta": 7,
+   "color": "amber"
+  },
+  {
+   "nombre": "Series, animación, documental y publicidad",
+   "desde": 8,
+   "hasta": 13,
+   "color": "blue"
+  },
+  {
+   "nombre": "Medios escénicos, sonoros e interactivos",
+   "desde": 14,
+   "hasta": 20,
+   "color": "green"
+  },
+  {
+   "nombre": "Desarrollo, protección e integración",
+   "desde": 21,
+   "hasta": 24,
+   "color": "violet"
+  }
+ ],
+ "conceptos": [
+  {
+   "t": "Guion como plano de trabajo",
+   "d": "Un guion no se disfruta solo; se usa. Quien lo lee debe poder imaginar la película y también calcular cuánto cuesta rodarla. Por eso describe lo que se ve y se oye, en presente y sin adornos. Una frase como «recuerda su infancia» no sirve porque nadie puede filmarla; «Elena acaricia el borde de un cuaderno de dibujos» sí. Escribir así obliga a pensar en acciones, objetos y gestos. Es la base del resto de la parte."
+  },
+  {
+   "t": "Escena con objetivo y cambio",
+   "d": "Una escena es una unidad de cambio. Alguien quiere algo, algo se lo impide y al final la situación es distinta. Para comprobarlo, resume la escena en una frase con estructura «X quiere Y pero Z, y termina…». Si no puedes, probablemente sobra o está mal ubicada. Este criterio sirve igual para una escena de cine, un episodio de audio o una misión de videojuego, y es la herramienta principal de la reescritura."
+  },
+  {
+   "t": "Subtexto",
+   "d": "El subtexto es lo que los personajes quieren decir o conseguir sin decirlo. Se construye con tres pasos: decide qué quiere cada personaje en la escena, impide que lo diga directamente y deja que lo exprese mediante otro tema, un gesto o un silencio. Dos hermanos que discuten por una herencia pueden hablar de quién cuidó a la madre. El lector entiende el conflicto de fondo sin que nadie lo nombre."
+  },
+  {
+   "t": "Una premisa que se pueda repetir",
+   "d": "Una película resuelve su conflicto; una serie debe renovarlo. Para ello necesita una premisa con tensión permanente, personajes que choquen de forma distinta cada semana y reglas de mundo claras, todo recogido en la biblia. Si la premisa se agota en tres episodios, es una película larga. La prueba práctica es escribir diez posibles episodios y ver si siguen interesando."
+  },
+  {
+   "t": "Agencia en la historia interactiva",
+   "d": "Agencia es la sensación de que lo que decides importa. No exige infinitas ramas: exige que las elecciones se recuerden y cambien algo visible. Un diseño común registra pocas variables (por ejemplo, confianza en un personaje) y las usa en escenas posteriores. Así se logra consecuencia con un volumen de escritura manejable. El peligro es la falsa elección, que parece distinta y termina igual."
+  },
+  {
+   "t": "Protección y prueba de autoría",
+   "d": "En muchos países la obra se protege desde que existe, pero demostrar quién la escribió y cuándo exige pruebas. El registro o el depósito, y guardar borradores fechados y correos, sirven como evidencia. Las reglas y los trámites cambian por país y por vía; esta parte los explica como mecanismos generales y no sustituye la consulta con una persona profesional del derecho."
+  }
+ ],
+ "ejemplos": [
+  {
+   "t": "Ejemplo: de la página de novela a la escena filmable",
+   "d": "Parte de un párrafo de novela: «Lucía sentía vergüenza por la casa de su padre y no soportaba que él lo notara». Se trata de convertirlo en escena. 1) Identifica el estado interior: vergüenza y miedo a ser descubierta. 2) Busca una situación con objeto y obstáculo: Lucía llega con su pareja nueva y su padre, orgulloso, insiste en enseñar la casa. 3) Escribe acciones: ella intenta cerrar la puerta del taller; él la abre. 4) Añade un diálogo que esquive: «Es solo un cuarto de trastos». 5) Cierra con una imagen: ella ordena un estante mientras él sonríe. Conclusión: la vergüenza ya no se nombra, se ve, y la escena tiene objetivo, obstáculo y cambio."
+  },
+  {
+   "t": "Ejemplo: biblia mínima de una serie",
+   "d": "Idea: una librería de barrio donde cada episodio gira en torno a un libro devuelto. 1) Escribe la premisa en dos frases: la dueña intenta salvar el negocio mientras descubre secretos de sus clientes. 2) Define tres personajes con deseo y contradicción. 3) Fija reglas: cada episodio abre con un libro devuelto y cierra con una decisión de la dueña. 4) Esboza un arco de temporada: del aviso de cierre a la venta o salvación. 5) Redacta tres posibles episodios. Si los tres funcionan y no se repiten, la premisa es renovable. Conclusión: la biblia sirve para decidir antes de escribir cada guion y para que el equipo comparta criterios."
+  },
+  {
+   "t": "Ejemplo: elección con consecuencia en una historia interactiva",
+   "d": "En una aventura breve, el jugador puede confiar o no en un guía. 1) Define una variable: confianza, con valores alto o bajo. 2) Escribe la escena de decisión con dos opciones claras. 3) Escribe una sola escena posterior que cambia según la variable: el guía ayuda o se niega a ayudar. 4) Haz que ambas ramas converjan en el final, con una frase distinta. 5) Dibuja el diagrama y cuenta cuántas escenas únicas necesitas. Conclusión: con una variable y una escena adaptable se obtiene agencia perceptible sin duplicar toda la historia."
+  }
+ ],
+ "errores": [
+  {
+   "error": "Describir pensamientos y sentimientos en la acción",
+   "causa": "Se arrastra el hábito de la narración literaria, que accede a la mente del personaje.",
+   "correccion": "Traduce cada pensamiento a acción, objeto o imagen que se pueda ver y oír."
+  },
+  {
+   "error": "Diálogo que explica lo que ya sabe el público",
+   "causa": "Se quiere asegurar que el espectador entienda la información.",
+   "correccion": "Entrega la información con conflicto, en pequeñas dosis, o mediante imagen; elimina réplicas informativas."
+  },
+  {
+   "error": "Escenas sin conflicto ni cambio",
+   "causa": "Se escribe para completar el mapa de la trama, no para provocar tensión.",
+   "correccion": "Resume cada escena con objetivo, obstáculo y cambio; reescribe o elimina la que no pueda resumirse."
+  },
+  {
+   "error": "Seguir la estructura como receta rígida",
+   "causa": "Se confunde un modelo analítico con una obligación.",
+   "correccion": "Úsala como diagnóstico: marca giros y compruébalos, pero prioriza lo que la historia necesita."
+  },
+  {
+   "error": "Escribir un corto con presupuesto de largometraje",
+   "causa": "No se piensa en locaciones, personajes y efectos al escribir.",
+   "correccion": "Haz el desglose antes de reescribir y reduce espacios, actores y efectos hasta ajustarte."
+  },
+  {
+   "error": "Aplicar en un medio las reglas de otro",
+   "causa": "Se trata teatro, radio o videojuego como si fueran cine.",
+   "correccion": "Revisa qué aporta el medio (espacio, sonido, agencia) y reescribe usando ese recurso."
+  },
+  {
+   "error": "Dar por protegida una idea sin dejar prueba",
+   "causa": "Se cree que protección y demostración de autoría son lo mismo.",
+   "correccion": "Fecha y guarda versiones, valora un registro según tu país y consulta las condiciones antes de compartir; no es asesoría legal."
+  },
+  {
+   "error": "Tomar las notas como órdenes o ignorarlas",
+   "causa": "Falta separar el problema señalado de la solución propuesta.",
+   "correccion": "Anota el problema detrás de cada nota, decide con criterio y deja constancia de lo aplicado."
+  }
+ ],
+ "glosario": [
+  {
+   "es": "Guion",
+   "en": "Screenplay",
+   "def": "Texto escrito para ser filmado o representado, que describe acciones, lugares y diálogos de forma utilizable por un equipo."
+  },
+  {
+   "es": "Logline",
+   "en": "Logline",
+   "def": "Resumen de una o dos frases que indica protagonista, objetivo y obstáculo de una historia."
+  },
+  {
+   "es": "Escaleta",
+   "en": "Beat sheet",
+   "def": "Lista ordenada de las escenas o momentos de una historia, con una línea para cada uno."
+  },
+  {
+   "es": "Tratamiento",
+   "en": "Treatment",
+   "def": "Narración en prosa y en presente de la historia completa, previa al guion."
+  },
+  {
+   "es": "Subtexto",
+   "en": "Subtext",
+   "def": "Lo que un personaje quiere o siente y no dice de manera directa."
+  },
+  {
+   "es": "Biblia de serie",
+   "en": "Series bible",
+   "def": "Documento que fija premisa, tono, personajes, reglas y arcos de una serie."
+  },
+  {
+   "es": "Showrunner",
+   "en": "Showrunner",
+   "def": "Persona que dirige creativa y operativamente una serie y coordina guion y producción."
+  },
+  {
+   "es": "Acotación",
+   "en": "Stage direction",
+   "def": "Indicación escrita sobre acciones, movimientos o sonidos que no forma parte del diálogo."
+  },
+  {
+   "es": "Storyboard",
+   "en": "Storyboard",
+   "def": "Secuencia de dibujos que muestra cómo se verá cada plano de una escena."
+  },
+  {
+   "es": "Agencia",
+   "en": "Agency",
+   "def": "Grado en que las decisiones de quien juega o lee cambian la historia de forma perceptible."
+  },
+  {
+   "es": "Diseño narrativo",
+   "en": "Narrative design",
+   "def": "Trabajo que integra historia, mundo y mecánicas de un videojuego."
+  },
+  {
+   "es": "Dossier",
+   "en": "Pitch deck / dossier",
+   "def": "Carpeta de presentación de un proyecto con sinopsis, personajes, intención y datos de contacto."
+  }
+ ],
+ "al_terminar": [
+  "Podrás escribir una escena en formato de guion cinematográfico con acciones filmables y diálogo con subtexto.",
+  "Podrás estructurar un largometraje en escaleta con giros, escenas y secuencias justificadas.",
+  "Podrás diseñar la biblia de una serie con premisa renovable, personajes y arco de temporada.",
+  "Podrás adaptar un mismo argumento a teatro, audio, cómic o videojuego respetando las reglas de cada medio.",
+  "Podrás escribir un cortometraje realizable con un desglose de locaciones y personajes.",
+  "Podrás responder a notas de lectura diferenciando problema y solución propuesta.",
+  "Podrás preparar logline, pitch y dossier para presentar un guion.",
+  "Podrás registrar y fechar versiones de tu guion y explicar los límites de ese registro."
+ ],
+ "hilo": [
+  "La parte cuenta un recorrido de lo visible a lo presentable. Empieza por aprender a pensar en imagen y sonido; sin eso, el formato, la estructura y la escena serían reglas vacías. Con el lenguaje audiovisual como base, el formato da una forma utilizable, la estructura del largometraje da la columna vertebral, y la escena y el diálogo son los ladrillos con los que se construye.",
+  "Cuando el núcleo está firme, el recorrido se ensancha. El cortometraje enseña a condensar, la serie a repetir sin agotarse, la sala de guionistas y el showrunner a trabajar con otros, y la animación, el documental y la publicidad a adaptar el oficio a necesidades distintas. Luego el teatro, el audio, el cómic y el videojuego muestran qué queda del oficio cuando cambia el medio.",
+  "El final pasa del escribir al llevar el texto al mundo. Reescribir con notas, proteger la autoría y presentar con logline y dossier son tareas que convierten un borrador en un proyecto. El cortometraje con carpeta de desarrollo reúne todo y sirve de puerta a la parte siguiente, donde esas páginas se dirigen y se producen."
+ ],
+ "debates": [
+  "Las estructuras narrativas son un debate permanente. Hay quien defiende los tres actos y los puntos de giro como una gramática útil; otros los consideran una fórmula que empobrece. Esta parte los trata como herramientas de análisis y no como leyes, y te anima a comparar con obras que se salen del molde. Lo mismo ocurre con el formato: sus convenciones varían entre industrias y software, y conviene revisar lo que pida cada concurso o productora.",
+  "El trabajo en sala, el papel del showrunner y las condiciones de los equipos de guion cambian mucho según el país, la plataforma y la época. Lo que aquí se describe es un modelo general, no un contrato. Tampoco hay consenso sobre cuánto debe condicionar el mercado al guion; a menudo hay que equilibrar visión propia y encargo.",
+  "Sobre derechos y registro, las reglas dependen de la ley aplicable y de los contratos firmados. Las clases explican mecanismos y riesgos de forma general; no son asesoría legal, y ante una cesión, una opción o un conflicto de autoría conviene consultar a una persona profesional del derecho. Cualquier uso de inteligencia artificial en el proceso debe declararse y no sustituye la autoría."
+ ],
+ "estudiar": [
+  "El ritmo recomendado es una clase por semana con una página de práctica, y un descanso para releer antes de cada fase. El guion se aprende escribiendo: no avances si no has producido el artefacto de la clase. Lee un guion publicado cada dos semanas y analízalo con las herramientas aprendidas.",
+  "Si algo se resiste, reduce el problema. Un diálogo que no funciona suele fallar porque no sabes qué quiere cada personaje; una escena aburrida, porque falta obstáculo. Pide una lectura a otra persona y anota qué entendió, no si le gustó. Guarda cada versión con fecha.",
+  "Usa la evidencia de cada clase como parte de tu portafolio. Antes del Proyecto: guion de un cortometraje con carpeta de desarrollo, comprueba con la lista de cierre que puedes hacer cada cosa sin consultar. La autoevaluación honesta importa más que terminar rápido."
+ ],
+ "cierre": [
+  "Escribes una escena en formato correcto sin acotaciones imposibles de filmar.",
+  "Resumes cada escena de tu guion con objetivo, obstáculo y cambio.",
+  "Entregas una biblia de serie con premisa, personajes y tres episodios posibles.",
+  "Adaptas una misma escena a dos medios distintos y explicas qué cambió.",
+  "Tu cortometraje cabe en el presupuesto y la locación declarados en la carpeta.",
+  "Tienes un registro fechado de tus versiones y entiendes sus límites.",
+  "Preparas logline, pitch y dossier y los presentas a una persona ajena."
+ ],
+ "referencias": [
+  {
+   "ref": "Aristóteles, Poética",
+   "uso": "Fundamento clásico de la estructura dramática: acción, personaje y trama.",
+   "estado": "sugerida"
+  },
+  {
+   "ref": "Syd Field, El libro del guión",
+   "uso": "Referencia habitual sobre estructura en tres actos aplicada al cine.",
+   "estado": "sugerida"
+  },
+  {
+   "ref": "Robert McKee, El guión: Story",
+   "uso": "Análisis de escena, giro, conflicto y diseño de la historia.",
+   "estado": "sugerida"
+  },
+  {
+   "ref": "Michel Chion, El sonido",
+   "uso": "Marco para pensar el sonido como componente narrativo.",
+   "estado": "sugerida"
+  },
+  {
+   "ref": "Will Eisner, El cómic y el arte secuencial",
+   "uso": "Base teórica del lenguaje del cómic y la secuencia de viñetas.",
+   "estado": "sugerida"
+  },
+  {
+   "ref": "Janet Murray, Hamlet en la holocubierta",
+   "uso": "Marco sobre narrativa interactiva y agencia.",
+   "estado": "sugerida"
+  },
+  {
+   "ref": "OMPI, Convenio de Berna para la protección de las obras literarias y artísticas",
+   "uso": "Marco internacional del derecho de autor y la protección automática.",
+   "estado": "oficial"
+  },
+  {
+   "ref": "Oficinas nacionales de derecho de autor de tu país",
+   "uso": "Procedimientos de registro y depósito de obras; verificar vigencia.",
+   "estado": "oficial"
+  }
+ ],
+ "propuestas": [
+  {
+   "titulo": "Guion de no ficción narrativa para plataformas",
+   "motivo": "El documental se trata, pero no la serie documental ni el formato de plataforma con su estructura episódica.",
+   "despues_de": "Guion documental"
+  },
+  {
+   "titulo": "Lectura y análisis de guiones publicados",
+   "motivo": "Falta una clase que enseñe a leer un guion con herramientas de análisis y compararlo con la obra terminada.",
+   "despues_de": "Estructura del largometraje"
+  }
+ ],
+ "clases": [
+  {
+   "t": "Lenguaje audiovisual para escritores",
+   "d": "¿Cómo se cuenta cuando solo existen imagen y sonido? La clase enseña que el guion describe lo que se ve y se oye, no lo que un personaje piensa. Plano, encuadre, movimiento, luz y sonido son decisiones narrativas, aunque el guionista no las dirija. Ejemplo: «Marta teme perder la casa» no se puede filmar; Marta mirando el aviso de embargo y guardando la llave en un cajón sí. Cuesta abandonar la interioridad de la novela. Se conecta con Escribir escenas y bloques de la parte de oficio y prepara Formato de guion cinematográfico y Escena, secuencia y transiciones visuales.",
+   "e": "Lista de diez pensamientos de una novela traducidos a acciones filmables"
+  },
+  {
+   "t": "Formato de guion cinematográfico",
+   "d": "¿Por qué un guion tiene una forma tan rígida? Porque cada elemento (encabezado de escena, acción, personaje, diálogo, acotación) permite a producción desglosar, presupuestar y calcular duración. La clase explica cada elemento, la regla práctica de una página por minuto aproximado y la diferencia entre guion de lectura y guion de rodaje. Ejemplo: un encabezado «INT. COCINA – NOCHE» ya informa de lugar y luz. Suele costar el exceso de acotaciones y de descripciones literarias. Se apoya en Lenguaje audiovisual para escritores y se aplica en Estructura del largometraje y en el Proyecto: guion de un cortometraje con carpeta de desarrollo.",
+   "e": "Primeras diez páginas de un guion con formato correcto en software de guion"
+  },
+  {
+   "t": "Estructura del largometraje",
+   "d": "¿Cómo se sostiene una historia durante unas dos horas de pantalla? La clase compara modelos como los tres actos, la secuencia y los puntos de giro, y los trata como herramientas de diagnóstico, no como recetas obligatorias. Ejemplo: se analiza una película conocida y se marcan incidente, primer giro, punto medio y clímax con sus minutos. Lo difícil es el segundo acto, donde la historia se diluye si el conflicto no escala. Retoma Estructura en tres actos de la parte de narrativa y alimenta Escena, secuencia y transiciones visuales y Reescrituras, notas de producción y desarrollo.",
+   "e": "Escaleta de largometraje de una página con giros y minutos aproximados"
+  },
+  {
+   "t": "Escena, secuencia y transiciones visuales",
+   "d": "¿Qué hace que una escena merezca existir? Cada escena necesita un objetivo, un obstáculo y un cambio; la secuencia agrupa escenas con una misma intención dramática. La clase estudia entrada tardía, salida temprana, elipsis y transiciones (corte, fundido, montaje) como decisiones de ritmo. Ejemplo: cortar de una discusión a la mesa vacía del día siguiente cuenta el desenlace sin explicarlo. El error típico es la escena informativa sin conflicto. Se conecta con Estructura del largometraje, Diálogo cinematográfico y subtexto y, más adelante, con Montaje y postproducción en la parte de producción.",
+   "e": "Tabla de diez escenas con objetivo, obstáculo y cambio de cada una"
+  },
+  {
+   "t": "Diálogo cinematográfico y subtexto",
+   "d": "¿Qué dicen los personajes cuando no dicen lo que sienten? En cine el diálogo es breve, funcional y cargado de intención; lo importante suele quedar debajo, en el subtexto. La clase enseña a escribir réplicas que esquivan, interrumpen o mienten, y a dejar que la imagen haga parte del trabajo. Ejemplo: una pareja habla de quién lavará los platos mientras discute si se separan. Cuesta evitar el diálogo explicativo («como sabes, hermano…»). Se relaciona con Personaje y casting en el guion y con Dirección de actores, donde el subtexto se vuelve interpretación.",
+   "e": "Escena de dos páginas con subtexto y anotación de lo que no se dice"
+  },
+  {
+   "t": "Personaje y casting en el guion",
+   "d": "¿Cómo se diseña un personaje que un actor pueda interpretar? La clase une deseo, necesidad, contradicción y arco con la forma de presentarlo en pantalla: primera aparición, acción reveladora y rasgos observables. También explica cómo la descripción de un personaje orienta el casting sin encasillarlo. Ejemplo: describir a una jueza por lo que hace con su café y sus papeles. Los fallos habituales son estereotipos y descripciones físicas innecesarias. Retoma la parte de narrativa y personajes y se enlaza con Casting y audiciones y con Dirección de actores.",
+   "e": "Fichas de tres personajes con deseo, contradicción y primera aparición escrita"
+  },
+  {
+   "t": "Guion de cortometraje",
+   "d": "¿Qué cambia cuando la historia dura entre cinco y veinte minutos? Que hay que contar una sola idea, con pocos personajes y un cambio claro, y que el presupuesto condiciona cada decisión. La clase muestra cómo reducir locaciones, comprimir el arco y elegir un final que resuene. Ejemplo: un corto de un solo espacio, una llamada y una decisión. Cuesta renunciar a subtramas atractivas. Es el ensayo general del Proyecto: guion de un cortometraje con carpeta de desarrollo y usa Formato de guion cinematográfico y Escena, secuencia y transiciones visuales.",
+   "e": "Guion de corto de hasta diez páginas con lista de locaciones y personajes"
+  },
+  {
+   "t": "Guion de series: biblia y arco de temporada",
+   "d": "¿Cómo se escribe algo que debe sostenerse durante muchos episodios? Una serie necesita premisa repetible, personajes con conflicto renovable y una biblia que fije tono, mundo, reglas y arcos. La clase distingue episodio autoconclusivo, serializado y mixto, y enseña a repartir giros en una temporada. Ejemplo: biblia de seis episodios con una pregunta central por episodio. Lo difícil es que la premisa no se agote. Se vincula con Estructura del largometraje, con Sala de guionistas y trabajo colaborativo y con Plataformas de streaming y ventas de formato.",
+   "e": "Biblia de serie de cuatro páginas con premisa, personajes y arco de temporada"
+  },
+  {
+   "t": "Sala de guionistas y trabajo colaborativo",
+   "d": "¿Cómo escriben varias personas una misma obra sin perder la voz común? La clase describe la sala como método: discusión de arcos, reparto de episodios, lectura de borradores y decisiones registradas. Explica roles típicos (jefatura de guion, guionistas, asistentes) y reglas para dar y recibir notas. Ejemplo: una sesión de dos horas para fijar la escaleta de un episodio. Cuesta separar la idea de quien la propone. Depende de Guion de series: biblia y arco de temporada y se completa con Showrunner: rol y responsabilidades y Ética en el set y la sala de ensayo.",
+   "e": "Acta de una sesión de sala con decisiones, responsables y escaleta resultante"
+  },
+  {
+   "t": "Showrunner: rol y responsabilidades",
+   "d": "¿Quién responde por una serie de principio a fin? El showrunner combina visión creativa, gestión del equipo de guion y trato con producción y plataforma. La clase explica qué decide, qué delega y qué riesgos asume, sin idealizar el puesto: las atribuciones cambian según país, contrato y plataforma. Ejemplo: renunciar a una escena cara para salvar un episodio clave. Cuesta equilibrar arte y presupuesto. Conecta con Sala de guionistas y trabajo colaborativo, con Producción ejecutiva y financiamiento y con Contratos de actores, directores y equipo técnico.",
+   "e": "Organigrama de una serie ficticia con decisiones de cada rol y límites de cada uno"
+  },
+  {
+   "t": "Guion de animación",
+   "d": "¿Qué puede la animación que la imagen real no puede? Mundos imposibles, personajes expresivos y una narración muy visual, pero con un coste por segundo alto que obliga a planear antes de dibujar. La clase cubre guion, storyboard y diálogo pensado para la voz y la actuación del animador. Ejemplo: una escena muda de un robot que busca su enchufe. Lo difícil es escribir pocas palabras y mucha acción legible. Se relaciona con Lenguaje audiovisual para escritores y con Actuación de voz y doblaje en la parte de escena y producción.",
+   "e": "Guion de tres páginas con storyboard esquemático de la secuencia principal"
+  },
+  {
+   "t": "Guion documental",
+   "d": "¿Cómo se escribe una película sobre hechos reales? El guion documental es una hipótesis que el rodaje corrige: se parte de una pregunta, se planifican acceso, entrevistas y material de archivo, y se estructura en montaje. La clase trata de ética del retrato, consentimiento y diferencia entre reconstruir e inventar. Ejemplo: documental de barrio con cinco entrevistas y una línea temporal. Cuesta aceptar que la realidad no obedece al guion. Se conecta con Ética en el set y la sala de ensayo y con Montaje y postproducción.",
+   "e": "Tratamiento documental con pregunta central, personajes reales, fuentes y plan de acceso"
+  },
+  {
+   "t": "Guion publicitario y de contenido corporativo",
+   "d": "¿Cómo se escribe para vender o informar en pocos segundos? La clase analiza spot, video institucional y contenido de marca: un mensaje, un público, un gancho y una acción final. Explica el briefing, la revisión por el cliente y los límites de lo permitido en publicidad, que dependen de la normativa de cada país. Ejemplo: guion de 30 segundos para una librería de barrio. Cuesta contar con claridad sin exagerar. Se enlaza con Marketing del libro y comunidad y con Edición institucional y corporativa.",
+   "e": "Guion de spot de 30 segundos con briefing, mensaje único y versión de 15"
+  },
+  {
+   "t": "Dramaturgia teatral: estructura y espacio",
+   "d": "¿Qué es un texto escrito para ser dicho en un escenario? El teatro concentra la acción en el cuerpo del actor y el espacio compartido con el público. La clase estudia estructura dramática, unidades de tiempo y lugar, entradas y salidas, acotaciones y la economía de personajes. Ejemplo: una obra de dos personajes en una sala de espera. Cuesta pensar sin cambios de plano ni montaje. Se apoya en Diálogo cinematográfico y subtexto como contraste y prepara Dramaturgia para el hecho escénico contemporáneo y Dirección teatral: concepto, ensayo y montaje.",
+   "e": "Primer acto de una obra breve con acotaciones y plano del espacio escénico"
+  },
+  {
+   "t": "Dramaturgia para el hecho escénico contemporáneo",
+   "d": "¿Qué pasa cuando el texto deja de ser el centro? En el teatro contemporáneo conviven obras fragmentarias, documentales, de creación colectiva, con danza, objetos o participación del público. La clase explica la dramaturgia como organización de materiales, no solo de diálogos. Ejemplo: una pieza armada con entrevistas, cartas y movimiento. Cuesta evaluar una obra sin estructura clásica y fijar derechos cuando varias personas crean. Contrasta con Dramaturgia teatral: estructura y espacio y se aplica en Producción de teatro: sala, gira y público.",
+   "e": "Partitura dramatúrgica de una pieza con materiales, orden y rol del texto"
+  },
+  {
+   "t": "Guion radiofónico y audiodrama",
+   "d": "¿Cómo se cuenta sin imagen? El oyente construye el espacio con voz, sonido, música y silencio, y el guion debe indicar todo eso con claridad. La clase enseña a presentar personajes por la voz, usar el sonido como escenario y evitar la narración que explica lo que ya se oye. Ejemplo: una puerta, pasos y una respiración que anuncian una amenaza. Cuesta que los personajes no se confundan. Conecta con Audiolibro y oralidad, con Guion de podcast narrativo y con Producción de podcast y audiodrama.",
+   "e": "Guion de audiodrama de cinco minutos con indicaciones de sonido y música"
+  },
+  {
+   "t": "Guion de podcast narrativo",
+   "d": "¿Qué distingue un podcast narrativo de una charla grabada? Tiene una historia, un arco y un diseño sonoro que guía la escucha, ya sea de ficción o de no ficción. La clase cubre formato de episodio, voz del narrador, uso de entrevistas y archivo, y cierres que invitan a seguir. Ejemplo: una serie de tres episodios sobre una librería que cierra. Cuesta mantener ritmo sin imagen y respetar el consentimiento de las voces grabadas. Se relaciona con Guion radiofónico y audiodrama y con Producción de podcast y audiodrama.",
+   "e": "Guion de episodio piloto con estructura, fuentes y señales sonoras"
+  },
+  {
+   "t": "Guion de cómic y novela gráfica",
+   "d": "¿Cómo se escribe para una página que otra persona dibuja? El guionista decide viñetas, ritmo de lectura y texto, y se comunica con el dibujante mediante descripciones claras. La clase compara el guion completo con el guion de trama, trata el paso de página como recurso de suspenso y la relación texto-imagen. Ejemplo: una página de seis viñetas que termina en revelación. Cuesta no sobrecargar de texto ni de indicaciones. Enlaza con Edición de libros ilustrados y álbumes y con Lenguaje audiovisual para escritores.",
+   "e": "Guion de cuatro páginas de cómic con descripción de viñetas y textos"
+  },
+  {
+   "t": "Diseño narrativo de videojuegos",
+   "d": "¿Cómo se cuenta una historia cuando la persona juega? El diseño narrativo integra argumento, mundo, personajes y mecánicas: lo que se hace en el juego también narra. La clase presenta documento de diseño, narrativa ambiental, misiones y diálogos y la coherencia entre historia y jugabilidad. Ejemplo: un objeto que se recoge y cambia lo que dicen los demás personajes. Cuesta renunciar a escenas largas que interrumpen el juego. Prepara Narrativa interactiva: ramificación, estados y agencia y se apoya en Estructura del largometraje.",
+   "e": "Documento de diseño narrativo de dos páginas con misión, personajes y mecánica"
+  },
+  {
+   "t": "Narrativa interactiva: ramificación, estados y agencia",
+   "d": "¿Cómo se escribe una historia que cambia según lo que elige la persona? Hay que decidir qué elecciones importan, cómo se recuerdan (estados o variables) y cuánta agencia real tiene quien lee o juega. La clase muestra estructuras lineal, de botella, ramificada y modular, y el coste de multiplicar ramas. Ejemplo: una escena que varía según se confió o no en un personaje. Cuesta que las elecciones tengan consecuencias sin explosión de contenido. Continúa Diseño narrativo de videojuegos y se vincula con Producción transmedia: coordinación de medios.",
+   "e": "Diagrama de ramificación con tres decisiones, estados y finales posibles"
+  },
+  {
+   "t": "Reescrituras, notas de producción y desarrollo",
+   "d": "¿Cómo se mejora un guion con la mirada de otras personas? La reescritura es parte del oficio: se reciben notas de productores, dirección y lectura, se distingue el problema real de la solución propuesta y se decide qué aplicar. La clase organiza borradores, control de versiones y trato de las notas contradictorias. Ejemplo: una nota pide «más ritmo» y se traduce en cortar dos escenas. Cuesta separar el orgullo del texto. Retoma Edición de desarrollo de la parte de corrección y prepara Pitch, logline y dossier de guion.",
+   "e": "Registro de diez notas con diagnóstico, decisión tomada y versión resultante"
+  },
+  {
+   "t": "Registro y protección del guion",
+   "d": "¿Cómo se deja constancia de que un guion es tuyo? La clase explica la diferencia entre la protección que nace con la obra y el registro, que sirve como prueba, y repasa opciones habituales de depósito y fechado, que varían según el país. También trata contratos de opción y cesión y la gestión de ideas compartidas. Ejemplo: registrar una versión antes de enviarla a una productora. Depende de la ley aplicable; no es asesoría legal. Se apoya en Propiedad intelectual y derechos y en Derechos morales y patrimoniales, y conecta con Contratos de actores, directores y equipo técnico.",
+   "e": "Ficha de registro de un guion con versión, fecha, titulares y vía elegida"
+  },
+  {
+   "t": "Pitch, logline y dossier de guion",
+   "d": "¿Cómo se presenta un guion a quien decide? La logline resume en una o dos frases protagonista, objetivo y obstáculo; el pitch lo cuenta en voz alta; el dossier reúne sinopsis, tratamiento, personajes, nota de intención y datos de contacto. La clase enseña a adaptar el material a festivales, productoras o plataformas. Ejemplo: tres versiones de la misma logline, de vaga a precisa. Cuesta resumir sin traicionar la historia. Se conecta con Reescrituras, notas de producción y desarrollo, con Festivales, mercados y distribución audiovisual y con Pitch de la parte de adaptación.",
+   "e": "Dossier de guion con logline, sinopsis, personajes y nota de intención"
+  },
+  {
+   "t": "Proyecto: guion de un cortometraje con carpeta de desarrollo",
+   "d": "¿Puedes llevar un guion de la idea a un paquete listo para presentar? Se entrega un cortometraje de hasta quince páginas con formato correcto, más carpeta: logline, sinopsis, tratamiento, desglose de personajes y locaciones, nota de intención y registro. Criterio de aceptación: el guion es filmable, cabe en el presupuesto declarado, tiene cambio claro y las notas de una lectura externa están respondidas. Reúne Formato de guion cinematográfico, Guion de cortometraje, Registro y protección del guion y Pitch, logline y dossier de guion.",
+   "e": "Guion de corto más carpeta de desarrollo y respuesta a notas de lectura"
+  }
+ ]
+}

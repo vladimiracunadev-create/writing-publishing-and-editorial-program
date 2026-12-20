@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
 
+## Qué se estudia en esta clase
+
+¿Qué es un texto escrito para ser dicho en un escenario? El teatro concentra la acción en el cuerpo del actor y el espacio compartido con el público. La clase estudia estructura dramática, unidades de tiempo y lugar, entradas y salidas, acotaciones y la economía de personajes. Ejemplo: una obra de dos personajes en una sala de espera. Cuesta pensar sin cambios de plano ni montaje. Se apoya en Diálogo cinematográfico y subtexto como contraste y prepara Dramaturgia para el hecho escénico contemporáneo y Dirección teatral: concepto, ensayo y montaje.
+
+**Evidencia sugerida:** Primer acto de una obra breve con acotaciones y plano del espacio escénico
+
 ## Propósito
 Construir una competencia utilizable sobre **Dramaturgia teatral: estructura y espacio**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

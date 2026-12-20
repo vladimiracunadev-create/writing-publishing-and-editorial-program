@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+El plan de negocio reúne en un documento claro quién eres, qué publicas, para quién, cómo lo produces y vendes, cuánto cuesta y cómo se financia. La clase enseña su estructura, cómo ordenar los supuestos y cómo escribir escenarios prudente, probable y optimista. Ejemplo: proyectar tres años con ventas distintas y ver cuándo se agota el capital. Lo que cuesta es redactar con honestidad. Integra Modelo de negocio editorial, Presupuesto anual y Flujo de caja editorial.
+
+**Evidencia sugerida:** Plan de negocio con resumen, mercado, operación, finanzas en tres escenarios y riesgos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Plan de negocio editorial**, dentro de la parte «La editorial como empresa», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

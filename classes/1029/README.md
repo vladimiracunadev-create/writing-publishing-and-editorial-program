@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se produce un audiolibro con calidad? Se elige a la persona narradora, se prepara el texto, se dirige la grabación, se edita, se revisa y se entrega según las especificaciones de cada plataforma, que deben verificarse. La clase cubre guía de pronunciación, ritmo, control de calidad y derechos. Ejemplo: una hoja de pronunciación de nombres propios. Cuesta mantener consistencia en horas de grabación. Se apoya en Audiolibro y oralidad, en Actuación de voz y doblaje y en Música, sonido y diseño sonoro.
+
+**Evidencia sugerida:** Hoja de producción con guía de pronunciación, control de calidad y entrega
+
 ## Propósito
 Construir una competencia utilizable sobre **Producción de audiolibro dirigida**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

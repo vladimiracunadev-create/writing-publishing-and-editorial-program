@@ -6,6 +6,12 @@
 
 **Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo y para qué llegó la imprenta al continente. Se estudian los primeros talleres de la época colonial, ligados a la administración y a la evangelización, la producción de catecismos, gramáticas y documentos, y la dependencia de importaciones. Un ejemplo: un impresor colonial necesitaba licencia y papel traído de Europa. Cuesta evitar el eurocentrismo y reconocer también la circulación de libros y las culturas indígenas de escritura. Se vincula con Historia del lenguaje y de la escritura y con Editoriales latinoamericanas y chilenas: historia, donde se retoma el hilo.
+
+**Evidencia sugerida:** Línea de tiempo de los primeros talleres de imprenta en América con fuentes y lenguas impresas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Imprenta en América**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

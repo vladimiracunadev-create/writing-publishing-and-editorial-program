@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md)
 
+## Qué se estudia en esta clase
+
+Trazabilidad significa poder seguir un dato desde el texto publicado hasta la fuente de la que salió. La clase propone cómo marcar en el manuscrito los pasajes que dependen de una fuente, cómo mantener la correspondencia tras reescrituras y cómo responder a una duda de un corrector o lector. Ejemplo: tras cambiar un capítulo, saber qué notas ya no se usan y cuáles faltan. Sin este rastro, la verificación final es lenta y frágil. Se apoya en Zotero y gestores de referencias y en Verificación de datos y cifras.
+
+**Evidencia sugerida:** Tabla de trazabilidad que enlaza veinte afirmaciones del texto con nota, fuente y página.
+
 ## Propósito
 Construir una competencia utilizable sobre **Trazabilidad: de la nota al texto final**, dentro de la parte «Investigación y documentación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

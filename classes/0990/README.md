@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
 
+## Qué se estudia en esta clase
+
+¿Qué cambia cuando la historia dura entre cinco y veinte minutos? Que hay que contar una sola idea, con pocos personajes y un cambio claro, y que el presupuesto condiciona cada decisión. La clase muestra cómo reducir locaciones, comprimir el arco y elegir un final que resuene. Ejemplo: un corto de un solo espacio, una llamada y una decisión. Cuesta renunciar a subtramas atractivas. Es el ensayo general del Proyecto: guion de un cortometraje con carpeta de desarrollo y usa Formato de guion cinematográfico y Escena, secuencia y transiciones visuales.
+
+**Evidencia sugerida:** Guion de corto de hasta diez páginas con lista de locaciones y personajes
+
 ## Propósito
 Construir una competencia utilizable sobre **Guion de cortometraje**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

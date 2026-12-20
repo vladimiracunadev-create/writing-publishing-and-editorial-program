@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se coordina un universo que vive en varios medios? La producción transmedia define qué se cuenta en cada medio, quién lo hace, con qué calendario y con qué derechos. La clase usa el mapa de medios, la biblia del universo y un tablero de dependencias. Ejemplo: una novela, un podcast y una serie con una cronología compartida. Cuesta mantener coherencia y presupuesto. Se une a Adaptación, transmedia y narrativa multiformato y a Narrativa interactiva: ramificación, estados y agencia.
+
+**Evidencia sugerida:** Plan transmedia con mapa de medios, calendario y responsables
+
 ## Propósito
 Construir una competencia utilizable sobre **Producción transmedia: coordinación de medios**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

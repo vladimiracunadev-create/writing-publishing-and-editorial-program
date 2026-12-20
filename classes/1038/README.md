@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Qué necesita quien enseña con el libro? Guías docentes, soluciones, planificaciones, evaluaciones y recursos digitales amplían el texto, pero deben ser realmente útiles y mantenibles. La clase enseña a diseñar una guía con propósito, tiempo y alternativas, y a decidir qué va en papel y qué en línea. Ejemplo: una guía que sugiere dos rutas de trabajo para grupos con distinto nivel. Cuesta mantener enlaces y plataformas. Se une a Libros de texto: estructura y didáctica y se apoya en Digital publishing, EPUB y accesibilidad.
+
+**Evidencia sugerida:** Guía docente de una unidad con planificación, soluciones y recursos digitales
+
 ## Propósito
 Construir una competencia utilizable sobre **Material para docentes y recursos digitales**, dentro de la parte «Edición educativa, técnica y especializada», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

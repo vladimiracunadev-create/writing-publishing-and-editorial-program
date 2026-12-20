@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md)
 
+## Qué se estudia en esta clase
+
+Encontrar un documento o una imagen no te da permiso para publicarlo. La clase distingue obra protegida, dominio público y licencias abiertas, y explica cómo pedir autorización a archivos, herederos o autores y cómo dejar constancia. Ejemplo: una fotografía de archivo puede estar en dominio público pero la reproducción del archivo imponer condiciones de uso. Los plazos y reglas dependen de la ley aplicable, y esto no es asesoría legal. Lo que cuesta es llevar registro de cada permiso. Anticipa Propiedad intelectual y derechos (parte 36).
+
+**Evidencia sugerida:** Tabla de materiales de tu libro con titular, condición de uso, permiso solicitado y estado.
+
 ## Propósito
 Construir una competencia utilizable sobre **Derechos de uso de fuentes y archivos**, dentro de la parte «Investigación y documentación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

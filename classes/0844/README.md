@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
 
+## Qué se estudia en esta clase
+
+El catálogo es una cartera: títulos nuevos, fondo estable y apuestas. La clase enseña a clasificar títulos por aporte económico y por valor cultural, a decidir reediciones, descatalogaciones y cierre de colecciones, y a equilibrar riesgo. Ejemplo: un fondo de ventas lentas pero constantes sostiene la caja mientras se arriesga con novedades. Cuesta descatalogar un título querido. Los datos de ventas guían, no deciden solos. Se conecta con Plan editorial y de catálogo de la parte 37 y con Comité editorial: diseño, reglas y decisiones.
+
+**Evidencia sugerida:** Matriz de portafolio con clasificación de cada título, decisión propuesta y criterio aplicado.
+
 ## Propósito
 Construir una competencia utilizable sobre **Gestión de portafolio de títulos y colecciones**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

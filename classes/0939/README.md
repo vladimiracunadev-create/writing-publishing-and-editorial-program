@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo cambia la demanda cuando cambia el precio. La idea central es que algunos títulos y públicos son muy sensibles al precio y otros casi no; se estima con pruebas, promociones pasadas o comparaciones. Un ejemplo: bajar el precio digital de un título de fondo aumenta unidades, pero reduce ingreso unitario, y se compara el efecto total. Cuesta separar el efecto del precio del de otras variables, como la promoción. Se une a Economía de la industria del libro, a Economía del autor y a Analítica de plataformas de autopublicación; los precios de plataformas deben verificarse.
+
+**Evidencia sugerida:** Análisis de un cambio de precio con unidades, ingresos antes y después y una conclusión con límites.
+
 ## Propósito
 Construir una competencia utilizable sobre **Elasticidad de precios**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

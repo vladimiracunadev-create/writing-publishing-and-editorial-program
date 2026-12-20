@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
 
+## Qué se estudia en esta clase
+
+¿Qué pasa cuando el texto deja de ser el centro? En el teatro contemporáneo conviven obras fragmentarias, documentales, de creación colectiva, con danza, objetos o participación del público. La clase explica la dramaturgia como organización de materiales, no solo de diálogos. Ejemplo: una pieza armada con entrevistas, cartas y movimiento. Cuesta evaluar una obra sin estructura clásica y fijar derechos cuando varias personas crean. Contrasta con Dramaturgia teatral: estructura y espacio y se aplica en Producción de teatro: sala, gira y público.
+
+**Evidencia sugerida:** Partitura dramatúrgica de una pieza con materiales, orden y rol del texto
+
 ## Propósito
 Construir una competencia utilizable sobre **Dramaturgia para el hecho escénico contemporáneo**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

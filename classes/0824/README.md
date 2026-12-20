@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+Una editorial rentable en papel puede quedarse sin dinero porque paga antes de cobrar. La clase enseña a proyectar entradas y salidas mes a mes: imprenta, honorarios, ventas con pago diferido y devoluciones. Ejemplo: un libro impreso en marzo se paga en abril, pero la distribuidora liquida meses después. Verás cómo detectar los meses de tensión. Lo habitual es confundir ganancia con dinero disponible. Se relaciona con Punto de equilibrio y tirada y con Anticipos y regalías: impacto financiero.
+
+**Evidencia sugerida:** Proyección de caja de doce meses con meses críticos marcados y opciones para cubrirlos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Flujo de caja editorial**, dentro de la parte «La editorial como empresa», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

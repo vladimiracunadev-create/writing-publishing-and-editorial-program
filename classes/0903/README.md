@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Prometer lo que el libro no es, comprar reseñas, crear cuentas falsas o manipular clasificaciones daña al lector y al sector. La clase traza la frontera entre persuadir y engañar, revisa las normas de plataformas y de consumo, que cambian y dependen de la ley aplicable, y propone un código propio. Ejemplo: pedir reseñas a lectores reales sin condicionar su sentido es legítimo; pagarlas sin declararlo, no. Se usa IA con transparencia. Se amplía en Ética, sostenibilidad y responsabilidad editorial (parte 48).
+
+**Evidencia sugerida:** Código de ética de marketing de una página con prácticas permitidas, prohibidas y declaraciones obligatorias.
+
 ## Propósito
 Construir una competencia utilizable sobre **Ética del marketing: reseñas falsas y manipulación**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

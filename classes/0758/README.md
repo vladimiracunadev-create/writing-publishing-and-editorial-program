@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md)
 
+## Qué se estudia en esta clase
+
+Antes de afirmar que algo es nuevo o cierto, conviene saber qué se ha dicho ya. Esta clase presenta la revisión del estado del arte y la revisión sistemática: definir la pregunta, fijar criterios de inclusión, buscar de forma reproducible, seleccionar y sintetizar. Ejemplo: revisar lo publicado sobre la lectura digital para escribir un capítulo sin repetir ni ignorar trabajos centrales. Lo más difícil es documentar la búsqueda para que otra persona la repita. Usa Búsqueda avanzada y operadores y conecta con Publicación científica y editorial académica (parte 28).
+
+**Evidencia sugerida:** Protocolo de revisión con pregunta, criterios, cadenas de búsqueda y tabla de estudios incluidos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Revisión sistemática y estado del arte**, dentro de la parte «Investigación y documentación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Responde a dónde se consiguen datos fiables sobre libros, ventas y lectores. Distingue datos propios (ventas, devoluciones, web), de terceros (paneles de venta, estadísticas de ISBN, organismos del libro, encuestas) y públicos (catálogos de bibliotecas, estadísticas oficiales). Un ejemplo: una editorial pequeña cruza sus ventas con el registro de títulos nuevos del país para ver su cuota. Lo que cuesta es valorar la calidad: muestra, fecha, definición y sesgo de cada fuente. Se conecta con Metadatos, identificadores y descubribilidad, con Análisis de mercado del libro y con Ética y privacidad de datos.
+
+**Evidencia sugerida:** Inventario de diez fuentes con tipo, cobertura, fecha, costo, limitaciones y uso posible.
+
 ## Propósito
 Construir una competencia utilizable sobre **Fuentes de datos editoriales**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

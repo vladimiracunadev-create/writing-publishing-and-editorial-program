@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+Los riesgos de una editorial son financieros, legales, de calidad y de imagen. La clase enseña a listarlos, estimar su probabilidad e impacto y definir qué hacer: evitar, reducir, trasladar o aceptar. Ejemplo: publicar una biografía sin verificar hechos expone a reclamaciones y daña la confianza. La reputación se construye con coherencia y se pierde con rapidez. Lo habitual es no revisar el mapa de riesgos. Se conecta con Crisis: errores, retiradas y fe de erratas.
+
+**Evidencia sugerida:** Matriz de riesgos con probabilidad, impacto, responsable y medida para cada uno.
+
 ## Propósito
 Construir una competencia utilizable sobre **Riesgo editorial y reputación**, dentro de la parte «La editorial como empresa», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Puedes editar de principio a fin una pieza especializada? Se entrega un manual técnico o una unidad educativa completa: análisis de público, estructura, texto revisado, apoyos gráficos, glosario, evaluación o pruebas de uso y ficha de verificación de datos. Criterio de aceptación: una persona del público objetivo logra realizar la tarea o responder la evaluación sin ayuda, y cada dato crítico tiene fuente. Integra Edición educativa: currículo, aula y evaluación, Edición técnica: manuales y documentación y Edición de libros para personas con discapacidad.
+
+**Evidencia sugerida:** Pieza completa con prueba de uso, ficha de verificación y glosario
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: manual técnico o texto educativo completo**, dentro de la parte «Edición educativa, técnica y especializada», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

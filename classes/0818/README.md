@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo gana dinero una editorial y con quién? La clase describe los modelos principales: edición tradicional que asume el riesgo, servicios a autores, edición por encargo, venta directa, suscripción y derechos subsidiarios. Cada uno define de dónde viene el ingreso, quién asume el riesgo y qué recursos necesita. Ejemplo: una editorial que vive de encargos institucionales tiene ingresos más predecibles que una que depende de novedades. Lo que cuesta es describir el modelo con precisión en vez de con eslóganes. Prepara Plan editorial y de catálogo y Plan de negocio editorial.
+
+**Evidencia sugerida:** Descripción de una página del modelo de negocio con clientes, ingresos, riesgos y recursos clave.
+
 ## Propósito
 Construir una competencia utilizable sobre **Modelo de negocio editorial**, dentro de la parte «La editorial como empresa», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

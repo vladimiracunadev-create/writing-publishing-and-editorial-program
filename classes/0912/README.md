@@ -6,6 +6,12 @@
 
 **Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se profesionalizó la edición en el Renacimiento. Se estudia la figura de Aldo Manuzio en Venecia: ediciones de clásicos, formato pequeño y manejable, tipos más legibles, cuidado filológico y un equipo de colaboradores. Un ejemplo: un libro en formato de bolsillo para llevar a pasear, precedente del libro portátil. Cuesta distinguir el mérito personal de las condiciones de su ciudad y de su mercado. Se relaciona con Tipografía, diseño y producción física y con Corrección y edición profesional, además de ser un antecedente de Libro de bolsillo y revolución del paperback.
+
+**Evidencia sugerida:** Ficha del trabajo editorial de Manuzio con tres decisiones de formato y de texto, y su efecto.
+
 ## Propósito
 Construir una competencia utilizable sobre **Edición renacentista y Aldo Manuzio**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

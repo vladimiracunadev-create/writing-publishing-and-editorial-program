@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Quien compra y quien lee un libro infantil no son la misma persona. La clase trata cómo dirigirse a madres, padres, docentes y bibliotecarios, y a la vez cuidar lo que ven los niños. Ejemplo: ofrecer fichas de actividades para el aula junto al libro. Se tiene especial cuidado con la privacidad de menores y con las normas sobre publicidad dirigida a ellos, que dependen de la ley aplicable. Lo difícil es mostrar el valor sin infantilizar. Se une con Psicología del lector (parte 34).
+
+**Evidencia sugerida:** Plan para adultos mediadores con guía didáctica, materiales para aula y política de privacidad con menores.
+
 ## Propósito
 Construir una competencia utilizable sobre **Marketing de literatura infantil**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

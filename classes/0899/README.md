@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+En no ficción, el autor vende también su credibilidad. La clase enseña a construir autoridad con artículos, charlas, entrevistas, cursos y recursos útiles, y a vincular el libro con esa presencia. Ejemplo: un autor de finanzas personales ofrece una guía gratuita y usa el libro como profundización. Se cuidan la exactitud y la humildad: la autoridad se pierde con un error. No se prometen resultados al lector. Se une con Investigación para no ficción (parte 33) y con Artículos, ensayo y no ficción (parte 12).
+
+**Evidencia sugerida:** Plan de autoridad con tres contenidos de apoyo, tres plataformas de presencia y tema de cada uno.
+
 ## Propósito
 Construir una competencia utilizable sobre **Marketing de no ficción y autoridad**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

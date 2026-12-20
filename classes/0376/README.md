@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se participa en certámenes, convocatorias y becas de manera informada. Se aprende a leer las bases (género, extensión, inéditos, plazos, derechos cedidos, jurado), a preparar el material y a llevar un calendario de envíos. Un ejemplo: una convocatoria que pide obra inédita y cede derechos de primera edición exige comprobar compatibilidad con otras presentaciones. Cuesta leer con cuidado las cláusulas y aceptar que la mayoría de los envíos no resulta seleccionada. Se une a Autor profesional y negocio y a Propiedad intelectual y derechos; las bases cambian, por lo que se debe verificar vigencia.
+
+**Evidencia sugerida:** Calendario anual de envíos con bases resumidas de cinco convocatorias y cláusulas de derechos señaladas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Concursos, convocatorias y becas**, dentro de la parte «Escritura avanzada y voz propia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

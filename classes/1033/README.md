@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Quién puede disfrutar la obra? La accesibilidad incorpora subtítulos, subtitulado para personas sordas, audiodescripción, interpretación en lengua de señas y espacios adaptados. La clase enseña a planificarlos desde el inicio y a trabajar con personas especialistas. Ejemplo: guion de audiodescripción de una escena sin diálogo. Cuesta presupuestar tarde. Se vincula con Edición de libros para personas con discapacidad, con Presupuestos audiovisuales y escénicos y con Producción de teatro: sala, gira y público.
+
+**Evidencia sugerida:** Plan de accesibilidad con medios, responsables y coste estimado
+
 ## Propósito
 Construir una competencia utilizable sobre **Accesibilidad en escena y pantalla: subtítulos y audiodescripción**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

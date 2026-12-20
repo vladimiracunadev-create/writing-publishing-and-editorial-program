@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+El sitio web es la casa propia del libro y del autor. La clase enseña qué debe tener: página de cada libro, enlaces de compra, biografía, contacto y suscripción. SEO es el conjunto de prácticas que ayudan a que una página aparezca en buscadores: títulos claros, textos útiles, datos estructurados y velocidad. Ejemplo: una página de libro con sinopsis, reseñas verificables y enlaces a varias tiendas. Los algoritmos cambian. Se vincula con Metadatos, identificadores y descubribilidad (parte 27).
+
+**Evidencia sugerida:** Página de libro publicada o maquetada con metadatos, textos optimizados y lista de verificación de SEO.
+
 ## Propósito
 Construir una competencia utilizable sobre **Sitio web y SEO**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

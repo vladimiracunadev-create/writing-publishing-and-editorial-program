@@ -6,6 +6,12 @@
 
 **Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
 
+## Qué se estudia en esta clase
+
+Responde a quién ha guardado el conocimiento y cómo se ha organizado. Recorre bibliotecas antiguas, monásticas, universitarias, nacionales, populares y digitales, y los criterios para reunir, catalogar y prestar. Un ejemplo: una biblioteca pública permite el acceso a lectores que no pueden comprar libros. Cuesta evitar el relato de un único gran incendio, porque la pérdida del saber fue gradual y compleja. Se une a Bibliotecología, catalogación y preservación, a Scriptoria, copistas y bibliotecas medievales y a Metadatos, identificadores y descubribilidad.
+
+**Evidencia sugerida:** Línea de tiempo comparada de cinco tipos de biblioteca con función, público y modo de organización.
+
 ## Propósito
 Construir una competencia utilizable sobre **Historia de las bibliotecas**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

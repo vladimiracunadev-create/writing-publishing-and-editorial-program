@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md)
 
+## Qué se estudia en esta clase
+
+La novela histórica pide exactitud en el fondo y libertad en la trama. La clase muestra cómo documentar época, lugar, oficios, objetos, lenguaje y mentalidades, y cómo decidir qué inventar y qué no. Ejemplo: saber qué se comía, cómo se viajaba y qué se sabía de medicina en un año preciso, aunque solo aparezcan en dos frases. El riesgo es el anacronismo y también el exceso de erudición que ahoga la historia. Se une con Preguntas de investigación y con lo visto en Narrativa, storytelling y personajes (parte 7).
+
+**Evidencia sugerida:** Cuaderno de época con cronología, glosario de términos, escenarios y lista de licencias creativas declaradas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Documentación para novela histórica**, dentro de la parte «Investigación y documentación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

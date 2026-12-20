@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
 
+## Qué se estudia en esta clase
+
+Los autores centrales sostienen el catálogo y también la identidad de la casa. La clase trata cómo cuidar la relación: comunicación regular, transparencia en liquidaciones, planificación de obra y manejo de expectativas. Ejemplo: una reunión anual con un autor para revisar ventas y proyectos evita sorpresas. Cuesta decir que una obra no está lista. Las promesas se hacen por escrito y se cumplen. Se une con Negociación con autores, agentes y distribuidores y con Anticipos y regalías de la parte 37.
+
+**Evidencia sugerida:** Plan de relación con tres autores clave con calendario de contacto, compromisos y riesgos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Gestión de autores clave y relaciones de largo plazo**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

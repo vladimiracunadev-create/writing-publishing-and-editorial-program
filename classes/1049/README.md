@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Qué pasa cuando la imagen cuenta tanto como el texto? En un álbum ilustrado se coordinan texto, imagen, paginación y ritmo de lectura. La clase enseña el maquetado de 32 páginas como unidad habitual, la relación con ilustradores y la gestión de originales y derechos. Ejemplo: planificar un libro con una maqueta a lápiz. Cuesta dar cabida a la visión del ilustrador sin perder coherencia. Se une a Guion de cómic y novela gráfica, a Edición para lectura inicial y alfabetización y a Tipografía, diseño y producción física.
+
+**Evidencia sugerida:** Maqueta de álbum con paginación, texto por página y notas para ilustración
+
 ## Propósito
 Construir una competencia utilizable sobre **Edición de libros ilustrados y álbumes**, dentro de la parte «Edición educativa, técnica y especializada», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

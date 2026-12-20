@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+Las editoriales independientes eligen caminos muy distintos: catálogos de autor, de nicho, cooperativos, de traducción o de proximidad. La clase analiza modelos desde su estructura, sin tratarlos como recetas, y pregunta qué los sostiene: público fiel, financiamiento, bajo costo fijo o alianzas. Ejemplo: una casa pequeña que vive de traducciones con ayudas y venta directa. Lo difícil es separar el caso del relato épico. Se compara con Modelo de negocio editorial.
+
+**Evidencia sugerida:** Análisis comparativo de tres editoriales independientes con modelo, fuentes de ingreso y riesgos, con fuentes citadas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Editorial independiente: casos y modelos**, dentro de la parte «La editorial como empresa», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

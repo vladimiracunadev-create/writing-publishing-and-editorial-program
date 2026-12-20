@@ -6,6 +6,12 @@
 
 **Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo surgieron los grandes grupos y sellos prestigiosos. Se estudia la construcción de catálogos de autor, la figura del editor como descubridor, la profesionalización de los agentes literarios y la concentración en conglomerados. Un ejemplo: una casa que apuesta por un autor desconocido y lo acompaña durante años forma un fondo valioso. Cuesta separar el mito del editor genial de las condiciones económicas de su éxito. Se vincula con Editorial tradicional y cargos, con La editorial como empresa y con Economía de la industria del libro.
+
+**Evidencia sugerida:** Estudio de caso de una casa editorial del siglo XX con fundación, catálogo, estrategia y fuentes.
+
 ## Propósito
 Construir una competencia utilizable sobre **Edición en el siglo XX: grandes casas**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

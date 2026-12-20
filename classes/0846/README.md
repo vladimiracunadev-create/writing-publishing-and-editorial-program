@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
 
+## Qué se estudia en esta clase
+
+Dirigir exige comparar lo previsto con lo real y reaccionar. La clase enseña a seguir el presupuesto por título y por área, a analizar desviaciones, a reasignar recursos y a informar con claridad. Ejemplo: un sobrecosto de impresión se compensa con un recorte de tirada en otro título, con aprobación explícita. Lo difícil es distinguir una desviación puntual de un cambio estructural. Se apoya en Presupuesto anual de la parte 37 y alimenta Indicadores de gestión y tablero directivo.
+
+**Evidencia sugerida:** Informe de control con presupuesto, real, desviaciones explicadas y decisiones tomadas para un trimestre.
+
 ## Propósito
 Construir una competencia utilizable sobre **Gestión de presupuestos y control de gestión**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

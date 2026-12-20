@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se escribe para vender o informar en pocos segundos? La clase analiza spot, video institucional y contenido de marca: un mensaje, un público, un gancho y una acción final. Explica el briefing, la revisión por el cliente y los límites de lo permitido en publicidad, que dependen de la normativa de cada país. Ejemplo: guion de 30 segundos para una librería de barrio. Cuesta contar con claridad sin exagerar. Se enlaza con Marketing del libro y comunidad y con Edición institucional y corporativa.
+
+**Evidencia sugerida:** Guion de spot de 30 segundos con briefing, mensaje único y versión de 15
+
 ## Propósito
 Construir una competencia utilizable sobre **Guion publicitario y de contenido corporativo**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

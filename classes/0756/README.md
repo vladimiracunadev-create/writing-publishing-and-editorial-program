@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md)
 
+## Qué se estudia en esta clase
+
+El dossier reúne en un solo lugar lo que sabes, de dónde lo sabes y lo que falta. La clase enseña su estructura: pregunta, método, fuentes ordenadas, hallazgos, contradicciones, vacíos y decisiones. Ejemplo: un editor que recibe un libro de no ficción pide el dossier para comprobar los pasajes dudosos sin llamar al autor. Lo que suele costar es seleccionar y sintetizar en vez de volcar todo. Se alimenta de Gestión de notas y bibliografía y de Verificación de datos y cifras, y prepara el Proyecto: dossier de investigación para un libro.
+
+**Evidencia sugerida:** Dossier de seis a diez páginas con índice, hallazgos y lista de vacíos pendientes.
+
 ## Propósito
 Construir una competencia utilizable sobre **Dossier de documentación**, dentro de la parte «Investigación y documentación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

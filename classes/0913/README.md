@@ -6,6 +6,12 @@
 
 **Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo la imprenta alimentó los conflictos religiosos y políticos del siglo XVI. Se ve cómo la Reforma usó panfletos y traducciones, cómo las autoridades respondieron con licencias, control previo y listas de libros prohibidos, y cómo los impresores se adaptaron. Un ejemplo: un impresor que publica un sermón polémico se arriesga a multas o cierre. Cuesta evitar el relato simple de libertad contra opresión, porque ambos bandos usaron el control. Se conecta con Historia de la censura y del índice y con La Biblia y los textos sagrados como objeto histórico-literario.
+
+**Evidencia sugerida:** Cronología comentada de cinco episodios de impresión y control con fuente y consecuencia de cada uno.
+
 ## Propósito
 Construir una competencia utilizable sobre **Libro, Reforma y censura**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Qué hace especial a un libro de derecho? La exactitud de la cita, la actualización y la trazabilidad de la norma. La clase trata la edición de códigos, compilaciones, doctrina y jurisprudencia, con sistemas de citación, concordancias, versiones consolidadas y fechas de vigencia. Ejemplo: indicar la fecha de actualización de una edición anotada. Cuesta distinguir el texto oficial de la compilación comentada. Un libro editado no es asesoría legal. Se une a Edición médica y sanitaria por la exigencia de actualización y a Citas y referencias de la parte de investigación.
+
+**Evidencia sugerida:** Plantilla de ficha de norma con fuente oficial, versión y fecha de consulta
+
 ## Propósito
 Construir una competencia utilizable sobre **Edición jurídica y legislativa**, dentro de la parte «Edición educativa, técnica y especializada», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

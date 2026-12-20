@@ -6,6 +6,12 @@
 
 **Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo el libro barato y portátil amplió el público. Se estudian los formatos económicos, la venta en quioscos y estaciones, la edición en rústica de gran tirada y colecciones que llevaron los clásicos y la novedad a más lectores. Un ejemplo: un título conocido sale en rústica a un precio bajo y llega a nuevas audiencias. Cuesta distinguir popularización de pérdida de calidad, un debate recurrente. Se conecta con Edición moderna: colecciones y bolsillo, con Edición en el siglo XX: grandes casas y con Cadena de suministro, distribución y ventas.
+
+**Evidencia sugerida:** Ficha de un sello de bolsillo con formato, precio relativo, canales de venta y catálogo inicial.
+
 ## Propósito
 Construir una competencia utilizable sobre **Libro de bolsillo y revolución del paperback**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

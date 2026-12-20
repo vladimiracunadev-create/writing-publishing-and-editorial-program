@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo llega un audiolibro al oyente? La clase describe los canales: tiendas, suscripciones, bibliotecas, plataformas propias y venta directa, y cómo se reparte el ingreso en cada modelo. Verás qué géneros y duraciones suelen funcionar y por qué un catálogo en español tiene condiciones distintas de uno en inglés. Las políticas y porcentajes de cada plataforma cambian, hay que verificar su vigencia. Un ejemplo es comparar si un título conviene en exclusiva o en varios canales. Prepara Costos y modelos de negocio y Metadatos y archivos de audio.
+
+**Evidencia sugerida:** Cuadro comparativo de tres plataformas con condiciones, formato exigido y fecha de consulta.
+
 ## Propósito
 Construir una competencia utilizable sobre **Mercado y plataformas de audiolibros**, dentro de la parte «Audiolibro y oralidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

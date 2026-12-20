@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Un dossier de prensa reúne lo que un periodista necesita: ficha del libro, sinopsis, biografía, imágenes, citas verificables, contacto. La nota de prensa anuncia una novedad con un titular claro y datos útiles en el primer párrafo. Ejemplo: enviar una nota que explica por qué el libro importa esta semana. Lo difícil es escribir como noticia y no como publicidad. Se verifican todos los datos antes de enviar. Se conecta con Periodismo (parte 11) y con Relaciones con medios y reseñistas.
+
+**Evidencia sugerida:** Dossier de prensa de dos páginas y nota de prensa de una página con datos verificados.
+
 ## Propósito
 Construir una competencia utilizable sobre **Dossier de prensa y nota de prensa**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿De dónde viene el libro que se escucha? La clase recorre la tradición oral, la lectura en voz alta, las grabaciones para personas ciegas, los discos y casetes, el paso al formato digital y el crecimiento en plataformas. El hilo central es que cada soporte cambió quién escuchaba, dónde y cuánto duraba una obra. Un ejemplo: las lecturas para personas con discapacidad visual mostraron que escuchar es una forma plena de leer. Lo que cuesta es no tomar el audiolibro como invento reciente. Se conecta con Mercado y plataformas de audiolibros e Historia del libro y de la edición (parte 41).
+
+**Evidencia sugerida:** Línea de tiempo comentada con diez hitos del audiolibro y la fuente de cada uno.
+
 ## Propósito
 Construir una competencia utilizable sobre **Historia del audiolibro**, dentro de la parte «Audiolibro y oralidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

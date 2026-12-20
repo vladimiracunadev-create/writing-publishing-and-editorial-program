@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
 
+## Qué se estudia en esta clase
+
+Crecer o sobrevivir puede exigir aliarse. La clase presenta tipos de alianza: coedición, distribución compartida, adquisición de un sello, fusión. Enseña a evaluar compatibilidad de catálogos, cultura y cifras, y a planificar la integración. Ejemplo: comprar un sello pequeño con fondo valioso pero equipo sin relevo. Se revisan derechos y contratos antes de cerrar y no es asesoría legal. Lo difícil es integrar culturas. Se vincula con Alianzas, coediciones y distribución de la parte 37.
+
+**Evidencia sugerida:** Evaluación de una alianza o adquisición con análisis de compatibilidad, riesgos y plan de integración.
+
 ## Propósito
 Construir una competencia utilizable sobre **Alianzas, coediciones y fusiones**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

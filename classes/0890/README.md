@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Las redes sirven para mostrar el libro, conversar con lectores y construir presencia, no solo para anunciar. La clase enseña a elegir una o dos plataformas según el público, a definir qué se publica, con qué frecuencia y con qué tono, y a no depender de una sola cuenta. Ejemplo: compartir fragmentos, procesos de escritura y recomendaciones, no solo enlaces de compra. Las normas y alcances de cada red cambian. Lo habitual es abandonar a las pocas semanas. Se conecta con Newsletter y marketing de correo.
+
+**Evidencia sugerida:** Plan de contenidos de un mes con plataforma elegida, tipos de publicación, frecuencia y objetivo.
+
 ## Propósito
 Construir una competencia utilizable sobre **Redes sociales para libros**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

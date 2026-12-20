@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md)
 
+## Qué se estudia en esta clase
+
+Sin un sistema, las notas se pierden y las citas no se encuentran. La clase propone un método sencillo: una ficha por fuente, notas de lectura que separan cita literal, paráfrasis y comentario propio, y una bibliografía que crece a la vez. Un ejemplo: cada nota lleva el código de la fuente y la página, de modo que se puede volver a ella en un minuto. Lo que suele fallar es mezclar lo copiado con lo pensado. Prepara el trabajo con Zotero y gestores de referencias y con Citas, paráfrasis y plagio.
+
+**Evidencia sugerida:** Archivo de notas de diez fuentes, con ficha, código de fuente, página y distinción cita, paráfrasis y comentario.
+
 ## Propósito
 Construir una competencia utilizable sobre **Gestión de notas y bibliografía**, dentro de la parte «Investigación y documentación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

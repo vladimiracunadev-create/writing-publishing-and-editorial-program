@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Qué cambia cuando el público es una lente? La cámara captura detalles mínimos, así que el gesto se reduce y el pensamiento se vuelve visible; además se filma fuera de orden y con repeticiones. La clase aborda continuidad, tamaño de plano, texto con marcas y trabajo con el equipo. Ejemplo: repetir un diálogo en plano general y primer plano con dos escalas distintas. Cuesta mantener la verdad en la décima toma. Contrasta con Actuación para teatro: voz, cuerpo y texto y se vincula con Dirección cinematográfica: decupaje y puesta en cámara.
+
+**Evidencia sugerida:** Dos tomas de la misma escena en planos distintos con análisis de escala
+
 ## Propósito
 Construir una competencia utilizable sobre **Actuación para cámara**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

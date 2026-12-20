@@ -6,6 +6,12 @@
 
 **Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo el libro digital cambió la producción y la venta. Se explican los formatos y lectores electrónicos, el papel de las grandes tiendas en línea, la política de precios, los cambios en la lectura y la convivencia con el papel. Un ejemplo: una novela se publica en papel y en digital con el mismo texto y precios distintos. Cuesta evitar pronósticos extremos, como la desaparición del papel, que no se cumplieron. Se une a Digital publishing, EPUB y accesibilidad, a Metadatos, identificadores y descubribilidad y a Autopublicación y plataformas; las políticas comerciales requieren verificar vigencia.
+
+**Evidencia sugerida:** Resumen comparativo entre libro impreso y digital con costos, distribución, ventajas y límites, con fecha de consulta.
+
 ## Propósito
 Construir una competencia utilizable sobre **Edición digital y Kindle**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

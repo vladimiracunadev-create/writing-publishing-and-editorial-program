@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
 
+## Qué se estudia en esta clase
+
+El comité es el órgano donde se decide qué se publica. La clase trata su composición, la frecuencia, los criterios de evaluación, cómo se presentan los títulos, cómo se vota y cómo se registran las decisiones y los desacuerdos. Ejemplo: una ficha común para que todos juzguen lo mismo y un acta con razones. Lo habitual es que el gusto del más influyente domine. Se pactan reglas para evitar conflictos de interés. Se une con Gobernanza y toma de decisiones de la parte 37 y con Gestión de portafolio de títulos y colecciones.
+
+**Evidencia sugerida:** Reglamento del comité con composición, criterios, procedimiento de voto y modelo de acta.
+
 ## Propósito
 Construir una competencia utilizable sobre **Comité editorial: diseño, reglas y decisiones**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

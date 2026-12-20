@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo escriben varias personas una misma obra sin perder la voz común? La clase describe la sala como método: discusión de arcos, reparto de episodios, lectura de borradores y decisiones registradas. Explica roles típicos (jefatura de guion, guionistas, asistentes) y reglas para dar y recibir notas. Ejemplo: una sesión de dos horas para fijar la escaleta de un episodio. Cuesta separar la idea de quien la propone. Depende de Guion de series: biblia y arco de temporada y se completa con Showrunner: rol y responsabilidades y Ética en el set y la sala de ensayo.
+
+**Evidencia sugerida:** Acta de una sesión de sala con decisiones, responsables y escaleta resultante
+
 ## Propósito
 Construir una competencia utilizable sobre **Sala de guionistas y trabajo colaborativo**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

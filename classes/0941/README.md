@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se reparte el dinero a lo largo de la cadena del libro. Se estudia el precio de tapa y su distribución entre autor, editorial, distribución, librería, impresión e impuestos, junto con la concentración, la consignación y las devoluciones. Un ejemplo: un libro vendido en consignación obliga a la editorial a asumir el riesgo de devolución. Cuesta que los porcentajes varían por país, acuerdo y canal, y no deben tomarse como regla universal. Se une a Cadena de suministro, distribución y ventas, a La editorial como empresa y a Edición en el siglo XX: grandes casas.
+
+**Evidencia sugerida:** Diagrama de reparto del precio de un libro con supuestos explícitos y fuente de cada porcentaje.
+
 ## Propósito
 Construir una competencia utilizable sobre **Economía de la industria del libro**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

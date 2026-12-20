@@ -6,6 +6,12 @@
 
 **Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo era el libro impreso en sus primeras décadas. Los incunables, impresos antes de 1501, imitaban el manuscrito, con ornamentos añadidos a mano, y los impresores eran a la vez técnicos, empresarios y a veces editores. Un ejemplo: un taller financiaba una tirada y debía venderla rápido para no quebrar. Cuesta ver que la imprenta no fue éxito inmediato, sino negocio arriesgado con muchas quiebras. Se enlaza con La editorial como empresa, que trata esos mismos dilemas de capital, y con Edición renacentista y Aldo Manuzio.
+
+**Evidencia sugerida:** Análisis de un incunable consultado en línea con datos de impresor, lugar, formato y rasgos heredados del manuscrito.
+
 ## Propósito
 Construir una competencia utilizable sobre **Incunables y primeros impresores**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

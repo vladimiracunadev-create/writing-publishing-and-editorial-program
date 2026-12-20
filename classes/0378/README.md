@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo seguir escribiendo y enviando después de un no. La idea central es que el rechazo es información incompleta y parte normal del circuito: puede deberse al texto, al momento, a la línea de la editorial o a la lectura de una sola persona. Un ejemplo: un autor lleva un registro de envíos, espera un plazo prudente, analiza si hubo comentarios y ajusta lo que corresponda antes del siguiente. Cuesta separar el valor personal del resultado. Se vincula con Cómo leer y usar una devolución editorial, con Disciplina de proyecto largo y con Concursos, convocatorias y becas.
+
+**Evidencia sugerida:** Registro de envíos con respuestas, aprendizajes y un protocolo personal para tras un rechazo.
+
 ## Propósito
 Construir una competencia utilizable sobre **Gestionar el rechazo**, dentro de la parte «Escritura avanzada y voz propia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

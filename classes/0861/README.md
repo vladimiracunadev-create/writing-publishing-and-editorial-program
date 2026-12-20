@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
 
+## Qué se estudia en esta clase
+
+¿Qué ocurre si la persona clave se va? La clase enseña a documentar procesos y relaciones, a formar relevos, a definir quién sustituye a quién y a conservar contratos, archivos y claves en un lugar seguro. Ejemplo: un manual de contactos y procesos permitió que una editorial continuara tras la salida de su gerente. Cuesta documentar lo que se hace de memoria. Se une con Política de calidad editorial y procesos y con Gobernanza de datos y metadatos en la organización.
+
+**Evidencia sugerida:** Plan de continuidad con puestos críticos, relevos, documentación esencial y respaldo de accesos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Sucesión, continuidad y gestión del conocimiento**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

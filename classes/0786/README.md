@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+Las plataformas exigen parámetros técnicos para aceptar un archivo: formato, nivel de volumen, ruido de fondo, silencios al inicio y fin, y estructura de capítulos. La clase explica qué mide cada requisito y cómo comprobarlo con un analizador. ACX es un caso conocido, pero las especificaciones cambian y hay que verificarlas en la fuente oficial. Ejemplo: un archivo rechazado por ruido de fondo se corrige con mejor registro, no con más filtros. Se conecta con Grabación, edición y masterización y con Metadatos y archivos de audio.
+
+**Evidencia sugerida:** Informe de verificación técnica de un archivo contra los requisitos de una plataforma, con fecha.
+
 ## Propósito
 Construir una competencia utilizable sobre **Estándares técnicos de entrega (ACX y otros)**, dentro de la parte «Audiolibro y oralidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -6,6 +6,12 @@
 
 **Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se amplió el público lector. Se estudia el auge de periódicos, gacetas y folletines, las bibliotecas de préstamo, la ampliación de la escuela y el cruce entre prensa y literatura, con novelas publicadas por entregas. Un ejemplo: un lector espera cada semana el nuevo capítulo de una novela en el periódico. Cuesta medir la alfabetización con datos de épocas en que no se registraba. Se relaciona con Periodismo y con Industrialización del libro, que aporta la maquinaria, y con Historia de los derechos de autor.
+
+**Evidencia sugerida:** Informe breve sobre un folletín o periódico del periodo con público, formato, precio y modo de lectura.
+
 ## Propósito
 Construir una competencia utilizable sobre **Del siglo XVIII al XIX: prensa y alfabetización**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo usar la hoja de cálculo como herramienta diaria. Se practican tablas ordenadas, fórmulas de suma, promedio y porcentaje, tablas dinámicas, filtros, validación de datos y buenas prácticas de nombres y control de versiones. Un ejemplo: una tabla dinámica resume las ventas por género y mes en segundos. Cuesta la limpieza de datos: celdas mezcladas, fechas en texto, duplicados. Se vincula con Software y producción editorial, con Indicadores de ventas y rotación y con Visualización de datos editoriales.
+
+**Evidencia sugerida:** Libro de cálculo con datos limpios, cinco fórmulas explicadas, una tabla dinámica y una hoja de documentación.
+
 ## Propósito
 Construir una competencia utilizable sobre **Hojas de cálculo para editores**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

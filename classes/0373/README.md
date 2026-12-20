@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se dialoga con otros textos de manera legítima. Distingue la alusión, la cita, la parodia, el pastiche, la reescritura y el plagio, y explica por qué la frontera depende de la intención, del grado de transformación y de la ley aplicable; no es asesoría legal. Un ejemplo: reescribir un mito desde el punto de vista de un personaje secundario es una tradición; copiar páginas sin atribución no lo es. Cuesta decidir cuándo una referencia se vuelve dependencia. Se enlaza con Influencias y diálogo con la tradición, con Propiedad intelectual y derechos y con Intertextualidad y teoría del canon.
+
+**Evidencia sugerida:** Texto propio con tres formas de intertexto señaladas y fuentes citadas correctamente.
+
 ## Propósito
 Construir una competencia utilizable sobre **Intertextualidad, cita y apropiación**, dentro de la parte «Escritura avanzada y voz propia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

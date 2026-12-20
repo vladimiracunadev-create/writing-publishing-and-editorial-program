@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+Decidir qué libro publicar combina criterio literario, mercado y cuentas. La clase presenta una ficha de viabilidad: valor del texto, público, competencia, costo, precio estimado, ventas razonables y riesgos. Ejemplo: un ensayo excelente para un público muy pequeño puede publicarse con tirada corta y coedición, o no publicarse. Lo habitual es sobreestimar las ventas. La ficha obliga a escribir los supuestos. Usa Plan editorial y de catálogo y prepara Costos de producción de un libro.
+
+**Evidencia sugerida:** Ficha de viabilidad completa de tres títulos con decisión y supuestos de ventas justificados.
+
 ## Propósito
 Construir una competencia utilizable sobre **Selección de títulos y análisis de viabilidad**, dentro de la parte «La editorial como empresa», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

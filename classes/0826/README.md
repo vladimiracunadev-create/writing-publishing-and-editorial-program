@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+El presupuesto traduce el plan editorial a cifras: ingresos esperados, costos por título y gastos generales. La clase enseña a construirlo desde los títulos hacia arriba, a incluir reservas y a revisarlo cada trimestre. Ejemplo: si una novedad vende menos de lo previsto, se recalcula cuánto hay para la siguiente. Lo difícil es resistir la tentación de ajustar los números a la meta. Se alimenta de Plan editorial y de catálogo y de Costos de producción de un libro. Informa Indicadores clave de una editorial (KPI).
+
+**Evidencia sugerida:** Presupuesto anual por título y por mes con supuestos escritos y reserva de contingencia.
+
 ## Propósito
 Construir una competencia utilizable sobre **Presupuesto anual**, dentro de la parte «La editorial como empresa», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

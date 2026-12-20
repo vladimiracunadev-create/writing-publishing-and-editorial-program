@@ -1,0 +1,406 @@
+{
+ "parte": 37,
+ "resumen": "Aprendes a ver una editorial como empresa: modelo, costos, precios, caja, impuestos, riesgos y equipo, hasta formular un plan de negocio con números coherentes.",
+ "trata": [
+  "Este bloque trata de la editorial como organización que debe sostenerse económicamente sin perder su criterio editorial. Un catálogo bonito que no paga sus cuentas se cierra; una editorial que solo mira cifras pierde lo que la hace valiosa. Aquí aprenderás a poner ambas cosas en la misma conversación: qué publicar, cuánto cuesta, cómo se financia y qué riesgos se corren.",
+  "La primera parte cubre el modelo de negocio, el plan de catálogo, la selección de títulos, los costos de producción, el precio y los márgenes, el punto de equilibrio y la tirada, el flujo de caja, los anticipos y regalías, el presupuesto anual y el inventario con devoluciones. Cada clase usa cálculos sencillos que puedes reproducir en una hoja de cálculo.",
+  "La segunda parte trata impuestos y obligaciones, financiamiento, alianzas y coediciones, proveedores, gestión de proyectos, indicadores, gobierno de decisiones, riesgo y reputación, crisis y errores, modelos de editorial independiente, la microeditorial, los equipos y el plan de negocio. Termina con el proyecto de plan de negocio de una editorial.",
+  "El bloque no promete rentabilidad ni sustituye a un contador o abogado. Enseña a razonar con supuestos explícitos y a revisar el plan cuando la realidad lo contradice. Las cifras de los ejemplos son hipotéticas y sirven para practicar el método, no como referencia de mercado."
+ ],
+ "lugar": [
+  "Este bloque llega después de Editorial tradicional y cargos (parte 21), porque para pensar el negocio hay que conocer las funciones de la organización, y de Autor profesional y negocio (parte 22), que enseña la economía desde el lado del autor. También usa lo visto en Autopublicación y plataformas online (parte 23) para comparar caminos.",
+  "Da por sabido que conoces las etapas de producción de un libro y que sabes hacer cuentas básicas y usar una hoja de cálculo. No exige formación contable; los conceptos financieros se explican con ejemplos.",
+  "Habilita Dirección y gerencia editorial (parte 38), que añade liderazgo y estrategia a este marco, Cadena de suministro, distribución y ventas (parte 39), que detalla cómo el libro llega al lector, y Datos, analítica y economía editorial (parte 42), que profundiza en medición. También sirve a Carrera, innovación y proyecto final (parte 50)."
+ ],
+ "prerrequisitos": [
+  21,
+  22,
+  23
+ ],
+ "antes": [
+  "Necesitas una hoja de cálculo y la disposición a trabajar con números pequeños y claros. Elige una editorial real o imaginaria, con un catálogo de unos diez títulos, y úsala como caso de todo el bloque. Reúne cotizaciones reales de imprenta, o estimaciones razonadas, para que tus costos tengan origen.",
+  "Mantén tres hábitos: escribir cada supuesto en una celda aparte, separar lo que sabes de lo que estimas y fechar los datos externos. Usa las plantillas del repositorio para presupuestos y fichas de título. Si usas IA para proyectar o redactar, declara su uso con la plantilla de declaración de uso de IA y comprueba los cálculos tú mismo, porque puede equivocarse con las cuentas."
+ ],
+ "fases": [
+  {
+   "nombre": "Modelo, costos y precio",
+   "desde": 1,
+   "hasta": 6,
+   "color": "amber"
+  },
+  {
+   "nombre": "Caja, contratos y control financiero",
+   "desde": 7,
+   "hasta": 12,
+   "color": "blue"
+  },
+  {
+   "nombre": "Alianzas, equipos e indicadores",
+   "desde": 13,
+   "hasta": 18,
+   "color": "green"
+  },
+  {
+   "nombre": "Modelos, emprendimiento y plan",
+   "desde": 19,
+   "hasta": 24,
+   "color": "violet"
+  }
+ ],
+ "clases": [
+  {
+   "t": "Modelo de negocio editorial",
+   "d": "¿Cómo gana dinero una editorial y con quién? La clase describe los modelos principales: edición tradicional que asume el riesgo, servicios a autores, edición por encargo, venta directa, suscripción y derechos subsidiarios. Cada uno define de dónde viene el ingreso, quién asume el riesgo y qué recursos necesita. Ejemplo: una editorial que vive de encargos institucionales tiene ingresos más predecibles que una que depende de novedades. Lo que cuesta es describir el modelo con precisión en vez de con eslóganes. Prepara Plan editorial y de catálogo y Plan de negocio editorial.",
+   "e": "Descripción de una página del modelo de negocio con clientes, ingresos, riesgos y recursos clave."
+  },
+  {
+   "t": "Plan editorial y de catálogo",
+   "d": "El plan editorial responde qué se publicará, cuándo y por qué. La clase enseña a construir un catálogo con líneas, colecciones y calendario, equilibrando títulos que sostienen el flujo de caja con apuestas de mayor riesgo. Ejemplo: una colección de narrativa corta y otra de ensayo local, con tres novedades por trimestre. Lo difícil es decir que no a un buen libro que no encaja. Se relaciona con Selección de títulos y análisis de viabilidad y con Presupuesto anual.",
+   "e": "Plan editorial de doce meses con líneas, títulos, fechas y justificación de cada colección."
+  },
+  {
+   "t": "Selección de títulos y análisis de viabilidad",
+   "d": "Decidir qué libro publicar combina criterio literario, mercado y cuentas. La clase presenta una ficha de viabilidad: valor del texto, público, competencia, costo, precio estimado, ventas razonables y riesgos. Ejemplo: un ensayo excelente para un público muy pequeño puede publicarse con tirada corta y coedición, o no publicarse. Lo habitual es sobreestimar las ventas. La ficha obliga a escribir los supuestos. Usa Plan editorial y de catálogo y prepara Costos de producción de un libro.",
+   "e": "Ficha de viabilidad completa de tres títulos con decisión y supuestos de ventas justificados."
+  },
+  {
+   "t": "Costos de producción de un libro",
+   "d": "Un libro tiene costos fijos de título, como edición, corrección, diseño y maquetación, y costos variables por ejemplar, como papel, impresión y encuadernación. La clase enseña a separarlos y a calcular el costo total y por ejemplar para distintas tiradas. Ejemplo: al duplicar la tirada, el costo por ejemplar baja porque los fijos se reparten. Lo difícil es no olvidar costos como almacenamiento y envíos. Enlaza con Precio de venta y márgenes y con Punto de equilibrio y tirada.",
+   "e": "Tabla de costos de un título con fijos, variables y costo por ejemplar en tres tiradas."
+  },
+  {
+   "t": "Precio de venta y márgenes",
+   "d": "El precio sale de lo que cuesta, de lo que el mercado acepta y de lo que se reparte con la cadena. La clase explica cómo el precio de tapa se divide entre librería, distribuidor, autor y editorial, y cómo se calcula el margen real. Ejemplo: con descuentos de canal altos, un precio aparentemente rentable deja poco. Los porcentajes dependen de cada acuerdo. Cuesta distinguir margen de ganancia. Se une con Costos de producción de un libro y con Cadena de suministro, distribución y ventas (parte 39).",
+   "e": "Cálculo del reparto del precio de tapa entre cuatro actores para un título y un canal."
+  },
+  {
+   "t": "Punto de equilibrio y tirada",
+   "d": "¿Cuántos ejemplares hay que vender para no perder? La clase define el punto de equilibrio como el nivel de venta donde los ingresos igualan los costos, y muestra cómo se calcula con costos fijos, costo variable y precio neto. Ejemplo: con unos costos fijos y un margen por ejemplar dados, se obtiene cuántos libros se deben vender antes de ganar. Sirve para elegir tirada, no solo para predecir. Lo difícil es aceptar que vender todo no siempre significa ganar. Prepara Flujo de caja editorial.",
+   "e": "Hoja de cálculo con punto de equilibrio de un título para tres tiradas y su análisis."
+  },
+  {
+   "t": "Flujo de caja editorial",
+   "d": "Una editorial rentable en papel puede quedarse sin dinero porque paga antes de cobrar. La clase enseña a proyectar entradas y salidas mes a mes: imprenta, honorarios, ventas con pago diferido y devoluciones. Ejemplo: un libro impreso en marzo se paga en abril, pero la distribuidora liquida meses después. Verás cómo detectar los meses de tensión. Lo habitual es confundir ganancia con dinero disponible. Se relaciona con Punto de equilibrio y tirada y con Anticipos y regalías: impacto financiero.",
+   "e": "Proyección de caja de doce meses con meses críticos marcados y opciones para cubrirlos."
+  },
+  {
+   "t": "Anticipos y regalías: impacto financiero",
+   "d": "Los anticipos adelantan dinero al autor y las regalías son el porcentaje que le corresponde por ventas. La clase muestra cómo se registran, cuándo se recuperan y cómo afectan la caja. Ejemplo: un anticipo mayor que las regalías generadas deja un saldo a favor de la editorial que quizá no se recupere. Los porcentajes y condiciones se pactan por contrato y varían. Cuesta explicar al autor un estado de cuenta. Se vincula con Autor profesional y negocio (parte 22) y con Flujo de caja editorial.",
+   "e": "Modelo de liquidación de regalías con anticipo, ventas, devoluciones y saldo para un autor."
+  },
+  {
+   "t": "Presupuesto anual",
+   "d": "El presupuesto traduce el plan editorial a cifras: ingresos esperados, costos por título y gastos generales. La clase enseña a construirlo desde los títulos hacia arriba, a incluir reservas y a revisarlo cada trimestre. Ejemplo: si una novedad vende menos de lo previsto, se recalcula cuánto hay para la siguiente. Lo difícil es resistir la tentación de ajustar los números a la meta. Se alimenta de Plan editorial y de catálogo y de Costos de producción de un libro. Informa Indicadores clave de una editorial (KPI).",
+   "e": "Presupuesto anual por título y por mes con supuestos escritos y reserva de contingencia."
+  },
+  {
+   "t": "Gestión de inventario y devoluciones",
+   "d": "Los libros guardados cuestan espacio y capital, y los que vuelven de librerías cambian las cuentas. La clase explica cómo medir existencias y rotación, qué hacer con ejemplares de baja venta, cómo funciona la consignación y cómo se provisionan las devoluciones. Ejemplo: contar como ingreso definitivo una venta en consignación sobrestima el resultado. Los términos dependen de cada acuerdo. Cuesta decidir cuándo liquidar. Se relaciona con Cadena de suministro, distribución y ventas (parte 39).",
+   "e": "Informe de inventario con rotación, ejemplares inmovilizados, provisión de devoluciones y decisión por título."
+  },
+  {
+   "t": "Impuestos y obligaciones legales",
+   "d": "Una editorial tiene obligaciones fiscales, laborales y de registro que dependen del país y de su forma jurídica. La clase da el mapa general: tipo de sociedad o actividad, impuestos sobre ventas y rentas, retenciones a autores y colaboradores, depósitos legales y registros. Ejemplo: saber qué retención aplicar al pagar regalías. Esto no es asesoría legal ni contable; se necesita un profesional local. Lo que cuesta es llevar los registros al día. Se conecta con Anticipos y regalías: impacto financiero.",
+   "e": "Calendario de obligaciones de tu país con responsable, fecha y documento, validado por un profesional."
+  },
+  {
+   "t": "Financiamiento y fondos concursables",
+   "d": "Una editorial puede financiarse con capital propio, crédito, preventas, mecenazgo y fondos públicos o privados. La clase explica cómo se evalúa cada fuente por costo, plazo y condiciones, y cómo se prepara una postulación: objetivos, presupuesto, cronograma y resultados medibles. Ejemplo: un fondo para traducción cubre parte del costo, pero exige rendición de cuentas. Las convocatorias cambian cada año. Lo difícil es depender de un solo fondo. Prepara Plan de negocio editorial.",
+   "e": "Postulación borrador a un fondo con presupuesto, cronograma, indicadores y plan de rendición de cuentas."
+  },
+  {
+   "t": "Alianzas, coediciones y distribución",
+   "d": "Ninguna editorial hace todo sola. La clase trata la coedición, el reparto de costos y derechos con otra casa, los acuerdos con distribuidores y las alianzas con instituciones. Ejemplo: dos editoriales de países distintos comparten el costo de una traducción y cada una vende en su territorio. Se pacta quién maneja derechos, plazos y liquidaciones. Lo que cuesta es poner por escrito el reparto de decisiones. Se vincula con Localización, traducción e internacionalización (parte 31).",
+   "e": "Borrador de acuerdo de coedición con costos, territorios, derechos, plazos y responsables."
+  },
+  {
+   "t": "Contratación de freelancers y proveedores",
+   "d": "Gran parte del trabajo editorial se subcontrata: corrección, traducción, diseño, ilustración, maquetación. La clase enseña a pedir presupuestos comparables, a redactar un encargo claro con alcance, plazos y forma de pago, y a evaluar proveedores. Ejemplo: un encargo sin límite de revisiones suele terminar en desacuerdo. Las condiciones laborales dependen de la ley aplicable y esto no es asesoría legal. Lo habitual es no pactar los derechos del trabajo realizado. Se relaciona con Software y producción editorial (parte 24).",
+   "e": "Plantilla de encargo y hoja comparativa de tres presupuestos con criterio de selección."
+  },
+  {
+   "t": "Gestión de proyectos y equipos",
+   "d": "Cada libro es un proyecto con fechas, personas y dependencias. La clase presenta cronograma, hitos, responsables, control de cambios y reuniones cortas de seguimiento. Ejemplo: un retraso de la corrección mueve la maquetación y la imprenta, y se ve antes en un cronograma con dependencias. Lo difícil es sostener el seguimiento sin burocracia. Se aplican herramientas simples. Se une con Presupuesto anual y con Formación de equipos y cultura editorial.",
+   "e": "Cronograma de un título con hitos, responsables, dependencias y ruta crítica marcada."
+  },
+  {
+   "t": "Indicadores clave de una editorial (KPI)",
+   "d": "Los indicadores resumen la marcha del negocio en pocos números. La clase propone medir ventas por título, rotación de inventario, margen, tiempo de producción, devoluciones y cumplimiento de fechas, y explica cuándo un indicador engaña. Ejemplo: tirar de ventas totales sin mirar devoluciones oculta el problema. Cada indicador se define por escrito. Lo que cuesta es elegir pocos. Usa Presupuesto anual y se continúa en Datos, analítica y economía editorial (parte 42).",
+   "e": "Tablero de cinco indicadores con definición, fórmula, fuente del dato y umbral de alerta."
+  },
+  {
+   "t": "Gobernanza y toma de decisiones",
+   "d": "¿Quién decide qué publicar, cuánto invertir y cuándo parar? La clase trata roles, comités, reglas de decisión, registro de decisiones y manejo de conflictos de interés. Ejemplo: una editorial pequeña acuerda que cualquier título sobre cierto costo requiere dos aprobaciones. Lo difícil es separar el gusto del fundador de la decisión de negocio. Se vincula con Selección de títulos y análisis de viabilidad y prepara Dirección y gerencia editorial (parte 38).",
+   "e": "Documento de reglas de decisión con roles, montos de aprobación y registro de decisiones."
+  },
+  {
+   "t": "Riesgo editorial y reputación",
+   "d": "Los riesgos de una editorial son financieros, legales, de calidad y de imagen. La clase enseña a listarlos, estimar su probabilidad e impacto y definir qué hacer: evitar, reducir, trasladar o aceptar. Ejemplo: publicar una biografía sin verificar hechos expone a reclamaciones y daña la confianza. La reputación se construye con coherencia y se pierde con rapidez. Lo habitual es no revisar el mapa de riesgos. Se conecta con Crisis: errores, retiradas y fe de erratas.",
+   "e": "Matriz de riesgos con probabilidad, impacto, responsable y medida para cada uno."
+  },
+  {
+   "t": "Crisis: errores, retiradas y fe de erratas",
+   "d": "Un error serio puede aparecer cuando el libro ya está en venta: una cita falsa, un dato peligroso, una imagen sin permiso. La clase explica cómo evaluar la gravedad, decidir entre fe de erratas, corrección en nueva edición o retirada, comunicar con transparencia y registrar lo aprendido. Ejemplo: una errata de fecha se corrige con nota; una imagen sin derechos puede exigir retirada. Lo que cuesta es actuar rápido sin improvisar. Los efectos legales dependen de la ley aplicable. Usa Riesgo editorial y reputación.",
+   "e": "Protocolo de crisis de una página con niveles de gravedad, responsables, comunicado modelo y registro."
+  },
+  {
+   "t": "Editorial independiente: casos y modelos",
+   "d": "Las editoriales independientes eligen caminos muy distintos: catálogos de autor, de nicho, cooperativos, de traducción o de proximidad. La clase analiza modelos desde su estructura, sin tratarlos como recetas, y pregunta qué los sostiene: público fiel, financiamiento, bajo costo fijo o alianzas. Ejemplo: una casa pequeña que vive de traducciones con ayudas y venta directa. Lo difícil es separar el caso del relato épico. Se compara con Modelo de negocio editorial.",
+   "e": "Análisis comparativo de tres editoriales independientes con modelo, fuentes de ingreso y riesgos, con fuentes citadas."
+  },
+  {
+   "t": "Emprender una microeditorial",
+   "d": "Una microeditorial arranca con pocos recursos y mucho trabajo personal. La clase explica cómo definir una propuesta clara, empezar con pocos títulos, controlar la inversión, elegir impresión bajo demanda o tiradas cortas y poner límite al riesgo. Ejemplo: lanzar tres títulos con una tirada pequeña y una preventa. Lo habitual es subestimar el tiempo de gestión y venta. No hay garantía de éxito. Se apoya en Punto de equilibrio y tirada y en Flujo de caja editorial.",
+   "e": "Plan de lanzamiento de una microeditorial con tres títulos, inversión máxima y criterio de pausa."
+  },
+  {
+   "t": "Formación de equipos y cultura editorial",
+   "d": "La cultura editorial es el conjunto de criterios que un equipo comparte sobre qué publicar y cómo trabajar. La clase trata cómo definir roles, cómo repartir tareas, cómo dar retroalimentación sobre textos y trabajo, y cómo documentar el estilo de la casa. Ejemplo: un manual de estilo interno evita discusiones repetidas. Lo difícil es sostener la cultura al crecer. Se relaciona con Gestión de proyectos y equipos y con Dirección y gerencia editorial (parte 38).",
+   "e": "Documento de cultura y estilo de la casa con criterios editoriales y reglas de trabajo."
+  },
+  {
+   "t": "Plan de negocio editorial",
+   "d": "El plan de negocio reúne en un documento claro quién eres, qué publicas, para quién, cómo lo produces y vendes, cuánto cuesta y cómo se financia. La clase enseña su estructura, cómo ordenar los supuestos y cómo escribir escenarios prudente, probable y optimista. Ejemplo: proyectar tres años con ventas distintas y ver cuándo se agota el capital. Lo que cuesta es redactar con honestidad. Integra Modelo de negocio editorial, Presupuesto anual y Flujo de caja editorial.",
+   "e": "Plan de negocio con resumen, mercado, operación, finanzas en tres escenarios y riesgos."
+  },
+  {
+   "t": "Proyecto: plan de negocio de una editorial",
+   "d": "Es la integración del bloque. Entregas el plan de negocio completo de una editorial real o imaginaria: modelo, plan de catálogo de doce meses, fichas de viabilidad de tres títulos, costos y precios, punto de equilibrio, flujo de caja en tres escenarios, presupuesto anual, matriz de riesgos y calendario de obligaciones. Criterio de aceptación: cada cifra remite a un supuesto escrito y la hoja de cálculo recalcula al cambiar uno. Se declara el uso de IA. Reúne Costos de producción de un libro, Flujo de caja editorial y Riesgo editorial y reputación.",
+   "e": "Plan de negocio con hoja de cálculo vinculada, tres escenarios, matriz de riesgos y declaración de IA."
+  }
+ ],
+ "conceptos": [
+  {
+   "t": "Costo fijo y costo variable",
+   "d": "El costo fijo de un título no depende de cuántos ejemplares imprimas: edición, corrección, diseño, maquetación. El costo variable crece con cada ejemplar: papel, impresión, encuadernación. Separarlos explica por qué una tirada mayor reduce el costo por ejemplar, pero también obliga a inmovilizar más dinero. Toda decisión de tirada empieza por esta separación."
+  },
+  {
+   "t": "Margen y precio neto",
+   "d": "El precio de tapa no llega entero a la editorial. De él se descuentan lo que se queda la librería, lo que cobra el distribuidor y los impuestos aplicables. Lo que resta es el precio neto, y de él se paga el costo del libro y la regalía. El margen es lo que queda tras restar los costos al precio neto. Los porcentajes dependen de cada acuerdo."
+  },
+  {
+   "t": "Punto de equilibrio",
+   "d": "Es la cantidad de ejemplares vendidos donde los ingresos netos igualan los costos totales. Se calcula dividiendo los costos fijos entre el margen por ejemplar, es decir, precio neto menos costo variable y regalía. No predice ventas; muestra cuánto hay que vender para no perder y permite comparar tiradas con un criterio común."
+  },
+  {
+   "t": "Flujo de caja frente a resultado",
+   "d": "El resultado dice si en el periodo se gana o se pierde. El flujo de caja dice si hay dinero en el momento de pagar. Una editorial puede ganar en el resultado y quedarse sin caja si paga imprenta hoy y cobra en meses. Por eso se proyectan ambos y se vigilan los meses de tensión."
+  },
+  {
+   "t": "Supuestos explícitos y escenarios",
+   "d": "Todo plan descansa en supuestos: cuánto se venderá, a qué precio, con qué devoluciones. Escribirlos en celdas separadas permite cambiarlos y ver qué ocurre. Los escenarios prudente, probable y optimista no adivinan el futuro, muestran qué tan frágil es el plan. Si el plan solo funciona en el escenario optimista, no es un plan, es una esperanza."
+  },
+  {
+   "t": "Riesgo: probabilidad e impacto",
+   "d": "Cada riesgo se describe por qué tan posible es y cuánto daña. Un riesgo muy probable y de poco daño se gestiona con rutina; uno poco probable y muy dañino, con plan de contingencia. Escribir ambos valores obliga a priorizar y a decidir si se evita, reduce, traslada o acepta."
+  }
+ ],
+ "ejemplos": [
+  {
+   "t": "Ejemplo: punto de equilibrio de un título",
+   "d": "Una editorial evalúa una novela con cifras hipotéticas. 1) Costos fijos de título: 3.000 unidades monetarias entre edición, corrección, diseño y maquetación. 2) Costo variable de impresión: 2 por ejemplar. 3) Precio de tapa: 12; tras descuentos del canal queda un neto de 7,2. 4) Regalía al autor: 0,72 por ejemplar. 5) Margen por ejemplar: 7,2 menos 2 menos 0,72, es decir 4,48. 6) Punto de equilibrio: 3.000 divididos entre 4,48, unos 670 ejemplares. 7) Si la tirada es de 1.000 y se vende el 60 %, se pierde. Conclusión: el cálculo no pronostica, pero obliga a decidir si hay público para 670 ejemplares."
+  },
+  {
+   "t": "Ejemplo: por qué una editorial rentable se queda sin caja",
+   "d": "Una editorial imprime un título en marzo con cifras hipotéticas. 1) Paga la imprenta al recibir los libros: 4.000. 2) La distribuidora liquida a noventa días y retiene parte por devoluciones posibles. 3) Los gastos fijos de abril y mayo suman 3.000. 4) En la hoja de caja, abril y mayo quedan en negativo, aunque el resultado anual será positivo. 5) Opciones: negociar pago parcial a la imprenta, pedir preventa, reducir tirada o aplazar la siguiente novedad. 6) Se elige preventa más pago en dos cuotas. Conclusión: la rentabilidad futura no paga las cuentas de hoy; la caja se planifica."
+  },
+  {
+   "t": "Ejemplo: decidir una crisis tras una imagen sin permiso",
+   "d": "Un lector avisa de que una fotografía de un libro recién publicado pertenece a otro titular. 1) Se verifica el origen de la imagen y se revisa el registro de permisos. 2) Se confirma que no hay autorización. 3) Se clasifica la gravedad: afecta derechos de terceros y es visible. 4) Se consulta a un profesional sobre la ley aplicable. 5) Se contacta al titular para pedir licencia o acordar retiro. 6) Se detiene la venta de ejemplares en tanto se resuelve. 7) Se comunica con transparencia y se corrige en la siguiente edición. Conclusión: la rapidez ordenada y el registro de permisos reducen el daño."
+  }
+ ],
+ "errores": [
+  {
+   "error": "Confundir ganancia con dinero disponible",
+   "causa": "Se mira el resultado y no el calendario de pagos y cobros.",
+   "correccion": "Proyecta el flujo de caja mensual y marca los meses en que faltaría dinero."
+  },
+  {
+   "error": "Sobreestimar las ventas de un título",
+   "causa": "El entusiasmo por el libro sustituye al análisis de público y competencia.",
+   "correccion": "Escribe el supuesto de ventas con su justificación y evalúa también un escenario prudente."
+  },
+  {
+   "error": "Olvidar costos como almacenamiento, envío y devoluciones",
+   "causa": "Se calculan solo los costos de producción.",
+   "correccion": "Añade a la ficha de costos los de logística, inventario y provisión de devoluciones."
+  },
+  {
+   "error": "Fijar el precio solo a partir del costo",
+   "causa": "No se considera lo que el mercado acepta ni lo que se reparte en la cadena.",
+   "correccion": "Calcula el precio neto tras descuentos y compáralo con precios de libros similares."
+  },
+  {
+   "error": "Contar la consignación como venta definitiva",
+   "causa": "Se confunde entregar ejemplares con venderlos.",
+   "correccion": "Registra ventas confirmadas y provisiona las devoluciones previsibles."
+  },
+  {
+   "error": "Depender de un solo fondo o un solo cliente",
+   "causa": "Se simplifica el modelo para que cuadre.",
+   "correccion": "Diversifica fuentes y evalúa qué pasa si la principal desaparece."
+  },
+  {
+   "error": "Encargar sin alcance ni derechos pactados",
+   "causa": "Se confía en acuerdos verbales.",
+   "correccion": "Redacta un encargo con alcance, plazos, revisiones, pago y cesión de derechos, revisado por un profesional."
+  },
+  {
+   "error": "Ocultar o demorar el aviso de un error grave",
+   "causa": "Se teme el daño a la imagen.",
+   "correccion": "Evalúa, comunica con claridad y corrige; el silencio suele agravar el daño de reputación."
+  }
+ ],
+ "glosario": [
+  {
+   "es": "Costo fijo",
+   "en": "fixed cost",
+   "def": "Gasto de un título que no cambia con el número de ejemplares impresos."
+  },
+  {
+   "es": "Costo variable",
+   "en": "variable cost",
+   "def": "Gasto que crece con cada ejemplar producido."
+  },
+  {
+   "es": "Tirada",
+   "en": "print run",
+   "def": "Cantidad de ejemplares que se imprimen de una vez."
+  },
+  {
+   "es": "Precio de tapa",
+   "en": "cover price",
+   "def": "Precio de venta al público indicado para el libro."
+  },
+  {
+   "es": "Punto de equilibrio",
+   "en": "break-even point",
+   "def": "Cantidad de ventas en la que los ingresos igualan a los costos."
+  },
+  {
+   "es": "Flujo de caja",
+   "en": "cash flow",
+   "def": "Movimiento de entradas y salidas de dinero a lo largo del tiempo."
+  },
+  {
+   "es": "Anticipo",
+   "en": "advance",
+   "def": "Pago adelantado al autor a cuenta de regalías futuras."
+  },
+  {
+   "es": "Regalía",
+   "en": "royalty",
+   "def": "Porcentaje de las ventas que corresponde al autor según contrato."
+  },
+  {
+   "es": "Consignación",
+   "en": "consignment",
+   "def": "Entrega de ejemplares que se pagan solo cuando se venden."
+  },
+  {
+   "es": "Coedición",
+   "en": "co-publishing",
+   "def": "Publicación conjunta de una obra por dos o más editoriales con costos y derechos repartidos."
+  },
+  {
+   "es": "KPI",
+   "en": "key performance indicator",
+   "def": "Número que resume el avance de un aspecto importante de la actividad."
+  },
+  {
+   "es": "Fe de erratas",
+   "en": "errata",
+   "def": "Lista o aviso que corrige errores detectados en un libro ya publicado."
+  },
+  {
+   "es": "Rotación de inventario",
+   "en": "inventory turnover",
+   "def": "Frecuencia con que se vende y repone el stock en un periodo."
+  }
+ ],
+ "al_terminar": [
+  "Podrás describir el modelo de negocio de una editorial con ingresos, riesgos y recursos.",
+  "Podrás evaluar un título con una ficha de viabilidad y supuestos escritos.",
+  "Podrás calcular costos, precio neto, margen y punto de equilibrio de un libro.",
+  "Podrás proyectar un flujo de caja mensual y detectar meses de tensión.",
+  "Podrás modelar una liquidación de regalías con anticipo y devoluciones.",
+  "Podrás elaborar un presupuesto anual y un tablero de indicadores.",
+  "Podrás redactar un encargo a un proveedor y un acuerdo de coedición para revisión profesional.",
+  "Podrás construir una matriz de riesgos y un protocolo de crisis.",
+  "Podrás entregar un plan de negocio con tres escenarios y supuestos trazables."
+ ],
+ "hilo": [
+  "El bloque sigue una pregunta: ¿cómo se sostiene una editorial sin traicionar su criterio? Empieza con el modelo y el catálogo, que definen qué se publica y para quién; después baja a los números de un libro: costos, precio, margen y punto de equilibrio. Cada cálculo es pequeño, pero juntos permiten decidir una tirada con razones.",
+  "Luego se pasa del libro a la empresa. El flujo de caja, los anticipos, el presupuesto, el inventario y los impuestos muestran que no basta con que cada libro cuadre: hay que pagar a tiempo, cumplir obligaciones y financiarse. Las alianzas, los proveedores y la gestión de proyectos reparten el trabajo y los riesgos, y los indicadores permiten ver cómo va todo.",
+  "El tramo final mira hacia el futuro y hacia lo que sale mal: gobierno, riesgo, crisis, modelos independientes, la microeditorial y la cultura del equipo. El plan de negocio y el proyecto reúnen todo en un documento donde cada número tiene su supuesto y el plan resiste los tres escenarios."
+ ],
+ "debates": [
+  "Se discute cuánto debe pesar el cálculo en la decisión de publicar. Unos sostienen que una editorial con vocación cultural debe asumir pérdidas en ciertos títulos y compensarlas con otros; otros advierten que sin disciplina financiera no habrá catálogo que defender. Una postura razonable es decidir de antemano cuánto riesgo se acepta y cuánto se destina a apuestas, y registrarlo.",
+  "Los modelos varían por país y época: el peso de la librería frente a la venta directa, el sistema de precio fijo del libro o de precio libre, los fondos públicos, el costo de impresión y el papel de las plataformas. Un modelo que funciona en un mercado puede no funcionar en otro, y las cifras de los ejemplos de este bloque son hipotéticas, no representativas.",
+  "Los límites son claros. El bloque no sustituye a un contador, un abogado ni un asesor financiero; los impuestos, contratos laborales y de cesión, y las obligaciones legales dependen de la ley aplicable y no es asesoría legal. Tampoco asegura que un plan bien hecho sea exitoso: muestra los supuestos para que puedas revisarlos y cambiar de rumbo a tiempo. Las condiciones de distribuidores, plataformas y fondos cambian y deben verificarse."
+ ],
+ "estudiar": [
+  "Estudia con una sola editorial, real o imaginaria, y úsala en todas las clases. Cada una añade una hoja a un mismo libro de cálculo: modelo, catálogo, costos, caja, presupuesto, riesgos. Reserva el último tramo para revisar que las hojas se hablen entre sí y que un cambio de supuesto se propague.",
+  "Si los números te resultan difíciles, trabaja primero con un solo título y valores redondos. Cuando entiendas el efecto de cada variable, añade complejidad. Si un resultado te parece sorprendente, cambia un supuesto a la vez y observa; así aprendes cuáles pesan más. Pide a una persona del sector que revise tus supuestos de venta y costo.",
+  "Toma tu evidencia de cada clase como parte del plan final. Al terminar, vuelve a leer tu plan buscando frases sin cifra o cifras sin supuesto. Cada una que encuentres es una fragilidad. Corrígelas antes de dar por cerrado el bloque."
+ ],
+ "cierre": [
+  "Tienes un modelo de negocio descrito en una página con ingresos, riesgos y recursos.",
+  "Cada título del plan tiene ficha de viabilidad con supuestos escritos.",
+  "Puedes calcular y explicar el punto de equilibrio de un libro con tus propios números.",
+  "Tu flujo de caja de doce meses muestra los meses críticos y opciones para cubrirlos.",
+  "La hoja de cálculo del plan recalcula todo al cambiar un supuesto.",
+  "Tienes una matriz de riesgos y un protocolo de crisis revisados.",
+  "Las obligaciones legales y fiscales fueron validadas por un profesional local.",
+  "Declaraste cualquier uso de IA con la plantilla correspondiente."
+ ],
+ "referencias": [
+  {
+   "ref": "Albert N. Greco, Clara E. Rodríguez y Robert M. Wharton, The Culture and Commerce of Publishing in the 21st Century, Stanford University Press",
+   "uso": "Marco general de la economía de la edición.",
+   "estado": "sugerida"
+  },
+  {
+   "ref": "John B. Thompson, Merchants of Culture, Polity Press, 2.ª ed.",
+   "uso": "Análisis del negocio editorial contemporáneo.",
+   "estado": "sugerida"
+  },
+  {
+   "ref": "Jorge Herralde, Opiniones mohicanas, Anagrama",
+   "uso": "Experiencia de una editorial independiente.",
+   "estado": "sugerida"
+  },
+  {
+   "ref": "Centro Regional para el Fomento del Libro en América Latina y el Caribe (CERLALC), publicaciones sobre economía del libro",
+   "uso": "Datos y estudios regionales sobre el sector.",
+   "estado": "oficial"
+  },
+  {
+   "ref": "Unión Internacional de Editores (IPA), informes sobre el sector",
+   "uso": "Contexto internacional de la industria.",
+   "estado": "oficial"
+  },
+  {
+   "ref": "Alexander Osterwalder e Yves Pigneur, Generación de modelos de negocio, Deusto",
+   "uso": "Herramienta para describir modelos de negocio.",
+   "estado": "sugerida"
+  },
+  {
+   "ref": "Convenio de Berna para la Protección de las Obras Literarias y Artísticas",
+   "uso": "Marco de derechos al hablar de coediciones y cesiones.",
+   "estado": "oficial"
+  }
+ ],
+ "propuestas": [
+  {
+   "titulo": "Contabilidad básica para editores",
+   "motivo": "El bloque usa estados de cuenta, resultado y caja sin enseñar los fundamentos contables.",
+   "despues_de": "Presupuesto anual"
+  },
+  {
+   "titulo": "Contratos editoriales: estructura y cláusulas",
+   "motivo": "Anticipos, coediciones y encargos se apoyan en contratos que merecen una clase propia.",
+   "despues_de": "Anticipos y regalías: impacto financiero"
+  }
+ ]
+}

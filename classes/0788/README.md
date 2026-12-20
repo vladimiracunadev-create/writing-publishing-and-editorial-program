@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+El podcast narrativo cuenta con voz, música y efectos una historia o una investigación, y la ficción sonora crea mundos solo con sonido. La clase analiza guion, estructura en episodios, uso del silencio, música y mezcla, y las diferencias con un audiolibro. Ejemplo: en una escena de ficción sonora, el sonido de una puerta puede sustituir una descripción entera. Lo difícil es no saturar. Se usa material sonoro con licencia y se cita su origen. Se conecta con Radioteatro y dramatización y con Adaptación, transmedia y narrativa multiformato (parte 44).
+
+**Evidencia sugerida:** Guion y boceto sonoro de un episodio de tres minutos con lista de sonidos y licencias.
+
 ## Propósito
 Construir una competencia utilizable sobre **Podcast narrativo y ficción sonora**, dentro de la parte «Audiolibro y oralidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

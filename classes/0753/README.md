@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md)
 
+## Qué se estudia en esta clase
+
+En no ficción, lo investigado es el contenido mismo, y el lector confía en que sea cierto. La clase trata cómo construir un argumento sostenido en evidencia, cómo ordenar fuentes por peso, cómo tratar posturas enfrentadas y cómo distinguir hecho, interpretación y opinión en el texto. Ejemplo: un ensayo sobre la lectura en pantallas debe mostrar qué estudios existen, qué miden y qué no pueden decir. Lo difícil es reportar evidencia contraria a tu tesis. Prolonga Evaluación de fuentes y Artículos, ensayo y no ficción (parte 12).
+
+**Evidencia sugerida:** Mapa de evidencia de una tesis, con fuentes a favor, en contra y límites reconocidos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Investigación para no ficción**, dentro de la parte «Investigación y documentación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md)
 
+## Qué se estudia en esta clase
+
+Un dato erróneo repetido con seguridad es de los fallos más caros de un libro. La clase enseña a rastrear una cifra hasta su origen: quién la midió, cómo, cuándo y qué significa exactamente. Ejemplo: una frase como «el 80 % de los libros no se vende» exige encontrar la medición, su población y su fecha, o retirarla. Aprenderás a distinguir cifra, estimación y anécdota, y a cotejar al menos dos fuentes independientes. Se apoya en Evaluación de fuentes y será base de Trazabilidad: de la nota al texto final.
+
+**Evidencia sugerida:** Hoja de verificación de diez afirmaciones con origen, método, fecha y veredicto de cada una.
+
 ## Propósito
 Construir una competencia utilizable sobre **Verificación de datos y cifras**, dentro de la parte «Investigación y documentación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

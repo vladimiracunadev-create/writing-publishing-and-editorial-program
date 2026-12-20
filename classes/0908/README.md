@@ -6,6 +6,12 @@
 
 **Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
 
+## Qué se estudia en esta clase
+
+Responde a quién copiaba los libros en la Edad Media y con qué consecuencias. Se estudian monasterios, copistas, iluminadores y bibliotecas, el costo del pergamino y el trabajo, y los errores de copia que viajan de manuscrito en manuscrito. Un ejemplo: dos copias del mismo texto pueden diferir en una palabra, y los filólogos reconstruyen la versión original comparándolas. Cuesta imaginar una cultura donde cada ejemplar es único. Se enlaza con Corrección y edición profesional, que hereda la pregunta del error, y con Historia de las bibliotecas.
+
+**Evidencia sugerida:** Ficha de un manuscrito medieval real con soporte, copista, contenido y tipo de errores esperables.
+
 ## Propósito
 Construir una competencia utilizable sobre **Scriptoria, copistas y bibliotecas medievales**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

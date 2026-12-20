@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Dónde se termina de escribir una película? En el montaje, que ordena, recorta y ritma el material rodado, y en la postproducción, que añade color, efectos y mezcla. La clase presenta el flujo: material en bruto, primer corte, ajustes, bloqueo de imagen y entrega. Ejemplo: quitar una escena y descubrir que otra gana fuerza. Cuesta soltar lo filmado con cariño. Se vincula con Escena, secuencia y transiciones visuales, con Música, sonido y diseño sonoro y con Guion documental.
+
+**Evidencia sugerida:** Primer corte comentado con lista de cambios y razón de cada uno
+
 ## Propósito
 Construir una competencia utilizable sobre **Montaje y postproducción**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

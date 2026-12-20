@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+Gran parte del trabajo editorial se subcontrata: corrección, traducción, diseño, ilustración, maquetación. La clase enseña a pedir presupuestos comparables, a redactar un encargo claro con alcance, plazos y forma de pago, y a evaluar proveedores. Ejemplo: un encargo sin límite de revisiones suele terminar en desacuerdo. Las condiciones laborales dependen de la ley aplicable y esto no es asesoría legal. Lo habitual es no pactar los derechos del trabajo realizado. Se relaciona con Software y producción editorial (parte 24).
+
+**Evidencia sugerida:** Plantilla de encargo y hoja comparativa de tres presupuestos con criterio de selección.
+
 ## Propósito
 Construir una competencia utilizable sobre **Contratación de freelancers y proveedores**, dentro de la parte «La editorial como empresa», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se pide a una persona que actúe sin decirle cómo sentir? Dirigir actores es dar objetivos claros, acciones jugables y un clima seguro de trabajo. La clase enseña a sustituir «hazlo más triste» por una acción concreta, a observar antes de corregir y a dar notas breves. Ejemplo: en una escena de despedida, el objetivo es evitar que el otro vea la maleta. Cuesta no imponer una imitación. Se relaciona con Diálogo cinematográfico y subtexto, con Actuación para teatro: voz, cuerpo y texto y con Ética en el set y la sala de ensayo.
+
+**Evidencia sugerida:** Hoja de notas de una escena con objetivos, acciones y ajustes
+
 ## Propósito
 Construir una competencia utilizable sobre **Dirección de actores**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

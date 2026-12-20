@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+Un audiolibro involucra derechos del texto, de la grabación y de la interpretación. La clase explica qué se debe pedir al titular del libro, qué cede o conserva el narrador, y qué modelos de pago existen: tarifa fija, reparto de regalías o mixto. Ejemplo: un contrato que no aclare si la grabación sirve para otras plataformas genera conflictos. Los contratos y leyes dependen de la jurisdicción y esto no es asesoría legal. Se conecta con Propiedad intelectual y derechos (parte 36) y con Costos y modelos de negocio.
+
+**Evidencia sugerida:** Borrador de contrato con narrador con cláusulas de cesión, pago, plazos y crédito, para revisión profesional.
+
 ## Propósito
 Construir una competencia utilizable sobre **Derechos de audio y contratos con narradores**, dentro de la parte «Audiolibro y oralidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

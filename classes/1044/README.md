@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se edita una receta para que funcione en otra cocina? Además de buen texto, requiere medidas coherentes, pruebas, orden de pasos, indicación de alérgenos y fotografía fiel. La clase enseña a estandarizar recetas, probar con terceras personas y diseñar una página legible con las manos ocupadas. Ejemplo: pasar «una pizca» a una medida o aclarar su margen. Cuesta mantener la fotografía honesta. Se vincula con Edición de libros ilustrados y álbumes, con Tipografía, diseño y producción física y con Ética editorial: principios.
+
+**Evidencia sugerida:** Receta estandarizada con medidas, tiempos, alérgenos y registro de prueba
+
 ## Propósito
 Construir una competencia utilizable sobre **Edición de libros de cocina y estilo de vida**, dentro de la parte «Edición educativa, técnica y especializada», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+La cultura editorial es el conjunto de criterios que un equipo comparte sobre qué publicar y cómo trabajar. La clase trata cómo definir roles, cómo repartir tareas, cómo dar retroalimentación sobre textos y trabajo, y cómo documentar el estilo de la casa. Ejemplo: un manual de estilo interno evita discusiones repetidas. Lo difícil es sostener la cultura al crecer. Se relaciona con Gestión de proyectos y equipos y con Dirección y gerencia editorial (parte 38).
+
+**Evidencia sugerida:** Documento de cultura y estilo de la casa con criterios editoriales y reglas de trabajo.
+
 ## Propósito
 Construir una competencia utilizable sobre **Formación de equipos y cultura editorial**, dentro de la parte «La editorial como empresa», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

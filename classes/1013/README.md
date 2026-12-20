@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se interpreta solo con la voz? La clase cubre locución, voz en animación, doblaje y narración, con micrófono, sincronía labial y cuidado de la salud vocal. Ejemplo: doblar una escena breve ajustando duración y emoción al original. Lo difícil es sonar natural y coincidir con la boca de la imagen. Conecta con Guion de animación, con Narración: voz, interpretación y ritmo de la parte Audiolibro y oralidad y con Producción de audiolibro dirigida. Los derechos de voz e imagen se tratan en Derechos musicales y de imagen en producción.
+
+**Evidencia sugerida:** Sesión de doblaje de una escena breve con registro de ajustes de sincronía
+
 ## Propósito
 Construir una competencia utilizable sobre **Actuación de voz y doblaje**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

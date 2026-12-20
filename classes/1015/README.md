@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se elige a quien interpretará cada personaje? El casting combina el análisis de roles, la convocatoria, la audición y la decisión final. La clase enseña a escribir descripciones de rol útiles, a preparar pruebas comparables y a dar un trato respetuoso, incluida la devolución. Ejemplo: tres escenas de prueba iguales para todas las personas. Cuesta separar la química del prejuicio. Retoma Personaje y casting en el guion y se une a Contratos de actores, directores y equipo técnico y a Ética en el set y la sala de ensayo.
+
+**Evidencia sugerida:** Convocatoria, ficha de rol, plantilla de evaluación y acta de decisión
+
 ## Propósito
 Construir una competencia utilizable sobre **Casting y audiciones**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

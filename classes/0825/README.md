@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+Los anticipos adelantan dinero al autor y las regalías son el porcentaje que le corresponde por ventas. La clase muestra cómo se registran, cuándo se recuperan y cómo afectan la caja. Ejemplo: un anticipo mayor que las regalías generadas deja un saldo a favor de la editorial que quizá no se recupere. Los porcentajes y condiciones se pactan por contrato y varían. Cuesta explicar al autor un estado de cuenta. Se vincula con Autor profesional y negocio (parte 22) y con Flujo de caja editorial.
+
+**Evidencia sugerida:** Modelo de liquidación de regalías con anticipo, ventas, devoluciones y saldo para un autor.
+
 ## Propósito
 Construir una competencia utilizable sobre **Anticipos y regalías: impacto financiero**, dentro de la parte «La editorial como empresa», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -6,6 +6,12 @@
 
 **Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo el papel abarató la escritura y preparó la imprenta. Se sigue su origen en Asia, su paso por el mundo islámico y su llegada a Europa, con la instalación de molinos y la fabricación a partir de trapos. Un ejemplo: un libro en papel cuesta una fracción del pergamino, lo que amplía su público. Lo difícil es no reducirlo a una línea recta de difusión, porque hubo rutas, intermediarios y resistencias. Se relaciona con Tipografía, diseño y producción física, donde el papel sigue siendo una decisión central, y con Gutenberg y la imprenta de tipos móviles.
+
+**Evidencia sugerida:** Mapa o línea de tiempo de la difusión del papel con fuentes citadas para cada etapa.
+
 ## Propósito
 Construir una competencia utilizable sobre **Papel y su difusión**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

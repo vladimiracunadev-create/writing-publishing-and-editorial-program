@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Responde a qué títulos sostienen la editorial y cuáles conviene revisar. Se clasifican títulos por ingreso, margen, antigüedad y rotación, se aplica el principio de que pocos títulos concentran gran parte de las ventas y se decide qué reimprimir, reeditar o descatalogar. Un ejemplo: un título antiguo de bajo costo y venta constante se mantiene aunque no sea novedad. Cuesta separar valor económico de valor cultural, que también cuenta. Se vincula con Dirección y gerencia editorial, con Edición moderna: colecciones y bolsillo y con Pronóstico de ventas y de tirada.
+
+**Evidencia sugerida:** Matriz de catálogo con clasificación de veinte títulos y una acción propuesta y justificada para cada grupo.
+
 ## Propósito
 Construir una competencia utilizable sobre **Análisis de catálogo y portafolio**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

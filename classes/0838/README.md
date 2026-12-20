@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+Una microeditorial arranca con pocos recursos y mucho trabajo personal. La clase explica cómo definir una propuesta clara, empezar con pocos títulos, controlar la inversión, elegir impresión bajo demanda o tiradas cortas y poner límite al riesgo. Ejemplo: lanzar tres títulos con una tirada pequeña y una preventa. Lo habitual es subestimar el tiempo de gestión y venta. No hay garantía de éxito. Se apoya en Punto de equilibrio y tirada y en Flujo de caja editorial.
+
+**Evidencia sugerida:** Plan de lanzamiento de una microeditorial con tres títulos, inversión máxima y criterio de pausa.
+
 ## Propósito
 Construir una competencia utilizable sobre **Emprender una microeditorial**, dentro de la parte «La editorial como empresa», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

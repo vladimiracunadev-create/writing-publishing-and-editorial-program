@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+Producir un audiolibro cuesta tiempo de narración, dirección, edición y masterización, y su retorno depende del canal. La clase enseña a elaborar un presupuesto por hora terminada, a calcular cuánto debe venderse para recuperar la inversión y a comparar tarifa fija con reparto de regalías. Ejemplo: un libro de cincuenta mil palabras supone muchas horas de trabajo detrás de pocas horas de audio. Lo difícil es estimar demanda. Las condiciones de las plataformas cambian y se verifican. Se apoya en Mercado y plataformas de audiolibros.
+
+**Evidencia sugerida:** Presupuesto de producción y proyección de retorno de un título, con supuestos explícitos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Costos y modelos de negocio**, dentro de la parte «Audiolibro y oralidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

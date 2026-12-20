@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Quién consigue que el proyecto exista? La producción ejecutiva reúne dinero, equipo y decisiones: define el plan de financiamiento, negocia con socios y responde por el resultado. La clase compara fuentes (aportes propios, preventas, fondos, coproducción, patrocinio) y explica un plan financiero con calendario. Ejemplo: combinar un fondo público con una preventa. Cuesta aceptar que la financiación condiciona el contenido. Conecta con Showrunner: rol y responsabilidades, con Fondos concursables, coproducción e incentivos y con Presupuestos audiovisuales y escénicos.
+
+**Evidencia sugerida:** Plan de financiamiento con fuentes, montos supuestos y calendario de entrada
+
 ## Propósito
 Construir una competencia utilizable sobre **Producción ejecutiva y financiamiento**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

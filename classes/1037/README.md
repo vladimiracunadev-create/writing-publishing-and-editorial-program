@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se organiza un libro que debe enseñar? Un texto escolar combina contenido, ejemplos, actividades, síntesis y evaluación, con una progresión pensada para quien aprende. La clase estudia la estructura de una unidad, el equilibrio entre explicación y práctica y la gestión de recursos gráficos. Ejemplo: una unidad de seis páginas con inicio, desarrollo, práctica y cierre. Cuesta evitar la saturación y los datos que envejecen. Se apoya en Edición educativa: currículo, aula y evaluación y se complementa con Material para docentes y recursos digitales y Edición para lectura inicial y alfabetización.
+
+**Evidencia sugerida:** Unidad modelo de libro de texto con estructura, actividades y cierre
+
 ## Propósito
 Construir una competencia utilizable sobre **Libros de texto: estructura y didáctica**, dentro de la parte «Edición educativa, técnica y especializada», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

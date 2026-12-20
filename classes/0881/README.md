@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+¿Para quién es este libro y por qué lo elegiría? La clase enseña a describir al lector concreto: qué lee, dónde se informa, qué problema o deseo tiene. El posicionamiento resume qué lugar ocupa el libro frente a otros. Ejemplo: una novela negra ambientada en un puerto se dirige a lectores de novela negra regional, no a todos los de novela. Lo habitual es definir públicos demasiado amplios. Se usa evidencia, no suposiciones. Prepara Título, subtítulo y portada como marketing y Sinopsis, solapas y textos de venta.
+
+**Evidencia sugerida:** Ficha de público con dos perfiles de lector, comparables en el mercado, y frase de posicionamiento.
+
 ## Propósito
 Construir una competencia utilizable sobre **Público objetivo y posicionamiento**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

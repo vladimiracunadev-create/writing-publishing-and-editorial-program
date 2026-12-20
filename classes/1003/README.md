@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se escribe una historia que cambia según lo que elige la persona? Hay que decidir qué elecciones importan, cómo se recuerdan (estados o variables) y cuánta agencia real tiene quien lee o juega. La clase muestra estructuras lineal, de botella, ramificada y modular, y el coste de multiplicar ramas. Ejemplo: una escena que varía según se confió o no en un personaje. Cuesta que las elecciones tengan consecuencias sin explosión de contenido. Continúa Diseño narrativo de videojuegos y se vincula con Producción transmedia: coordinación de medios.
+
+**Evidencia sugerida:** Diagrama de ramificación con tres decisiones, estados y finales posibles
+
 ## Propósito
 Construir una competencia utilizable sobre **Narrativa interactiva: ramificación, estados y agencia**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

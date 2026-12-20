@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Un lanzamiento reúne acciones en torno a una fecha. La clase enseña a planificar desde tres meses antes hasta tres meses después: anuncio, preventa, envío de ejemplares, reseñas, presentación, publicidad y balance. Ejemplo: concentrar las acciones la semana de salida para generar visibilidad. Lo difícil es evitar saturar al público o agotar el presupuesto al principio. Se define qué éxito se espera. Se coordina con la distribución. Se une con Cadena de suministro, distribución y ventas (parte 39) y Medición de campañas.
+
+**Evidencia sugerida:** Calendario de lanzamiento semana a semana con responsables, presupuesto y metas medibles.
+
 ## Propósito
 Construir una competencia utilizable sobre **Lanzamiento: calendario y plan**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

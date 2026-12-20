@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+Tres etapas con objetivos distintos. En la grabación se capta una voz limpia y a nivel adecuado; en la edición se eliminan errores, respiraciones excesivas y ruidos y se unen tomas; en la masterización se ajusta el volumen y la uniformidad para cumplir la entrega. Ejemplo: un capítulo con sesiones en días distintos exige igualar timbre y nivel. Lo difícil es no sobreprocesar la voz. Se verifica con medidores y con escucha. Se apoya en Estudio, equipo y acústica y alimenta Estándares técnicos de entrega (ACX y otros).
+
+**Evidencia sugerida:** Capítulo editado y masterizado con archivo original, archivo final y registro de procesos aplicados.
+
 ## Propósito
 Construir una competencia utilizable sobre **Grabación, edición y masterización**, dentro de la parte «Audiolibro y oralidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

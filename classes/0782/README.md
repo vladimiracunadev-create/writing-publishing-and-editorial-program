@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+El director de audiolibro cuida que el resultado sirva a la obra. La clase explica su papel: preparar al narrador, escuchar tomas, señalar errores de lectura, de pronunciación y de continuidad, y decidir cuándo repetir. Ejemplo: detectar que un personaje cambió de tono sin motivo entre dos sesiones y repetir el pasaje. Cuesta dar indicaciones claras sin imponer una interpretación. Se trabaja con una hoja de seguimiento. Depende de Narración: voz, interpretación y ritmo y de Guion de grabación y preparación del texto.
+
+**Evidencia sugerida:** Hoja de dirección de una sesión con tomas, correcciones pedidas y decisiones finales.
+
 ## Propósito
 Construir una competencia utilizable sobre **Dirigir una narración**, dentro de la parte «Audiolibro y oralidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

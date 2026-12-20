@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se cuenta cuando solo existen imagen y sonido? La clase enseña que el guion describe lo que se ve y se oye, no lo que un personaje piensa. Plano, encuadre, movimiento, luz y sonido son decisiones narrativas, aunque el guionista no las dirija. Ejemplo: «Marta teme perder la casa» no se puede filmar; Marta mirando el aviso de embargo y guardando la llave en un cajón sí. Cuesta abandonar la interioridad de la novela. Se conecta con Escribir escenas y bloques de la parte de oficio y prepara Formato de guion cinematográfico y Escena, secuencia y transiciones visuales.
+
+**Evidencia sugerida:** Lista de diez pensamientos de una novela traducidos a acciones filmables
+
 ## Propósito
 Construir una competencia utilizable sobre **Lenguaje audiovisual para escritores**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

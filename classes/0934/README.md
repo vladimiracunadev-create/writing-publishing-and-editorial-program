@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo medir si una web, un boletín o una campaña funcionan. Se trabajan visitas, fuentes de tráfico, conversión, costo por resultado y pruebas A/B sencillas. Un ejemplo: dos correos con distinto asunto se envían a mitades de la lista para ver cuál tiene más clics. Cuesta distinguir correlación de causa y respetar la privacidad en el seguimiento. Se une a Marketing del libro y comunidad, a Metadatos, identificadores y descubribilidad y a Ética y privacidad de datos.
+
+**Evidencia sugerida:** Plan de medición de una campaña con objetivo, métricas, fuente de datos y criterio de éxito.
+
 ## Propósito
 Construir una competencia utilizable sobre **Analítica web y de campañas**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

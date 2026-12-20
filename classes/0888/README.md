@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Las ferias y festivales concentran lectores, libreros y prensa, pero tienen costos y condiciones. La clase enseña a evaluar si conviene participar según público, costo, ventas posibles y contactos, a preparar un espacio y a atender. Ejemplo: elegir un festival pequeño de la propia región antes que una gran feria costosa. Las tarifas y calendarios cambian y se verifican. Lo difícil es medir el retorno. Se une con Presentaciones y eventos y con Alianzas con librerías y bibliotecas.
+
+**Evidencia sugerida:** Evaluación de tres ferias o festivales con costo, público, retorno esperado y decisión.
+
 ## Propósito
 Construir una competencia utilizable sobre **Ferias, festivales y circuitos literarios**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

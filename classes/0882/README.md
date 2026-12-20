@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+El título, el subtítulo y la portada son lo primero que ve el lector y tienen que decir de qué trata, para quién y qué tono tiene. La clase examina cómo se prueban: comparando con libros del género, mostrando versiones a lectores objetivo y mirando cómo se ven en miniatura en una tienda en línea. Ejemplo: un subtítulo que aclara el tema en un ensayo de título poético. Lo difícil es separar el gusto propio del efecto en el lector. Se conecta con Tipografía, diseño y producción física (parte 25).
+
+**Evidencia sugerida:** Tres propuestas de título y portada con prueba a cinco lectores del público objetivo y decisión razonada.
+
 ## Propósito
 Construir una competencia utilizable sobre **Título, subtítulo y portada como marketing**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

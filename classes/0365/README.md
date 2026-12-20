@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+Responde a la pregunta de qué debes a quienes leíste y cómo usarlo sin copiar. La idea central es que toda voz se forma en conversación: se identifican las influencias reales, se separa lo que se imita de lo que se transforma y se decide con quién se quiere discutir. Un ejemplo: quien admira la prosa seca de ciertos cuentistas puede analizar cómo logran economía y probar a trasladar ese principio a su propio tema. Lo difícil es distinguir homenaje de calco. Se vincula con Autores, obras y escuelas, con Literatura mundial y tradiciones y con Intertextualidad, cita y apropiación, que fija los límites.
+
+**Evidencia sugerida:** Mapa de cinco influencias con un rasgo concreto heredado y otro deliberadamente distinto en cada una.
+
 ## Propósito
 Construir una competencia utilizable sobre **Influencias y diálogo con la tradición**, dentro de la parte «Escritura avanzada y voz propia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

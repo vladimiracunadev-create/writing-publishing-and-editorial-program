@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo escribir con otra persona sin que el texto pierda unidad ni la relación se rompa. Se tratan los modelos de colaboración (a cuatro manos, por capítulos alternados, con un editor-guionista), los acuerdos previos sobre voz, decisiones y autoría, y la gestión de desacuerdos. Un ejemplo: dos autores acuerdan que uno escribe el primer borrador y el otro lo reescribe, con una hoja de estilo común. Cuesta porque los conflictos suelen ser de ego y no de texto. Se enlaza con Escribir para series y universos, con Propiedad intelectual y derechos (contratos de coautoría) y con Qué es la voz y cómo se encuentra.
+
+**Evidencia sugerida:** Acuerdo de coescritura de una página con reparto de tareas, decisiones, créditos y salida.
+
 ## Propósito
 Construir una competencia utilizable sobre **Escritura colaborativa y coescritura**, dentro de la parte «Escritura avanzada y voz propia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

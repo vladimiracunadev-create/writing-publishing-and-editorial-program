@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
 
+## Qué se estudia en esta clase
+
+¿Qué distingue un podcast narrativo de una charla grabada? Tiene una historia, un arco y un diseño sonoro que guía la escucha, ya sea de ficción o de no ficción. La clase cubre formato de episodio, voz del narrador, uso de entrevistas y archivo, y cierres que invitan a seguir. Ejemplo: una serie de tres episodios sobre una librería que cierra. Cuesta mantener ritmo sin imagen y respetar el consentimiento de las voces grabadas. Se relaciona con Guion radiofónico y audiodrama y con Producción de podcast y audiodrama.
+
+**Evidencia sugerida:** Guion de episodio piloto con estructura, fuentes y señales sonoras
+
 ## Propósito
 Construir una competencia utilizable sobre **Guion de podcast narrativo**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

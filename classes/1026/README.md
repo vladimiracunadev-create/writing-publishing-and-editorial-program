@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Qué puede salir mal y cómo se previene? La clase organiza el análisis de riesgos: seguridad de personas, escenas peligrosas, equipos, locaciones, clima y responsabilidad civil. Explica el plan de seguridad, el rol del responsable y qué suele cubrir un seguro, que debe verificarse con la póliza. Ejemplo: una escena nocturna en la calle con permiso y personal de apoyo. Cuesta dar prioridad a lo no visible. Se vincula con Dirección de producción y plan de rodaje y con Ética en el set y la sala de ensayo.
+
+**Evidencia sugerida:** Matriz de riesgos con prevención, responsable y plan de emergencia
+
 ## Propósito
 Construir una competencia utilizable sobre **Seguros, seguridad y gestión de riesgos en rodaje y escena**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

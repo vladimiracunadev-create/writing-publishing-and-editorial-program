@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se consigue que alguien hable de un libro? La clase trata cómo elaborar una lista de medios y personas afines, cómo escribir un primer contacto breve y personal, cómo hacer seguimiento sin presionar y cómo agradecer. Ejemplo: enviar el libro solo a quien reseña ese género. Lo habitual es enviar mensajes masivos. No hay garantía de cobertura. Se respeta la independencia del reseñista y no se pagan reseñas encubiertas. Se une con Dossier de prensa y nota de prensa y con Ética del marketing: reseñas falsas y manipulación.
+
+**Evidencia sugerida:** Lista de veinte contactos con criterio de afinidad, mensaje personalizado modelo y registro de seguimiento.
+
 ## Propósito
 Construir una competencia utilizable sobre **Relaciones con medios y reseñistas**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

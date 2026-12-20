@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo escucha una historia el público? Música, voces, ambiente y silencios construyen emoción y espacio. La clase distingue diálogo, efectos, ambiente y música, y explica por qué el sonido de rodaje y la mezcla pesan tanto como la imagen. Ejemplo: una escena que cambia de sentido al retirar la música. Cuesta decidir cuándo callar. Se relaciona con Guion radiofónico y audiodrama, con Montaje y postproducción y con Derechos musicales y de imagen en producción, donde se trata la licencia de lo que suena.
+
+**Evidencia sugerida:** Plano sonoro de una escena con capas, momentos de silencio y música
+
 ## Propósito
 Construir una competencia utilizable sobre **Música, sonido y diseño sonoro**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

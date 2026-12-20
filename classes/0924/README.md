@@ -6,6 +6,12 @@
 
 **Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo los poderes han controlado qué se imprime y qué se lee. Se estudian licencias previas, listas de libros prohibidos, quema de libros, censuras políticas modernas y formas actuales, como presiones económicas y moderación en plataformas. Un ejemplo: un libro prohibido aumenta su fama y circula en copias clandestinas. Cuesta tratar el tema sin simplificar: no toda restricción tiene el mismo origen ni la misma legitimidad. Se vincula con Libro, Reforma y censura, con Ética, sostenibilidad y responsabilidad editorial y con Propiedad intelectual y derechos.
+
+**Evidencia sugerida:** Tabla de cinco casos de censura con época, autoridad, mecanismo y efecto sobre la circulación.
+
 ## Propósito
 Construir una competencia utilizable sobre **Historia de la censura y del índice**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

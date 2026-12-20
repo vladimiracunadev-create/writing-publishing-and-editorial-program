@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md)
 
+## Qué se estudia en esta clase
+
+Hay saber que no está en libros ni en internet: cartas, registros, periódicos antiguos, grabaciones y recuerdos. La clase explica cómo se consulta un archivo, qué es un inventario o un fondo, cómo se pide una copia y cómo se cita un documento sin edición impresa. Un ejemplo: rastrear en una hemeroteca cómo se informó de un suceso el día siguiente y una semana después. Cuesta aceptar los plazos y las restricciones de acceso. Se conecta con Entrevistas como fuente y con Derechos de uso de fuentes y archivos.
+
+**Evidencia sugerida:** Plan de visita o consulta a un archivo, hemeroteca o testigo, con permisos, plazos y qué buscar.
+
 ## Propósito
 Construir una competencia utilizable sobre **Archivos, hemerotecas y fuentes orales**, dentro de la parte «Investigación y documentación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

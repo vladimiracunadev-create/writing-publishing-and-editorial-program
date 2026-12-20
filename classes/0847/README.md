@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
 
+## Qué se estudia en esta clase
+
+Un equipo editorial combina oficios con ritmos distintos: edición, corrección, diseño, comercial. La clase trata cómo fijar prioridades, dar retroalimentación, tratar conflictos, delegar con claridad y sostener la calidad bajo presión. Ejemplo: una reunión semanal breve con prioridades visibles evita que cada persona trabaje en lo que cree urgente. Lo habitual es confundir liderar con controlar. Los estilos dependen de la cultura y del equipo. Se vincula con Formación de equipos y cultura editorial de la parte 37.
+
+**Evidencia sugerida:** Plan de liderazgo con rituales de equipo, reglas de retroalimentación y manejo de conflictos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Liderazgo de equipos editoriales**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

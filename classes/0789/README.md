@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+El radioteatro dramatiza una obra con reparto, narración mínima y recursos sonoros. La clase explica cómo adaptar un relato a diálogos, cómo se diferencian personajes solo por la voz, cómo se dirige un reparto y cómo se mezclan efectos y música sin tapar las palabras. Ejemplo: convertir un cuento corto en una escena con tres voces y un ambiente. Cuesta mantener claro quién habla. Se basa en Dirigir una narración y se vincula con Guion, dramaturgia y escritura audiovisual (parte 45).
+
+**Evidencia sugerida:** Guion dramatizado de una escena con reparto, indicaciones sonoras y grabación de prueba.
+
 ## Propósito
 Construir una competencia utilizable sobre **Radioteatro y dramatización**, dentro de la parte «Audiolibro y oralidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

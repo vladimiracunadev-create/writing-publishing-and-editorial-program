@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Una comunidad es un grupo que comparte intereses y se habla entre sí, más allá de comprar. La clase enseña a participar en clubes de lectura, ofrecer guías de lectura, crear espacios propios y escuchar. Ejemplo: preparar preguntas de discusión para clubes y ofrecer una charla con el autor. Una comunidad crece despacio y no se compra. Lo habitual es hablar solo de ventas. Se respeta la privacidad de los miembros. Se une con Newsletter y marketing de correo y con Psicología del lector (parte 34).
+
+**Evidencia sugerida:** Guía de lectura de diez preguntas y plan para acercarse a cinco clubes de lectura.
+
 ## Propósito
 Construir una competencia utilizable sobre **Comunidad de lectores y clubes**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

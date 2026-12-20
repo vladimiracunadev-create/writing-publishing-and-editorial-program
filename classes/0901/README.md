@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+La poesía y otros nichos tienen públicos pequeños, fieles y muy conectados. La clase enseña a trabajar con recitales, revistas, redes de talleres, ferias específicas y suscripción. Ejemplo: vender un poemario en lecturas y por correo a una comunidad que ya sigue al autor. Se acepta que las cifras serán modestas y se mide de otro modo: relaciones y continuidad. Lo difícil es no copiar estrategias de bestsellers. Se vincula con Poesía y antipoesía (parte 9).
+
+**Evidencia sugerida:** Mapa de circuito de un nicho con diez espacios de difusión y plan de presencia anual.
+
 ## Propósito
 Construir una competencia utilizable sobre **Marketing de poesía y nichos**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

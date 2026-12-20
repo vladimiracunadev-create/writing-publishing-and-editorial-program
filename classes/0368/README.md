@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se sostiene un proyecto durante meses sin depender del ánimo. Se trabajan rutinas, bloques de tiempo protegidos, registro de palabras o páginas, descansos planificados y manejo del bloqueo y de la comparación con otros. Un ejemplo: una autora que trabaja de día fija cuarenta minutos antes del empleo y anota cada sesión, de modo que ve el avance aun en semanas flojas. Cuesta porque la disciplina rígida se rompe y la flexible se diluye; hay que encontrar un punto propio. Se une a Oficio de escribir y alimenta Escribir un libro de principio a fin y Talleres, residencias y comunidades de escritores.
+
+**Evidencia sugerida:** Registro de dos semanas de escritura con horario, avance, obstáculos y un ajuste de rutina.
+
 ## Propósito
 Construir una competencia utilizable sobre **Disciplina de proyecto largo**, dentro de la parte «Escritura avanzada y voz propia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

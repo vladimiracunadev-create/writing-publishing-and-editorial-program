@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
 
+## Qué se estudia en esta clase
+
+La calidad se garantiza con procesos y no solo con talento individual. La clase enseña a definir estándares por etapa: criterios de aceptación de un original, niveles de corrección, revisión de pruebas y control de impresión. Ejemplo: una lista de control de maquetación evita errores repetidos. Se mide con errores detectados antes y después de publicar. Lo habitual es documentar poco. Se une con Corrección y edición profesional (parte 19) y con Gobernanza de datos y metadatos en la organización.
+
+**Evidencia sugerida:** Manual de calidad de una página por etapa con criterios de aceptación y lista de verificación.
+
 ## Propósito
 Construir una competencia utilizable sobre **Política de calidad editorial y procesos**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

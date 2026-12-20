@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo reunir en una sola vista los números que importan para decidir. Se diseña un panel con pocos indicadores bien elegidos: ventas, rotación, devoluciones, cobertura de stock y novedades. Un ejemplo: un responsable abre el panel cada lunes y detecta que un título con alta devolución necesita una acción. Cuesta resistir la tentación de medir todo y no priorizar. Se une a Indicadores de ventas y rotación, a Dirección y gerencia editorial y a Visualización de datos editoriales, que mejora su lectura.
+
+**Evidencia sugerida:** Panel de una hoja con ocho indicadores, definiciones, fuente, frecuencia y una decisión que cada uno apoya.
+
 ## Propósito
 Construir una competencia utilizable sobre **Panel de control editorial**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

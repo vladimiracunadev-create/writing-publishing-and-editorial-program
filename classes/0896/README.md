@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Las librerías y bibliotecas son puntos de encuentro con lectores y prescriptores. La clase trata cómo presentar un libro a un librero, cómo ofrecer condiciones claras, cómo organizar actividades conjuntas y cómo acercarse a bibliotecas, con sus programas de adquisición y sus clubes. Ejemplo: proponer una presentación en una librería de barrio con ejemplares en depósito. Los acuerdos comerciales varían. Lo difícil es sostener la relación después. Se conecta con Cadena de suministro, distribución y ventas (parte 39).
+
+**Evidencia sugerida:** Propuesta tipo para libreros y bibliotecarios con condiciones, materiales y calendario de actividades.
+
 ## Propósito
 Construir una competencia utilizable sobre **Alianzas con librerías y bibliotecas**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

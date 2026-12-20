@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
 
+## Qué se estudia en esta clase
+
+En una crisis, la dirección debe decidir rápido con poca información. La clase enseña a formar un equipo de crisis, a establecer hechos, a elegir portavoz, a comunicar con honestidad y a documentar. Ejemplo: ante una acusación pública contra un autor, verificar hechos, revisar contratos y definir una postura antes de responder. Lo difícil es resistir la reacción impulsiva. Las consecuencias legales dependen de la ley aplicable. Se amplía Crisis: errores, retiradas y fe de erratas de la parte 37 con mirada directiva.
+
+**Evidencia sugerida:** Protocolo de crisis directivo con roles, árbol de decisión, comunicados modelo y registro.
+
 ## Propósito
 Construir una competencia utilizable sobre **Gestión de crisis y reputación**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

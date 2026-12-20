@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
 
+## Qué se estudia en esta clase
+
+Es la integración del bloque. Entregas un plan de dirección a doce meses para una editorial real o imaginaria: mandato, diagnóstico, estrategia, portafolio, reglas del comité, presupuesto y control, calendario con capacidad, matriz de riesgos, tablero, plan de comunicación de un cambio y plan de continuidad. Criterio de aceptación: cada objetivo tiene indicador, responsable y fecha, y las cifras coinciden entre secciones. Se declara el uso de IA. Reúne Estrategia editorial de tres a cinco años, Calendario maestro y gestión de capacidad y Gestión de riesgos editoriales y legales.
+
+**Evidencia sugerida:** Plan de dirección con objetivos, indicadores, calendario, riesgos, tablero y declaración de uso de IA.
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: plan de dirección editorial a 12 meses**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

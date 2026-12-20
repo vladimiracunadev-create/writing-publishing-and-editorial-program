@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Cuántos ejemplares hay que vender para no perder? La clase define el punto de equilibrio como el nivel de venta donde los ingresos igualan los costos, y muestra cómo se calcula con costos fijos, costo variable y precio neto. Ejemplo: con unos costos fijos y un margen por ejemplar dados, se obtiene cuántos libros se deben vender antes de ganar. Sirve para elegir tirada, no solo para predecir. Lo difícil es aceptar que vender todo no siempre significa ganar. Prepara Flujo de caja editorial.
+
+**Evidencia sugerida:** Hoja de cálculo con punto de equilibrio de un título para tres tiradas y su análisis.
+
 ## Propósito
 Construir una competencia utilizable sobre **Punto de equilibrio y tirada**, dentro de la parte «La editorial como empresa», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

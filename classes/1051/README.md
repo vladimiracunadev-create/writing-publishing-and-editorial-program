@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se edita para una organización? Memorias, informes, manuales de marca y libros conmemorativos tienen una finalidad, una voz institucional y un cliente. La clase enseña a negociar el encargo, la revisión interna, el control de calidad y los límites éticos, incluida la transparencia ante contenido promocional. Ejemplo: separar el relato institucional de las cifras verificadas. Cuesta resistir presiones del cliente. Se vincula con Guion publicitario y de contenido corporativo, con Conflictos de interés y con Transparencia y trato con autores.
+
+**Evidencia sugerida:** Brief de encargo institucional con alcance, revisión, plazos y criterios de veracidad
+
 ## Propósito
 Construir una competencia utilizable sobre **Edición institucional y corporativa**, dentro de la parte «Edición educativa, técnica y especializada», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

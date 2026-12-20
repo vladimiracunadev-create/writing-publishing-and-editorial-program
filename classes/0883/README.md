@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+El texto de venta convence en pocos segundos. La clase enseña a escribir una frase gancho, una sinopsis de cien palabras y otra de trescientas, una biografía de autor y el texto de solapa y contraportada. Ejemplo: contar el conflicto central sin desvelar el final. Se evitan superlativos vacíos y se cuida que cada afirmación pueda sostenerse. Lo habitual es resumir la trama en lugar de mostrar por qué leerlo. Los textos se reutilizan en metadatos. Se une con Metadatos, identificadores y descubribilidad (parte 27).
+
+**Evidencia sugerida:** Paquete de textos de venta con frase gancho, dos sinopsis, biografía y texto de solapa.
+
 ## Propósito
 Construir una competencia utilizable sobre **Sinopsis, solapas y textos de venta**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

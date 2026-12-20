@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md)
 
+## Qué se estudia en esta clase
+
+Una carta de 1850, un estudio sobre esa carta y una enciclopedia que la menciona no valen lo mismo para el mismo fin. Aquí aprendes a clasificar fuentes según su cercanía al hecho: la primaria es testimonio directo, la secundaria analiza o interpreta, la terciaria resume y orienta. La clasificación depende de la pregunta: un artículo de prensa puede ser primaria para estudiar la opinión de una época y secundaria para conocer un hecho. Lo difícil es no tratar una síntesis como si fuera un testigo. Conecta con Preguntas de investigación y prepara Evaluación de fuentes.
+
+**Evidencia sugerida:** Tabla de diez fuentes de tu tema clasificadas por tipo, con justificación en una línea.
+
 ## Propósito
 Construir una competencia utilizable sobre **Tipos de fuente: primaria, secundaria, terciaria**, dentro de la parte «Investigación y documentación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

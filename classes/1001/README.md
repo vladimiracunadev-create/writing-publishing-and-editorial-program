@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se escribe para una página que otra persona dibuja? El guionista decide viñetas, ritmo de lectura y texto, y se comunica con el dibujante mediante descripciones claras. La clase compara el guion completo con el guion de trama, trata el paso de página como recurso de suspenso y la relación texto-imagen. Ejemplo: una página de seis viñetas que termina en revelación. Cuesta no sobrecargar de texto ni de indicaciones. Enlaza con Edición de libros ilustrados y álbumes y con Lenguaje audiovisual para escritores.
+
+**Evidencia sugerida:** Guion de cuatro páginas de cómic con descripción de viñetas y textos
+
 ## Propósito
 Construir una competencia utilizable sobre **Guion de cómic y novela gráfica**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

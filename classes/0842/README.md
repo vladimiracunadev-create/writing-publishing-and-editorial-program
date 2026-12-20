@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
 
+## Qué se estudia en esta clase
+
+¿Qué se espera de quien dirige y qué no? La clase define el mandato: responder por resultados editoriales, económicos y de equipo ante un propietario o directorio, con límites claros de autoridad. Ejemplo: un gerente puede aprobar títulos hasta cierto costo, pero necesita acuerdo del comité para superar ese monto. Verás la diferencia entre decidir, delegar y supervisar. Lo que cuesta es soltar el trabajo técnico que se hacía antes. Se apoya en Editorial tradicional y cargos (parte 21) y prepara Estrategia editorial de tres a cinco años.
+
+**Evidencia sugerida:** Documento de mandato con responsabilidades, autoridad, límites de decisión y medidas de éxito del puesto.
+
 ## Propósito
 Construir una competencia utilizable sobre **El rol del gerente editorial: mandato y alcance**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

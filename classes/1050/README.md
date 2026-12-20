@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se edita un libro para que todas las personas lo puedan leer? Se trabajan formatos accesibles: letra grande, lectura fácil, braille, audio y EPUB accesible, con estructura semántica y descripción de imágenes. La clase explica principios de diseño universal, la participación de personas usuarias y la importancia de probar. Ejemplo: describir una imagen para quien no la ve. Cuesta presupuestar. Se une a Digital publishing, EPUB y accesibilidad y a Accesibilidad en escena y pantalla: subtítulos y audiodescripción.
+
+**Evidencia sugerida:** Informe de accesibilidad de un libro con formatos previstos y pruebas realizadas
+
 ## Propósito
 Construir una competencia utilizable sobre **Edición de libros para personas con discapacidad**, dentro de la parte «Edición educativa, técnica y especializada», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

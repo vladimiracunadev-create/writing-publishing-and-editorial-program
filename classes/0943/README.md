@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo las plataformas y sus algoritmos influyen en qué libros se ven y se venden. Se explican las tiendas en línea, las recomendaciones, el efecto de reseñas y rankings, la dependencia de un solo canal y el poder de negociación de las plataformas. Un ejemplo: un cambio de política de una tienda altera la visibilidad de un catálogo entero. Cuesta que los algoritmos no son públicos y solo se infieren; las reglas cambian y se deben verificar. Se une a Metadatos, identificadores y descubribilidad, a Autopublicación y plataformas y a IA aplicada al ecosistema editorial.
+
+**Evidencia sugerida:** Análisis de dependencia de plataformas de un catálogo con riesgos, alternativas y fecha de consulta.
+
 ## Propósito
 Construir una competencia utilizable sobre **Economía de plataformas y algoritmos**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

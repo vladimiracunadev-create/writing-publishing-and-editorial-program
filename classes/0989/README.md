@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se diseña un personaje que un actor pueda interpretar? La clase une deseo, necesidad, contradicción y arco con la forma de presentarlo en pantalla: primera aparición, acción reveladora y rasgos observables. También explica cómo la descripción de un personaje orienta el casting sin encasillarlo. Ejemplo: describir a una jueza por lo que hace con su café y sus papeles. Los fallos habituales son estereotipos y descripciones físicas innecesarias. Retoma la parte de narrativa y personajes y se enlaza con Casting y audiciones y con Dirección de actores.
+
+**Evidencia sugerida:** Fichas de tres personajes con deseo, contradicción y primera aparición escrita
+
 ## Propósito
 Construir una competencia utilizable sobre **Personaje y casting en el guion**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

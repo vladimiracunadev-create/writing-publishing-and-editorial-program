@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Qué debe quedar escrito cuando alguien trabaja en una obra? Los contratos fijan tareas, plazos, pago, derechos de imagen y autoría, créditos y condiciones. La clase explica cláusulas frecuentes y cómo leerlas, sin reemplazar a un abogado: depende de la ley aplicable y no es asesoría legal. Ejemplo: revisar quién cede qué y por cuánto tiempo. Cuesta entender cesiones amplias. Se apoya en Propiedad intelectual y derechos, se amplía con Derechos musicales y de imagen en producción y se vincula con Casting y audiciones.
+
+**Evidencia sugerida:** Lista comentada de cláusulas de un contrato modelo con dudas para consulta legal
+
 ## Propósito
 Construir una competencia utilizable sobre **Contratos de actores, directores y equipo técnico**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

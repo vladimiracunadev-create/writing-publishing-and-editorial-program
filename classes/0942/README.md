@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo un autor obtiene ingresos y cuánto cuesta producir un libro. Se tratan anticipos, regalías, ingresos por autopublicación, charlas, talleres, becas y costos de edición y promoción. Un ejemplo: un autor autopublicado calcula cuántos ejemplares debe vender para recuperar los costos de corrección, diseño e impresión. Cuesta ser realista, porque la mayoría de los libros vende poco; no se dan cifras de ingresos ni promesas. Se conecta con Autor profesional y negocio, con Autopublicación y plataformas online y con Historia de los derechos de autor.
+
+**Evidencia sugerida:** Modelo de punto de equilibrio de un libro con costos, precio, margen y ejemplares necesarios.
+
 ## Propósito
 Construir una competencia utilizable sobre **Economía del autor**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

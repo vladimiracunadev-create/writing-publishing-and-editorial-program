@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se ve una obra adaptada? La fotografía decide luz, color y encuadre; el arte, el espacio, el vestuario y los objetos. La clase muestra cómo derivar un lenguaje visual del libro sin ilustrarlo literalmente. Ejemplo: usar una paleta fría para la casa del pasado y cálida para el presente. Cuesta mantener coherencia con poco presupuesto. Se une a Adaptación, transmedia y narrativa multiformato, a Dirección cinematográfica: decupaje y puesta en cámara y a Presupuestos audiovisuales y escénicos, porque cada elección tiene coste.
+
+**Evidencia sugerida:** Documento de referencias visuales con paleta, texturas y decisiones justificadas
+
 ## Propósito
 Construir una competencia utilizable sobre **Dirección de fotografía y arte para adaptaciones**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
 
+## Qué se estudia en esta clase
+
+¿Puedes llevar un guion de la idea a un paquete listo para presentar? Se entrega un cortometraje de hasta quince páginas con formato correcto, más carpeta: logline, sinopsis, tratamiento, desglose de personajes y locaciones, nota de intención y registro. Criterio de aceptación: el guion es filmable, cabe en el presupuesto declarado, tiene cambio claro y las notas de una lectura externa están respondidas. Reúne Formato de guion cinematográfico, Guion de cortometraje, Registro y protección del guion y Pitch, logline y dossier de guion.
+
+**Evidencia sugerida:** Guion de corto más carpeta de desarrollo y respuesta a notas de lectura
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: guion de un cortometraje con carpeta de desarrollo**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

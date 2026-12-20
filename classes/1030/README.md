@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo llega una obra al público? Festivales, mercados, distribuidores y ventanas de exhibición forman el camino. La clase enseña a elegir festivales según la obra, preparar material de promoción, entender tarifas de inscripción y negociar una distribución. Ejemplo: un plan de envío escalonado de un cortometraje. Cuesta aceptar que no todo festival conviene. Verifica requisitos vigentes. Se vincula con Pitch, logline y dossier de guion, con Plataformas de streaming y ventas de formato y con Producción ejecutiva y financiamiento.
+
+**Evidencia sugerida:** Plan de festivales con criterios de selección, calendario y material de prensa
+
 ## Propósito
 Construir una competencia utilizable sobre **Festivales, mercados y distribución audiovisual**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

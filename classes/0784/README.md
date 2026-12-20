@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+El sonido de una grabación depende más del espacio que del micrófono. La clase explica cómo el eco, el ruido de fondo y las reflexiones deterioran la voz, y cómo reducirlos con materiales blandos y buena ubicación. Verás qué hace un micrófono, una interfaz de audio y un filtro antipop, y cuándo vale la pena invertir. Un ejemplo: grabar en un armario cubierto con mantas puede superar a una sala vacía con mejor micrófono. Lo que cuesta es oír el defecto sin prueba. Prepara Grabación, edición y masterización.
+
+**Evidencia sugerida:** Informe de prueba del espacio con nivel de ruido, eco y mejoras aplicadas, con audios antes y después.
+
 ## Propósito
 Construir una competencia utilizable sobre **Estudio, equipo y acústica**, dentro de la parte «Audiolibro y oralidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

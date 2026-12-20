@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Es la entrega final del bloque: un informe sobre el catálogo de una editorial real, o uno simulado, con datos de al menos veinte títulos. Debe incluir pregunta de decisión, fuentes con fecha, limpieza de datos, indicadores, dos gráficos legibles, un pronóstico o análisis de precio, recomendaciones y límites. Criterio de aceptación: cada conclusión puede rastrearse hasta una tabla o fuente, se declaran los datos faltantes, se evitan afirmaciones causales sin respaldo y se incluye declaración de uso de IA. Integra todas las clases anteriores.
+
+**Evidencia sugerida:** Informe de ocho a diez páginas con libro de cálculo, gráficos, recomendaciones y declaración de IA.
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: informe de analítica de un catálogo**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
 
+## Qué se estudia en esta clase
+
+Dirigir implica poder, y el poder exige reglas. La clase trata conflictos de interés, trato justo a autores y equipo, transparencia en liquidaciones, protección de datos, condiciones laborales y uso responsable de la IA. Ejemplo: no publicar un título de un familiar sin que decida otra persona. Las normas dependen de la ley aplicable y no es asesoría legal. Lo habitual es normalizar prácticas dudosas. Se relaciona con Ética, sostenibilidad y responsabilidad editorial (parte 48).
+
+**Evidencia sugerida:** Código de conducta directivo con casos de conflicto de interés y canal de denuncia.
+
 ## Propósito
 Construir una competencia utilizable sobre **Ética directiva y cumplimiento**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

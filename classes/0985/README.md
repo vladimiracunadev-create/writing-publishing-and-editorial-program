@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
 
+## Qué se estudia en esta clase
+
+¿Por qué un guion tiene una forma tan rígida? Porque cada elemento (encabezado de escena, acción, personaje, diálogo, acotación) permite a producción desglosar, presupuestar y calcular duración. La clase explica cada elemento, la regla práctica de una página por minuto aproximado y la diferencia entre guion de lectura y guion de rodaje. Ejemplo: un encabezado «INT. COCINA – NOCHE» ya informa de lugar y luz. Suele costar el exceso de acotaciones y de descripciones literarias. Se apoya en Lenguaje audiovisual para escritores y se aplica en Estructura del largometraje y en el Proyecto: guion de un cortometraje con carpeta de desarrollo.
+
+**Evidencia sugerida:** Primeras diez páginas de un guion con formato correcto en software de guion
+
 ## Propósito
 Construir una competencia utilizable sobre **Formato de guion cinematográfico**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

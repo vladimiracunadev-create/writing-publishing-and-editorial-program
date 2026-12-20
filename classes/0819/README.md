@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+El plan editorial responde qué se publicará, cuándo y por qué. La clase enseña a construir un catálogo con líneas, colecciones y calendario, equilibrando títulos que sostienen el flujo de caja con apuestas de mayor riesgo. Ejemplo: una colección de narrativa corta y otra de ensayo local, con tres novedades por trimestre. Lo difícil es decir que no a un buen libro que no encaja. Se relaciona con Selección de títulos y análisis de viabilidad y con Presupuesto anual.
+
+**Evidencia sugerida:** Plan editorial de doce meses con líneas, títulos, fechas y justificación de cada colección.
+
 ## Propósito
 Construir una competencia utilizable sobre **Plan editorial y de catálogo**, dentro de la parte «La editorial como empresa», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

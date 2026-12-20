@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
 
+## Qué se estudia en esta clase
+
+Los cambios fallan por falta de explicación y no solo por mal diseño. La clase enseña a anunciar un cambio con su motivo, a escuchar resistencias, a probarlo en pequeño y a medir si funciona. Ejemplo: introducir un nuevo sistema de producción primero en un título y luego en todos. La comunicación interna es regular, clara y bidireccional. Lo habitual es informar tarde. Se une con Liderazgo de equipos editoriales y con Transformación digital de la editorial.
+
+**Evidencia sugerida:** Plan de comunicación de un cambio con mensajes, canales, calendario y forma de recoger objeciones.
+
 ## Propósito
 Construir una competencia utilizable sobre **Gestión del cambio y comunicación interna**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md)
 
+## Qué se estudia en esta clase
+
+Un buscador responde mejor cuando le dices con precisión qué quieres. La clase presenta operadores habituales: frases exactas, exclusión de términos, búsqueda por sitio o tipo de archivo, truncamientos y combinaciones lógicas. Verás cómo la misma pregunta, reformulada con sinónimos y términos de la época, abre fuentes que la primera búsqueda no mostraba. Los operadores varían según el servicio y cambian con el tiempo, así que hay que comprobar su vigencia. Se apoya en Búsqueda en catálogos y bases de datos y alimenta la Gestión de notas y bibliografía.
+
+**Evidencia sugerida:** Cuaderno de cinco consultas refinadas, con la cadena exacta usada y cuántos resultados útiles dio cada una.
+
 ## Propósito
 Construir una competencia utilizable sobre **Búsqueda avanzada y operadores**, dentro de la parte «Investigación y documentación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

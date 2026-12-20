@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se revisa un libro completo, por capas, sin perderse en el detalle. Propone ir de lo grande a lo pequeño: estructura y ritmo global, personajes y coherencia, escena por escena, frase por frase y, por último, errores de lengua. Un ejemplo: antes de pulir una frase se comprueba si el capítulo entero es necesario; si no lo es, la frase no merece el esfuerzo. Cuesta soltar texto querido y revisar con distancia, por lo que se recomienda dejar reposar el manuscrito. Se apoya en Escribir un libro de principio a fin y prepara Cómo leer y usar una devolución editorial y Corrección y edición profesional.
+
+**Evidencia sugerida:** Carpeta de revisión con mapa de capítulos, lista de problemas por capa y versión corregida.
+
 ## Propósito
 Construir una competencia utilizable sobre **Revisión profunda del manuscrito**, dentro de la parte «Escritura avanzada y voz propia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

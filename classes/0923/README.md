@@ -6,6 +6,12 @@
 
 **Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo y por qué creció la publicación sin editorial. Se estudian las plataformas de impresión bajo demanda, las tiendas digitales, la edición por suscripción y la aparición de comunidades de autores. Un ejemplo: un autor publica por su cuenta, controla el precio y paga por edición, diseño y promoción. Cuesta distinguir autopublicación de calidad y simple volumen sin criterio. Se enlaza con Autopublicación y plataformas online, con Autor profesional y negocio y con Economía de plataformas y algoritmos; las condiciones de cada plataforma cambian y se verifican.
+
+**Evidencia sugerida:** Cuadro con tres plataformas de autopublicación: modelo, condiciones, derechos y fecha de consulta.
+
 ## Propósito
 Construir una competencia utilizable sobre **Autopublicación y plataformas**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se hace un libro para quien empieza a leer? La edición de lectura inicial cuida vocabulario, tipografía, longitud de frase, relación entre texto e imagen y progresión de dificultad. La clase compara libros de aprendizaje de lectura y libros para lectores nuevos, incluidos adultos. Ejemplo: elegir una familia tipográfica y un interlineado legibles y justificar la elección. Cuesta no infantilizar a lectores adultos. Se vincula con Lectura infantil y juvenil de Psicología del lector, con Tipografía, diseño y producción física y con Edición de libros ilustrados y álbumes.
+
+**Evidencia sugerida:** Ficha de diseño de un libro de lectura inicial con criterios tipográficos y de vocabulario
+
 ## Propósito
 Construir una competencia utilizable sobre **Edición para lectura inicial y alfabetización**, dentro de la parte «Edición educativa, técnica y especializada», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

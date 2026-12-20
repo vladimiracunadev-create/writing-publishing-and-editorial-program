@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se edita música escrita? Una partitura es un texto con notación, y su edición exige fidelidad a la fuente, claridad de lectura y buen reparto de páginas. La clase compara edición crítica, práctica y facsímil, y trata cuidados como las vueltas de página, la maquetación con software de notación y los derechos de obras y arreglos. Ejemplo: comparar dos ediciones de una misma pieza y anotar diferencias. Cuesta decidir qué corregir y qué respetar. Se une a Derechos musicales y de imagen en producción y a Tipografía.
+
+**Evidencia sugerida:** Comparación de dos ediciones de una pieza con decisiones editoriales anotadas
+
 ## Propósito
 Construir una competencia utilizable sobre **Edición de libros de música y partituras**, dentro de la parte «Edición educativa, técnica y especializada», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
 
+## Qué se estudia en esta clase
+
+La dirección responde por los riesgos de lo que se publica: difamación, derechos de terceros, privacidad, errores de hecho, incumplimientos contractuales. La clase enseña a revisar contratos, permisos y contenidos sensibles antes de publicar y a definir quién decide cuando hay duda. Ejemplo: un libro con personas reales identificables pide revisión de un profesional. Todo depende de la ley aplicable y no es asesoría legal. Cuesta frenar un título que ya se anunció. Se conecta con Riesgo editorial y reputación de la parte 37.
+
+**Evidencia sugerida:** Procedimiento de revisión previa a publicación con lista de verificación y responsable de cada control.
+
 ## Propósito
 Construir una competencia utilizable sobre **Gestión de riesgos editoriales y legales**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

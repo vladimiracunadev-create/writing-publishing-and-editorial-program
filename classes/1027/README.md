@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se sostiene una obra más allá del estreno? La producción teatral abarca sala, calendario, ventas, difusión, técnica y gira. La clase compara alquiler, coproducción y circuito, y enseña a calcular el punto de equilibrio con supuestos declarados. Ejemplo: temporada de ocho funciones con ficha técnica adaptable a otra sala. Cuesta formar público. Se une a Dirección teatral: concepto, ensayo y montaje, a Presupuestos audiovisuales y escénicos y a Dramaturgia para el hecho escénico contemporáneo.
+
+**Evidencia sugerida:** Dossier de producción con ficha técnica, calendario de funciones y plan de difusión
+
 ## Propósito
 Construir una competencia utilizable sobre **Producción de teatro: sala, gira y público**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

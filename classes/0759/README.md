@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md)
 
+## Qué se estudia en esta clase
+
+Es la integración del bloque. Entregas un dossier completo para un libro real o hipotético: pregunta y subpreguntas, plan de búsqueda, al menos quince fuentes evaluadas y clasificadas, notas con trazabilidad, verificación de las cifras clave, tabla de permisos y lista de vacíos. Criterio de aceptación: una persona ajena puede tomar cualquier afirmación importante del plan de libro y llegar a su fuente en menos de dos minutos. Se declaran los usos de IA. Reúne Preguntas de investigación, Evaluación de fuentes, Dossier de documentación y Trazabilidad: de la nota al texto final.
+
+**Evidencia sugerida:** Dossier de investigación entregable con fuentes evaluadas, trazabilidad, permisos y declaración de uso de IA.
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: dossier de investigación para un libro**, dentro de la parte «Investigación y documentación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

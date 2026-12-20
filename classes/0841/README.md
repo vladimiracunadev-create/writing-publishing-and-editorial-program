@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+Es la integración del bloque. Entregas el plan de negocio completo de una editorial real o imaginaria: modelo, plan de catálogo de doce meses, fichas de viabilidad de tres títulos, costos y precios, punto de equilibrio, flujo de caja en tres escenarios, presupuesto anual, matriz de riesgos y calendario de obligaciones. Criterio de aceptación: cada cifra remite a un supuesto escrito y la hoja de cálculo recalcula al cambiar uno. Se declara el uso de IA. Reúne Costos de producción de un libro, Flujo de caja editorial y Riesgo editorial y reputación.
+
+**Evidencia sugerida:** Plan de negocio con hoja de cálculo vinculada, tres escenarios, matriz de riesgos y declaración de IA.
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: plan de negocio de una editorial**, dentro de la parte «La editorial como empresa», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

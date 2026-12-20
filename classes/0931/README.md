@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Responde a quién lee, cuánto, en qué formato y por qué, según encuestas y estudios. Se aprende a leer una ficha técnica de encuesta (muestra, margen, preguntas, fecha) y a distinguir lectura por gusto, por estudio y por trabajo. Un ejemplo: una encuesta dice que el porcentaje de lectores creció, pero cambió la definición de lector y no son comparables. Cuesta interpretar resultados de estudios sin caer en generalizaciones. Se relaciona con Psicología del lector, con Análisis de mercado del libro y con Estadística básica para decisiones editoriales; las cifras deben llevar fuente y fecha.
+
+**Evidencia sugerida:** Ficha crítica de un estudio de lectura con metodología, hallazgos, límites y uso editorial posible.
+
 ## Propósito
 Construir una competencia utilizable sobre **Estudios de lectura y hábitos**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

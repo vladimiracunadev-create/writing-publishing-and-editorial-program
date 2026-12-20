@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Qué hace buena a una narración? La clase trata respiración, dicción, volumen, pausas, tono y los límites entre narrar e interpretar. Un narrador de novela distingue personajes sin caricaturizarlos; uno de no ficción busca claridad y calidez. Ejemplo: leer un diálogo con dos cambios sutiles de timbre en lugar de voces exageradas. Lo que cuesta es sostener la energía durante horas sin vicios de entonación. Practicarás con un pasaje y compararás grabaciones. Se enlaza con Dirigir una narración y con Oratoria y entrevista (parte 18).
+
+**Evidencia sugerida:** Grabación de dos minutos de un pasaje con ficha de decisiones de voz y ritmo.
+
 ## Propósito
 Construir una competencia utilizable sobre **Narración: voz, interpretación y ritmo**, dentro de la parte «Audiolibro y oralidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

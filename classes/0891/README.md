@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Un boletín por correo llega a personas que dieron su permiso y no depende de un algoritmo. La clase trata cómo reunir suscriptores con consentimiento, qué enviar, con qué frecuencia y cómo medir apertura y clics. Ejemplo: un boletín mensual con adelantos, recomendaciones y noticias de lanzamiento. Las normas de privacidad y consentimiento dependen de la ley aplicable y no es asesoría legal. Lo difícil es sostener el ritmo. Se une con Sitio web y SEO y con Comunidad de lectores y clubes.
+
+**Evidencia sugerida:** Diseño de boletín con formulario de alta, texto de bienvenida, calendario y tres envíos redactados.
+
 ## Propósito
 Construir una competencia utilizable sobre **Newsletter y marketing de correo**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Responde a qué datos entregan las plataformas de autopublicación y cómo interpretarlos. Se ven informes de ventas, páginas leídas, regalías, ranking y reseñas, y sus límites: definiciones propias, retrasos y falta de datos del lector. Un ejemplo: un autor observa que las páginas leídas suben tras una promoción y las ventas no. Cuesta que cada plataforma defina y publique distinto. Se conecta con Autopublicación y plataformas online, con Autor profesional y negocio y con Economía de plataformas y algoritmos; las condiciones y los informes cambian y deben verificarse.
+
+**Evidencia sugerida:** Informe comparativo de los datos disponibles en tres plataformas con definiciones y fecha de consulta.
+
 ## Propósito
 Construir una competencia utilizable sobre **Analítica de plataformas de autopublicación**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

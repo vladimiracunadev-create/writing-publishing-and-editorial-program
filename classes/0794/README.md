@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se da a conocer un audiolibro? La clase trata el uso de muestras de audio, la ficha en plataformas, el trabajo con el narrador como parte de la promoción, las reseñas, las listas y la combinación con el libro impreso o digital. Ejemplo: una muestra de dos minutos del pasaje más intenso suele decir más que una descripción. Se evita la manipulación de reseñas. Cuesta medir qué acciones funcionan. Se vincula con Marketing del libro y comunidad (parte 40) y con Metadatos y archivos de audio.
+
+**Evidencia sugerida:** Plan de promoción de un audiolibro con muestra de audio, calendario y medición.
+
 ## Propósito
 Construir una competencia utilizable sobre **Marketing de audiolibros**, dentro de la parte «Audiolibro y oralidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

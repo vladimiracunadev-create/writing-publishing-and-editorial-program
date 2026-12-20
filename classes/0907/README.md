@@ -6,6 +6,12 @@
 
 **Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
 
+## Qué se estudia en esta clase
+
+Responde a por qué el códice, páginas cosidas entre tapas, desplazó al rollo. La idea central es que el códice permite abrir por cualquier página, escribir por ambas caras y guardar más texto en menos espacio, lo que favorece el estudio, el derecho y la liturgia. Un ejemplo: buscar un artículo de una ley en un códice es inmediato; en un rollo, lento. Cuesta entender que un cambio de formato altera cómo se organiza el saber. Se vincula con La Biblia y los textos sagrados como objeto histórico-literario y con Scriptoria, copistas y bibliotecas medievales.
+
+**Evidencia sugerida:** Esquema anatómico de un códice con partes, materiales y una explicación de por qué mejoró la consulta.
+
 ## Propósito
 Construir una competencia utilizable sobre **Códice y libro manuscrito**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md)
 
+## Qué se estudia en esta clase
+
+Un gestor de referencias guarda datos de la fuente, adjunta archivos y genera citas y bibliografías en distintos estilos. La clase explica qué hace Zotero y programas similares, cómo capturar una referencia desde un catálogo, cómo corregir datos mal importados y cómo cambiar de estilo de cita sin reescribir. Importar sin revisar es el error más común: los metadatos automáticos traen fallos. Funciones y condiciones del programa cambian, hay que verificar vigencia. Se apoya en Gestión de notas y bibliografía y sirve a Trazabilidad: de la nota al texto final.
+
+**Evidencia sugerida:** Biblioteca de referencias con veinte entradas revisadas, etiquetadas y exportada en un estilo de cita elegido.
+
 ## Propósito
 Construir una competencia utilizable sobre **Zotero y gestores de referencias**, dentro de la parte «Investigación y documentación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

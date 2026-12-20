@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md)
 
+## Qué se estudia en esta clase
+
+No toda fuente merece la misma confianza. Esta clase propone preguntas para juzgarla: quién la produjo, con qué propósito, cuándo, con qué acceso al hecho y cómo se contrasta con otras. El ejemplo típico es una web de aspecto profesional sin autor ni fecha frente a un informe con método explícito. Aprenderás a detectar sesgo, desactualización y circularidad, cuando varias fuentes repiten una sola. No se busca una fuente perfecta, sino confianza proporcional. Usa lo visto en Tipos de fuente: primaria, secundaria, terciaria y habilita Verificación de datos y cifras.
+
+**Evidencia sugerida:** Ficha de evaluación de cinco fuentes con criterio, puntuación razonada y decisión de uso o descarte.
+
 ## Propósito
 Construir una competencia utilizable sobre **Evaluación de fuentes**, dentro de la parte «Investigación y documentación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

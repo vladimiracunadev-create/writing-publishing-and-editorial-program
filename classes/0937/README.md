@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Responde a qué conceptos estadísticos bastan para no engañarse. Se explican media, mediana, dispersión, muestra, correlación, causalidad y variabilidad aleatoria. Un ejemplo: un título vende un 20 por ciento más un mes, pero la variación normal de ese título es similar; no hay señal clara. Cuesta aceptar la incertidumbre y no sacar conclusiones con pocos datos. Se une a Estudios de lectura y hábitos, a Pronóstico de ventas y de tirada y a Elasticidad de precios, que la necesitan para razonar con prudencia.
+
+**Evidencia sugerida:** Cuaderno de ejercicios con cinco casos resueltos y una explicación de en qué caso no se debe concluir.
+
 ## Propósito
 Construir una competencia utilizable sobre **Estadística básica para decisiones editoriales**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

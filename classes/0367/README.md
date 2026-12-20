@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se pasa de una idea a un manuscrito completo. La idea central es que un libro se termina por método: definir la promesa del libro, dividirlo en unidades, fijar una meta de avance y aceptar un primer borrador imperfecto. Un ejemplo: una novela corta de ochenta páginas se reparte en veinte escenas de cuatro páginas, y cada semana se cierra una. Lo que suele costar es llegar a la mitad, donde la idea inicial se agota. Se apoya en Narrativa, storytelling y personajes y se continúa en Disciplina de proyecto largo y en Revisión profunda del manuscrito.
+
+**Evidencia sugerida:** Plan de libro con índice provisional, metas semanales y primer tramo del borrador completado.
+
 ## Propósito
 Construir una competencia utilizable sobre **Escribir un libro de principio a fin**, dentro de la parte «Escritura avanzada y voz propia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

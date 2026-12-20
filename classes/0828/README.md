@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+Una editorial tiene obligaciones fiscales, laborales y de registro que dependen del país y de su forma jurídica. La clase da el mapa general: tipo de sociedad o actividad, impuestos sobre ventas y rentas, retenciones a autores y colaboradores, depósitos legales y registros. Ejemplo: saber qué retención aplicar al pagar regalías. Esto no es asesoría legal ni contable; se necesita un profesional local. Lo que cuesta es llevar los registros al día. Se conecta con Anticipos y regalías: impacto financiero.
+
+**Evidencia sugerida:** Calendario de obligaciones de tu país con responsable, fecha y documento, validado por un profesional.
+
 ## Propósito
 Construir una competencia utilizable sobre **Impuestos y obligaciones legales**, dentro de la parte «La editorial como empresa», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

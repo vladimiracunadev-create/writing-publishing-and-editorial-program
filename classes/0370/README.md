@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se escribe desde la propia vida sin traicionar a nadie ni a la verdad literaria. Distingue memoria, autobiografía, autoficción y ficción inspirada en hechos reales, y analiza el pacto que cada una propone al lector. Un ejemplo: contar una discusión familiar cambiando nombres y fusionando dos personajes plantea un problema ético y de forma a la vez. Cuesta porque la cercanía emocional vuelve ciego el juicio sobre el texto. Se conecta con Artículos, ensayo y no ficción, con Obsesiones temáticas y proyecto de obra y con Propiedad intelectual y derechos en lo que toca a privacidad, honra y personas reales.
+
+**Evidencia sugerida:** Texto de dos páginas del yo con nota sobre qué se inventó, qué se calló y por qué.
+
 ## Propósito
 Construir una competencia utilizable sobre **Autoficción y escritura del yo**, dentro de la parte «Escritura avanzada y voz propia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

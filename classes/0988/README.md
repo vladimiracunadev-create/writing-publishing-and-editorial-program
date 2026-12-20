@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
 
+## Qué se estudia en esta clase
+
+¿Qué dicen los personajes cuando no dicen lo que sienten? En cine el diálogo es breve, funcional y cargado de intención; lo importante suele quedar debajo, en el subtexto. La clase enseña a escribir réplicas que esquivan, interrumpen o mienten, y a dejar que la imagen haga parte del trabajo. Ejemplo: una pareja habla de quién lavará los platos mientras discute si se separan. Cuesta evitar el diálogo explicativo («como sabes, hermano…»). Se relaciona con Personaje y casting en el guion y con Dirección de actores, donde el subtexto se vuelve interpretación.
+
+**Evidencia sugerida:** Escena de dos páginas con subtexto y anotación de lo que no se dice
+
 ## Propósito
 Construir una competencia utilizable sobre **Diálogo cinematográfico y subtexto**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

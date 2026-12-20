@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+¿Qué es promocionar un libro con honestidad? La clase presenta los principios: conocer al lector, comunicar el valor del libro, estar presente donde esa persona busca y medir. Un libro no se vende solo por existir, y tampoco por gritar más fuerte. Ejemplo: un ensayo sobre jardinería urbana se promueve en comunidades de jardinería y no en foros generales. Lo que cuesta es renunciar a la fantasía de que un solo canal lo resolverá. Se conecta con Público objetivo y posicionamiento y con Autor profesional y negocio (parte 22).
+
+**Evidencia sugerida:** Resumen de una página con los principios de marketing aplicados a tu libro y los límites del presupuesto.
+
 ## Propósito
 Construir una competencia utilizable sobre **Marketing editorial: principios**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

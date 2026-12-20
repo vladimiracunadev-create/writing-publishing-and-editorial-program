@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se lleva un texto al público con pocos medios? La lectura dramatizada y el recital usan voz, pausa y presencia sin una puesta completa. La clase enseña a elegir el repertorio, ordenar un programa, ensayar con atril y presentar con claridad. Ejemplo: una lectura de media hora de cuentos con tres voces. Cuesta no caer en el tono monótono. Es una vía de bajo costo para probar textos nuevos y se vincula con Actuación para teatro: voz, cuerpo y texto y con Oratoria y entrevista, además de con los derechos de lectura pública.
+
+**Evidencia sugerida:** Programa de lectura con orden, tiempos y guion de presentación
+
 ## Propósito
 Construir una competencia utilizable sobre **Lectura dramatizada y recital**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

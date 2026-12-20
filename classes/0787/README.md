@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+Un audiolibro necesita datos que lo identifiquen y lo hagan encontrable: título, autoría, narración, duración, idioma, sinopsis, materia y portada con medidas propias. La clase explica cómo se incrustan en el archivo y cómo se declaran a las plataformas, y cómo se nombran y organizan los capítulos. Un error de narrador mal escrito dificulta la búsqueda del oyente. Se relaciona con Metadatos, identificadores y descubribilidad (parte 27) y con Estándares técnicos de entrega (ACX y otros).
+
+**Evidencia sugerida:** Hoja de metadatos completa de un audiolibro y estructura de carpetas y nombres de archivo.
+
 ## Propósito
 Construir una competencia utilizable sobre **Metadatos y archivos de audio**, dentro de la parte «Audiolibro y oralidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

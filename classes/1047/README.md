@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se edita un mapa para que sea fiel y legible? Un mapa selecciona y simplifica: requiere escala, proyección, fuentes de datos, leyenda, toponimia y fecha. La clase trata la decisión sobre nombres y fronteras, que puede ser delicada y depender de contextos políticos, y la coherencia de símbolos. Ejemplo: justificar el nombre elegido para un lugar disputado. Cuesta mantener la actualidad. Se vincula con Edición de diccionarios y obras de referencia y con Ética editorial: principios, así como con Lenguas minoritarias y pueblos originarios en edición.
+
+**Evidencia sugerida:** Mapa con leyenda, fuentes, escala y nota sobre criterios de toponimia
+
 ## Propósito
 Construir una competencia utilizable sobre **Edición de mapas, atlas y cartografía**, dentro de la parte «Edición educativa, técnica y especializada», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+Responde a cuándo y cómo conviene romper la narración lineal. Se estudian estructuras fragmentarias, corales, epistolares, con saltos temporales o con múltiples voces, y se pregunta qué gana la historia con cada una. Un ejemplo: contar un duelo en capítulos que retroceden desde el funeral hasta la última conversación enfatiza lo que se perdió. Lo difícil es que el experimento no deje al lector sin guía; toda complejidad necesita una lógica legible. Se relaciona con Narrativa, storytelling y personajes, con Poesía y antipoesía y con Estilo: sintaxis, léxico y música de la prosa, y conduce a Autoficción y escritura del yo.
+
+**Evidencia sugerida:** Un relato breve en estructura no lineal, con un esquema que explica su lógica.
+
 ## Propósito
 Construir una competencia utilizable sobre **Estructuras complejas y experimentación**, dentro de la parte «Escritura avanzada y voz propia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

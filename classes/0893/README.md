@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+La publicidad paga compra visibilidad. La clase explica cómo funcionan las subastas por palabras clave y por segmentación, cómo definir un presupuesto pequeño, cómo escribir un anuncio, qué medir y cuándo parar. Ejemplo: empezar con una cifra baja, probar dos anuncios y comparar el costo por venta. Las plataformas, reglas y precios cambian y se verifican. Lo difícil es no gastar sin medir. No hay garantía de retorno. Se une con Medición de campañas y con Marketing de fondo y largo plazo.
+
+**Evidencia sugerida:** Plan de campaña de prueba con presupuesto, segmentación, dos anuncios, criterio de parada y registro.
+
 ## Propósito
 Construir una competencia utilizable sobre **Publicidad paga: Amazon Ads, Meta y otras**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

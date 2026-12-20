@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md)
 
+## Qué se estudia en esta clase
+
+Buscar en internet no es lo mismo que buscar en un catálogo. Esta clase explica cómo funcionan los catálogos de bibliotecas, los repositorios abiertos y las bases de datos de artículos: qué indexan, qué dejan fuera y por qué un libro puede estar en uno y no en otro. Un ejemplo: localizar todas las ediciones de una obra en un catálogo nacional y compararlas. Lo habitual es detenerse en los primeros resultados. Practicarás con campos como autor, materia y fecha. Se enlaza con Búsqueda avanzada y operadores y con Archivos, hemerotecas y fuentes orales.
+
+**Evidencia sugerida:** Registro de búsquedas con catálogo consultado, términos usados, resultados y fecha de consulta.
+
 ## Propósito
 Construir una competencia utilizable sobre **Búsqueda en catálogos y bases de datos**, dentro de la parte «Investigación y documentación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Qué hace falta para publicar un audio con regularidad? Equipo mínimo, grabación limpia, edición, mezcla, música con licencia, alojamiento y calendario. La clase organiza el flujo de un episodio y calcula tiempos y costos. Ejemplo: un episodio de veinte minutos con ocho horas de edición previstas como supuesto a verificar. Cuesta mantener la regularidad. Aplica Guion radiofónico y audiodrama y Guion de podcast narrativo, y se conecta con Música, sonido y diseño sonoro y con Producción de audiolibro dirigida.
+
+**Evidencia sugerida:** Plan de producción de una temporada con flujo de episodio y calendario
+
 ## Propósito
 Construir una competencia utilizable sobre **Producción de podcast y audiodrama**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

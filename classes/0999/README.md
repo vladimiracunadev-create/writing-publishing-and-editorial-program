@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se cuenta sin imagen? El oyente construye el espacio con voz, sonido, música y silencio, y el guion debe indicar todo eso con claridad. La clase enseña a presentar personajes por la voz, usar el sonido como escenario y evitar la narración que explica lo que ya se oye. Ejemplo: una puerta, pasos y una respiración que anuncian una amenaza. Cuesta que los personajes no se confundan. Conecta con Audiolibro y oralidad, con Guion de podcast narrativo y con Producción de podcast y audiodrama.
+
+**Evidencia sugerida:** Guion de audiodrama de cinco minutos con indicaciones de sonido y música
+
 ## Propósito
 Construir una competencia utilizable sobre **Guion radiofónico y audiodrama**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

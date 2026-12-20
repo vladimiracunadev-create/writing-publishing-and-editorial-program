@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
 
+## Qué se estudia en esta clase
+
+Un calendario maestro muestra todos los títulos del año con sus etapas y recursos. La clase enseña a calcular la capacidad del equipo, a detectar cuellos de botella y a decidir qué adelantar, mover o cancelar. Ejemplo: tres novedades que llegan juntas a corrección saturan a un solo corrector. Lo habitual es prometer fechas sin mirar capacidad. Se incluye un margen para imprevistos. Se une con Gestión de proyectos y equipos de la parte 37 y con Gestión de proveedores: imprentas, diseño, traducción.
+
+**Evidencia sugerida:** Calendario maestro anual con carga por área, cuellos de botella detectados y ajustes propuestos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Calendario maestro y gestión de capacidad**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

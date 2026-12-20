@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+El libro que salió hace dos años sigue vendiendo si alguien lo mantiene visible. La clase trata campañas de fondo: reediciones, nuevos formatos, temporadas, aniversarios, ofertas temporales y revisión de metadatos y portada. Ejemplo: relanzar un libro cuando una película o noticia vuelve actual el tema. Lo difícil es sostener un esfuerzo sin la energía de la novedad. Se prioriza con datos de ventas. Se une con Gestión de portafolio de títulos y colecciones de la parte 38 y con Metadatos, identificadores y descubribilidad (parte 27).
+
+**Evidencia sugerida:** Plan de revitalización de un libro de fondo con cuatro acciones, calendario y medida de resultado.
+
 ## Propósito
 Construir una competencia utilizable sobre **Marketing de fondo y largo plazo**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

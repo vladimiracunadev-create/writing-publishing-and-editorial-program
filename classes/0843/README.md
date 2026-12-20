@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
 
+## Qué se estudia en esta clase
+
+La estrategia dice dónde quiere estar la editorial y qué renunciará a hacer para llegar. La clase enseña a partir de un diagnóstico de fortalezas, mercado y recursos, a elegir un posicionamiento, a fijar objetivos medibles y a traducirlos en iniciativas anuales. Ejemplo: decidir concentrarse en ensayo y no en novela porque se tiene mejor red de autores. Lo difícil es escribir lo que no se hará. Se alimenta de Modelo de negocio editorial de la parte 37 y orienta Gestión de portafolio de títulos y colecciones.
+
+**Evidencia sugerida:** Documento de estrategia con diagnóstico, posicionamiento, tres objetivos medibles y lista de renuncias.
+
 ## Propósito
 Construir una competencia utilizable sobre **Estrategia editorial de tres a cinco años**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

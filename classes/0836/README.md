@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+Un error serio puede aparecer cuando el libro ya está en venta: una cita falsa, un dato peligroso, una imagen sin permiso. La clase explica cómo evaluar la gravedad, decidir entre fe de erratas, corrección en nueva edición o retirada, comunicar con transparencia y registrar lo aprendido. Ejemplo: una errata de fecha se corrige con nota; una imagen sin derechos puede exigir retirada. Lo que cuesta es actuar rápido sin improvisar. Los efectos legales dependen de la ley aplicable. Usa Riesgo editorial y reputación.
+
+**Evidencia sugerida:** Protocolo de crisis de una página con niveles de gravedad, responsables, comunicado modelo y registro.
+
 ## Propósito
 Construir una competencia utilizable sobre **Crisis: errores, retiradas y fe de erratas**, dentro de la parte «La editorial como empresa», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

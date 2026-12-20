@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se edita un libro cuya materia es la imagen? Un catálogo documenta obras y comisaría un recorrido; su edición cuida la reproducción fiel, las fichas técnicas, los créditos y los derechos de imagen. La clase aborda la relación entre texto e imagen, la gestión de permisos y la calidad de impresión. Ejemplo: una ficha con título, técnica, medidas, fecha y crédito. Cuesta la gestión de permisos. Se une a Tipografía, diseño y producción física y a Derechos de autor: principios en la parte de propiedad intelectual.
+
+**Evidencia sugerida:** Ficha técnica de obra con créditos, derechos de imagen y especificaciones de impresión
+
 ## Propósito
 Construir una competencia utilizable sobre **Edición de arte, catálogos y exposiciones**, dentro de la parte «Edición educativa, técnica y especializada», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

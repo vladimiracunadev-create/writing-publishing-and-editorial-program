@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Puedes dejar listo un proyecto para producirlo? Se entrega la carpeta de una adaptación a medio elegido: obra de origen con situación de derechos, nota de adaptación, guion o escaleta, plan de producción, presupuesto con supuestos, plan de financiamiento, plan de riesgos y accesibilidad. Criterio de aceptación: cada documento es coherente con los demás y las cifras indican su fuente o supuesto. Integra Presupuestos audiovisuales y escénicos, Contratos de actores, directores y equipo técnico y Festivales, mercados y distribución audiovisual.
+
+**Evidencia sugerida:** Carpeta de producción completa con plan, presupuesto, riesgos y derechos
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: carpeta de producción de una adaptación**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

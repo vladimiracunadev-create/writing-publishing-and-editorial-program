@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+Responde a qué hacer con los comentarios de un lector profesional, un editor o un jurado. Enseña a separar descripción, interpretación y propuesta, a detectar el problema que hay detrás de una sugerencia concreta y a decidir qué atender y qué no. Un ejemplo: la nota «el segundo acto se arrastra» puede indicar exceso de escenas repetidas, no necesariamente cortar el acto. Cuesta mantener la calma y no leer cada comentario como juicio sobre uno mismo. Se apoya en Revisión profunda del manuscrito y en Corrección y edición profesional, y se complementa con Gestionar el rechazo.
+
+**Evidencia sugerida:** Tabla de una devolución real o simulada con comentario, problema de fondo, decisión y cambio.
+
 ## Propósito
 Construir una competencia utilizable sobre **Cómo leer y usar una devolución editorial**, dentro de la parte «Escritura avanzada y voz propia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

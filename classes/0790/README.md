@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+Una voz sintética genera locución a partir de texto y puede abaratar y acelerar una producción. La clase examina qué logra y qué no: errores de entonación, falta de interpretación, pronunciaciones erróneas. Trata también el consentimiento y la compensación cuando se clona la voz de una persona, el aviso al oyente de que la voz es sintética y las reglas de cada plataforma, que cambian. Ejemplo: decidir si usar voz sintética para una guía técnica pero no para una novela. Se apoya en IA aplicada al ecosistema editorial (parte 32).
+
+**Evidencia sugerida:** Política escrita de uso de voz sintética con casos permitidos, aviso al oyente y consentimiento requerido.
+
 ## Propósito
 Construir una competencia utilizable sobre **Voces sintéticas: ventajas, riesgos y ética**, dentro de la parte «Audiolibro y oralidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

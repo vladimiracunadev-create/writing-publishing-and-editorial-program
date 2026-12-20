@@ -6,6 +6,12 @@
 
 **Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se llegó a reconocer al autor como titular de derechos. Se estudian los privilegios de impresión, las primeras leyes de copyright, la propiedad literaria del siglo XIX, los convenios internacionales y los debates actuales sobre plazos y digital. Un ejemplo: una ley antigua protegía al impresor, no al autor. Cuesta reconocer que las reglas varían por país y época; no es asesoría legal. Se conecta con Propiedad intelectual y derechos, con Historia de la censura y del índice y con Economía del autor, donde el derecho se convierte en ingreso.
+
+**Evidencia sugerida:** Cronología comentada de cinco hitos de derechos de autor con propósito y beneficiarios de cada uno.
+
 ## Propósito
 Construir una competencia utilizable sobre **Historia de los derechos de autor**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

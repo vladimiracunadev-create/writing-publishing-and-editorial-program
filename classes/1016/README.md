@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se decide dónde poner la cámara? El decupaje traduce el guion a planos, ángulos y movimientos, y la puesta en cámara coloca actores y cámara en el espacio. La clase enseña lista de planos, storyboard, eje de acción y cobertura. Ejemplo: una conversación en una mesa resuelta con cinco planos. Cuesta equilibrar intención y tiempo disponible. Se apoya en Escena, secuencia y transiciones visuales y se une a Dirección de fotografía y arte para adaptaciones y a Montaje y postproducción.
+
+**Evidencia sugerida:** Lista de planos y storyboard de una secuencia con plano de planta
+
 ## Propósito
 Construir una competencia utilizable sobre **Dirección cinematográfica: decupaje y puesta en cámara**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

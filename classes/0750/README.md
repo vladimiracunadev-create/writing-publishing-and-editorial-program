@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md)
 
+## Qué se estudia en esta clase
+
+Citar es reconocer una deuda; plagiar es ocultarla. La clase distingue la cita literal, la paráfrasis y la mera copia con palabras cambiadas, y explica cuándo se necesita una referencia aunque no haya comillas. Ejemplo: reescribir un párrafo ajeno cambiando solo sinónimos sigue siendo apropiación. Verás cómo parafrasear de verdad, entendiendo y reorganizando la idea. Lo que cuesta es reconocer el plagio involuntario nacido de notas mal hechas. Los límites legales dependen de la ley aplicable y no es asesoría legal. Conecta con Gestión de notas y bibliografía y con Derechos de uso de fuentes y archivos.
+
+**Evidencia sugerida:** Texto de un párrafo ajeno tratado de tres modos: cita, paráfrasis correcta y versión con plagio señalada.
+
 ## Propósito
 Construir una competencia utilizable sobre **Citas, paráfrasis y plagio**, dentro de la parte «Investigación y documentación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

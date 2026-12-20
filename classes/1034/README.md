@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se trabaja con respeto cuando hay presión y jerarquía? La clase trata consentimiento, escenas íntimas, acoso, descansos, condiciones laborales y canales de denuncia. Ejemplo: un protocolo para escenas de contacto con ensayo coreografiado. Cuesta hablar a tiempo cuando hay poder desigual. Las normas laborales dependen del país. Se une a Dirección de actores, a Casting y audiciones, a Seguros, seguridad y gestión de riesgos en rodaje y escena y a la parte Ética, sostenibilidad y responsabilidad editorial.
+
+**Evidencia sugerida:** Protocolo de trabajo seguro con roles, canal de queja y medidas ante incumplimiento
+
 ## Propósito
 Construir una competencia utilizable sobre **Ética en el set y la sala de ensayo**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

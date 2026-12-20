@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Responde a cuántos ejemplares conviene imprimir o cuánto se espera vender. Se usan series históricas, títulos comparables, preventas y escenarios (bajo, medio y alto), con márgenes de incertidumbre. Un ejemplo: para un libro nuevo se toman ventas de tres títulos similares y se ajusta por promoción prevista. Cuesta aceptar que el pronóstico es una estimación y que subestimar o sobreestimar tienen costos distintos. Se enlaza con Tipografía, diseño y producción física, que fija costos de impresión, con Cadena de suministro, distribución y ventas y con Estadística básica para decisiones editoriales.
+
+**Evidencia sugerida:** Hoja de pronóstico con tres escenarios, supuestos escritos, tirada recomendada y riesgo de cada decisión.
+
 ## Propósito
 Construir una competencia utilizable sobre **Pronóstico de ventas y de tirada**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

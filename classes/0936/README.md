@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo mostrar números para que se entiendan y no engañen. Se eligen tipos de gráfico según la pregunta, se cuidan escalas, títulos, colores y accesibilidad, y se evitan decoraciones que distorsionan. Un ejemplo: una barra truncada que exagera una diferencia pequeña se sustituye por una escala desde cero. Cuesta no sobrecargar y decidir qué comunicar. Se relaciona con Panel de control editorial, con Hojas de cálculo para editores y con Digital publishing, EPUB y accesibilidad, donde la accesibilidad también se aplica a los gráficos.
+
+**Evidencia sugerida:** Tres gráficos de un mismo conjunto con título, escala, lectura y una versión corregida de un gráfico engañoso.
+
 ## Propósito
 Construir una competencia utilizable sobre **Visualización de datos editoriales**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

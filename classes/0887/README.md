@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Una presentación de libro es una conversación pública que da razones para leer. La clase trata cómo elegir el lugar, quién acompaña al autor, cómo estructurar el acto, cuánto debe durar, cómo convocar y cómo aprovechar la presencia para vender y recoger contactos. Ejemplo: una presentación breve con lectura de un fragmento y preguntas. Lo habitual es hablar demasiado del autor y poco del libro. También se cuidan accesibilidad y costos. Se relaciona con Oratoria y entrevista (parte 18) y con Ferias, festivales y circuitos literarios.
+
+**Evidencia sugerida:** Guion de una presentación de cuarenta minutos con convocatoria, orden del acto y recogida de contactos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Presentaciones y eventos**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

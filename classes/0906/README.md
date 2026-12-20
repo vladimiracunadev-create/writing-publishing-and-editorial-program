@@ -6,6 +6,12 @@
 
 **Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se guardó la palabra antes del libro tal como lo conocemos. Compara soportes: tablillas de arcilla, rollos de papiro y otros materiales, con sus ventajas de durabilidad, peso y manejo. Un ejemplo: leer un rollo exige desenrollarlo con las dos manos, lo que hace incómodo consultar un pasaje concreto. Lo que cuesta es no proyectar nuestras costumbres de lectura sobre esas sociedades, donde leer muchas veces era leer en voz alta y en grupo. Se conecta con Historia del lenguaje y de la escritura y prepara Códice y libro manuscrito, donde la consulta cambia de forma.
+
+**Evidencia sugerida:** Cuadro comparativo de tres soportes antiguos con material, uso, ventajas, límites y un ejemplo de cada uno.
+
 ## Propósito
 Construir una competencia utilizable sobre **Orígenes: tablillas, rollos y papiros**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -6,6 +6,12 @@
 
 **Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo pequeños sellos y circuitos alternativos publicaron lo que las casas grandes no. Se ven las editoriales de resistencia, fanzines, imprentas artesanales, revistas literarias, ediciones de poesía y los modelos cooperativos. Un ejemplo: un colectivo imprime plaquettes con baja tirada y las vende en ferias y librerías amigas. Cuesta sostener económicamente esos proyectos y a la vez mantener independencia. Se relaciona con Poesía y antipoesía, con Revistas y publicaciones seriadas y con Editoriales latinoamericanas y chilenas: historia, y anticipa Autopublicación y plataformas.
+
+**Evidencia sugerida:** Ficha de un proyecto editorial independiente con contexto, formato, circuito de venta y desafíos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Edición independiente y contracultura**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

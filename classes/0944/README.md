@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Responde a qué se puede hacer con los datos de lectores y autores y qué no. Se tratan consentimiento, minimización, anonimización, uso razonable de datos de compra y de lectura, y la normativa aplicable sobre datos personales, que depende del país. Un ejemplo: una editorial con boletín guarda solo los datos necesarios y permite darse de baja fácilmente. Cuesta equilibrar utilidad comercial y respeto de la intimidad; no es asesoría legal. Se vincula con Ética, sostenibilidad y responsabilidad editorial, con Analítica web y de campañas y con Psicología del lector.
+
+**Evidencia sugerida:** Política de datos de una página con qué se recopila, para qué, cuánto tiempo y cómo se protege.
+
 ## Propósito
 Construir una competencia utilizable sobre **Ética y privacidad de datos**, dentro de la parte «Datos, analítica y economía editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

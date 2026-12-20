@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
 
+## Qué se estudia en esta clase
+
+Los proveedores condicionan calidad, plazo y costo. La clase enseña a calificarlos con criterios, a pedir presupuestos comparables, a acordar niveles de servicio, a evaluar su desempeño y a no depender de uno solo. Ejemplo: una imprenta con retrasos reiterados se sustituye por otra tras una prueba. Lo difícil es mantener la relación sin perder exigencia. Se pactan derechos y confidencialidad. Se relaciona con Contratación de freelancers y proveedores de la parte 37 y con Calendario maestro y gestión de capacidad.
+
+**Evidencia sugerida:** Registro de proveedores con evaluación, condiciones pactadas y alternativa para cada servicio crítico.
+
 ## Propósito
 Construir una competencia utilizable sobre **Gestión de proveedores: imprentas, diseño, traducción**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

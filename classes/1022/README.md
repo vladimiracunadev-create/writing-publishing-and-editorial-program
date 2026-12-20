@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Cuánto cuesta una obra y de qué depende? La clase enseña a presupuestar por capítulos (desarrollo, preproducción, rodaje o funciones, postproducción, imprevistos) y a distinguir costos fijos, variables y contingencia. Ejemplo: presupuesto de un cortometraje con cifras supuestas, marcadas como tales. Cuesta estimar sin referencias reales, por eso se pide cotizar y declarar supuestos. Se conecta con Dirección de producción y plan de rodaje y con Fondos concursables, coproducción e incentivos. No se dan cifras de mercado sin fuente.
+
+**Evidencia sugerida:** Presupuesto con capítulos, supuestos declarados, contingencia y fuente de cada cotización
+
 ## Propósito
 Construir una competencia utilizable sobre **Presupuestos audiovisuales y escénicos**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

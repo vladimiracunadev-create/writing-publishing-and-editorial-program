@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Los premios dan visibilidad, pero tienen costos, bases y probabilidades bajas. La clase enseña a revisar bases, plazos, derechos exigidos y reputación del premio, a decidir a cuáles postular y a usar los resultados en la comunicación. Ejemplo: escoger tres premios afines al género en lugar de postular a todos. Las convocatorias cambian cada año y se verifican. Se desconfía de los que cobran por premiar. Se une con Relaciones con medios y reseñistas.
+
+**Evidencia sugerida:** Calendario de premios elegidos con bases leídas, costo, plazo y justificación de la postulación.
+
 ## Propósito
 Construir una competencia utilizable sobre **Premios y reconocimientos**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

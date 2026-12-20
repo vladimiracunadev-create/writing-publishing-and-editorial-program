@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../roles/periodista-cronista.md) · [Divulgador/a científico](../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../roles/editor-academico-cientifico.md)
 
+## Qué se estudia en esta clase
+
+Una pregunta mal planteada produce meses de lectura sin rumbo. Esta clase enseña a convertir un interés vago, como «me interesa la peste», en una pregunta acotada: «cómo se organizó la atención de enfermos en un puerto concreto en un periodo dado». Verás cómo distinguir preguntas descriptivas, explicativas y de decisión, y cómo dividir una grande en subpreguntas que se puedan responder con fuentes. Lo que más cuesta es renunciar a lo atractivo pero inalcanzable. La clase prepara la búsqueda de Tipos de fuente: primaria, secundaria, terciaria y define qué evidencia necesitas para el Dossier de documentación.
+
+**Evidencia sugerida:** Lista de una pregunta central y cinco subpreguntas, cada una con el tipo de fuente que la respondería.
+
 ## Propósito
 Construir una competencia utilizable sobre **Preguntas de investigación**, dentro de la parte «Investigación y documentación», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+Cada libro es un proyecto con fechas, personas y dependencias. La clase presenta cronograma, hitos, responsables, control de cambios y reuniones cortas de seguimiento. Ejemplo: un retraso de la corrección mueve la maquetación y la imprenta, y se ve antes en un cronograma con dependencias. Lo difícil es sostener el seguimiento sin burocracia. Se aplican herramientas simples. Se une con Presupuesto anual y con Formación de equipos y cultura editorial.
+
+**Evidencia sugerida:** Cronograma de un título con hitos, responsables, dependencias y ruta crítica marcada.
+
 ## Propósito
 Construir una competencia utilizable sobre **Gestión de proyectos y equipos**, dentro de la parte «La editorial como empresa», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

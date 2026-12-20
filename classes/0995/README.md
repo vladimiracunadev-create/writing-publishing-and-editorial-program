@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se escribe una película sobre hechos reales? El guion documental es una hipótesis que el rodaje corrige: se parte de una pregunta, se planifican acceso, entrevistas y material de archivo, y se estructura en montaje. La clase trata de ética del retrato, consentimiento y diferencia entre reconstruir e inventar. Ejemplo: documental de barrio con cinco entrevistas y una línea temporal. Cuesta aceptar que la realidad no obedece al guion. Se conecta con Ética en el set y la sala de ensayo y con Montaje y postproducción.
+
+**Evidencia sugerida:** Tratamiento documental con pregunta central, personajes reales, fuentes y plan de acceso
+
 ## Propósito
 Construir una competencia utilizable sobre **Guion documental**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

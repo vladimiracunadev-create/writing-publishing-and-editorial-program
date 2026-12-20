@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se vende una serie o una idea? Las plataformas compran, encargan o licencian contenido, y los formatos (la estructura reutilizable de un programa) se venden a otros países. La clase explica modelos de contratación en general, derechos que se ceden y la importancia del dossier. Ejemplo: comparar cesión total y licencia por territorio. Las condiciones cambian y deben verificarse. Se une a Guion de series: biblia y arco de temporada, a Festivales, mercados y distribución audiovisual y a Contratos de actores, directores y equipo técnico.
+
+**Evidencia sugerida:** Cuadro comparativo de tres modelos de venta con derechos cedidos y plazos
+
 ## Propósito
 Construir una competencia utilizable sobre **Plataformas de streaming y ventas de formato**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+Antes de grabar se prepara un guion que anticipa problemas. La clase enseña a marcar el texto con pausas, énfasis y pronunciaciones, a elaborar una lista de nombres propios y términos extranjeros, a definir voces de personajes y a dividir el trabajo en sesiones. Ejemplo: consultar cómo se pronuncia un topónimo antes de grabar cuatro horas. Lo habitual es descubrir las dudas en plena sesión. Se une con Adaptar un texto para el oído y con Estudio, equipo y acústica.
+
+**Evidencia sugerida:** Guion marcado de un capítulo con glosario de pronunciación y plan de sesiones.
+
 ## Propósito
 Construir una competencia utilizable sobre **Guion de grabación y preparación del texto**, dentro de la parte «Audiolibro y oralidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

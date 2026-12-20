@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Quién decide qué publicar, cuánto invertir y cuándo parar? La clase trata roles, comités, reglas de decisión, registro de decisiones y manejo de conflictos de interés. Ejemplo: una editorial pequeña acuerda que cualquier título sobre cierto costo requiere dos aprobaciones. Lo difícil es separar el gusto del fundador de la decisión de negocio. Se vincula con Selección de títulos y análisis de viabilidad y prepara Dirección y gerencia editorial (parte 38).
+
+**Evidencia sugerida:** Documento de reglas de decisión con roles, montos de aprobación y registro de decisiones.
+
 ## Propósito
 Construir una competencia utilizable sobre **Gobernanza y toma de decisiones**, dentro de la parte «La editorial como empresa», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

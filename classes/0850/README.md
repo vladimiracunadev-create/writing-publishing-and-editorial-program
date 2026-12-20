@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
 
+## Qué se estudia en esta clase
+
+Negociar es buscar un acuerdo que ambas partes puedan sostener. La clase enseña a preparar la negociación: intereses, alternativas, límites, concesiones posibles. Ejemplo: ante la petición de un anticipo alto, ofrecer mayor porcentaje a partir de cierto número de ventas. Las prácticas de agentes y distribuidores varían por país. Lo habitual es negociar solo el precio. Los acuerdos se formalizan por escrito con revisión profesional; esto no es asesoría legal. Se apoya en Gestión de autores clave y relaciones de largo plazo.
+
+**Evidencia sugerida:** Hoja de preparación de una negociación con intereses, alternativas, límites y concesiones previstas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Negociación con autores, agentes y distribuidores**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

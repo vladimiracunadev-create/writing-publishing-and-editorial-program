@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
 
+## Qué se estudia en esta clase
+
+¿Qué hace que una escena merezca existir? Cada escena necesita un objetivo, un obstáculo y un cambio; la secuencia agrupa escenas con una misma intención dramática. La clase estudia entrada tardía, salida temprana, elipsis y transiciones (corte, fundido, montaje) como decisiones de ritmo. Ejemplo: cortar de una discusión a la mesa vacía del día siguiente cuenta el desenlace sin explicarlo. El error típico es la escena informativa sin conflicto. Se conecta con Estructura del largometraje, Diálogo cinematográfico y subtexto y, más adelante, con Montaje y postproducción en la parte de producción.
+
+**Evidencia sugerida:** Tabla de diez escenas con objetivo, obstáculo y cambio de cada una
+
 ## Propósito
 Construir una competencia utilizable sobre **Escena, secuencia y transiciones visuales**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se documenta algo que cambia cada semana? La documentación de software incluye guías de inicio, tutoriales, referencia y notas de versión. La clase enseña la diferencia entre explicar y referir, el uso de ejemplos ejecutables, el control de versiones y la edición de docs en texto plano con Markdown. Ejemplo: documentar un punto de acceso con petición, respuesta y errores. Cuesta mantener la documentación al día. Se vincula con Markdown y Pandoc y conversión de la parte de software editorial y con Edición técnica: manuales y documentación.
+
+**Evidencia sugerida:** Página de documentación de un endpoint con ejemplo, errores y versión
+
 ## Propósito
 Construir una competencia utilizable sobre **Documentación de software y APIs**, dentro de la parte «Edición educativa, técnica y especializada», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

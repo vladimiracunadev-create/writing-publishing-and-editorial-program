@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+El audio amplía la lectura para personas ciegas, con baja visión, dislexia o dificultades de lectura, pero también tiene barreras: personas sordas o con problemas de audición requieren transcripción. La clase trata navegación por capítulos, velocidad de reproducción, descripción de elementos no verbales y la oferta de transcripciones o texto alternativo. Ejemplo: anunciar verbalmente el contenido de una tabla que no puede leerse. Lo habitual es pensar la accesibilidad al final. Se relaciona con Digital publishing, EPUB y accesibilidad (parte 26).
+
+**Evidencia sugerida:** Lista de verificación de accesibilidad de un audiolibro con transcripción y navegación probadas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Accesibilidad en audio**, dentro de la parte «Audiolibro y oralidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

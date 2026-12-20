@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Dramaturgo/a](../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+¿Qué ocurre cuando un texto deja la página y se vuelve cuerpo, espacio y tiempo? La clase presenta el paso del texto a la obra: lectura analítica, decisión de concepto y reparto de responsabilidades entre dirección, actuación, diseño y producción. Ejemplo: de una obra de dos personajes salen cuatro lecturas posibles según el espacio y el tono. Cuesta aceptar que el texto no lo contiene todo. Retoma la parte Guion, dramaturgia y escritura audiovisual y abre Dirección teatral: concepto, ensayo y montaje y Dirección cinematográfica: decupaje y puesta en cámara.
+
+**Evidencia sugerida:** Análisis de un texto con tres decisiones de puesta y su justificación
+
 ## Propósito
 Construir una competencia utilizable sobre **Del texto a la puesta en escena**, dentro de la parte «Escena, pantalla y producción de obras», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

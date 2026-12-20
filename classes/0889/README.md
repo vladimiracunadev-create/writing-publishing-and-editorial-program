@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+Los creadores de contenido recomiendan libros a comunidades que confían en su gusto. La clase explica cómo identificarlos por afinidad y no por tamaño, cómo contactarlos con respeto, qué condiciones proponer y cómo declarar los acuerdos. Ejemplo: un creador pequeño de un género específico puede llegar mejor que uno enorme y generalista. Las plataformas y su alcance cambian rápido. Lo difícil es preservar su independencia. La publicidad debe señalarse según las normas aplicables. Se une con Redes sociales para libros.
+
+**Evidencia sugerida:** Lista de diez creadores afines con criterio, propuesta de colaboración y forma de declarar el acuerdo.
+
 ## Propósito
 Construir una competencia utilizable sobre **Booktubers, bookstagram y booktok**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

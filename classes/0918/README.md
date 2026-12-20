@@ -6,6 +6,12 @@
 
 **Bloque:** [41 · Historia del libro y de la edición](../../partes/41-historia-del-libro-y-de-la-edicion.md)
 
+## Qué se estudia en esta clase
+
+Responde a cómo se formó el mundo editorial de la región y de Chile. Se revisan los primeros talleres y la prensa decimonónica, las casas que crecieron en el siglo XX, el papel del Estado en la edición, y los vaivenes entre expansión, censura y crisis. Un ejemplo: una editorial estatal puede llegar a lectores masivos, pero depende de la política del momento. Cuesta encontrar fuentes confiables y evitar generalizar de un país a otro. Se une a Imprenta en América, a Edición en el siglo XX: grandes casas y a Historia de la censura y del índice; los datos específicos deben verificarse.
+
+**Evidencia sugerida:** Línea de tiempo de la edición en Chile con cinco hitos, fuente de cada uno y una pregunta pendiente.
+
 ## Propósito
 Construir una competencia utilizable sobre **Editoriales latinoamericanas y chilenas: historia**, dentro de la parte «Historia del libro y de la edición», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se escribe para que alguien haga algo correctamente? Un manual debe ser exacto, ordenado y verificable: pasos numerados, advertencias claras, términos consistentes y figuras útiles. La clase enseña a analizar a quien usa el manual, estructurar tareas y probar con una persona real. Ejemplo: un procedimiento de ocho pasos que se corrige tras una prueba con alguien ajeno. Cuesta mantener consistencia terminológica. Se une a Documentación de software y APIs y se apoya en Corrección y edición profesional.
+
+**Evidencia sugerida:** Procedimiento técnico de ocho pasos probado con una persona usuaria
+
 ## Propósito
 Construir una competencia utilizable sobre **Edición técnica: manuales y documentación**, dentro de la parte «Edición educativa, técnica y especializada», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

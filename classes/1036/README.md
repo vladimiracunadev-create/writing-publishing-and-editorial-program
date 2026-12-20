@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Para quién y para qué se hace un libro educativo? Su base es el currículo, el conjunto de objetivos y contenidos que una institución define para cada nivel. La clase enseña a leer un currículo, traducirlo en unidades y alinear contenidos, actividades y evaluación. Ejemplo: de un objetivo de lectura crítica sale una unidad con texto, actividad y rúbrica. Cuesta equilibrar normativa, realidad del aula y autonomía docente. Los requisitos de aprobación de materiales varían por país y deben verificarse. Abre Libros de texto: estructura y didáctica y Material para docentes y recursos digitales.
+
+**Evidencia sugerida:** Matriz que alinea objetivos curriculares, contenidos, actividades y evaluación de una unidad
+
 ## Propósito
 Construir una competencia utilizable sobre **Edición educativa: currículo, aula y evaluación**, dentro de la parte «Edición educativa, técnica y especializada», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

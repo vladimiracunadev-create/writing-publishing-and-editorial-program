@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../roles/showrunner.md)
 
+## Qué se estudia en esta clase
+
+Digitalizar no es comprar programas; es rediseñar procesos para trabajar mejor. La clase trata flujos de producción digital, gestión de archivos y versiones, ventas en línea, formatos digitales y automatización de tareas repetitivas, con una evaluación sensata de costo y beneficio. Ejemplo: sustituir el intercambio de manuscritos por correo con un sistema de control de versiones. Lo difícil es cambiar hábitos. Se evalúa seguridad y dependencia de proveedores. Se relaciona con Software y producción editorial (parte 24) y con IA aplicada al ecosistema editorial (parte 32).
+
+**Evidencia sugerida:** Hoja de ruta de transformación con procesos priorizados, herramienta, costo, riesgo y responsable.
+
 ## Propósito
 Construir una competencia utilizable sobre **Transformación digital de la editorial**, dentro de la parte «Dirección y gerencia editorial», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

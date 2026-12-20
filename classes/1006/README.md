@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
 
+## Qué se estudia en esta clase
+
+¿Cómo se presenta un guion a quien decide? La logline resume en una o dos frases protagonista, objetivo y obstáculo; el pitch lo cuenta en voz alta; el dossier reúne sinopsis, tratamiento, personajes, nota de intención y datos de contacto. La clase enseña a adaptar el material a festivales, productoras o plataformas. Ejemplo: tres versiones de la misma logline, de vaga a precisa. Cuesta resumir sin traicionar la historia. Se conecta con Reescrituras, notas de producción y desarrollo, con Festivales, mercados y distribución audiovisual y con Pitch de la parte de adaptación.
+
+**Evidencia sugerida:** Dossier de guion con logline, sinopsis, personajes y nota de intención
+
 ## Propósito
 Construir una competencia utilizable sobre **Pitch, logline y dossier de guion**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

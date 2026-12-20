@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Guionista de cine y televisión](../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../roles/director-teatro-cine.md)
 
+## Qué se estudia en esta clase
+
+¿Quién responde por una serie de principio a fin? El showrunner combina visión creativa, gestión del equipo de guion y trato con producción y plataforma. La clase explica qué decide, qué delega y qué riesgos asume, sin idealizar el puesto: las atribuciones cambian según país, contrato y plataforma. Ejemplo: renunciar a una escena cara para salvar un episodio clave. Cuesta equilibrar arte y presupuesto. Conecta con Sala de guionistas y trabajo colaborativo, con Producción ejecutiva y financiamiento y con Contratos de actores, directores y equipo técnico.
+
+**Evidencia sugerida:** Organigrama de una serie ficticia con decisiones de cada rol y límites de cada uno
+
 ## Propósito
 Construir una competencia utilizable sobre **Showrunner: rol y responsabilidades**, dentro de la parte «Guion, dramaturgia y escritura audiovisual», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

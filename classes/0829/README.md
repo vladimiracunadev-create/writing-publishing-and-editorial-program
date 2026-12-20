@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+Una editorial puede financiarse con capital propio, crédito, preventas, mecenazgo y fondos públicos o privados. La clase explica cómo se evalúa cada fuente por costo, plazo y condiciones, y cómo se prepara una postulación: objetivos, presupuesto, cronograma y resultados medibles. Ejemplo: un fondo para traducción cubre parte del costo, pero exige rendición de cuentas. Las convocatorias cambian cada año. Lo difícil es depender de un solo fondo. Prepara Plan de negocio editorial.
+
+**Evidencia sugerida:** Postulación borrador a un fondo con presupuesto, cronograma, indicadores y plan de rendición de cuentas.
+
 ## Propósito
 Construir una competencia utilizable sobre **Financiamiento y fondos concursables**, dentro de la parte «La editorial como empresa», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Editor/a de adquisiciones](../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../roles/productor-audiovisual-escenico.md)
 
+## Qué se estudia en esta clase
+
+Los indicadores resumen la marcha del negocio en pocos números. La clase propone medir ventas por título, rotación de inventario, margen, tiempo de producción, devoluciones y cumplimiento de fechas, y explica cuándo un indicador engaña. Ejemplo: tirar de ventas totales sin mirar devoluciones oculta el problema. Cada indicador se define por escrito. Lo que cuesta es elegir pocos. Usa Presupuesto anual y se continúa en Datos, analítica y economía editorial (parte 42).
+
+**Evidencia sugerida:** Tablero de cinco indicadores con definición, fórmula, fuente del dato y umbral de alerta.
+
 ## Propósito
 Construir una competencia utilizable sobre **Indicadores clave de una editorial (KPI)**, dentro de la parte «La editorial como empresa», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

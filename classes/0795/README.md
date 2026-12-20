@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../roles/director-produccion-audio.md)
 
+## Qué se estudia en esta clase
+
+Es la integración del bloque. Entregas un capítulo de audiolibro terminado, de entre cinco y diez minutos, a partir de un texto con permiso. Incluye texto adaptado, guion de grabación con pronunciaciones, grabación original, archivo editado y masterizado, informe de verificación técnica, hoja de metadatos y declaración del uso de IA. Criterio de aceptación: el archivo cumple los requisitos técnicos elegidos y una persona ajena entiende el capítulo sin ver el texto. Reúne Adaptar un texto para el oído, Grabación, edición y masterización y Estándares técnicos de entrega (ACX y otros).
+
+**Evidencia sugerida:** Capítulo producido con archivo original, final, informe técnico, metadatos y declaración de uso de IA.
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: capítulo de audiolibro producido**, dentro de la parte «Audiolibro y oralidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

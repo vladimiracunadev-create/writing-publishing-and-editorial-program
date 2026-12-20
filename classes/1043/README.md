@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+¿Por qué un error editorial puede ser peligroso aquí? Porque una dosis, un nombre o una contraindicación mal impresos pueden causar daño. La clase explica verificación con fuentes clínicas, revisión por especialistas, fechas de actualización, claridad en cuadros y avisos de uso. Ejemplo: comprobar cada dosis contra la fuente y registrar quién la validó. Cuesta mantener vigencia. El libro informa, no sustituye atención profesional. Se une a Edición técnica: manuales y documentación, a Revisión por pares de la parte científica y a Ética editorial: principios.
+
+**Evidencia sugerida:** Lista de verificación de datos críticos con fuente, revisor y fecha
+
 ## Propósito
 Construir una competencia utilizable sobre **Edición médica y sanitaria**, dentro de la parte «Edición educativa, técnica y especializada», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../roles/analista-datos-editoriales.md)
 
+## Qué se estudia en esta clase
+
+El merchandising y las extensiones, como marcapáginas, láminas, ediciones especiales o experiencias, pueden aumentar el vínculo con el libro, pero no siempre dejan ganancia. La clase enseña a calcular costo, margen, inventario y riesgo, y a decidir si el producto refuerza la obra. Ejemplo: una edición limitada para lectores fieles con tirada corta. Se respetan derechos de ilustraciones y licencias. Lo habitual es producir demasiado. Se une con Costos de producción de un libro de la parte 37.
+
+**Evidencia sugerida:** Ficha de un producto derivado con costo, margen, tirada, riesgo y relación con el libro.
+
 ## Propósito
 Construir una competencia utilizable sobre **Merchandising y extensiones de marca**, dentro de la parte «Marketing del libro y comunidad», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

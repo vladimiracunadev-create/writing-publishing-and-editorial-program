@@ -8,6 +8,12 @@
 
 **Roles que más usan esta parte:** [Escritor/a de ficción](../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../roles/poeta.md) · [Editor/a de desarrollo](../../roles/editor-desarrollo.md) · [Docente y tallerista de escritura](../../roles/docente-tallerista-escritura.md)
 
+## Qué se estudia en esta clase
+
+Es la entrega final del bloque. Consiste en un manuscrito propio de treinta páginas, ya revisado en varias capas, acompañado de una carpeta que documenta el proceso: memoria de proyecto, versiones, notas de revisión, devolución de al menos una lectora o lector, decisiones tomadas, declaración de uso de IA y carta con sinopsis. Criterio de aceptación: el texto muestra una voz reconocible y coherente, la carpeta evidencia revisión por capas y se justifica cada cambio importante. Integra todas las clases anteriores y prepara el paso a Corrección y edición profesional.
+
+**Evidencia sugerida:** Manuscrito de treinta páginas más carpeta con versiones, revisión, devolución, carta, sinopsis y declaración de IA.
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto: manuscrito de 30 páginas con carpeta de revisión**, dentro de la parte «Escritura avanzada y voz propia», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 
