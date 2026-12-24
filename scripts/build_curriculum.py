@@ -18,6 +18,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from curriculum_source import PARTS  # noqa: E402
 from render_parte import render as render_bloque, svg_mapa, svg_fases, svg_contexto  # noqa: E402
 from partes_schema import validar as validar_bloque  # noqa: E402
+import clases as CL  # noqa: E402
 
 VERSION = (ROOT / "VERSION").read_text().strip()
 TPL = (ROOT / "scripts/templates/clase.md").read_text(encoding="utf-8")
@@ -75,8 +76,40 @@ for p_ in parts:
 for p_ in parts:
     p_["file"] = f"{p_['n']:02d}-{slug(p_['title'])}.md"
 
+# --- clases desarrolladas: un bloque se publica solo cuando todas sus clases son válidas
+DESARROLLADAS = set()
+for p_ in parts:
+    ids_ = range(p_["first"], p_["last"] + 1)
+    errs_ = {i: CL.validar(i) for i in ids_ if (CL.DIR / f"{i:04d}.md").is_file()}
+    if len(errs_) == p_["count"] and not any(errs_.values()):
+        DESARROLLADAS.update(ids_)
+    elif errs_:
+        print(f"AVISO bloque {p_['n']:02d} incompleto, no se publica: {len(errs_)}/{p_['count']} archivos, {sum(map(bool, errs_.values()))} no válidos")
+
+
+def pagina_desarrollada(L, p):
+    meta, cuerpo = CL.leer(L["id"])
+    sv = ROOT / "assets/diagramas/clases"
+    sv.mkdir(parents=True, exist_ok=True)
+    for i, f in enumerate(meta["figuras"], 1):
+        (sv / f"{fmt(L['id'])}-{i}.svg").write_text(CL.svg(f), encoding="utf-8")
+        cuerpo = cuerpo.replace(f"{{{{figura:{i}}}}}", f"![{f['alt']}](../../assets/diagramas/clases/{fmt(L['id'])}-{i}.svg)")
+    n = L["id"]
+    barra = " · ".join([
+        f"[← {fmt(n-1)}](../{fmt(n-1)}/README.md)" if n > 1 else "⛔ primera clase",
+        f"[📘 Bloque {p['n']:02d}](../../partes/{p['file']})",
+        "[🏠 README principal](../../README.md)",
+        f"[{fmt(n+1)} →](../{fmt(n+1)}/README.md)" if n < total else "⛔ última clase"])
+    return (f'<div align="center">\n\n# 📗 Clase {fmt(n)} — {L["title"]}\n\n'
+            f'**Bloque {p["n"]:02d} · {p["title"]} · clase {L["lesson"]} de {p["count"]}**\n\n'
+            f'![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-{VERSION}-7c5cff?style=flat-square)\n\n'
+            f'**{barra}**\n\n</div>\n\n---\n\n{roles_line(L["part"])}{cuerpo}\n\n---\n\n'
+            f'<div align="center">\n\n**{barra}**\n\n[📋 Índice de clases](../README.md) · [📖 Glosario general](../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../templates/declaracion-uso-ia.md)\n\nContenido educativo bajo [CC BY-NC-SA 4.0](../../LICENSE-CONTENT.md). No es asesoría legal ni garantiza empleo o ingresos.\n\n</div>\n')
+
+
 # --- clases
 shutil.rmtree(ROOT / "classes", ignore_errors=True)
+shutil.rmtree(ROOT / "assets/diagramas/clases", ignore_errors=True)
 for L in lessons:
     p = parts[L["part"] - 1]
     prev_ = f"[← {fmt(L['id']-1)}](../{fmt(L['id']-1)}/README.md)" if L["id"] > 1 else "—"
@@ -94,7 +127,7 @@ for L in lessons:
     )
     d = ROOT / "classes" / fmt(L["id"])
     d.mkdir(parents=True)
-    (d / "README.md").write_text(head + TPL, encoding="utf-8")
+    (d / "README.md").write_text(pagina_desarrollada(L, p) if L["id"] in DESARROLLADAS else head + TPL, encoding="utf-8")
 
 idx = ["# 📋 Índice de clases\n",
        f"**{total} clases en {len(parts)} partes** de tamaño variable (de {min(p['count'] for p in parts)} a {max(p['count'] for p in parts)} clases por parte, según el alcance de cada tema).\n"]
@@ -175,7 +208,7 @@ for p in parts:
         d = BLOQUES[p["n"]]
         prev_ = parts[p["n"] - 2] if p["n"] > 1 else None
         next_ = parts[p["n"]] if p["n"] < len(parts) else None
-        page = render_bloque(p, parts, lessons, d, rl, fmt, {"prev": prev_, "next": next_, "total": total, "version": VERSION})
+        page = render_bloque(p, parts, lessons, d, rl, fmt, {"prev": prev_, "next": next_, "total": total, "version": VERSION, "desarrolladas": DESARROLLADAS})
         sv = ROOT / "assets/diagramas/partes"
         sv.mkdir(parents=True, exist_ok=True)
         cl_ = [{"t": L["title"]} for L in ls]

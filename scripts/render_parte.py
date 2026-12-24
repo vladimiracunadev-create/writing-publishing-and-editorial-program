@@ -139,6 +139,9 @@ def render(p, parts, lessons, data, role_list, fmt, nav):
         f"[{next_['n']:02d} {next_['title']} →]({next_['file']})" if next_ else "⛔ último bloque"])
     hrs = int(p["count"] * 2)
     A = f"../assets/diagramas/partes/{n:02d}"
+    hecho = nav["desarrolladas"]
+    completo = all(L["id"] in hecho for L in ls)
+    insignia = "desarrolladas-2e8b57" if completo else "fichas%20(plantilla)-e67e22"
     o = []
     o.append(f'''<!-- cabecera:inicio -->
 <div align="center">
@@ -147,7 +150,7 @@ def render(p, parts, lessons, data, role_list, fmt, nav):
 
 **Programa Integral del Libro y la Edición · {tot} bloques · {nav["total"]} clases · versión {nav["version"]}**
 
-[![versión](https://img.shields.io/badge/versión-{nav["version"]}-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-{n:02d}%2F{tot}-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-{p["count"]}-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-{hrs}-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-{nav["version"]}-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-{n:02d}%2F{tot}-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-{p["count"]}-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-{hrs}-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-{insignia}?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los {tot} bloques](../README.md#-los-{tot}-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -194,9 +197,9 @@ flowchart LR''')
     o.append("| # | Clase | Evidencia que deja | Estado |")
     o.append("|--:|---|---|---|")
     for i, (L, c) in enumerate(zip(ls, data["clases"]), 1):
-        o.append(f"| {i} | [{fmt(L['id'])} · {L['title']}](../classes/{fmt(L['id'])}/README.md) | {c['e']} | 📝 ficha (por desarrollar) |")
+        o.append(f"| {i} | [{fmt(L['id'])} · {L['title']}](../classes/{fmt(L['id'])}/README.md) | {c['e']} | {'✅ desarrollada' if L['id'] in hecho else '📝 ficha (por desarrollar)'} |")
     o.append("\n## 📖 Clase por clase\n")
-    o.append("Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).\n")
+    o.append("Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. " + ("Las clases de este bloque están **desarrolladas** (revisión experta pendiente).\n" if completo else "Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).\n"))
     for i, (L, c) in enumerate(zip(ls, data["clases"]), 1):
         o.append(f"### {i:02d}. {L['title']}\n\n{c['d']}\n\n**Evidencia:** {c['e']} · [Abrir la clase →](../classes/{fmt(L['id'])}/README.md)\n")
     o.append("## 🔑 Conceptos clave paso a paso\n")

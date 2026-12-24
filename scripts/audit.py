@@ -114,6 +114,16 @@ for n_ in parts:
         for e_ in _validar_bloque(n_):
             errors.append(f"data/partes/{n_:02d}.json: {e_}")
 
+# 2g. Clases desarrolladas
+from clases import validar as _validar_clase, repetidos as _repetidos, DIR as _DIRC  # noqa: E402
+_nc = 0
+for f_ in sorted(_DIRC.glob("*.md")) if _DIRC.is_dir() else []:
+    _nc += 1
+    for e_ in _validar_clase(int(f_.stem)):
+        errors.append(f"data/clases/{f_.name}: {e_}")
+for a_, b_, ini_ in _repetidos([int(f_.stem) for f_ in sorted(_DIRC.glob("*.md"))] if _DIRC.is_dir() else []):
+    errors.append(f"párrafo repetido entre las clases {a_:04d} y {b_:04d}: {ini_}…")
+
 # 3. Enlaces relativos
 link = re.compile(r"\[[^\]]*\]\(([^)#\s]+)(?:#[^)]*)?\)")
 for md in ROOT.rglob("*.md"):
@@ -129,4 +139,4 @@ if errors:
     print("\n".join(errors[:50]))
     print(f"\n{len(errors)} problema(s)")
     sys.exit(1)
-print(f"OK: {total} clases en {len(parts)} partes (tamaños {min(sizes)}-{max(sizes)}), datos alineados, {con_guia}/{len(parts)} bloques con guía completa, enlaces válidos.")
+print(f"OK: {total} clases en {len(parts)} partes (tamaños {min(sizes)}-{max(sizes)}), datos alineados, {con_guia}/{len(parts)} bloques con guía completa, {_nc} clases desarrolladas, enlaces válidos.")
