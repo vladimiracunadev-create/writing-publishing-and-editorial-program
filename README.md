@@ -87,12 +87,12 @@ flowchart LR
 
 ## 📚 Los 50 bloques
 
-Cada **bloque** (parte) es una guía navegable: de qué trata, por qué está en ese lugar, mapa de clases en SVG, qué se estudia en cada clase, conceptos, ejemplos, errores frecuentes, glosario, criterio de cierre y fuentes. Tienen el tamaño que exige su tema (12 a 39 clases). **📘** = guía completa · **📝** = resumen. [Índice de bloques](partes/README.md) · [Todas las clases](classes/README.md).
+Cada **bloque** (parte) es una guía navegable: de qué trata, por qué está en ese lugar, mapa de clases en SVG, qué se estudia en cada clase, conceptos, ejemplos, errores frecuentes, glosario, criterio de cierre y fuentes. Tienen el tamaño que exige su tema (12 a 39 clases). **📘** = guía completa · **📝** = resumen · **✅ clases** = todas las clases del bloque desarrolladas (mínimo 5.000 palabras cada una, con figuras; revisión experta pendiente). [Índice de bloques](partes/README.md) · [Todas las clases](classes/README.md).
 
 <!-- partes:inicio -->
 | Bloque | Tema | Qué se aprende | Clases | Guía |
 |--:|---|---|--:|---|
-| **01** | [Fundamentos de lectura y escucha](partes/01-fundamentos-de-lectura-y-escucha.md) | Aprender a leer y escuchar con atención, método y registro, y a conocerte como lector antes de escribir o editar. | [14](classes/0001/README.md) | 📘 |
+| **01** | [Fundamentos de lectura y escucha](partes/01-fundamentos-de-lectura-y-escucha.md) | Aprender a leer y escuchar con atención, método y registro, y a conocerte como lector antes de escribir o editar. | [14](classes/0001/README.md) | 📘 ✅ clases |
 | **02** | [Fundamentos de escritura](partes/02-fundamentos-de-escritura.md) | Aprendes a escribir con método: hábito, borradores, claridad, destinatario, reescritura, feedback y ética de la autoría, hasta producir un texto breve en tres versiones. | [16](classes/0015/README.md) | 📘 |
 | **03** | [Lengua: gramática, ortografía y puntuación](partes/03-lengua-gramatica-ortografia-y-puntuacion.md) | Dominar las normas del español escrito (ortografía, puntuación, gramática y estilo) y saber consultarlas y aplicarlas con criterio editorial. | [30](classes/0031/README.md) | 📘 |
 | **04** | [Semántica, pragmática y registro](partes/04-semantica-pragmatica-y-registro.md) | Aprenderás cómo las palabras significan, cómo el contexto cambia su sentido y cómo elegir el registro adecuado para cada texto. | [16](classes/0061/README.md) | 📘 |

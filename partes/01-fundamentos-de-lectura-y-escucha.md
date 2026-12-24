@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-01%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-14-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-28-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-01%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-14-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-28-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -64,24 +64,24 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0001 · Qué es leer: decodificar, comprender, interpretar](../classes/0001/README.md) | Un cuadro propio con los tres niveles ilustrados con fragmentos que hayas leído. | 📝 ficha (por desarrollar) |
-| 2 | [0002 · Escucha activa y atención sostenida](../classes/0002/README.md) | Resumen de tres ideas de una charla escuchada, con una pregunta que quedó abierta. | 📝 ficha (por desarrollar) |
-| 3 | [0003 · Lectura lenta, lectura rápida y relectura](../classes/0003/README.md) | Tres fragmentos leídos a distinto ritmo, con nota de qué ganaste y perdiste en cada uno. | 📝 ficha (por desarrollar) |
-| 4 | [0004 · Tipos de lector: curioso, estudiante, crítico, profesional](../classes/0004/README.md) | Mapa personal que ubica tus lecturas recientes en uno o más de los cuatro perfiles. | 📝 ficha (por desarrollar) |
-| 5 | [0005 · Vocabulario y mundo conceptual del lector](../classes/0005/README.md) | Lista de veinte palabras nuevas de una lectura, con significado por contexto y verificación en diccionario. | 📝 ficha (por desarrollar) |
-| 6 | [0006 · Lectura en voz alta y prosodia](../classes/0006/README.md) | Grabación breve leyendo un texto y una nota con tres decisiones de pausa o énfasis. | 📝 ficha (por desarrollar) |
-| 7 | [0007 · Anotar, subrayar y registrar lo leído](../classes/0007/README.md) | Una página anotada con tu sistema de marcas y una leyenda que lo explique. | 📝 ficha (por desarrollar) |
-| 8 | [0008 · Lectura de ficción versus lectura de no ficción](../classes/0008/README.md) | Tabla comparativa de dos lecturas (una ficción, una no ficción) con qué buscaste en cada una. | 📝 ficha (por desarrollar) |
-| 9 | [0009 · Lectura en pantalla, papel y audio](../classes/0009/README.md) | Registro de una misma lectura en dos soportes con tu valoración de atención y comprensión. | 📝 ficha (por desarrollar) |
-| 10 | [0010 · Lectura en lengua materna y en segunda lengua](../classes/0010/README.md) | Resumen en español de un texto breve en otra lengua, con las palabras clave que te frenaron. | 📝 ficha (por desarrollar) |
-| 11 | [0011 · Hábito lector: tiempo, lugar y metas](../classes/0011/README.md) | Plan de lectura de cuatro semanas con horario, lugar, meta y regla para días fallidos. | 📝 ficha (por desarrollar) |
-| 12 | [0012 · Bitácora de lectura y ficha de obra](../classes/0012/README.md) | Una bitácora de dos semanas y tres fichas de obra completas con la plantilla. | 📝 ficha (por desarrollar) |
-| 13 | [0013 · Desmontar un texto: estructura, voz y propósito](../classes/0013/README.md) | Esquema de un texto de tu elección con estructura, voz, propósito y una frase de evidencia por cada uno. | 📝 ficha (por desarrollar) |
-| 14 | [0014 · Proyecto: diagnóstico personal de lector](../classes/0014/README.md) | Documento de diagnóstico de dos a tres páginas con evidencia y plan de mejora a tres meses. | 📝 ficha (por desarrollar) |
+| 1 | [0001 · Qué es leer: decodificar, comprender, interpretar](../classes/0001/README.md) | Un cuadro propio con los tres niveles ilustrados con fragmentos que hayas leído. | ✅ desarrollada |
+| 2 | [0002 · Escucha activa y atención sostenida](../classes/0002/README.md) | Resumen de tres ideas de una charla escuchada, con una pregunta que quedó abierta. | ✅ desarrollada |
+| 3 | [0003 · Lectura lenta, lectura rápida y relectura](../classes/0003/README.md) | Tres fragmentos leídos a distinto ritmo, con nota de qué ganaste y perdiste en cada uno. | ✅ desarrollada |
+| 4 | [0004 · Tipos de lector: curioso, estudiante, crítico, profesional](../classes/0004/README.md) | Mapa personal que ubica tus lecturas recientes en uno o más de los cuatro perfiles. | ✅ desarrollada |
+| 5 | [0005 · Vocabulario y mundo conceptual del lector](../classes/0005/README.md) | Lista de veinte palabras nuevas de una lectura, con significado por contexto y verificación en diccionario. | ✅ desarrollada |
+| 6 | [0006 · Lectura en voz alta y prosodia](../classes/0006/README.md) | Grabación breve leyendo un texto y una nota con tres decisiones de pausa o énfasis. | ✅ desarrollada |
+| 7 | [0007 · Anotar, subrayar y registrar lo leído](../classes/0007/README.md) | Una página anotada con tu sistema de marcas y una leyenda que lo explique. | ✅ desarrollada |
+| 8 | [0008 · Lectura de ficción versus lectura de no ficción](../classes/0008/README.md) | Tabla comparativa de dos lecturas (una ficción, una no ficción) con qué buscaste en cada una. | ✅ desarrollada |
+| 9 | [0009 · Lectura en pantalla, papel y audio](../classes/0009/README.md) | Registro de una misma lectura en dos soportes con tu valoración de atención y comprensión. | ✅ desarrollada |
+| 10 | [0010 · Lectura en lengua materna y en segunda lengua](../classes/0010/README.md) | Resumen en español de un texto breve en otra lengua, con las palabras clave que te frenaron. | ✅ desarrollada |
+| 11 | [0011 · Hábito lector: tiempo, lugar y metas](../classes/0011/README.md) | Plan de lectura de cuatro semanas con horario, lugar, meta y regla para días fallidos. | ✅ desarrollada |
+| 12 | [0012 · Bitácora de lectura y ficha de obra](../classes/0012/README.md) | Una bitácora de dos semanas y tres fichas de obra completas con la plantilla. | ✅ desarrollada |
+| 13 | [0013 · Desmontar un texto: estructura, voz y propósito](../classes/0013/README.md) | Esquema de un texto de tu elección con estructura, voz, propósito y una frase de evidencia por cada uno. | ✅ desarrollada |
+| 14 | [0014 · Proyecto: diagnóstico personal de lector](../classes/0014/README.md) | Documento de diagnóstico de dos a tres páginas con evidencia y plan de mejora a tres meses. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Qué es leer: decodificar, comprender, interpretar
 

@@ -167,7 +167,7 @@ for p in parts:
 rows = ["| Bloque | Tema | Qué se aprende | Clases | Guía |", "|--:|---|---|--:|---|"]
 for p in parts:
     resumen = BLOQUES[p["n"]]["resumen"] if p["n"] in BLOQUES else p["desc"]
-    rows.append(f"| **{p['n']:02d}** | [{p['title']}](partes/{p['file']}) | {resumen} | [{p['count']}](classes/{fmt(p['first'])}/README.md) | {'📘' if p['n'] in BLOQUES else '📝'} |")
+    rows.append(f"| **{p['n']:02d}** | [{p['title']}](partes/{p['file']}) | {resumen} | [{p['count']}](classes/{fmt(p['first'])}/README.md) | {'📘' if p['n'] in BLOQUES else '📝'}{' ✅ clases' if p['first'] in DESARROLLADAS else ''} |")
 rd = (ROOT / "README.md").read_text(encoding="utf-8")
 rd = re.sub(r"<!-- partes:inicio -->.*?<!-- partes:fin -->", lambda m: "<!-- partes:inicio -->\n" + "\n".join(rows) + "\n<!-- partes:fin -->", rd, flags=re.S)
 rd = rd.replace("{TOTAL}", str(total))
