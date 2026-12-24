@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-05%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-22-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-44-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-05%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-22-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-44-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,32 +67,32 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0077 · Niveles de comprensión: literal, inferencial, crítico](../classes/0077/README.md) | Preguntas de los tres niveles aplicadas a un mismo texto | 📝 ficha (por desarrollar) |
-| 2 | [0078 · Idea principal, tesis y argumentos](../classes/0078/README.md) | Esquema de un texto con idea principal, tesis y argumentos numerados | 📝 ficha (por desarrollar) |
-| 3 | [0079 · Inferencias y supuestos implícitos](../classes/0079/README.md) | Lista de supuestos implícitos de un texto, cada uno con su evidencia | 📝 ficha (por desarrollar) |
-| 4 | [0080 · Estructura textual y organizadores](../classes/0080/README.md) | Mapa de estructura de un capítulo con sus organizadores señalados | 📝 ficha (por desarrollar) |
-| 5 | [0081 · Lectura de textos expositivos](../classes/0081/README.md) | Resumen estructurado y glosario de un texto expositivo | 📝 ficha (por desarrollar) |
-| 6 | [0082 · Lectura de textos argumentativos](../classes/0082/README.md) | Tabla de argumentos de un texto con tipo y valoración de cada uno | 📝 ficha (por desarrollar) |
-| 7 | [0083 · Detectar sesgos y posicionamiento del autor](../classes/0083/README.md) | Análisis comparado de dos tratamientos de un mismo hecho | 📝 ficha (por desarrollar) |
-| 8 | [0084 · Falacias y razonamiento defectuoso](../classes/0084/README.md) | Catálogo de cinco falacias halladas en textos reales, con análisis | 📝 ficha (por desarrollar) |
-| 9 | [0085 · Evaluar fuentes y su fiabilidad](../classes/0085/README.md) | Ficha de evaluación de tres fuentes con criterios y decisión final | 📝 ficha (por desarrollar) |
-| 10 | [0086 · Desinformación, noticias falsas y verificación](../classes/0086/README.md) | Informe de verificación de una afirmación dudosa con rastro de fuentes | 📝 ficha (por desarrollar) |
-| 11 | [0087 · Lectura de datos, tablas y gráficos](../classes/0087/README.md) | Lectura anotada de una tabla y un gráfico con sus límites señalados | 📝 ficha (por desarrollar) |
-| 12 | [0088 · Lectura de imágenes, portadas e ilustraciones](../classes/0088/README.md) | Análisis escrito de dos portadas con descripción, lectura y valoración | 📝 ficha (por desarrollar) |
-| 13 | [0089 · Lectura de paratextos: prólogos, notas y epígrafes](../classes/0089/README.md) | Inventario de los paratextos de un libro con la función de cada uno | 📝 ficha (por desarrollar) |
-| 14 | [0090 · Lectura comparada de dos obras](../classes/0090/README.md) | Cuadro comparativo de dos obras con una conclusión argumentada | 📝 ficha (por desarrollar) |
-| 15 | [0091 · Resumen, síntesis y reseña breve](../classes/0091/README.md) | Un resumen, una síntesis y una reseña breve de textos distintos | 📝 ficha (por desarrollar) |
-| 16 | [0092 · Ficha de lectura profesional](../classes/0092/README.md) | Cinco fichas de lectura completas con cita y valoración fundamentada | 📝 ficha (por desarrollar) |
-| 17 | [0093 · Club de lectura y discusión guiada](../classes/0093/README.md) | Guía de discusión con preguntas y registro de la sesión realizada | 📝 ficha (por desarrollar) |
-| 18 | [0094 · Lectura de manuscritos ajenos](../classes/0094/README.md) | Informe de lectura de un manuscrito breve con fortalezas y problemas priorizados | 📝 ficha (por desarrollar) |
-| 19 | [0095 · Lectura de contratos y condiciones editoriales](../classes/0095/README.md) | Resumen anotado de un contrato de ejemplo con preguntas para un profesional | 📝 ficha (por desarrollar) |
-| 20 | [0096 · Lectura de informes de lectura editorial](../classes/0096/README.md) | Análisis de dos informes de lectura con las diferencias explicadas | 📝 ficha (por desarrollar) |
-| 21 | [0097 · Proyecto: dossier de lectura crítica](../classes/0097/README.md) | Dossier de 8 a 12 páginas con ficha, análisis, reseña y fuentes evaluadas | 📝 ficha (por desarrollar) |
-| 22 | [0098 · Evaluación: comprensión crítica](../classes/0098/README.md) | Prueba resuelta con rúbrica aplicada y plan de repaso si procede | 📝 ficha (por desarrollar) |
+| 1 | [0077 · Niveles de comprensión: literal, inferencial, crítico](../classes/0077/README.md) | Preguntas de los tres niveles aplicadas a un mismo texto | ✅ desarrollada |
+| 2 | [0078 · Idea principal, tesis y argumentos](../classes/0078/README.md) | Esquema de un texto con idea principal, tesis y argumentos numerados | ✅ desarrollada |
+| 3 | [0079 · Inferencias y supuestos implícitos](../classes/0079/README.md) | Lista de supuestos implícitos de un texto, cada uno con su evidencia | ✅ desarrollada |
+| 4 | [0080 · Estructura textual y organizadores](../classes/0080/README.md) | Mapa de estructura de un capítulo con sus organizadores señalados | ✅ desarrollada |
+| 5 | [0081 · Lectura de textos expositivos](../classes/0081/README.md) | Resumen estructurado y glosario de un texto expositivo | ✅ desarrollada |
+| 6 | [0082 · Lectura de textos argumentativos](../classes/0082/README.md) | Tabla de argumentos de un texto con tipo y valoración de cada uno | ✅ desarrollada |
+| 7 | [0083 · Detectar sesgos y posicionamiento del autor](../classes/0083/README.md) | Análisis comparado de dos tratamientos de un mismo hecho | ✅ desarrollada |
+| 8 | [0084 · Falacias y razonamiento defectuoso](../classes/0084/README.md) | Catálogo de cinco falacias halladas en textos reales, con análisis | ✅ desarrollada |
+| 9 | [0085 · Evaluar fuentes y su fiabilidad](../classes/0085/README.md) | Ficha de evaluación de tres fuentes con criterios y decisión final | ✅ desarrollada |
+| 10 | [0086 · Desinformación, noticias falsas y verificación](../classes/0086/README.md) | Informe de verificación de una afirmación dudosa con rastro de fuentes | ✅ desarrollada |
+| 11 | [0087 · Lectura de datos, tablas y gráficos](../classes/0087/README.md) | Lectura anotada de una tabla y un gráfico con sus límites señalados | ✅ desarrollada |
+| 12 | [0088 · Lectura de imágenes, portadas e ilustraciones](../classes/0088/README.md) | Análisis escrito de dos portadas con descripción, lectura y valoración | ✅ desarrollada |
+| 13 | [0089 · Lectura de paratextos: prólogos, notas y epígrafes](../classes/0089/README.md) | Inventario de los paratextos de un libro con la función de cada uno | ✅ desarrollada |
+| 14 | [0090 · Lectura comparada de dos obras](../classes/0090/README.md) | Cuadro comparativo de dos obras con una conclusión argumentada | ✅ desarrollada |
+| 15 | [0091 · Resumen, síntesis y reseña breve](../classes/0091/README.md) | Un resumen, una síntesis y una reseña breve de textos distintos | ✅ desarrollada |
+| 16 | [0092 · Ficha de lectura profesional](../classes/0092/README.md) | Cinco fichas de lectura completas con cita y valoración fundamentada | ✅ desarrollada |
+| 17 | [0093 · Club de lectura y discusión guiada](../classes/0093/README.md) | Guía de discusión con preguntas y registro de la sesión realizada | ✅ desarrollada |
+| 18 | [0094 · Lectura de manuscritos ajenos](../classes/0094/README.md) | Informe de lectura de un manuscrito breve con fortalezas y problemas priorizados | ✅ desarrollada |
+| 19 | [0095 · Lectura de contratos y condiciones editoriales](../classes/0095/README.md) | Resumen anotado de un contrato de ejemplo con preguntas para un profesional | ✅ desarrollada |
+| 20 | [0096 · Lectura de informes de lectura editorial](../classes/0096/README.md) | Análisis de dos informes de lectura con las diferencias explicadas | ✅ desarrollada |
+| 21 | [0097 · Proyecto: dossier de lectura crítica](../classes/0097/README.md) | Dossier de 8 a 12 páginas con ficha, análisis, reseña y fuentes evaluadas | ✅ desarrollada |
+| 22 | [0098 · Evaluación: comprensión crítica](../classes/0098/README.md) | Prueba resuelta con rúbrica aplicada y plan de repaso si procede | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Niveles de comprensión: literal, inferencial, crítico
 
