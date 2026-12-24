@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-04%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-16-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-32-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-04%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-16-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-32-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,26 +67,26 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0061 · Significado, sentido y referencia](../classes/0061/README.md) | Tabla con diez palabras: significado, sentido en una frase y referencia. | 📝 ficha (por desarrollar) |
-| 2 | [0062 · Sinonimia, antonimia y campos semánticos](../classes/0062/README.md) | Un campo semántico propio de 20 palabras con matices anotados entre sinónimos. | 📝 ficha (por desarrollar) |
-| 3 | [0063 · Polisemia y ambigüedad](../classes/0063/README.md) | Diez frases ambiguas con dos lecturas explícitas y una versión reescrita sin ambigüedad. | 📝 ficha (por desarrollar) |
-| 4 | [0064 · Denotación y connotación](../classes/0064/README.md) | Texto neutral reescrito en tres tonos mediante cambio de léxico, con comentario de cada elección. | 📝 ficha (por desarrollar) |
-| 5 | [0065 · Figuras retóricas y su función](../classes/0065/README.md) | Inventario de ocho figuras halladas en textos reales, con su función en cada caso. | 📝 ficha (por desarrollar) |
-| 6 | [0066 · Metáfora y metonimia](../classes/0066/README.md) | Veinte expresiones clasificadas como metáfora o metonimia, con tres metáforas nuevas propias. | 📝 ficha (por desarrollar) |
-| 7 | [0067 · Implicaturas e intención del hablante](../classes/0067/README.md) | Seis diálogos breves con el mensaje implícito de cada uno explicado en una frase. | 📝 ficha (por desarrollar) |
-| 8 | [0068 · Actos de habla](../classes/0068/README.md) | Análisis de seis mensajes editoriales reales o simulados: acto realizado y condiciones de éxito. | 📝 ficha (por desarrollar) |
-| 9 | [0069 · Cortesía y registro formal e informal](../classes/0069/README.md) | Mismo mensaje redactado en tres registros, con una nota sobre qué cambió y por qué. | 📝 ficha (por desarrollar) |
-| 10 | [0070 · Marcadores discursivos](../classes/0070/README.md) | Un párrafo propio con cinco marcadores de funciones distintas, justificado uno por uno. | 📝 ficha (por desarrollar) |
-| 11 | [0071 · Coherencia y cohesión textual](../classes/0071/README.md) | Diagnóstico de un texto defectuoso en dos columnas, coherencia y cohesión, con su versión corregida. | 📝 ficha (por desarrollar) |
-| 12 | [0072 · Anáfora, deixis y referencia textual](../classes/0072/README.md) | Texto con cadenas de referencia marcadas con colores y tres ambigüedades resueltas. | 📝 ficha (por desarrollar) |
-| 13 | [0073 · Texto, discurso y género discursivo](../classes/0073/README.md) | Ficha comparativa de cuatro géneros editoriales: propósito, estructura, registro y errores típicos. | 📝 ficha (por desarrollar) |
-| 14 | [0074 · Ironía, sarcasmo y humor verbal](../classes/0074/README.md) | Cinco mensajes con ironía reescritos para que no se malinterpreten, y uno al revés. | 📝 ficha (por desarrollar) |
-| 15 | [0075 · Léxico especializado y terminología](../classes/0075/README.md) | Glosario de 25 términos de un ámbito elegido, con definición propia y fuente consultada. | 📝 ficha (por desarrollar) |
-| 16 | [0076 · Proyecto: análisis pragmático de un texto](../classes/0076/README.md) | Informe de análisis de 2 a 3 páginas y versión reescrita del texto elegido. | 📝 ficha (por desarrollar) |
+| 1 | [0061 · Significado, sentido y referencia](../classes/0061/README.md) | Tabla con diez palabras: significado, sentido en una frase y referencia. | ✅ desarrollada |
+| 2 | [0062 · Sinonimia, antonimia y campos semánticos](../classes/0062/README.md) | Un campo semántico propio de 20 palabras con matices anotados entre sinónimos. | ✅ desarrollada |
+| 3 | [0063 · Polisemia y ambigüedad](../classes/0063/README.md) | Diez frases ambiguas con dos lecturas explícitas y una versión reescrita sin ambigüedad. | ✅ desarrollada |
+| 4 | [0064 · Denotación y connotación](../classes/0064/README.md) | Texto neutral reescrito en tres tonos mediante cambio de léxico, con comentario de cada elección. | ✅ desarrollada |
+| 5 | [0065 · Figuras retóricas y su función](../classes/0065/README.md) | Inventario de ocho figuras halladas en textos reales, con su función en cada caso. | ✅ desarrollada |
+| 6 | [0066 · Metáfora y metonimia](../classes/0066/README.md) | Veinte expresiones clasificadas como metáfora o metonimia, con tres metáforas nuevas propias. | ✅ desarrollada |
+| 7 | [0067 · Implicaturas e intención del hablante](../classes/0067/README.md) | Seis diálogos breves con el mensaje implícito de cada uno explicado en una frase. | ✅ desarrollada |
+| 8 | [0068 · Actos de habla](../classes/0068/README.md) | Análisis de seis mensajes editoriales reales o simulados: acto realizado y condiciones de éxito. | ✅ desarrollada |
+| 9 | [0069 · Cortesía y registro formal e informal](../classes/0069/README.md) | Mismo mensaje redactado en tres registros, con una nota sobre qué cambió y por qué. | ✅ desarrollada |
+| 10 | [0070 · Marcadores discursivos](../classes/0070/README.md) | Un párrafo propio con cinco marcadores de funciones distintas, justificado uno por uno. | ✅ desarrollada |
+| 11 | [0071 · Coherencia y cohesión textual](../classes/0071/README.md) | Diagnóstico de un texto defectuoso en dos columnas, coherencia y cohesión, con su versión corregida. | ✅ desarrollada |
+| 12 | [0072 · Anáfora, deixis y referencia textual](../classes/0072/README.md) | Texto con cadenas de referencia marcadas con colores y tres ambigüedades resueltas. | ✅ desarrollada |
+| 13 | [0073 · Texto, discurso y género discursivo](../classes/0073/README.md) | Ficha comparativa de cuatro géneros editoriales: propósito, estructura, registro y errores típicos. | ✅ desarrollada |
+| 14 | [0074 · Ironía, sarcasmo y humor verbal](../classes/0074/README.md) | Cinco mensajes con ironía reescritos para que no se malinterpreten, y uno al revés. | ✅ desarrollada |
+| 15 | [0075 · Léxico especializado y terminología](../classes/0075/README.md) | Glosario de 25 términos de un ámbito elegido, con definición propia y fuente consultada. | ✅ desarrollada |
+| 16 | [0076 · Proyecto: análisis pragmático de un texto](../classes/0076/README.md) | Informe de análisis de 2 a 3 páginas y versión reescrita del texto elegido. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Significado, sentido y referencia
 
