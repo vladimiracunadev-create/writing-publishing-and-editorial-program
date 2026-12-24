@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-02%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-16-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-32-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-02%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-16-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-32-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -66,26 +66,26 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0015 · Por qué escribir y para quién](../classes/0015/README.md) | Ficha con tres textos propios, su propósito y su lector previsto | 📝 ficha (por desarrollar) |
-| 2 | [0016 · Hábito de escritura y rutinas sostenibles](../classes/0016/README.md) | Plan de rutina semanal y registro de dos semanas de práctica | 📝 ficha (por desarrollar) |
-| 3 | [0017 · Escritura libre, borrador y versión](../classes/0017/README.md) | Un texto en sus tres estados: escritura libre, borrador y versión | 📝 ficha (por desarrollar) |
-| 4 | [0018 · Proceso de escritura: planificar, escribir, revisar](../classes/0018/README.md) | Mapa personal del proceso aplicado a un texto real de una página | 📝 ficha (por desarrollar) |
-| 5 | [0019 · La frase, el párrafo y el texto](../classes/0019/README.md) | Tres párrafos de una sola idea cada uno, con su frase tema marcada | 📝 ficha (por desarrollar) |
-| 6 | [0020 · Claridad, concisión y precisión](../classes/0020/README.md) | Un párrafo de 150 palabras reducido con la lista de cambios justificados | 📝 ficha (por desarrollar) |
-| 7 | [0021 · Tono, registro y destinatario](../classes/0021/README.md) | El mismo mensaje reescrito para tres destinatarios con el registro justificado | 📝 ficha (por desarrollar) |
-| 8 | [0022 · Tipos de texto: narrar, describir, exponer, argumentar](../classes/0022/README.md) | Cuatro textos breves sobre un mismo tema, uno por cada modo | 📝 ficha (por desarrollar) |
-| 9 | [0023 · Bloqueo de escritor y cómo trabajarlo](../classes/0023/README.md) | Protocolo personal de tres pasos para desbloquearte, probado una vez | 📝 ficha (por desarrollar) |
-| 10 | [0024 · Escritura a mano y escritura digital](../classes/0024/README.md) | Registro comparativo de la misma tarea hecha a mano y en pantalla | 📝 ficha (por desarrollar) |
-| 11 | [0025 · Copiar, imitar y transformar: aprendizaje por modelos](../classes/0025/README.md) | Un modelo copiado, una imitación y una transformación, con la fuente citada | 📝 ficha (por desarrollar) |
-| 12 | [0026 · Reescritura como método](../classes/0026/README.md) | Una pieza reescrita en tres pasadas, con cada versión guardada | 📝 ficha (por desarrollar) |
-| 13 | [0027 · Feedback: pedirlo, recibirlo y usarlo](../classes/0027/README.md) | Hoja de feedback con tres preguntas, respuestas recibidas y decisiones tomadas | 📝 ficha (por desarrollar) |
-| 14 | [0028 · Portafolio inicial de escritura](../classes/0028/README.md) | Portafolio con cuatro piezas, sus versiones y una reflexión por pieza | 📝 ficha (por desarrollar) |
-| 15 | [0029 · Ética básica: autoría, citas y plagio](../classes/0029/README.md) | Ficha de fuentes con citas correctas y declaración de uso de ayudas | 📝 ficha (por desarrollar) |
-| 16 | [0030 · Proyecto: texto breve con tres versiones](../classes/0030/README.md) | Tres versiones fechadas, registro de cambios y reflexión final de una página | 📝 ficha (por desarrollar) |
+| 1 | [0015 · Por qué escribir y para quién](../classes/0015/README.md) | Ficha con tres textos propios, su propósito y su lector previsto | ✅ desarrollada |
+| 2 | [0016 · Hábito de escritura y rutinas sostenibles](../classes/0016/README.md) | Plan de rutina semanal y registro de dos semanas de práctica | ✅ desarrollada |
+| 3 | [0017 · Escritura libre, borrador y versión](../classes/0017/README.md) | Un texto en sus tres estados: escritura libre, borrador y versión | ✅ desarrollada |
+| 4 | [0018 · Proceso de escritura: planificar, escribir, revisar](../classes/0018/README.md) | Mapa personal del proceso aplicado a un texto real de una página | ✅ desarrollada |
+| 5 | [0019 · La frase, el párrafo y el texto](../classes/0019/README.md) | Tres párrafos de una sola idea cada uno, con su frase tema marcada | ✅ desarrollada |
+| 6 | [0020 · Claridad, concisión y precisión](../classes/0020/README.md) | Un párrafo de 150 palabras reducido con la lista de cambios justificados | ✅ desarrollada |
+| 7 | [0021 · Tono, registro y destinatario](../classes/0021/README.md) | El mismo mensaje reescrito para tres destinatarios con el registro justificado | ✅ desarrollada |
+| 8 | [0022 · Tipos de texto: narrar, describir, exponer, argumentar](../classes/0022/README.md) | Cuatro textos breves sobre un mismo tema, uno por cada modo | ✅ desarrollada |
+| 9 | [0023 · Bloqueo de escritor y cómo trabajarlo](../classes/0023/README.md) | Protocolo personal de tres pasos para desbloquearte, probado una vez | ✅ desarrollada |
+| 10 | [0024 · Escritura a mano y escritura digital](../classes/0024/README.md) | Registro comparativo de la misma tarea hecha a mano y en pantalla | ✅ desarrollada |
+| 11 | [0025 · Copiar, imitar y transformar: aprendizaje por modelos](../classes/0025/README.md) | Un modelo copiado, una imitación y una transformación, con la fuente citada | ✅ desarrollada |
+| 12 | [0026 · Reescritura como método](../classes/0026/README.md) | Una pieza reescrita en tres pasadas, con cada versión guardada | ✅ desarrollada |
+| 13 | [0027 · Feedback: pedirlo, recibirlo y usarlo](../classes/0027/README.md) | Hoja de feedback con tres preguntas, respuestas recibidas y decisiones tomadas | ✅ desarrollada |
+| 14 | [0028 · Portafolio inicial de escritura](../classes/0028/README.md) | Portafolio con cuatro piezas, sus versiones y una reflexión por pieza | ✅ desarrollada |
+| 15 | [0029 · Ética básica: autoría, citas y plagio](../classes/0029/README.md) | Ficha de fuentes con citas correctas y declaración de uso de ayudas | ✅ desarrollada |
+| 16 | [0030 · Proyecto: texto breve con tres versiones](../classes/0030/README.md) | Tres versiones fechadas, registro de cambios y reflexión final de una página | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Por qué escribir y para quién
 
