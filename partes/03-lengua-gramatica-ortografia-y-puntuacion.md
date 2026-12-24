@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-03%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-30-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-60-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-03%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-30-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-60-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,40 +67,40 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0031 · Fonética y fonología para escribir mejor](../classes/0031/README.md) | Tabla propia de sonidos y letras con diez casos de desajuste | 📝 ficha (por desarrollar) |
-| 2 | [0032 · Ortografía: acentuación y tilde diacrítica](../classes/0032/README.md) | Ficha de reglas de tilde con veinte palabras clasificadas y justificadas | 📝 ficha (por desarrollar) |
-| 3 | [0033 · Ortografía: b/v, g/j, h, c/s/z, ll/y](../classes/0033/README.md) | Lista personal de grafías dudosas con regla o fuente para cada una | 📝 ficha (por desarrollar) |
-| 4 | [0034 · Mayúsculas y minúsculas](../classes/0034/README.md) | Tabla de decisiones de mayúscula con ejemplos sacados de un catálogo real | 📝 ficha (por desarrollar) |
-| 5 | [0035 · Abreviaturas, siglas y acrónimos](../classes/0035/README.md) | Lista de siglas y abreviaturas de un texto con la forma elegida y su plural | 📝 ficha (por desarrollar) |
-| 6 | [0036 · Números, cifras y fechas](../classes/0036/README.md) | Hoja de criterios numéricos con diez casos resueltos y justificados | 📝 ficha (por desarrollar) |
-| 7 | [0037 · Signos de puntuación: punto, coma y punto y coma](../classes/0037/README.md) | Párrafo propio puntuado de dos formas distintas con explicación del cambio | 📝 ficha (por desarrollar) |
-| 8 | [0038 · Dos puntos, raya, paréntesis y comillas](../classes/0038/README.md) | Texto con diálogo y citas marcado con una jerarquía de comillas definida | 📝 ficha (por desarrollar) |
-| 9 | [0039 · Signos de interrogación, exclamación y puntos suspensivos](../classes/0039/README.md) | Texto breve revisado con registro de cada signo cambiado y su motivo | 📝 ficha (por desarrollar) |
-| 10 | [0040 · Morfología: sustantivo, adjetivo y artículo](../classes/0040/README.md) | Cuadro de veinte palabras con su clase, género, número y uso del artículo | 📝 ficha (por desarrollar) |
-| 11 | [0041 · Morfología: verbo, tiempos y modos](../classes/0041/README.md) | Conjugación comentada de cinco verbos irregulares en tres modos | 📝 ficha (por desarrollar) |
-| 12 | [0042 · Morfología: adverbio, preposición y conjunción](../classes/0042/README.md) | Lista de diez locuciones frecuentes con su uso correcto y un error común | 📝 ficha (por desarrollar) |
-| 13 | [0043 · Concordancia y régimen preposicional](../classes/0043/README.md) | Diez oraciones con error de concordancia o régimen, corregidas y explicadas | 📝 ficha (por desarrollar) |
-| 14 | [0044 · Sintaxis de la oración simple](../classes/0044/README.md) | Análisis de diez oraciones propias con sujeto, verbo y complementos señalados | 📝 ficha (por desarrollar) |
-| 15 | [0045 · Sintaxis de la oración compuesta](../classes/0045/README.md) | Oración larga real descompuesta en cláusulas y reescrita en dos versiones claras | 📝 ficha (por desarrollar) |
-| 16 | [0046 · Orden de palabras y énfasis](../classes/0046/README.md) | Cinco frases reordenadas de tres maneras con el efecto de cada una comentado | 📝 ficha (por desarrollar) |
-| 17 | [0047 · Oraciones largas, cortas y ritmo](../classes/0047/README.md) | Página propia con mapa de longitudes de oración y versión reequilibrada | 📝 ficha (por desarrollar) |
-| 18 | [0048 · Voz activa, voz pasiva y construcciones impersonales](../classes/0048/README.md) | Texto administrativo reescrito en voz activa con lista de cambios y criterios | 📝 ficha (por desarrollar) |
-| 19 | [0049 · Queísmo, dequeísmo, laísmo, leísmo y loísmo](../classes/0049/README.md) | Diez oraciones diagnosticadas con la prueba aplicada y la forma correcta | 📝 ficha (por desarrollar) |
-| 20 | [0050 · Gerundio, infinitivo y participio: usos y abusos](../classes/0050/README.md) | Texto con gerundios problemáticos corregidos y tabla de formas alternativas | 📝 ficha (por desarrollar) |
-| 21 | [0051 · Barbarismos, extranjerismos y calcos](../classes/0051/README.md) | Glosario de veinte extranjerismos con la opción elegida y su fuente | 📝 ficha (por desarrollar) |
-| 22 | [0052 · Neologismos y préstamos](../classes/0052/README.md) | Informe breve sobre cinco neologismos con evidencia de uso y decisión editorial | 📝 ficha (por desarrollar) |
-| 23 | [0053 · Lenguaje inclusivo y decisiones editoriales](../classes/0053/README.md) | Criterio escrito de la editorial sobre género con ejemplos de aplicación | 📝 ficha (por desarrollar) |
-| 24 | [0054 · Variedades del español: Chile, Latinoamérica, España](../classes/0054/README.md) | Cuadro comparativo de diez términos y usos en tres variedades | 📝 ficha (por desarrollar) |
-| 25 | [0055 · Normas de la RAE y ASALE: cómo consultarlas](../classes/0055/README.md) | Ficha de consulta con cinco dudas resueltas y la obra y edición citadas | 📝 ficha (por desarrollar) |
-| 26 | [0056 · Diccionarios, corpus y manuales de estilo](../classes/0056/README.md) | Mapa de herramientas con una duda real resuelta en cada tipo de fuente | 📝 ficha (por desarrollar) |
-| 27 | [0057 · Errores frecuentes del español escrito](../classes/0057/README.md) | Lista de verificación de errores con frecuencia observada en textos propios | 📝 ficha (por desarrollar) |
-| 28 | [0058 · Ejercicio de normalización de un texto](../classes/0058/README.md) | Texto normalizado, hoja de decisiones y registro de cambios con criterio | 📝 ficha (por desarrollar) |
-| 29 | [0059 · Proyecto: guía de estilo personal](../classes/0059/README.md) | Guía de estilo personal revisada, con fuentes y ejemplos de cada regla | 📝 ficha (por desarrollar) |
-| 30 | [0060 · Evaluación: diagnóstico lingüístico](../classes/0060/README.md) | Informe del diagnóstico con aciertos, fallos y plan de repaso | 📝 ficha (por desarrollar) |
+| 1 | [0031 · Fonética y fonología para escribir mejor](../classes/0031/README.md) | Tabla propia de sonidos y letras con diez casos de desajuste | ✅ desarrollada |
+| 2 | [0032 · Ortografía: acentuación y tilde diacrítica](../classes/0032/README.md) | Ficha de reglas de tilde con veinte palabras clasificadas y justificadas | ✅ desarrollada |
+| 3 | [0033 · Ortografía: b/v, g/j, h, c/s/z, ll/y](../classes/0033/README.md) | Lista personal de grafías dudosas con regla o fuente para cada una | ✅ desarrollada |
+| 4 | [0034 · Mayúsculas y minúsculas](../classes/0034/README.md) | Tabla de decisiones de mayúscula con ejemplos sacados de un catálogo real | ✅ desarrollada |
+| 5 | [0035 · Abreviaturas, siglas y acrónimos](../classes/0035/README.md) | Lista de siglas y abreviaturas de un texto con la forma elegida y su plural | ✅ desarrollada |
+| 6 | [0036 · Números, cifras y fechas](../classes/0036/README.md) | Hoja de criterios numéricos con diez casos resueltos y justificados | ✅ desarrollada |
+| 7 | [0037 · Signos de puntuación: punto, coma y punto y coma](../classes/0037/README.md) | Párrafo propio puntuado de dos formas distintas con explicación del cambio | ✅ desarrollada |
+| 8 | [0038 · Dos puntos, raya, paréntesis y comillas](../classes/0038/README.md) | Texto con diálogo y citas marcado con una jerarquía de comillas definida | ✅ desarrollada |
+| 9 | [0039 · Signos de interrogación, exclamación y puntos suspensivos](../classes/0039/README.md) | Texto breve revisado con registro de cada signo cambiado y su motivo | ✅ desarrollada |
+| 10 | [0040 · Morfología: sustantivo, adjetivo y artículo](../classes/0040/README.md) | Cuadro de veinte palabras con su clase, género, número y uso del artículo | ✅ desarrollada |
+| 11 | [0041 · Morfología: verbo, tiempos y modos](../classes/0041/README.md) | Conjugación comentada de cinco verbos irregulares en tres modos | ✅ desarrollada |
+| 12 | [0042 · Morfología: adverbio, preposición y conjunción](../classes/0042/README.md) | Lista de diez locuciones frecuentes con su uso correcto y un error común | ✅ desarrollada |
+| 13 | [0043 · Concordancia y régimen preposicional](../classes/0043/README.md) | Diez oraciones con error de concordancia o régimen, corregidas y explicadas | ✅ desarrollada |
+| 14 | [0044 · Sintaxis de la oración simple](../classes/0044/README.md) | Análisis de diez oraciones propias con sujeto, verbo y complementos señalados | ✅ desarrollada |
+| 15 | [0045 · Sintaxis de la oración compuesta](../classes/0045/README.md) | Oración larga real descompuesta en cláusulas y reescrita en dos versiones claras | ✅ desarrollada |
+| 16 | [0046 · Orden de palabras y énfasis](../classes/0046/README.md) | Cinco frases reordenadas de tres maneras con el efecto de cada una comentado | ✅ desarrollada |
+| 17 | [0047 · Oraciones largas, cortas y ritmo](../classes/0047/README.md) | Página propia con mapa de longitudes de oración y versión reequilibrada | ✅ desarrollada |
+| 18 | [0048 · Voz activa, voz pasiva y construcciones impersonales](../classes/0048/README.md) | Texto administrativo reescrito en voz activa con lista de cambios y criterios | ✅ desarrollada |
+| 19 | [0049 · Queísmo, dequeísmo, laísmo, leísmo y loísmo](../classes/0049/README.md) | Diez oraciones diagnosticadas con la prueba aplicada y la forma correcta | ✅ desarrollada |
+| 20 | [0050 · Gerundio, infinitivo y participio: usos y abusos](../classes/0050/README.md) | Texto con gerundios problemáticos corregidos y tabla de formas alternativas | ✅ desarrollada |
+| 21 | [0051 · Barbarismos, extranjerismos y calcos](../classes/0051/README.md) | Glosario de veinte extranjerismos con la opción elegida y su fuente | ✅ desarrollada |
+| 22 | [0052 · Neologismos y préstamos](../classes/0052/README.md) | Informe breve sobre cinco neologismos con evidencia de uso y decisión editorial | ✅ desarrollada |
+| 23 | [0053 · Lenguaje inclusivo y decisiones editoriales](../classes/0053/README.md) | Criterio escrito de la editorial sobre género con ejemplos de aplicación | ✅ desarrollada |
+| 24 | [0054 · Variedades del español: Chile, Latinoamérica, España](../classes/0054/README.md) | Cuadro comparativo de diez términos y usos en tres variedades | ✅ desarrollada |
+| 25 | [0055 · Normas de la RAE y ASALE: cómo consultarlas](../classes/0055/README.md) | Ficha de consulta con cinco dudas resueltas y la obra y edición citadas | ✅ desarrollada |
+| 26 | [0056 · Diccionarios, corpus y manuales de estilo](../classes/0056/README.md) | Mapa de herramientas con una duda real resuelta en cada tipo de fuente | ✅ desarrollada |
+| 27 | [0057 · Errores frecuentes del español escrito](../classes/0057/README.md) | Lista de verificación de errores con frecuencia observada en textos propios | ✅ desarrollada |
+| 28 | [0058 · Ejercicio de normalización de un texto](../classes/0058/README.md) | Texto normalizado, hoja de decisiones y registro de cambios con criterio | ✅ desarrollada |
+| 29 | [0059 · Proyecto: guía de estilo personal](../classes/0059/README.md) | Guía de estilo personal revisada, con fuentes y ejemplos de cada regla | ✅ desarrollada |
+| 30 | [0060 · Evaluación: diagnóstico lingüístico](../classes/0060/README.md) | Informe del diagnóstico con aciertos, fallos y plan de repaso | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Fonética y fonología para escribir mejor
 
@@ -224,7 +224,7 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 21. Barbarismos, extranjerismos y calcos
 
-¿Cuándo una palabra o construcción de otro idioma es aceptable? Se distinguen el barbarismo (forma incorrecta), el extranjerismo crudo, el adaptado y el calco semántico o sintáctico. Ejemplo: «realizar una reunión» en vez de «celebrar» es un calco, mientras que «fútbol» está adaptado. Cuesta decidir cuando el extranjerismo es de uso técnico del oficio, como «copyright». La clase enseña a usar el Diccionario panhispánico de dudas y la Fundéu. Se enlaza con Neologismos y préstamos.
+¿Cuándo una palabra o construcción de otro idioma es aceptable? Se distinguen el barbarismo (forma incorrecta), el extranjerismo crudo, el adaptado y el calco semántico o sintáctico. Ejemplo: «no me había realizado de ello», por «no me había dado cuenta», es un calco, mientras que «fútbol» está adaptado. Cuesta decidir cuando el extranjerismo es de uso técnico del oficio, como «copyright». La clase enseña a usar el Diccionario panhispánico de dudas y la Fundéu. Se enlaza con Neologismos y préstamos.
 
 **Evidencia:** Glosario de veinte extranjerismos con la opción elegida y su fuente · [Abrir la clase →](../classes/0051/README.md)
 
