@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-06%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-26-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-52-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-06%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-26-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-52-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,36 +67,36 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0099 · Idea, premisa y propuesta](../classes/0099/README.md) | Ficha de premisa de una página y propuesta de cinco líneas | 📝 ficha (por desarrollar) |
-| 2 | [0100 · Investigación previa a escribir](../classes/0100/README.md) | Cuaderno de investigación con fuentes anotadas y diez detalles útiles | 📝 ficha (por desarrollar) |
-| 3 | [0101 · Planificación: esquema, mapa y tratamiento](../classes/0101/README.md) | Esquema por escenas y tratamiento de dos páginas de un proyecto propio | 📝 ficha (por desarrollar) |
-| 4 | [0102 · Escribir escenas y bloques](../classes/0102/README.md) | Una escena de 600 palabras con objetivo, obstáculo y cambio señalados | 📝 ficha (por desarrollar) |
-| 5 | [0103 · Descripción: detalle, selección y economía](../classes/0103/README.md) | Descripción de un espacio en 120 palabras, con tres detalles justificados | 📝 ficha (por desarrollar) |
-| 6 | [0104 · Diálogo: función, ritmo y subtexto](../classes/0104/README.md) | Diálogo de una página con propósito de cada intervención anotado | 📝 ficha (por desarrollar) |
-| 7 | [0105 · Voz, estilo y tono](../classes/0105/README.md) | Tres versiones de un mismo párrafo en tonos distintos, con comentario | 📝 ficha (por desarrollar) |
-| 8 | [0106 · Punto de vista y distancia narrativa](../classes/0106/README.md) | Un fragmento reescrito en tres puntos de vista con tabla de diferencias | 📝 ficha (por desarrollar) |
-| 9 | [0107 · Tiempo verbal y manejo del tiempo](../classes/0107/README.md) | Fragmento narrado en dos tiempos verbales con nota sobre el efecto | 📝 ficha (por desarrollar) |
-| 10 | [0108 · Ritmo y estructura del capítulo](../classes/0108/README.md) | Mapa de ritmo de un capítulo con escenas, resúmenes y pausas marcados | 📝 ficha (por desarrollar) |
-| 11 | [0109 · Aperturas y cierres](../classes/0109/README.md) | Cinco aperturas alternativas de un mismo texto con elección razonada | 📝 ficha (por desarrollar) |
-| 12 | [0110 · Transiciones y conexión entre partes](../classes/0110/README.md) | Texto con cinco transiciones de tipos distintos, cada una justificada | 📝 ficha (por desarrollar) |
-| 13 | [0111 · Mostrar y contar](../classes/0111/README.md) | Pasaje donde se convierten cinco frases de contar a mostrar y viceversa | 📝 ficha (por desarrollar) |
-| 14 | [0112 · Subtexto y sugerencia](../classes/0112/README.md) | Diálogo reescrito con el subtexto explicitado aparte en una nota | 📝 ficha (por desarrollar) |
-| 15 | [0113 · Lenguaje sensorial](../classes/0113/README.md) | Escena breve que usa al menos cuatro sentidos, con marcas en el margen | 📝 ficha (por desarrollar) |
-| 16 | [0114 · Metáforas propias y clichés](../classes/0114/README.md) | Lista de diez clichés propios sustituidos por imágenes originales con comentario | 📝 ficha (por desarrollar) |
-| 17 | [0115 · Precisión léxica](../classes/0115/README.md) | Párrafo con veinte sustituciones léxicas justificadas en una tabla de antes y después | 📝 ficha (por desarrollar) |
-| 18 | [0116 · Edición en frío del propio texto](../classes/0116/README.md) | Texto anotado tras un reposo mínimo, con lista priorizada de problemas | 📝 ficha (por desarrollar) |
-| 19 | [0117 · Revisión por capas: estructura, escena, frase](../classes/0117/README.md) | Registro de tres pasadas de revisión con cambios y motivos por capa | 📝 ficha (por desarrollar) |
-| 20 | [0118 · Plazos, metas y gestión del proceso creativo](../classes/0118/README.md) | Plan de trabajo de cuatro semanas con metas, registro diario y balance final | 📝 ficha (por desarrollar) |
-| 21 | [0119 · Colaborar con coautores](../classes/0119/README.md) | Acuerdo de colaboración de una página con roles, estilo y reglas de decisión | 📝 ficha (por desarrollar) |
-| 22 | [0120 · Escribir por encargo](../classes/0120/README.md) | Resumen de encargo, borrador entregado y registro de cambios solicitados | 📝 ficha (por desarrollar) |
-| 23 | [0121 · Escribir con restricciones](../classes/0121/README.md) | Tres textos breves con tres restricciones distintas y reflexión sobre su efecto | 📝 ficha (por desarrollar) |
-| 24 | [0122 · Taller de escritura: dinámica y retroalimentación](../classes/0122/README.md) | Hoja de retroalimentación aplicada a dos textos y plan de cambios propio | 📝 ficha (por desarrollar) |
-| 25 | [0123 · Proyecto: capítulo pulido](../classes/0123/README.md) | Capítulo final de 2000 a 4000 palabras con registro de revisiones y memoria | 📝 ficha (por desarrollar) |
-| 26 | [0124 · Evaluación: oficio narrativo](../classes/0124/README.md) | Prueba resuelta con justificación de cada respuesta y plan de repaso | 📝 ficha (por desarrollar) |
+| 1 | [0099 · Idea, premisa y propuesta](../classes/0099/README.md) | Ficha de premisa de una página y propuesta de cinco líneas | ✅ desarrollada |
+| 2 | [0100 · Investigación previa a escribir](../classes/0100/README.md) | Cuaderno de investigación con fuentes anotadas y diez detalles útiles | ✅ desarrollada |
+| 3 | [0101 · Planificación: esquema, mapa y tratamiento](../classes/0101/README.md) | Esquema por escenas y tratamiento de dos páginas de un proyecto propio | ✅ desarrollada |
+| 4 | [0102 · Escribir escenas y bloques](../classes/0102/README.md) | Una escena de 600 palabras con objetivo, obstáculo y cambio señalados | ✅ desarrollada |
+| 5 | [0103 · Descripción: detalle, selección y economía](../classes/0103/README.md) | Descripción de un espacio en 120 palabras, con tres detalles justificados | ✅ desarrollada |
+| 6 | [0104 · Diálogo: función, ritmo y subtexto](../classes/0104/README.md) | Diálogo de una página con propósito de cada intervención anotado | ✅ desarrollada |
+| 7 | [0105 · Voz, estilo y tono](../classes/0105/README.md) | Tres versiones de un mismo párrafo en tonos distintos, con comentario | ✅ desarrollada |
+| 8 | [0106 · Punto de vista y distancia narrativa](../classes/0106/README.md) | Un fragmento reescrito en tres puntos de vista con tabla de diferencias | ✅ desarrollada |
+| 9 | [0107 · Tiempo verbal y manejo del tiempo](../classes/0107/README.md) | Fragmento narrado en dos tiempos verbales con nota sobre el efecto | ✅ desarrollada |
+| 10 | [0108 · Ritmo y estructura del capítulo](../classes/0108/README.md) | Mapa de ritmo de un capítulo con escenas, resúmenes y pausas marcados | ✅ desarrollada |
+| 11 | [0109 · Aperturas y cierres](../classes/0109/README.md) | Cinco aperturas alternativas de un mismo texto con elección razonada | ✅ desarrollada |
+| 12 | [0110 · Transiciones y conexión entre partes](../classes/0110/README.md) | Texto con cinco transiciones de tipos distintos, cada una justificada | ✅ desarrollada |
+| 13 | [0111 · Mostrar y contar](../classes/0111/README.md) | Pasaje donde se convierten cinco frases de contar a mostrar y viceversa | ✅ desarrollada |
+| 14 | [0112 · Subtexto y sugerencia](../classes/0112/README.md) | Diálogo reescrito con el subtexto explicitado aparte en una nota | ✅ desarrollada |
+| 15 | [0113 · Lenguaje sensorial](../classes/0113/README.md) | Escena breve que usa al menos cuatro sentidos, con marcas en el margen | ✅ desarrollada |
+| 16 | [0114 · Metáforas propias y clichés](../classes/0114/README.md) | Lista de diez clichés propios sustituidos por imágenes originales con comentario | ✅ desarrollada |
+| 17 | [0115 · Precisión léxica](../classes/0115/README.md) | Párrafo con veinte sustituciones léxicas justificadas en una tabla de antes y después | ✅ desarrollada |
+| 18 | [0116 · Edición en frío del propio texto](../classes/0116/README.md) | Texto anotado tras un reposo mínimo, con lista priorizada de problemas | ✅ desarrollada |
+| 19 | [0117 · Revisión por capas: estructura, escena, frase](../classes/0117/README.md) | Registro de tres pasadas de revisión con cambios y motivos por capa | ✅ desarrollada |
+| 20 | [0118 · Plazos, metas y gestión del proceso creativo](../classes/0118/README.md) | Plan de trabajo de cuatro semanas con metas, registro diario y balance final | ✅ desarrollada |
+| 21 | [0119 · Colaborar con coautores](../classes/0119/README.md) | Acuerdo de colaboración de una página con roles, estilo y reglas de decisión | ✅ desarrollada |
+| 22 | [0120 · Escribir por encargo](../classes/0120/README.md) | Resumen de encargo, borrador entregado y registro de cambios solicitados | ✅ desarrollada |
+| 23 | [0121 · Escribir con restricciones](../classes/0121/README.md) | Tres textos breves con tres restricciones distintas y reflexión sobre su efecto | ✅ desarrollada |
+| 24 | [0122 · Taller de escritura: dinámica y retroalimentación](../classes/0122/README.md) | Hoja de retroalimentación aplicada a dos textos y plan de cambios propio | ✅ desarrollada |
+| 25 | [0123 · Proyecto: capítulo pulido](../classes/0123/README.md) | Capítulo final de 2000 a 4000 palabras con registro de revisiones y memoria | ✅ desarrollada |
+| 26 | [0124 · Evaluación: oficio narrativo](../classes/0124/README.md) | Prueba resuelta con justificación de cada respuesta y plan de repaso | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Idea, premisa y propuesta
 
