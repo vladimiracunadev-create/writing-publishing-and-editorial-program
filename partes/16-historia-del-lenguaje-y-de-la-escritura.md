@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-16%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-16-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-32-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-16%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-16-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-32-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,26 +67,26 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0347 · Origen del lenguaje](../classes/0347/README.md) | Cuadro de tres hipótesis sobre el origen del lenguaje con evidencia y límites | 📝 ficha (por desarrollar) |
-| 2 | [0348 · Familias lingüísticas](../classes/0348/README.md) | Árbol de familias con diez lenguas ubicadas y criterio de parentesco explicado | 📝 ficha (por desarrollar) |
-| 3 | [0349 · Del latín al español](../classes/0349/README.md) | Ficha de diez palabras del latín al español con cambios de sonido explicados | 📝 ficha (por desarrollar) |
-| 4 | [0350 · Historia del español en América](../classes/0350/README.md) | Cuadro de cinco rasgos del español americano con ejemplos y región donde se usan | 📝 ficha (por desarrollar) |
-| 5 | [0351 · Lenguas originarias de Chile y América](../classes/0351/README.md) | Ficha de una lengua originaria con hablantes, familia, escritura y estado de vitalidad | 📝 ficha (por desarrollar) |
-| 6 | [0352 · Pictogramas e ideogramas](../classes/0352/README.md) | Tabla de diez signos con tipo, significado y límites de lo que pueden expresar | 📝 ficha (por desarrollar) |
-| 7 | [0353 · Cuneiforme y jeroglíficos](../classes/0353/README.md) | Ficha de un sistema con principios que combina, soporte y episodio de desciframiento | 📝 ficha (por desarrollar) |
-| 8 | [0354 · Alfabetos: fenicio, griego, latino](../classes/0354/README.md) | Cuadro de evolución de cinco letras entre fenicio, griego y latino | 📝 ficha (por desarrollar) |
-| 9 | [0355 · Escrituras asiáticas](../classes/0355/README.md) | Cuadro comparativo de cuatro escrituras: principio, dirección, número de signos y ejemplo | 📝 ficha (por desarrollar) |
-| 10 | [0356 · Soportes de la escritura: arcilla, papiro, pergamino, papel](../classes/0356/README.md) | Tabla de cuatro soportes con material, ventajas, límites y época de auge | 📝 ficha (por desarrollar) |
-| 11 | [0357 · Del rollo al códice](../classes/0357/README.md) | Esquema comparativo rollo-códice y cinco ventajas con ejemplo de uso | 📝 ficha (por desarrollar) |
-| 12 | [0358 · Escribas, copistas y scriptoria](../classes/0358/README.md) | Ficha de un scriptorium o taller con función, producción y tipos de errores de copia | 📝 ficha (por desarrollar) |
-| 13 | [0359 · Ortografía y estandarización](../classes/0359/README.md) | Cronología de tres reformas ortográficas con propósito y resultado | 📝 ficha (por desarrollar) |
-| 14 | [0360 · Imprenta y lengua estándar](../classes/0360/README.md) | Ficha de tres efectos de la imprenta en lengua, mercado y control del texto | 📝 ficha (por desarrollar) |
-| 15 | [0361 · Escritura digital y nuevas formas](../classes/0361/README.md) | Análisis de cinco rasgos de la escritura digital con ejemplos reales y su registro | 📝 ficha (por desarrollar) |
-| 16 | [0362 · Proyecto: línea de tiempo comentada](../classes/0362/README.md) | Línea de tiempo de 25 hitos con comentarios, fuentes y marcas de incertidumbre | 📝 ficha (por desarrollar) |
+| 1 | [0347 · Origen del lenguaje](../classes/0347/README.md) | Cuadro de tres hipótesis sobre el origen del lenguaje con evidencia y límites | ✅ desarrollada |
+| 2 | [0348 · Familias lingüísticas](../classes/0348/README.md) | Árbol de familias con diez lenguas ubicadas y criterio de parentesco explicado | ✅ desarrollada |
+| 3 | [0349 · Del latín al español](../classes/0349/README.md) | Ficha de diez palabras del latín al español con cambios de sonido explicados | ✅ desarrollada |
+| 4 | [0350 · Historia del español en América](../classes/0350/README.md) | Cuadro de cinco rasgos del español americano con ejemplos y región donde se usan | ✅ desarrollada |
+| 5 | [0351 · Lenguas originarias de Chile y América](../classes/0351/README.md) | Ficha de una lengua originaria con hablantes, familia, escritura y estado de vitalidad | ✅ desarrollada |
+| 6 | [0352 · Pictogramas e ideogramas](../classes/0352/README.md) | Tabla de diez signos con tipo, significado y límites de lo que pueden expresar | ✅ desarrollada |
+| 7 | [0353 · Cuneiforme y jeroglíficos](../classes/0353/README.md) | Ficha de un sistema con principios que combina, soporte y episodio de desciframiento | ✅ desarrollada |
+| 8 | [0354 · Alfabetos: fenicio, griego, latino](../classes/0354/README.md) | Cuadro de evolución de cinco letras entre fenicio, griego y latino | ✅ desarrollada |
+| 9 | [0355 · Escrituras asiáticas](../classes/0355/README.md) | Cuadro comparativo de cuatro escrituras: principio, dirección, número de signos y ejemplo | ✅ desarrollada |
+| 10 | [0356 · Soportes de la escritura: arcilla, papiro, pergamino, papel](../classes/0356/README.md) | Tabla de cuatro soportes con material, ventajas, límites y época de auge | ✅ desarrollada |
+| 11 | [0357 · Del rollo al códice](../classes/0357/README.md) | Esquema comparativo rollo-códice y cinco ventajas con ejemplo de uso | ✅ desarrollada |
+| 12 | [0358 · Escribas, copistas y scriptoria](../classes/0358/README.md) | Ficha de un scriptorium o taller con función, producción y tipos de errores de copia | ✅ desarrollada |
+| 13 | [0359 · Ortografía y estandarización](../classes/0359/README.md) | Cronología de tres reformas ortográficas con propósito y resultado | ✅ desarrollada |
+| 14 | [0360 · Imprenta y lengua estándar](../classes/0360/README.md) | Ficha de tres efectos de la imprenta en lengua, mercado y control del texto | ✅ desarrollada |
+| 15 | [0361 · Escritura digital y nuevas formas](../classes/0361/README.md) | Análisis de cinco rasgos de la escritura digital con ejemplos reales y su registro | ✅ desarrollada |
+| 16 | [0362 · Proyecto: línea de tiempo comentada](../classes/0362/README.md) | Línea de tiempo de 25 hitos con comentarios, fuentes y marcas de incertidumbre | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Origen del lenguaje
 
