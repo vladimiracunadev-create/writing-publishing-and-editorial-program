@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-21%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-28-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-56-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-21%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-28-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-56-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -62,38 +62,38 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0458 · Panorama de la industria editorial](../classes/0458/README.md) | Mapa de la cadena del libro con actores, funciones y flujo del dinero. | 📝 ficha (por desarrollar) |
-| 2 | [0459 · Tipos de editorial: grande, independiente, universitaria, institucional](../classes/0459/README.md) | Cuadro comparativo de cuatro editoriales reales por tipo, catálogo y criterio. | 📝 ficha (por desarrollar) |
-| 3 | [0460 · Organigrama editorial](../classes/0460/README.md) | Organigrama de una editorial pequeña y otro de una grande con funciones. | 📝 ficha (por desarrollar) |
-| 4 | [0461 · Editor/a y director/a editorial](../classes/0461/README.md) | Descripción del puesto con responsabilidades, decisiones y entregas habituales. | 📝 ficha (por desarrollar) |
-| 5 | [0462 · Editor de adquisiciones y comité de lectura](../classes/0462/README.md) | Informe de lectura de un manuscrito con criterios y recomendación razonada. | 📝 ficha (por desarrollar) |
-| 6 | [0463 · Editor de producción y gestor de proyectos](../classes/0463/README.md) | Hoja de seguimiento de producción de un título con hitos, costes y responsables. | 📝 ficha (por desarrollar) |
-| 7 | [0464 · Corrector y revisor](../classes/0464/README.md) | Ficha del puesto con ejemplo de duda planteada al autor y registro de cambios. | 📝 ficha (por desarrollar) |
-| 8 | [0465 · Diseñador/a editorial y maquetador/a](../classes/0465/README.md) | Resumen del encargo de diseño de una colección con elementos fijos y variables. | 📝 ficha (por desarrollar) |
-| 9 | [0466 · Ilustrador/a y portadista](../classes/0466/README.md) | Encargo de ilustración por escrito con alcance, plazos, rondas y cesión. | 📝 ficha (por desarrollar) |
-| 10 | [0467 · Agente literario](../classes/0467/README.md) | Esquema de lo que hace un agente, qué cobra y qué ofrece a cada parte. | 📝 ficha (por desarrollar) |
-| 11 | [0468 · Traductor/a literario](../classes/0468/README.md) | Hoja de encargo de traducción con alcance, plazos, derechos y gestión de dudas. | 📝 ficha (por desarrollar) |
-| 12 | [0469 · Responsable de derechos](../classes/0469/README.md) | Registro de derechos de tres títulos con territorio, idioma, plazo y estado. | 📝 ficha (por desarrollar) |
-| 13 | [0470 · Responsable de marketing y comunicación](../classes/0470/README.md) | Plan de lanzamiento de un título con público, mensajes, acciones y calendario. | 📝 ficha (por desarrollar) |
-| 14 | [0471 · Responsable de ventas y distribución](../classes/0471/README.md) | Ficha comercial de un título con canales, condiciones y argumentos de venta. | 📝 ficha (por desarrollar) |
-| 15 | [0472 · Prensa y relaciones públicas](../classes/0472/README.md) | Nota de prensa y lista de medios para un título, con enfoque por medio. | 📝 ficha (por desarrollar) |
-| 16 | [0473 · Community manager editorial](../classes/0473/README.md) | Calendario de contenidos de un mes con tono, formatos y reglas de moderación. | 📝 ficha (por desarrollar) |
-| 17 | [0474 · Responsable de metadatos](../classes/0474/README.md) | Hoja de metadatos de un título validada contra la ficha oficial. | 📝 ficha (por desarrollar) |
-| 18 | [0475 · Bibliotecario/a editorial y documentalista](../classes/0475/README.md) | Plan de archivo editorial con estructura de carpetas, nombres y copias de seguridad. | 📝 ficha (por desarrollar) |
-| 19 | [0476 · Líneas y colecciones editoriales](../classes/0476/README.md) | Definición de una colección con criterio, público, formato y reglas de entrada. | 📝 ficha (por desarrollar) |
-| 20 | [0477 · Catálogo: planificación y rotación](../classes/0477/README.md) | Plan de catálogo de dos temporadas con novedades, fondo y criterios de rotación. | 📝 ficha (por desarrollar) |
-| 21 | [0478 · Recepción de manuscritos y comité](../classes/0478/README.md) | Protocolo de recepción de originales con plazos, formularios y modelo de respuesta. | 📝 ficha (por desarrollar) |
-| 22 | [0479 · Contrato de edición](../classes/0479/README.md) | Contrato modelo anotado con cláusulas clave y preguntas para un profesional. | 📝 ficha (por desarrollar) |
-| 23 | [0480 · Anticipos, regalías y liquidaciones](../classes/0480/README.md) | Liquidación simulada con ventas, devoluciones, reserva y saldo, con cálculo comentado. | 📝 ficha (por desarrollar) |
-| 24 | [0481 · Calendario de producción](../classes/0481/README.md) | Calendario retroactivo de un título con hitos, responsables y márgenes. | 📝 ficha (por desarrollar) |
-| 25 | [0482 · Edición de colecciones y series](../classes/0482/README.md) | Manual de serie con reglas de diseño, estructura, numeración y calendario. | 📝 ficha (por desarrollar) |
-| 26 | [0483 · Edición de coediciones](../classes/0483/README.md) | Acuerdo de coedición modelo con reparto de tareas, costes, derechos y créditos. | 📝 ficha (por desarrollar) |
-| 27 | [0484 · Cultura de equipo y comunicación editorial](../classes/0484/README.md) | Guía de comunicación del equipo con canales, reuniones, actas y escalado. | 📝 ficha (por desarrollar) |
-| 28 | [0485 · Proyecto: plan de colección editorial](../classes/0485/README.md) | Plan de colección con criterio, tres fichas, calendario, presupuesto, contrato y lanzamiento. | 📝 ficha (por desarrollar) |
+| 1 | [0458 · Panorama de la industria editorial](../classes/0458/README.md) | Mapa de la cadena del libro con actores, funciones y flujo del dinero. | ✅ desarrollada |
+| 2 | [0459 · Tipos de editorial: grande, independiente, universitaria, institucional](../classes/0459/README.md) | Cuadro comparativo de cuatro editoriales reales por tipo, catálogo y criterio. | ✅ desarrollada |
+| 3 | [0460 · Organigrama editorial](../classes/0460/README.md) | Organigrama de una editorial pequeña y otro de una grande con funciones. | ✅ desarrollada |
+| 4 | [0461 · Editor/a y director/a editorial](../classes/0461/README.md) | Descripción del puesto con responsabilidades, decisiones y entregas habituales. | ✅ desarrollada |
+| 5 | [0462 · Editor de adquisiciones y comité de lectura](../classes/0462/README.md) | Informe de lectura de un manuscrito con criterios y recomendación razonada. | ✅ desarrollada |
+| 6 | [0463 · Editor de producción y gestor de proyectos](../classes/0463/README.md) | Hoja de seguimiento de producción de un título con hitos, costes y responsables. | ✅ desarrollada |
+| 7 | [0464 · Corrector y revisor](../classes/0464/README.md) | Ficha del puesto con ejemplo de duda planteada al autor y registro de cambios. | ✅ desarrollada |
+| 8 | [0465 · Diseñador/a editorial y maquetador/a](../classes/0465/README.md) | Resumen del encargo de diseño de una colección con elementos fijos y variables. | ✅ desarrollada |
+| 9 | [0466 · Ilustrador/a y portadista](../classes/0466/README.md) | Encargo de ilustración por escrito con alcance, plazos, rondas y cesión. | ✅ desarrollada |
+| 10 | [0467 · Agente literario](../classes/0467/README.md) | Esquema de lo que hace un agente, qué cobra y qué ofrece a cada parte. | ✅ desarrollada |
+| 11 | [0468 · Traductor/a literario](../classes/0468/README.md) | Hoja de encargo de traducción con alcance, plazos, derechos y gestión de dudas. | ✅ desarrollada |
+| 12 | [0469 · Responsable de derechos](../classes/0469/README.md) | Registro de derechos de tres títulos con territorio, idioma, plazo y estado. | ✅ desarrollada |
+| 13 | [0470 · Responsable de marketing y comunicación](../classes/0470/README.md) | Plan de lanzamiento de un título con público, mensajes, acciones y calendario. | ✅ desarrollada |
+| 14 | [0471 · Responsable de ventas y distribución](../classes/0471/README.md) | Ficha comercial de un título con canales, condiciones y argumentos de venta. | ✅ desarrollada |
+| 15 | [0472 · Prensa y relaciones públicas](../classes/0472/README.md) | Nota de prensa y lista de medios para un título, con enfoque por medio. | ✅ desarrollada |
+| 16 | [0473 · Community manager editorial](../classes/0473/README.md) | Calendario de contenidos de un mes con tono, formatos y reglas de moderación. | ✅ desarrollada |
+| 17 | [0474 · Responsable de metadatos](../classes/0474/README.md) | Hoja de metadatos de un título validada contra la ficha oficial. | ✅ desarrollada |
+| 18 | [0475 · Bibliotecario/a editorial y documentalista](../classes/0475/README.md) | Plan de archivo editorial con estructura de carpetas, nombres y copias de seguridad. | ✅ desarrollada |
+| 19 | [0476 · Líneas y colecciones editoriales](../classes/0476/README.md) | Definición de una colección con criterio, público, formato y reglas de entrada. | ✅ desarrollada |
+| 20 | [0477 · Catálogo: planificación y rotación](../classes/0477/README.md) | Plan de catálogo de dos temporadas con novedades, fondo y criterios de rotación. | ✅ desarrollada |
+| 21 | [0478 · Recepción de manuscritos y comité](../classes/0478/README.md) | Protocolo de recepción de originales con plazos, formularios y modelo de respuesta. | ✅ desarrollada |
+| 22 | [0479 · Contrato de edición](../classes/0479/README.md) | Contrato modelo anotado con cláusulas clave y preguntas para un profesional. | ✅ desarrollada |
+| 23 | [0480 · Anticipos, regalías y liquidaciones](../classes/0480/README.md) | Liquidación simulada con ventas, devoluciones, reserva y saldo, con cálculo comentado. | ✅ desarrollada |
+| 24 | [0481 · Calendario de producción](../classes/0481/README.md) | Calendario retroactivo de un título con hitos, responsables y márgenes. | ✅ desarrollada |
+| 25 | [0482 · Edición de colecciones y series](../classes/0482/README.md) | Manual de serie con reglas de diseño, estructura, numeración y calendario. | ✅ desarrollada |
+| 26 | [0483 · Edición de coediciones](../classes/0483/README.md) | Acuerdo de coedición modelo con reparto de tareas, costes, derechos y créditos. | ✅ desarrollada |
+| 27 | [0484 · Cultura de equipo y comunicación editorial](../classes/0484/README.md) | Guía de comunicación del equipo con canales, reuniones, actas y escalado. | ✅ desarrollada |
+| 28 | [0485 · Proyecto: plan de colección editorial](../classes/0485/README.md) | Plan de colección con criterio, tres fichas, calendario, presupuesto, contrato y lanzamiento. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Panorama de la industria editorial
 
