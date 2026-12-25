@@ -82,6 +82,11 @@ def validar(n):
         errs.append("no uses encabezados de nivel 1")
     if re.search(r"\]\((?!https://|#)", cuerpo):
         errs.append("no uses enlaces relativos (los añade el generador)")
+    sin_bloques = re.sub(r"^```.*?^```", "", cuerpo, flags=re.M | re.S)
+    for linea in sin_bloques.split("\n"):
+        if any(c != c.strip() for c in re.findall(r"(?<!`)`([^`]+)`(?!`)", linea)):
+            errs.append("código en línea con espacios en los bordes (usa '[ ]')")
+            break
     if re.search(r"^> {2,}(?![-*+ ]|\d+[.)])", cuerpo, re.M):
         errs.append("cita con varios espacios tras '>' (usa '> &emsp;' para sangrar)")
     figs = meta.get("figuras", [])
