@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-07%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-34-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-68-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-07%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-34-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-68-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,44 +67,44 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0125 · Qué es una historia: acontecimiento, conflicto y cambio](../classes/0125/README.md) | Tres sucesos reescritos como historias, con deseo, obstáculo y cambio señalados | 📝 ficha (por desarrollar) |
-| 2 | [0126 · Estructura en tres actos](../classes/0126/README.md) | Mapa de tres actos de una obra conocida con puntos de giro marcados | 📝 ficha (por desarrollar) |
-| 3 | [0127 · Viaje del héroe y monomito](../classes/0127/README.md) | Análisis de una historia con etapas del viaje y observaciones donde no encaja | 📝 ficha (por desarrollar) |
-| 4 | [0128 · Estructuras alternativas: en cinco actos, kishōtenketsu, mosaico](../classes/0128/README.md) | Una misma anécdota esbozada en tres estructuras distintas con comparación | 📝 ficha (por desarrollar) |
-| 5 | [0129 · Trama y subtrama](../classes/0129/README.md) | Gráfico de trama y subtramas de una obra con puntos de cruce | 📝 ficha (por desarrollar) |
-| 6 | [0130 · Conflicto interno y externo](../classes/0130/README.md) | Cuadro de conflictos internos y externos de un protagonista con su manifestación en escenas | 📝 ficha (por desarrollar) |
-| 7 | [0131 · Tensión, suspenso y sorpresa](../classes/0131/README.md) | Escena reescrita en suspenso y en sorpresa, con nota sobre qué cambia | 📝 ficha (por desarrollar) |
-| 8 | [0132 · Escena y secuencia](../classes/0132/README.md) | Escaleta de una secuencia de cinco escenas con objetivo y resultado de cada una | 📝 ficha (por desarrollar) |
-| 9 | [0133 · Personaje: deseo, necesidad y miedo](../classes/0133/README.md) | Ficha de personaje con deseo, necesidad, miedo y tres escenas que los muestran | 📝 ficha (por desarrollar) |
-| 10 | [0134 · Arco de transformación](../classes/0134/README.md) | Línea de arco de un personaje con las decisiones que lo marcan | 📝 ficha (por desarrollar) |
-| 11 | [0135 · Protagonista, antagonista y secundarios](../classes/0135/README.md) | Reparto con función narrativa de cada personaje y razón de su presencia | 📝 ficha (por desarrollar) |
-| 12 | [0136 · Personajes complejos y ambiguos](../classes/0136/README.md) | Perfil de un personaje ambiguo con tres escenas que sostienen su contradicción | 📝 ficha (por desarrollar) |
-| 13 | [0137 · Caracterización directa e indirecta](../classes/0137/README.md) | Presentación de un personaje en 300 palabras solo con caracterización indirecta | 📝 ficha (por desarrollar) |
-| 14 | [0138 · Voz del personaje](../classes/0138/README.md) | Diálogo a tres voces con prueba de lectura sin nombres y ajustes | 📝 ficha (por desarrollar) |
-| 15 | [0139 · Relaciones entre personajes](../classes/0139/README.md) | Mapa de relaciones con tipo de vínculo, tensión y evolución prevista | 📝 ficha (por desarrollar) |
-| 16 | [0140 · Construcción de mundo](../classes/0140/README.md) | Ficha de mundo con diez reglas y tres detalles de vida cotidiana | 📝 ficha (por desarrollar) |
-| 17 | [0141 · Worldbuilding de fantasía y ciencia ficción](../classes/0141/README.md) | Documento de reglas de un mundo inventado con consecuencias y costos | 📝 ficha (por desarrollar) |
-| 18 | [0142 · Ambientación y atmósfera](../classes/0142/README.md) | Descripción de un lugar con atmósfera definida y detalles que la producen | 📝 ficha (por desarrollar) |
-| 19 | [0143 · Tema y mensaje](../classes/0143/README.md) | Enunciado de tema de una obra con tres escenas que lo encarnan | 📝 ficha (por desarrollar) |
-| 20 | [0144 · Motivos y símbolos](../classes/0144/README.md) | Tabla de motivos de una obra con apariciones y función de cada uno | 📝 ficha (por desarrollar) |
-| 21 | [0145 · Narrador fiable y no fiable](../classes/0145/README.md) | Fragmento narrado por un narrador no fiable con lista de pistas disponibles | 📝 ficha (por desarrollar) |
-| 22 | [0146 · Narración coral y multiperspectiva](../classes/0146/README.md) | Esquema de una narración con cuatro voces y qué aporta cada una | 📝 ficha (por desarrollar) |
-| 23 | [0147 · Estructura no lineal y flashbacks](../classes/0147/README.md) | Línea de tiempo cronológica frente a línea de lectura con justificación de cada salto | 📝 ficha (por desarrollar) |
-| 24 | [0148 · Giros, revelaciones y anticlímax](../classes/0148/README.md) | Diseño de un giro con tres pistas previas y relectura del antes | 📝 ficha (por desarrollar) |
-| 25 | [0149 · Final: cierre, final abierto y resonancia](../classes/0149/README.md) | Tres finales alternativos de una misma historia con comparación de efectos | 📝 ficha (por desarrollar) |
-| 26 | [0150 · Storytelling no literario: marca, discurso y educación](../classes/0150/README.md) | Historia de 300 palabras para un contexto no literario con revisión de veracidad | 📝 ficha (por desarrollar) |
-| 27 | [0151 · Narrativa breve: cuento, microrrelato y flash fiction](../classes/0151/README.md) | Tres textos breves de 100, 500 y 1500 palabras sobre una misma premisa | 📝 ficha (por desarrollar) |
-| 28 | [0152 · Novela corta y novela larga](../classes/0152/README.md) | Plan de capítulos para una novela corta y uno para una larga con diferencias señaladas | 📝 ficha (por desarrollar) |
-| 29 | [0153 · Serie y sagas: continuidad y arcos](../classes/0153/README.md) | Biblia de serie con cronología, personajes y arcos por entrega | 📝 ficha (por desarrollar) |
-| 30 | [0154 · Narrativa interactiva y ramificada](../classes/0154/README.md) | Mapa de ramas de una historia interactiva con cinco decisiones y tres finales | 📝 ficha (por desarrollar) |
-| 31 | [0155 · Narrativa oral y mito](../classes/0155/README.md) | Ficha de un relato oral con recursos de memoria, variantes y fuente | 📝 ficha (por desarrollar) |
-| 32 | [0156 · Errores de trama frecuentes](../classes/0156/README.md) | Diagnóstico de trama de un borrador con errores clasificados y correcciones propuestas | 📝 ficha (por desarrollar) |
-| 33 | [0157 · Análisis narrativo de una obra completa](../classes/0157/README.md) | Informe de análisis de 1200 palabras con citas breves y conclusiones | 📝 ficha (por desarrollar) |
-| 34 | [0158 · Proyecto: sinopsis y escaleta de una novela](../classes/0158/README.md) | Sinopsis de una página, escaleta de escenas, fichas de personajes y diagnóstico de trama | 📝 ficha (por desarrollar) |
+| 1 | [0125 · Qué es una historia: acontecimiento, conflicto y cambio](../classes/0125/README.md) | Tres sucesos reescritos como historias, con deseo, obstáculo y cambio señalados | ✅ desarrollada |
+| 2 | [0126 · Estructura en tres actos](../classes/0126/README.md) | Mapa de tres actos de una obra conocida con puntos de giro marcados | ✅ desarrollada |
+| 3 | [0127 · Viaje del héroe y monomito](../classes/0127/README.md) | Análisis de una historia con etapas del viaje y observaciones donde no encaja | ✅ desarrollada |
+| 4 | [0128 · Estructuras alternativas: en cinco actos, kishōtenketsu, mosaico](../classes/0128/README.md) | Una misma anécdota esbozada en tres estructuras distintas con comparación | ✅ desarrollada |
+| 5 | [0129 · Trama y subtrama](../classes/0129/README.md) | Gráfico de trama y subtramas de una obra con puntos de cruce | ✅ desarrollada |
+| 6 | [0130 · Conflicto interno y externo](../classes/0130/README.md) | Cuadro de conflictos internos y externos de un protagonista con su manifestación en escenas | ✅ desarrollada |
+| 7 | [0131 · Tensión, suspenso y sorpresa](../classes/0131/README.md) | Escena reescrita en suspenso y en sorpresa, con nota sobre qué cambia | ✅ desarrollada |
+| 8 | [0132 · Escena y secuencia](../classes/0132/README.md) | Escaleta de una secuencia de cinco escenas con objetivo y resultado de cada una | ✅ desarrollada |
+| 9 | [0133 · Personaje: deseo, necesidad y miedo](../classes/0133/README.md) | Ficha de personaje con deseo, necesidad, miedo y tres escenas que los muestran | ✅ desarrollada |
+| 10 | [0134 · Arco de transformación](../classes/0134/README.md) | Línea de arco de un personaje con las decisiones que lo marcan | ✅ desarrollada |
+| 11 | [0135 · Protagonista, antagonista y secundarios](../classes/0135/README.md) | Reparto con función narrativa de cada personaje y razón de su presencia | ✅ desarrollada |
+| 12 | [0136 · Personajes complejos y ambiguos](../classes/0136/README.md) | Perfil de un personaje ambiguo con tres escenas que sostienen su contradicción | ✅ desarrollada |
+| 13 | [0137 · Caracterización directa e indirecta](../classes/0137/README.md) | Presentación de un personaje en 300 palabras solo con caracterización indirecta | ✅ desarrollada |
+| 14 | [0138 · Voz del personaje](../classes/0138/README.md) | Diálogo a tres voces con prueba de lectura sin nombres y ajustes | ✅ desarrollada |
+| 15 | [0139 · Relaciones entre personajes](../classes/0139/README.md) | Mapa de relaciones con tipo de vínculo, tensión y evolución prevista | ✅ desarrollada |
+| 16 | [0140 · Construcción de mundo](../classes/0140/README.md) | Ficha de mundo con diez reglas y tres detalles de vida cotidiana | ✅ desarrollada |
+| 17 | [0141 · Worldbuilding de fantasía y ciencia ficción](../classes/0141/README.md) | Documento de reglas de un mundo inventado con consecuencias y costos | ✅ desarrollada |
+| 18 | [0142 · Ambientación y atmósfera](../classes/0142/README.md) | Descripción de un lugar con atmósfera definida y detalles que la producen | ✅ desarrollada |
+| 19 | [0143 · Tema y mensaje](../classes/0143/README.md) | Enunciado de tema de una obra con tres escenas que lo encarnan | ✅ desarrollada |
+| 20 | [0144 · Motivos y símbolos](../classes/0144/README.md) | Tabla de motivos de una obra con apariciones y función de cada uno | ✅ desarrollada |
+| 21 | [0145 · Narrador fiable y no fiable](../classes/0145/README.md) | Fragmento narrado por un narrador no fiable con lista de pistas disponibles | ✅ desarrollada |
+| 22 | [0146 · Narración coral y multiperspectiva](../classes/0146/README.md) | Esquema de una narración con cuatro voces y qué aporta cada una | ✅ desarrollada |
+| 23 | [0147 · Estructura no lineal y flashbacks](../classes/0147/README.md) | Línea de tiempo cronológica frente a línea de lectura con justificación de cada salto | ✅ desarrollada |
+| 24 | [0148 · Giros, revelaciones y anticlímax](../classes/0148/README.md) | Diseño de un giro con tres pistas previas y relectura del antes | ✅ desarrollada |
+| 25 | [0149 · Final: cierre, final abierto y resonancia](../classes/0149/README.md) | Tres finales alternativos de una misma historia con comparación de efectos | ✅ desarrollada |
+| 26 | [0150 · Storytelling no literario: marca, discurso y educación](../classes/0150/README.md) | Historia de 300 palabras para un contexto no literario con revisión de veracidad | ✅ desarrollada |
+| 27 | [0151 · Narrativa breve: cuento, microrrelato y flash fiction](../classes/0151/README.md) | Tres textos breves de 100, 500 y 1500 palabras sobre una misma premisa | ✅ desarrollada |
+| 28 | [0152 · Novela corta y novela larga](../classes/0152/README.md) | Plan de capítulos para una novela corta y uno para una larga con diferencias señaladas | ✅ desarrollada |
+| 29 | [0153 · Serie y sagas: continuidad y arcos](../classes/0153/README.md) | Biblia de serie con cronología, personajes y arcos por entrega | ✅ desarrollada |
+| 30 | [0154 · Narrativa interactiva y ramificada](../classes/0154/README.md) | Mapa de ramas de una historia interactiva con cinco decisiones y tres finales | ✅ desarrollada |
+| 31 | [0155 · Narrativa oral y mito](../classes/0155/README.md) | Ficha de un relato oral con recursos de memoria, variantes y fuente | ✅ desarrollada |
+| 32 | [0156 · Errores de trama frecuentes](../classes/0156/README.md) | Diagnóstico de trama de un borrador con errores clasificados y correcciones propuestas | ✅ desarrollada |
+| 33 | [0157 · Análisis narrativo de una obra completa](../classes/0157/README.md) | Informe de análisis de 1200 palabras con citas breves y conclusiones | ✅ desarrollada |
+| 34 | [0158 · Proyecto: sinopsis y escaleta de una novela](../classes/0158/README.md) | Sinopsis de una página, escaleta de escenas, fichas de personajes y diagnóstico de trama | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Qué es una historia: acontecimiento, conflicto y cambio
 
