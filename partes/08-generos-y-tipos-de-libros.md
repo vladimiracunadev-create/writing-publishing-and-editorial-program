@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-08%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-39-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-78-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-08%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-39-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-78-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,49 +67,49 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0159 · Qué es un género y cómo se negocia](../classes/0159/README.md) | Mapa de tres géneros con sus promesas, convenciones y ejemplos reales | 📝 ficha (por desarrollar) |
-| 2 | [0160 · Novela realista y literaria](../classes/0160/README.md) | Ficha de una novela realista con voz, tema, estructura y público | 📝 ficha (por desarrollar) |
-| 3 | [0161 · Novela histórica](../classes/0161/README.md) | Plan de documentación para una escena histórica con fuentes y licencias | 📝 ficha (por desarrollar) |
-| 4 | [0162 · Novela policial y negra](../classes/0162/README.md) | Esquema de caso con pistas, falsas pistas y resolución justificada | 📝 ficha (por desarrollar) |
-| 5 | [0163 · Thriller y suspenso](../classes/0163/README.md) | Gráfico de tensión de una historia breve con los giros marcados | 📝 ficha (por desarrollar) |
-| 6 | [0164 · Misterio clásico](../classes/0164/README.md) | Tabla de sospechosos, coartadas y pistas para un misterio de enigma | 📝 ficha (por desarrollar) |
-| 7 | [0165 · Terror y gótico](../classes/0165/README.md) | Descripción de una escena de tensión con recursos de ambiente identificados | 📝 ficha (por desarrollar) |
-| 8 | [0166 · Fantasía](../classes/0166/README.md) | Ficha de un mundo con reglas, límites y conflictos que generan | 📝 ficha (por desarrollar) |
-| 9 | [0167 · Ciencia ficción](../classes/0167/README.md) | Premisa especulativa con consecuencias sociales desarrolladas en una página | 📝 ficha (por desarrollar) |
-| 10 | [0168 · Realismo mágico y literatura fantástica](../classes/0168/README.md) | Comparación de dos pasajes de lo extraordinario, uno mágico y otro fantástico | 📝 ficha (por desarrollar) |
-| 11 | [0169 · Romance y novela sentimental](../classes/0169/README.md) | Mapa de arco de relación con obstáculos y momentos de giro | 📝 ficha (por desarrollar) |
-| 12 | [0170 · Aventuras](../classes/0170/README.md) | Esquema de tres episodios con obstáculo creciente y objetivo común | 📝 ficha (por desarrollar) |
-| 13 | [0171 · Distopía y utopía](../classes/0171/README.md) | Descripción de una sociedad con reglas, beneficiados y costos humanos | 📝 ficha (por desarrollar) |
-| 14 | [0172 · Novela juvenil (Young Adult)](../classes/0172/README.md) | Perfil de lector joven con temas, voz y límites de contenido razonados | 📝 ficha (por desarrollar) |
-| 15 | [0173 · Literatura infantil y álbum ilustrado](../classes/0173/README.md) | Maqueta de un álbum de 12 páginas con relación texto-imagen explicada | 📝 ficha (por desarrollar) |
-| 16 | [0174 · Libros de imágenes y primeros lectores](../classes/0174/README.md) | Ficha de un libro para primera infancia con formato, materiales y uso | 📝 ficha (por desarrollar) |
-| 17 | [0175 · Cómic, manga y novela gráfica](../classes/0175/README.md) | Guion de una página de cómic de seis viñetas con intención narrativa | 📝 ficha (por desarrollar) |
-| 18 | [0176 · Cuento y antología](../classes/0176/README.md) | Índice razonado de una antología con criterio de orden y de selección | 📝 ficha (por desarrollar) |
-| 19 | [0177 · Teatro y dramaturgia publicada](../classes/0177/README.md) | Ficha de una obra publicada con estructura, acotaciones y público lector | 📝 ficha (por desarrollar) |
-| 20 | [0178 · Memoria, autobiografía y biografía](../classes/0178/README.md) | Plan de una memoria breve con alcance, fuentes y personas implicadas | 📝 ficha (por desarrollar) |
-| 21 | [0179 · Crónica y reportaje largo](../classes/0179/README.md) | Esquema de crónica con escenas, fuentes y cita de verificación | 📝 ficha (por desarrollar) |
-| 22 | [0180 · Ensayo](../classes/0180/README.md) | Ficha de un ensayo con tesis, recursos y relación entre voz y argumento | 📝 ficha (por desarrollar) |
-| 23 | [0181 · Divulgación científica](../classes/0181/README.md) | Explicación de un concepto científico en 500 palabras con límites señalados | 📝 ficha (por desarrollar) |
-| 24 | [0182 · Libros de divulgación histórica](../classes/0182/README.md) | Esquema de un libro de divulgación con fuentes y tratamiento narrativo | 📝 ficha (por desarrollar) |
-| 25 | [0183 · Autoayuda y desarrollo personal](../classes/0183/README.md) | Análisis de un libro con promesas, evidencia ofrecida y límites declarados | 📝 ficha (por desarrollar) |
-| 26 | [0184 · Negocios y liderazgo](../classes/0184/README.md) | Esquema de un libro de negocios con marco central, casos y herramientas | 📝 ficha (por desarrollar) |
-| 27 | [0185 · Libros prácticos y de cocina](../classes/0185/README.md) | Tres fichas de receta o procedimiento con prueba de replicabilidad | 📝 ficha (por desarrollar) |
-| 28 | [0186 · Libros de viajes](../classes/0186/README.md) | Ficha de un libro de viajes con tipo, vigencia de datos y público | 📝 ficha (por desarrollar) |
-| 29 | [0187 · Libros de arte y fotografía](../classes/0187/README.md) | Presupuesto básico y lista de permisos de imágenes para un libro ilustrado | 📝 ficha (por desarrollar) |
-| 30 | [0188 · Libros de texto y educativos](../classes/0188/README.md) | Unidad didáctica de ejemplo con objetivo, contenido, práctica y evaluación | 📝 ficha (por desarrollar) |
-| 31 | [0189 · Libros técnicos y manuales](../classes/0189/README.md) | Estructura de un manual con versión indicada y ejercicios reproducibles | 📝 ficha (por desarrollar) |
-| 32 | [0190 · Libros académicos y monografías](../classes/0190/README.md) | Ficha de una monografía con aparato crítico y proceso de evaluación | 📝 ficha (por desarrollar) |
-| 33 | [0191 · Libros religiosos y espirituales](../classes/0191/README.md) | Ficha de un libro con tradición, público y enfoque devocional o histórico | 📝 ficha (por desarrollar) |
-| 34 | [0192 · Libros de poesía](../classes/0192/README.md) | Índice de poemario con sección, orden y justificación del recorrido | 📝 ficha (por desarrollar) |
-| 35 | [0193 · Libros de humor](../classes/0193/README.md) | Ficha de un libro de humor con mecanismo, público y vigencia | 📝 ficha (por desarrollar) |
-| 36 | [0194 · Libros por encargo e institucionales](../classes/0194/README.md) | Brief y presupuesto de un libro institucional con aprobaciones y plazos | 📝 ficha (por desarrollar) |
-| 37 | [0195 · Libros de regalo y beautiful books](../classes/0195/README.md) | Ficha de producto con formato, materiales, costo y temporada de venta | 📝 ficha (por desarrollar) |
-| 38 | [0196 · Fan fiction y literatura derivada](../classes/0196/README.md) | Análisis de una obra derivada con relación al original y límites de derechos | 📝 ficha (por desarrollar) |
-| 39 | [0197 · Libros híbridos y experimentales](../classes/0197/README.md) | Propuesta de clasificación y de venta para un libro que no encaja en un género | 📝 ficha (por desarrollar) |
+| 1 | [0159 · Qué es un género y cómo se negocia](../classes/0159/README.md) | Mapa de tres géneros con sus promesas, convenciones y ejemplos reales | ✅ desarrollada |
+| 2 | [0160 · Novela realista y literaria](../classes/0160/README.md) | Ficha de una novela realista con voz, tema, estructura y público | ✅ desarrollada |
+| 3 | [0161 · Novela histórica](../classes/0161/README.md) | Plan de documentación para una escena histórica con fuentes y licencias | ✅ desarrollada |
+| 4 | [0162 · Novela policial y negra](../classes/0162/README.md) | Esquema de caso con pistas, falsas pistas y resolución justificada | ✅ desarrollada |
+| 5 | [0163 · Thriller y suspenso](../classes/0163/README.md) | Gráfico de tensión de una historia breve con los giros marcados | ✅ desarrollada |
+| 6 | [0164 · Misterio clásico](../classes/0164/README.md) | Tabla de sospechosos, coartadas y pistas para un misterio de enigma | ✅ desarrollada |
+| 7 | [0165 · Terror y gótico](../classes/0165/README.md) | Descripción de una escena de tensión con recursos de ambiente identificados | ✅ desarrollada |
+| 8 | [0166 · Fantasía](../classes/0166/README.md) | Ficha de un mundo con reglas, límites y conflictos que generan | ✅ desarrollada |
+| 9 | [0167 · Ciencia ficción](../classes/0167/README.md) | Premisa especulativa con consecuencias sociales desarrolladas en una página | ✅ desarrollada |
+| 10 | [0168 · Realismo mágico y literatura fantástica](../classes/0168/README.md) | Comparación de dos pasajes de lo extraordinario, uno mágico y otro fantástico | ✅ desarrollada |
+| 11 | [0169 · Romance y novela sentimental](../classes/0169/README.md) | Mapa de arco de relación con obstáculos y momentos de giro | ✅ desarrollada |
+| 12 | [0170 · Aventuras](../classes/0170/README.md) | Esquema de tres episodios con obstáculo creciente y objetivo común | ✅ desarrollada |
+| 13 | [0171 · Distopía y utopía](../classes/0171/README.md) | Descripción de una sociedad con reglas, beneficiados y costos humanos | ✅ desarrollada |
+| 14 | [0172 · Novela juvenil (Young Adult)](../classes/0172/README.md) | Perfil de lector joven con temas, voz y límites de contenido razonados | ✅ desarrollada |
+| 15 | [0173 · Literatura infantil y álbum ilustrado](../classes/0173/README.md) | Maqueta de un álbum de 12 páginas con relación texto-imagen explicada | ✅ desarrollada |
+| 16 | [0174 · Libros de imágenes y primeros lectores](../classes/0174/README.md) | Ficha de un libro para primera infancia con formato, materiales y uso | ✅ desarrollada |
+| 17 | [0175 · Cómic, manga y novela gráfica](../classes/0175/README.md) | Guion de una página de cómic de seis viñetas con intención narrativa | ✅ desarrollada |
+| 18 | [0176 · Cuento y antología](../classes/0176/README.md) | Índice razonado de una antología con criterio de orden y de selección | ✅ desarrollada |
+| 19 | [0177 · Teatro y dramaturgia publicada](../classes/0177/README.md) | Ficha de una obra publicada con estructura, acotaciones y público lector | ✅ desarrollada |
+| 20 | [0178 · Memoria, autobiografía y biografía](../classes/0178/README.md) | Plan de una memoria breve con alcance, fuentes y personas implicadas | ✅ desarrollada |
+| 21 | [0179 · Crónica y reportaje largo](../classes/0179/README.md) | Esquema de crónica con escenas, fuentes y cita de verificación | ✅ desarrollada |
+| 22 | [0180 · Ensayo](../classes/0180/README.md) | Ficha de un ensayo con tesis, recursos y relación entre voz y argumento | ✅ desarrollada |
+| 23 | [0181 · Divulgación científica](../classes/0181/README.md) | Explicación de un concepto científico en 500 palabras con límites señalados | ✅ desarrollada |
+| 24 | [0182 · Libros de divulgación histórica](../classes/0182/README.md) | Esquema de un libro de divulgación con fuentes y tratamiento narrativo | ✅ desarrollada |
+| 25 | [0183 · Autoayuda y desarrollo personal](../classes/0183/README.md) | Análisis de un libro con promesas, evidencia ofrecida y límites declarados | ✅ desarrollada |
+| 26 | [0184 · Negocios y liderazgo](../classes/0184/README.md) | Esquema de un libro de negocios con marco central, casos y herramientas | ✅ desarrollada |
+| 27 | [0185 · Libros prácticos y de cocina](../classes/0185/README.md) | Tres fichas de receta o procedimiento con prueba de replicabilidad | ✅ desarrollada |
+| 28 | [0186 · Libros de viajes](../classes/0186/README.md) | Ficha de un libro de viajes con tipo, vigencia de datos y público | ✅ desarrollada |
+| 29 | [0187 · Libros de arte y fotografía](../classes/0187/README.md) | Presupuesto básico y lista de permisos de imágenes para un libro ilustrado | ✅ desarrollada |
+| 30 | [0188 · Libros de texto y educativos](../classes/0188/README.md) | Unidad didáctica de ejemplo con objetivo, contenido, práctica y evaluación | ✅ desarrollada |
+| 31 | [0189 · Libros técnicos y manuales](../classes/0189/README.md) | Estructura de un manual con versión indicada y ejercicios reproducibles | ✅ desarrollada |
+| 32 | [0190 · Libros académicos y monografías](../classes/0190/README.md) | Ficha de una monografía con aparato crítico y proceso de evaluación | ✅ desarrollada |
+| 33 | [0191 · Libros religiosos y espirituales](../classes/0191/README.md) | Ficha de un libro con tradición, público y enfoque devocional o histórico | ✅ desarrollada |
+| 34 | [0192 · Libros de poesía](../classes/0192/README.md) | Índice de poemario con sección, orden y justificación del recorrido | ✅ desarrollada |
+| 35 | [0193 · Libros de humor](../classes/0193/README.md) | Ficha de un libro de humor con mecanismo, público y vigencia | ✅ desarrollada |
+| 36 | [0194 · Libros por encargo e institucionales](../classes/0194/README.md) | Brief y presupuesto de un libro institucional con aprobaciones y plazos | ✅ desarrollada |
+| 37 | [0195 · Libros de regalo y beautiful books](../classes/0195/README.md) | Ficha de producto con formato, materiales, costo y temporada de venta | ✅ desarrollada |
+| 38 | [0196 · Fan fiction y literatura derivada](../classes/0196/README.md) | Análisis de una obra derivada con relación al original y límites de derechos | ✅ desarrollada |
+| 39 | [0197 · Libros híbridos y experimentales](../classes/0197/README.md) | Propuesta de clasificación y de venta para un libro que no encaja en un género | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Qué es un género y cómo se negocia
 
