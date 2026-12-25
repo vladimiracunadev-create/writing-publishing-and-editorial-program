@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-13%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-33-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-66-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-13%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-33-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-66-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,43 +67,43 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0270 · Cómo estudiar a un autor sin copiarlo](../classes/0270/README.md) | Cuaderno de lectura con tres mecanismos de un autor, citas y prueba propia | 📝 ficha (por desarrollar) |
-| 2 | [0271 · Canon, canonicidad y debates sobre el canon](../classes/0271/README.md) | Ensayo breve que compara dos listas canónicas y señala qué incluyen y excluyen | 📝 ficha (por desarrollar) |
-| 3 | [0272 · Autores clásicos de la tradición grecolatina](../classes/0272/README.md) | Ficha de una obra clásica con género, recursos, traducción usada y legado | 📝 ficha (por desarrollar) |
-| 4 | [0273 · Cervantes y el Siglo de Oro](../classes/0273/README.md) | Ficha del Quijote con tres recursos narrativos y una escena comentada | 📝 ficha (por desarrollar) |
-| 5 | [0274 · Romanticismo y realismo](../classes/0274/README.md) | Ficha de movimiento para cada corriente con rasgos, obras y un fragmento comparado | 📝 ficha (por desarrollar) |
-| 6 | [0275 · Modernismo y generación del 98](../classes/0275/README.md) | Cuadro comparativo de ambos movimientos con autores, rasgos y un texto de cada uno | 📝 ficha (por desarrollar) |
-| 7 | [0276 · Vanguardias del siglo XX](../classes/0276/README.md) | Ficha de movimiento con manifiestos, técnicas y un ejercicio de aplicación | 📝 ficha (por desarrollar) |
-| 8 | [0277 · Boom latinoamericano](../classes/0277/README.md) | Ficha de movimiento con autores, obras, factores editoriales y críticas | 📝 ficha (por desarrollar) |
-| 9 | [0278 · Postboom y narrativa reciente](../classes/0278/README.md) | Ficha de movimiento con rasgos, autores representativos y contraste con el Boom | 📝 ficha (por desarrollar) |
-| 10 | [0279 · Borges](../classes/0279/README.md) | Ficha de autor con un cuento analizado y un mecanismo reconstruido | 📝 ficha (por desarrollar) |
-| 11 | [0280 · García Márquez](../classes/0280/README.md) | Ficha de autor con análisis de una escena de tono realista-mágico | 📝 ficha (por desarrollar) |
-| 12 | [0281 · Cortázar](../classes/0281/README.md) | Ficha de autor con un cuento fantástico analizado y esquema de su estructura | 📝 ficha (por desarrollar) |
-| 13 | [0282 · Vargas Llosa](../classes/0282/README.md) | Ficha de autor con mapa de estructura de una novela y comentario sobre su técnica | 📝 ficha (por desarrollar) |
-| 14 | [0283 · Rulfo](../classes/0283/README.md) | Ficha de autor con análisis de un cuento y diagrama de voces de una escena | 📝 ficha (por desarrollar) |
-| 15 | [0284 · Gabriela Mistral](../classes/0284/README.md) | Ficha de autora con un poema analizado y su contexto biográfico verificado | 📝 ficha (por desarrollar) |
-| 16 | [0285 · Pablo Neruda](../classes/0285/README.md) | Ficha de autor con una oda analizada y una cronología de sus etapas | 📝 ficha (por desarrollar) |
-| 17 | [0286 · Vicente Huidobro](../classes/0286/README.md) | Ficha de autor con un poema o fragmento analizado y definición propia de creacionismo | 📝 ficha (por desarrollar) |
-| 18 | [0287 · Nicanor Parra](../classes/0287/README.md) | Ficha de autor con un antipoema analizado y un ejercicio propio de registro coloquial | 📝 ficha (por desarrollar) |
-| 19 | [0288 · María Luisa Bombal](../classes/0288/README.md) | Ficha de autora con análisis de un pasaje y discusión de su recepción | 📝 ficha (por desarrollar) |
-| 20 | [0289 · Manuel Rojas](../classes/0289/README.md) | Ficha de autor con una escena analizada y comparada con una escena de otro autor | 📝 ficha (por desarrollar) |
-| 21 | [0290 · José Donoso](../classes/0290/README.md) | Ficha de autor con análisis de un recurso narrativo y su efecto en el lector | 📝 ficha (por desarrollar) |
-| 22 | [0291 · Roberto Bolaño](../classes/0291/README.md) | Ficha de autor con mapa de voces de una novela y reflexión sobre su recepción | 📝 ficha (por desarrollar) |
-| 23 | [0292 · Isabel Allende](../classes/0292/README.md) | Ficha de autora con análisis de una saga familiar y datos de circulación verificados | 📝 ficha (por desarrollar) |
-| 24 | [0293 · Autoras latinoamericanas contemporáneas](../classes/0293/README.md) | Ficha comparada de dos autoras con obra, tema, técnica y fuente verificada | 📝 ficha (por desarrollar) |
-| 25 | [0294 · Narrativa chilena actual](../classes/0294/README.md) | Panorama de cinco obras recientes con ficha, fecha de consulta y comentario | 📝 ficha (por desarrollar) |
-| 26 | [0295 · Literatura de pueblos originarios](../classes/0295/README.md) | Ficha de una obra con lengua, autoría, contexto y notas sobre traducción | 📝 ficha (por desarrollar) |
-| 27 | [0296 · Narrativa anglosajona clave](../classes/0296/README.md) | Ficha comparada de dos autores con técnica, obra y fragmento comentado | 📝 ficha (por desarrollar) |
-| 28 | [0297 · Narrativa francesa, alemana y rusa clave](../classes/0297/README.md) | Ficha de movimiento para una tradición con tres autores y una escena comparada | 📝 ficha (por desarrollar) |
-| 29 | [0298 · Literatura africana, asiática y árabe contemporánea](../classes/0298/README.md) | Ficha comparada de dos autores de regiones distintas con contexto y traducción usada | 📝 ficha (por desarrollar) |
-| 30 | [0299 · Atlas: cómo construir una ficha de autor](../classes/0299/README.md) | Plantilla de ficha de autor rellenada con un caso real y fuentes anotadas | 📝 ficha (por desarrollar) |
-| 31 | [0300 · Atlas: cómo construir una ficha de obra](../classes/0300/README.md) | Ficha de obra completa de una novela o libro de poemas con evidencias citadas | 📝 ficha (por desarrollar) |
-| 32 | [0301 · Atlas: cómo construir una ficha de movimiento](../classes/0301/README.md) | Ficha de movimiento con rasgos, figuras, obras, polémicas y fuentes | 📝 ficha (por desarrollar) |
-| 33 | [0302 · Proyecto: ficha de autor con lectura guiada](../classes/0302/README.md) | Ficha de autor, dos fichas de obra y lectura guiada con fuentes y citas breves | 📝 ficha (por desarrollar) |
+| 1 | [0270 · Cómo estudiar a un autor sin copiarlo](../classes/0270/README.md) | Cuaderno de lectura con tres mecanismos de un autor, citas y prueba propia | ✅ desarrollada |
+| 2 | [0271 · Canon, canonicidad y debates sobre el canon](../classes/0271/README.md) | Ensayo breve que compara dos listas canónicas y señala qué incluyen y excluyen | ✅ desarrollada |
+| 3 | [0272 · Autores clásicos de la tradición grecolatina](../classes/0272/README.md) | Ficha de una obra clásica con género, recursos, traducción usada y legado | ✅ desarrollada |
+| 4 | [0273 · Cervantes y el Siglo de Oro](../classes/0273/README.md) | Ficha del Quijote con tres recursos narrativos y una escena comentada | ✅ desarrollada |
+| 5 | [0274 · Romanticismo y realismo](../classes/0274/README.md) | Ficha de movimiento para cada corriente con rasgos, obras y un fragmento comparado | ✅ desarrollada |
+| 6 | [0275 · Modernismo y generación del 98](../classes/0275/README.md) | Cuadro comparativo de ambos movimientos con autores, rasgos y un texto de cada uno | ✅ desarrollada |
+| 7 | [0276 · Vanguardias del siglo XX](../classes/0276/README.md) | Ficha de movimiento con manifiestos, técnicas y un ejercicio de aplicación | ✅ desarrollada |
+| 8 | [0277 · Boom latinoamericano](../classes/0277/README.md) | Ficha de movimiento con autores, obras, factores editoriales y críticas | ✅ desarrollada |
+| 9 | [0278 · Postboom y narrativa reciente](../classes/0278/README.md) | Ficha de movimiento con rasgos, autores representativos y contraste con el Boom | ✅ desarrollada |
+| 10 | [0279 · Borges](../classes/0279/README.md) | Ficha de autor con un cuento analizado y un mecanismo reconstruido | ✅ desarrollada |
+| 11 | [0280 · García Márquez](../classes/0280/README.md) | Ficha de autor con análisis de una escena de tono realista-mágico | ✅ desarrollada |
+| 12 | [0281 · Cortázar](../classes/0281/README.md) | Ficha de autor con un cuento fantástico analizado y esquema de su estructura | ✅ desarrollada |
+| 13 | [0282 · Vargas Llosa](../classes/0282/README.md) | Ficha de autor con mapa de estructura de una novela y comentario sobre su técnica | ✅ desarrollada |
+| 14 | [0283 · Rulfo](../classes/0283/README.md) | Ficha de autor con análisis de un cuento y diagrama de voces de una escena | ✅ desarrollada |
+| 15 | [0284 · Gabriela Mistral](../classes/0284/README.md) | Ficha de autora con un poema analizado y su contexto biográfico verificado | ✅ desarrollada |
+| 16 | [0285 · Pablo Neruda](../classes/0285/README.md) | Ficha de autor con una oda analizada y una cronología de sus etapas | ✅ desarrollada |
+| 17 | [0286 · Vicente Huidobro](../classes/0286/README.md) | Ficha de autor con un poema o fragmento analizado y definición propia de creacionismo | ✅ desarrollada |
+| 18 | [0287 · Nicanor Parra](../classes/0287/README.md) | Ficha de autor con un antipoema analizado y un ejercicio propio de registro coloquial | ✅ desarrollada |
+| 19 | [0288 · María Luisa Bombal](../classes/0288/README.md) | Ficha de autora con análisis de un pasaje y discusión de su recepción | ✅ desarrollada |
+| 20 | [0289 · Manuel Rojas](../classes/0289/README.md) | Ficha de autor con una escena analizada y comparada con una escena de otro autor | ✅ desarrollada |
+| 21 | [0290 · José Donoso](../classes/0290/README.md) | Ficha de autor con análisis de un recurso narrativo y su efecto en el lector | ✅ desarrollada |
+| 22 | [0291 · Roberto Bolaño](../classes/0291/README.md) | Ficha de autor con mapa de voces de una novela y reflexión sobre su recepción | ✅ desarrollada |
+| 23 | [0292 · Isabel Allende](../classes/0292/README.md) | Ficha de autora con análisis de una saga familiar y datos de circulación verificados | ✅ desarrollada |
+| 24 | [0293 · Autoras latinoamericanas contemporáneas](../classes/0293/README.md) | Ficha comparada de dos autoras con obra, tema, técnica y fuente verificada | ✅ desarrollada |
+| 25 | [0294 · Narrativa chilena actual](../classes/0294/README.md) | Panorama de cinco obras recientes con ficha, fecha de consulta y comentario | ✅ desarrollada |
+| 26 | [0295 · Literatura de pueblos originarios](../classes/0295/README.md) | Ficha de una obra con lengua, autoría, contexto y notas sobre traducción | ✅ desarrollada |
+| 27 | [0296 · Narrativa anglosajona clave](../classes/0296/README.md) | Ficha comparada de dos autores con técnica, obra y fragmento comentado | ✅ desarrollada |
+| 28 | [0297 · Narrativa francesa, alemana y rusa clave](../classes/0297/README.md) | Ficha de movimiento para una tradición con tres autores y una escena comparada | ✅ desarrollada |
+| 29 | [0298 · Literatura africana, asiática y árabe contemporánea](../classes/0298/README.md) | Ficha comparada de dos autores de regiones distintas con contexto y traducción usada | ✅ desarrollada |
+| 30 | [0299 · Atlas: cómo construir una ficha de autor](../classes/0299/README.md) | Plantilla de ficha de autor rellenada con un caso real y fuentes anotadas | ✅ desarrollada |
+| 31 | [0300 · Atlas: cómo construir una ficha de obra](../classes/0300/README.md) | Ficha de obra completa de una novela o libro de poemas con evidencias citadas | ✅ desarrollada |
+| 32 | [0301 · Atlas: cómo construir una ficha de movimiento](../classes/0301/README.md) | Ficha de movimiento con rasgos, figuras, obras, polémicas y fuentes | ✅ desarrollada |
+| 33 | [0302 · Proyecto: ficha de autor con lectura guiada](../classes/0302/README.md) | Ficha de autor, dos fichas de obra y lectura guiada con fuentes y citas breves | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Cómo estudiar a un autor sin copiarlo
 
