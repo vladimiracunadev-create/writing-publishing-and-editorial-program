@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-18%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-18-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-36-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-18%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-18-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-36-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,28 +65,28 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0381 · Fundamentos de la oratoria](../classes/0381/README.md) | Un discurso de tres minutos grabado y una autoevaluación con tres fortalezas y tres mejoras. | 📝 ficha (por desarrollar) |
-| 2 | [0382 · Voz, respiración y dicción](../classes/0382/README.md) | Grabación de un texto de un minuto con ejercicio de respiración y registro de pausas marcadas. | 📝 ficha (por desarrollar) |
-| 3 | [0383 · Estructura de un discurso](../classes/0383/README.md) | Guion de discurso con apertura, tres puntos, cierre y tiempo estimado por sección. | 📝 ficha (por desarrollar) |
-| 4 | [0384 · Retórica clásica: inventio, dispositio, elocutio](../classes/0384/README.md) | Plan de un discurso dividido en inventio, dispositio y elocutio, con una nota por cada etapa. | 📝 ficha (por desarrollar) |
-| 5 | [0385 · Argumentación oral y refutación](../classes/0385/README.md) | Esquema de un argumento oral con una objeción prevista y su respuesta, ensayado ante otra persona. | 📝 ficha (por desarrollar) |
-| 6 | [0386 · Presentación de libros y lecturas públicas](../classes/0386/README.md) | Guion de una presentación de 20 minutos con fragmento elegido y plan de preguntas del público. | 📝 ficha (por desarrollar) |
-| 7 | [0387 · Hablar ante cámara y micrófono](../classes/0387/README.md) | Un video de un minuto y una grabación de audio del mismo texto, con comparación de ambos. | 📝 ficha (por desarrollar) |
-| 8 | [0388 · Gestión del nervio escénico](../classes/0388/README.md) | Protocolo personal de preparación de cinco pasos y registro de dos exposiciones aplicándolo. | 📝 ficha (por desarrollar) |
-| 9 | [0389 · Debate y moderación](../classes/0389/README.md) | Guía de moderación con reglas, tiempos, preguntas de arranque y plan para un invitado que acapara. | 📝 ficha (por desarrollar) |
-| 10 | [0390 · Storytelling oral](../classes/0390/README.md) | Relato oral de cinco minutos con esquema de escenas y grabación comentada. | 📝 ficha (por desarrollar) |
-| 11 | [0391 · Preparar una entrevista](../classes/0391/README.md) | Dossier previo con objetivo, ficha biográfica, guía de temas y plan técnico. | 📝 ficha (por desarrollar) |
-| 12 | [0392 · Tipos de pregunta y escucha en entrevista](../classes/0392/README.md) | Lote de 20 preguntas clasificadas por tipo y una grabación de práctica con repreguntas marcadas. | 📝 ficha (por desarrollar) |
-| 13 | [0393 · Entrevistar a autores](../classes/0393/README.md) | Guía de entrevista a un autor real con preguntas basadas en pasajes concretos de su obra. | 📝 ficha (por desarrollar) |
-| 14 | [0394 · Ser entrevistado: mensajes y límites](../classes/0394/README.md) | Hoja de mensajes clave con tres ejemplos y respuestas ensayadas a cinco preguntas difíciles. | 📝 ficha (por desarrollar) |
-| 15 | [0395 · Entrevista radial, podcast y televisiva](../classes/0395/README.md) | Tres guiones de la misma entrevista adaptados a radio, podcast y televisión, con tiempos. | 📝 ficha (por desarrollar) |
-| 16 | [0396 · Transcribir y editar una entrevista](../classes/0396/README.md) | Transcripción completa, versión editada y registro de cambios con minutos del audio. | 📝 ficha (por desarrollar) |
-| 17 | [0397 · Ética de la entrevista: consentimiento y citas](../classes/0397/README.md) | Formulario de consentimiento adaptado y lista de acuerdos con el entrevistado antes de publicar. | 📝 ficha (por desarrollar) |
-| 18 | [0398 · Proyecto: entrevista publicada con dossier](../classes/0398/README.md) | Entrevista publicada y dossier completo con consentimiento, transcripción, edición y declaración de procedencia. | 📝 ficha (por desarrollar) |
+| 1 | [0381 · Fundamentos de la oratoria](../classes/0381/README.md) | Un discurso de tres minutos grabado y una autoevaluación con tres fortalezas y tres mejoras. | ✅ desarrollada |
+| 2 | [0382 · Voz, respiración y dicción](../classes/0382/README.md) | Grabación de un texto de un minuto con ejercicio de respiración y registro de pausas marcadas. | ✅ desarrollada |
+| 3 | [0383 · Estructura de un discurso](../classes/0383/README.md) | Guion de discurso con apertura, tres puntos, cierre y tiempo estimado por sección. | ✅ desarrollada |
+| 4 | [0384 · Retórica clásica: inventio, dispositio, elocutio](../classes/0384/README.md) | Plan de un discurso dividido en inventio, dispositio y elocutio, con una nota por cada etapa. | ✅ desarrollada |
+| 5 | [0385 · Argumentación oral y refutación](../classes/0385/README.md) | Esquema de un argumento oral con una objeción prevista y su respuesta, ensayado ante otra persona. | ✅ desarrollada |
+| 6 | [0386 · Presentación de libros y lecturas públicas](../classes/0386/README.md) | Guion de una presentación de 20 minutos con fragmento elegido y plan de preguntas del público. | ✅ desarrollada |
+| 7 | [0387 · Hablar ante cámara y micrófono](../classes/0387/README.md) | Un video de un minuto y una grabación de audio del mismo texto, con comparación de ambos. | ✅ desarrollada |
+| 8 | [0388 · Gestión del nervio escénico](../classes/0388/README.md) | Protocolo personal de preparación de cinco pasos y registro de dos exposiciones aplicándolo. | ✅ desarrollada |
+| 9 | [0389 · Debate y moderación](../classes/0389/README.md) | Guía de moderación con reglas, tiempos, preguntas de arranque y plan para un invitado que acapara. | ✅ desarrollada |
+| 10 | [0390 · Storytelling oral](../classes/0390/README.md) | Relato oral de cinco minutos con esquema de escenas y grabación comentada. | ✅ desarrollada |
+| 11 | [0391 · Preparar una entrevista](../classes/0391/README.md) | Dossier previo con objetivo, ficha biográfica, guía de temas y plan técnico. | ✅ desarrollada |
+| 12 | [0392 · Tipos de pregunta y escucha en entrevista](../classes/0392/README.md) | Lote de 20 preguntas clasificadas por tipo y una grabación de práctica con repreguntas marcadas. | ✅ desarrollada |
+| 13 | [0393 · Entrevistar a autores](../classes/0393/README.md) | Guía de entrevista a un autor real con preguntas basadas en pasajes concretos de su obra. | ✅ desarrollada |
+| 14 | [0394 · Ser entrevistado: mensajes y límites](../classes/0394/README.md) | Hoja de mensajes clave con tres ejemplos y respuestas ensayadas a cinco preguntas difíciles. | ✅ desarrollada |
+| 15 | [0395 · Entrevista radial, podcast y televisiva](../classes/0395/README.md) | Tres guiones de la misma entrevista adaptados a radio, podcast y televisión, con tiempos. | ✅ desarrollada |
+| 16 | [0396 · Transcribir y editar una entrevista](../classes/0396/README.md) | Transcripción completa, versión editada y registro de cambios con minutos del audio. | ✅ desarrollada |
+| 17 | [0397 · Ética de la entrevista: consentimiento y citas](../classes/0397/README.md) | Formulario de consentimiento adaptado y lista de acuerdos con el entrevistado antes de publicar. | ✅ desarrollada |
+| 18 | [0398 · Proyecto: entrevista publicada con dossier](../classes/0398/README.md) | Entrevista publicada y dossier completo con consentimiento, transcripción, edición y declaración de procedencia. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Fundamentos de la oratoria
 
