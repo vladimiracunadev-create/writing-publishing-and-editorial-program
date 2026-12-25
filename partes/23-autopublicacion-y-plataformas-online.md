@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-23%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-25-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-50-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-23%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-25-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-50-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,35 +67,35 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0506 · Autopublicación: panorama y decisiones](../classes/0506/README.md) | Matriz de decisión con tres vías de publicación para un título propio | 📝 ficha (por desarrollar) |
-| 2 | [0507 · Amazon KDP: flujo, políticas, ventajas y desventajas](../classes/0507/README.md) | Ficha de plataforma KDP con políticas relevantes, fecha de consulta y riesgos anotados | 📝 ficha (por desarrollar) |
-| 3 | [0508 · Kindle y ebook](../classes/0508/README.md) | Ebook de prueba revisado en tres aplicaciones o dispositivos de lectura distintos | 📝 ficha (por desarrollar) |
-| 4 | [0509 · Paperback y POD](../classes/0509/README.md) | Archivo interior y cubierta de un paperback con medidas calculadas y comprobadas | 📝 ficha (por desarrollar) |
-| 5 | [0510 · Hardcover y POD](../classes/0510/README.md) | Comparativa de costos y precio mínimo para paperback y hardcover del mismo título | 📝 ficha (por desarrollar) |
-| 6 | [0511 · ISBN, ASIN, sello y ediciones](../classes/0511/README.md) | Tabla de identificadores por formato con sello y agencia ISBN elegidos | 📝 ficha (por desarrollar) |
-| 7 | [0512 · EPUB, PDF y archivos](../classes/0512/README.md) | Paquete de archivos finales validados con informe de verificación | 📝 ficha (por desarrollar) |
-| 8 | [0513 · Metadatos y descubribilidad](../classes/0513/README.md) | Ficha de metadatos completa con descripción, categorías y palabras clave justificadas | 📝 ficha (por desarrollar) |
-| 9 | [0514 · Precio, impresión y regalías](../classes/0514/README.md) | Hoja de cálculo de costos y regalías con tres escenarios de precio | 📝 ficha (por desarrollar) |
-| 10 | [0515 · KDP Select y exclusividad](../classes/0515/README.md) | Análisis de pros y contras con decisión justificada para un título propio | 📝 ficha (por desarrollar) |
-| 11 | [0516 · IngramSpark](../classes/0516/README.md) | Ficha técnica de IngramSpark con descuento, devoluciones y costos para un título | 📝 ficha (por desarrollar) |
-| 12 | [0517 · Draft2Digital](../classes/0517/README.md) | Informe de prueba de conversión con revisión del EPUB generado | 📝 ficha (por desarrollar) |
-| 13 | [0518 · Apple Books, Kobo y Google Play Books](../classes/0518/README.md) | Tabla de requisitos y cobertura de las tres tiendas con decisión directa o agregador | 📝 ficha (por desarrollar) |
-| 14 | [0519 · Smashwords, Streetlib y otros agregadores](../classes/0519/README.md) | Cuadro comparativo de agregadores con cobertura, comisión y fecha de verificación | 📝 ficha (por desarrollar) |
-| 15 | [0520 · Plataformas de lectura por suscripción](../classes/0520/README.md) | Simulación de ingreso por suscripción frente a venta directa con supuestos explícitos | 📝 ficha (por desarrollar) |
-| 16 | [0521 · Wattpad, Substack y publicación por entregas](../classes/0521/README.md) | Plan editorial de una serie por entregas con calendario y criterios de salida a libro | 📝 ficha (por desarrollar) |
-| 17 | [0522 · POD versus tirada](../classes/0522/README.md) | Análisis de punto de equilibrio entre POD y tirada para un título | 📝 ficha (por desarrollar) |
-| 18 | [0523 · Pruebas físicas y QA](../classes/0523/README.md) | Informe de prueba física con fotos, defectos detectados y correcciones aplicadas | 📝 ficha (por desarrollar) |
-| 19 | [0524 · Territorios e idiomas](../classes/0524/README.md) | Mapa de territorios e idiomas con derechos disponibles y precios por región | 📝 ficha (por desarrollar) |
-| 20 | [0525 · Comparativa de plataformas](../classes/0525/README.md) | Matriz comparativa de plataformas con criterios ponderados y fecha de cada dato | 📝 ficha (por desarrollar) |
-| 21 | [0526 · Distribución multicanal](../classes/0526/README.md) | Esquema de distribución por formato y canal con reglas de precios y metadatos | 📝 ficha (por desarrollar) |
-| 22 | [0527 · Impuestos y retenciones en plataformas](../classes/0527/README.md) | Hoja de ruta fiscal con preguntas para un contador y documentos de cada plataforma | 📝 ficha (por desarrollar) |
-| 23 | [0528 · Reseñas, ranking y algoritmos](../classes/0528/README.md) | Plan ético de reseñas con lista de lectores de avance y normas de cada tienda | 📝 ficha (por desarrollar) |
-| 24 | [0529 · Auditoría prepublicación](../classes/0529/README.md) | Lista de verificación prepublicación completada y firmada con hallazgos resueltos | 📝 ficha (por desarrollar) |
-| 25 | [0530 · Proyecto de autopublicación](../classes/0530/README.md) | Dossier de autopublicación con plan, archivos, auditoría y calendario de lanzamiento | 📝 ficha (por desarrollar) |
+| 1 | [0506 · Autopublicación: panorama y decisiones](../classes/0506/README.md) | Matriz de decisión con tres vías de publicación para un título propio | ✅ desarrollada |
+| 2 | [0507 · Amazon KDP: flujo, políticas, ventajas y desventajas](../classes/0507/README.md) | Ficha de plataforma KDP con políticas relevantes, fecha de consulta y riesgos anotados | ✅ desarrollada |
+| 3 | [0508 · Kindle y ebook](../classes/0508/README.md) | Ebook de prueba revisado en tres aplicaciones o dispositivos de lectura distintos | ✅ desarrollada |
+| 4 | [0509 · Paperback y POD](../classes/0509/README.md) | Archivo interior y cubierta de un paperback con medidas calculadas y comprobadas | ✅ desarrollada |
+| 5 | [0510 · Hardcover y POD](../classes/0510/README.md) | Comparativa de costos y precio mínimo para paperback y hardcover del mismo título | ✅ desarrollada |
+| 6 | [0511 · ISBN, ASIN, sello y ediciones](../classes/0511/README.md) | Tabla de identificadores por formato con sello y agencia ISBN elegidos | ✅ desarrollada |
+| 7 | [0512 · EPUB, PDF y archivos](../classes/0512/README.md) | Paquete de archivos finales validados con informe de verificación | ✅ desarrollada |
+| 8 | [0513 · Metadatos y descubribilidad](../classes/0513/README.md) | Ficha de metadatos completa con descripción, categorías y palabras clave justificadas | ✅ desarrollada |
+| 9 | [0514 · Precio, impresión y regalías](../classes/0514/README.md) | Hoja de cálculo de costos y regalías con tres escenarios de precio | ✅ desarrollada |
+| 10 | [0515 · KDP Select y exclusividad](../classes/0515/README.md) | Análisis de pros y contras con decisión justificada para un título propio | ✅ desarrollada |
+| 11 | [0516 · IngramSpark](../classes/0516/README.md) | Ficha técnica de IngramSpark con descuento, devoluciones y costos para un título | ✅ desarrollada |
+| 12 | [0517 · Draft2Digital](../classes/0517/README.md) | Informe de prueba de conversión con revisión del EPUB generado | ✅ desarrollada |
+| 13 | [0518 · Apple Books, Kobo y Google Play Books](../classes/0518/README.md) | Tabla de requisitos y cobertura de las tres tiendas con decisión directa o agregador | ✅ desarrollada |
+| 14 | [0519 · Smashwords, Streetlib y otros agregadores](../classes/0519/README.md) | Cuadro comparativo de agregadores con cobertura, comisión y fecha de verificación | ✅ desarrollada |
+| 15 | [0520 · Plataformas de lectura por suscripción](../classes/0520/README.md) | Simulación de ingreso por suscripción frente a venta directa con supuestos explícitos | ✅ desarrollada |
+| 16 | [0521 · Wattpad, Substack y publicación por entregas](../classes/0521/README.md) | Plan editorial de una serie por entregas con calendario y criterios de salida a libro | ✅ desarrollada |
+| 17 | [0522 · POD versus tirada](../classes/0522/README.md) | Análisis de punto de equilibrio entre POD y tirada para un título | ✅ desarrollada |
+| 18 | [0523 · Pruebas físicas y QA](../classes/0523/README.md) | Informe de prueba física con fotos, defectos detectados y correcciones aplicadas | ✅ desarrollada |
+| 19 | [0524 · Territorios e idiomas](../classes/0524/README.md) | Mapa de territorios e idiomas con derechos disponibles y precios por región | ✅ desarrollada |
+| 20 | [0525 · Comparativa de plataformas](../classes/0525/README.md) | Matriz comparativa de plataformas con criterios ponderados y fecha de cada dato | ✅ desarrollada |
+| 21 | [0526 · Distribución multicanal](../classes/0526/README.md) | Esquema de distribución por formato y canal con reglas de precios y metadatos | ✅ desarrollada |
+| 22 | [0527 · Impuestos y retenciones en plataformas](../classes/0527/README.md) | Hoja de ruta fiscal con preguntas para un contador y documentos de cada plataforma | ✅ desarrollada |
+| 23 | [0528 · Reseñas, ranking y algoritmos](../classes/0528/README.md) | Plan ético de reseñas con lista de lectores de avance y normas de cada tienda | ✅ desarrollada |
+| 24 | [0529 · Auditoría prepublicación](../classes/0529/README.md) | Lista de verificación prepublicación completada y firmada con hallazgos resueltos | ✅ desarrollada |
+| 25 | [0530 · Proyecto de autopublicación](../classes/0530/README.md) | Dossier de autopublicación con plan, archivos, auditoría y calendario de lanzamiento | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Autopublicación: panorama y decisiones
 
