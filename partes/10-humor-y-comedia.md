@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-10%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-14-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-28-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-10%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-14-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-28-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,24 +67,24 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0218 · Teorías del humor: incongruencia, superioridad, alivio](../classes/0218/README.md) | Cuadro que clasifica diez textos cómicos según la teoría que mejor los explica. | 📝 ficha (por desarrollar) |
-| 2 | [0219 · Tipos de humor: ironía, parodia, sátira, absurdo](../classes/0219/README.md) | Glosario ilustrado con un ejemplo propio y un ejemplo ajeno de cada tipo. | 📝 ficha (por desarrollar) |
-| 3 | [0220 · Timing, ritmo y economía cómica](../classes/0220/README.md) | Un mismo chiste en tres versiones, con la más breve justificada por escrito. | 📝 ficha (por desarrollar) |
-| 4 | [0221 · Estructura del chiste y del remate](../classes/0221/README.md) | Tres chistes propios con la preparación, el giro y el remate marcados. | 📝 ficha (por desarrollar) |
-| 5 | [0222 · Humor en la narrativa](../classes/0222/README.md) | Escena breve con un momento cómico y una nota que explica por qué sirve a la historia. | 📝 ficha (por desarrollar) |
-| 6 | [0223 · Comedia de situación y de personajes](../classes/0223/README.md) | Esquema de una escena con el malentendido o la obsesión que mueve la comedia. | 📝 ficha (por desarrollar) |
-| 7 | [0224 · Sátira política y social](../classes/0224/README.md) | Texto satírico breve con el blanco, la crítica y los hechos que lo sostienen. | 📝 ficha (por desarrollar) |
-| 8 | [0225 · Parodia y pastiche](../classes/0225/README.md) | Parodia y pastiche de un mismo modelo, con una nota sobre el uso lícito. | 📝 ficha (por desarrollar) |
-| 9 | [0226 · Humor gráfico y viñeta](../classes/0226/README.md) | Guion de tres viñetas con la distribución entre imagen y texto explicada. | 📝 ficha (por desarrollar) |
-| 10 | [0227 · Escribir monólogos y stand-up](../classes/0227/README.md) | Monólogo de tres minutos con guion y registro de una prueba ante público. | 📝 ficha (por desarrollar) |
-| 11 | [0228 · Límites, ética y daño en el humor](../classes/0228/README.md) | Lista de verificación ética aplicada a una pieza propia, con decisiones razonadas. | 📝 ficha (por desarrollar) |
-| 12 | [0229 · Humor y traducción](../classes/0229/README.md) | Traducción comentada de un fragmento cómico, con las decisiones justificadas. | 📝 ficha (por desarrollar) |
-| 13 | [0230 · Editar libros de humor](../classes/0230/README.md) | Informe de edición con cortes, reordenamientos y comentarios de dos lectores de prueba. | 📝 ficha (por desarrollar) |
-| 14 | [0231 · Proyecto: pieza cómica con análisis de mecanismos](../classes/0231/README.md) | Pieza cómica terminada, análisis de mecanismos y resultado de dos lecturas de prueba. | 📝 ficha (por desarrollar) |
+| 1 | [0218 · Teorías del humor: incongruencia, superioridad, alivio](../classes/0218/README.md) | Cuadro que clasifica diez textos cómicos según la teoría que mejor los explica. | ✅ desarrollada |
+| 2 | [0219 · Tipos de humor: ironía, parodia, sátira, absurdo](../classes/0219/README.md) | Glosario ilustrado con un ejemplo propio y un ejemplo ajeno de cada tipo. | ✅ desarrollada |
+| 3 | [0220 · Timing, ritmo y economía cómica](../classes/0220/README.md) | Un mismo chiste en tres versiones, con la más breve justificada por escrito. | ✅ desarrollada |
+| 4 | [0221 · Estructura del chiste y del remate](../classes/0221/README.md) | Tres chistes propios con la preparación, el giro y el remate marcados. | ✅ desarrollada |
+| 5 | [0222 · Humor en la narrativa](../classes/0222/README.md) | Escena breve con un momento cómico y una nota que explica por qué sirve a la historia. | ✅ desarrollada |
+| 6 | [0223 · Comedia de situación y de personajes](../classes/0223/README.md) | Esquema de una escena con el malentendido o la obsesión que mueve la comedia. | ✅ desarrollada |
+| 7 | [0224 · Sátira política y social](../classes/0224/README.md) | Texto satírico breve con el blanco, la crítica y los hechos que lo sostienen. | ✅ desarrollada |
+| 8 | [0225 · Parodia y pastiche](../classes/0225/README.md) | Parodia y pastiche de un mismo modelo, con una nota sobre el uso lícito. | ✅ desarrollada |
+| 9 | [0226 · Humor gráfico y viñeta](../classes/0226/README.md) | Guion de tres viñetas con la distribución entre imagen y texto explicada. | ✅ desarrollada |
+| 10 | [0227 · Escribir monólogos y stand-up](../classes/0227/README.md) | Monólogo de tres minutos con guion y registro de una prueba ante público. | ✅ desarrollada |
+| 11 | [0228 · Límites, ética y daño en el humor](../classes/0228/README.md) | Lista de verificación ética aplicada a una pieza propia, con decisiones razonadas. | ✅ desarrollada |
+| 12 | [0229 · Humor y traducción](../classes/0229/README.md) | Traducción comentada de un fragmento cómico, con las decisiones justificadas. | ✅ desarrollada |
+| 13 | [0230 · Editar libros de humor](../classes/0230/README.md) | Informe de edición con cortes, reordenamientos y comentarios de dos lectores de prueba. | ✅ desarrollada |
+| 14 | [0231 · Proyecto: pieza cómica con análisis de mecanismos](../classes/0231/README.md) | Pieza cómica terminada, análisis de mecanismos y resultado de dos lecturas de prueba. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Teorías del humor: incongruencia, superioridad, alivio
 
