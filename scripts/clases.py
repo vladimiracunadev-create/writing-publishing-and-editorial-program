@@ -32,7 +32,7 @@ def leer(n):
 def prosa(cuerpo):
     s = re.sub(r"```.*?```", "", cuerpo, flags=re.S)
     s = re.sub(r"^## Fuentes.*?(?=^## |\Z)", "", s, flags=re.S | re.M)
-    s = re.sub(r"\{\{figura:\d+\}\}|<[^>]+>|^#+ .*$|^\|[-: |]+\|$", "", s, flags=re.M)
+    s = re.sub(r"\{\{figura:\d+\}\}|</?[a-zA-Z][^>\n]*>|^#+ .*$|^\|[-: |]+\|$", "", s, flags=re.M)
     return re.sub(r"\s+", " ", s).strip()
 
 

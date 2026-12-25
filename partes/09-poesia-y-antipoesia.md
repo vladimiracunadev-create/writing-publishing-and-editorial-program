@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-09%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-20-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-40-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-09%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-20-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-40-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -66,30 +66,30 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0198 · Qué es poesía: definiciones y debates](../classes/0198/README.md) | Texto breve que defiende una definición de poesía con tres ejemplos comparados. | 📝 ficha (por desarrollar) |
-| 2 | [0199 · Verso, estrofa y ritmo](../classes/0199/README.md) | Poema ajeno segmentado en versos y estrofas con las pausas marcadas. | 📝 ficha (por desarrollar) |
-| 3 | [0200 · Métrica española: medida y acentuación](../classes/0200/README.md) | Tabla de escansión de diez versos con sílabas, licencias y acentos. | 📝 ficha (por desarrollar) |
-| 4 | [0201 · Rima, asonancia y consonancia](../classes/0201/README.md) | Cuarteto en rima consonante y su versión asonante con esquema anotado. | 📝 ficha (por desarrollar) |
-| 5 | [0202 · Verso libre y prosa poética](../classes/0202/README.md) | Dos versiones del mismo texto, en verso libre y en prosa poética, con comentario. | 📝 ficha (por desarrollar) |
-| 6 | [0203 · Imagen y metáfora poética](../classes/0203/README.md) | Cinco imágenes originales con su análisis frente al cliché que reemplazan. | 📝 ficha (por desarrollar) |
-| 7 | [0204 · Formas clásicas: soneto, décima, romance](../classes/0204/README.md) | Un soneto, una décima o un romance breve con su análisis métrico. | 📝 ficha (por desarrollar) |
-| 8 | [0205 · Haiku, tanka y formas breves](../classes/0205/README.md) | Seis poemas breves nacidos de observaciones reales, con la fecha y el lugar anotados. | 📝 ficha (por desarrollar) |
-| 9 | [0206 · Poesía visual y concreta](../classes/0206/README.md) | Poema visual propio con su versión lineal y una nota de intención. | 📝 ficha (por desarrollar) |
-| 10 | [0207 · Vanguardias: creacionismo, surrealismo, ultraísmo](../classes/0207/README.md) | Ficha comparativa de tres movimientos con un fragmento de ejercicio propio por cada uno. | 📝 ficha (por desarrollar) |
-| 11 | [0208 · Antipoesía: Nicanor Parra y su legado](../classes/0208/README.md) | Antipoema propio y un comentario de una página sobre cómo dialoga con Parra. | 📝 ficha (por desarrollar) |
-| 12 | [0209 · Poesía chilena: Mistral, Neruda, Huidobro, De Rokha](../classes/0209/README.md) | Cuadro comparativo de cuatro poetas con un fragmento comentado de cada uno. | 📝 ficha (por desarrollar) |
-| 13 | [0210 · Poesía latinoamericana contemporánea](../classes/0210/README.md) | Mini antología de cinco poetas con criterio de selección y nota introductoria. | 📝 ficha (por desarrollar) |
-| 14 | [0211 · Poesía oral, performance y slam](../classes/0211/README.md) | Poema versionado para voz, con marcas de pausa y énfasis, y grabación de ensayo. | 📝 ficha (por desarrollar) |
-| 15 | [0212 · Poesía y música: canción y letra](../classes/0212/README.md) | Letra analizada como poema y poema adaptado a canción, con comparación escrita. | 📝 ficha (por desarrollar) |
-| 16 | [0213 · Traducir poesía](../classes/0213/README.md) | Traducción comentada de un poema breve con tres decisiones justificadas. | 📝 ficha (por desarrollar) |
-| 17 | [0214 · Editar un poemario: orden, ciclos y ritmo](../classes/0214/README.md) | Índice de poemario con secciones, justificación del orden y lista de descartes. | 📝 ficha (por desarrollar) |
-| 18 | [0215 · Lectura pública y recitación](../classes/0215/README.md) | Guion de lectura de diez minutos con orden de poemas, tiempos y ensayo grabado. | 📝 ficha (por desarrollar) |
-| 19 | [0216 · Mercado de la poesía: editoriales, premios y circulación](../classes/0216/README.md) | Plan de circulación con tres destinos, requisitos verificados y calendario. | 📝 ficha (por desarrollar) |
-| 20 | [0217 · Proyecto: poemario breve con criterio editorial](../classes/0217/README.md) | Manuscrito del poemario con índice, nota, ficha de edición y plan de circulación. | 📝 ficha (por desarrollar) |
+| 1 | [0198 · Qué es poesía: definiciones y debates](../classes/0198/README.md) | Texto breve que defiende una definición de poesía con tres ejemplos comparados. | ✅ desarrollada |
+| 2 | [0199 · Verso, estrofa y ritmo](../classes/0199/README.md) | Poema ajeno segmentado en versos y estrofas con las pausas marcadas. | ✅ desarrollada |
+| 3 | [0200 · Métrica española: medida y acentuación](../classes/0200/README.md) | Tabla de escansión de diez versos con sílabas, licencias y acentos. | ✅ desarrollada |
+| 4 | [0201 · Rima, asonancia y consonancia](../classes/0201/README.md) | Cuarteto en rima consonante y su versión asonante con esquema anotado. | ✅ desarrollada |
+| 5 | [0202 · Verso libre y prosa poética](../classes/0202/README.md) | Dos versiones del mismo texto, en verso libre y en prosa poética, con comentario. | ✅ desarrollada |
+| 6 | [0203 · Imagen y metáfora poética](../classes/0203/README.md) | Cinco imágenes originales con su análisis frente al cliché que reemplazan. | ✅ desarrollada |
+| 7 | [0204 · Formas clásicas: soneto, décima, romance](../classes/0204/README.md) | Un soneto, una décima o un romance breve con su análisis métrico. | ✅ desarrollada |
+| 8 | [0205 · Haiku, tanka y formas breves](../classes/0205/README.md) | Seis poemas breves nacidos de observaciones reales, con la fecha y el lugar anotados. | ✅ desarrollada |
+| 9 | [0206 · Poesía visual y concreta](../classes/0206/README.md) | Poema visual propio con su versión lineal y una nota de intención. | ✅ desarrollada |
+| 10 | [0207 · Vanguardias: creacionismo, surrealismo, ultraísmo](../classes/0207/README.md) | Ficha comparativa de tres movimientos con un fragmento de ejercicio propio por cada uno. | ✅ desarrollada |
+| 11 | [0208 · Antipoesía: Nicanor Parra y su legado](../classes/0208/README.md) | Antipoema propio y un comentario de una página sobre cómo dialoga con Parra. | ✅ desarrollada |
+| 12 | [0209 · Poesía chilena: Mistral, Neruda, Huidobro, De Rokha](../classes/0209/README.md) | Cuadro comparativo de cuatro poetas con un fragmento comentado de cada uno. | ✅ desarrollada |
+| 13 | [0210 · Poesía latinoamericana contemporánea](../classes/0210/README.md) | Mini antología de cinco poetas con criterio de selección y nota introductoria. | ✅ desarrollada |
+| 14 | [0211 · Poesía oral, performance y slam](../classes/0211/README.md) | Poema versionado para voz, con marcas de pausa y énfasis, y grabación de ensayo. | ✅ desarrollada |
+| 15 | [0212 · Poesía y música: canción y letra](../classes/0212/README.md) | Letra analizada como poema y poema adaptado a canción, con comparación escrita. | ✅ desarrollada |
+| 16 | [0213 · Traducir poesía](../classes/0213/README.md) | Traducción comentada de un poema breve con tres decisiones justificadas. | ✅ desarrollada |
+| 17 | [0214 · Editar un poemario: orden, ciclos y ritmo](../classes/0214/README.md) | Índice de poemario con secciones, justificación del orden y lista de descartes. | ✅ desarrollada |
+| 18 | [0215 · Lectura pública y recitación](../classes/0215/README.md) | Guion de lectura de diez minutos con orden de poemas, tiempos y ensayo grabado. | ✅ desarrollada |
+| 19 | [0216 · Mercado de la poesía: editoriales, premios y circulación](../classes/0216/README.md) | Plan de circulación con tres destinos, requisitos verificados y calendario. | ✅ desarrollada |
+| 20 | [0217 · Proyecto: poemario breve con criterio editorial](../classes/0217/README.md) | Manuscrito del poemario con índice, nota, ficha de edición y plan de circulación. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Qué es poesía: definiciones y debates
 
