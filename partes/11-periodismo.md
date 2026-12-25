@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-11%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-22-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-44-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-11%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-22-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-44-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -64,32 +64,32 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0232 · Qué es el periodismo y para qué sirve](../classes/0232/README.md) | Definición propia del periodismo con tres ejemplos de qué sí lo es y qué no. | 📝 ficha (por desarrollar) |
-| 2 | [0233 · Noticia: valor noticioso y pirámide invertida](../classes/0233/README.md) | Una noticia de 250 palabras con pirámide invertida y una nota que justifica su valor noticioso. | 📝 ficha (por desarrollar) |
-| 3 | [0234 · Fuentes: tipos, verificación y protección](../classes/0234/README.md) | Mapa de fuentes de una noticia con tipo, grado de fiabilidad y cómo se contrastó cada una. | 📝 ficha (por desarrollar) |
-| 4 | [0235 · Entrevista periodística](../classes/0235/README.md) | Guion de entrevista, grabación o notas y una transcripción con tres citas verificadas. | 📝 ficha (por desarrollar) |
-| 5 | [0236 · Crónica](../classes/0236/README.md) | Crónica de unas 600 palabras sobre un hecho presenciado, con notas de campo adjuntas. | 📝 ficha (por desarrollar) |
-| 6 | [0237 · Reportaje](../classes/0237/README.md) | Plan de reportaje con pregunta, hipótesis, lista de fuentes y esquema de estructura. | 📝 ficha (por desarrollar) |
-| 7 | [0238 · Perfil](../classes/0238/README.md) | Perfil de 700 palabras con al menos tres fuentes distintas del retratado. | 📝 ficha (por desarrollar) |
-| 8 | [0239 · Opinión y columna](../classes/0239/README.md) | Columna de 500 palabras con tesis, dos argumentos y una fuente para cada hecho citado. | 📝 ficha (por desarrollar) |
-| 9 | [0240 · Editorial y línea editorial](../classes/0240/README.md) | Un editorial redactado y un breve texto que explica su línea editorial y sus límites. | 📝 ficha (por desarrollar) |
-| 10 | [0241 · Periodismo de investigación](../classes/0241/README.md) | Proyecto de investigación con hipótesis, cronograma, documentos buscados y riesgos legales. | 📝 ficha (por desarrollar) |
-| 11 | [0242 · Periodismo de datos](../classes/0242/README.md) | Hoja de datos limpia, una pregunta, un gráfico y una nota de método y límites. | 📝 ficha (por desarrollar) |
-| 12 | [0243 · Verificación de hechos (fact-checking)](../classes/0243/README.md) | Ficha de verificación de cinco afirmaciones con fuente primaria y calificación argumentada. | 📝 ficha (por desarrollar) |
-| 13 | [0244 · Titulares, bajadas y copetes](../classes/0244/README.md) | Tres titulares con bajada y copete para una misma noticia, con una nota de cuál es más fiel. | 📝 ficha (por desarrollar) |
-| 14 | [0245 · Estilo periodístico y manual de estilo](../classes/0245/README.md) | Un mini manual de estilo de una página con diez reglas y ejemplos aplicados. | 📝 ficha (por desarrollar) |
-| 15 | [0246 · Fotografía y fotoperiodismo](../classes/0246/README.md) | Selección de tres fotografías con pies de foto completos y nota sobre los derechos de uso. | 📝 ficha (por desarrollar) |
-| 16 | [0247 · Periodismo digital y SEO](../classes/0247/README.md) | Una nota web con título, descripción, enlaces y una lista de decisiones SEO justificadas. | 📝 ficha (por desarrollar) |
-| 17 | [0248 · Periodismo narrativo y no ficción creativa](../classes/0248/README.md) | Un texto narrativo de 800 palabras con una tabla que respalda cada escena con una fuente. | 📝 ficha (por desarrollar) |
-| 18 | [0249 · Ética, errores y rectificaciones](../classes/0249/README.md) | Caso resuelto de un dilema ético y un texto de rectificación para un error simulado. | 📝 ficha (por desarrollar) |
-| 19 | [0250 · Derecho a la información y límites legales](../classes/0250/README.md) | Cuadro con tres límites legales de tu país, la norma aplicable y un caso práctico. | 📝 ficha (por desarrollar) |
-| 20 | [0251 · Redacción: roles y flujo de trabajo](../classes/0251/README.md) | Diagrama del flujo de una nota con responsables, plazos y puntos de control. | 📝 ficha (por desarrollar) |
-| 21 | [0252 · Periodismo cultural y reseña](../classes/0252/README.md) | Reseña de 500 palabras con criterios declarados y una cita fiel de la obra. | 📝 ficha (por desarrollar) |
-| 22 | [0253 · Proyecto: reportaje con dossier de fuentes](../classes/0253/README.md) | Reportaje de 1.200 a 2.000 palabras con dossier de fuentes y verificación completo. | 📝 ficha (por desarrollar) |
+| 1 | [0232 · Qué es el periodismo y para qué sirve](../classes/0232/README.md) | Definición propia del periodismo con tres ejemplos de qué sí lo es y qué no. | ✅ desarrollada |
+| 2 | [0233 · Noticia: valor noticioso y pirámide invertida](../classes/0233/README.md) | Una noticia de 250 palabras con pirámide invertida y una nota que justifica su valor noticioso. | ✅ desarrollada |
+| 3 | [0234 · Fuentes: tipos, verificación y protección](../classes/0234/README.md) | Mapa de fuentes de una noticia con tipo, grado de fiabilidad y cómo se contrastó cada una. | ✅ desarrollada |
+| 4 | [0235 · Entrevista periodística](../classes/0235/README.md) | Guion de entrevista, grabación o notas y una transcripción con tres citas verificadas. | ✅ desarrollada |
+| 5 | [0236 · Crónica](../classes/0236/README.md) | Crónica de unas 600 palabras sobre un hecho presenciado, con notas de campo adjuntas. | ✅ desarrollada |
+| 6 | [0237 · Reportaje](../classes/0237/README.md) | Plan de reportaje con pregunta, hipótesis, lista de fuentes y esquema de estructura. | ✅ desarrollada |
+| 7 | [0238 · Perfil](../classes/0238/README.md) | Perfil de 700 palabras con al menos tres fuentes distintas del retratado. | ✅ desarrollada |
+| 8 | [0239 · Opinión y columna](../classes/0239/README.md) | Columna de 500 palabras con tesis, dos argumentos y una fuente para cada hecho citado. | ✅ desarrollada |
+| 9 | [0240 · Editorial y línea editorial](../classes/0240/README.md) | Un editorial redactado y un breve texto que explica su línea editorial y sus límites. | ✅ desarrollada |
+| 10 | [0241 · Periodismo de investigación](../classes/0241/README.md) | Proyecto de investigación con hipótesis, cronograma, documentos buscados y riesgos legales. | ✅ desarrollada |
+| 11 | [0242 · Periodismo de datos](../classes/0242/README.md) | Hoja de datos limpia, una pregunta, un gráfico y una nota de método y límites. | ✅ desarrollada |
+| 12 | [0243 · Verificación de hechos (fact-checking)](../classes/0243/README.md) | Ficha de verificación de cinco afirmaciones con fuente primaria y calificación argumentada. | ✅ desarrollada |
+| 13 | [0244 · Titulares, bajadas y copetes](../classes/0244/README.md) | Tres titulares con bajada y copete para una misma noticia, con una nota de cuál es más fiel. | ✅ desarrollada |
+| 14 | [0245 · Estilo periodístico y manual de estilo](../classes/0245/README.md) | Un mini manual de estilo de una página con diez reglas y ejemplos aplicados. | ✅ desarrollada |
+| 15 | [0246 · Fotografía y fotoperiodismo](../classes/0246/README.md) | Selección de tres fotografías con pies de foto completos y nota sobre los derechos de uso. | ✅ desarrollada |
+| 16 | [0247 · Periodismo digital y SEO](../classes/0247/README.md) | Una nota web con título, descripción, enlaces y una lista de decisiones SEO justificadas. | ✅ desarrollada |
+| 17 | [0248 · Periodismo narrativo y no ficción creativa](../classes/0248/README.md) | Un texto narrativo de 800 palabras con una tabla que respalda cada escena con una fuente. | ✅ desarrollada |
+| 18 | [0249 · Ética, errores y rectificaciones](../classes/0249/README.md) | Caso resuelto de un dilema ético y un texto de rectificación para un error simulado. | ✅ desarrollada |
+| 19 | [0250 · Derecho a la información y límites legales](../classes/0250/README.md) | Cuadro con tres límites legales de tu país, la norma aplicable y un caso práctico. | ✅ desarrollada |
+| 20 | [0251 · Redacción: roles y flujo de trabajo](../classes/0251/README.md) | Diagrama del flujo de una nota con responsables, plazos y puntos de control. | ✅ desarrollada |
+| 21 | [0252 · Periodismo cultural y reseña](../classes/0252/README.md) | Reseña de 500 palabras con criterios declarados y una cita fiel de la obra. | ✅ desarrollada |
+| 22 | [0253 · Proyecto: reportaje con dossier de fuentes](../classes/0253/README.md) | Reportaje de 1.200 a 2.000 palabras con dossier de fuentes y verificación completo. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Qué es el periodismo y para qué sirve
 
