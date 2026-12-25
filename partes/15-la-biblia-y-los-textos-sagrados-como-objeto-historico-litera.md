@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-15%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-12-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-24-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-15%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-12-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-24-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,22 +65,22 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0335 · Cómo estudiar un texto sagrado como objeto histórico](../classes/0335/README.md) | Hoja de método con tres planos (texto, tradición, investigación) y lenguaje neutral de ejemplo. | 📝 ficha (por desarrollar) |
-| 2 | [0336 · Formación del canon bíblico](../classes/0336/README.md) | Cuadro comparativo de los libros incluidos en al menos tres cánones, con fuente de cada uno. | 📝 ficha (por desarrollar) |
-| 3 | [0337 · Manuscritos antiguos y crítica textual](../classes/0337/README.md) | Tabla de tres variantes de un pasaje con testimonios, tipo de cambio y decisión editorial. | 📝 ficha (por desarrollar) |
-| 4 | [0338 · Septuaginta, Vulgata y versiones antiguas](../classes/0338/README.md) | Línea de tiempo de versiones antiguas con lengua, fecha aproximada y función para la crítica textual. | 📝 ficha (por desarrollar) |
-| 5 | [0339 · Traducciones modernas de la Biblia al español](../classes/0339/README.md) | Comparación de un pasaje en tres traducciones con criterio, texto de base y editorial declarados. | 📝 ficha (por desarrollar) |
-| 6 | [0340 · Géneros literarios bíblicos](../classes/0340/README.md) | Ficha de cinco pasajes clasificados por género con rasgos formales que lo justifican. | 📝 ficha (por desarrollar) |
-| 7 | [0341 · Historia de la edición bíblica: del códice a la imprenta](../classes/0341/README.md) | Esquema de cuatro etapas de la edición bíblica con soporte, agentes y ejemplo conservado. | 📝 ficha (por desarrollar) |
-| 8 | [0342 · Biblia de Gutenberg y la imprenta](../classes/0342/README.md) | Ficha de un ejemplar o facsímil: ubicación, rasgos materiales y fuente de cada dato. | 📝 ficha (por desarrollar) |
-| 9 | [0343 · Aparato crítico y ediciones de estudio](../classes/0343/README.md) | Lectura anotada de una página con aparato crítico: siglas explicadas y decisiones identificadas. | 📝 ficha (por desarrollar) |
-| 10 | [0344 · Otros textos fundacionales: Corán, Vedas, Tripiṭaka](../classes/0344/README.md) | Cuadro comparativo de tres tradiciones: transmisión, canon, lenguas y ediciones modernas, con fuentes. | 📝 ficha (por desarrollar) |
-| 11 | [0345 · Edición contemporánea de textos sagrados](../classes/0345/README.md) | Hoja de decisiones editoriales para una edición hipotética: texto base, formato, notas, derechos por verificar. | 📝 ficha (por desarrollar) |
-| 12 | [0346 · Proyecto: ficha comparada de dos ediciones](../classes/0346/README.md) | Ficha comparada de dos ediciones con datos verificables, fuentes y conclusión descriptiva. | 📝 ficha (por desarrollar) |
+| 1 | [0335 · Cómo estudiar un texto sagrado como objeto histórico](../classes/0335/README.md) | Hoja de método con tres planos (texto, tradición, investigación) y lenguaje neutral de ejemplo. | ✅ desarrollada |
+| 2 | [0336 · Formación del canon bíblico](../classes/0336/README.md) | Cuadro comparativo de los libros incluidos en al menos tres cánones, con fuente de cada uno. | ✅ desarrollada |
+| 3 | [0337 · Manuscritos antiguos y crítica textual](../classes/0337/README.md) | Tabla de tres variantes de un pasaje con testimonios, tipo de cambio y decisión editorial. | ✅ desarrollada |
+| 4 | [0338 · Septuaginta, Vulgata y versiones antiguas](../classes/0338/README.md) | Línea de tiempo de versiones antiguas con lengua, fecha aproximada y función para la crítica textual. | ✅ desarrollada |
+| 5 | [0339 · Traducciones modernas de la Biblia al español](../classes/0339/README.md) | Comparación de un pasaje en tres traducciones con criterio, texto de base y editorial declarados. | ✅ desarrollada |
+| 6 | [0340 · Géneros literarios bíblicos](../classes/0340/README.md) | Ficha de cinco pasajes clasificados por género con rasgos formales que lo justifican. | ✅ desarrollada |
+| 7 | [0341 · Historia de la edición bíblica: del códice a la imprenta](../classes/0341/README.md) | Esquema de cuatro etapas de la edición bíblica con soporte, agentes y ejemplo conservado. | ✅ desarrollada |
+| 8 | [0342 · Biblia de Gutenberg y la imprenta](../classes/0342/README.md) | Ficha de un ejemplar o facsímil: ubicación, rasgos materiales y fuente de cada dato. | ✅ desarrollada |
+| 9 | [0343 · Aparato crítico y ediciones de estudio](../classes/0343/README.md) | Lectura anotada de una página con aparato crítico: siglas explicadas y decisiones identificadas. | ✅ desarrollada |
+| 10 | [0344 · Otros textos fundacionales: Corán, Vedas, Tripiṭaka](../classes/0344/README.md) | Cuadro comparativo de tres tradiciones: transmisión, canon, lenguas y ediciones modernas, con fuentes. | ✅ desarrollada |
+| 11 | [0345 · Edición contemporánea de textos sagrados](../classes/0345/README.md) | Hoja de decisiones editoriales para una edición hipotética: texto base, formato, notas, derechos por verificar. | ✅ desarrollada |
+| 12 | [0346 · Proyecto: ficha comparada de dos ediciones](../classes/0346/README.md) | Ficha comparada de dos ediciones con datos verificables, fuentes y conclusión descriptiva. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Cómo estudiar un texto sagrado como objeto histórico
 
