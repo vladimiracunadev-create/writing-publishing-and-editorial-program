@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-14%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-32-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-64-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-14%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-32-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-64-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,42 +67,42 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0303 · Oralidad y epopeya antigua](../classes/0303/README.md) | Ficha de una epopeya con rasgos orales, soporte de transmisión y edición leída | 📝 ficha (por desarrollar) |
-| 2 | [0304 · Literatura mesopotámica y egipcia](../classes/0304/README.md) | Ficha de una obra antigua con soporte, estado del texto y traducción consultada | 📝 ficha (por desarrollar) |
-| 3 | [0305 · Literatura griega: épica, tragedia y filosofía](../classes/0305/README.md) | Ficha comparada de una épica y una tragedia con género, recursos y legado | 📝 ficha (por desarrollar) |
-| 4 | [0306 · Literatura latina](../classes/0306/README.md) | Ficha de una obra latina con modelo griego, propósito político y recepción | 📝 ficha (por desarrollar) |
-| 5 | [0307 · Literatura hebrea y bíblica](../classes/0307/README.md) | Ficha de un texto bíblico como obra literaria con género, recursos y contexto | 📝 ficha (por desarrollar) |
-| 6 | [0308 · Literatura india: Mahabharata, Ramayana y Panchatantra](../classes/0308/README.md) | Ficha de una obra india con versión leída, estructura narrativa y variantes | 📝 ficha (por desarrollar) |
-| 7 | [0309 · Literatura china clásica](../classes/0309/README.md) | Ficha de un poema o texto clásico con autor, época, traducción y recursos | 📝 ficha (por desarrollar) |
-| 8 | [0310 · Literatura japonesa: Heian, haiku y novela moderna](../classes/0310/README.md) | Ficha de una obra japonesa con época, forma y comentario de un fragmento breve | 📝 ficha (por desarrollar) |
-| 9 | [0311 · Literatura persa y árabe: Las mil y una noches](../classes/0311/README.md) | Ficha de una obra persa o árabe con origen, versiones y traducciones consultadas | 📝 ficha (por desarrollar) |
-| 10 | [0312 · Edad Media europea](../classes/0312/README.md) | Ficha de una obra medieval con género, lengua, manuscrito y recepción | 📝 ficha (por desarrollar) |
-| 11 | [0313 · Renacimiento y humanismo](../classes/0313/README.md) | Ficha de movimiento con figuras, géneros nuevos y papel de la imprenta | 📝 ficha (por desarrollar) |
-| 12 | [0314 · Barroco y Siglo de Oro](../classes/0314/README.md) | Ficha de movimiento con rasgos, autores y un poema comentado | 📝 ficha (por desarrollar) |
-| 13 | [0315 · Ilustración](../classes/0315/README.md) | Ficha de movimiento con géneros, autores y límites de su universalismo | 📝 ficha (por desarrollar) |
-| 14 | [0316 · Romanticismo](../classes/0316/README.md) | Ficha de movimiento con autores, rasgos y un fragmento comparado con la Ilustración | 📝 ficha (por desarrollar) |
-| 15 | [0317 · Realismo y naturalismo](../classes/0317/README.md) | Ficha de movimiento con rasgos, autores y comparación de dos descripciones | 📝 ficha (por desarrollar) |
-| 16 | [0318 · Simbolismo y modernismo](../classes/0318/README.md) | Cuadro que distingue simbolismo, modernismo hispano y modernismo angloeuropeo | 📝 ficha (por desarrollar) |
-| 17 | [0319 · Vanguardias](../classes/0319/README.md) | Mapa de vanguardias con fechas aproximadas, lugares, rasgos y un texto de cada una | 📝 ficha (por desarrollar) |
-| 18 | [0320 · Literatura posmoderna](../classes/0320/README.md) | Ficha de movimiento con rasgos, autores y una obra con recursos metaficcionales | 📝 ficha (por desarrollar) |
-| 19 | [0321 · Literatura poscolonial](../classes/0321/README.md) | Ficha de una obra poscolonial con contexto histórico, lengua y tema principal | 📝 ficha (por desarrollar) |
-| 20 | [0322 · Literatura de la diáspora](../classes/0322/README.md) | Ficha de una obra de diáspora con lengua, tema y relación con el lugar de origen | 📝 ficha (por desarrollar) |
-| 21 | [0323 · Literatura africana](../classes/0323/README.md) | Ficha comparada de dos autores de regiones distintas con lengua y contexto | 📝 ficha (por desarrollar) |
-| 22 | [0324 · Literatura latinoamericana: panorama](../classes/0324/README.md) | Línea de tiempo comentada con diez hitos y la región de cada uno | 📝 ficha (por desarrollar) |
-| 23 | [0325 · Literatura de pueblos originarios de América](../classes/0325/README.md) | Ficha de una obra o tradición con lengua, voz autoral, traducción y contexto | 📝 ficha (por desarrollar) |
-| 24 | [0326 · Literatura de mujeres: historia y reaparición](../classes/0326/README.md) | Ficha comparada de dos autoras de épocas distintas con condiciones de escritura | 📝 ficha (por desarrollar) |
-| 25 | [0327 · Literatura LGBTQ+](../classes/0327/README.md) | Ficha de una obra con contexto de censura o apertura, recepción y fuentes verificadas | 📝 ficha (por desarrollar) |
-| 26 | [0328 · Literatura infantil y juvenil mundial](../classes/0328/README.md) | Ficha de una obra infantil o juvenil con lector previsto, texto, imagen y recepción | 📝 ficha (por desarrollar) |
-| 27 | [0329 · Ciencia ficción y fantasía en el mundo](../classes/0329/README.md) | Ficha comparada de dos obras de culturas distintas con mundo, reglas y tema | 📝 ficha (por desarrollar) |
-| 28 | [0330 · Literatura digital y electrónica](../classes/0330/README.md) | Ficha de una obra digital con plataforma, forma de lectura y estado de conservación | 📝 ficha (por desarrollar) |
-| 29 | [0331 · Traducción y circulación de la literatura mundial](../classes/0331/README.md) | Comparación de dos traducciones de un pasaje con comentario de decisiones | 📝 ficha (por desarrollar) |
-| 30 | [0332 · Premios literarios y canon contemporáneo](../classes/0332/README.md) | Análisis de un premio con criterios, listas de ganadores y sesgos observables | 📝 ficha (por desarrollar) |
-| 31 | [0333 · Atlas de tradiciones, textos y movimientos](../classes/0333/README.md) | Atlas propio de al menos diez tradiciones con campos comunes y fuentes | 📝 ficha (por desarrollar) |
-| 32 | [0334 · Proyecto: mapa comparado de dos tradiciones](../classes/0334/README.md) | Mapa comparado con línea de tiempo, tabla y texto de 1000 palabras con fuentes | 📝 ficha (por desarrollar) |
+| 1 | [0303 · Oralidad y epopeya antigua](../classes/0303/README.md) | Ficha de una epopeya con rasgos orales, soporte de transmisión y edición leída | ✅ desarrollada |
+| 2 | [0304 · Literatura mesopotámica y egipcia](../classes/0304/README.md) | Ficha de una obra antigua con soporte, estado del texto y traducción consultada | ✅ desarrollada |
+| 3 | [0305 · Literatura griega: épica, tragedia y filosofía](../classes/0305/README.md) | Ficha comparada de una épica y una tragedia con género, recursos y legado | ✅ desarrollada |
+| 4 | [0306 · Literatura latina](../classes/0306/README.md) | Ficha de una obra latina con modelo griego, propósito político y recepción | ✅ desarrollada |
+| 5 | [0307 · Literatura hebrea y bíblica](../classes/0307/README.md) | Ficha de un texto bíblico como obra literaria con género, recursos y contexto | ✅ desarrollada |
+| 6 | [0308 · Literatura india: Mahabharata, Ramayana y Panchatantra](../classes/0308/README.md) | Ficha de una obra india con versión leída, estructura narrativa y variantes | ✅ desarrollada |
+| 7 | [0309 · Literatura china clásica](../classes/0309/README.md) | Ficha de un poema o texto clásico con autor, época, traducción y recursos | ✅ desarrollada |
+| 8 | [0310 · Literatura japonesa: Heian, haiku y novela moderna](../classes/0310/README.md) | Ficha de una obra japonesa con época, forma y comentario de un fragmento breve | ✅ desarrollada |
+| 9 | [0311 · Literatura persa y árabe: Las mil y una noches](../classes/0311/README.md) | Ficha de una obra persa o árabe con origen, versiones y traducciones consultadas | ✅ desarrollada |
+| 10 | [0312 · Edad Media europea](../classes/0312/README.md) | Ficha de una obra medieval con género, lengua, manuscrito y recepción | ✅ desarrollada |
+| 11 | [0313 · Renacimiento y humanismo](../classes/0313/README.md) | Ficha de movimiento con figuras, géneros nuevos y papel de la imprenta | ✅ desarrollada |
+| 12 | [0314 · Barroco y Siglo de Oro](../classes/0314/README.md) | Ficha de movimiento con rasgos, autores y un poema comentado | ✅ desarrollada |
+| 13 | [0315 · Ilustración](../classes/0315/README.md) | Ficha de movimiento con géneros, autores y límites de su universalismo | ✅ desarrollada |
+| 14 | [0316 · Romanticismo](../classes/0316/README.md) | Ficha de movimiento con autores, rasgos y un fragmento comparado con la Ilustración | ✅ desarrollada |
+| 15 | [0317 · Realismo y naturalismo](../classes/0317/README.md) | Ficha de movimiento con rasgos, autores y comparación de dos descripciones | ✅ desarrollada |
+| 16 | [0318 · Simbolismo y modernismo](../classes/0318/README.md) | Cuadro que distingue simbolismo, modernismo hispano y modernismo angloeuropeo | ✅ desarrollada |
+| 17 | [0319 · Vanguardias](../classes/0319/README.md) | Mapa de vanguardias con fechas aproximadas, lugares, rasgos y un texto de cada una | ✅ desarrollada |
+| 18 | [0320 · Literatura posmoderna](../classes/0320/README.md) | Ficha de movimiento con rasgos, autores y una obra con recursos metaficcionales | ✅ desarrollada |
+| 19 | [0321 · Literatura poscolonial](../classes/0321/README.md) | Ficha de una obra poscolonial con contexto histórico, lengua y tema principal | ✅ desarrollada |
+| 20 | [0322 · Literatura de la diáspora](../classes/0322/README.md) | Ficha de una obra de diáspora con lengua, tema y relación con el lugar de origen | ✅ desarrollada |
+| 21 | [0323 · Literatura africana](../classes/0323/README.md) | Ficha comparada de dos autores de regiones distintas con lengua y contexto | ✅ desarrollada |
+| 22 | [0324 · Literatura latinoamericana: panorama](../classes/0324/README.md) | Línea de tiempo comentada con diez hitos y la región de cada uno | ✅ desarrollada |
+| 23 | [0325 · Literatura de pueblos originarios de América](../classes/0325/README.md) | Ficha de una obra o tradición con lengua, voz autoral, traducción y contexto | ✅ desarrollada |
+| 24 | [0326 · Literatura de mujeres: historia y reaparición](../classes/0326/README.md) | Ficha comparada de dos autoras de épocas distintas con condiciones de escritura | ✅ desarrollada |
+| 25 | [0327 · Literatura LGBTQ+](../classes/0327/README.md) | Ficha de una obra con contexto de censura o apertura, recepción y fuentes verificadas | ✅ desarrollada |
+| 26 | [0328 · Literatura infantil y juvenil mundial](../classes/0328/README.md) | Ficha de una obra infantil o juvenil con lector previsto, texto, imagen y recepción | ✅ desarrollada |
+| 27 | [0329 · Ciencia ficción y fantasía en el mundo](../classes/0329/README.md) | Ficha comparada de dos obras de culturas distintas con mundo, reglas y tema | ✅ desarrollada |
+| 28 | [0330 · Literatura digital y electrónica](../classes/0330/README.md) | Ficha de una obra digital con plataforma, forma de lectura y estado de conservación | ✅ desarrollada |
+| 29 | [0331 · Traducción y circulación de la literatura mundial](../classes/0331/README.md) | Comparación de dos traducciones de un pasaje con comentario de decisiones | ✅ desarrollada |
+| 30 | [0332 · Premios literarios y canon contemporáneo](../classes/0332/README.md) | Análisis de un premio con criterios, listas de ganadores y sesgos observables | ✅ desarrollada |
+| 31 | [0333 · Atlas de tradiciones, textos y movimientos](../classes/0333/README.md) | Atlas propio de al menos diez tradiciones con campos comunes y fuentes | ✅ desarrollada |
+| 32 | [0334 · Proyecto: mapa comparado de dos tradiciones](../classes/0334/README.md) | Mapa comparado con línea de tiempo, tabla y texto de 1000 palabras con fuentes | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Oralidad y epopeya antigua
 
