@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-22%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-20-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-40-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-22%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-20-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-40-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -62,30 +62,30 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0486 · El autor como profesional](../classes/0486/README.md) | Declaración escrita de metas profesionales con definición propia de éxito y plazos. | 📝 ficha (por desarrollar) |
-| 2 | [0487 · Marca de autor y posicionamiento](../classes/0487/README.md) | Declaración de marca de autor con frase de posicionamiento, público y tres referentes. | 📝 ficha (por desarrollar) |
-| 3 | [0488 · Plataforma de autor: sitio, boletín y redes](../classes/0488/README.md) | Plan mínimo de plataforma con sitio, boletín y una red, con calendario mensual. | 📝 ficha (por desarrollar) |
-| 4 | [0489 · Propuesta de libro y carta a editoriales](../classes/0489/README.md) | Propuesta completa con sinopsis, esquema, muestra y carta adaptada a una editorial. | 📝 ficha (por desarrollar) |
-| 5 | [0490 · Agentes: cómo buscarlos y qué ofrecen](../classes/0490/README.md) | Lista comparada de tres agencias con criterios, señales de alerta y carta de consulta. | 📝 ficha (por desarrollar) |
-| 6 | [0491 · Contratos: cláusulas clave](../classes/0491/README.md) | Tabla de cláusulas clave de un contrato modelo con riesgos y preguntas al profesional. | 📝 ficha (por desarrollar) |
-| 7 | [0492 · Derechos y licencias subsidiarias](../classes/0492/README.md) | Inventario de derechos de una obra con estado, titular, territorio y plazo. | 📝 ficha (por desarrollar) |
-| 8 | [0493 · Ingresos del autor: regalías, becas, talleres, charlas](../classes/0493/README.md) | Mapa personal de fuentes de ingreso con tipo, frecuencia y riesgo de cada una. | 📝 ficha (por desarrollar) |
-| 9 | [0494 · Fiscalidad del autor](../classes/0494/README.md) | Carpeta de registro fiscal con modelo de factura y lista de preguntas para un asesor. | 📝 ficha (por desarrollar) |
-| 10 | [0495 · Anticipos y flujo de caja](../classes/0495/README.md) | Hoja de flujo de caja a doce meses con ingresos seguros, probables y gastos. | 📝 ficha (por desarrollar) |
-| 11 | [0496 · Gestión del tiempo creativo](../classes/0496/README.md) | Semana tipo con bloques de escritura, gestión y descanso, y registro de dos semanas. | 📝 ficha (por desarrollar) |
-| 12 | [0497 · Ferias, festivales y presentaciones](../classes/0497/README.md) | Guion de presentación de diez minutos y lista de materiales para un evento. | 📝 ficha (por desarrollar) |
-| 13 | [0498 · Relación con lectores y comunidad](../classes/0498/README.md) | Plan de comunicación con lectores con canal, frecuencia, tipos de contenido y reglas. | 📝 ficha (por desarrollar) |
-| 14 | [0499 · Reseñas, prensa y reputación](../classes/0499/README.md) | Protocolo de reseñas con solicitud, respuesta a críticas y reglas éticas propias. | 📝 ficha (por desarrollar) |
-| 15 | [0500 · Seudónimos y múltiples marcas](../classes/0500/README.md) | Plan de marcas con razón de cada nombre, cuentas separadas y registro legal. | 📝 ficha (por desarrollar) |
-| 16 | [0501 · Escribir como oficio freelance](../classes/0501/README.md) | Modelo de presupuesto y contrato de servicios con alcance, plazos y revisiones. | 📝 ficha (por desarrollar) |
-| 17 | [0502 · Crowdfunding y mecenazgo](../classes/0502/README.md) | Presupuesto de campaña con costes de recompensas, envíos, comisiones y plan de entrega. | 📝 ficha (por desarrollar) |
-| 18 | [0503 · Autor híbrido: tradicional y autopublicado](../classes/0503/README.md) | Matriz de decisión por obra con vía, razones, riesgos y cláusulas a vigilar. | 📝 ficha (por desarrollar) |
-| 19 | [0504 · Salud, hábitos y sostenibilidad del escritor](../classes/0504/README.md) | Plan personal de hábitos con señales de alerta y a quién acudir. | 📝 ficha (por desarrollar) |
-| 20 | [0505 · Plan de carrera a cinco años](../classes/0505/README.md) | Plan quinquenal con metas, acciones trimestrales, presupuesto, riesgos y revisiones. | 📝 ficha (por desarrollar) |
+| 1 | [0486 · El autor como profesional](../classes/0486/README.md) | Declaración escrita de metas profesionales con definición propia de éxito y plazos. | ✅ desarrollada |
+| 2 | [0487 · Marca de autor y posicionamiento](../classes/0487/README.md) | Declaración de marca de autor con frase de posicionamiento, público y tres referentes. | ✅ desarrollada |
+| 3 | [0488 · Plataforma de autor: sitio, boletín y redes](../classes/0488/README.md) | Plan mínimo de plataforma con sitio, boletín y una red, con calendario mensual. | ✅ desarrollada |
+| 4 | [0489 · Propuesta de libro y carta a editoriales](../classes/0489/README.md) | Propuesta completa con sinopsis, esquema, muestra y carta adaptada a una editorial. | ✅ desarrollada |
+| 5 | [0490 · Agentes: cómo buscarlos y qué ofrecen](../classes/0490/README.md) | Lista comparada de tres agencias con criterios, señales de alerta y carta de consulta. | ✅ desarrollada |
+| 6 | [0491 · Contratos: cláusulas clave](../classes/0491/README.md) | Tabla de cláusulas clave de un contrato modelo con riesgos y preguntas al profesional. | ✅ desarrollada |
+| 7 | [0492 · Derechos y licencias subsidiarias](../classes/0492/README.md) | Inventario de derechos de una obra con estado, titular, territorio y plazo. | ✅ desarrollada |
+| 8 | [0493 · Ingresos del autor: regalías, becas, talleres, charlas](../classes/0493/README.md) | Mapa personal de fuentes de ingreso con tipo, frecuencia y riesgo de cada una. | ✅ desarrollada |
+| 9 | [0494 · Fiscalidad del autor](../classes/0494/README.md) | Carpeta de registro fiscal con modelo de factura y lista de preguntas para un asesor. | ✅ desarrollada |
+| 10 | [0495 · Anticipos y flujo de caja](../classes/0495/README.md) | Hoja de flujo de caja a doce meses con ingresos seguros, probables y gastos. | ✅ desarrollada |
+| 11 | [0496 · Gestión del tiempo creativo](../classes/0496/README.md) | Semana tipo con bloques de escritura, gestión y descanso, y registro de dos semanas. | ✅ desarrollada |
+| 12 | [0497 · Ferias, festivales y presentaciones](../classes/0497/README.md) | Guion de presentación de diez minutos y lista de materiales para un evento. | ✅ desarrollada |
+| 13 | [0498 · Relación con lectores y comunidad](../classes/0498/README.md) | Plan de comunicación con lectores con canal, frecuencia, tipos de contenido y reglas. | ✅ desarrollada |
+| 14 | [0499 · Reseñas, prensa y reputación](../classes/0499/README.md) | Protocolo de reseñas con solicitud, respuesta a críticas y reglas éticas propias. | ✅ desarrollada |
+| 15 | [0500 · Seudónimos y múltiples marcas](../classes/0500/README.md) | Plan de marcas con razón de cada nombre, cuentas separadas y registro legal. | ✅ desarrollada |
+| 16 | [0501 · Escribir como oficio freelance](../classes/0501/README.md) | Modelo de presupuesto y contrato de servicios con alcance, plazos y revisiones. | ✅ desarrollada |
+| 17 | [0502 · Crowdfunding y mecenazgo](../classes/0502/README.md) | Presupuesto de campaña con costes de recompensas, envíos, comisiones y plan de entrega. | ✅ desarrollada |
+| 18 | [0503 · Autor híbrido: tradicional y autopublicado](../classes/0503/README.md) | Matriz de decisión por obra con vía, razones, riesgos y cláusulas a vigilar. | ✅ desarrollada |
+| 19 | [0504 · Salud, hábitos y sostenibilidad del escritor](../classes/0504/README.md) | Plan personal de hábitos con señales de alerta y a quién acudir. | ✅ desarrollada |
+| 20 | [0505 · Plan de carrera a cinco años](../classes/0505/README.md) | Plan quinquenal con metas, acciones trimestrales, presupuesto, riesgos y revisiones. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. El autor como profesional
 
