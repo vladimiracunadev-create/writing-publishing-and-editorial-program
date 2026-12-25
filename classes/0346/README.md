@@ -214,7 +214,7 @@ Las ediciones, los pasajes y los datos siguientes son ficticios, inventados para
 **Pasaje.** Versión A, inventada:
 
 > «En la tarde guardo tu nombre,
->     como quien guarda la lámpara del viento».
+> &emsp;&emsp;como quien guarda la lámpara del viento».
 
 Versión B, inventada:
 

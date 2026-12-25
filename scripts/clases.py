@@ -82,6 +82,8 @@ def validar(n):
         errs.append("no uses encabezados de nivel 1")
     if re.search(r"\]\((?!https://|#)", cuerpo):
         errs.append("no uses enlaces relativos (los añade el generador)")
+    if re.search(r"^> {2,}(?![-*+ ]|\d+[.)])", cuerpo, re.M):
+        errs.append("cita con varios espacios tras '>' (usa '> &emsp;' para sangrar)")
     figs = meta.get("figuras", [])
     if not 2 <= len(figs) <= 3:
         errs.append("de 2 a 3 figuras")
