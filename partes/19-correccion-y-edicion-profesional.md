@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-19%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-36-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-72-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-19%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-36-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-72-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,46 +67,46 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0399 · Qué es editar: tipos de edición](../classes/0399/README.md) | Un esquema propio de niveles de edición con ejemplos tomados de un texto real. | 📝 ficha (por desarrollar) |
-| 2 | [0400 · Edición de desarrollo](../classes/0400/README.md) | Una nota de desarrollo de una página con diagnóstico del proyecto y tres propuestas. | 📝 ficha (por desarrollar) |
-| 3 | [0401 · Edición de estructura](../classes/0401/README.md) | Un mapa de capítulos con la propuesta de reordenación justificada. | 📝 ficha (por desarrollar) |
-| 4 | [0402 · Edición de línea](../classes/0402/README.md) | Un fragmento de cinco páginas editado con cambios visibles y criterio anotado. | 📝 ficha (por desarrollar) |
-| 5 | [0403 · Corrección de estilo](../classes/0403/README.md) | Un texto corregido con lista de decisiones de estilo y su justificación. | 📝 ficha (por desarrollar) |
-| 6 | [0404 · Corrección ortotipográfica](../classes/0404/README.md) | Un texto con ortografía y tipografía corregidas y un listado de dudas resueltas con fuente. | 📝 ficha (por desarrollar) |
-| 7 | [0405 · Corrección de pruebas](../classes/0405/README.md) | Una prueba marcada con erratas, cada una con su símbolo y página. | 📝 ficha (por desarrollar) |
-| 8 | [0406 · Cotejo y lectura de confrontación](../classes/0406/README.md) | Un informe de cotejo con las diferencias halladas entre dos versiones de un texto. | 📝 ficha (por desarrollar) |
-| 9 | [0407 · Lectura beta y lectura de dictamen](../classes/0407/README.md) | Una guía de preguntas para lectores beta y un dictamen breve de un texto. | 📝 ficha (por desarrollar) |
-| 10 | [0408 · Informe de lectura editorial](../classes/0408/README.md) | Un informe de lectura de un original con resumen, valoración y recomendación. | 📝 ficha (por desarrollar) |
-| 11 | [0409 · Informe de edición para el autor](../classes/0409/README.md) | Un informe de edición de tres a cinco páginas con problemas priorizados y ejemplos. | 📝 ficha (por desarrollar) |
-| 12 | [0410 · Marcas de corrección y símbolos](../classes/0410/README.md) | Una hoja de símbolos propia y una página corregida usándolos. | 📝 ficha (por desarrollar) |
-| 13 | [0411 · Corrección sobre papel y en pantalla](../classes/0411/README.md) | Una comparación de errores hallados en papel y en pantalla sobre el mismo texto. | 📝 ficha (por desarrollar) |
-| 14 | [0412 · Control de cambios en Word y Google Docs](../classes/0412/README.md) | Un documento con cambios y comentarios, y una versión limpia derivada. | 📝 ficha (por desarrollar) |
-| 15 | [0413 · Consistencia: nombres, cronología, datos](../classes/0413/README.md) | Una tabla de consistencia con personajes, fechas y datos, y las incoherencias halladas. | 📝 ficha (por desarrollar) |
-| 16 | [0414 · Verificación de datos y citas](../classes/0414/README.md) | Una lista de datos verificados con su fuente y los pendientes marcados. | 📝 ficha (por desarrollar) |
-| 17 | [0415 · Uso de la hoja de estilo editorial](../classes/0415/README.md) | Una hoja de estilo de dos páginas aplicada a un texto concreto. | 📝 ficha (por desarrollar) |
-| 18 | [0416 · Diccionarios y recursos de consulta del corrector](../classes/0416/README.md) | Una lista de recursos propios con uso recomendado y tres dudas resueltas con fuente. | 📝 ficha (por desarrollar) |
-| 19 | [0417 · Normas de la RAE y consultas lingüísticas](../classes/0417/README.md) | Un registro de diez consultas lingüísticas con respuesta, fuente y fecha. | 📝 ficha (por desarrollar) |
-| 20 | [0418 · Tipografía para correctores: comillas, rayas, espacios](../classes/0418/README.md) | Una guía personal de signos con ejemplos y una página corregida con ella. | 📝 ficha (por desarrollar) |
-| 21 | [0419 · Corrección de notas, bibliografía e índices](../classes/0419/README.md) | Un cotejo de llamadas, notas y bibliografía de un capítulo con incidencias. | 📝 ficha (por desarrollar) |
-| 22 | [0420 · Corrección de tablas, listas y elementos gráficos](../classes/0420/README.md) | Una revisión de tablas, listas y figuras con referencias cruzadas verificadas. | 📝 ficha (por desarrollar) |
-| 23 | [0421 · Corrección de poesía y teatro](../classes/0421/README.md) | Un poema y una escena teatral corregidos con criterios anotados de qué se respeta. | 📝 ficha (por desarrollar) |
-| 24 | [0422 · Corrección de literatura infantil](../classes/0422/README.md) | Un texto infantil corregido con nota sobre vocabulario, ritmo y relación con imágenes. | 📝 ficha (por desarrollar) |
-| 25 | [0423 · Corrección de textos técnicos](../classes/0423/README.md) | Un glosario de términos y unidades de un texto técnico y su corrección aplicada. | 📝 ficha (por desarrollar) |
-| 26 | [0424 · Corrección de traducciones](../classes/0424/README.md) | Una traducción revisada con calcos señalados y propuestas consultadas con el traductor. | 📝 ficha (por desarrollar) |
-| 27 | [0425 · Corrección en lengua inclusiva y sensible](../classes/0425/README.md) | Una nota de criterios de lenguaje con ejemplos revisados y el acuerdo con el autor. | 📝 ficha (por desarrollar) |
-| 28 | [0426 · Cómo negociar cambios con el autor](../classes/0426/README.md) | Un guion de conversación con el autor y registro de acuerdos sobre cambios discutidos. | 📝 ficha (por desarrollar) |
-| 29 | [0427 · Tarifas, plazos y presupuesto del corrector](../classes/0427/README.md) | Un presupuesto modelo con método de estimación y plazos, a partir de una muestra. | 📝 ficha (por desarrollar) |
-| 30 | [0428 · Contratos y condiciones de trabajo freelance](../classes/0428/README.md) | Un modelo de acuerdo de servicio con cláusulas explicadas, para revisión legal posterior. | 📝 ficha (por desarrollar) |
-| 31 | [0429 · Corrección de pruebas de imprenta](../classes/0429/README.md) | Una lista de comprobación de prueba de imprenta aplicada a un pliego de ejemplo. | 📝 ficha (por desarrollar) |
-| 32 | [0430 · Corrección de ebooks y archivos digitales](../classes/0430/README.md) | Un informe de revisión de un EPUB con enlaces, índice y renderizado comprobados. | 📝 ficha (por desarrollar) |
-| 33 | [0431 · Corrección asistida por herramientas](../classes/0431/README.md) | Una comparación de lo detectado por herramientas y por revisión humana en un mismo texto. | 📝 ficha (por desarrollar) |
-| 34 | [0432 · Errores graves: riesgos legales y de integridad](../classes/0432/README.md) | Un cuadro de riesgos con ejemplos, señales de alerta y a quién consultar en cada caso. | 📝 ficha (por desarrollar) |
-| 35 | [0433 · Simulador: corregir un manuscrito con errores sembrados](../classes/0433/README.md) | Manuscrito corregido, registro de errores clasificados y autoevaluación del porcentaje hallado. | 📝 ficha (por desarrollar) |
-| 36 | [0434 · Proyecto: informe de edición completo](../classes/0434/README.md) | Paquete completo: informe, texto corregido, hoja de estilo y verificación de datos. | 📝 ficha (por desarrollar) |
+| 1 | [0399 · Qué es editar: tipos de edición](../classes/0399/README.md) | Un esquema propio de niveles de edición con ejemplos tomados de un texto real. | ✅ desarrollada |
+| 2 | [0400 · Edición de desarrollo](../classes/0400/README.md) | Una nota de desarrollo de una página con diagnóstico del proyecto y tres propuestas. | ✅ desarrollada |
+| 3 | [0401 · Edición de estructura](../classes/0401/README.md) | Un mapa de capítulos con la propuesta de reordenación justificada. | ✅ desarrollada |
+| 4 | [0402 · Edición de línea](../classes/0402/README.md) | Un fragmento de cinco páginas editado con cambios visibles y criterio anotado. | ✅ desarrollada |
+| 5 | [0403 · Corrección de estilo](../classes/0403/README.md) | Un texto corregido con lista de decisiones de estilo y su justificación. | ✅ desarrollada |
+| 6 | [0404 · Corrección ortotipográfica](../classes/0404/README.md) | Un texto con ortografía y tipografía corregidas y un listado de dudas resueltas con fuente. | ✅ desarrollada |
+| 7 | [0405 · Corrección de pruebas](../classes/0405/README.md) | Una prueba marcada con erratas, cada una con su símbolo y página. | ✅ desarrollada |
+| 8 | [0406 · Cotejo y lectura de confrontación](../classes/0406/README.md) | Un informe de cotejo con las diferencias halladas entre dos versiones de un texto. | ✅ desarrollada |
+| 9 | [0407 · Lectura beta y lectura de dictamen](../classes/0407/README.md) | Una guía de preguntas para lectores beta y un dictamen breve de un texto. | ✅ desarrollada |
+| 10 | [0408 · Informe de lectura editorial](../classes/0408/README.md) | Un informe de lectura de un original con resumen, valoración y recomendación. | ✅ desarrollada |
+| 11 | [0409 · Informe de edición para el autor](../classes/0409/README.md) | Un informe de edición de tres a cinco páginas con problemas priorizados y ejemplos. | ✅ desarrollada |
+| 12 | [0410 · Marcas de corrección y símbolos](../classes/0410/README.md) | Una hoja de símbolos propia y una página corregida usándolos. | ✅ desarrollada |
+| 13 | [0411 · Corrección sobre papel y en pantalla](../classes/0411/README.md) | Una comparación de errores hallados en papel y en pantalla sobre el mismo texto. | ✅ desarrollada |
+| 14 | [0412 · Control de cambios en Word y Google Docs](../classes/0412/README.md) | Un documento con cambios y comentarios, y una versión limpia derivada. | ✅ desarrollada |
+| 15 | [0413 · Consistencia: nombres, cronología, datos](../classes/0413/README.md) | Una tabla de consistencia con personajes, fechas y datos, y las incoherencias halladas. | ✅ desarrollada |
+| 16 | [0414 · Verificación de datos y citas](../classes/0414/README.md) | Una lista de datos verificados con su fuente y los pendientes marcados. | ✅ desarrollada |
+| 17 | [0415 · Uso de la hoja de estilo editorial](../classes/0415/README.md) | Una hoja de estilo de dos páginas aplicada a un texto concreto. | ✅ desarrollada |
+| 18 | [0416 · Diccionarios y recursos de consulta del corrector](../classes/0416/README.md) | Una lista de recursos propios con uso recomendado y tres dudas resueltas con fuente. | ✅ desarrollada |
+| 19 | [0417 · Normas de la RAE y consultas lingüísticas](../classes/0417/README.md) | Un registro de diez consultas lingüísticas con respuesta, fuente y fecha. | ✅ desarrollada |
+| 20 | [0418 · Tipografía para correctores: comillas, rayas, espacios](../classes/0418/README.md) | Una guía personal de signos con ejemplos y una página corregida con ella. | ✅ desarrollada |
+| 21 | [0419 · Corrección de notas, bibliografía e índices](../classes/0419/README.md) | Un cotejo de llamadas, notas y bibliografía de un capítulo con incidencias. | ✅ desarrollada |
+| 22 | [0420 · Corrección de tablas, listas y elementos gráficos](../classes/0420/README.md) | Una revisión de tablas, listas y figuras con referencias cruzadas verificadas. | ✅ desarrollada |
+| 23 | [0421 · Corrección de poesía y teatro](../classes/0421/README.md) | Un poema y una escena teatral corregidos con criterios anotados de qué se respeta. | ✅ desarrollada |
+| 24 | [0422 · Corrección de literatura infantil](../classes/0422/README.md) | Un texto infantil corregido con nota sobre vocabulario, ritmo y relación con imágenes. | ✅ desarrollada |
+| 25 | [0423 · Corrección de textos técnicos](../classes/0423/README.md) | Un glosario de términos y unidades de un texto técnico y su corrección aplicada. | ✅ desarrollada |
+| 26 | [0424 · Corrección de traducciones](../classes/0424/README.md) | Una traducción revisada con calcos señalados y propuestas consultadas con el traductor. | ✅ desarrollada |
+| 27 | [0425 · Corrección en lengua inclusiva y sensible](../classes/0425/README.md) | Una nota de criterios de lenguaje con ejemplos revisados y el acuerdo con el autor. | ✅ desarrollada |
+| 28 | [0426 · Cómo negociar cambios con el autor](../classes/0426/README.md) | Un guion de conversación con el autor y registro de acuerdos sobre cambios discutidos. | ✅ desarrollada |
+| 29 | [0427 · Tarifas, plazos y presupuesto del corrector](../classes/0427/README.md) | Un presupuesto modelo con método de estimación y plazos, a partir de una muestra. | ✅ desarrollada |
+| 30 | [0428 · Contratos y condiciones de trabajo freelance](../classes/0428/README.md) | Un modelo de acuerdo de servicio con cláusulas explicadas, para revisión legal posterior. | ✅ desarrollada |
+| 31 | [0429 · Corrección de pruebas de imprenta](../classes/0429/README.md) | Una lista de comprobación de prueba de imprenta aplicada a un pliego de ejemplo. | ✅ desarrollada |
+| 32 | [0430 · Corrección de ebooks y archivos digitales](../classes/0430/README.md) | Un informe de revisión de un EPUB con enlaces, índice y renderizado comprobados. | ✅ desarrollada |
+| 33 | [0431 · Corrección asistida por herramientas](../classes/0431/README.md) | Una comparación de lo detectado por herramientas y por revisión humana en un mismo texto. | ✅ desarrollada |
+| 34 | [0432 · Errores graves: riesgos legales y de integridad](../classes/0432/README.md) | Un cuadro de riesgos con ejemplos, señales de alerta y a quién consultar en cada caso. | ✅ desarrollada |
+| 35 | [0433 · Simulador: corregir un manuscrito con errores sembrados](../classes/0433/README.md) | Manuscrito corregido, registro de errores clasificados y autoevaluación del porcentaje hallado. | ✅ desarrollada |
+| 36 | [0434 · Proyecto: informe de edición completo](../classes/0434/README.md) | Paquete completo: informe, texto corregido, hoja de estilo y verificación de datos. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Qué es editar: tipos de edición
 
