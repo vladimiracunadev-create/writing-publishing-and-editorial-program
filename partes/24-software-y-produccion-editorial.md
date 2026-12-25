@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-24%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-29-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-58-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-24%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-29-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-58-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -62,39 +62,39 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0531 · Elegir herramientas: criterios y flujo de trabajo](../classes/0531/README.md) | Matriz de decisión con criterios ponderados y flujo de trabajo elegido para un proyecto. | 📝 ficha (por desarrollar) |
-| 2 | [0532 · Word y estilos](../classes/0532/README.md) | Documento de prueba con estilos limpios, notas automáticas y mapa de encabezados. | 📝 ficha (por desarrollar) |
-| 3 | [0533 · Google Docs](../classes/0533/README.md) | Documento compartido con comentarios, sugerencias y versión exportada verificada. | 📝 ficha (por desarrollar) |
-| 4 | [0534 · LibreOffice](../classes/0534/README.md) | Documento en formato abierto exportado a PDF con registro de diferencias respecto de Word. | 📝 ficha (por desarrollar) |
-| 5 | [0535 · Scrivener](../classes/0535/README.md) | Proyecto con carpetas, fichas y una compilación exportada a un formato de entrega. | 📝 ficha (por desarrollar) |
-| 6 | [0536 · Obsidian](../classes/0536/README.md) | Bóveda de notas con diez fuentes enlazadas a un esquema de capítulos. | 📝 ficha (por desarrollar) |
-| 7 | [0537 · Markdown](../classes/0537/README.md) | Capítulo breve en Markdown con encabezados, listas, tabla, nota y verificación de conversión. | 📝 ficha (por desarrollar) |
-| 8 | [0538 · Pandoc y conversión de formatos](../classes/0538/README.md) | Script de conversión documentado que transforma un texto en EPUB y en DOCX. | 📝 ficha (por desarrollar) |
-| 9 | [0539 · LaTeX](../classes/0539/README.md) | Documento breve compuesto en LaTeX con referencias cruzadas, bibliografía y PDF generado. | 📝 ficha (por desarrollar) |
-| 10 | [0540 · Control de versiones con Git para textos](../classes/0540/README.md) | Repositorio de un capítulo con cinco cambios descritos y una rama fusionada. | 📝 ficha (por desarrollar) |
-| 11 | [0541 · Reedsy Studio](../classes/0541/README.md) | Libro de prueba exportado a EPUB y PDF con nota de límites detectados. | 📝 ficha (por desarrollar) |
-| 12 | [0542 · Atticus](../classes/0542/README.md) | Libro de prueba maquetado con plantilla y exportaciones comparadas con otra herramienta. | 📝 ficha (por desarrollar) |
-| 13 | [0543 · Vellum y herramientas de maquetación sencillas](../classes/0543/README.md) | Interior maquetado con vista previa y comparación de cuatro decisiones de estilo. | 📝 ficha (por desarrollar) |
-| 14 | [0544 · Adobe InDesign](../classes/0544/README.md) | Maqueta de ocho páginas con páginas maestras, estilos, PDF/X y informe de preflight. | 📝 ficha (por desarrollar) |
-| 15 | [0545 · Affinity Publisher](../classes/0545/README.md) | Capítulo maquetado con estilos y exportación PDF más tabla de diferencias con InDesign. | 📝 ficha (por desarrollar) |
-| 16 | [0546 · Scribus y alternativas libres](../classes/0546/README.md) | Libro breve maquetado con herramienta libre y PDF verificado contra especificaciones. | 📝 ficha (por desarrollar) |
-| 17 | [0547 · Photoshop, GIMP y tratamiento de imagen](../classes/0547/README.md) | Imagen en dos versiones, para imprenta y para EPUB, con ficha de parámetros. | 📝 ficha (por desarrollar) |
-| 18 | [0548 · Illustrator, Inkscape y vectores](../classes/0548/README.md) | Diagrama vectorial exportado a PDF y SVG con fuentes convertidas o incrustadas. | 📝 ficha (por desarrollar) |
-| 19 | [0549 · Kindle Create](../classes/0549/README.md) | Archivo preparado en la herramienta con revisión en vista previa y notas de problemas. | 📝 ficha (por desarrollar) |
-| 20 | [0550 · Sigil](../classes/0550/README.md) | EPUB corregido con tabla de contenido funcional y lista de cambios en el código. | 📝 ficha (por desarrollar) |
-| 21 | [0551 · Calibre](../classes/0551/README.md) | Registro de una conversión con metadatos editados, resultado comparado y problemas. | 📝 ficha (por desarrollar) |
-| 22 | [0552 · HTML/CSS para EPUB](../classes/0552/README.md) | Hoja de estilo para un EPUB con estructura HTML limpia probada en dos lectores. | 📝 ficha (por desarrollar) |
-| 23 | [0553 · Automatización editorial: macros, scripts y plantillas](../classes/0553/README.md) | Script o macro documentado con ejemplos de entrada y salida y prueba en copia. | 📝 ficha (por desarrollar) |
-| 24 | [0554 · Sistemas de gestión editorial y DAM](../classes/0554/README.md) | Esquema de organización de activos con convenciones de nombre, metadatos y permisos. | 📝 ficha (por desarrollar) |
-| 25 | [0555 · Gestión de proyectos editoriales: Notion, Trello, Airtable](../classes/0555/README.md) | Tablero de proyecto con estados, responsables y fechas para un título de prueba. | 📝 ficha (por desarrollar) |
-| 26 | [0556 · Colaboración y control de cambios](../classes/0556/README.md) | Protocolo de colaboración con reglas de versión, revisión y cierre aplicado a un texto. | 📝 ficha (por desarrollar) |
-| 27 | [0557 · QA digital](../classes/0557/README.md) | Informe de QA con casos de prueba, dispositivos, hallazgos y correcciones. | 📝 ficha (por desarrollar) |
-| 28 | [0558 · Copias de seguridad y gestión de archivos](../classes/0558/README.md) | Plan de copias con ubicaciones, frecuencia, nomenclatura y prueba de restauración registrada. | 📝 ficha (por desarrollar) |
-| 29 | [0559 · Proyecto EPUB + PDF](../classes/0559/README.md) | EPUB y PDF del mismo contenido con flujo documentado, informe de QA y declaración de IA. | 📝 ficha (por desarrollar) |
+| 1 | [0531 · Elegir herramientas: criterios y flujo de trabajo](../classes/0531/README.md) | Matriz de decisión con criterios ponderados y flujo de trabajo elegido para un proyecto. | ✅ desarrollada |
+| 2 | [0532 · Word y estilos](../classes/0532/README.md) | Documento de prueba con estilos limpios, notas automáticas y mapa de encabezados. | ✅ desarrollada |
+| 3 | [0533 · Google Docs](../classes/0533/README.md) | Documento compartido con comentarios, sugerencias y versión exportada verificada. | ✅ desarrollada |
+| 4 | [0534 · LibreOffice](../classes/0534/README.md) | Documento en formato abierto exportado a PDF con registro de diferencias respecto de Word. | ✅ desarrollada |
+| 5 | [0535 · Scrivener](../classes/0535/README.md) | Proyecto con carpetas, fichas y una compilación exportada a un formato de entrega. | ✅ desarrollada |
+| 6 | [0536 · Obsidian](../classes/0536/README.md) | Bóveda de notas con diez fuentes enlazadas a un esquema de capítulos. | ✅ desarrollada |
+| 7 | [0537 · Markdown](../classes/0537/README.md) | Capítulo breve en Markdown con encabezados, listas, tabla, nota y verificación de conversión. | ✅ desarrollada |
+| 8 | [0538 · Pandoc y conversión de formatos](../classes/0538/README.md) | Script de conversión documentado que transforma un texto en EPUB y en DOCX. | ✅ desarrollada |
+| 9 | [0539 · LaTeX](../classes/0539/README.md) | Documento breve compuesto en LaTeX con referencias cruzadas, bibliografía y PDF generado. | ✅ desarrollada |
+| 10 | [0540 · Control de versiones con Git para textos](../classes/0540/README.md) | Repositorio de un capítulo con cinco cambios descritos y una rama fusionada. | ✅ desarrollada |
+| 11 | [0541 · Reedsy Studio](../classes/0541/README.md) | Libro de prueba exportado a EPUB y PDF con nota de límites detectados. | ✅ desarrollada |
+| 12 | [0542 · Atticus](../classes/0542/README.md) | Libro de prueba maquetado con plantilla y exportaciones comparadas con otra herramienta. | ✅ desarrollada |
+| 13 | [0543 · Vellum y herramientas de maquetación sencillas](../classes/0543/README.md) | Interior maquetado con vista previa y comparación de cuatro decisiones de estilo. | ✅ desarrollada |
+| 14 | [0544 · Adobe InDesign](../classes/0544/README.md) | Maqueta de ocho páginas con páginas maestras, estilos, PDF/X y informe de preflight. | ✅ desarrollada |
+| 15 | [0545 · Affinity Publisher](../classes/0545/README.md) | Capítulo maquetado con estilos y exportación PDF más tabla de diferencias con InDesign. | ✅ desarrollada |
+| 16 | [0546 · Scribus y alternativas libres](../classes/0546/README.md) | Libro breve maquetado con herramienta libre y PDF verificado contra especificaciones. | ✅ desarrollada |
+| 17 | [0547 · Photoshop, GIMP y tratamiento de imagen](../classes/0547/README.md) | Imagen en dos versiones, para imprenta y para EPUB, con ficha de parámetros. | ✅ desarrollada |
+| 18 | [0548 · Illustrator, Inkscape y vectores](../classes/0548/README.md) | Diagrama vectorial exportado a PDF y SVG con fuentes convertidas o incrustadas. | ✅ desarrollada |
+| 19 | [0549 · Kindle Create](../classes/0549/README.md) | Archivo preparado en la herramienta con revisión en vista previa y notas de problemas. | ✅ desarrollada |
+| 20 | [0550 · Sigil](../classes/0550/README.md) | EPUB corregido con tabla de contenido funcional y lista de cambios en el código. | ✅ desarrollada |
+| 21 | [0551 · Calibre](../classes/0551/README.md) | Registro de una conversión con metadatos editados, resultado comparado y problemas. | ✅ desarrollada |
+| 22 | [0552 · HTML/CSS para EPUB](../classes/0552/README.md) | Hoja de estilo para un EPUB con estructura HTML limpia probada en dos lectores. | ✅ desarrollada |
+| 23 | [0553 · Automatización editorial: macros, scripts y plantillas](../classes/0553/README.md) | Script o macro documentado con ejemplos de entrada y salida y prueba en copia. | ✅ desarrollada |
+| 24 | [0554 · Sistemas de gestión editorial y DAM](../classes/0554/README.md) | Esquema de organización de activos con convenciones de nombre, metadatos y permisos. | ✅ desarrollada |
+| 25 | [0555 · Gestión de proyectos editoriales: Notion, Trello, Airtable](../classes/0555/README.md) | Tablero de proyecto con estados, responsables y fechas para un título de prueba. | ✅ desarrollada |
+| 26 | [0556 · Colaboración y control de cambios](../classes/0556/README.md) | Protocolo de colaboración con reglas de versión, revisión y cierre aplicado a un texto. | ✅ desarrollada |
+| 27 | [0557 · QA digital](../classes/0557/README.md) | Informe de QA con casos de prueba, dispositivos, hallazgos y correcciones. | ✅ desarrollada |
+| 28 | [0558 · Copias de seguridad y gestión de archivos](../classes/0558/README.md) | Plan de copias con ubicaciones, frecuencia, nomenclatura y prueba de restauración registrada. | ✅ desarrollada |
+| 29 | [0559 · Proyecto EPUB + PDF](../classes/0559/README.md) | EPUB y PDF del mismo contenido con flujo documentado, informe de QA y declaración de IA. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Elegir herramientas: criterios y flujo de trabajo
 
