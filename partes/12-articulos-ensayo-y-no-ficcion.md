@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-12%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-16-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-32-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-12%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-16-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-32-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,26 +65,26 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0254 · Qué es un artículo y qué es un ensayo](../classes/0254/README.md) | Cuadro comparativo propio de artículo y ensayo con dos textos reales clasificados y justificados. | 📝 ficha (por desarrollar) |
-| 2 | [0255 · Tesis, argumento y estructura](../classes/0255/README.md) | Una tesis en una frase, esquema de argumento con tres razones y una objeción prevista. | 📝 ficha (por desarrollar) |
-| 3 | [0256 · Ensayo personal](../classes/0256/README.md) | Ensayo personal de 800 palabras con anécdota, giro reflexivo y cierre que generalice. | 📝 ficha (por desarrollar) |
-| 4 | [0257 · Ensayo crítico y académico](../classes/0257/README.md) | Ensayo breve con pregunta de investigación, estado de la cuestión en un párrafo y análisis citado. | 📝 ficha (por desarrollar) |
-| 5 | [0258 · Artículo de divulgación](../classes/0258/README.md) | Artículo de 700 palabras que traduce una fuente técnica, con glosario de términos y revisión de un lector no experto. | 📝 ficha (por desarrollar) |
-| 6 | [0259 · Artículo de opinión](../classes/0259/README.md) | Artículo de opinión de 600 palabras con postura, tres razones comprobadas y una objeción respondida. | 📝 ficha (por desarrollar) |
-| 7 | [0260 · Artículo científico: estructura IMRyD](../classes/0260/README.md) | Esquema IMRyD de un estudio imaginario o real, con una oración que resuma cada sección. | 📝 ficha (por desarrollar) |
-| 8 | [0261 · Reseña de libro](../classes/0261/README.md) | Reseña de 500 palabras con criterio explícito de valoración y ejemplos citados. | 📝 ficha (por desarrollar) |
-| 9 | [0262 · Texto de no ficción narrativa](../classes/0262/README.md) | Texto narrativo de 1.000 palabras con tabla de verificación que enlaza cada afirmación con su fuente. | 📝 ficha (por desarrollar) |
-| 10 | [0263 · Ensayo visual y fotoensayo](../classes/0263/README.md) | Fotoensayo de 6 a 10 imágenes con secuencia justificada, pies de foto y registro de permisos. | 📝 ficha (por desarrollar) |
-| 11 | [0264 · Citas, referencias y bibliografía](../classes/0264/README.md) | Cinco citas correctas, dos paráfrasis atribuidas y una bibliografía coherente con ellas. | 📝 ficha (por desarrollar) |
-| 12 | [0265 · Estilos de citación: APA, Chicago, MLA, Vancouver](../classes/0265/README.md) | Tabla con una misma fuente referenciada en los cuatro estilos y una lista de diferencias. | 📝 ficha (por desarrollar) |
-| 13 | [0266 · Notas al pie y aparato crítico](../classes/0266/README.md) | Texto con diez notas clasificadas por función y comprobación de numeración y remisiones. | 📝 ficha (por desarrollar) |
-| 14 | [0267 · Escribir una propuesta de libro de no ficción](../classes/0267/README.md) | Propuesta de 5 a 8 páginas con sinopsis, público, comparables, índice comentado y capítulo de muestra. | 📝 ficha (por desarrollar) |
-| 15 | [0268 · Edición de no ficción: verificación y estructura](../classes/0268/README.md) | Informe de edición de una página con mapa de estructura y lista de verificación de datos. | 📝 ficha (por desarrollar) |
-| 16 | [0269 · Proyecto: ensayo de 3.000 palabras con aparato crítico](../classes/0269/README.md) | Ensayo final de 3.000 palabras, bibliografía, ficha de fuentes y declaración de procedencia. | 📝 ficha (por desarrollar) |
+| 1 | [0254 · Qué es un artículo y qué es un ensayo](../classes/0254/README.md) | Cuadro comparativo propio de artículo y ensayo con dos textos reales clasificados y justificados. | ✅ desarrollada |
+| 2 | [0255 · Tesis, argumento y estructura](../classes/0255/README.md) | Una tesis en una frase, esquema de argumento con tres razones y una objeción prevista. | ✅ desarrollada |
+| 3 | [0256 · Ensayo personal](../classes/0256/README.md) | Ensayo personal de 800 palabras con anécdota, giro reflexivo y cierre que generalice. | ✅ desarrollada |
+| 4 | [0257 · Ensayo crítico y académico](../classes/0257/README.md) | Ensayo breve con pregunta de investigación, estado de la cuestión en un párrafo y análisis citado. | ✅ desarrollada |
+| 5 | [0258 · Artículo de divulgación](../classes/0258/README.md) | Artículo de 700 palabras que traduce una fuente técnica, con glosario de términos y revisión de un lector no experto. | ✅ desarrollada |
+| 6 | [0259 · Artículo de opinión](../classes/0259/README.md) | Artículo de opinión de 600 palabras con postura, tres razones comprobadas y una objeción respondida. | ✅ desarrollada |
+| 7 | [0260 · Artículo científico: estructura IMRyD](../classes/0260/README.md) | Esquema IMRyD de un estudio imaginario o real, con una oración que resuma cada sección. | ✅ desarrollada |
+| 8 | [0261 · Reseña de libro](../classes/0261/README.md) | Reseña de 500 palabras con criterio explícito de valoración y ejemplos citados. | ✅ desarrollada |
+| 9 | [0262 · Texto de no ficción narrativa](../classes/0262/README.md) | Texto narrativo de 1.000 palabras con tabla de verificación que enlaza cada afirmación con su fuente. | ✅ desarrollada |
+| 10 | [0263 · Ensayo visual y fotoensayo](../classes/0263/README.md) | Fotoensayo de 6 a 10 imágenes con secuencia justificada, pies de foto y registro de permisos. | ✅ desarrollada |
+| 11 | [0264 · Citas, referencias y bibliografía](../classes/0264/README.md) | Cinco citas correctas, dos paráfrasis atribuidas y una bibliografía coherente con ellas. | ✅ desarrollada |
+| 12 | [0265 · Estilos de citación: APA, Chicago, MLA, Vancouver](../classes/0265/README.md) | Tabla con una misma fuente referenciada en los cuatro estilos y una lista de diferencias. | ✅ desarrollada |
+| 13 | [0266 · Notas al pie y aparato crítico](../classes/0266/README.md) | Texto con diez notas clasificadas por función y comprobación de numeración y remisiones. | ✅ desarrollada |
+| 14 | [0267 · Escribir una propuesta de libro de no ficción](../classes/0267/README.md) | Propuesta de 5 a 8 páginas con sinopsis, público, comparables, índice comentado y capítulo de muestra. | ✅ desarrollada |
+| 15 | [0268 · Edición de no ficción: verificación y estructura](../classes/0268/README.md) | Informe de edición de una página con mapa de estructura y lista de verificación de datos. | ✅ desarrollada |
+| 16 | [0269 · Proyecto: ensayo de 3.000 palabras con aparato crítico](../classes/0269/README.md) | Ensayo final de 3.000 palabras, bibliografía, ficha de fuentes y declaración de procedencia. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Qué es un artículo y qué es un ensayo
 
