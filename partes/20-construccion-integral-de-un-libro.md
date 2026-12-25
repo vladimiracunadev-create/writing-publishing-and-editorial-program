@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-20%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-23-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-46-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-20%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-23-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-46-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -63,33 +63,33 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0435 · Anatomía del libro: partes y paratextos](../classes/0435/README.md) | Esquema anotado de un libro real con cada parte y su función. | 📝 ficha (por desarrollar) |
-| 2 | [0436 · De la idea al manuscrito final](../classes/0436/README.md) | Manuscrito congelado con registro de versiones y fecha de cierre. | 📝 ficha (por desarrollar) |
-| 3 | [0437 · Estructura de un libro de ficción](../classes/0437/README.md) | Plano estructural de una obra de ficción con partes, capítulos y justificación. | 📝 ficha (por desarrollar) |
-| 4 | [0438 · Estructura de un libro de no ficción](../classes/0438/README.md) | Esquema de capítulos de un libro de no ficción con el itinerario del lector. | 📝 ficha (por desarrollar) |
-| 5 | [0439 · Portada, contraportada y solapas](../classes/0439/README.md) | Textos de portada, contraportada y solapas redactados y revisados. | 📝 ficha (por desarrollar) |
-| 6 | [0440 · Páginas preliminares: portada, legales, dedicatoria](../classes/0440/README.md) | Bloque de preliminares completo con página de derechos y créditos. | 📝 ficha (por desarrollar) |
-| 7 | [0441 · Índice, tabla de contenido y paginación](../classes/0441/README.md) | Tabla de contenido con paginación y muestra de índice analítico. | 📝 ficha (por desarrollar) |
-| 8 | [0442 · Prólogo, introducción, epílogo y notas](../classes/0442/README.md) | Textos de marco y sistema de notas elegido y justificado. | 📝 ficha (por desarrollar) |
-| 9 | [0443 · Bibliografía, glosario y apéndices](../classes/0443/README.md) | Bibliografía normalizada, glosario y al menos un apéndice integrados al libro. | 📝 ficha (por desarrollar) |
-| 10 | [0444 · Tamaño, formato y papel](../classes/0444/README.md) | Ficha técnica con formato, papel, encuadernación y razones de cada elección. | 📝 ficha (por desarrollar) |
-| 11 | [0445 · Maquetación: mancha, márgenes y retícula](../classes/0445/README.md) | Maqueta de dos páginas enfrentadas con medidas de mancha y márgenes. | 📝 ficha (por desarrollar) |
-| 12 | [0446 · Jerarquía tipográfica interior](../classes/0446/README.md) | Hoja de estilos tipográficos aplicada a un capítulo de muestra. | 📝 ficha (por desarrollar) |
-| 13 | [0447 · Ilustraciones, figuras y permisos](../classes/0447/README.md) | Tabla de ilustraciones con fuente, licencia, resolución y crédito. | 📝 ficha (por desarrollar) |
-| 14 | [0448 · Diseño de cubierta](../classes/0448/README.md) | Boceto de cubierta con medidas, lomo y justificación de decisiones. | 📝 ficha (por desarrollar) |
-| 15 | [0449 · Cubierta: briefing con el diseñador](../classes/0449/README.md) | Briefing escrito de cubierta con referentes, textos, plazos y condiciones. | 📝 ficha (por desarrollar) |
-| 16 | [0450 · Pruebas de color y ploteado](../classes/0450/README.md) | Informe de prueba de color con diferencias detectadas y decisión tomada. | 📝 ficha (por desarrollar) |
-| 17 | [0451 · Originales para imprenta: PDF/X](../classes/0451/README.md) | PDF/X de interior y cubierta con informe de verificación previa. | 📝 ficha (por desarrollar) |
-| 18 | [0452 · Archivos digitales: EPUB y PDF](../classes/0452/README.md) | EPUB y PDF del mismo capítulo con notas de diferencias y problemas. | 📝 ficha (por desarrollar) |
-| 19 | [0453 · Ficha del libro y metadatos](../classes/0453/README.md) | Ficha completa del libro con sinopsis, categorías y palabras clave. | 📝 ficha (por desarrollar) |
-| 20 | [0454 · ISBN y depósito legal](../classes/0454/README.md) | Registro de identificadores y trámites con fechas, responsables y país aplicable. | 📝 ficha (por desarrollar) |
-| 21 | [0455 · Dossier de producción](../classes/0455/README.md) | Dossier de producción completo con especificaciones, archivos y calendario. | 📝 ficha (por desarrollar) |
-| 22 | [0456 · Lista de verificación final antes de publicar](../classes/0456/README.md) | Lista de verificación firmada con fecha, versión y responsable de cada control. | 📝 ficha (por desarrollar) |
-| 23 | [0457 · Proyecto: maqueta completa de un libro](../classes/0457/README.md) | Maqueta completa con PDF, cubierta, ficha, dossier, lista de verificación y declaración de IA. | 📝 ficha (por desarrollar) |
+| 1 | [0435 · Anatomía del libro: partes y paratextos](../classes/0435/README.md) | Esquema anotado de un libro real con cada parte y su función. | ✅ desarrollada |
+| 2 | [0436 · De la idea al manuscrito final](../classes/0436/README.md) | Manuscrito congelado con registro de versiones y fecha de cierre. | ✅ desarrollada |
+| 3 | [0437 · Estructura de un libro de ficción](../classes/0437/README.md) | Plano estructural de una obra de ficción con partes, capítulos y justificación. | ✅ desarrollada |
+| 4 | [0438 · Estructura de un libro de no ficción](../classes/0438/README.md) | Esquema de capítulos de un libro de no ficción con el itinerario del lector. | ✅ desarrollada |
+| 5 | [0439 · Portada, contraportada y solapas](../classes/0439/README.md) | Textos de portada, contraportada y solapas redactados y revisados. | ✅ desarrollada |
+| 6 | [0440 · Páginas preliminares: portada, legales, dedicatoria](../classes/0440/README.md) | Bloque de preliminares completo con página de derechos y créditos. | ✅ desarrollada |
+| 7 | [0441 · Índice, tabla de contenido y paginación](../classes/0441/README.md) | Tabla de contenido con paginación y muestra de índice analítico. | ✅ desarrollada |
+| 8 | [0442 · Prólogo, introducción, epílogo y notas](../classes/0442/README.md) | Textos de marco y sistema de notas elegido y justificado. | ✅ desarrollada |
+| 9 | [0443 · Bibliografía, glosario y apéndices](../classes/0443/README.md) | Bibliografía normalizada, glosario y al menos un apéndice integrados al libro. | ✅ desarrollada |
+| 10 | [0444 · Tamaño, formato y papel](../classes/0444/README.md) | Ficha técnica con formato, papel, encuadernación y razones de cada elección. | ✅ desarrollada |
+| 11 | [0445 · Maquetación: mancha, márgenes y retícula](../classes/0445/README.md) | Maqueta de dos páginas enfrentadas con medidas de mancha y márgenes. | ✅ desarrollada |
+| 12 | [0446 · Jerarquía tipográfica interior](../classes/0446/README.md) | Hoja de estilos tipográficos aplicada a un capítulo de muestra. | ✅ desarrollada |
+| 13 | [0447 · Ilustraciones, figuras y permisos](../classes/0447/README.md) | Tabla de ilustraciones con fuente, licencia, resolución y crédito. | ✅ desarrollada |
+| 14 | [0448 · Diseño de cubierta](../classes/0448/README.md) | Boceto de cubierta con medidas, lomo y justificación de decisiones. | ✅ desarrollada |
+| 15 | [0449 · Cubierta: briefing con el diseñador](../classes/0449/README.md) | Briefing escrito de cubierta con referentes, textos, plazos y condiciones. | ✅ desarrollada |
+| 16 | [0450 · Pruebas de color y ploteado](../classes/0450/README.md) | Informe de prueba de color con diferencias detectadas y decisión tomada. | ✅ desarrollada |
+| 17 | [0451 · Originales para imprenta: PDF/X](../classes/0451/README.md) | PDF/X de interior y cubierta con informe de verificación previa. | ✅ desarrollada |
+| 18 | [0452 · Archivos digitales: EPUB y PDF](../classes/0452/README.md) | EPUB y PDF del mismo capítulo con notas de diferencias y problemas. | ✅ desarrollada |
+| 19 | [0453 · Ficha del libro y metadatos](../classes/0453/README.md) | Ficha completa del libro con sinopsis, categorías y palabras clave. | ✅ desarrollada |
+| 20 | [0454 · ISBN y depósito legal](../classes/0454/README.md) | Registro de identificadores y trámites con fechas, responsables y país aplicable. | ✅ desarrollada |
+| 21 | [0455 · Dossier de producción](../classes/0455/README.md) | Dossier de producción completo con especificaciones, archivos y calendario. | ✅ desarrollada |
+| 22 | [0456 · Lista de verificación final antes de publicar](../classes/0456/README.md) | Lista de verificación firmada con fecha, versión y responsable de cada control. | ✅ desarrollada |
+| 23 | [0457 · Proyecto: maqueta completa de un libro](../classes/0457/README.md) | Maqueta completa con PDF, cubierta, ficha, dossier, lista de verificación y declaración de IA. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Anatomía del libro: partes y paratextos
 
