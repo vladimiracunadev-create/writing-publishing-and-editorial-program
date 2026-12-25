@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-17%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-18-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-36-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-17%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-18-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-36-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,28 +67,28 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0363 · Qué es la voz y cómo se encuentra](../classes/0363/README.md) | Dos páginas propias analizadas con una lista de tus diez decisiones de voz más repetidas. | 📝 ficha (por desarrollar) |
-| 2 | [0364 · Estilo: sintaxis, léxico y música de la prosa](../classes/0364/README.md) | Un párrafo tuyo reescrito en tres versiones de ritmo distinto, con notas de lo que cambia. | 📝 ficha (por desarrollar) |
-| 3 | [0365 · Influencias y diálogo con la tradición](../classes/0365/README.md) | Mapa de cinco influencias con un rasgo concreto heredado y otro deliberadamente distinto en cada una. | 📝 ficha (por desarrollar) |
-| 4 | [0366 · Obsesiones temáticas y proyecto de obra](../classes/0366/README.md) | Memoria de proyecto de una página con temas, formas, extensión prevista y calendario realista. | 📝 ficha (por desarrollar) |
-| 5 | [0367 · Escribir un libro de principio a fin](../classes/0367/README.md) | Plan de libro con índice provisional, metas semanales y primer tramo del borrador completado. | 📝 ficha (por desarrollar) |
-| 6 | [0368 · Disciplina de proyecto largo](../classes/0368/README.md) | Registro de dos semanas de escritura con horario, avance, obstáculos y un ajuste de rutina. | 📝 ficha (por desarrollar) |
-| 7 | [0369 · Estructuras complejas y experimentación](../classes/0369/README.md) | Un relato breve en estructura no lineal, con un esquema que explica su lógica. | 📝 ficha (por desarrollar) |
-| 8 | [0370 · Autoficción y escritura del yo](../classes/0370/README.md) | Texto de dos páginas del yo con nota sobre qué se inventó, qué se calló y por qué. | 📝 ficha (por desarrollar) |
-| 9 | [0371 · Escritura colaborativa y coescritura](../classes/0371/README.md) | Acuerdo de coescritura de una página con reparto de tareas, decisiones, créditos y salida. | 📝 ficha (por desarrollar) |
-| 10 | [0372 · Escribir para series y universos](../classes/0372/README.md) | Biblia de serie con personajes, cronología, reglas del mundo y esquema de tres entregas. | 📝 ficha (por desarrollar) |
-| 11 | [0373 · Intertextualidad, cita y apropiación](../classes/0373/README.md) | Texto propio con tres formas de intertexto señaladas y fuentes citadas correctamente. | 📝 ficha (por desarrollar) |
-| 12 | [0374 · Revisión profunda del manuscrito](../classes/0374/README.md) | Carpeta de revisión con mapa de capítulos, lista de problemas por capa y versión corregida. | 📝 ficha (por desarrollar) |
-| 13 | [0375 · Talleres, residencias y comunidades de escritores](../classes/0375/README.md) | Ficha comparativa de tres talleres o comunidades con criterios de elección y una decisión justificada. | 📝 ficha (por desarrollar) |
-| 14 | [0376 · Concursos, convocatorias y becas](../classes/0376/README.md) | Calendario anual de envíos con bases resumidas de cinco convocatorias y cláusulas de derechos señaladas. | 📝 ficha (por desarrollar) |
-| 15 | [0377 · Cómo leer y usar una devolución editorial](../classes/0377/README.md) | Tabla de una devolución real o simulada con comentario, problema de fondo, decisión y cambio. | 📝 ficha (por desarrollar) |
-| 16 | [0378 · Gestionar el rechazo](../classes/0378/README.md) | Registro de envíos con respuestas, aprendizajes y un protocolo personal para tras un rechazo. | 📝 ficha (por desarrollar) |
-| 17 | [0379 · Escribir carta de presentación y sinopsis](../classes/0379/README.md) | Carta de una página, sinopsis de una página y resumen de una frase, listos para enviar. | 📝 ficha (por desarrollar) |
-| 18 | [0380 · Proyecto: manuscrito de 30 páginas con carpeta de revisión](../classes/0380/README.md) | Manuscrito de treinta páginas más carpeta con versiones, revisión, devolución, carta, sinopsis y declaración de IA. | 📝 ficha (por desarrollar) |
+| 1 | [0363 · Qué es la voz y cómo se encuentra](../classes/0363/README.md) | Dos páginas propias analizadas con una lista de tus diez decisiones de voz más repetidas. | ✅ desarrollada |
+| 2 | [0364 · Estilo: sintaxis, léxico y música de la prosa](../classes/0364/README.md) | Un párrafo tuyo reescrito en tres versiones de ritmo distinto, con notas de lo que cambia. | ✅ desarrollada |
+| 3 | [0365 · Influencias y diálogo con la tradición](../classes/0365/README.md) | Mapa de cinco influencias con un rasgo concreto heredado y otro deliberadamente distinto en cada una. | ✅ desarrollada |
+| 4 | [0366 · Obsesiones temáticas y proyecto de obra](../classes/0366/README.md) | Memoria de proyecto de una página con temas, formas, extensión prevista y calendario realista. | ✅ desarrollada |
+| 5 | [0367 · Escribir un libro de principio a fin](../classes/0367/README.md) | Plan de libro con índice provisional, metas semanales y primer tramo del borrador completado. | ✅ desarrollada |
+| 6 | [0368 · Disciplina de proyecto largo](../classes/0368/README.md) | Registro de dos semanas de escritura con horario, avance, obstáculos y un ajuste de rutina. | ✅ desarrollada |
+| 7 | [0369 · Estructuras complejas y experimentación](../classes/0369/README.md) | Un relato breve en estructura no lineal, con un esquema que explica su lógica. | ✅ desarrollada |
+| 8 | [0370 · Autoficción y escritura del yo](../classes/0370/README.md) | Texto de dos páginas del yo con nota sobre qué se inventó, qué se calló y por qué. | ✅ desarrollada |
+| 9 | [0371 · Escritura colaborativa y coescritura](../classes/0371/README.md) | Acuerdo de coescritura de una página con reparto de tareas, decisiones, créditos y salida. | ✅ desarrollada |
+| 10 | [0372 · Escribir para series y universos](../classes/0372/README.md) | Biblia de serie con personajes, cronología, reglas del mundo y esquema de tres entregas. | ✅ desarrollada |
+| 11 | [0373 · Intertextualidad, cita y apropiación](../classes/0373/README.md) | Texto propio con tres formas de intertexto señaladas y fuentes citadas correctamente. | ✅ desarrollada |
+| 12 | [0374 · Revisión profunda del manuscrito](../classes/0374/README.md) | Carpeta de revisión con mapa de capítulos, lista de problemas por capa y versión corregida. | ✅ desarrollada |
+| 13 | [0375 · Talleres, residencias y comunidades de escritores](../classes/0375/README.md) | Ficha comparativa de tres talleres o comunidades con criterios de elección y una decisión justificada. | ✅ desarrollada |
+| 14 | [0376 · Concursos, convocatorias y becas](../classes/0376/README.md) | Calendario anual de envíos con bases resumidas de cinco convocatorias y cláusulas de derechos señaladas. | ✅ desarrollada |
+| 15 | [0377 · Cómo leer y usar una devolución editorial](../classes/0377/README.md) | Tabla de una devolución real o simulada con comentario, problema de fondo, decisión y cambio. | ✅ desarrollada |
+| 16 | [0378 · Gestionar el rechazo](../classes/0378/README.md) | Registro de envíos con respuestas, aprendizajes y un protocolo personal para tras un rechazo. | ✅ desarrollada |
+| 17 | [0379 · Escribir carta de presentación y sinopsis](../classes/0379/README.md) | Carta de una página, sinopsis de una página y resumen de una frase, listos para enviar. | ✅ desarrollada |
+| 18 | [0380 · Proyecto: manuscrito de 30 páginas con carpeta de revisión](../classes/0380/README.md) | Manuscrito de treinta páginas más carpeta con versiones, revisión, devolución, carta, sinopsis y declaración de IA. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Qué es la voz y cómo se encuentra
 
