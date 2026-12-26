@@ -11,7 +11,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y 
 - El glosario enlaza cada término con su bloque y sus clases.
 
 ### Contenido
-- **759 clases desarrolladas** (bloques 01 a 33), cada una con al menos 5.000 palabras, ejemplo guiado, práctica, ejercicios, autoevaluación, evidencia, fuentes y figuras SVG. Fuente en `data/clases/`, validada por `scripts/clases.py`.
+- **777 clases desarrolladas** (bloques 01 a 34), cada una con al menos 5.000 palabras, ejemplo guiado, práctica, ejercicios, autoevaluación, evidencia, fuentes y figuras SVG. Fuente en `data/clases/`, validada por `scripts/clases.py`.
 - Fichas y clases de Affinity Publisher y Sigil actualizadas (consulta del 2026-12-25).
 
 ### Pendiente

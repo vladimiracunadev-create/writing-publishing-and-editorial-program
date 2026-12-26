@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-34%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-18-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-36-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-34%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-18-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-36-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,28 +67,28 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [34.01 · Cognición de la lectura](../classes/34/01/README.md) | Esquema propio del proceso de lectura con un ejemplo en cada paso | 📝 ficha (por desarrollar) |
-| 2 | [34.02 · Atención, memoria y comprensión](../classes/34/02/README.md) | Análisis de un capítulo con puntos donde la carga de memoria es alta y propuestas de ayuda | 📝 ficha (por desarrollar) |
-| 3 | [34.03 · Emoción y empatía en la lectura](../classes/34/03/README.md) | Registro de tres lecturas con emociones sentidas, causa en el texto y reflexión | 📝 ficha (por desarrollar) |
-| 4 | [34.04 · Motivación y hábito lector](../classes/34/04/README.md) | Plan de fomento de hábito lector para un perfil concreto con tres acciones medibles | 📝 ficha (por desarrollar) |
-| 5 | [34.05 · Lectura infantil y desarrollo](../classes/34/05/README.md) | Ficha de análisis de un libro infantil con edad objetivo, recursos y justificación | 📝 ficha (por desarrollar) |
-| 6 | [34.06 · Lectura adolescente](../classes/34/06/README.md) | Informe breve sobre prácticas lectoras de adolescentes con tres entrevistas o fuentes | 📝 ficha (por desarrollar) |
-| 7 | [34.07 · Lectura adulta y de por vida](../classes/34/07/README.md) | Mapa de momentos de lectura adulta con necesidades editoriales de cada uno | 📝 ficha (por desarrollar) |
-| 8 | [34.08 · Neurodiversidad y lectura](../classes/34/08/README.md) | Lista de verificación editorial para lectores neurodivergentes aplicada a un libro | 📝 ficha (por desarrollar) |
-| 9 | [34.09 · Decisión de compra: portada, título y sinopsis](../classes/34/09/README.md) | Análisis comparativo de tres portadas y sinopsis con la promesa de cada una | 📝 ficha (por desarrollar) |
-| 10 | [34.10 · Gustos, identidad y comunidad lectora](../classes/34/10/README.md) | Mapa de comunidades lectoras de un género con espacios, rituales y lenguaje propio | 📝 ficha (por desarrollar) |
-| 11 | [34.11 · Lectura social: reseñas y recomendaciones](../classes/34/11/README.md) | Análisis de veinte reseñas de un libro con tipos de argumento y sesgos | 📝 ficha (por desarrollar) |
-| 12 | [34.12 · Fatiga y abandono de lectura](../classes/34/12/README.md) | Diagnóstico de un posible punto de abandono en un libro con propuesta de ajuste | 📝 ficha (por desarrollar) |
-| 13 | [34.13 · Lectura digital: atención y pantallas](../classes/34/13/README.md) | Comparación de una misma lectura en dos soportes con notas de atención y comprensión | 📝 ficha (por desarrollar) |
-| 14 | [34.14 · Bibliotecas, escuela y mediación lectora](../classes/34/14/README.md) | Propuesta de actividad de mediación lectora con objetivo, público y forma de evaluar | 📝 ficha (por desarrollar) |
-| 15 | [34.15 · Investigación de lectores y encuestas](../classes/34/15/README.md) | Encuesta diseñada y probada con diez participantes y análisis simple de resultados | 📝 ficha (por desarrollar) |
-| 16 | [34.16 · Perfil de lector: personas objetivo](../classes/34/16/README.md) | Dos perfiles de lector con evidencia de apoyo y supuestos marcados | 📝 ficha (por desarrollar) |
-| 17 | [34.17 · Pruebas con lectores y grupos de enfoque](../classes/34/17/README.md) | Protocolo de prueba con guía de moderación, consentimiento y registro de hallazgos | 📝 ficha (por desarrollar) |
-| 18 | [34.18 · Proyecto: estudio de lector para un título](../classes/34/18/README.md) | Informe de estudio de lector con datos, perfiles, recomendaciones y limitaciones | 📝 ficha (por desarrollar) |
+| 1 | [34.01 · Cognición de la lectura](../classes/34/01/README.md) | Esquema propio del proceso de lectura con un ejemplo en cada paso | ✅ desarrollada |
+| 2 | [34.02 · Atención, memoria y comprensión](../classes/34/02/README.md) | Análisis de un capítulo con puntos donde la carga de memoria es alta y propuestas de ayuda | ✅ desarrollada |
+| 3 | [34.03 · Emoción y empatía en la lectura](../classes/34/03/README.md) | Registro de tres lecturas con emociones sentidas, causa en el texto y reflexión | ✅ desarrollada |
+| 4 | [34.04 · Motivación y hábito lector](../classes/34/04/README.md) | Plan de fomento de hábito lector para un perfil concreto con tres acciones medibles | ✅ desarrollada |
+| 5 | [34.05 · Lectura infantil y desarrollo](../classes/34/05/README.md) | Ficha de análisis de un libro infantil con edad objetivo, recursos y justificación | ✅ desarrollada |
+| 6 | [34.06 · Lectura adolescente](../classes/34/06/README.md) | Informe breve sobre prácticas lectoras de adolescentes con tres entrevistas o fuentes | ✅ desarrollada |
+| 7 | [34.07 · Lectura adulta y de por vida](../classes/34/07/README.md) | Mapa de momentos de lectura adulta con necesidades editoriales de cada uno | ✅ desarrollada |
+| 8 | [34.08 · Neurodiversidad y lectura](../classes/34/08/README.md) | Lista de verificación editorial para lectores neurodivergentes aplicada a un libro | ✅ desarrollada |
+| 9 | [34.09 · Decisión de compra: portada, título y sinopsis](../classes/34/09/README.md) | Análisis comparativo de tres portadas y sinopsis con la promesa de cada una | ✅ desarrollada |
+| 10 | [34.10 · Gustos, identidad y comunidad lectora](../classes/34/10/README.md) | Mapa de comunidades lectoras de un género con espacios, rituales y lenguaje propio | ✅ desarrollada |
+| 11 | [34.11 · Lectura social: reseñas y recomendaciones](../classes/34/11/README.md) | Análisis de veinte reseñas de un libro con tipos de argumento y sesgos | ✅ desarrollada |
+| 12 | [34.12 · Fatiga y abandono de lectura](../classes/34/12/README.md) | Diagnóstico de un posible punto de abandono en un libro con propuesta de ajuste | ✅ desarrollada |
+| 13 | [34.13 · Lectura digital: atención y pantallas](../classes/34/13/README.md) | Comparación de una misma lectura en dos soportes con notas de atención y comprensión | ✅ desarrollada |
+| 14 | [34.14 · Bibliotecas, escuela y mediación lectora](../classes/34/14/README.md) | Propuesta de actividad de mediación lectora con objetivo, público y forma de evaluar | ✅ desarrollada |
+| 15 | [34.15 · Investigación de lectores y encuestas](../classes/34/15/README.md) | Encuesta diseñada y probada con diez participantes y análisis simple de resultados | ✅ desarrollada |
+| 16 | [34.16 · Perfil de lector: personas objetivo](../classes/34/16/README.md) | Dos perfiles de lector con evidencia de apoyo y supuestos marcados | ✅ desarrollada |
+| 17 | [34.17 · Pruebas con lectores y grupos de enfoque](../classes/34/17/README.md) | Protocolo de prueba con guía de moderación, consentimiento y registro de hallazgos | ✅ desarrollada |
+| 18 | [34.18 · Proyecto: estudio de lector para un título](../classes/34/18/README.md) | Informe de estudio de lector con datos, perfiles, recomendaciones y limitaciones | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Cognición de la lectura
 
