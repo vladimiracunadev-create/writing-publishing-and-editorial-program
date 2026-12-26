@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-31%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-20-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-40-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-31%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-20-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-40-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,30 +65,30 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [31.01 · Traducción literaria: panorama y oficio](../classes/31/01/README.md) | Comparación comentada de un fragmento con dos traducciones publicadas, con tres decisiones analizadas | 📝 ficha (por desarrollar) |
-| 2 | [31.02 · Traducir ficción](../classes/31/02/README.md) | Traducción de dos páginas de ficción con nota breve sobre voz, registro y soluciones elegidas | 📝 ficha (por desarrollar) |
-| 3 | [31.03 · Traducir no ficción y textos técnicos](../classes/31/03/README.md) | Glosario terminológico de veinte términos con fuente y traducción de un párrafo técnico | 📝 ficha (por desarrollar) |
-| 4 | [31.04 · Revisión de traducción y cotejo](../classes/31/04/README.md) | Informe de cotejo de un capítulo con errores clasificados y propuestas de corrección | 📝 ficha (por desarrollar) |
-| 5 | [31.05 · Traducción y derechos: licencias y contratos](../classes/31/05/README.md) | Resumen anotado de un contrato de traducción modelo con cláusulas clave y dudas para asesoría | 📝 ficha (por desarrollar) |
-| 6 | [31.06 · Cómo vender derechos de traducción](../classes/31/06/README.md) | Dossier de venta de derechos de un título con sinopsis, muestra, ficha de derechos y lista de destinatarios | 📝 ficha (por desarrollar) |
-| 7 | [31.07 · Ferias internacionales de derechos](../classes/31/07/README.md) | Plan de participación en una feria con agenda de citas, fichas de título y seguimiento | 📝 ficha (por desarrollar) |
-| 8 | [31.08 · Localización de libros: más allá de traducir](../classes/31/08/README.md) | Lista de elementos localizables de un libro con decisión de adaptar o mantener y su razón | 📝 ficha (por desarrollar) |
-| 9 | [31.09 · Tipografía multilingüe y codificación Unicode](../classes/31/09/README.md) | Prueba de un archivo con caracteres de seis idiomas, con fuentes verificadas y fallos corregidos | 📝 ficha (por desarrollar) |
-| 10 | [31.10 · Escrituras de derecha a izquierda (RTL)](../classes/31/10/README.md) | Maqueta de una página bilingüe con texto RTL y LTR, con revisión de dirección y puntuación | 📝 ficha (por desarrollar) |
-| 11 | [31.11 · Escrituras CJK](../classes/31/11/README.md) | Ficha técnica de los requisitos de maquetación de un idioma CJK, con fuentes, dirección y saltos de línea | 📝 ficha (por desarrollar) |
-| 12 | [31.12 · Idiomas con alfabetos no latinos](../classes/31/12/README.md) | Guía de transliteración para un idioma con tabla de equivalencias y ejemplos de nombres | 📝 ficha (por desarrollar) |
-| 13 | [31.13 · Metadatos y precios internacionales](../classes/31/13/README.md) | Tabla de edición por territorio con ISBN, idioma, moneda, precio, derechos y fecha de salida | 📝 ficha (por desarrollar) |
-| 14 | [31.14 · Subtitulado y adaptación cultural](../classes/31/14/README.md) | Subtitulado de un clip de un minuto con criterios de síntesis y una lista de adaptaciones culturales | 📝 ficha (por desarrollar) |
-| 15 | [31.15 · Traducción asistida (TAO) y memorias de traducción](../classes/31/15/README.md) | Memoria y glosario construidos a partir de un texto de dos mil palabras, con informe de repeticiones | 📝 ficha (por desarrollar) |
-| 16 | [31.16 · Traducción con IA: límites y revisión humana](../classes/31/16/README.md) | Informe de revisión de un borrador automático con errores clasificados y declaración de uso de IA | 📝 ficha (por desarrollar) |
-| 17 | [31.17 · Ética de la traducción: fidelidad y visibilidad del traductor](../classes/31/17/README.md) | Texto de una página con posición razonada sobre una decisión ética de traducción y sus alternativas | 📝 ficha (por desarrollar) |
-| 18 | [31.18 · Mercados y territorios editoriales](../classes/31/18/README.md) | Análisis comparado de tres mercados para un título con fuentes y decisión justificada | 📝 ficha (por desarrollar) |
-| 19 | [31.19 · Proyecto: dossier de localización](../classes/31/19/README.md) | Dossier de localización de un título con mercado, glosario, tipografía, metadatos, derechos y calendario | 📝 ficha (por desarrollar) |
-| 20 | [31.20 · Simulador: lanzar un título en tres idiomas](../classes/31/20/README.md) | Plan de lanzamiento en tres idiomas con calendario, presupuesto, derechos, metadatos y riesgos | 📝 ficha (por desarrollar) |
+| 1 | [31.01 · Traducción literaria: panorama y oficio](../classes/31/01/README.md) | Comparación comentada de un fragmento con dos traducciones publicadas, con tres decisiones analizadas | ✅ desarrollada |
+| 2 | [31.02 · Traducir ficción](../classes/31/02/README.md) | Traducción de dos páginas de ficción con nota breve sobre voz, registro y soluciones elegidas | ✅ desarrollada |
+| 3 | [31.03 · Traducir no ficción y textos técnicos](../classes/31/03/README.md) | Glosario terminológico de veinte términos con fuente y traducción de un párrafo técnico | ✅ desarrollada |
+| 4 | [31.04 · Revisión de traducción y cotejo](../classes/31/04/README.md) | Informe de cotejo de un capítulo con errores clasificados y propuestas de corrección | ✅ desarrollada |
+| 5 | [31.05 · Traducción y derechos: licencias y contratos](../classes/31/05/README.md) | Resumen anotado de un contrato de traducción modelo con cláusulas clave y dudas para asesoría | ✅ desarrollada |
+| 6 | [31.06 · Cómo vender derechos de traducción](../classes/31/06/README.md) | Dossier de venta de derechos de un título con sinopsis, muestra, ficha de derechos y lista de destinatarios | ✅ desarrollada |
+| 7 | [31.07 · Ferias internacionales de derechos](../classes/31/07/README.md) | Plan de participación en una feria con agenda de citas, fichas de título y seguimiento | ✅ desarrollada |
+| 8 | [31.08 · Localización de libros: más allá de traducir](../classes/31/08/README.md) | Lista de elementos localizables de un libro con decisión de adaptar o mantener y su razón | ✅ desarrollada |
+| 9 | [31.09 · Tipografía multilingüe y codificación Unicode](../classes/31/09/README.md) | Prueba de un archivo con caracteres de seis idiomas, con fuentes verificadas y fallos corregidos | ✅ desarrollada |
+| 10 | [31.10 · Escrituras de derecha a izquierda (RTL)](../classes/31/10/README.md) | Maqueta de una página bilingüe con texto RTL y LTR, con revisión de dirección y puntuación | ✅ desarrollada |
+| 11 | [31.11 · Escrituras CJK](../classes/31/11/README.md) | Ficha técnica de los requisitos de maquetación de un idioma CJK, con fuentes, dirección y saltos de línea | ✅ desarrollada |
+| 12 | [31.12 · Idiomas con alfabetos no latinos](../classes/31/12/README.md) | Guía de transliteración para un idioma con tabla de equivalencias y ejemplos de nombres | ✅ desarrollada |
+| 13 | [31.13 · Metadatos y precios internacionales](../classes/31/13/README.md) | Tabla de edición por territorio con ISBN, idioma, moneda, precio, derechos y fecha de salida | ✅ desarrollada |
+| 14 | [31.14 · Subtitulado y adaptación cultural](../classes/31/14/README.md) | Subtitulado de un clip de un minuto con criterios de síntesis y una lista de adaptaciones culturales | ✅ desarrollada |
+| 15 | [31.15 · Traducción asistida (TAO) y memorias de traducción](../classes/31/15/README.md) | Memoria y glosario construidos a partir de un texto de dos mil palabras, con informe de repeticiones | ✅ desarrollada |
+| 16 | [31.16 · Traducción con IA: límites y revisión humana](../classes/31/16/README.md) | Informe de revisión de un borrador automático con errores clasificados y declaración de uso de IA | ✅ desarrollada |
+| 17 | [31.17 · Ética de la traducción: fidelidad y visibilidad del traductor](../classes/31/17/README.md) | Texto de una página con posición razonada sobre una decisión ética de traducción y sus alternativas | ✅ desarrollada |
+| 18 | [31.18 · Mercados y territorios editoriales](../classes/31/18/README.md) | Análisis comparado de tres mercados para un título con fuentes y decisión justificada | ✅ desarrollada |
+| 19 | [31.19 · Proyecto: dossier de localización](../classes/31/19/README.md) | Dossier de localización de un título con mercado, glosario, tipografía, metadatos, derechos y calendario | ✅ desarrollada |
+| 20 | [31.20 · Simulador: lanzar un título en tres idiomas](../classes/31/20/README.md) | Plan de lanzamiento en tres idiomas con calendario, presupuesto, derechos, metadatos y riesgos | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Traducción literaria: panorama y oficio
 
