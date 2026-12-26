@@ -2,6 +2,15 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y [Versionado Semántico](https://semver.org/lang/es/). Mientras la versión sea `0.x`, la estructura puede cambiar entre entregas.
 
+## [Sin publicar]
+
+### Contenido
+- **583 clases desarrolladas** (bloques 01 a 25), cada una con al menos 5.000 palabras, ejemplo guiado, práctica, ejercicios, autoevaluación, evidencia, fuentes y figuras SVG. Fuente en `data/clases/`, validada por `scripts/clases.py`.
+- Fichas y clases de Affinity Publisher y Sigil actualizadas (consulta del 2026-12-25).
+
+### Pendiente
+- Las fuentes de las clases se citaron sin consultarlas; falta verificarlas y hacer una revisión experta.
+
 ## [0.1.0] — 2026-12-20
 Primera versión pública del programa.
 

@@ -260,7 +260,7 @@ python3 scripts/build_curriculum.py  # regenera clases, partes, datos y document
 - 🚫 asesoría legal, fiscal ni de inversión;
 - 🚫 una promesa de empleo o de ingresos;
 - 🚫 una colección de textos copiados: se estudian **mecanismos**, no voces;
-- 🚫 (todavía) un curso con cada clase desarrollada: es la versión **0.1.0**.
+- 🚫 (todavía) un curso completo: 583 de las 1.097 clases están desarrolladas (bloques 1 a 25); el resto son fichas.
 
 </td>
 </tr>
