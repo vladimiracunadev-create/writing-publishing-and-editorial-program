@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-30%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-24-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-48-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-30%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-24-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-48-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,34 +65,34 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [30.01 · Qué es una biblioteca y qué hace](../classes/30/01/README.md) | Esquema de las funciones de una biblioteca con un ejemplo real de cada una | 📝 ficha (por desarrollar) |
-| 2 | [30.02 · Tipos de bibliotecas y repositorios](../classes/30/02/README.md) | Cuadro comparativo de cinco tipos de bibliotecas según misión, público y colección | 📝 ficha (por desarrollar) |
-| 3 | [30.03 · Sistemas de clasificación: Dewey y CDU](../classes/30/03/README.md) | Tres libros clasificados con un número Dewey o CDU y su justificación | 📝 ficha (por desarrollar) |
-| 4 | [30.04 · Encabezamientos de materia y tesauros](../classes/30/04/README.md) | Lista de encabezamientos para cinco libros, con términos amplios y específicos relacionados | 📝 ficha (por desarrollar) |
-| 5 | [30.05 · Catalogación descriptiva: RDA e ISBD](../classes/30/05/README.md) | Descripción completa de un libro con fuente de cada dato y decisiones anotadas | 📝 ficha (por desarrollar) |
-| 6 | [30.06 · Registros MARC en la práctica](../classes/30/06/README.md) | Tres registros MARC completos y validados de libros de tu colección de práctica | 📝 ficha (por desarrollar) |
-| 7 | [30.07 · Control de autoridades](../classes/30/07/README.md) | Tres registros de autoridad con forma preferida, variantes y fuentes consultadas | 📝 ficha (por desarrollar) |
-| 8 | [30.08 · Catálogos en línea (OPAC) y descubrimiento](../classes/30/08/README.md) | Informe de uso de un OPAC real con diez búsquedas, resultados y problemas encontrados | 📝 ficha (por desarrollar) |
-| 9 | [30.09 · Colecciones: selección, desarrollo y expurgo](../classes/30/09/README.md) | Política de desarrollo de colecciones con criterios de selección y de expurgo | 📝 ficha (por desarrollar) |
-| 10 | [30.10 · Préstamo, circulación y derechos de acceso](../classes/30/10/README.md) | Política de préstamo con tipos de usuario, plazos y condiciones para material físico y digital | 📝 ficha (por desarrollar) |
-| 11 | [30.11 · Bibliotecas digitales y repositorios](../classes/30/11/README.md) | Ficha de política de un repositorio con metadatos, formatos aceptados y condiciones de acceso | 📝 ficha (por desarrollar) |
-| 12 | [30.12 · Depósito legal y bibliotecas nacionales](../classes/30/12/README.md) | Lista de comprobación de depósito legal para tu país, con fuentes oficiales y plazos | 📝 ficha (por desarrollar) |
-| 13 | [30.13 · Indexación de libros: índices analíticos](../classes/30/13/README.md) | Índice analítico de un capítulo con al menos treinta entradas y referencias cruzadas | 📝 ficha (por desarrollar) |
-| 14 | [30.14 · Indexación automática y asistida](../classes/30/14/README.md) | Comparación entre un índice automático y uno manual del mismo texto, con diferencias analizadas | 📝 ficha (por desarrollar) |
-| 15 | [30.15 · Archivística básica para editoriales](../classes/30/15/README.md) | Cuadro de clasificación y tabla de plazos de conservación para el archivo de una editorial | 📝 ficha (por desarrollar) |
-| 16 | [30.16 · Preservación física: conservación y restauración](../classes/30/16/README.md) | Plan de conservación preventiva de una colección pequeña con riesgos y medidas | 📝 ficha (por desarrollar) |
-| 17 | [30.17 · Preservación digital: formatos, migración y OAIS](../classes/30/17/README.md) | Plan de preservación digital con formatos, copias, verificación y calendario de migración | 📝 ficha (por desarrollar) |
-| 18 | [30.18 · Persistencia de enlaces y URN](../classes/30/18/README.md) | Auditoría de veinte enlaces de un documento, con estado, causa del fallo y alternativa persistente | 📝 ficha (por desarrollar) |
-| 19 | [30.19 · Gestión de fondos editoriales históricos](../classes/30/19/README.md) | Inventario de un fondo con criterios de valoración, estado de conservación y plan de acción | 📝 ficha (por desarrollar) |
-| 20 | [30.20 · Bibliotecas escolares y fomento lector](../classes/30/20/README.md) | Plan anual de una biblioteca escolar con colección, actividades y medición de uso | 📝 ficha (por desarrollar) |
-| 21 | [30.21 · Bibliotecas y editoriales: compras y licencias](../classes/30/21/README.md) | Dossier de oferta de una editorial para bibliotecas con catálogo, metadatos, precios y licencias | 📝 ficha (por desarrollar) |
-| 22 | [30.22 · Ética bibliotecaria: censura y libre acceso](../classes/30/22/README.md) | Protocolo de respuesta a una solicitud de retirada de un libro, con criterios y pasos | 📝 ficha (por desarrollar) |
-| 23 | [30.23 · Proyecto: catalogar una colección pequeña](../classes/30/23/README.md) | Catálogo en MARC de una colección pequeña, con autoridades y manual de decisiones | 📝 ficha (por desarrollar) |
-| 24 | [30.24 · Simulador: auditoría de un catálogo](../classes/30/24/README.md) | Informe de auditoría con muestra, errores por tipo, causas y plan de correcciones priorizado | 📝 ficha (por desarrollar) |
+| 1 | [30.01 · Qué es una biblioteca y qué hace](../classes/30/01/README.md) | Esquema de las funciones de una biblioteca con un ejemplo real de cada una | ✅ desarrollada |
+| 2 | [30.02 · Tipos de bibliotecas y repositorios](../classes/30/02/README.md) | Cuadro comparativo de cinco tipos de bibliotecas según misión, público y colección | ✅ desarrollada |
+| 3 | [30.03 · Sistemas de clasificación: Dewey y CDU](../classes/30/03/README.md) | Tres libros clasificados con un número Dewey o CDU y su justificación | ✅ desarrollada |
+| 4 | [30.04 · Encabezamientos de materia y tesauros](../classes/30/04/README.md) | Lista de encabezamientos para cinco libros, con términos amplios y específicos relacionados | ✅ desarrollada |
+| 5 | [30.05 · Catalogación descriptiva: RDA e ISBD](../classes/30/05/README.md) | Descripción completa de un libro con fuente de cada dato y decisiones anotadas | ✅ desarrollada |
+| 6 | [30.06 · Registros MARC en la práctica](../classes/30/06/README.md) | Tres registros MARC completos y validados de libros de tu colección de práctica | ✅ desarrollada |
+| 7 | [30.07 · Control de autoridades](../classes/30/07/README.md) | Tres registros de autoridad con forma preferida, variantes y fuentes consultadas | ✅ desarrollada |
+| 8 | [30.08 · Catálogos en línea (OPAC) y descubrimiento](../classes/30/08/README.md) | Informe de uso de un OPAC real con diez búsquedas, resultados y problemas encontrados | ✅ desarrollada |
+| 9 | [30.09 · Colecciones: selección, desarrollo y expurgo](../classes/30/09/README.md) | Política de desarrollo de colecciones con criterios de selección y de expurgo | ✅ desarrollada |
+| 10 | [30.10 · Préstamo, circulación y derechos de acceso](../classes/30/10/README.md) | Política de préstamo con tipos de usuario, plazos y condiciones para material físico y digital | ✅ desarrollada |
+| 11 | [30.11 · Bibliotecas digitales y repositorios](../classes/30/11/README.md) | Ficha de política de un repositorio con metadatos, formatos aceptados y condiciones de acceso | ✅ desarrollada |
+| 12 | [30.12 · Depósito legal y bibliotecas nacionales](../classes/30/12/README.md) | Lista de comprobación de depósito legal para tu país, con fuentes oficiales y plazos | ✅ desarrollada |
+| 13 | [30.13 · Indexación de libros: índices analíticos](../classes/30/13/README.md) | Índice analítico de un capítulo con al menos treinta entradas y referencias cruzadas | ✅ desarrollada |
+| 14 | [30.14 · Indexación automática y asistida](../classes/30/14/README.md) | Comparación entre un índice automático y uno manual del mismo texto, con diferencias analizadas | ✅ desarrollada |
+| 15 | [30.15 · Archivística básica para editoriales](../classes/30/15/README.md) | Cuadro de clasificación y tabla de plazos de conservación para el archivo de una editorial | ✅ desarrollada |
+| 16 | [30.16 · Preservación física: conservación y restauración](../classes/30/16/README.md) | Plan de conservación preventiva de una colección pequeña con riesgos y medidas | ✅ desarrollada |
+| 17 | [30.17 · Preservación digital: formatos, migración y OAIS](../classes/30/17/README.md) | Plan de preservación digital con formatos, copias, verificación y calendario de migración | ✅ desarrollada |
+| 18 | [30.18 · Persistencia de enlaces y URN](../classes/30/18/README.md) | Auditoría de veinte enlaces de un documento, con estado, causa del fallo y alternativa persistente | ✅ desarrollada |
+| 19 | [30.19 · Gestión de fondos editoriales históricos](../classes/30/19/README.md) | Inventario de un fondo con criterios de valoración, estado de conservación y plan de acción | ✅ desarrollada |
+| 20 | [30.20 · Bibliotecas escolares y fomento lector](../classes/30/20/README.md) | Plan anual de una biblioteca escolar con colección, actividades y medición de uso | ✅ desarrollada |
+| 21 | [30.21 · Bibliotecas y editoriales: compras y licencias](../classes/30/21/README.md) | Dossier de oferta de una editorial para bibliotecas con catálogo, metadatos, precios y licencias | ✅ desarrollada |
+| 22 | [30.22 · Ética bibliotecaria: censura y libre acceso](../classes/30/22/README.md) | Protocolo de respuesta a una solicitud de retirada de un libro, con criterios y pasos | ✅ desarrollada |
+| 23 | [30.23 · Proyecto: catalogar una colección pequeña](../classes/30/23/README.md) | Catálogo en MARC de una colección pequeña, con autoridades y manual de decisiones | ✅ desarrollada |
+| 24 | [30.24 · Simulador: auditoría de un catálogo](../classes/30/24/README.md) | Informe de auditoría con muestra, errores por tipo, causas y plan de correcciones priorizado | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Qué es una biblioteca y qué hace
 
