@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-32%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-26-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-52-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-32%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-26-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-52-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,36 +65,36 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [32.01 · IA y edición: panorama y vocabulario](../classes/32/01/README.md) | Glosario propio de quince términos con una definición simple y un ejemplo editorial de cada uno | 📝 ficha (por desarrollar) |
-| 2 | [32.02 · IA asistida vs generada](../classes/32/02/README.md) | Tabla que clasifica diez usos reales como asistencia o generación, con justificación | 📝 ficha (por desarrollar) |
-| 3 | [32.03 · Ideación con IA](../classes/32/03/README.md) | Sesión de ideación registrada con instrucciones, resultados, selección razonada y descartes | 📝 ficha (por desarrollar) |
-| 4 | [32.04 · Investigación con IA](../classes/32/04/README.md) | Informe que contrasta diez afirmaciones de una IA con fuentes primarias y señala las inexistentes | 📝 ficha (por desarrollar) |
-| 5 | [32.05 · Consistencia con IA](../classes/32/05/README.md) | Informe de consistencia de un texto largo con hallazgos confirmados y falsos positivos | 📝 ficha (por desarrollar) |
-| 6 | [32.06 · Análisis semántico con IA](../classes/32/06/README.md) | Mapa temático de un texto generado con IA y contrastado con una lectura humana | 📝 ficha (por desarrollar) |
-| 7 | [32.07 · Corrección asistida](../classes/32/07/README.md) | Corrección de una página con registro de cada sugerencia aceptada, rechazada y su motivo | 📝 ficha (por desarrollar) |
-| 8 | [32.08 · Edición asistida](../classes/32/08/README.md) | Informe de edición de un capítulo con sugerencias de IA evaluadas y decisión final justificada | 📝 ficha (por desarrollar) |
-| 9 | [32.09 · Alucinaciones y fact-checking](../classes/32/09/README.md) | Hoja de verificación de veinte datos generados con IA, con fuente y veredicto | 📝 ficha (por desarrollar) |
-| 10 | [32.10 · Traducción + revisión humana](../classes/32/10/README.md) | Flujo documentado de un capítulo traducido con borrador, cotejo, correcciones y declaración | 📝 ficha (por desarrollar) |
-| 11 | [32.11 · Imagen y portada con IA](../classes/32/11/README.md) | Brief de portada, tres opciones con y sin IA y comparación con criterios de derechos y calidad | 📝 ficha (por desarrollar) |
-| 12 | [32.12 · Voz sintética](../classes/32/12/README.md) | Prueba de un minuto de audio sintético evaluado con criterios y nota sobre consentimiento y declaración | 📝 ficha (por desarrollar) |
-| 13 | [32.13 · Marketing con IA](../classes/32/13/README.md) | Campaña breve con textos generados, revisados, corregidos y con registro de cambios | 📝 ficha (por desarrollar) |
-| 14 | [32.14 · Agentes editoriales](../classes/32/14/README.md) | Especificación de un agente con tarea, herramientas, permisos, límites y puntos de aprobación | 📝 ficha (por desarrollar) |
-| 15 | [32.15 · Pipeline multiagente + humano](../classes/32/15/README.md) | Diagrama de un pipeline con etapas, responsables, controles humanos y registro de cada paso | 📝 ficha (por desarrollar) |
-| 16 | [32.16 · Copyright, procedencia y privacidad](../classes/32/16/README.md) | Lista de verificación legal y de privacidad para un uso de IA con puntos que requieren asesoría | 📝 ficha (por desarrollar) |
-| 17 | [32.17 · Políticas de plataformas sobre IA](../classes/32/17/README.md) | Cuadro de políticas de tres plataformas con fecha de consulta, requisitos y acciones necesarias | 📝 ficha (por desarrollar) |
-| 18 | [32.18 · Humano vs IA vs humano+IA](../classes/32/18/README.md) | Experimento de tres variantes de una misma tarea con criterios, resultados y conclusión | 📝 ficha (por desarrollar) |
-| 19 | [32.19 · Auditoría de obra asistida](../classes/32/19/README.md) | Informe de auditoría de una obra asistida con hallazgos, riesgos y acciones correctivas | 📝 ficha (por desarrollar) |
-| 20 | [32.20 · Sesgos y representación en modelos](../classes/32/20/README.md) | Prueba con diez instrucciones comparables, resultados analizados y medidas de corrección editorial | 📝 ficha (por desarrollar) |
-| 21 | [32.21 · Datos de entrenamiento y licencias](../classes/32/21/README.md) | Cláusula modelo sobre IA para contratos de autoría, con notas para revisión legal | 📝 ficha (por desarrollar) |
-| 22 | [32.22 · Detección de texto generado: límites](../classes/32/22/README.md) | Prueba de un detector con textos humanos, generados y mixtos, con tasas de error y conclusión | 📝 ficha (por desarrollar) |
-| 23 | [32.23 · Evaluación y métricas de calidad editorial con IA](../classes/32/23/README.md) | Rúbrica con cinco criterios, muestra evaluada y resultados con límites de la medición | 📝 ficha (por desarrollar) |
-| 24 | [32.24 · Seguridad y confidencialidad de manuscritos](../classes/32/24/README.md) | Política de seguridad para manuscritos con niveles de sensibilidad, herramientas permitidas y responsables | 📝 ficha (por desarrollar) |
-| 25 | [32.25 · Registro de procedencia de intervenciones](../classes/32/25/README.md) | Hoja de registro de procedencia completada para un capítulo, con enlaces a las versiones guardadas | 📝 ficha (por desarrollar) |
-| 26 | [32.26 · Proyecto humano+IA auditable](../classes/32/26/README.md) | Obra breve con registro de procedencia, declaración de uso de IA, verificación de datos y auditoría | 📝 ficha (por desarrollar) |
+| 1 | [32.01 · IA y edición: panorama y vocabulario](../classes/32/01/README.md) | Glosario propio de quince términos con una definición simple y un ejemplo editorial de cada uno | ✅ desarrollada |
+| 2 | [32.02 · IA asistida vs generada](../classes/32/02/README.md) | Tabla que clasifica diez usos reales como asistencia o generación, con justificación | ✅ desarrollada |
+| 3 | [32.03 · Ideación con IA](../classes/32/03/README.md) | Sesión de ideación registrada con instrucciones, resultados, selección razonada y descartes | ✅ desarrollada |
+| 4 | [32.04 · Investigación con IA](../classes/32/04/README.md) | Informe que contrasta diez afirmaciones de una IA con fuentes primarias y señala las inexistentes | ✅ desarrollada |
+| 5 | [32.05 · Consistencia con IA](../classes/32/05/README.md) | Informe de consistencia de un texto largo con hallazgos confirmados y falsos positivos | ✅ desarrollada |
+| 6 | [32.06 · Análisis semántico con IA](../classes/32/06/README.md) | Mapa temático de un texto generado con IA y contrastado con una lectura humana | ✅ desarrollada |
+| 7 | [32.07 · Corrección asistida](../classes/32/07/README.md) | Corrección de una página con registro de cada sugerencia aceptada, rechazada y su motivo | ✅ desarrollada |
+| 8 | [32.08 · Edición asistida](../classes/32/08/README.md) | Informe de edición de un capítulo con sugerencias de IA evaluadas y decisión final justificada | ✅ desarrollada |
+| 9 | [32.09 · Alucinaciones y fact-checking](../classes/32/09/README.md) | Hoja de verificación de veinte datos generados con IA, con fuente y veredicto | ✅ desarrollada |
+| 10 | [32.10 · Traducción + revisión humana](../classes/32/10/README.md) | Flujo documentado de un capítulo traducido con borrador, cotejo, correcciones y declaración | ✅ desarrollada |
+| 11 | [32.11 · Imagen y portada con IA](../classes/32/11/README.md) | Brief de portada, tres opciones con y sin IA y comparación con criterios de derechos y calidad | ✅ desarrollada |
+| 12 | [32.12 · Voz sintética](../classes/32/12/README.md) | Prueba de un minuto de audio sintético evaluado con criterios y nota sobre consentimiento y declaración | ✅ desarrollada |
+| 13 | [32.13 · Marketing con IA](../classes/32/13/README.md) | Campaña breve con textos generados, revisados, corregidos y con registro de cambios | ✅ desarrollada |
+| 14 | [32.14 · Agentes editoriales](../classes/32/14/README.md) | Especificación de un agente con tarea, herramientas, permisos, límites y puntos de aprobación | ✅ desarrollada |
+| 15 | [32.15 · Pipeline multiagente + humano](../classes/32/15/README.md) | Diagrama de un pipeline con etapas, responsables, controles humanos y registro de cada paso | ✅ desarrollada |
+| 16 | [32.16 · Copyright, procedencia y privacidad](../classes/32/16/README.md) | Lista de verificación legal y de privacidad para un uso de IA con puntos que requieren asesoría | ✅ desarrollada |
+| 17 | [32.17 · Políticas de plataformas sobre IA](../classes/32/17/README.md) | Cuadro de políticas de tres plataformas con fecha de consulta, requisitos y acciones necesarias | ✅ desarrollada |
+| 18 | [32.18 · Humano vs IA vs humano+IA](../classes/32/18/README.md) | Experimento de tres variantes de una misma tarea con criterios, resultados y conclusión | ✅ desarrollada |
+| 19 | [32.19 · Auditoría de obra asistida](../classes/32/19/README.md) | Informe de auditoría de una obra asistida con hallazgos, riesgos y acciones correctivas | ✅ desarrollada |
+| 20 | [32.20 · Sesgos y representación en modelos](../classes/32/20/README.md) | Prueba con diez instrucciones comparables, resultados analizados y medidas de corrección editorial | ✅ desarrollada |
+| 21 | [32.21 · Datos de entrenamiento y licencias](../classes/32/21/README.md) | Cláusula modelo sobre IA para contratos de autoría, con notas para revisión legal | ✅ desarrollada |
+| 22 | [32.22 · Detección de texto generado: límites](../classes/32/22/README.md) | Prueba de un detector con textos humanos, generados y mixtos, con tasas de error y conclusión | ✅ desarrollada |
+| 23 | [32.23 · Evaluación y métricas de calidad editorial con IA](../classes/32/23/README.md) | Rúbrica con cinco criterios, muestra evaluada y resultados con límites de la medición | ✅ desarrollada |
+| 24 | [32.24 · Seguridad y confidencialidad de manuscritos](../classes/32/24/README.md) | Política de seguridad para manuscritos con niveles de sensibilidad, herramientas permitidas y responsables | ✅ desarrollada |
+| 25 | [32.25 · Registro de procedencia de intervenciones](../classes/32/25/README.md) | Hoja de registro de procedencia completada para un capítulo, con enlaces a las versiones guardadas | ✅ desarrollada |
+| 26 | [32.26 · Proyecto humano+IA auditable](../classes/32/26/README.md) | Obra breve con registro de procedencia, declaración de uso de IA, verificación de datos y auditoría | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. IA y edición: panorama y vocabulario
 

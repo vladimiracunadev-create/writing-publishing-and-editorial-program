@@ -123,7 +123,7 @@ Cada **bloque** (parte) es una guía navegable: de qué trata, por qué está en
 | **29** | [Revistas y publicaciones seriadas](partes/29-revistas-y-publicaciones-seriadas.md) | Aprendes a concebir, planificar, producir y sostener una revista, un boletín o un fanzine, desde la línea editorial hasta el archivo de números. | [14](classes/29/01/README.md) | 📘 ✅ clases |
 | **30** | [Bibliotecología, catalogación y preservación](partes/30-bibliotecologia-catalogacion-y-preservacion.md) | Aprendes cómo las bibliotecas y los archivos organizan, describen, conservan y dan acceso a libros y documentos, y qué debe hacer una editorial para encajar en ese sistema. | [24](classes/30/01/README.md) | 📘 ✅ clases |
 | **31** | [Localización, traducción e internacionalización](partes/31-localizacion-traduccion-e-internacionalizacion.md) | Aprendes a llevar un libro a otro idioma y mercado: traducir, revisar, negociar derechos, adaptar el formato y la tipografía, y decidir con criterio el papel de la IA. | [20](classes/31/01/README.md) | 📘 ✅ clases |
-| **32** | [IA aplicada al ecosistema editorial](partes/32-ia-aplicada-al-ecosistema-editorial.md) | Aprendes dónde la IA ayuda en el trabajo editorial, dónde falla, cómo registrar y auditar su uso, y cómo proteger derechos, confidencialidad y calidad. | [26](classes/32/01/README.md) | 📘 |
+| **32** | [IA aplicada al ecosistema editorial](partes/32-ia-aplicada-al-ecosistema-editorial.md) | Aprendes dónde la IA ayuda en el trabajo editorial, dónde falla, cómo registrar y auditar su uso, y cómo proteger derechos, confidencialidad y calidad. | [26](classes/32/01/README.md) | 📘 ✅ clases |
 | **33** | [Investigación y documentación](partes/33-investigacion-y-documentacion.md) | Aprendes a formular preguntas, buscar y evaluar fuentes, citar sin plagiar, verificar datos y dejar un rastro que lleve de cada nota al texto final. | [18](classes/33/01/README.md) | 📘 |
 | **34** | [Psicología del lector](partes/34-psicologia-del-lector.md) | Comprender cómo leen, sienten, deciden y abandonan los lectores, y usar esa comprensión para editar, publicar y estudiar a un público con método y ética. | [18](classes/34/01/README.md) | 📘 |
 | **35** | [Audiolibro y oralidad](partes/35-audiolibro-y-oralidad.md) | Aprendes a pasar un texto al oído: adaptarlo, narrarlo, grabarlo, entregarlo con estándares técnicos y publicarlo respetando derechos, accesibilidad y costos. | [18](classes/35/01/README.md) | 📘 |
@@ -260,7 +260,7 @@ python3 scripts/build_curriculum.py  # regenera clases, partes, datos y document
 - 🚫 asesoría legal, fiscal ni de inversión;
 - 🚫 una promesa de empleo o de ingresos;
 - 🚫 una colección de textos copiados: se estudian **mecanismos**, no voces;
-- 🚫 (todavía) un curso completo: 715 de las 1.097 clases están desarrolladas (bloques 01 a 31); el resto son fichas.
+- 🚫 (todavía) un curso completo: 741 de las 1.097 clases están desarrolladas (bloques 01 a 32); el resto son fichas.
 
 </td>
 </tr>
