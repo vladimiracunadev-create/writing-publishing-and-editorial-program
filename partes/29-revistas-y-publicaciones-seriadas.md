@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-29%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-14-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-28-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-29%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-14-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-28-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,24 +65,24 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [29.01 · Qué es una publicación seriada](../classes/29/01/README.md) | Cuadro que compara cuatro publicaciones reales según periodicidad, público, formato y continuidad | 📝 ficha (por desarrollar) |
-| 2 | [29.02 · Línea editorial y consejo editorial](../classes/29/02/README.md) | Documento de línea editorial con criterios de aceptación y composición propuesta del consejo | 📝 ficha (por desarrollar) |
-| 3 | [29.03 · Periodicidad, números y volúmenes](../classes/29/03/README.md) | Esquema de periodicidad y numeración para tres años, con fechas y un plan de contingencia | 📝 ficha (por desarrollar) |
-| 4 | [29.04 · Convocatorias y calendarios](../classes/29/04/README.md) | Texto de convocatoria y calendario inverso desde la fecha de salida, con responsables | 📝 ficha (por desarrollar) |
-| 5 | [29.05 · Gestión de colaboraciones y evaluación](../classes/29/05/README.md) | Flujo de recepción y evaluación con ficha de lectura y tres plantillas de respuesta | 📝 ficha (por desarrollar) |
-| 6 | [29.06 · Producción de un número](../classes/29/06/README.md) | Cronograma de producción de un número con tareas, responsables y puntos de control | 📝 ficha (por desarrollar) |
-| 7 | [29.07 · Diseño de revista](../classes/29/07/README.md) | Hoja de estilo con retícula, tipografías, colores y tres páginas maquetadas de muestra | 📝 ficha (por desarrollar) |
-| 8 | [29.08 · Revistas culturales y literarias](../classes/29/08/README.md) | Análisis de una revista literaria real: secciones, criterios de selección y público | 📝 ficha (por desarrollar) |
-| 9 | [29.09 · Newsletters y boletines](../classes/29/09/README.md) | Boletín piloto de tres números con promesa, formato y política de privacidad | 📝 ficha (por desarrollar) |
-| 10 | [29.10 · Fanzines y publicación independiente](../classes/29/10/README.md) | Maqueta de un fanzine de ocho páginas con plan de impresión, costo y distribución | 📝 ficha (por desarrollar) |
-| 11 | [29.11 · Financiamiento, suscripciones y publicidad](../classes/29/11/README.md) | Presupuesto de un año con ingresos por fuente, costos fijos y escenario prudente | 📝 ficha (por desarrollar) |
-| 12 | [29.12 · Indexación y visibilidad de revistas](../classes/29/12/README.md) | Lista de requisitos de dos índices y autoevaluación de una revista frente a ellos | 📝 ficha (por desarrollar) |
-| 13 | [29.13 · Archivo y preservación de números anteriores](../classes/29/13/README.md) | Política de archivo con formatos, ubicaciones, responsables y calendario de revisión | 📝 ficha (por desarrollar) |
-| 14 | [29.14 · Proyecto: plan editorial de una revista](../classes/29/14/README.md) | Plan editorial de una revista con presupuesto, calendario, línea editorial y piloto del primer número | 📝 ficha (por desarrollar) |
+| 1 | [29.01 · Qué es una publicación seriada](../classes/29/01/README.md) | Cuadro que compara cuatro publicaciones reales según periodicidad, público, formato y continuidad | ✅ desarrollada |
+| 2 | [29.02 · Línea editorial y consejo editorial](../classes/29/02/README.md) | Documento de línea editorial con criterios de aceptación y composición propuesta del consejo | ✅ desarrollada |
+| 3 | [29.03 · Periodicidad, números y volúmenes](../classes/29/03/README.md) | Esquema de periodicidad y numeración para tres años, con fechas y un plan de contingencia | ✅ desarrollada |
+| 4 | [29.04 · Convocatorias y calendarios](../classes/29/04/README.md) | Texto de convocatoria y calendario inverso desde la fecha de salida, con responsables | ✅ desarrollada |
+| 5 | [29.05 · Gestión de colaboraciones y evaluación](../classes/29/05/README.md) | Flujo de recepción y evaluación con ficha de lectura y tres plantillas de respuesta | ✅ desarrollada |
+| 6 | [29.06 · Producción de un número](../classes/29/06/README.md) | Cronograma de producción de un número con tareas, responsables y puntos de control | ✅ desarrollada |
+| 7 | [29.07 · Diseño de revista](../classes/29/07/README.md) | Hoja de estilo con retícula, tipografías, colores y tres páginas maquetadas de muestra | ✅ desarrollada |
+| 8 | [29.08 · Revistas culturales y literarias](../classes/29/08/README.md) | Análisis de una revista literaria real: secciones, criterios de selección y público | ✅ desarrollada |
+| 9 | [29.09 · Newsletters y boletines](../classes/29/09/README.md) | Boletín piloto de tres números con promesa, formato y política de privacidad | ✅ desarrollada |
+| 10 | [29.10 · Fanzines y publicación independiente](../classes/29/10/README.md) | Maqueta de un fanzine de ocho páginas con plan de impresión, costo y distribución | ✅ desarrollada |
+| 11 | [29.11 · Financiamiento, suscripciones y publicidad](../classes/29/11/README.md) | Presupuesto de un año con ingresos por fuente, costos fijos y escenario prudente | ✅ desarrollada |
+| 12 | [29.12 · Indexación y visibilidad de revistas](../classes/29/12/README.md) | Lista de requisitos de dos índices y autoevaluación de una revista frente a ellos | ✅ desarrollada |
+| 13 | [29.13 · Archivo y preservación de números anteriores](../classes/29/13/README.md) | Política de archivo con formatos, ubicaciones, responsables y calendario de revisión | ✅ desarrollada |
+| 14 | [29.14 · Proyecto: plan editorial de una revista](../classes/29/14/README.md) | Plan editorial de una revista con presupuesto, calendario, línea editorial y piloto del primer número | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Qué es una publicación seriada
 
