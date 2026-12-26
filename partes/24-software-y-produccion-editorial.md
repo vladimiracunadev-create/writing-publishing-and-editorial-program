@@ -182,7 +182,7 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 15. Affinity Publisher
 
-¿Hay alternativas de pago único a la maquetación profesional? La clase estudia esta aplicación de maquetación: estilos, páginas maestras, integración con editores de imagen y vector de la misma familia, y exportación a PDF. Un ejemplo: maquetar un folleto y un capítulo y comparar el resultado con InDesign. Cuesta evaluar funciones frente a un estándar de la industria y su compatibilidad. Verificar licencia y versión vigentes. Se conecta con Adobe InDesign, con Scribus y alternativas libres y con Illustrator, Inkscape y vectores.
+¿Qué alternativas hay para la maquetación profesional? La clase estudia esta aplicación de maquetación: estilos, páginas maestras, integración con editores de imagen y vector de la misma familia, y exportación a PDF. Un ejemplo: maquetar un folleto y un capítulo y comparar el resultado con InDesign. Cuesta evaluar funciones frente a un estándar de la industria y su compatibilidad. Verificar licencia y versión vigentes. Se conecta con Adobe InDesign, con Scribus y alternativas libres y con Illustrator, Inkscape y vectores.
 
 **Evidencia:** Capítulo maquetado con estilos y exportación PDF más tabla de diferencias con InDesign. · [Abrir la clase →](../classes/0545/README.md)
 
@@ -212,7 +212,7 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 20. Sigil
 
-¿Cómo se edita un EPUB por dentro? La clase presenta Sigil como editor de EPUB con vista de código y de libro, gestión de manifiesto, hojas de estilo y tabla de contenido. Un ejemplo: corregir un EPUB cuya tabla de contenido no navega bien. Cuesta moverse entre código y vista. Se conecta con EPUB: estructura y paquete, de la parte 26, con HTML/CSS para EPUB y con Calibre, que sirve para convertir y revisar.
+¿Cómo se edita un EPUB por dentro? La clase presenta Sigil como editor de EPUB con vista de código y vista previa, gestión de manifiesto, hojas de estilo y tabla de contenido. Un ejemplo: corregir un EPUB cuya tabla de contenido no navega bien. Cuesta moverse entre código y vista previa. Se conecta con EPUB: estructura y paquete, de la parte 26, con HTML/CSS para EPUB y con Calibre, que sirve para convertir y revisar.
 
 **Evidencia:** EPUB corregido con tabla de contenido funcional y lista de cambios en el código. · [Abrir la clase →](../classes/0550/README.md)
 
