@@ -57,9 +57,9 @@ El bloque tiene **20 clases** en **4 fases**. La figura muestra cada fase y el r
 ```mermaid
 flowchart LR
   F0["Principios y adaptaciones por medio<br/>clases 1–10"]
-  F1["Derechos, industria y presentación<br/>clases 11–14"]
-  F2["Oficio: guion, imagen y lengua<br/>clases 15–18"]
-  F3["Integración: simulador y proyecto<br/>clases 19–20"]
+  F1["Derechos e industria<br/>clases 11–13"]
+  F2["Oficio: guion, imagen y lengua<br/>clases 14–17"]
+  F3["Presentación, simulador y proyecto<br/>clases 18–20"]
   F0 --> F1 --> F2 --> F3
 ```
 
@@ -67,26 +67,26 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0964 · Adaptar no es copiar: fidelidad, transformación y medio](../classes/0964/README.md) | Ensayo breve con criterios de fidelidad aplicados a una adaptación conocida | 📝 ficha (por desarrollar) |
-| 2 | [0965 · Del libro al cine: lenguaje audiovisual y núcleo dramático](../classes/0965/README.md) | Documento de una página con el núcleo dramático y lo que se sacrifica | 📝 ficha (por desarrollar) |
-| 3 | [0966 · Novela a largometraje: tratamiento, secuencias y guion](../classes/0966/README.md) | Tratamiento de 5 a 8 páginas y escaleta de secuencias de una novela breve | 📝 ficha (por desarrollar) |
-| 4 | [0967 · Libro a serie: biblia, piloto, episodios y temporadas](../classes/0967/README.md) | Biblia de serie con premisa, personajes, arco de temporada y episodio piloto esbozado | 📝 ficha (por desarrollar) |
-| 5 | [0968 · Libro a teatro: dramaturgia, actos, escena y espacio](../classes/0968/README.md) | Adaptación de una escena a texto teatral con acotaciones y espacio definido | 📝 ficha (por desarrollar) |
-| 6 | [0969 · Libro a musical, animación y formatos híbridos](../classes/0969/README.md) | Propuesta de adaptación híbrida con momentos clave y justificación del lenguaje | 📝 ficha (por desarrollar) |
-| 7 | [0970 · Libro a cómic y novela gráfica](../classes/0970/README.md) | Guion de cómic de cuatro páginas adaptadas de un capítulo, con layout | 📝 ficha (por desarrollar) |
-| 8 | [0971 · Libro a videojuego: narrativa interactiva y agencia](../classes/0971/README.md) | Mapa de decisiones de una escena con ramas, consecuencias y objetivo | 📝 ficha (por desarrollar) |
-| 9 | [0972 · Libro a podcast y ficción sonora](../classes/0972/README.md) | Guion sonoro de un episodio con diálogos, efectos y música indicados | 📝 ficha (por desarrollar) |
-| 10 | [0973 · Novelización: cine, serie, juego o podcast hacia libro](../classes/0973/README.md) | Capítulo de novelización de una escena con interioridad y descripción añadidas | 📝 ficha (por desarrollar) |
-| 11 | [0974 · Transmedia: un universo, múltiples medios](../classes/0974/README.md) | Mapa de un universo con piezas por medio, aporte propio y reglas comunes | 📝 ficha (por desarrollar) |
-| 12 | [0975 · Derechos audiovisuales, opción, adaptación y derivados](../classes/0975/README.md) | Tabla de derechos de una obra con cedidos, reservados y plazos de ejemplo | 📝 ficha (por desarrollar) |
-| 13 | [0976 · Industria y cargos de cine, TV, teatro y transmedia](../classes/0976/README.md) | Organigrama de una producción de un medio elegido con funciones explicadas | 📝 ficha (por desarrollar) |
-| 14 | [0977 · Pitch de adaptación, dossier, tratamiento y paquete](../classes/0977/README.md) | Pitch de tres minutos y dossier de cuatro páginas de una adaptación propuesta | 📝 ficha (por desarrollar) |
-| 15 | [0978 · Guion: formato, escena y diálogo](../classes/0978/README.md) | Tres páginas de guion en formato estándar de una escena adaptada | 📝 ficha (por desarrollar) |
-| 16 | [0979 · Storyboard y lenguaje visual](../classes/0979/README.md) | Storyboard de una escena en ocho viñetas con planos y notas de intención | 📝 ficha (por desarrollar) |
-| 17 | [0980 · Adaptación y lengua: subtítulos y doblaje](../classes/0980/README.md) | Subtitulado de una escena de 40 segundos con comentario de decisiones | 📝 ficha (por desarrollar) |
-| 18 | [0981 · Adaptar un clásico: dominio público y reescrituras](../classes/0981/README.md) | Ficha de un clásico con situación de dominio público verificada y concepto de reescritura | 📝 ficha (por desarrollar) |
-| 19 | [0982 · Simulador: adaptar una misma obra a tres medios](../classes/0982/README.md) | Tres piezas adaptadas con un documento comparativo de decisiones | 📝 ficha (por desarrollar) |
-| 20 | [0983 · Proyecto: biblia transmedia de un universo](../classes/0983/README.md) | Biblia transmedia de 12 a 20 páginas con mapa de medios y plan de derechos | 📝 ficha (por desarrollar) |
+| 1 | [44.01 · Adaptar no es copiar: fidelidad, transformación y medio](../classes/44/01/README.md) | Ensayo breve con criterios de fidelidad aplicados a una adaptación conocida | 📝 ficha (por desarrollar) |
+| 2 | [44.02 · Del libro al cine: lenguaje audiovisual y núcleo dramático](../classes/44/02/README.md) | Documento de una página con el núcleo dramático y lo que se sacrifica | 📝 ficha (por desarrollar) |
+| 3 | [44.03 · Novela a largometraje: tratamiento, secuencias y guion](../classes/44/03/README.md) | Tratamiento de 5 a 8 páginas y escaleta de secuencias de una novela breve | 📝 ficha (por desarrollar) |
+| 4 | [44.04 · Libro a serie: biblia, piloto, episodios y temporadas](../classes/44/04/README.md) | Biblia de serie con premisa, personajes, arco de temporada y episodio piloto esbozado | 📝 ficha (por desarrollar) |
+| 5 | [44.05 · Libro a teatro: dramaturgia, actos, escena y espacio](../classes/44/05/README.md) | Adaptación de una escena a texto teatral con acotaciones y espacio definido | 📝 ficha (por desarrollar) |
+| 6 | [44.06 · Libro a musical, animación y formatos híbridos](../classes/44/06/README.md) | Propuesta de adaptación híbrida con momentos clave y justificación del lenguaje | 📝 ficha (por desarrollar) |
+| 7 | [44.07 · Libro a cómic y novela gráfica](../classes/44/07/README.md) | Guion de cómic de cuatro páginas adaptadas de un capítulo, con layout | 📝 ficha (por desarrollar) |
+| 8 | [44.08 · Libro a videojuego: narrativa interactiva y agencia](../classes/44/08/README.md) | Mapa de decisiones de una escena con ramas, consecuencias y objetivo | 📝 ficha (por desarrollar) |
+| 9 | [44.09 · Libro a podcast y ficción sonora](../classes/44/09/README.md) | Guion sonoro de un episodio con diálogos, efectos y música indicados | 📝 ficha (por desarrollar) |
+| 10 | [44.10 · Novelización: cine, serie, juego o podcast hacia libro](../classes/44/10/README.md) | Capítulo de novelización de una escena con interioridad y descripción añadidas | 📝 ficha (por desarrollar) |
+| 11 | [44.11 · Transmedia: un universo, múltiples medios](../classes/44/11/README.md) | Mapa de un universo con piezas por medio, aporte propio y reglas comunes | 📝 ficha (por desarrollar) |
+| 12 | [44.12 · Derechos audiovisuales, opción, adaptación y derivados](../classes/44/12/README.md) | Tabla de derechos de una obra con cedidos, reservados y plazos de ejemplo | 📝 ficha (por desarrollar) |
+| 13 | [44.13 · Industria y cargos de cine, TV, teatro y transmedia](../classes/44/13/README.md) | Organigrama de una producción de un medio elegido con funciones explicadas | 📝 ficha (por desarrollar) |
+| 14 | [44.14 · Guion: formato, escena y diálogo](../classes/44/14/README.md) | Tres páginas de guion en formato estándar de una escena adaptada | 📝 ficha (por desarrollar) |
+| 15 | [44.15 · Storyboard y lenguaje visual](../classes/44/15/README.md) | Storyboard de una escena en ocho viñetas con planos y notas de intención | 📝 ficha (por desarrollar) |
+| 16 | [44.16 · Adaptación y lengua: subtítulos y doblaje](../classes/44/16/README.md) | Subtitulado de una escena de 40 segundos con comentario de decisiones | 📝 ficha (por desarrollar) |
+| 17 | [44.17 · Adaptar un clásico: dominio público y reescrituras](../classes/44/17/README.md) | Ficha de un clásico con situación de dominio público verificada y concepto de reescritura | 📝 ficha (por desarrollar) |
+| 18 | [44.18 · Pitch de adaptación, dossier, tratamiento y paquete](../classes/44/18/README.md) | Pitch de tres minutos y dossier de cuatro páginas de una adaptación propuesta | 📝 ficha (por desarrollar) |
+| 19 | [44.19 · Simulador: adaptar una misma obra a tres medios](../classes/44/19/README.md) | Tres piezas adaptadas con un documento comparativo de decisiones | 📝 ficha (por desarrollar) |
+| 20 | [44.20 · Proyecto: biblia transmedia de un universo](../classes/44/20/README.md) | Biblia transmedia de 12 a 20 páginas con mapa de medios y plan de derechos | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -96,121 +96,121 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 Plantea la pregunta de fondo de toda adaptación: ¿qué significa ser fiel? La fidelidad puede ser a la trama, al tono, al sentido o a la experiencia, y no siempre coinciden. Ejemplo: una novela de monólogo interior no se adapta filmando las frases, sino encontrando imágenes que hagan sentir lo mismo. Cuesta aceptar que cambiar puede ser respetar. Es el marco de todo el bloque y se apoya en Géneros y tipos de libros (parte 8).
 
-**Evidencia:** Ensayo breve con criterios de fidelidad aplicados a una adaptación conocida · [Abrir la clase →](../classes/0964/README.md)
+**Evidencia:** Ensayo breve con criterios de fidelidad aplicados a una adaptación conocida · [Abrir la clase →](../classes/44/01/README.md)
 
 ### 02. Del libro al cine: lenguaje audiovisual y núcleo dramático
 
 Trata de qué conserva una película de un libro. Se identifica el núcleo dramático, la pregunta que mueve la historia, y se traduce a un lenguaje de imagen, sonido y montaje. Ejemplo: una novela de cien personajes se reduce a tres que encarnan el conflicto. El cine cuenta con acción visible, no con pensamiento. Cuesta renunciar a subtramas queridas. Prepara Novela a largometraje: tratamiento, secuencias y guion y se conecta con Guion, dramaturgia y escritura audiovisual (parte 45).
 
-**Evidencia:** Documento de una página con el núcleo dramático y lo que se sacrifica · [Abrir la clase →](../classes/0965/README.md)
+**Evidencia:** Documento de una página con el núcleo dramático y lo que se sacrifica · [Abrir la clase →](../classes/44/02/README.md)
 
 ### 03. Novela a largometraje: tratamiento, secuencias y guion
 
 Explica el recorrido práctico de convertir una novela en película: sinopsis, tratamiento narrado en prosa, escaleta de secuencias y guion. Ejemplo: de cuatrocientas páginas a una estructura de unas diez secuencias principales. Se analiza qué se condensa, qué se funde y qué se inventa. Cuesta mantener el tono con muchos recortes. Se relaciona con Guion: formato, escena y diálogo y con Pitch de adaptación, dossier, tratamiento y paquete.
 
-**Evidencia:** Tratamiento de 5 a 8 páginas y escaleta de secuencias de una novela breve · [Abrir la clase →](../classes/0966/README.md)
+**Evidencia:** Tratamiento de 5 a 8 páginas y escaleta de secuencias de una novela breve · [Abrir la clase →](../classes/44/03/README.md)
 
 ### 04. Libro a serie: biblia, piloto, episodios y temporadas
 
 Aborda cómo una obra se extiende a un formato seriado. Una serie necesita una biblia con mundo, personajes, tono y arcos, un piloto que presente la premisa y una estructura de episodios y temporadas. Ejemplo: repartir en ocho episodios una novela con varias líneas de trama. Se gana espacio para personajes, pero se exige sostener el interés semana a semana. Cuesta definir qué se queda para temporadas futuras. Se conecta con Guion, dramaturgia y escritura audiovisual (parte 45).
 
-**Evidencia:** Biblia de serie con premisa, personajes, arco de temporada y episodio piloto esbozado · [Abrir la clase →](../classes/0967/README.md)
+**Evidencia:** Biblia de serie con premisa, personajes, arco de temporada y episodio piloto esbozado · [Abrir la clase →](../classes/44/04/README.md)
 
 ### 05. Libro a teatro: dramaturgia, actos, escena y espacio
 
 Trata de llevar una obra al escenario. El teatro trabaja con cuerpos en un espacio y un tiempo compartidos, así que se ordena en escenas y actos y se apoya en el diálogo y la acción. Ejemplo: convertir un capítulo narrado en una escena con tres personajes y un solo lugar. Cuesta decidir cómo mostrar lo que en el libro se piensa o se describe. Se conecta con Teatro y dramaturgia publicada de la parte 8 y con Escena, pantalla y producción de obras (parte 46).
 
-**Evidencia:** Adaptación de una escena a texto teatral con acotaciones y espacio definido · [Abrir la clase →](../classes/0968/README.md)
+**Evidencia:** Adaptación de una escena a texto teatral con acotaciones y espacio definido · [Abrir la clase →](../classes/44/05/README.md)
 
 ### 06. Libro a musical, animación y formatos híbridos
 
 Explica adaptaciones que combinan lenguajes: musical, donde canciones expresan emoción y avanzan la trama; animación, que permite mundos y personajes imposibles en acción real; y formatos como ópera o danza. Ejemplo: elegir qué momentos de una historia se vuelven canción. Cuesta que la música no frene la historia y coordinar equipos de oficios distintos. Se relaciona con Libro a cine y con Storyboard y lenguaje visual.
 
-**Evidencia:** Propuesta de adaptación híbrida con momentos clave y justificación del lenguaje · [Abrir la clase →](../classes/0969/README.md)
+**Evidencia:** Propuesta de adaptación híbrida con momentos clave y justificación del lenguaje · [Abrir la clase →](../classes/44/06/README.md)
 
 ### 07. Libro a cómic y novela gráfica
 
 Trata de pasar de la prosa a la narrativa secuencial. Se decide qué se dice con texto y qué con imagen, cómo se divide en páginas y viñetas, y cómo se mantiene el ritmo. Ejemplo: una escena descriptiva que se resuelve con una viñeta amplia y sin palabras. Cuesta trabajar con un dibujante y respetar su autoría. Se apoya en Cómic, manga y novela gráfica de la parte 8 y en Storyboard y lenguaje visual.
 
-**Evidencia:** Guion de cómic de cuatro páginas adaptadas de un capítulo, con layout · [Abrir la clase →](../classes/0970/README.md)
+**Evidencia:** Guion de cómic de cuatro páginas adaptadas de un capítulo, con layout · [Abrir la clase →](../classes/44/07/README.md)
 
 ### 08. Libro a videojuego: narrativa interactiva y agencia
 
 Explica qué cambia cuando el público actúa. En un juego, la historia se cuenta también con reglas, decisiones y exploración, y la agencia del jugador pesa. Ejemplo: convertir un conflicto de la novela en una elección con consecuencias. Cuesta que la historia no se rompa cuando el jugador hace lo inesperado. Se conecta con Transmedia: un universo, múltiples medios y con Narrativa, storytelling y personajes (parte 7).
 
-**Evidencia:** Mapa de decisiones de una escena con ramas, consecuencias y objetivo · [Abrir la clase →](../classes/0971/README.md)
+**Evidencia:** Mapa de decisiones de una escena con ramas, consecuencias y objetivo · [Abrir la clase →](../classes/44/08/README.md)
 
 ### 09. Libro a podcast y ficción sonora
 
 Trata de contar con el sonido. Sin imagen, la historia se apoya en voz, música, ruido y silencio. Ejemplo: describir un lugar con un solo paisaje sonoro. Se estudian formatos como ficción en episodios, dramatización y narración con efectos. Cuesta que el oyente no se pierda con muchos personajes. Se conecta con Audiolibro y oralidad (parte 35) y con Lectura en voz alta y prosodia de la parte 1.
 
-**Evidencia:** Guion sonoro de un episodio con diálogos, efectos y música indicados · [Abrir la clase →](../classes/0972/README.md)
+**Evidencia:** Guion sonoro de un episodio con diálogos, efectos y música indicados · [Abrir la clase →](../classes/44/09/README.md)
 
 ### 10. Novelización: cine, serie, juego o podcast hacia libro
 
 Analiza el camino inverso: convertir una obra audiovisual o interactiva en libro. Exige reconstruir interioridad, descripciones y contexto que el medio original resolvía con imagen o sonido. Ejemplo: dar voz interior a un personaje que en la película solo miraba por la ventana. Cuesta no limitarse a transcribir. Se asocia con licencias del titular y con Libros por encargo e institucionales de la parte 8.
 
-**Evidencia:** Capítulo de novelización de una escena con interioridad y descripción añadidas · [Abrir la clase →](../classes/0973/README.md)
+**Evidencia:** Capítulo de novelización de una escena con interioridad y descripción añadidas · [Abrir la clase →](../classes/44/10/README.md)
 
 ### 11. Transmedia: un universo, múltiples medios
 
 Explica contar un mismo universo en varios medios de forma que cada uno aporte algo distinto, sin repetir. No es adaptar lo mismo cinco veces. Ejemplo: la novela cuenta el conflicto, un cómic muestra el pasado de un personaje y un podcast amplía el entorno. Cuesta mantener coherencia entre equipos y medios. Se conecta con Libro a videojuego y con Marketing del libro y comunidad (parte 40) y prepara Proyecto: biblia transmedia de un universo.
 
-**Evidencia:** Mapa de un universo con piezas por medio, aporte propio y reglas comunes · [Abrir la clase →](../classes/0974/README.md)
+**Evidencia:** Mapa de un universo con piezas por medio, aporte propio y reglas comunes · [Abrir la clase →](../classes/44/11/README.md)
 
 ### 12. Derechos audiovisuales, opción, adaptación y derivados
 
 Introduce cómo se gestionan los derechos de adaptación: la opción como derecho temporal para desarrollar, la cesión de derechos de adaptación, y los derechos de derivados como merchandising. Se revisan conceptos como territorio, plazo, reserva de derechos y crédito. Ejemplo: una opción de dieciocho meses con precio y renovación. Depende de la ley aplicable y de cada contrato; no es asesoría legal y se necesita un profesional. Se apoya en Propiedad intelectual y derechos (parte 36).
 
-**Evidencia:** Tabla de derechos de una obra con cedidos, reservados y plazos de ejemplo · [Abrir la clase →](../classes/0975/README.md)
+**Evidencia:** Tabla de derechos de una obra con cedidos, reservados y plazos de ejemplo · [Abrir la clase →](../classes/44/12/README.md)
 
 ### 13. Industria y cargos de cine, TV, teatro y transmedia
 
 Presenta quiénes hacen posible una adaptación: productor, director, guionista, showrunner, script editor, director de arte, montajista, compositor, dramaturgo, regidor, productor ejecutivo, y en juegos, el game designer. Ejemplo: quién decide en una serie y quién en una película. Los cargos varían por país, industria y producción. Cuesta entender la jerarquía real. Se conecta con Escena, pantalla y producción de obras (parte 46) y con Editorial tradicional y cargos (parte 21).
 
-**Evidencia:** Organigrama de una producción de un medio elegido con funciones explicadas · [Abrir la clase →](../classes/0976/README.md)
+**Evidencia:** Organigrama de una producción de un medio elegido con funciones explicadas · [Abrir la clase →](../classes/44/13/README.md)
 
-### 14. Pitch de adaptación, dossier, tratamiento y paquete
-
-Enseña a presentar una adaptación a quien puede producirla. El pitch es una exposición breve; el dossier reúne premisa, público, referencias y equipo; el tratamiento cuenta la historia en prosa; el paquete suma elementos atractivos como equipo o financiación. Ejemplo: un pitch de tres minutos con logline y público objetivo. Cuesta ser claro y concreto sin exagerar. Se relaciona con Novela a largometraje y con Marketing del libro y comunidad (parte 40).
-
-**Evidencia:** Pitch de tres minutos y dossier de cuatro páginas de una adaptación propuesta · [Abrir la clase →](../classes/0977/README.md)
-
-### 15. Guion: formato, escena y diálogo
+### 14. Guion: formato, escena y diálogo
 
 Trata de la forma de un guion audiovisual: encabezado de escena, acción, personaje y diálogo, escritos para ser filmados. Se enseña a escribir lo que se ve y se oye, no lo que se piensa. Ejemplo: sustituir una reflexión interior por un gesto y una frase corta. Cuesta que el diálogo suene natural y no explique. Se profundiza en Guion, dramaturgia y escritura audiovisual (parte 45) y sirve a Novela a largometraje.
 
-**Evidencia:** Tres páginas de guion en formato estándar de una escena adaptada · [Abrir la clase →](../classes/0978/README.md)
+**Evidencia:** Tres páginas de guion en formato estándar de una escena adaptada · [Abrir la clase →](../classes/44/14/README.md)
 
-### 16. Storyboard y lenguaje visual
+### 15. Storyboard y lenguaje visual
 
 Explica cómo planificar la imagen antes de filmar o dibujar. El storyboard muestra planos, encuadres y secuencia; el lenguaje visual incluye tamaño de plano, ángulo, movimiento y montaje. Ejemplo: mostrar una discusión en primeros planos para subrayar tensión. Cuesta pensar en imagen cuando se viene del texto. Se relaciona con Libro a cómic y novela gráfica y con Lectura de imágenes, portadas e ilustraciones de la parte 5.
 
-**Evidencia:** Storyboard de una escena en ocho viñetas con planos y notas de intención · [Abrir la clase →](../classes/0979/README.md)
+**Evidencia:** Storyboard de una escena en ocho viñetas con planos y notas de intención · [Abrir la clase →](../classes/44/15/README.md)
 
-### 17. Adaptación y lengua: subtítulos y doblaje
+### 16. Adaptación y lengua: subtítulos y doblaje
 
 Trata de cómo una obra audiovisual cruza idiomas. El subtitulado condensa y respeta límites de lectura; el doblaje adapta el texto al movimiento de labios y al ritmo. Ejemplo: un chiste que no funciona en traducción literal y exige reinventarse. Las decisiones de localización cambian el sentido. Cuesta equilibrar fidelidad y naturalidad. Se conecta con Localización, traducción e internacionalización (parte 31).
 
-**Evidencia:** Subtitulado de una escena de 40 segundos con comentario de decisiones · [Abrir la clase →](../classes/0980/README.md)
+**Evidencia:** Subtitulado de una escena de 40 segundos con comentario de decisiones · [Abrir la clase →](../classes/44/16/README.md)
 
-### 18. Adaptar un clásico: dominio público y reescrituras
+### 17. Adaptar un clásico: dominio público y reescrituras
 
 Aborda adaptar obras cuyo plazo de protección ha vencido, con libertad para reescribirlas en nuevos contextos. Ejemplo: trasladar un clásico a un entorno actual. Importa saber que el dominio público depende de cada país y fecha de fallecimiento del autor, y que traducciones y ediciones concretas pueden estar protegidas aparte. Cuesta decidir qué hace nueva a una reescritura. No es asesoría legal. Se conecta con Fan fiction y literatura derivada de la parte 8.
 
-**Evidencia:** Ficha de un clásico con situación de dominio público verificada y concepto de reescritura · [Abrir la clase →](../classes/0981/README.md)
+**Evidencia:** Ficha de un clásico con situación de dominio público verificada y concepto de reescritura · [Abrir la clase →](../classes/44/17/README.md)
+
+### 18. Pitch de adaptación, dossier, tratamiento y paquete
+
+Enseña a presentar una adaptación a quien puede producirla. El pitch es una exposición breve; el dossier reúne premisa, público, referencias y equipo; el tratamiento cuenta la historia en prosa; el paquete suma elementos atractivos como equipo o financiación. Ejemplo: un pitch de tres minutos con logline y público objetivo. Cuesta ser claro y concreto sin exagerar. Se relaciona con Novela a largometraje y con Marketing del libro y comunidad (parte 40).
+
+**Evidencia:** Pitch de tres minutos y dossier de cuatro páginas de una adaptación propuesta · [Abrir la clase →](../classes/44/18/README.md)
 
 ### 19. Simulador: adaptar una misma obra a tres medios
 
 Ejercicio integrador. Eliges una obra de dominio público o propia y la adaptas a tres medios, por ejemplo película, cómic y podcast. Entregas un documento por medio con núcleo, decisiones y un fragmento, y una comparación final. Criterio de aceptación: cada adaptación aprovecha el lenguaje de su medio y la comparación justifica qué cambió. Reúne desde Adaptar no es copiar hasta Podcast y ficción sonora.
 
-**Evidencia:** Tres piezas adaptadas con un documento comparativo de decisiones · [Abrir la clase →](../classes/0982/README.md)
+**Evidencia:** Tres piezas adaptadas con un documento comparativo de decisiones · [Abrir la clase →](../classes/44/19/README.md)
 
 ### 20. Proyecto: biblia transmedia de un universo
 
 Entregable final del bloque. Diseñas la biblia de un universo para varios medios: premisa, reglas, personajes, cronología, tono, medios previstos, aporte de cada pieza, estrategia de coherencia y plan de derechos. Criterio de aceptación: una persona ajena puede entender el universo y producir una pieza sin contradecir lo establecido, y las decisiones de derechos están anotadas. Integra todo el bloque y alimenta el portafolio de la parte 49.
 
-**Evidencia:** Biblia transmedia de 12 a 20 páginas con mapa de medios y plan de derechos · [Abrir la clase →](../classes/0983/README.md)
+**Evidencia:** Biblia transmedia de 12 a 20 páginas con mapa de medios y plan de derechos · [Abrir la clase →](../classes/44/20/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

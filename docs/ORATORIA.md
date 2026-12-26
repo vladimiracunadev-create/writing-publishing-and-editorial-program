@@ -81,14 +81,14 @@
 
 Clases recomendadas:
 
-- [0381 · Fundamentos de la oratoria](../classes/0381/README.md)
-- [0382 · Voz, respiración y dicción](../classes/0382/README.md)
-- [0383 · Estructura de un discurso](../classes/0383/README.md)
-- [0384 · Retórica clásica: inventio, dispositio, elocutio](../classes/0384/README.md)
-- [0386 · Presentación de libros y lecturas públicas](../classes/0386/README.md)
-- [0388 · Gestión del nervio escénico](../classes/0388/README.md)
-- [0389 · Debate y moderación](../classes/0389/README.md)
-- [0390 · Storytelling oral](../classes/0390/README.md)
+- [18.01 · Fundamentos de la oratoria](../classes/18/01/README.md)
+- [18.02 · Voz, respiración y dicción](../classes/18/02/README.md)
+- [18.03 · Estructura de un discurso](../classes/18/03/README.md)
+- [18.04 · Retórica clásica: inventio, dispositio, elocutio](../classes/18/04/README.md)
+- [18.06 · Presentación de libros y lecturas públicas](../classes/18/06/README.md)
+- [18.08 · Gestión del nervio escénico](../classes/18/08/README.md)
+- [18.09 · Debate y moderación](../classes/18/09/README.md)
+- [18.10 · Storytelling oral](../classes/18/10/README.md)
 
 ## 👥 Roles relacionados
 

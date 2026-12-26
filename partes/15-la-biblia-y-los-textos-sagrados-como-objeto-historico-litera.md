@@ -65,18 +65,18 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0335 · Cómo estudiar un texto sagrado como objeto histórico](../classes/0335/README.md) | Hoja de método con tres planos (texto, tradición, investigación) y lenguaje neutral de ejemplo. | ✅ desarrollada |
-| 2 | [0336 · Formación del canon bíblico](../classes/0336/README.md) | Cuadro comparativo de los libros incluidos en al menos tres cánones, con fuente de cada uno. | ✅ desarrollada |
-| 3 | [0337 · Manuscritos antiguos y crítica textual](../classes/0337/README.md) | Tabla de tres variantes de un pasaje con testimonios, tipo de cambio y decisión editorial. | ✅ desarrollada |
-| 4 | [0338 · Septuaginta, Vulgata y versiones antiguas](../classes/0338/README.md) | Línea de tiempo de versiones antiguas con lengua, fecha aproximada y función para la crítica textual. | ✅ desarrollada |
-| 5 | [0339 · Traducciones modernas de la Biblia al español](../classes/0339/README.md) | Comparación de un pasaje en tres traducciones con criterio, texto de base y editorial declarados. | ✅ desarrollada |
-| 6 | [0340 · Géneros literarios bíblicos](../classes/0340/README.md) | Ficha de cinco pasajes clasificados por género con rasgos formales que lo justifican. | ✅ desarrollada |
-| 7 | [0341 · Historia de la edición bíblica: del códice a la imprenta](../classes/0341/README.md) | Esquema de cuatro etapas de la edición bíblica con soporte, agentes y ejemplo conservado. | ✅ desarrollada |
-| 8 | [0342 · Biblia de Gutenberg y la imprenta](../classes/0342/README.md) | Ficha de un ejemplar o facsímil: ubicación, rasgos materiales y fuente de cada dato. | ✅ desarrollada |
-| 9 | [0343 · Aparato crítico y ediciones de estudio](../classes/0343/README.md) | Lectura anotada de una página con aparato crítico: siglas explicadas y decisiones identificadas. | ✅ desarrollada |
-| 10 | [0344 · Otros textos fundacionales: Corán, Vedas, Tripiṭaka](../classes/0344/README.md) | Cuadro comparativo de tres tradiciones: transmisión, canon, lenguas y ediciones modernas, con fuentes. | ✅ desarrollada |
-| 11 | [0345 · Edición contemporánea de textos sagrados](../classes/0345/README.md) | Hoja de decisiones editoriales para una edición hipotética: texto base, formato, notas, derechos por verificar. | ✅ desarrollada |
-| 12 | [0346 · Proyecto: ficha comparada de dos ediciones](../classes/0346/README.md) | Ficha comparada de dos ediciones con datos verificables, fuentes y conclusión descriptiva. | ✅ desarrollada |
+| 1 | [15.01 · Cómo estudiar un texto sagrado como objeto histórico](../classes/15/01/README.md) | Hoja de método con tres planos (texto, tradición, investigación) y lenguaje neutral de ejemplo. | ✅ desarrollada |
+| 2 | [15.02 · Formación del canon bíblico](../classes/15/02/README.md) | Cuadro comparativo de los libros incluidos en al menos tres cánones, con fuente de cada uno. | ✅ desarrollada |
+| 3 | [15.03 · Manuscritos antiguos y crítica textual](../classes/15/03/README.md) | Tabla de tres variantes de un pasaje con testimonios, tipo de cambio y decisión editorial. | ✅ desarrollada |
+| 4 | [15.04 · Septuaginta, Vulgata y versiones antiguas](../classes/15/04/README.md) | Línea de tiempo de versiones antiguas con lengua, fecha aproximada y función para la crítica textual. | ✅ desarrollada |
+| 5 | [15.05 · Traducciones modernas de la Biblia al español](../classes/15/05/README.md) | Comparación de un pasaje en tres traducciones con criterio, texto de base y editorial declarados. | ✅ desarrollada |
+| 6 | [15.06 · Géneros literarios bíblicos](../classes/15/06/README.md) | Ficha de cinco pasajes clasificados por género con rasgos formales que lo justifican. | ✅ desarrollada |
+| 7 | [15.07 · Historia de la edición bíblica: del códice a la imprenta](../classes/15/07/README.md) | Esquema de cuatro etapas de la edición bíblica con soporte, agentes y ejemplo conservado. | ✅ desarrollada |
+| 8 | [15.08 · Biblia de Gutenberg y la imprenta](../classes/15/08/README.md) | Ficha de un ejemplar o facsímil: ubicación, rasgos materiales y fuente de cada dato. | ✅ desarrollada |
+| 9 | [15.09 · Aparato crítico y ediciones de estudio](../classes/15/09/README.md) | Lectura anotada de una página con aparato crítico: siglas explicadas y decisiones identificadas. | ✅ desarrollada |
+| 10 | [15.10 · Otros textos fundacionales: Corán, Vedas, Tripiṭaka](../classes/15/10/README.md) | Cuadro comparativo de tres tradiciones: transmisión, canon, lenguas y ediciones modernas, con fuentes. | ✅ desarrollada |
+| 11 | [15.11 · Edición contemporánea de textos sagrados](../classes/15/11/README.md) | Hoja de decisiones editoriales para una edición hipotética: texto base, formato, notas, derechos por verificar. | ✅ desarrollada |
+| 12 | [15.12 · Proyecto: ficha comparada de dos ediciones](../classes/15/12/README.md) | Ficha comparada de dos ediciones con datos verificables, fuentes y conclusión descriptiva. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
@@ -86,73 +86,73 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Cómo se estudia un texto que para muchos es sagrado sin ofender ni proselitizar? La idea central es separar tres planos: lo que el texto dice, lo que una tradición enseña sobre él y lo que la investigación puede documentar. Un ejemplo: afirmar que un manuscrito del siglo cuarto contiene cierto pasaje es un dato verificable; afirmar su origen divino es una creencia que este bloque no evalúa. Cuesta mantener ese lenguaje neutral cuando el tema es personal. Se conecta con Oralidad y epopeya antigua, de la parte 14, y con Hermenéutica y recepción, de la parte 43.
 
-**Evidencia:** Hoja de método con tres planos (texto, tradición, investigación) y lenguaje neutral de ejemplo. · [Abrir la clase →](../classes/0335/README.md)
+**Evidencia:** Hoja de método con tres planos (texto, tradición, investigación) y lenguaje neutral de ejemplo. · [Abrir la clase →](../classes/15/01/README.md)
 
 ### 02. Formación del canon bíblico
 
 ¿Quién decidió qué libros forman la Biblia y cuándo? Canon significa lista de libros que una comunidad reconoce como autorizados. No hay un único canon: las tradiciones judía, católica, ortodoxa y protestante difieren en el número y orden de los libros. Por ejemplo, ciertos libros llamados deuterocanónicos están en unas ediciones y no en otras. El proceso fue gradual y se documenta en listas antiguas, concilios y códices. Lo difícil es no proyectar el canon final hacia atrás. Se conecta con Literatura hebrea y bíblica, de la parte 14, y con Septuaginta, Vulgata y versiones antiguas.
 
-**Evidencia:** Cuadro comparativo de los libros incluidos en al menos tres cánones, con fuente de cada uno. · [Abrir la clase →](../classes/0336/README.md)
+**Evidencia:** Cuadro comparativo de los libros incluidos en al menos tres cánones, con fuente de cada uno. · [Abrir la clase →](../classes/15/02/README.md)
 
 ### 03. Manuscritos antiguos y crítica textual
 
 ¿Cómo sabemos qué decía un texto si solo conservamos copias tardías con diferencias? La crítica textual compara manuscritos, agrupa variantes y propone la lectura más probable según criterios explícitos, como la antigüedad del testimonio o la lectura más difícil. Un ejemplo: dos códices difieren en una palabra y el editor anota la variante al pie. Cuesta entender que variante no significa falsificación: la mayoría son errores de copia menores. Se conecta con Orígenes: tablillas, rollos y papiros y con Códice y libro manuscrito, de la parte 41, y con Aparato crítico y ediciones de estudio.
 
-**Evidencia:** Tabla de tres variantes de un pasaje con testimonios, tipo de cambio y decisión editorial. · [Abrir la clase →](../classes/0337/README.md)
+**Evidencia:** Tabla de tres variantes de un pasaje con testimonios, tipo de cambio y decisión editorial. · [Abrir la clase →](../classes/15/03/README.md)
 
 ### 04. Septuaginta, Vulgata y versiones antiguas
 
 ¿Por qué existen traducciones antiguas y qué aportan? La Septuaginta es la traducción al griego de textos hebreos; la Vulgata, la versión latina asociada a Jerónimo; además hay versiones siriacas, coptas y otras. Sirven a la vez como traducciones históricas y como testigos de textos hebreos más antiguos que algunos manuscritos conservados. Un ejemplo: una versión antigua apoya una lectura que otro manuscrito no tiene. Cuesta no confundir versión con edición. Se conecta con Literatura latina, de la parte 14, y con Traducciones modernas de la Biblia al español.
 
-**Evidencia:** Línea de tiempo de versiones antiguas con lengua, fecha aproximada y función para la crítica textual. · [Abrir la clase →](../classes/0338/README.md)
+**Evidencia:** Línea de tiempo de versiones antiguas con lengua, fecha aproximada y función para la crítica textual. · [Abrir la clase →](../classes/15/04/README.md)
 
 ### 05. Traducciones modernas de la Biblia al español
 
 ¿Qué diferencia a una traducción de otra y cómo elegir una para estudio? Hay traducciones más literales, más dinámicas, con base confesional o académica interconfesional. Cada una declara su texto de base y su criterio. Un ejemplo: comparar un mismo versículo en tres versiones muestra decisiones sobre sintaxis, vocabulario y registro. Cuesta juzgar sin caer en preferencias confesionales; conviene describir criterios y no calificar. Se conecta con Traducción y circulación de la literatura mundial, de la parte 14, y con Edición contemporánea de textos sagrados. Verificar siempre la edición y año concretos.
 
-**Evidencia:** Comparación de un pasaje en tres traducciones con criterio, texto de base y editorial declarados. · [Abrir la clase →](../classes/0339/README.md)
+**Evidencia:** Comparación de un pasaje en tres traducciones con criterio, texto de base y editorial declarados. · [Abrir la clase →](../classes/15/05/README.md)
 
 ### 06. Géneros literarios bíblicos
 
 ¿Se lee igual un relato, un poema, una ley y una carta? No. La Biblia reúne narrativa, poesía, textos legales, sabiduría, profecía, evangelios y epístolas, y cada género tiene sus convenciones. Reconocer el género evita lecturas anacrónicas: un salmo usa paralelismo y metáfora, no pretende ser crónica. Un ejemplo: comparar un salmo, un relato y una carta a una comunidad. Cuesta separar género de interpretación teológica. Se conecta con Géneros literarios en la parte de teoría y con Estilística y estilometría y Narratología, de la parte 43.
 
-**Evidencia:** Ficha de cinco pasajes clasificados por género con rasgos formales que lo justifican. · [Abrir la clase →](../classes/0340/README.md)
+**Evidencia:** Ficha de cinco pasajes clasificados por género con rasgos formales que lo justifican. · [Abrir la clase →](../classes/15/06/README.md)
 
 ### 07. Historia de la edición bíblica: del códice a la imprenta
 
 ¿Cómo pasó la Biblia de rollos y códices copiados a mano a libros impresos? Se sigue el soporte, desde el rollo hasta el códice, que permitió reunir muchos libros en un volumen; el trabajo de scriptoria y universidades, y las primeras ediciones impresas y poliglotas. Un ejemplo: una edición que presenta varias lenguas en columnas paralelas. Cuesta no tratar la imprenta como corte brusco, porque convivió décadas con la copia manual. Se conecta con Scriptoria, copistas y bibliotecas medievales y Gutenberg y la imprenta de tipos móviles, de la parte 41.
 
-**Evidencia:** Esquema de cuatro etapas de la edición bíblica con soporte, agentes y ejemplo conservado. · [Abrir la clase →](../classes/0341/README.md)
+**Evidencia:** Esquema de cuatro etapas de la edición bíblica con soporte, agentes y ejemplo conservado. · [Abrir la clase →](../classes/15/07/README.md)
 
 ### 08. Biblia de Gutenberg y la imprenta
 
 ¿Qué fue la Biblia de Gutenberg y por qué se estudia? Es uno de los primeros grandes libros impresos en Europa con tipos móviles, hacia mediados del siglo quince, en latín y en dos volúmenes. Interesa por su técnica, por su imitación de la caligrafía de manuscritos y por los ejemplares conservados, descritos en catálogos de bibliotecas. Un ejemplo: ver cómo el impresor dejó espacios para iniciales decoradas a mano. Cuesta separar el mito del dato. Se conecta con Incunables y primeros impresores y Gutenberg y la imprenta de tipos móviles, de la parte 41.
 
-**Evidencia:** Ficha de un ejemplar o facsímil: ubicación, rasgos materiales y fuente de cada dato. · [Abrir la clase →](../classes/0342/README.md)
+**Evidencia:** Ficha de un ejemplar o facsímil: ubicación, rasgos materiales y fuente de cada dato. · [Abrir la clase →](../classes/15/08/README.md)
 
 ### 09. Aparato crítico y ediciones de estudio
 
 ¿Cómo se lee la parte técnica de una edición? El aparato crítico reúne, normalmente al pie, las variantes de los manuscritos y las decisiones del editor, con siglas que se explican en una lista inicial. Las ediciones de estudio añaden introducciones, notas históricas y mapas. Un ejemplo: descifrar una nota que indica que un manuscrito omite una frase. Cuesta aprender el sistema de siglas, que varía entre editoriales. Se conecta con Manuscritos antiguos y crítica textual y con Edición contemporánea de textos sagrados, y con la práctica de edición crítica de otras partes.
 
-**Evidencia:** Lectura anotada de una página con aparato crítico: siglas explicadas y decisiones identificadas. · [Abrir la clase →](../classes/0343/README.md)
+**Evidencia:** Lectura anotada de una página con aparato crítico: siglas explicadas y decisiones identificadas. · [Abrir la clase →](../classes/15/09/README.md)
 
 ### 10. Otros textos fundacionales: Corán, Vedas, Tripiṭaka
 
 ¿Qué cambia cuando el texto no es la Biblia? El Corán se transmitió con énfasis en la recitación y en la fijación de un texto; los Vedas, con una larga tradición oral y mnemotécnica; el Tripiṭaka, la colección de textos budistas, existe en varias tradiciones y lenguas. Cada caso plantea preguntas distintas de oralidad, canon, traducción y edición. Un ejemplo: comparar cómo cada tradición distingue texto, recitación y comentario. Cuesta evitar generalizaciones. Se conecta con Literatura india: Mahabharata, Ramayana y Panchatantra y Literatura persa y árabe, de la parte 14. Describir sin juzgar.
 
-**Evidencia:** Cuadro comparativo de tres tradiciones: transmisión, canon, lenguas y ediciones modernas, con fuentes. · [Abrir la clase →](../classes/0344/README.md)
+**Evidencia:** Cuadro comparativo de tres tradiciones: transmisión, canon, lenguas y ediciones modernas, con fuentes. · [Abrir la clase →](../classes/15/10/README.md)
 
 ### 11. Edición contemporánea de textos sagrados
 
 ¿Cómo se edita hoy un texto sagrado? Se decide texto de base, traducción, notas, tipografía, papel fino, formato de estudio o de uso devocional y versión digital con búsqueda. Un ejemplo: la misma traducción en edición de bolsillo, de estudio y en aplicación. Cuesta equilibrar fidelidad, legibilidad y respeto de las comunidades lectoras, y verificar derechos: algunas traducciones tienen titulares vigentes, depende de la ley aplicable y de la licencia; no es asesoría legal. Se conecta con Traducciones modernas de la Biblia al español y con Aparato crítico y ediciones de estudio.
 
-**Evidencia:** Hoja de decisiones editoriales para una edición hipotética: texto base, formato, notas, derechos por verificar. · [Abrir la clase →](../classes/0345/README.md)
+**Evidencia:** Hoja de decisiones editoriales para una edición hipotética: texto base, formato, notas, derechos por verificar. · [Abrir la clase →](../classes/15/11/README.md)
 
 ### 12. Proyecto: ficha comparada de dos ediciones
 
 Se entrega una ficha comparada de dos ediciones de un mismo texto sagrado o de dos traducciones de un mismo pasaje. Debe incluir datos bibliográficos completos, texto de base declarado, criterio de traducción, aparato y notas, formato y público destinatario, con una conclusión descriptiva sin juicios de fe. Criterio de aceptación: cada afirmación tiene su fuente, se distingue dato de interpretación y se declara el uso de IA si lo hubo. Cuesta mantener la neutralidad. Se conecta con todas las clases del bloque y con la ficha bibliográfica de las partes de edición.
 
-**Evidencia:** Ficha comparada de dos ediciones con datos verificables, fuentes y conclusión descriptiva. · [Abrir la clase →](../classes/0346/README.md)
+**Evidencia:** Ficha comparada de dos ediciones con datos verificables, fuentes y conclusión descriptiva. · [Abrir la clase →](../classes/15/12/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

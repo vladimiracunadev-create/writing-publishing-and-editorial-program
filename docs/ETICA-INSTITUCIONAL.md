@@ -75,13 +75,13 @@ La confianza es el activo principal de una editorial. Los dilemas éticos rara v
 - [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md).
 - [Parte 38 · Dirección y gerencia editorial](../partes/38-direccion-y-gerencia-editorial.md).
 - Clases recomendadas:
-  - [1053 · Ética editorial: principios](../classes/1053/README.md)
-  - [1054 · Integridad académica y autoría](../classes/1054/README.md)
-  - [1058 · Conflictos de interés](../classes/1058/README.md)
-  - [1059 · Transparencia y trato con autores](../classes/1059/README.md)
-  - [1065 · Gestión de errores y rectificación pública](../classes/1065/README.md)
-  - [1066 · Política institucional de ética editorial](../classes/1066/README.md)
-  - [0814 · Protección de datos de autores y lectores](../classes/0814/README.md)
+  - [48.01 · Ética editorial: principios](../classes/48/01/README.md)
+  - [48.02 · Integridad académica y autoría](../classes/48/02/README.md)
+  - [48.06 · Conflictos de interés](../classes/48/06/README.md)
+  - [48.07 · Transparencia y trato con autores](../classes/48/07/README.md)
+  - [48.13 · Gestión de errores y rectificación pública](../classes/48/13/README.md)
+  - [48.14 · Política institucional de ética editorial](../classes/48/14/README.md)
+  - [36.19 · Protección de datos de autores y lectores](../classes/36/19/README.md)
 
 ## 👥 Roles relacionados
 

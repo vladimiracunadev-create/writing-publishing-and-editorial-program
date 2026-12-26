@@ -12,11 +12,11 @@ flujo, calendario, proveedores, calidad, formatos impresos y digitales
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 20 · Construcción integral de un libro](../partes/20-construccion-integral-de-un-libro.md) · clases 0435–0457
-- [Parte 24 · Software y producción editorial](../partes/24-software-y-produccion-editorial.md) · clases 0531–0559
-- [Parte 25 · Tipografía, diseño y producción física](../partes/25-tipografia-diseno-y-produccion-fisica.md) · clases 0560–0583
-- [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md) · clases 0584–0605
-- [Parte 38 · Dirección y gerencia editorial](../partes/38-direccion-y-gerencia-editorial.md) · clases 0842–0863
+- [Parte 20 · Construcción integral de un libro](../partes/20-construccion-integral-de-un-libro.md) · clases 20.01–20.23
+- [Parte 24 · Software y producción editorial](../partes/24-software-y-produccion-editorial.md) · clases 24.01–24.29
+- [Parte 25 · Tipografía, diseño y producción física](../partes/25-tipografia-diseno-y-produccion-fisica.md) · clases 25.01–25.24
+- [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md) · clases 26.01–26.22
+- [Parte 38 · Dirección y gerencia editorial](../partes/38-direccion-y-gerencia-editorial.md) · clases 38.01–38.22
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -44,66 +44,66 @@ Cinco etapas: anatomía del libro, flujo y herramientas, producción física, pr
 
 ### Etapa 1 — Del manuscrito al libro
 **Partes:** [Parte 20 · Construcción integral de un libro](../partes/20-construccion-integral-de-un-libro.md) — 8 clases del itinerario (≈ 16 h).
-- [0435 · Anatomía del libro: partes y paratextos](../classes/0435/README.md)
-- [0436 · De la idea al manuscrito final](../classes/0436/README.md)
-- [0444 · Tamaño, formato y papel](../classes/0444/README.md)
-- [0445 · Maquetación: mancha, márgenes y retícula](../classes/0445/README.md)
-- [0453 · Ficha del libro y metadatos](../classes/0453/README.md)
-- [0454 · ISBN y depósito legal](../classes/0454/README.md)
-- [0455 · Dossier de producción](../classes/0455/README.md)
-- [0456 · Lista de verificación final antes de publicar](../classes/0456/README.md)
+- [20.01 · Anatomía del libro: partes y paratextos](../classes/20/01/README.md)
+- [20.02 · De la idea al manuscrito final](../classes/20/02/README.md)
+- [20.10 · Tamaño, formato y papel](../classes/20/10/README.md)
+- [20.11 · Maquetación: mancha, márgenes y retícula](../classes/20/11/README.md)
+- [20.19 · Ficha del libro y metadatos](../classes/20/19/README.md)
+- [20.20 · ISBN y depósito legal](../classes/20/20/README.md)
+- [20.21 · Dossier de producción](../classes/20/21/README.md)
+- [20.22 · Lista de verificación final antes de publicar](../classes/20/22/README.md)
 
 **Evidencia al cerrar la etapa:** Dossier de producción de un título con especificaciones, ficha técnica y lista de verificación.
 
 ### Etapa 2 — Flujo y herramientas
 **Partes:** [Parte 24 · Software y producción editorial](../partes/24-software-y-produccion-editorial.md) — 8 clases del itinerario (≈ 16 h).
-- [0531 · Elegir herramientas: criterios y flujo de trabajo](../classes/0531/README.md)
-- [0538 · Pandoc y conversión de formatos](../classes/0538/README.md)
-- [0553 · Automatización editorial: macros, scripts y plantillas](../classes/0553/README.md)
-- [0554 · Sistemas de gestión editorial y DAM](../classes/0554/README.md)
-- [0555 · Gestión de proyectos editoriales: Notion, Trello, Airtable](../classes/0555/README.md)
-- [0556 · Colaboración y control de cambios](../classes/0556/README.md)
-- [0557 · QA digital](../classes/0557/README.md)
-- [0558 · Copias de seguridad y gestión de archivos](../classes/0558/README.md)
+- [24.01 · Elegir herramientas: criterios y flujo de trabajo](../classes/24/01/README.md)
+- [24.08 · Pandoc y conversión de formatos](../classes/24/08/README.md)
+- [24.23 · Automatización editorial: macros, scripts y plantillas](../classes/24/23/README.md)
+- [24.24 · Sistemas de gestión editorial y DAM](../classes/24/24/README.md)
+- [24.25 · Gestión de proyectos editoriales: Notion, Trello, Airtable](../classes/24/25/README.md)
+- [24.26 · Colaboración y control de cambios](../classes/24/26/README.md)
+- [24.27 · QA digital](../classes/24/27/README.md)
+- [24.28 · Copias de seguridad y gestión de archivos](../classes/24/28/README.md)
 
 **Evidencia al cerrar la etapa:** Mapa de flujo con herramientas, responsables, versiones y respaldos.
 
 ### Etapa 3 — Producción física
 **Partes:** [Parte 25 · Tipografía, diseño y producción física](../partes/25-tipografia-diseno-y-produccion-fisica.md) — 8 clases del itinerario (≈ 16 h).
-- [0570 · Papel: tipos, gramaje y volumen](../classes/0570/README.md)
-- [0572 · Encuadernación: rústica, tapa dura, cosido, hot-melt](../classes/0572/README.md)
-- [0574 · Offset, digital y tirada corta](../classes/0574/README.md)
-- [0575 · Impresión bajo demanda](../classes/0575/README.md)
-- [0577 · Pruebas de color y pruebas de máquina](../classes/0577/README.md)
-- [0578 · Cálculo de costos de producción](../classes/0578/README.md)
-- [0579 · Cotización y trato con imprentas](../classes/0579/README.md)
-- [0580 · Autopsia de un libro físico defectuoso](../classes/0580/README.md)
+- [25.11 · Papel: tipos, gramaje y volumen](../classes/25/11/README.md)
+- [25.13 · Encuadernación: rústica, tapa dura, cosido, hot-melt](../classes/25/13/README.md)
+- [25.15 · Offset, digital y tirada corta](../classes/25/15/README.md)
+- [25.16 · Impresión bajo demanda](../classes/25/16/README.md)
+- [25.18 · Pruebas de color y pruebas de máquina](../classes/25/18/README.md)
+- [25.19 · Cálculo de costos de producción](../classes/25/19/README.md)
+- [25.20 · Cotización y trato con imprentas](../classes/25/20/README.md)
+- [25.21 · Autopsia de un libro físico defectuoso](../classes/25/21/README.md)
 
 **Evidencia al cerrar la etapa:** Cotización comparada entre dos imprentas y plan de pruebas de color y de máquina.
 
 ### Etapa 4 — Producción digital
 **Partes:** [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md) — 8 clases del itinerario (≈ 16 h).
-- [0585 · EPUB: estructura y paquete](../classes/0585/README.md)
-- [0586 · EPUB reflowable y fixed layout](../classes/0586/README.md)
-- [0590 · Validación con EPUBCheck](../classes/0590/README.md)
-- [0592 · PDF accesible](../classes/0592/README.md)
-- [0593 · Accesibilidad: principios WCAG y EPUB Accessibility](../classes/0593/README.md)
-- [0598 · Metadatos de accesibilidad](../classes/0598/README.md)
-- [0604 · Proyecto: EPUB3 accesible validado](../classes/0604/README.md)
-- [0605 · Auditoría de accesibilidad de un libro existente](../classes/0605/README.md)
+- [26.02 · EPUB: estructura y paquete](../classes/26/02/README.md)
+- [26.03 · EPUB reflowable y fixed layout](../classes/26/03/README.md)
+- [26.07 · Validación con EPUBCheck](../classes/26/07/README.md)
+- [26.09 · PDF accesible](../classes/26/09/README.md)
+- [26.10 · Accesibilidad: principios WCAG y EPUB Accessibility](../classes/26/10/README.md)
+- [26.15 · Metadatos de accesibilidad](../classes/26/15/README.md)
+- [26.21 · Proyecto: EPUB3 accesible validado](../classes/26/21/README.md)
+- [26.22 · Auditoría de accesibilidad de un libro existente](../classes/26/22/README.md)
 
 **Evidencia al cerrar la etapa:** EPUB3 accesible validado y auditoría de accesibilidad de un libro existente.
 
 ### Etapa 5 — Gestión de proveedores y calidad
 **Partes:** [Parte 38 · Dirección y gerencia editorial](../partes/38-direccion-y-gerencia-editorial.md) — 8 clases del itinerario (≈ 16 h).
-- [0851 · Gestión de proveedores: imprentas, diseño, traducción](../classes/0851/README.md)
-- [0852 · Calendario maestro y gestión de capacidad](../classes/0852/README.md)
-- [0853 · Gestión de riesgos editoriales y legales](../classes/0853/README.md)
-- [0854 · Indicadores de gestión y tablero directivo](../classes/0854/README.md)
-- [0855 · Transformación digital de la editorial](../classes/0855/README.md)
-- [0858 · Política de calidad editorial y procesos](../classes/0858/README.md)
-- [0859 · Gobernanza de datos y metadatos en la organización](../classes/0859/README.md)
-- [0863 · Proyecto: plan de dirección editorial a 12 meses](../classes/0863/README.md)
+- [38.10 · Gestión de proveedores: imprentas, diseño, traducción](../classes/38/10/README.md)
+- [38.11 · Calendario maestro y gestión de capacidad](../classes/38/11/README.md)
+- [38.12 · Gestión de riesgos editoriales y legales](../classes/38/12/README.md)
+- [38.13 · Indicadores de gestión y tablero directivo](../classes/38/13/README.md)
+- [38.14 · Transformación digital de la editorial](../classes/38/14/README.md)
+- [38.17 · Política de calidad editorial y procesos](../classes/38/17/README.md)
+- [38.18 · Gobernanza de datos y metadatos en la organización](../classes/38/18/README.md)
+- [38.22 · Proyecto: plan de dirección editorial a 12 meses](../classes/38/22/README.md)
 
 **Evidencia al cerrar la etapa:** Calendario maestro, matriz de riesgos y política de calidad editorial.
 

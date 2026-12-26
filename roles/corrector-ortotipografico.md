@@ -83,24 +83,24 @@ El visto bueno final de impresión suele ser del responsable de producción o de
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 19 · Corrección y edición profesional](../classes/0399/README.md)**
-  - [0404 · Corrección ortotipográfica](../classes/0404/README.md)
-  - [0405 · Corrección de pruebas](../classes/0405/README.md)
-  - [0406 · Cotejo y lectura de confrontación](../classes/0406/README.md)
-  - [0410 · Marcas de corrección y símbolos](../classes/0410/README.md)
-  - [0418 · Tipografía para correctores: comillas, rayas, espacios](../classes/0418/README.md)
-  - [0429 · Corrección de pruebas de imprenta](../classes/0429/README.md)
-- **[Parte 03 · Lengua: gramática, ortografía y puntuación](../classes/0031/README.md)**
-  - [0032 · Ortografía: acentuación y tilde diacrítica](../classes/0032/README.md)
-  - [0034 · Mayúsculas y minúsculas](../classes/0034/README.md)
-  - [0036 · Números, cifras y fechas](../classes/0036/README.md)
-  - [0038 · Dos puntos, raya, paréntesis y comillas](../classes/0038/README.md)
-  - [0058 · Ejercicio de normalización de un texto](../classes/0058/README.md)
-- **[Parte 25 · Tipografía, diseño y producción física](../classes/0560/README.md)**
-  - [0562 · Legibilidad y lectura continua](../classes/0562/README.md)
-  - [0564 · Espaciado: interletra, interlínea, justificación](../classes/0564/README.md)
-  - [0566 · Jerarquías y estilos de párrafo](../classes/0566/README.md)
-  - [0577 · Pruebas de color y pruebas de máquina](../classes/0577/README.md)
+- **[Parte 19 · Corrección y edición profesional](../classes/19/01/README.md)**
+  - [19.06 · Corrección ortotipográfica](../classes/19/06/README.md)
+  - [19.07 · Corrección de pruebas](../classes/19/07/README.md)
+  - [19.08 · Cotejo y lectura de confrontación](../classes/19/08/README.md)
+  - [19.12 · Marcas de corrección y símbolos](../classes/19/12/README.md)
+  - [19.20 · Tipografía para correctores: comillas, rayas, espacios](../classes/19/20/README.md)
+  - [19.28 · Corrección de pruebas de imprenta](../classes/19/28/README.md)
+- **[Parte 03 · Lengua: gramática, ortografía y puntuación](../classes/03/01/README.md)**
+  - [03.02 · Ortografía: acentuación y tilde diacrítica](../classes/03/02/README.md)
+  - [03.04 · Mayúsculas y minúsculas](../classes/03/04/README.md)
+  - [03.06 · Números, cifras y fechas](../classes/03/06/README.md)
+  - [03.08 · Dos puntos, raya, paréntesis y comillas](../classes/03/08/README.md)
+  - [03.28 · Ejercicio de normalización de un texto](../classes/03/28/README.md)
+- **[Parte 25 · Tipografía, diseño y producción física](../classes/25/01/README.md)**
+  - [25.03 · Legibilidad y lectura continua](../classes/25/03/README.md)
+  - [25.05 · Espaciado: interletra, interlínea, justificación](../classes/25/05/README.md)
+  - [25.07 · Jerarquías y estilos de párrafo](../classes/25/07/README.md)
+  - [25.18 · Pruebas de color y pruebas de máquina](../classes/25/18/README.md)
 
 ## 📈 Progresión de carrera
 

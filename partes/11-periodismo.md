@@ -64,28 +64,28 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0232 · Qué es el periodismo y para qué sirve](../classes/0232/README.md) | Definición propia del periodismo con tres ejemplos de qué sí lo es y qué no. | ✅ desarrollada |
-| 2 | [0233 · Noticia: valor noticioso y pirámide invertida](../classes/0233/README.md) | Una noticia de 250 palabras con pirámide invertida y una nota que justifica su valor noticioso. | ✅ desarrollada |
-| 3 | [0234 · Fuentes: tipos, verificación y protección](../classes/0234/README.md) | Mapa de fuentes de una noticia con tipo, grado de fiabilidad y cómo se contrastó cada una. | ✅ desarrollada |
-| 4 | [0235 · Entrevista periodística](../classes/0235/README.md) | Guion de entrevista, grabación o notas y una transcripción con tres citas verificadas. | ✅ desarrollada |
-| 5 | [0236 · Crónica](../classes/0236/README.md) | Crónica de unas 600 palabras sobre un hecho presenciado, con notas de campo adjuntas. | ✅ desarrollada |
-| 6 | [0237 · Reportaje](../classes/0237/README.md) | Plan de reportaje con pregunta, hipótesis, lista de fuentes y esquema de estructura. | ✅ desarrollada |
-| 7 | [0238 · Perfil](../classes/0238/README.md) | Perfil de 700 palabras con al menos tres fuentes distintas del retratado. | ✅ desarrollada |
-| 8 | [0239 · Opinión y columna](../classes/0239/README.md) | Columna de 500 palabras con tesis, dos argumentos y una fuente para cada hecho citado. | ✅ desarrollada |
-| 9 | [0240 · Editorial y línea editorial](../classes/0240/README.md) | Un editorial redactado y un breve texto que explica su línea editorial y sus límites. | ✅ desarrollada |
-| 10 | [0241 · Periodismo de investigación](../classes/0241/README.md) | Proyecto de investigación con hipótesis, cronograma, documentos buscados y riesgos legales. | ✅ desarrollada |
-| 11 | [0242 · Periodismo de datos](../classes/0242/README.md) | Hoja de datos limpia, una pregunta, un gráfico y una nota de método y límites. | ✅ desarrollada |
-| 12 | [0243 · Verificación de hechos (fact-checking)](../classes/0243/README.md) | Ficha de verificación de cinco afirmaciones con fuente primaria y calificación argumentada. | ✅ desarrollada |
-| 13 | [0244 · Titulares, bajadas y copetes](../classes/0244/README.md) | Tres titulares con bajada y copete para una misma noticia, con una nota de cuál es más fiel. | ✅ desarrollada |
-| 14 | [0245 · Estilo periodístico y manual de estilo](../classes/0245/README.md) | Un mini manual de estilo de una página con diez reglas y ejemplos aplicados. | ✅ desarrollada |
-| 15 | [0246 · Fotografía y fotoperiodismo](../classes/0246/README.md) | Selección de tres fotografías con pies de foto completos y nota sobre los derechos de uso. | ✅ desarrollada |
-| 16 | [0247 · Periodismo digital y SEO](../classes/0247/README.md) | Una nota web con título, descripción, enlaces y una lista de decisiones SEO justificadas. | ✅ desarrollada |
-| 17 | [0248 · Periodismo narrativo y no ficción creativa](../classes/0248/README.md) | Un texto narrativo de 800 palabras con una tabla que respalda cada escena con una fuente. | ✅ desarrollada |
-| 18 | [0249 · Ética, errores y rectificaciones](../classes/0249/README.md) | Caso resuelto de un dilema ético y un texto de rectificación para un error simulado. | ✅ desarrollada |
-| 19 | [0250 · Derecho a la información y límites legales](../classes/0250/README.md) | Cuadro con tres límites legales de tu país, la norma aplicable y un caso práctico. | ✅ desarrollada |
-| 20 | [0251 · Redacción: roles y flujo de trabajo](../classes/0251/README.md) | Diagrama del flujo de una nota con responsables, plazos y puntos de control. | ✅ desarrollada |
-| 21 | [0252 · Periodismo cultural y reseña](../classes/0252/README.md) | Reseña de 500 palabras con criterios declarados y una cita fiel de la obra. | ✅ desarrollada |
-| 22 | [0253 · Proyecto: reportaje con dossier de fuentes](../classes/0253/README.md) | Reportaje de 1.200 a 2.000 palabras con dossier de fuentes y verificación completo. | ✅ desarrollada |
+| 1 | [11.01 · Qué es el periodismo y para qué sirve](../classes/11/01/README.md) | Definición propia del periodismo con tres ejemplos de qué sí lo es y qué no. | ✅ desarrollada |
+| 2 | [11.02 · Noticia: valor noticioso y pirámide invertida](../classes/11/02/README.md) | Una noticia de 250 palabras con pirámide invertida y una nota que justifica su valor noticioso. | ✅ desarrollada |
+| 3 | [11.03 · Fuentes: tipos, verificación y protección](../classes/11/03/README.md) | Mapa de fuentes de una noticia con tipo, grado de fiabilidad y cómo se contrastó cada una. | ✅ desarrollada |
+| 4 | [11.04 · Entrevista periodística](../classes/11/04/README.md) | Guion de entrevista, grabación o notas y una transcripción con tres citas verificadas. | ✅ desarrollada |
+| 5 | [11.05 · Crónica](../classes/11/05/README.md) | Crónica de unas 600 palabras sobre un hecho presenciado, con notas de campo adjuntas. | ✅ desarrollada |
+| 6 | [11.06 · Reportaje](../classes/11/06/README.md) | Plan de reportaje con pregunta, hipótesis, lista de fuentes y esquema de estructura. | ✅ desarrollada |
+| 7 | [11.07 · Perfil](../classes/11/07/README.md) | Perfil de 700 palabras con al menos tres fuentes distintas del retratado. | ✅ desarrollada |
+| 8 | [11.08 · Opinión y columna](../classes/11/08/README.md) | Columna de 500 palabras con tesis, dos argumentos y una fuente para cada hecho citado. | ✅ desarrollada |
+| 9 | [11.09 · Editorial y línea editorial](../classes/11/09/README.md) | Un editorial redactado y un breve texto que explica su línea editorial y sus límites. | ✅ desarrollada |
+| 10 | [11.10 · Periodismo de investigación](../classes/11/10/README.md) | Proyecto de investigación con hipótesis, cronograma, documentos buscados y riesgos legales. | ✅ desarrollada |
+| 11 | [11.11 · Periodismo de datos](../classes/11/11/README.md) | Hoja de datos limpia, una pregunta, un gráfico y una nota de método y límites. | ✅ desarrollada |
+| 12 | [11.12 · Verificación de hechos (fact-checking)](../classes/11/12/README.md) | Ficha de verificación de cinco afirmaciones con fuente primaria y calificación argumentada. | ✅ desarrollada |
+| 13 | [11.13 · Titulares, bajadas y copetes](../classes/11/13/README.md) | Tres titulares con bajada y copete para una misma noticia, con una nota de cuál es más fiel. | ✅ desarrollada |
+| 14 | [11.14 · Estilo periodístico y manual de estilo](../classes/11/14/README.md) | Un mini manual de estilo de una página con diez reglas y ejemplos aplicados. | ✅ desarrollada |
+| 15 | [11.15 · Fotografía y fotoperiodismo](../classes/11/15/README.md) | Selección de tres fotografías con pies de foto completos y nota sobre los derechos de uso. | ✅ desarrollada |
+| 16 | [11.16 · Periodismo digital y SEO](../classes/11/16/README.md) | Una nota web con título, descripción, enlaces y una lista de decisiones SEO justificadas. | ✅ desarrollada |
+| 17 | [11.17 · Periodismo narrativo y no ficción creativa](../classes/11/17/README.md) | Un texto narrativo de 800 palabras con una tabla que respalda cada escena con una fuente. | ✅ desarrollada |
+| 18 | [11.18 · Ética, errores y rectificaciones](../classes/11/18/README.md) | Caso resuelto de un dilema ético y un texto de rectificación para un error simulado. | ✅ desarrollada |
+| 19 | [11.19 · Derecho a la información y límites legales](../classes/11/19/README.md) | Cuadro con tres límites legales de tu país, la norma aplicable y un caso práctico. | ✅ desarrollada |
+| 20 | [11.20 · Redacción: roles y flujo de trabajo](../classes/11/20/README.md) | Diagrama del flujo de una nota con responsables, plazos y puntos de control. | ✅ desarrollada |
+| 21 | [11.21 · Periodismo cultural y reseña](../classes/11/21/README.md) | Reseña de 500 palabras con criterios declarados y una cita fiel de la obra. | ✅ desarrollada |
+| 22 | [11.22 · Proyecto: reportaje con dossier de fuentes](../classes/11/22/README.md) | Reportaje de 1.200 a 2.000 palabras con dossier de fuentes y verificación completo. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
@@ -95,133 +95,133 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Qué distingue al periodismo de otras formas de contar? La clase define el oficio como la búsqueda, comprobación y difusión de información de interés público, con compromiso con la verdad y la verificación. Un ejemplo: un rumor en redes no es noticia hasta que alguien lo contrasta. Suele costar separar periodismo de comunicación institucional y de opinión. Explica su función social y sus límites, y es el punto de partida para Noticia: valor noticioso y pirámide invertida y para Ética, errores y rectificaciones.
 
-**Evidencia:** Definición propia del periodismo con tres ejemplos de qué sí lo es y qué no. · [Abrir la clase →](../classes/0232/README.md)
+**Evidencia:** Definición propia del periodismo con tres ejemplos de qué sí lo es y qué no. · [Abrir la clase →](../classes/11/01/README.md)
 
 ### 02. Noticia: valor noticioso y pirámide invertida
 
 ¿Qué convierte un hecho en noticia y cómo se cuenta? La clase presenta los criterios de valor noticioso (actualidad, proximidad, impacto, interés humano, novedad) y la pirámide invertida, que pone lo esencial al inicio. Un ejemplo: la inauguración de una biblioteca se escribe con quién, qué, cuándo, dónde y por qué en el primer párrafo. Cuesta resistir el impulso de empezar por el contexto. Se conecta con Titulares, bajadas y copetes y con Estilo periodístico y manual de estilo.
 
-**Evidencia:** Una noticia de 250 palabras con pirámide invertida y una nota que justifica su valor noticioso. · [Abrir la clase →](../classes/0233/README.md)
+**Evidencia:** Una noticia de 250 palabras con pirámide invertida y una nota que justifica su valor noticioso. · [Abrir la clase →](../classes/11/02/README.md)
 
 ### 03. Fuentes: tipos, verificación y protección
 
 Una noticia vale lo que valen sus fuentes. La clase distingue fuentes primarias y secundarias, oficiales y no oficiales, documentales y personales, y explica cómo contrastarlas. También trata la protección de fuentes y el off the record, con sus acuerdos previos. Un ejemplo: un dato de una gacetilla se contrasta con el documento original. Lo difícil es no depender de una sola fuente interesada. Es la base de Entrevista periodística, Periodismo de investigación y Verificación de hechos (fact-checking).
 
-**Evidencia:** Mapa de fuentes de una noticia con tipo, grado de fiabilidad y cómo se contrastó cada una. · [Abrir la clase →](../classes/0234/README.md)
+**Evidencia:** Mapa de fuentes de una noticia con tipo, grado de fiabilidad y cómo se contrastó cada una. · [Abrir la clase →](../classes/11/03/README.md)
 
 ### 04. Entrevista periodística
 
 ¿Cómo se consigue información útil de una persona? La clase explica la preparación, el guion flexible, las preguntas abiertas y de repregunta, y el cierre. Distingue entrevista informativa, de perfil y de declaraciones, y trata el consentimiento y la fidelidad de las citas. Un ejemplo: preguntar «¿qué pasó después?» en lugar de «¿fue difícil?». Suele costar escuchar y no leer el guion. Se conecta con la parte 18, Oratoria y entrevista, y con Perfil.
 
-**Evidencia:** Guion de entrevista, grabación o notas y una transcripción con tres citas verificadas. · [Abrir la clase →](../classes/0235/README.md)
+**Evidencia:** Guion de entrevista, grabación o notas y una transcripción con tres citas verificadas. · [Abrir la clase →](../classes/11/04/README.md)
 
 ### 05. Crónica
 
 La crónica cuenta un hecho en orden temporal, con voz del cronista y atención a la escena. A diferencia de la noticia, admite el ritmo, la descripción y el punto de vista, sin inventar. Un ejemplo: la jornada de una feria del libro contada desde el pasillo, con diálogos reales. Lo difícil es mantener la subjetividad sin falsear los hechos. Prepara para Reportaje y Periodismo narrativo y no ficción creativa.
 
-**Evidencia:** Crónica de unas 600 palabras sobre un hecho presenciado, con notas de campo adjuntas. · [Abrir la clase →](../classes/0236/README.md)
+**Evidencia:** Crónica de unas 600 palabras sobre un hecho presenciado, con notas de campo adjuntas. · [Abrir la clase →](../classes/11/05/README.md)
 
 ### 06. Reportaje
 
 El reportaje es un género de profundidad: investiga un tema con varias fuentes, datos y escenas y lo explica en conjunto. Se plantea con una pregunta, una hipótesis de trabajo y un plan de fuentes. Un ejemplo: por qué cierran las librerías de barrio en una ciudad, con entrevistas, cifras de distintas fuentes y casos. Cuesta delimitar el tema y evitar el exceso de datos. Es la base de Periodismo de investigación y del Proyecto: reportaje con dossier de fuentes.
 
-**Evidencia:** Plan de reportaje con pregunta, hipótesis, lista de fuentes y esquema de estructura. · [Abrir la clase →](../classes/0237/README.md)
+**Evidencia:** Plan de reportaje con pregunta, hipótesis, lista de fuentes y esquema de estructura. · [Abrir la clase →](../classes/11/06/README.md)
 
 ### 07. Perfil
 
 El perfil retrata a una persona o institución a través de hechos, voces y detalles. No es un elogio ni un currículo: busca comprender qué la hace singular y qué tensiones tiene. Un ejemplo: el perfil de una correctora que trabaja treinta años en una editorial, con su rutina y opiniones distintas de colegas. Lo difícil es mantener distancia crítica con alguien que te cae bien. Se apoya en Entrevista periodística y en Fuentes: tipos, verificación y protección.
 
-**Evidencia:** Perfil de 700 palabras con al menos tres fuentes distintas del retratado. · [Abrir la clase →](../classes/0238/README.md)
+**Evidencia:** Perfil de 700 palabras con al menos tres fuentes distintas del retratado. · [Abrir la clase →](../classes/11/07/README.md)
 
 ### 08. Opinión y columna
 
 La opinión argumenta; no informa. La clase distingue opinión, columna y artículo de análisis, y explica cómo sostener una tesis con razones y datos verificables. Un ejemplo: una columna sobre el precio del libro que separa los hechos citados de la valoración personal. Suele costar marcar la frontera entre un hecho y un juicio. Se conecta con Editorial y línea editorial y con la parte 12, Artículos, ensayo y no ficción.
 
-**Evidencia:** Columna de 500 palabras con tesis, dos argumentos y una fuente para cada hecho citado. · [Abrir la clase →](../classes/0239/README.md)
+**Evidencia:** Columna de 500 palabras con tesis, dos argumentos y una fuente para cada hecho citado. · [Abrir la clase →](../classes/11/08/README.md)
 
 ### 09. Editorial y línea editorial
 
 El editorial expresa la posición del medio, no de una persona. La clase explica qué es la línea editorial, cómo se decide y cómo se distingue del contenido informativo. Un ejemplo: un diario publica un editorial sobre una ley de libro sin que esa postura contamine sus noticias. Lo difícil es sostener la separación entre información y posición. Se conecta con Opinión y columna, Ética, errores y rectificaciones y con la parte 38, Dirección y gerencia editorial.
 
-**Evidencia:** Un editorial redactado y un breve texto que explica su línea editorial y sus límites. · [Abrir la clase →](../classes/0240/README.md)
+**Evidencia:** Un editorial redactado y un breve texto que explica su línea editorial y sus límites. · [Abrir la clase →](../classes/11/09/README.md)
 
 ### 10. Periodismo de investigación
 
 Investigar es sacar a la luz lo que alguien quiere mantener oculto y que importa al público. La clase presenta el ciclo: hipótesis, documentos, fuentes, verificación, contraste con los implicados y publicación. Un ejemplo: rastrear contratos públicos de compra de libros para encontrar sobreprecios. Cuesta la paciencia, la prudencia legal y resistir las presiones. Se apoya en Fuentes: tipos, verificación y protección y se conecta con Periodismo de datos y Derecho a la información y límites legales.
 
-**Evidencia:** Proyecto de investigación con hipótesis, cronograma, documentos buscados y riesgos legales. · [Abrir la clase →](../classes/0241/README.md)
+**Evidencia:** Proyecto de investigación con hipótesis, cronograma, documentos buscados y riesgos legales. · [Abrir la clase →](../classes/11/10/README.md)
 
 ### 11. Periodismo de datos
 
 El periodismo de datos usa bases de datos y estadísticas como materia prima. La clase enseña a obtener datos, limpiarlos, preguntarles algo concreto y contarlos con claridad, incluida la visualización. Un ejemplo: analizar la cantidad de títulos publicados por año en un país con fuentes oficiales. Lo difícil es no confundir correlación con causa ni mostrar más de lo que los datos permiten. Se conecta con la parte 42, Datos, analítica y economía editorial.
 
-**Evidencia:** Hoja de datos limpia, una pregunta, un gráfico y una nota de método y límites. · [Abrir la clase →](../classes/0242/README.md)
+**Evidencia:** Hoja de datos limpia, una pregunta, un gráfico y una nota de método y límites. · [Abrir la clase →](../classes/11/11/README.md)
 
 ### 12. Verificación de hechos (fact-checking)
 
 Verificar es comprobar una afirmación antes o después de publicarla. La clase distingue verificación interna (los datos de tu propio texto) y externa (los dichos de terceros), y propone un método: identificar la afirmación, buscar la fuente primaria, contrastar y calificar. Un ejemplo: comprobar una cifra citada en un discurso. Cuesta aceptar que lo viral puede ser falso. Se conecta con Fuentes: tipos, verificación y protección y con la parte 33, Investigación y documentación.
 
-**Evidencia:** Ficha de verificación de cinco afirmaciones con fuente primaria y calificación argumentada. · [Abrir la clase →](../classes/0243/README.md)
+**Evidencia:** Ficha de verificación de cinco afirmaciones con fuente primaria y calificación argumentada. · [Abrir la clase →](../classes/11/12/README.md)
 
 ### 13. Titulares, bajadas y copetes
 
 El titular, la bajada y el copete son la puerta del texto. La clase explica la función de cada uno: anunciar, ampliar y resumir. Distingue titular informativo de uno apelativo y alerta sobre el titular engañoso o clickbait. Un ejemplo: reescribir «Escándalo en la feria» como «La feria suspende 12 stands por falta de permisos», si el dato es verificable. Cuesta ser breve sin falsear. Se conecta con Periodismo digital y SEO y con Estilo periodístico y manual de estilo.
 
-**Evidencia:** Tres titulares con bajada y copete para una misma noticia, con una nota de cuál es más fiel. · [Abrir la clase →](../classes/0244/README.md)
+**Evidencia:** Tres titulares con bajada y copete para una misma noticia, con una nota de cuál es más fiel. · [Abrir la clase →](../classes/11/13/README.md)
 
 ### 14. Estilo periodístico y manual de estilo
 
 El estilo periodístico busca claridad, precisión y economía. La clase explica qué es un manual de estilo (reglas de redacción, uso de términos, citas, mayúsculas, siglas) y cómo se aplica. Un ejemplo: cómo escribir cifras, cargos y nombres propios de forma coherente en todo un medio. Cuesta aceptar la regla común sobre el gusto personal. Se conecta con la parte 19, Corrección y edición profesional, y con la parte 3, Lengua: gramática, ortografía y puntuación.
 
-**Evidencia:** Un mini manual de estilo de una página con diez reglas y ejemplos aplicados. · [Abrir la clase →](../classes/0245/README.md)
+**Evidencia:** Un mini manual de estilo de una página con diez reglas y ejemplos aplicados. · [Abrir la clase →](../classes/11/14/README.md)
 
 ### 15. Fotografía y fotoperiodismo
 
 La fotografía informa por sí misma. La clase explica el fotoperiodismo: composición, contexto, pie de foto, ética de la imagen y límites de la edición. Un ejemplo: una imagen de una protesta que, sin pie ni fecha, puede inducir a error. Lo difícil es no manipular ni descontextualizar y respetar derechos de imagen y de autor. Se conecta con Ética, errores y rectificaciones y con la parte 25, Tipografía, diseño y producción física.
 
-**Evidencia:** Selección de tres fotografías con pies de foto completos y nota sobre los derechos de uso. · [Abrir la clase →](../classes/0246/README.md)
+**Evidencia:** Selección de tres fotografías con pies de foto completos y nota sobre los derechos de uso. · [Abrir la clase →](../classes/11/15/README.md)
 
 ### 16. Periodismo digital y SEO
 
 En línea cambian el ritmo, el soporte y la forma de ser encontrado. La clase trata la escritura web, las actualizaciones, los enlaces, los metadatos y las bases del SEO (optimización para buscadores) sin sacrificar rigor. Un ejemplo: un título claro con la palabra clave real, sin trucos engañosos. Cuesta equilibrar la visibilidad con la calidad. Se conecta con Titulares, bajadas y copetes, con la parte 27, Metadatos, identificadores y descubribilidad, y con la parte 40, Marketing del libro y comunidad.
 
-**Evidencia:** Una nota web con título, descripción, enlaces y una lista de decisiones SEO justificadas. · [Abrir la clase →](../classes/0247/README.md)
+**Evidencia:** Una nota web con título, descripción, enlaces y una lista de decisiones SEO justificadas. · [Abrir la clase →](../classes/11/16/README.md)
 
 ### 17. Periodismo narrativo y no ficción creativa
 
 Este género aplica técnicas de la narrativa (escena, diálogo, ritmo, personajes) a hechos reales. La clase explica qué se puede hacer sin inventar y qué no: reconstruir con base documental, declarar lo que se supone y marcar las lagunas. Un ejemplo: reconstruir una escena a partir de entrevistas y documentos, citando de dónde sale cada detalle. Lo difícil es el pacto de verdad con el lector. Se conecta con Crónica, con Reportaje y con la parte 12, Artículos, ensayo y no ficción.
 
-**Evidencia:** Un texto narrativo de 800 palabras con una tabla que respalda cada escena con una fuente. · [Abrir la clase →](../classes/0248/README.md)
+**Evidencia:** Un texto narrativo de 800 palabras con una tabla que respalda cada escena con una fuente. · [Abrir la clase →](../classes/11/17/README.md)
 
 ### 18. Ética, errores y rectificaciones
 
 ¿Qué haces cuando te equivocas o cuando un principio choca con otro? La clase presenta códigos deontológicos, el conflicto de intereses, la presunción de inocencia, la separación entre información y publicidad y la política de correcciones. Un ejemplo: publicar una rectificación visible, rápida y clara, sin esconder el error. Cuesta asumir el error. Se conecta con Derecho a la información y límites legales y con la parte 48, Ética, sostenibilidad y responsabilidad editorial.
 
-**Evidencia:** Caso resuelto de un dilema ético y un texto de rectificación para un error simulado. · [Abrir la clase →](../classes/0249/README.md)
+**Evidencia:** Caso resuelto de un dilema ético y un texto de rectificación para un error simulado. · [Abrir la clase →](../classes/11/18/README.md)
 
 ### 19. Derecho a la información y límites legales
 
 La libertad de informar convive con límites: honor, intimidad, secreto, protección de datos y reserva de fuentes. La clase ofrece un mapa general y muestra que las reglas dependen de cada país. Un ejemplo: publicar el nombre de un menor de edad involucrado en un hecho suele estar restringido en muchos lugares. No es asesoría legal; ante un caso real consulta a una persona abogada. Se conecta con Periodismo de investigación y con la parte 36, Propiedad intelectual y derechos.
 
-**Evidencia:** Cuadro con tres límites legales de tu país, la norma aplicable y un caso práctico. · [Abrir la clase →](../classes/0250/README.md)
+**Evidencia:** Cuadro con tres límites legales de tu país, la norma aplicable y un caso práctico. · [Abrir la clase →](../classes/11/19/README.md)
 
 ### 20. Redacción: roles y flujo de trabajo
 
 Una nota atraviesa varias manos antes de publicarse. La clase describe roles como reportero, editor de sección, corrector, fotógrafo, jefe de redacción y director, y el flujo desde la idea hasta la publicación y la actualización. Un ejemplo: una nota pasa de reportero a editor, a corrección y a publicación con revisión legal. Cuesta cumplir cierres y coordinar. Se conecta con la parte 21, Editorial tradicional y cargos, y con la parte 24, Software y producción editorial.
 
-**Evidencia:** Diagrama del flujo de una nota con responsables, plazos y puntos de control. · [Abrir la clase →](../classes/0251/README.md)
+**Evidencia:** Diagrama del flujo de una nota con responsables, plazos y puntos de control. · [Abrir la clase →](../classes/11/20/README.md)
 
 ### 21. Periodismo cultural y reseña
 
 El periodismo cultural informa y analiza libros, cine, música y arte. La clase explica la reseña: describir la obra, situarla, valorarla con criterios explícitos y orientar al lector. Un ejemplo: una reseña de un libro que resume sin destripar, explica a quién le servirá y fundamenta la valoración. Cuesta separar el gusto personal del juicio argumentado. Se conecta con Opinión y columna, con la parte 43, Crítica y teoría literaria, y con la parte 40, Marketing del libro y comunidad.
 
-**Evidencia:** Reseña de 500 palabras con criterios declarados y una cita fiel de la obra. · [Abrir la clase →](../classes/0252/README.md)
+**Evidencia:** Reseña de 500 palabras con criterios declarados y una cita fiel de la obra. · [Abrir la clase →](../classes/11/21/README.md)
 
 ### 22. Proyecto: reportaje con dossier de fuentes
 
 Proyecto de cierre. Se entrega un reportaje original de 1.200 a 2.000 palabras y un dossier que respalde cada afirmación: lista de fuentes, entrevistas con consentimiento, documentos, ficha de verificación, declaración de uso de IA y una bitácora de decisiones éticas. Criterio de aceptación: una persona ajena puede rastrear cada dato clave hasta su fuente y encuentra un contraste con los implicados. Integra todas las clases del bloque y conecta con la parte 12, Artículos, ensayo y no ficción.
 
-**Evidencia:** Reportaje de 1.200 a 2.000 palabras con dossier de fuentes y verificación completo. · [Abrir la clase →](../classes/0253/README.md)
+**Evidencia:** Reportaje de 1.200 a 2.000 palabras con dossier de fuentes y verificación completo. · [Abrir la clase →](../classes/11/22/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

@@ -12,12 +12,12 @@ tesis, investigación, estructura, ensayo, divulgación, propuesta de libro, ver
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 02 · Fundamentos de escritura](../partes/02-fundamentos-de-escritura.md) · clases 0015–0030
-- [Parte 03 · Lengua: gramática, ortografía y puntuación](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md) · clases 0031–0060
-- [Parte 12 · Artículos, ensayo y no ficción](../partes/12-articulos-ensayo-y-no-ficcion.md) · clases 0254–0269
-- [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md) · clases 0742–0759
-- [Parte 06 · Oficio de escribir](../partes/06-oficio-de-escribir.md) · clases 0099–0124
-- [Parte 17 · Escritura avanzada y voz propia](../partes/17-escritura-avanzada-y-voz-propia.md) · clases 0363–0380
+- [Parte 02 · Fundamentos de escritura](../partes/02-fundamentos-de-escritura.md) · clases 02.01–02.16
+- [Parte 03 · Lengua: gramática, ortografía y puntuación](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md) · clases 03.01–03.30
+- [Parte 12 · Artículos, ensayo y no ficción](../partes/12-articulos-ensayo-y-no-ficcion.md) · clases 12.01–12.16
+- [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md) · clases 33.01–33.18
+- [Parte 06 · Oficio de escribir](../partes/06-oficio-de-escribir.md) · clases 06.01–06.26
+- [Parte 17 · Escritura avanzada y voz propia](../partes/17-escritura-avanzada-y-voz-propia.md) · clases 17.01–17.18
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -45,66 +45,66 @@ Cinco etapas. La investigación (Etapa 2) precede a la escritura, pero conviene 
 
 ### Etapa 1 — Hábito y base de escritura
 **Partes:** [Parte 02 · Fundamentos de escritura](../partes/02-fundamentos-de-escritura.md) · [Parte 03 · Lengua: gramática, ortografía y puntuación](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md) — 8 clases del itinerario (≈ 16 h).
-- [0016 · Hábito de escritura y rutinas sostenibles](../classes/0016/README.md)
-- [0018 · Proceso de escritura: planificar, escribir, revisar](../classes/0018/README.md)
-- [0020 · Claridad, concisión y precisión](../classes/0020/README.md)
-- [0021 · Tono, registro y destinatario](../classes/0021/README.md)
-- [0026 · Reescritura como método](../classes/0026/README.md)
-- [0029 · Ética básica: autoría, citas y plagio](../classes/0029/README.md)
-- [0037 · Signos de puntuación: punto, coma y punto y coma](../classes/0037/README.md)
-- [0056 · Diccionarios, corpus y manuales de estilo](../classes/0056/README.md)
+- [02.02 · Hábito de escritura y rutinas sostenibles](../classes/02/02/README.md)
+- [02.04 · Proceso de escritura: planificar, escribir, revisar](../classes/02/04/README.md)
+- [02.06 · Claridad, concisión y precisión](../classes/02/06/README.md)
+- [02.07 · Tono, registro y destinatario](../classes/02/07/README.md)
+- [02.12 · Reescritura como método](../classes/02/12/README.md)
+- [02.15 · Ética básica: autoría, citas y plagio](../classes/02/15/README.md)
+- [03.07 · Signos de puntuación: punto, coma y punto y coma](../classes/03/07/README.md)
+- [03.26 · Diccionarios, corpus y manuales de estilo](../classes/03/26/README.md)
 
 **Evidencia al cerrar la etapa:** Texto breve de 1.000 palabras con registro explícito y referencias bien formadas.
 
 ### Etapa 2 — Investigación y documentación
 **Partes:** [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md) — 8 clases del itinerario (≈ 16 h).
-- [0742 · Preguntas de investigación](../classes/0742/README.md)
-- [0743 · Tipos de fuente: primaria, secundaria, terciaria](../classes/0743/README.md)
-- [0744 · Búsqueda en catálogos y bases de datos](../classes/0744/README.md)
-- [0747 · Evaluación de fuentes](../classes/0747/README.md)
-- [0749 · Zotero y gestores de referencias](../classes/0749/README.md)
-- [0750 · Citas, paráfrasis y plagio](../classes/0750/README.md)
-- [0751 · Verificación de datos y cifras](../classes/0751/README.md)
-- [0756 · Dossier de documentación](../classes/0756/README.md)
+- [33.01 · Preguntas de investigación](../classes/33/01/README.md)
+- [33.02 · Tipos de fuente: primaria, secundaria, terciaria](../classes/33/02/README.md)
+- [33.03 · Búsqueda en catálogos y bases de datos](../classes/33/03/README.md)
+- [33.06 · Evaluación de fuentes](../classes/33/06/README.md)
+- [33.08 · Zotero y gestores de referencias](../classes/33/08/README.md)
+- [33.09 · Citas, paráfrasis y plagio](../classes/33/09/README.md)
+- [33.10 · Verificación de datos y cifras](../classes/33/10/README.md)
+- [33.15 · Dossier de documentación](../classes/33/15/README.md)
 
 **Evidencia al cerrar la etapa:** Dossier de documentación con pregunta, fuentes clasificadas, gestor de referencias y verificación de cifras.
 
 ### Etapa 3 — Ensayo y artículo
 **Partes:** [Parte 12 · Artículos, ensayo y no ficción](../partes/12-articulos-ensayo-y-no-ficcion.md) — 8 clases del itinerario (≈ 16 h).
-- [0254 · Qué es un artículo y qué es un ensayo](../classes/0254/README.md)
-- [0255 · Tesis, argumento y estructura](../classes/0255/README.md)
-- [0256 · Ensayo personal](../classes/0256/README.md)
-- [0257 · Ensayo crítico y académico](../classes/0257/README.md)
-- [0258 · Artículo de divulgación](../classes/0258/README.md)
-- [0259 · Artículo de opinión](../classes/0259/README.md)
-- [0261 · Reseña de libro](../classes/0261/README.md)
-- [0262 · Texto de no ficción narrativa](../classes/0262/README.md)
+- [12.01 · Qué es un artículo y qué es un ensayo](../classes/12/01/README.md)
+- [12.02 · Tesis, argumento y estructura](../classes/12/02/README.md)
+- [12.03 · Ensayo personal](../classes/12/03/README.md)
+- [12.04 · Ensayo crítico y académico](../classes/12/04/README.md)
+- [12.05 · Artículo de divulgación](../classes/12/05/README.md)
+- [12.06 · Artículo de opinión](../classes/12/06/README.md)
+- [12.08 · Reseña de libro](../classes/12/08/README.md)
+- [12.09 · Texto de no ficción narrativa](../classes/12/09/README.md)
 
 **Evidencia al cerrar la etapa:** Un ensayo y una pieza de divulgación sobre el mismo tema, con tesis y público distintos.
 
 ### Etapa 4 — Aparato crítico y propuesta de libro
 **Partes:** [Parte 12 · Artículos, ensayo y no ficción](../partes/12-articulos-ensayo-y-no-ficcion.md) · [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md) — 8 clases del itinerario (≈ 16 h).
-- [0264 · Citas, referencias y bibliografía](../classes/0264/README.md)
-- [0265 · Estilos de citación: APA, Chicago, MLA, Vancouver](../classes/0265/README.md)
-- [0266 · Notas al pie y aparato crítico](../classes/0266/README.md)
-- [0267 · Escribir una propuesta de libro de no ficción](../classes/0267/README.md)
-- [0268 · Edición de no ficción: verificación y estructura](../classes/0268/README.md)
-- [0753 · Investigación para no ficción](../classes/0753/README.md)
-- [0757 · Trazabilidad: de la nota al texto final](../classes/0757/README.md)
-- [0269 · Proyecto: ensayo de 3.000 palabras con aparato crítico](../classes/0269/README.md)
+- [12.11 · Citas, referencias y bibliografía](../classes/12/11/README.md)
+- [12.12 · Estilos de citación: APA, Chicago, MLA, Vancouver](../classes/12/12/README.md)
+- [12.13 · Notas al pie y aparato crítico](../classes/12/13/README.md)
+- [12.14 · Escribir una propuesta de libro de no ficción](../classes/12/14/README.md)
+- [12.15 · Edición de no ficción: verificación y estructura](../classes/12/15/README.md)
+- [33.12 · Investigación para no ficción](../classes/33/12/README.md)
+- [33.16 · Trazabilidad: de la nota al texto final](../classes/33/16/README.md)
+- [12.16 · Proyecto: ensayo de 3.000 palabras con aparato crítico](../classes/12/16/README.md)
 
-**Evidencia al cerrar la etapa:** Ensayo de 3.000 palabras con aparato crítico (proyecto 0269) y propuesta de libro de no ficción.
+**Evidencia al cerrar la etapa:** Ensayo de 3.000 palabras con aparato crítico (proyecto 12.16) y propuesta de libro de no ficción.
 
 ### Etapa 5 — Oficio y voz
 **Partes:** [Parte 06 · Oficio de escribir](../partes/06-oficio-de-escribir.md) · [Parte 17 · Escritura avanzada y voz propia](../partes/17-escritura-avanzada-y-voz-propia.md) — 8 clases del itinerario (≈ 16 h).
-- [0099 · Idea, premisa y propuesta](../classes/0099/README.md)
-- [0101 · Planificación: esquema, mapa y tratamiento](../classes/0101/README.md)
-- [0105 · Voz, estilo y tono](../classes/0105/README.md)
-- [0117 · Revisión por capas: estructura, escena, frase](../classes/0117/README.md)
-- [0363 · Qué es la voz y cómo se encuentra](../classes/0363/README.md)
-- [0368 · Disciplina de proyecto largo](../classes/0368/README.md)
-- [0374 · Revisión profunda del manuscrito](../classes/0374/README.md)
-- [0379 · Escribir carta de presentación y sinopsis](../classes/0379/README.md)
+- [06.01 · Idea, premisa y propuesta](../classes/06/01/README.md)
+- [06.03 · Planificación: esquema, mapa y tratamiento](../classes/06/03/README.md)
+- [06.07 · Voz, estilo y tono](../classes/06/07/README.md)
+- [06.19 · Revisión por capas: estructura, escena, frase](../classes/06/19/README.md)
+- [17.01 · Qué es la voz y cómo se encuentra](../classes/17/01/README.md)
+- [17.06 · Disciplina de proyecto largo](../classes/17/06/README.md)
+- [17.12 · Revisión profunda del manuscrito](../classes/17/12/README.md)
+- [17.17 · Escribir carta de presentación y sinopsis](../classes/17/17/README.md)
 
 **Evidencia al cerrar la etapa:** Capítulo de muestra revisado por capas y carta de presentación.
 

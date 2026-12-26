@@ -81,21 +81,21 @@ La política y su presupuesto los aprueba la dirección; las decisiones editoria
 
 ## 🎓 Ruta de formación en este programa
 
-- [Parte 26 · Digital publishing, EPUB y accesibilidad](../classes/0584/README.md)
-  - [0592 · PDF accesible](../classes/0592/README.md)
-  - [0593 · Accesibilidad: principios WCAG y EPUB Accessibility](../classes/0593/README.md)
-  - [0594 · Texto alternativo y descripciones de imágenes](../classes/0594/README.md)
-  - [0595 · Estructura semántica y orden de lectura](../classes/0595/README.md)
-  - [0596 · Lectores de pantalla y pruebas con usuarios](../classes/0596/README.md)
-  - [0599 · Normativa de accesibilidad: European Accessibility Act y otras](../classes/0599/README.md)
-  - [0605 · Auditoría de accesibilidad de un libro existente](../classes/0605/README.md)
-- [Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../classes/1053/README.md)
-  - [1053 · Ética editorial: principios](../classes/1053/README.md)
-  - [1055 · Representación, diversidad e inclusión](../classes/1055/README.md)
-  - [1062 · Condiciones laborales en la cadena editorial](../classes/1062/README.md)
-- [Parte 25 · Tipografía, diseño y producción física](../classes/0560/README.md)
-  - [0562 · Legibilidad y lectura continua](../classes/0562/README.md)
-  - [0582 · Libros accesibles impresos: braille y letra grande](../classes/0582/README.md)
+- [Parte 26 · Digital publishing, EPUB y accesibilidad](../classes/26/01/README.md)
+  - [26.09 · PDF accesible](../classes/26/09/README.md)
+  - [26.10 · Accesibilidad: principios WCAG y EPUB Accessibility](../classes/26/10/README.md)
+  - [26.11 · Texto alternativo y descripciones de imágenes](../classes/26/11/README.md)
+  - [26.12 · Estructura semántica y orden de lectura](../classes/26/12/README.md)
+  - [26.13 · Lectores de pantalla y pruebas con usuarios](../classes/26/13/README.md)
+  - [26.16 · Normativa de accesibilidad: European Accessibility Act y otras](../classes/26/16/README.md)
+  - [26.22 · Auditoría de accesibilidad de un libro existente](../classes/26/22/README.md)
+- [Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../classes/48/01/README.md)
+  - [48.01 · Ética editorial: principios](../classes/48/01/README.md)
+  - [48.03 · Representación, diversidad e inclusión](../classes/48/03/README.md)
+  - [48.10 · Condiciones laborales en la cadena editorial](../classes/48/10/README.md)
+- [Parte 25 · Tipografía, diseño y producción física](../classes/25/01/README.md)
+  - [25.03 · Legibilidad y lectura continua](../classes/25/03/README.md)
+  - [25.23 · Libros accesibles impresos: braille y letra grande](../classes/25/23/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -119,7 +119,7 @@ Empleadores típicos: editoriales, plataformas educativas, bibliotecas, organism
 - Declarar conformidad sin evidencia ni pruebas.
 - Textos alternativos genéricos o redundantes ("imagen de...").
 - Tratar la accesibilidad como un añadido final y no como diseño desde el inicio.
-- Ignorar el impreso: letra grande y braille también forman parte del abanico (clase 0582).
+- Ignorar el impreso: letra grande y braille también forman parte del abanico (clase 25.23).
 - No involucrar a personas con discapacidad en las pruebas.
 - Prometer cumplimiento normativo sin asesoría jurídica ni verificar la ley aplicable.
 

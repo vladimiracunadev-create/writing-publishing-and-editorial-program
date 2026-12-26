@@ -40,12 +40,12 @@ Más perfiles en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 01 · Fundamentos de lectura y escucha](../partes/01-fundamentos-de-lectura-y-escucha.md) y [Parte 04](../partes/04-semantica-pragmatica-y-registro.md)
 
-- [0002 · Escucha activa y atención sostenida](../classes/0002/README.md)
-- [0006 · Lectura en voz alta y prosodia](../classes/0006/README.md)
-- [0067 · Implicaturas e intención del hablante](../classes/0067/README.md)
-- [0068 · Actos de habla](../classes/0068/README.md)
-- [0069 · Cortesía y registro formal e informal](../classes/0069/README.md)
-- [0070 · Marcadores discursivos](../classes/0070/README.md)
+- [01.02 · Escucha activa y atención sostenida](../classes/01/02/README.md)
+- [01.06 · Lectura en voz alta y prosodia](../classes/01/06/README.md)
+- [04.07 · Implicaturas e intención del hablante](../classes/04/07/README.md)
+- [04.08 · Actos de habla](../classes/04/08/README.md)
+- [04.09 · Cortesía y registro formal e informal](../classes/04/09/README.md)
+- [04.10 · Marcadores discursivos](../classes/04/10/README.md)
 
 **Evidencia al cerrar la etapa:** grabación de una lectura en voz alta con autoevaluación de ritmo y prosodia.
 
@@ -53,13 +53,13 @@ Más perfiles en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 18 · Oratoria y entrevista](../partes/18-oratoria-y-entrevista.md)
 
-- [0381 · Fundamentos de la oratoria](../classes/0381/README.md)
-- [0382 · Voz, respiración y dicción](../classes/0382/README.md)
-- [0383 · Estructura de un discurso](../classes/0383/README.md)
-- [0384 · Retórica clásica: inventio, dispositio, elocutio](../classes/0384/README.md)
-- [0385 · Argumentación oral y refutación](../classes/0385/README.md)
-- [0390 · Storytelling oral](../classes/0390/README.md)
-- [0388 · Gestión del nervio escénico](../classes/0388/README.md)
+- [18.01 · Fundamentos de la oratoria](../classes/18/01/README.md)
+- [18.02 · Voz, respiración y dicción](../classes/18/02/README.md)
+- [18.03 · Estructura de un discurso](../classes/18/03/README.md)
+- [18.04 · Retórica clásica: inventio, dispositio, elocutio](../classes/18/04/README.md)
+- [18.05 · Argumentación oral y refutación](../classes/18/05/README.md)
+- [18.10 · Storytelling oral](../classes/18/10/README.md)
+- [18.08 · Gestión del nervio escénico](../classes/18/08/README.md)
 
 **Evidencia al cerrar la etapa:** discurso de cinco minutos con estructura documentada y grabación.
 
@@ -67,11 +67,11 @@ Más perfiles en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 18](../partes/18-oratoria-y-entrevista.md)
 
-- [0386 · Presentación de libros y lecturas públicas](../classes/0386/README.md)
-- [0387 · Hablar ante cámara y micrófono](../classes/0387/README.md)
-- [0389 · Debate y moderación](../classes/0389/README.md)
-- [0394 · Ser entrevistado: mensajes y límites](../classes/0394/README.md)
-- [0395 · Entrevista radial, podcast y televisiva](../classes/0395/README.md)
+- [18.06 · Presentación de libros y lecturas públicas](../classes/18/06/README.md)
+- [18.07 · Hablar ante cámara y micrófono](../classes/18/07/README.md)
+- [18.09 · Debate y moderación](../classes/18/09/README.md)
+- [18.14 · Ser entrevistado: mensajes y límites](../classes/18/14/README.md)
+- [18.15 · Entrevista radial, podcast y televisiva](../classes/18/15/README.md)
 
 **Evidencia al cerrar la etapa:** presentación de un libro (real o simulado) y una intervención radial o de podcast.
 
@@ -79,13 +79,13 @@ Más perfiles en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 18](../partes/18-oratoria-y-entrevista.md) y [Parte 11 · Periodismo](../partes/11-periodismo.md)
 
-- [0391 · Preparar una entrevista](../classes/0391/README.md)
-- [0392 · Tipos de pregunta y escucha en entrevista](../classes/0392/README.md)
-- [0393 · Entrevistar a autores](../classes/0393/README.md)
-- [0235 · Entrevista periodística](../classes/0235/README.md)
-- [0234 · Fuentes: tipos, verificación y protección](../classes/0234/README.md)
-- [0396 · Transcribir y editar una entrevista](../classes/0396/README.md)
-- [0397 · Ética de la entrevista: consentimiento y citas](../classes/0397/README.md)
+- [18.11 · Preparar una entrevista](../classes/18/11/README.md)
+- [18.12 · Tipos de pregunta y escucha en entrevista](../classes/18/12/README.md)
+- [18.13 · Entrevistar a autores](../classes/18/13/README.md)
+- [11.04 · Entrevista periodística](../classes/11/04/README.md)
+- [11.03 · Fuentes: tipos, verificación y protección](../classes/11/03/README.md)
+- [18.16 · Transcribir y editar una entrevista](../classes/18/16/README.md)
+- [18.17 · Ética de la entrevista: consentimiento y citas](../classes/18/17/README.md)
 
 **Evidencia al cerrar la etapa:** entrevista transcrita y editada, con consentimiento y verificación de datos citados.
 
@@ -93,12 +93,12 @@ Más perfiles en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 35 · Audiolibro y oralidad](../partes/35-audiolibro-y-oralidad.md) y [Parte 18](../partes/18-oratoria-y-entrevista.md)
 
-- [0780 · Adaptar un texto para el oído](../classes/0780/README.md)
-- [0781 · Narración: voz, interpretación y ritmo](../classes/0781/README.md)
-- [0783 · Guion de grabación y preparación del texto](../classes/0783/README.md)
-- [0788 · Podcast narrativo y ficción sonora](../classes/0788/README.md)
-- [0793 · Accesibilidad en audio](../classes/0793/README.md)
-- [0398 · Proyecto: entrevista publicada con dossier](../classes/0398/README.md)
+- [35.03 · Adaptar un texto para el oído](../classes/35/03/README.md)
+- [35.04 · Narración: voz, interpretación y ritmo](../classes/35/04/README.md)
+- [35.06 · Guion de grabación y preparación del texto](../classes/35/06/README.md)
+- [35.11 · Podcast narrativo y ficción sonora](../classes/35/11/README.md)
+- [35.16 · Accesibilidad en audio](../classes/35/16/README.md)
+- [18.18 · Proyecto: entrevista publicada con dossier](../classes/18/18/README.md)
 
 **Evidencia al cerrar la etapa:** guion de audio de diez minutos y entrevista publicada con dossier.
 
@@ -148,11 +148,11 @@ Más perfiles en el [índice de roles](../roles/README.md).
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 18 · Oratoria y entrevista](../partes/18-oratoria-y-entrevista.md) · clases 0381–0398
-- [Parte 04 · Semántica, pragmática y registro](../partes/04-semantica-pragmatica-y-registro.md) · clases 0061–0076
-- [Parte 05 · Lectura crítica y comprensión](../partes/05-lectura-critica-y-comprension.md) · clases 0077–0098
-- [Parte 11 · Periodismo](../partes/11-periodismo.md) · clases 0232–0253
-- [Parte 35 · Audiolibro y oralidad](../partes/35-audiolibro-y-oralidad.md) · clases 0778–0795
+- [Parte 18 · Oratoria y entrevista](../partes/18-oratoria-y-entrevista.md) · clases 18.01–18.18
+- [Parte 04 · Semántica, pragmática y registro](../partes/04-semantica-pragmatica-y-registro.md) · clases 04.01–04.16
+- [Parte 05 · Lectura crítica y comprensión](../partes/05-lectura-critica-y-comprension.md) · clases 05.01–05.22
+- [Parte 11 · Periodismo](../partes/11-periodismo.md) · clases 11.01–11.22
+- [Parte 35 · Audiolibro y oralidad](../partes/35-audiolibro-y-oralidad.md) · clases 35.01–35.18
 <!-- partes:fin -->
 
 ---

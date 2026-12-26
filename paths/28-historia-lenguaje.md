@@ -40,12 +40,12 @@ Perfiles completos en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 03 · Lengua: gramática, ortografía y puntuación](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md)
 
-- [0031 · Fonética y fonología para escribir mejor](../classes/0031/README.md)
-- [0032 · Ortografía: acentuación y tilde diacrítica](../classes/0032/README.md)
-- [0033 · Ortografía: b/v, g/j, h, c/s/z, ll/y](../classes/0033/README.md)
-- [0034 · Mayúsculas y minúsculas](../classes/0034/README.md)
-- [0035 · Abreviaturas, siglas y acrónimos](../classes/0035/README.md)
-- [0036 · Números, cifras y fechas](../classes/0036/README.md)
+- [03.01 · Fonética y fonología para escribir mejor](../classes/03/01/README.md)
+- [03.02 · Ortografía: acentuación y tilde diacrítica](../classes/03/02/README.md)
+- [03.03 · Ortografía: b/v, g/j, h, c/s/z, ll/y](../classes/03/03/README.md)
+- [03.04 · Mayúsculas y minúsculas](../classes/03/04/README.md)
+- [03.05 · Abreviaturas, siglas y acrónimos](../classes/03/05/README.md)
+- [03.06 · Números, cifras y fechas](../classes/03/06/README.md)
 
 **Evidencia al cerrar la etapa:** diagnóstico personal de dudas normativas con respuestas sustentadas en una obra académica.
 
@@ -53,11 +53,11 @@ Perfiles completos en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 16 · Historia del lenguaje y de la escritura](../partes/16-historia-del-lenguaje-y-de-la-escritura.md)
 
-- [0347 · Origen del lenguaje](../classes/0347/README.md)
-- [0348 · Familias lingüísticas](../classes/0348/README.md)
-- [0349 · Del latín al español](../classes/0349/README.md)
-- [0350 · Historia del español en América](../classes/0350/README.md)
-- [0351 · Lenguas originarias de Chile y América](../classes/0351/README.md)
+- [16.01 · Origen del lenguaje](../classes/16/01/README.md)
+- [16.02 · Familias lingüísticas](../classes/16/02/README.md)
+- [16.03 · Del latín al español](../classes/16/03/README.md)
+- [16.04 · Historia del español en América](../classes/16/04/README.md)
+- [16.05 · Lenguas originarias de Chile y América](../classes/16/05/README.md)
 
 **Evidencia al cerrar la etapa:** mapa de familias lingüísticas con distinción clara entre lo establecido y lo hipotético.
 
@@ -65,12 +65,12 @@ Perfiles completos en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 16](../partes/16-historia-del-lenguaje-y-de-la-escritura.md)
 
-- [0352 · Pictogramas e ideogramas](../classes/0352/README.md)
-- [0353 · Cuneiforme y jeroglíficos](../classes/0353/README.md)
-- [0354 · Alfabetos: fenicio, griego, latino](../classes/0354/README.md)
-- [0355 · Escrituras asiáticas](../classes/0355/README.md)
-- [0356 · Soportes de la escritura: arcilla, papiro, pergamino, papel](../classes/0356/README.md)
-- [0357 · Del rollo al códice](../classes/0357/README.md)
+- [16.06 · Pictogramas e ideogramas](../classes/16/06/README.md)
+- [16.07 · Cuneiforme y jeroglíficos](../classes/16/07/README.md)
+- [16.08 · Alfabetos: fenicio, griego, latino](../classes/16/08/README.md)
+- [16.09 · Escrituras asiáticas](../classes/16/09/README.md)
+- [16.10 · Soportes de la escritura: arcilla, papiro, pergamino, papel](../classes/16/10/README.md)
+- [16.11 · Del rollo al códice](../classes/16/11/README.md)
 
 **Evidencia al cerrar la etapa:** cuadro comparado de sistemas y soportes con ejemplos y fuente de cada dato.
 
@@ -78,12 +78,12 @@ Perfiles completos en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 16](../partes/16-historia-del-lenguaje-y-de-la-escritura.md) y [Parte 41 · Historia del libro y de la edición](../partes/41-historia-del-libro-y-de-la-edicion.md)
 
-- [0358 · Escribas, copistas y scriptoria](../classes/0358/README.md)
-- [0359 · Ortografía y estandarización](../classes/0359/README.md)
-- [0360 · Imprenta y lengua estándar](../classes/0360/README.md)
-- [0361 · Escritura digital y nuevas formas](../classes/0361/README.md)
-- [0342 · Biblia de Gutenberg y la imprenta](../classes/0342/README.md)
-- [0341 · Historia de la edición bíblica: del códice a la imprenta](../classes/0341/README.md)
+- [16.12 · Escribas, copistas y scriptoria](../classes/16/12/README.md)
+- [16.13 · Ortografía y estandarización](../classes/16/13/README.md)
+- [16.14 · Imprenta y lengua estándar](../classes/16/14/README.md)
+- [16.15 · Escritura digital y nuevas formas](../classes/16/15/README.md)
+- [15.08 · Biblia de Gutenberg y la imprenta](../classes/15/08/README.md)
+- [15.07 · Historia de la edición bíblica: del códice a la imprenta](../classes/15/07/README.md)
 
 **Evidencia al cerrar la etapa:** ensayo breve sobre cómo la imprenta estandarizó una lengua.
 
@@ -91,12 +91,12 @@ Perfiles completos en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 15 · La Biblia y los textos sagrados como objeto histórico-literario](../partes/15-la-biblia-y-los-textos-sagrados-como-objeto-historico-litera.md) y [Parte 16](../partes/16-historia-del-lenguaje-y-de-la-escritura.md)
 
-- [0335 · Cómo estudiar un texto sagrado como objeto histórico](../classes/0335/README.md)
-- [0337 · Manuscritos antiguos y crítica textual](../classes/0337/README.md)
-- [0338 · Septuaginta, Vulgata y versiones antiguas](../classes/0338/README.md)
-- [0339 · Traducciones modernas de la Biblia al español](../classes/0339/README.md)
-- [0344 · Otros textos fundacionales: Corán, Vedas, Tripiṭaka](../classes/0344/README.md)
-- [0362 · Proyecto: línea de tiempo comentada](../classes/0362/README.md)
+- [15.01 · Cómo estudiar un texto sagrado como objeto histórico](../classes/15/01/README.md)
+- [15.03 · Manuscritos antiguos y crítica textual](../classes/15/03/README.md)
+- [15.04 · Septuaginta, Vulgata y versiones antiguas](../classes/15/04/README.md)
+- [15.05 · Traducciones modernas de la Biblia al español](../classes/15/05/README.md)
+- [15.10 · Otros textos fundacionales: Corán, Vedas, Tripiṭaka](../classes/15/10/README.md)
+- [16.16 · Proyecto: línea de tiempo comentada](../classes/16/16/README.md)
 
 **Evidencia al cerrar la etapa:** línea de tiempo comentada con al menos veinte hitos verificados.
 
@@ -146,11 +146,11 @@ Perfiles completos en el [índice de roles](../roles/README.md).
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 16 · Historia del lenguaje y de la escritura](../partes/16-historia-del-lenguaje-y-de-la-escritura.md) · clases 0347–0362
-- [Parte 15 · La Biblia y los textos sagrados como objeto histórico-literario](../partes/15-la-biblia-y-los-textos-sagrados-como-objeto-historico-litera.md) · clases 0335–0346
-- [Parte 03 · Lengua: gramática, ortografía y puntuación](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md) · clases 0031–0060
-- [Parte 41 · Historia del libro y de la edición](../partes/41-historia-del-libro-y-de-la-edicion.md) · clases 0906–0927
-- [Parte 14 · Literatura mundial y tradiciones](../partes/14-literatura-mundial-y-tradiciones.md) · clases 0303–0334
+- [Parte 16 · Historia del lenguaje y de la escritura](../partes/16-historia-del-lenguaje-y-de-la-escritura.md) · clases 16.01–16.16
+- [Parte 15 · La Biblia y los textos sagrados como objeto histórico-literario](../partes/15-la-biblia-y-los-textos-sagrados-como-objeto-historico-litera.md) · clases 15.01–15.12
+- [Parte 03 · Lengua: gramática, ortografía y puntuación](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md) · clases 03.01–03.30
+- [Parte 41 · Historia del libro y de la edición](../partes/41-historia-del-libro-y-de-la-edicion.md) · clases 41.01–41.22
+- [Parte 14 · Literatura mundial y tradiciones](../partes/14-literatura-mundial-y-tradiciones.md) · clases 14.01–14.32
 <!-- partes:fin -->
 
 ---

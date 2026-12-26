@@ -84,23 +84,23 @@ La estrategia general y el presupuesto global los define la dirección (véase [
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 21 · Editorial tradicional y cargos](../classes/0458/README.md)**
-  - [0476 · Líneas y colecciones editoriales](../classes/0476/README.md)
-  - [0477 · Catálogo: planificación y rotación](../classes/0477/README.md)
-  - [0482 · Edición de colecciones y series](../classes/0482/README.md)
-  - [0483 · Edición de coediciones](../classes/0483/README.md)
-  - [0485 · Proyecto: plan de colección editorial](../classes/0485/README.md)
-- **[Parte 37 · La editorial como empresa](../classes/0818/README.md)**
-  - [0819 · Plan editorial y de catálogo](../classes/0819/README.md)
-  - [0820 · Selección de títulos y análisis de viabilidad](../classes/0820/README.md)
-  - [0823 · Punto de equilibrio y tirada](../classes/0823/README.md)
-  - [0830 · Alianzas, coediciones y distribución](../classes/0830/README.md)
-  - [0833 · Indicadores clave de una editorial (KPI)](../classes/0833/README.md)
-- **[Parte 38 · Dirección y gerencia editorial](../classes/0842/README.md)**
-  - [0844 · Gestión de portafolio de títulos y colecciones](../classes/0844/README.md)
-  - [0845 · Comité editorial: diseño, reglas y decisiones](../classes/0845/README.md)
-  - [0849 · Gestión de autores clave y relaciones de largo plazo](../classes/0849/README.md)
-  - [0852 · Calendario maestro y gestión de capacidad](../classes/0852/README.md)
+- **[Parte 21 · Editorial tradicional y cargos](../classes/21/01/README.md)**
+  - [21.19 · Líneas y colecciones editoriales](../classes/21/19/README.md)
+  - [21.20 · Catálogo: planificación y rotación](../classes/21/20/README.md)
+  - [21.25 · Edición de colecciones y series](../classes/21/25/README.md)
+  - [21.26 · Edición de coediciones](../classes/21/26/README.md)
+  - [21.28 · Proyecto: plan de colección editorial](../classes/21/28/README.md)
+- **[Parte 37 · La editorial como empresa](../classes/37/01/README.md)**
+  - [37.02 · Plan editorial y de catálogo](../classes/37/02/README.md)
+  - [37.03 · Selección de títulos y análisis de viabilidad](../classes/37/03/README.md)
+  - [37.06 · Punto de equilibrio y tirada](../classes/37/06/README.md)
+  - [37.13 · Alianzas, coediciones y distribución](../classes/37/13/README.md)
+  - [37.16 · Indicadores clave de una editorial (KPI)](../classes/37/16/README.md)
+- **[Parte 38 · Dirección y gerencia editorial](../classes/38/01/README.md)**
+  - [38.03 · Gestión de portafolio de títulos y colecciones](../classes/38/03/README.md)
+  - [38.04 · Comité editorial: diseño, reglas y decisiones](../classes/38/04/README.md)
+  - [38.08 · Gestión de autores clave y relaciones de largo plazo](../classes/38/08/README.md)
+  - [38.11 · Calendario maestro y gestión de capacidad](../classes/38/11/README.md)
 
 ## 📈 Progresión de carrera
 

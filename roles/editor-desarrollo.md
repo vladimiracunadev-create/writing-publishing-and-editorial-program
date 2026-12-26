@@ -83,25 +83,25 @@ El autor conserva la última palabra sobre su obra; si hay desacuerdo grave, int
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 19 · Corrección y edición profesional](../classes/0399/README.md)**
-  - [0399 · Qué es editar: tipos de edición](../classes/0399/README.md)
-  - [0400 · Edición de desarrollo](../classes/0400/README.md)
-  - [0401 · Edición de estructura](../classes/0401/README.md)
-  - [0409 · Informe de edición para el autor](../classes/0409/README.md)
-  - [0426 · Cómo negociar cambios con el autor](../classes/0426/README.md)
-  - [0434 · Proyecto: informe de edición completo](../classes/0434/README.md)
-- **[Parte 07 · Narrativa, storytelling y personajes](../classes/0125/README.md)**
-  - [0126 · Estructura en tres actos](../classes/0126/README.md)
-  - [0129 · Trama y subtrama](../classes/0129/README.md)
-  - [0134 · Arco de transformación](../classes/0134/README.md)
-  - [0145 · Narrador fiable y no fiable](../classes/0145/README.md)
-  - [0156 · Errores de trama frecuentes](../classes/0156/README.md)
-  - [0157 · Análisis narrativo de una obra completa](../classes/0157/README.md)
-- **[Parte 17 · Escritura avanzada y voz propia](../classes/0363/README.md)**
-  - [0363 · Qué es la voz y cómo se encuentra](../classes/0363/README.md)
-  - [0374 · Revisión profunda del manuscrito](../classes/0374/README.md)
-  - [0377 · Cómo leer y usar una devolución editorial](../classes/0377/README.md)
-  - [0380 · Proyecto: manuscrito de 30 páginas con carpeta de revisión](../classes/0380/README.md)
+- **[Parte 19 · Corrección y edición profesional](../classes/19/01/README.md)**
+  - [19.01 · Qué es editar: tipos de edición](../classes/19/01/README.md)
+  - [19.02 · Edición de desarrollo](../classes/19/02/README.md)
+  - [19.03 · Edición de estructura](../classes/19/03/README.md)
+  - [19.11 · Informe de edición para el autor](../classes/19/11/README.md)
+  - [19.31 · Cómo negociar cambios con el autor](../classes/19/31/README.md)
+  - [19.36 · Proyecto: informe de edición completo](../classes/19/36/README.md)
+- **[Parte 07 · Narrativa, storytelling y personajes](../classes/07/01/README.md)**
+  - [07.02 · Estructura en tres actos](../classes/07/02/README.md)
+  - [07.05 · Trama y subtrama](../classes/07/05/README.md)
+  - [07.10 · Arco de transformación](../classes/07/10/README.md)
+  - [07.21 · Narrador fiable y no fiable](../classes/07/21/README.md)
+  - [07.32 · Errores de trama frecuentes](../classes/07/32/README.md)
+  - [07.33 · Análisis narrativo de una obra completa](../classes/07/33/README.md)
+- **[Parte 17 · Escritura avanzada y voz propia](../classes/17/01/README.md)**
+  - [17.01 · Qué es la voz y cómo se encuentra](../classes/17/01/README.md)
+  - [17.12 · Revisión profunda del manuscrito](../classes/17/12/README.md)
+  - [17.15 · Cómo leer y usar una devolución editorial](../classes/17/15/README.md)
+  - [17.18 · Proyecto: manuscrito de 30 páginas con carpeta de revisión](../classes/17/18/README.md)
 
 ## 📈 Progresión de carrera
 

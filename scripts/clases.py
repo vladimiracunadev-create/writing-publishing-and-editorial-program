@@ -1,4 +1,4 @@
-"""Clases desarrolladas: lectura, validación y figuras SVG de data/clases/NNNN.md.
+"""Clases desarrolladas: lectura, validación y figuras SVG de data/clases/BB/CC.md (bloque/clase).
 
 Formato: un bloque ```json inicial con {"figuras": [...]} y después el cuerpo Markdown
 con las secciones obligatorias. Cada figura se inserta con {{figura:N}}.
@@ -17,9 +17,20 @@ SECCIONES = ["Antes de empezar", "Resultados de aprendizaje", "Por qué importa"
 TIPOS = {"flujo": (3, 7), "ciclo": (3, 6), "comparacion": (2, 3), "matriz": (4, 4), "capas": (3, 6)}
 
 
-def leer(n):
-    """(meta, cuerpo) de la clase n, o None si no hay archivo."""
-    f = DIR / f"{n:04d}.md"
+def ruta(c):
+    """Archivo de la clase de código «BB.CC» (bloque.clase)."""
+    b, n = c.split(".")
+    return DIR / b / f"{n}.md"
+
+
+def existentes():
+    """Códigos «BB.CC» de todas las clases escritas."""
+    return [f"{f.parent.name}.{f.stem}" for f in sorted(DIR.glob("*/*.md"))]
+
+
+def leer(c):
+    """(meta, cuerpo) de la clase «BB.CC», o None si no hay archivo."""
+    f = ruta(c)
     if not f.is_file():
         return None
     t = f.read_text(encoding="utf-8")

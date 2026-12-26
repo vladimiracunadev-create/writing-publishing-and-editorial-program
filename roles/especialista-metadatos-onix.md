@@ -81,22 +81,22 @@ Precio, fecha de publicación y posicionamiento los define la dirección comerci
 
 ## 🎓 Ruta de formación en este programa
 
-- [Parte 27 · Metadatos, identificadores y descubribilidad](../classes/0606/README.md)
-  - [0606 · Qué son los metadatos y por qué importan](../classes/0606/README.md)
-  - [0607 · ISBN: estructura, asignación y errores](../classes/0607/README.md)
-  - [0610 · Clasificaciones temáticas: BISAC, Thema, CDU, Dewey](../classes/0610/README.md)
-  - [0611 · ONIX para libros](../classes/0611/README.md)
-  - [0620 · Calidad de metadatos y auditoría](../classes/0620/README.md)
-  - [0625 · Gestión de metadatos a escala](../classes/0625/README.md)
-  - [0627 · Simulador: corregir un feed ONIX defectuoso](../classes/0627/README.md)
-- [Parte 26 · Digital publishing, EPUB y accesibilidad](../classes/0584/README.md)
-  - [0590 · Validación con EPUBCheck](../classes/0590/README.md)
-  - [0598 · Metadatos de accesibilidad](../classes/0598/README.md)
-  - [0599 · Normativa de accesibilidad: European Accessibility Act y otras](../classes/0599/README.md)
-- [Parte 40 · Marketing del libro y comunidad](../classes/0880/README.md)
-  - [0883 · Sinopsis, solapas y textos de venta](../classes/0883/README.md)
-  - [0892 · Sitio web y SEO](../classes/0892/README.md)
-  - [0904 · Medición de campañas](../classes/0904/README.md)
+- [Parte 27 · Metadatos, identificadores y descubribilidad](../classes/27/01/README.md)
+  - [27.01 · Qué son los metadatos y por qué importan](../classes/27/01/README.md)
+  - [27.02 · ISBN: estructura, asignación y errores](../classes/27/02/README.md)
+  - [27.05 · Clasificaciones temáticas: BISAC, Thema, CDU, Dewey](../classes/27/05/README.md)
+  - [27.06 · ONIX para libros](../classes/27/06/README.md)
+  - [27.15 · Calidad de metadatos y auditoría](../classes/27/15/README.md)
+  - [27.20 · Gestión de metadatos a escala](../classes/27/20/README.md)
+  - [27.22 · Simulador: corregir un feed ONIX defectuoso](../classes/27/22/README.md)
+- [Parte 26 · Digital publishing, EPUB y accesibilidad](../classes/26/01/README.md)
+  - [26.07 · Validación con EPUBCheck](../classes/26/07/README.md)
+  - [26.15 · Metadatos de accesibilidad](../classes/26/15/README.md)
+  - [26.16 · Normativa de accesibilidad: European Accessibility Act y otras](../classes/26/16/README.md)
+- [Parte 40 · Marketing del libro y comunidad](../classes/40/01/README.md)
+  - [40.04 · Sinopsis, solapas y textos de venta](../classes/40/04/README.md)
+  - [40.13 · Sitio web y SEO](../classes/40/13/README.md)
+  - [40.25 · Medición de campañas](../classes/40/25/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -118,7 +118,7 @@ Empleadores típicos: editoriales, distribuidoras, agregadoras, librerías en l�
 
 - Reutilizar un ISBN o asignarlo a formatos incorrectos.
 - Metadatos distintos entre canales (precio, fecha, título).
-- Sinopsis con relleno de palabras clave o afirmaciones falsas para posicionar (clase 0903).
+- Sinopsis con relleno de palabras clave o afirmaciones falsas para posicionar (clase 40.24).
 - Clasificar mal el libro por conveniencia y perjudicar a su público.
 - Omitir créditos de contribuidores o metadatos de accesibilidad y derechos.
 - Compartir datos de precios o ventas con terceros sin autorización.

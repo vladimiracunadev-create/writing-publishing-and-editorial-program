@@ -80,14 +80,14 @@ Cada canal se analiza por: entrada y costos · formatos · territorios · impres
 - [Parte 22 · Autor profesional y negocio](../partes/22-autor-profesional-y-negocio.md).
 - [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md).
 - Clases recomendadas:
-  - [0506 · Autopublicación: panorama y decisiones](../classes/0506/README.md)
-  - [0507 · Amazon KDP: flujo, políticas, ventajas y desventajas](../classes/0507/README.md)
-  - [0515 · KDP Select y exclusividad](../classes/0515/README.md)
-  - [0516 · IngramSpark](../classes/0516/README.md)
-  - [0517 · Draft2Digital](../classes/0517/README.md)
-  - [0518 · Apple Books, Kobo y Google Play Books](../classes/0518/README.md)
-  - [0525 · Comparativa de plataformas](../classes/0525/README.md)
-  - [0530 · Proyecto de autopublicación](../classes/0530/README.md)
+  - [23.01 · Autopublicación: panorama y decisiones](../classes/23/01/README.md)
+  - [23.02 · Amazon KDP: flujo, políticas, ventajas y desventajas](../classes/23/02/README.md)
+  - [23.10 · KDP Select y exclusividad](../classes/23/10/README.md)
+  - [23.11 · IngramSpark](../classes/23/11/README.md)
+  - [23.12 · Draft2Digital](../classes/23/12/README.md)
+  - [23.13 · Apple Books, Kobo y Google Play Books](../classes/23/13/README.md)
+  - [23.20 · Comparativa de plataformas](../classes/23/20/README.md)
+  - [23.25 · Proyecto de autopublicación](../classes/23/25/README.md)
 
 ## 👥 Roles relacionados
 

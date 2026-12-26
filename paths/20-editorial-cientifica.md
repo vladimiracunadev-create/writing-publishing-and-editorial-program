@@ -9,12 +9,12 @@
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md) · clases 0628–0657
-- [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md) · clases 0658–0671
-- [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md) · clases 0399–0434
-- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · clases 0796–0817
-- [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md) · clases 0606–0627
-- [Parte 42 · Datos, analítica y economía editorial](../partes/42-datos-analitica-y-economia-editorial.md) · clases 0928–0945
+- [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md) · clases 28.01–28.30
+- [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md) · clases 29.01–29.14
+- [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md) · clases 19.01–19.36
+- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · clases 36.01–36.22
+- [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md) · clases 27.01–27.22
+- [Parte 42 · Datos, analítica y economía editorial](../partes/42-datos-analitica-y-economia-editorial.md) · clases 42.01–42.18
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -42,12 +42,12 @@ Seis etapas, de la gobernanza al seguimiento por datos.
 
 **Partes:** [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md) y [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md)
 
-- [0658 · Qué es una publicación seriada](../classes/0658/README.md)
-- [0659 · Línea editorial y consejo editorial](../classes/0659/README.md)
-- [0628 · Ecosistema de la publicación científica](../classes/0628/README.md)
-- [0629 · Tipos de revistas, libros y actas](../classes/0629/README.md)
-- [0630 · Revisión por pares: modelos y ética](../classes/0630/README.md)
-- [0631 · Acceso abierto: vías, licencias y políticas](../classes/0631/README.md)
+- [29.01 · Qué es una publicación seriada](../classes/29/01/README.md)
+- [29.02 · Línea editorial y consejo editorial](../classes/29/02/README.md)
+- [28.01 · Ecosistema de la publicación científica](../classes/28/01/README.md)
+- [28.02 · Tipos de revistas, libros y actas](../classes/28/02/README.md)
+- [28.03 · Revisión por pares: modelos y ética](../classes/28/03/README.md)
+- [28.04 · Acceso abierto: vías, licencias y políticas](../classes/28/04/README.md)
 
 **Evidencia al cerrar la etapa:** documento de políticas públicas: alcance, revisión, acceso abierto, autoría y conflictos de interés.
 
@@ -55,12 +55,12 @@ Seis etapas, de la gobernanza al seguimiento por datos.
 
 **Partes:** [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md) y [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md)
 
-- [0634 · Preparar un manuscrito para revisión](../classes/0634/README.md)
-- [0635 · Cartas de respuesta a revisores](../classes/0635/README.md)
-- [0636 · Gestión de revisiones y decisiones editoriales](../classes/0636/README.md)
-- [0637 · Plataformas editoriales: OJS y otras](../classes/0637/README.md)
-- [0662 · Gestión de colaboraciones y evaluación](../classes/0662/README.md)
-- [0407 · Lectura beta y lectura de dictamen](../classes/0407/README.md)
+- [28.07 · Preparar un manuscrito para revisión](../classes/28/07/README.md)
+- [28.08 · Cartas de respuesta a revisores](../classes/28/08/README.md)
+- [28.09 · Gestión de revisiones y decisiones editoriales](../classes/28/09/README.md)
+- [28.10 · Plataformas editoriales: OJS y otras](../classes/28/10/README.md)
+- [29.05 · Gestión de colaboraciones y evaluación](../classes/29/05/README.md)
+- [19.09 · Lectura beta y lectura de dictamen](../classes/19/09/README.md)
 
 **Evidencia al cerrar la etapa:** diagrama del flujo de un envío con plazos, roles y estados, probado en una plataforma de pruebas.
 
@@ -68,12 +68,12 @@ Seis etapas, de la gobernanza al seguimiento por datos.
 
 **Partes:** [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md) y [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md)
 
-- [0638 · JATS XML: fundamentos](../classes/0638/README.md)
-- [0639 · Flujo de producción con XML](../classes/0639/README.md)
-- [0640 · Citas, referencias y gestores bibliográficos](../classes/0640/README.md)
-- [0641 · Estilos de referencia y normalización](../classes/0641/README.md)
-- [0642 · Figuras, tablas y datos suplementarios](../classes/0642/README.md)
-- [0405 · Corrección de pruebas](../classes/0405/README.md)
+- [28.11 · JATS XML: fundamentos](../classes/28/11/README.md)
+- [28.12 · Flujo de producción con XML](../classes/28/12/README.md)
+- [28.13 · Citas, referencias y gestores bibliográficos](../classes/28/13/README.md)
+- [28.14 · Estilos de referencia y normalización](../classes/28/14/README.md)
+- [28.15 · Figuras, tablas y datos suplementarios](../classes/28/15/README.md)
+- [19.07 · Corrección de pruebas](../classes/19/07/README.md)
 
 **Evidencia al cerrar la etapa:** artículo en JATS válido, con referencias normalizadas y figuras con alternativas.
 
@@ -81,13 +81,13 @@ Seis etapas, de la gobernanza al seguimiento por datos.
 
 **Partes:** [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md), [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md) y [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md)
 
-- [0608 · ISSN, DOI, ORCID y otros identificadores](../classes/0608/README.md)
-- [0623 · Datos de autoridad y control de nombres](../classes/0623/README.md)
-- [0648 · Derechos de autor y licencias Creative Commons en ciencia](../classes/0648/README.md)
-- [0805 · Copyright, copyleft y Creative Commons](../classes/0805/README.md)
-- [0644 · Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc](../classes/0644/README.md)
-- [0669 · Indexación y visibilidad de revistas](../classes/0669/README.md)
-- [0649 · Repositorios institucionales](../classes/0649/README.md)
+- [27.03 · ISSN, DOI, ORCID y otros identificadores](../classes/27/03/README.md)
+- [27.18 · Datos de autoridad y control de nombres](../classes/27/18/README.md)
+- [28.21 · Derechos de autor y licencias Creative Commons en ciencia](../classes/28/21/README.md)
+- [36.10 · Copyright, copyleft y Creative Commons](../classes/36/10/README.md)
+- [28.17 · Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc](../classes/28/17/README.md)
+- [29.12 · Indexación y visibilidad de revistas](../classes/29/12/README.md)
+- [28.22 · Repositorios institucionales](../classes/28/22/README.md)
 
 **Evidencia al cerrar la etapa:** ficha de revista (ISSN, DOI, licencias, políticas) y lista de requisitos para dos índices.
 
@@ -95,11 +95,11 @@ Seis etapas, de la gobernanza al seguimiento por datos.
 
 **Partes:** [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md) y [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md)
 
-- [0646 · Integridad: plagio, fabricación y revistas depredadoras](../classes/0646/README.md)
-- [0647 · Retractaciones y correcciones](../classes/0647/README.md)
-- [0643 · Datos abiertos y reproducibilidad](../classes/0643/README.md)
-- [0650 · Preprints y ciencia abierta](../classes/0650/README.md)
-- [0670 · Archivo y preservación de números anteriores](../classes/0670/README.md)
+- [28.19 · Integridad: plagio, fabricación y revistas depredadoras](../classes/28/19/README.md)
+- [28.20 · Retractaciones y correcciones](../classes/28/20/README.md)
+- [28.16 · Datos abiertos y reproducibilidad](../classes/28/16/README.md)
+- [28.23 · Preprints y ciencia abierta](../classes/28/23/README.md)
+- [29.13 · Archivo y preservación de números anteriores](../classes/29/13/README.md)
 
 **Evidencia al cerrar la etapa:** protocolo de actuación ante sospecha de mala conducta, corrección y retractación, y plan de preservación.
 
@@ -107,11 +107,11 @@ Seis etapas, de la gobernanza al seguimiento por datos.
 
 **Partes:** [Parte 42 · Datos, analítica y economía editorial](../partes/42-datos-analitica-y-economia-editorial.md) y [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md)
 
-- [0645 · Indicadores bibliométricos y su crítica](../classes/0645/README.md)
-- [0932 · Panel de control editorial](../classes/0932/README.md)
-- [0936 · Visualización de datos editoriales](../classes/0936/README.md)
-- [0657 · Proyecto: dossier editorial de un artículo hasta su publicación](../classes/0657/README.md)
-- [0671 · Proyecto: plan editorial de una revista](../classes/0671/README.md)
+- [28.18 · Indicadores bibliométricos y su crítica](../classes/28/18/README.md)
+- [42.05 · Panel de control editorial](../classes/42/05/README.md)
+- [42.09 · Visualización de datos editoriales](../classes/42/09/README.md)
+- [28.30 · Proyecto: dossier editorial de un artículo hasta su publicación](../classes/28/30/README.md)
+- [29.14 · Proyecto: plan editorial de una revista](../classes/29/14/README.md)
 
 **Evidencia al cerrar la etapa:** tablero con plazos medios, tasa de aceptación y distribución de decisiones, más expediente de un artículo publicado.
 

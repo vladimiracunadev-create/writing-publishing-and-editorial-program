@@ -67,24 +67,24 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0928 · Fuentes de datos editoriales](../classes/0928/README.md) | Inventario de diez fuentes con tipo, cobertura, fecha, costo, limitaciones y uso posible. | 📝 ficha (por desarrollar) |
-| 2 | [0929 · Indicadores de ventas y rotación](../classes/0929/README.md) | Tabla de indicadores para tres títulos con fórmulas, valores y una lectura de cada diferencia. | 📝 ficha (por desarrollar) |
-| 3 | [0930 · Análisis de mercado del libro](../classes/0930/README.md) | Informe de una página sobre un segmento con tamaño estimado, competidores, canales y fuentes citadas. | 📝 ficha (por desarrollar) |
-| 4 | [0931 · Estudios de lectura y hábitos](../classes/0931/README.md) | Ficha crítica de un estudio de lectura con metodología, hallazgos, límites y uso editorial posible. | 📝 ficha (por desarrollar) |
-| 5 | [0932 · Panel de control editorial](../classes/0932/README.md) | Panel de una hoja con ocho indicadores, definiciones, fuente, frecuencia y una decisión que cada uno apoya. | 📝 ficha (por desarrollar) |
-| 6 | [0933 · Analítica de plataformas de autopublicación](../classes/0933/README.md) | Informe comparativo de los datos disponibles en tres plataformas con definiciones y fecha de consulta. | 📝 ficha (por desarrollar) |
-| 7 | [0934 · Analítica web y de campañas](../classes/0934/README.md) | Plan de medición de una campaña con objetivo, métricas, fuente de datos y criterio de éxito. | 📝 ficha (por desarrollar) |
-| 8 | [0935 · Hojas de cálculo para editores](../classes/0935/README.md) | Libro de cálculo con datos limpios, cinco fórmulas explicadas, una tabla dinámica y una hoja de documentación. | 📝 ficha (por desarrollar) |
-| 9 | [0936 · Visualización de datos editoriales](../classes/0936/README.md) | Tres gráficos de un mismo conjunto con título, escala, lectura y una versión corregida de un gráfico engañoso. | 📝 ficha (por desarrollar) |
-| 10 | [0937 · Estadística básica para decisiones editoriales](../classes/0937/README.md) | Cuaderno de ejercicios con cinco casos resueltos y una explicación de en qué caso no se debe concluir. | 📝 ficha (por desarrollar) |
-| 11 | [0938 · Pronóstico de ventas y de tirada](../classes/0938/README.md) | Hoja de pronóstico con tres escenarios, supuestos escritos, tirada recomendada y riesgo de cada decisión. | 📝 ficha (por desarrollar) |
-| 12 | [0939 · Elasticidad de precios](../classes/0939/README.md) | Análisis de un cambio de precio con unidades, ingresos antes y después y una conclusión con límites. | 📝 ficha (por desarrollar) |
-| 13 | [0940 · Análisis de catálogo y portafolio](../classes/0940/README.md) | Matriz de catálogo con clasificación de veinte títulos y una acción propuesta y justificada para cada grupo. | 📝 ficha (por desarrollar) |
-| 14 | [0941 · Economía de la industria del libro](../classes/0941/README.md) | Diagrama de reparto del precio de un libro con supuestos explícitos y fuente de cada porcentaje. | 📝 ficha (por desarrollar) |
-| 15 | [0942 · Economía del autor](../classes/0942/README.md) | Modelo de punto de equilibrio de un libro con costos, precio, margen y ejemplares necesarios. | 📝 ficha (por desarrollar) |
-| 16 | [0943 · Economía de plataformas y algoritmos](../classes/0943/README.md) | Análisis de dependencia de plataformas de un catálogo con riesgos, alternativas y fecha de consulta. | 📝 ficha (por desarrollar) |
-| 17 | [0944 · Ética y privacidad de datos](../classes/0944/README.md) | Política de datos de una página con qué se recopila, para qué, cuánto tiempo y cómo se protege. | 📝 ficha (por desarrollar) |
-| 18 | [0945 · Proyecto: informe de analítica de un catálogo](../classes/0945/README.md) | Informe de ocho a diez páginas con libro de cálculo, gráficos, recomendaciones y declaración de IA. | 📝 ficha (por desarrollar) |
+| 1 | [42.01 · Fuentes de datos editoriales](../classes/42/01/README.md) | Inventario de diez fuentes con tipo, cobertura, fecha, costo, limitaciones y uso posible. | 📝 ficha (por desarrollar) |
+| 2 | [42.02 · Indicadores de ventas y rotación](../classes/42/02/README.md) | Tabla de indicadores para tres títulos con fórmulas, valores y una lectura de cada diferencia. | 📝 ficha (por desarrollar) |
+| 3 | [42.03 · Análisis de mercado del libro](../classes/42/03/README.md) | Informe de una página sobre un segmento con tamaño estimado, competidores, canales y fuentes citadas. | 📝 ficha (por desarrollar) |
+| 4 | [42.04 · Estudios de lectura y hábitos](../classes/42/04/README.md) | Ficha crítica de un estudio de lectura con metodología, hallazgos, límites y uso editorial posible. | 📝 ficha (por desarrollar) |
+| 5 | [42.05 · Panel de control editorial](../classes/42/05/README.md) | Panel de una hoja con ocho indicadores, definiciones, fuente, frecuencia y una decisión que cada uno apoya. | 📝 ficha (por desarrollar) |
+| 6 | [42.06 · Analítica de plataformas de autopublicación](../classes/42/06/README.md) | Informe comparativo de los datos disponibles en tres plataformas con definiciones y fecha de consulta. | 📝 ficha (por desarrollar) |
+| 7 | [42.07 · Analítica web y de campañas](../classes/42/07/README.md) | Plan de medición de una campaña con objetivo, métricas, fuente de datos y criterio de éxito. | 📝 ficha (por desarrollar) |
+| 8 | [42.08 · Hojas de cálculo para editores](../classes/42/08/README.md) | Libro de cálculo con datos limpios, cinco fórmulas explicadas, una tabla dinámica y una hoja de documentación. | 📝 ficha (por desarrollar) |
+| 9 | [42.09 · Visualización de datos editoriales](../classes/42/09/README.md) | Tres gráficos de un mismo conjunto con título, escala, lectura y una versión corregida de un gráfico engañoso. | 📝 ficha (por desarrollar) |
+| 10 | [42.10 · Estadística básica para decisiones editoriales](../classes/42/10/README.md) | Cuaderno de ejercicios con cinco casos resueltos y una explicación de en qué caso no se debe concluir. | 📝 ficha (por desarrollar) |
+| 11 | [42.11 · Pronóstico de ventas y de tirada](../classes/42/11/README.md) | Hoja de pronóstico con tres escenarios, supuestos escritos, tirada recomendada y riesgo de cada decisión. | 📝 ficha (por desarrollar) |
+| 12 | [42.12 · Elasticidad de precios](../classes/42/12/README.md) | Análisis de un cambio de precio con unidades, ingresos antes y después y una conclusión con límites. | 📝 ficha (por desarrollar) |
+| 13 | [42.13 · Análisis de catálogo y portafolio](../classes/42/13/README.md) | Matriz de catálogo con clasificación de veinte títulos y una acción propuesta y justificada para cada grupo. | 📝 ficha (por desarrollar) |
+| 14 | [42.14 · Economía de la industria del libro](../classes/42/14/README.md) | Diagrama de reparto del precio de un libro con supuestos explícitos y fuente de cada porcentaje. | 📝 ficha (por desarrollar) |
+| 15 | [42.15 · Economía del autor](../classes/42/15/README.md) | Modelo de punto de equilibrio de un libro con costos, precio, margen y ejemplares necesarios. | 📝 ficha (por desarrollar) |
+| 16 | [42.16 · Economía de plataformas y algoritmos](../classes/42/16/README.md) | Análisis de dependencia de plataformas de un catálogo con riesgos, alternativas y fecha de consulta. | 📝 ficha (por desarrollar) |
+| 17 | [42.17 · Ética y privacidad de datos](../classes/42/17/README.md) | Política de datos de una página con qué se recopila, para qué, cuánto tiempo y cómo se protege. | 📝 ficha (por desarrollar) |
+| 18 | [42.18 · Proyecto: informe de analítica de un catálogo](../classes/42/18/README.md) | Informe de ocho a diez páginas con libro de cálculo, gráficos, recomendaciones y declaración de IA. | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -94,109 +94,109 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 Responde a dónde se consiguen datos fiables sobre libros, ventas y lectores. Distingue datos propios (ventas, devoluciones, web), de terceros (paneles de venta, estadísticas de ISBN, organismos del libro, encuestas) y públicos (catálogos de bibliotecas, estadísticas oficiales). Un ejemplo: una editorial pequeña cruza sus ventas con el registro de títulos nuevos del país para ver su cuota. Lo que cuesta es valorar la calidad: muestra, fecha, definición y sesgo de cada fuente. Se conecta con Metadatos, identificadores y descubribilidad, con Análisis de mercado del libro y con Ética y privacidad de datos.
 
-**Evidencia:** Inventario de diez fuentes con tipo, cobertura, fecha, costo, limitaciones y uso posible. · [Abrir la clase →](../classes/0928/README.md)
+**Evidencia:** Inventario de diez fuentes con tipo, cobertura, fecha, costo, limitaciones y uso posible. · [Abrir la clase →](../classes/42/01/README.md)
 
 ### 02. Indicadores de ventas y rotación
 
 Responde a qué números describen la salud de un título o de un catálogo. Se definen unidades vendidas, ingresos, devoluciones, ventas netas, rotación de inventario, días de stock y margen por título. Un ejemplo: dos títulos venden lo mismo, pero uno tiene devoluciones altas y deja menos ingreso neto. Cuesta no confundir ventas brutas con netas ni comparar periodos distintos. Se une a Cadena de suministro, distribución y ventas, a La editorial como empresa y a Panel de control editorial, que reúne estos indicadores.
 
-**Evidencia:** Tabla de indicadores para tres títulos con fórmulas, valores y una lectura de cada diferencia. · [Abrir la clase →](../classes/0929/README.md)
+**Evidencia:** Tabla de indicadores para tres títulos con fórmulas, valores y una lectura de cada diferencia. · [Abrir la clase →](../classes/42/02/README.md)
 
 ### 03. Análisis de mercado del libro
 
 Responde a cómo es el espacio donde se compite: tamaño, segmentos, canales, tendencias y competidores. Se enseña a delimitar el mercado (género, idioma, formato, país), a estimar su tamaño con fuentes citadas y a ubicar la oferta propia. Un ejemplo: una editorial de divulgación científica compara sus títulos con los de otras casas en las mismas categorías. Cuesta distinguir mercado total de mercado alcanzable y evitar cifras sin fuente. Se vincula con Fuentes de datos editoriales, con Géneros y tipos de libros y con Marketing del libro y comunidad.
 
-**Evidencia:** Informe de una página sobre un segmento con tamaño estimado, competidores, canales y fuentes citadas. · [Abrir la clase →](../classes/0930/README.md)
+**Evidencia:** Informe de una página sobre un segmento con tamaño estimado, competidores, canales y fuentes citadas. · [Abrir la clase →](../classes/42/03/README.md)
 
 ### 04. Estudios de lectura y hábitos
 
 Responde a quién lee, cuánto, en qué formato y por qué, según encuestas y estudios. Se aprende a leer una ficha técnica de encuesta (muestra, margen, preguntas, fecha) y a distinguir lectura por gusto, por estudio y por trabajo. Un ejemplo: una encuesta dice que el porcentaje de lectores creció, pero cambió la definición de lector y no son comparables. Cuesta interpretar resultados de estudios sin caer en generalizaciones. Se relaciona con Psicología del lector, con Análisis de mercado del libro y con Estadística básica para decisiones editoriales; las cifras deben llevar fuente y fecha.
 
-**Evidencia:** Ficha crítica de un estudio de lectura con metodología, hallazgos, límites y uso editorial posible. · [Abrir la clase →](../classes/0931/README.md)
+**Evidencia:** Ficha crítica de un estudio de lectura con metodología, hallazgos, límites y uso editorial posible. · [Abrir la clase →](../classes/42/04/README.md)
 
 ### 05. Panel de control editorial
 
 Responde a cómo reunir en una sola vista los números que importan para decidir. Se diseña un panel con pocos indicadores bien elegidos: ventas, rotación, devoluciones, cobertura de stock y novedades. Un ejemplo: un responsable abre el panel cada lunes y detecta que un título con alta devolución necesita una acción. Cuesta resistir la tentación de medir todo y no priorizar. Se une a Indicadores de ventas y rotación, a Dirección y gerencia editorial y a Visualización de datos editoriales, que mejora su lectura.
 
-**Evidencia:** Panel de una hoja con ocho indicadores, definiciones, fuente, frecuencia y una decisión que cada uno apoya. · [Abrir la clase →](../classes/0932/README.md)
+**Evidencia:** Panel de una hoja con ocho indicadores, definiciones, fuente, frecuencia y una decisión que cada uno apoya. · [Abrir la clase →](../classes/42/05/README.md)
 
 ### 06. Analítica de plataformas de autopublicación
 
 Responde a qué datos entregan las plataformas de autopublicación y cómo interpretarlos. Se ven informes de ventas, páginas leídas, regalías, ranking y reseñas, y sus límites: definiciones propias, retrasos y falta de datos del lector. Un ejemplo: un autor observa que las páginas leídas suben tras una promoción y las ventas no. Cuesta que cada plataforma defina y publique distinto. Se conecta con Autopublicación y plataformas online, con Autor profesional y negocio y con Economía de plataformas y algoritmos; las condiciones y los informes cambian y deben verificarse.
 
-**Evidencia:** Informe comparativo de los datos disponibles en tres plataformas con definiciones y fecha de consulta. · [Abrir la clase →](../classes/0933/README.md)
+**Evidencia:** Informe comparativo de los datos disponibles en tres plataformas con definiciones y fecha de consulta. · [Abrir la clase →](../classes/42/06/README.md)
 
 ### 07. Analítica web y de campañas
 
 Responde a cómo medir si una web, un boletín o una campaña funcionan. Se trabajan visitas, fuentes de tráfico, conversión, costo por resultado y pruebas A/B sencillas. Un ejemplo: dos correos con distinto asunto se envían a mitades de la lista para ver cuál tiene más clics. Cuesta distinguir correlación de causa, no sacar conclusiones con listas muy pequeñas y respetar la privacidad en el seguimiento de lectores. Se une a Marketing del libro y comunidad, a Metadatos, identificadores y descubribilidad y a Ética y privacidad de datos.
 
-**Evidencia:** Plan de medición de una campaña con objetivo, métricas, fuente de datos y criterio de éxito. · [Abrir la clase →](../classes/0934/README.md)
+**Evidencia:** Plan de medición de una campaña con objetivo, métricas, fuente de datos y criterio de éxito. · [Abrir la clase →](../classes/42/07/README.md)
 
 ### 08. Hojas de cálculo para editores
 
 Responde a cómo usar la hoja de cálculo como herramienta diaria. Se practican tablas ordenadas, fórmulas de suma, promedio y porcentaje, tablas dinámicas, filtros, validación de datos y buenas prácticas de nombres y control de versiones. Un ejemplo: una tabla dinámica resume las ventas por género y mes en segundos. Cuesta la limpieza de datos: celdas mezcladas, fechas en texto, duplicados. Se vincula con Software y producción editorial, con Indicadores de ventas y rotación y con Visualización de datos editoriales.
 
-**Evidencia:** Libro de cálculo con datos limpios, cinco fórmulas explicadas, una tabla dinámica y una hoja de documentación. · [Abrir la clase →](../classes/0935/README.md)
+**Evidencia:** Libro de cálculo con datos limpios, cinco fórmulas explicadas, una tabla dinámica y una hoja de documentación. · [Abrir la clase →](../classes/42/08/README.md)
 
 ### 09. Visualización de datos editoriales
 
 Responde a cómo mostrar números para que se entiendan y no engañen. Se eligen tipos de gráfico según la pregunta, se cuidan escalas, títulos, colores y accesibilidad, y se evitan decoraciones que distorsionan. Un ejemplo: una barra truncada que exagera una diferencia pequeña se sustituye por una escala desde cero. Cuesta no sobrecargar y decidir qué comunicar. Se relaciona con Panel de control editorial, con Hojas de cálculo para editores y con Digital publishing, EPUB y accesibilidad, donde la accesibilidad también se aplica a los gráficos.
 
-**Evidencia:** Tres gráficos de un mismo conjunto con título, escala, lectura y una versión corregida de un gráfico engañoso. · [Abrir la clase →](../classes/0936/README.md)
+**Evidencia:** Tres gráficos de un mismo conjunto con título, escala, lectura y una versión corregida de un gráfico engañoso. · [Abrir la clase →](../classes/42/09/README.md)
 
 ### 10. Estadística básica para decisiones editoriales
 
 Responde a qué conceptos estadísticos bastan para no engañarse. Se explican media, mediana, dispersión, muestra, correlación, causalidad y variabilidad aleatoria. Un ejemplo: un título vende un 20 por ciento más un mes, pero la variación normal de ese título es similar; no hay señal clara. Cuesta aceptar la incertidumbre y no sacar conclusiones con pocos datos. Se une a Estudios de lectura y hábitos, a Pronóstico de ventas y de tirada y a Elasticidad de precios, que la necesitan para razonar con prudencia.
 
-**Evidencia:** Cuaderno de ejercicios con cinco casos resueltos y una explicación de en qué caso no se debe concluir. · [Abrir la clase →](../classes/0937/README.md)
+**Evidencia:** Cuaderno de ejercicios con cinco casos resueltos y una explicación de en qué caso no se debe concluir. · [Abrir la clase →](../classes/42/10/README.md)
 
 ### 11. Pronóstico de ventas y de tirada
 
 Responde a cuántos ejemplares conviene imprimir o cuánto se espera vender. Se usan series históricas, títulos comparables, preventas y escenarios (bajo, medio y alto), con márgenes de incertidumbre. Un ejemplo: para un libro nuevo se toman ventas de tres títulos similares y se ajusta por promoción prevista. Cuesta aceptar que el pronóstico es una estimación y que subestimar o sobreestimar tienen costos distintos. Se enlaza con Tipografía, diseño y producción física, que fija costos de impresión, con Cadena de suministro, distribución y ventas y con Estadística básica para decisiones editoriales.
 
-**Evidencia:** Hoja de pronóstico con tres escenarios, supuestos escritos, tirada recomendada y riesgo de cada decisión. · [Abrir la clase →](../classes/0938/README.md)
+**Evidencia:** Hoja de pronóstico con tres escenarios, supuestos escritos, tirada recomendada y riesgo de cada decisión. · [Abrir la clase →](../classes/42/11/README.md)
 
 ### 12. Elasticidad de precios
 
 Responde a cómo cambia la demanda cuando cambia el precio. La idea central es que algunos títulos y públicos son muy sensibles al precio y otros casi no; se estima con pruebas, promociones pasadas o comparaciones. Un ejemplo: bajar el precio digital de un título de fondo aumenta unidades, pero reduce ingreso unitario, y se compara el efecto total. Cuesta separar el efecto del precio del de otras variables, como la promoción. Se une a Economía de la industria del libro, a Economía del autor y a Analítica de plataformas de autopublicación; los precios de plataformas deben verificarse.
 
-**Evidencia:** Análisis de un cambio de precio con unidades, ingresos antes y después y una conclusión con límites. · [Abrir la clase →](../classes/0939/README.md)
+**Evidencia:** Análisis de un cambio de precio con unidades, ingresos antes y después y una conclusión con límites. · [Abrir la clase →](../classes/42/12/README.md)
 
 ### 13. Análisis de catálogo y portafolio
 
 Responde a qué títulos sostienen la editorial y cuáles conviene revisar. Se clasifican títulos por ingreso, margen, antigüedad y rotación, se aplica el principio de que pocos títulos concentran gran parte de las ventas y se decide qué reimprimir, reeditar o descatalogar. Un ejemplo: un título antiguo de bajo costo y venta constante se mantiene aunque no sea novedad. Cuesta separar valor económico de valor cultural, que también cuenta. Se vincula con Dirección y gerencia editorial, con Edición moderna: colecciones y bolsillo y con Pronóstico de ventas y de tirada.
 
-**Evidencia:** Matriz de catálogo con clasificación de veinte títulos y una acción propuesta y justificada para cada grupo. · [Abrir la clase →](../classes/0940/README.md)
+**Evidencia:** Matriz de catálogo con clasificación de veinte títulos y una acción propuesta y justificada para cada grupo. · [Abrir la clase →](../classes/42/13/README.md)
 
 ### 14. Economía de la industria del libro
 
 Responde a cómo se reparte el dinero a lo largo de la cadena del libro. Se estudia el precio de tapa y su distribución entre autor, editorial, distribución, librería, impresión e impuestos, junto con la concentración, la consignación y las devoluciones. Un ejemplo: un libro vendido en consignación obliga a la editorial a asumir el riesgo de devolución. Cuesta que los porcentajes varían por país, acuerdo y canal, y no deben tomarse como regla universal. Se une a Cadena de suministro, distribución y ventas, a La editorial como empresa y a Edición en el siglo XX: grandes casas.
 
-**Evidencia:** Diagrama de reparto del precio de un libro con supuestos explícitos y fuente de cada porcentaje. · [Abrir la clase →](../classes/0941/README.md)
+**Evidencia:** Diagrama de reparto del precio de un libro con supuestos explícitos y fuente de cada porcentaje. · [Abrir la clase →](../classes/42/14/README.md)
 
 ### 15. Economía del autor
 
 Responde a cómo un autor obtiene ingresos y cuánto cuesta producir un libro. Se tratan anticipos, regalías, ingresos por autopublicación, charlas, talleres, becas y costos de edición y promoción. Un ejemplo: un autor autopublicado calcula cuántos ejemplares debe vender para recuperar los costos de corrección, diseño e impresión. Cuesta ser realista, porque la mayoría de los libros vende poco; no se dan cifras de ingresos ni promesas. Se conecta con Autor profesional y negocio, con Autopublicación y plataformas online y con Historia de los derechos de autor.
 
-**Evidencia:** Modelo de punto de equilibrio de un libro con costos, precio, margen y ejemplares necesarios. · [Abrir la clase →](../classes/0942/README.md)
+**Evidencia:** Modelo de punto de equilibrio de un libro con costos, precio, margen y ejemplares necesarios. · [Abrir la clase →](../classes/42/15/README.md)
 
 ### 16. Economía de plataformas y algoritmos
 
 Responde a cómo las plataformas y sus algoritmos influyen en qué libros se ven y se venden. Se explican las tiendas en línea, las recomendaciones, el efecto de reseñas y rankings, la dependencia de un solo canal y el poder de negociación de las plataformas. Un ejemplo: un cambio de política de una tienda altera la visibilidad de un catálogo entero. Cuesta que los algoritmos no son públicos y solo se infieren; las reglas cambian y se deben verificar. Se une a Metadatos, identificadores y descubribilidad, a Autopublicación y plataformas y a IA aplicada al ecosistema editorial.
 
-**Evidencia:** Análisis de dependencia de plataformas de un catálogo con riesgos, alternativas y fecha de consulta. · [Abrir la clase →](../classes/0943/README.md)
+**Evidencia:** Análisis de dependencia de plataformas de un catálogo con riesgos, alternativas y fecha de consulta. · [Abrir la clase →](../classes/42/16/README.md)
 
 ### 17. Ética y privacidad de datos
 
 Responde a qué se puede hacer con los datos de lectores y autores y qué no. Se tratan consentimiento, minimización, anonimización, uso razonable de datos de compra y de lectura, y la normativa aplicable sobre datos personales, que depende del país. Un ejemplo: una editorial con boletín guarda solo los datos necesarios y permite darse de baja fácilmente. Cuesta equilibrar utilidad comercial y respeto de la intimidad; no es asesoría legal. Se vincula con Ética, sostenibilidad y responsabilidad editorial, con Analítica web y de campañas y con Psicología del lector.
 
-**Evidencia:** Política de datos de una página con qué se recopila, para qué, cuánto tiempo y cómo se protege. · [Abrir la clase →](../classes/0944/README.md)
+**Evidencia:** Política de datos de una página con qué se recopila, para qué, cuánto tiempo y cómo se protege. · [Abrir la clase →](../classes/42/17/README.md)
 
 ### 18. Proyecto: informe de analítica de un catálogo
 
 Es la entrega final del bloque: un informe sobre el catálogo de una editorial real, o uno simulado, con datos de al menos veinte títulos. Debe incluir pregunta de decisión, fuentes con fecha, limpieza de datos, indicadores, dos gráficos legibles, un pronóstico o análisis de precio, recomendaciones y límites. Criterio de aceptación: cada conclusión puede rastrearse hasta una tabla o fuente, se declaran los datos faltantes, se evitan afirmaciones causales sin respaldo y se incluye declaración de uso de IA. Integra todas las clases anteriores.
 
-**Evidencia:** Informe de ocho a diez páginas con libro de cálculo, gráficos, recomendaciones y declaración de IA. · [Abrir la clase →](../classes/0945/README.md)
+**Evidencia:** Informe de ocho a diez páginas con libro de cálculo, gráficos, recomendaciones y declaración de IA. · [Abrir la clase →](../classes/42/18/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

@@ -93,14 +93,14 @@ Cada error se documenta con la cadena **síntoma → causa → impacto → corre
 
 Clases recomendadas:
 
-- [0432 · Errores graves: riesgos legales y de integridad](../classes/0432/README.md)
-- [0433 · Simulador: corregir un manuscrito con errores sembrados](../classes/0433/README.md)
-- [0724 · Alucinaciones y fact-checking](../classes/0724/README.md)
-- [0809 · Plagio, apropiación e inspiración](../classes/0809/README.md)
-- [1072 · Registro de errores y mejora continua](../classes/1072/README.md)
-- [1074 · Simulador: crisis editorial](../classes/1074/README.md)
-- [1075 · Simulador: manuscrito problemático](../classes/1075/README.md)
-- [1077 · Auditoría de proyecto editorial](../classes/1077/README.md)
+- [19.34 · Errores graves: riesgos legales y de integridad](../classes/19/34/README.md)
+- [19.35 · Simulador: corregir un manuscrito con errores sembrados](../classes/19/35/README.md)
+- [32.09 · Alucinaciones y fact-checking](../classes/32/09/README.md)
+- [36.14 · Plagio, apropiación e inspiración](../classes/36/14/README.md)
+- [49.06 · Registro de errores y mejora continua](../classes/49/06/README.md)
+- [49.08 · Simulador: crisis editorial](../classes/49/08/README.md)
+- [49.09 · Simulador: manuscrito problemático](../classes/49/09/README.md)
+- [49.11 · Auditoría de proyecto editorial](../classes/49/11/README.md)
 
 ## 👥 Roles relacionados
 

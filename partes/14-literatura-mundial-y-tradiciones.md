@@ -67,38 +67,38 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0303 · Oralidad y epopeya antigua](../classes/0303/README.md) | Ficha de una epopeya con rasgos orales, soporte de transmisión y edición leída | ✅ desarrollada |
-| 2 | [0304 · Literatura mesopotámica y egipcia](../classes/0304/README.md) | Ficha de una obra antigua con soporte, estado del texto y traducción consultada | ✅ desarrollada |
-| 3 | [0305 · Literatura griega: épica, tragedia y filosofía](../classes/0305/README.md) | Ficha comparada de una épica y una tragedia con género, recursos y legado | ✅ desarrollada |
-| 4 | [0306 · Literatura latina](../classes/0306/README.md) | Ficha de una obra latina con modelo griego, propósito político y recepción | ✅ desarrollada |
-| 5 | [0307 · Literatura hebrea y bíblica](../classes/0307/README.md) | Ficha de un texto bíblico como obra literaria con género, recursos y contexto | ✅ desarrollada |
-| 6 | [0308 · Literatura india: Mahabharata, Ramayana y Panchatantra](../classes/0308/README.md) | Ficha de una obra india con versión leída, estructura narrativa y variantes | ✅ desarrollada |
-| 7 | [0309 · Literatura china clásica](../classes/0309/README.md) | Ficha de un poema o texto clásico con autor, época, traducción y recursos | ✅ desarrollada |
-| 8 | [0310 · Literatura japonesa: Heian, haiku y novela moderna](../classes/0310/README.md) | Ficha de una obra japonesa con época, forma y comentario de un fragmento breve | ✅ desarrollada |
-| 9 | [0311 · Literatura persa y árabe: Las mil y una noches](../classes/0311/README.md) | Ficha de una obra persa o árabe con origen, versiones y traducciones consultadas | ✅ desarrollada |
-| 10 | [0312 · Edad Media europea](../classes/0312/README.md) | Ficha de una obra medieval con género, lengua, manuscrito y recepción | ✅ desarrollada |
-| 11 | [0313 · Renacimiento y humanismo](../classes/0313/README.md) | Ficha de movimiento con figuras, géneros nuevos y papel de la imprenta | ✅ desarrollada |
-| 12 | [0314 · Barroco y Siglo de Oro](../classes/0314/README.md) | Ficha de movimiento con rasgos, autores y un poema comentado | ✅ desarrollada |
-| 13 | [0315 · Ilustración](../classes/0315/README.md) | Ficha de movimiento con géneros, autores y límites de su universalismo | ✅ desarrollada |
-| 14 | [0316 · Romanticismo](../classes/0316/README.md) | Ficha de movimiento con autores, rasgos y un fragmento comparado con la Ilustración | ✅ desarrollada |
-| 15 | [0317 · Realismo y naturalismo](../classes/0317/README.md) | Ficha de movimiento con rasgos, autores y comparación de dos descripciones | ✅ desarrollada |
-| 16 | [0318 · Simbolismo y modernismo](../classes/0318/README.md) | Cuadro que distingue simbolismo, modernismo hispano y modernismo angloeuropeo | ✅ desarrollada |
-| 17 | [0319 · Vanguardias](../classes/0319/README.md) | Mapa de vanguardias con fechas aproximadas, lugares, rasgos y un texto de cada una | ✅ desarrollada |
-| 18 | [0320 · Literatura posmoderna](../classes/0320/README.md) | Ficha de movimiento con rasgos, autores y una obra con recursos metaficcionales | ✅ desarrollada |
-| 19 | [0321 · Literatura poscolonial](../classes/0321/README.md) | Ficha de una obra poscolonial con contexto histórico, lengua y tema principal | ✅ desarrollada |
-| 20 | [0322 · Literatura de la diáspora](../classes/0322/README.md) | Ficha de una obra de diáspora con lengua, tema y relación con el lugar de origen | ✅ desarrollada |
-| 21 | [0323 · Literatura africana](../classes/0323/README.md) | Ficha comparada de dos autores de regiones distintas con lengua y contexto | ✅ desarrollada |
-| 22 | [0324 · Literatura latinoamericana: panorama](../classes/0324/README.md) | Línea de tiempo comentada con diez hitos y la región de cada uno | ✅ desarrollada |
-| 23 | [0325 · Literatura de pueblos originarios de América](../classes/0325/README.md) | Ficha de una obra o tradición con lengua, voz autoral, traducción y contexto | ✅ desarrollada |
-| 24 | [0326 · Literatura de mujeres: historia y reaparición](../classes/0326/README.md) | Ficha comparada de dos autoras de épocas distintas con condiciones de escritura | ✅ desarrollada |
-| 25 | [0327 · Literatura LGBTQ+](../classes/0327/README.md) | Ficha de una obra con contexto de censura o apertura, recepción y fuentes verificadas | ✅ desarrollada |
-| 26 | [0328 · Literatura infantil y juvenil mundial](../classes/0328/README.md) | Ficha de una obra infantil o juvenil con lector previsto, texto, imagen y recepción | ✅ desarrollada |
-| 27 | [0329 · Ciencia ficción y fantasía en el mundo](../classes/0329/README.md) | Ficha comparada de dos obras de culturas distintas con mundo, reglas y tema | ✅ desarrollada |
-| 28 | [0330 · Literatura digital y electrónica](../classes/0330/README.md) | Ficha de una obra digital con plataforma, forma de lectura y estado de conservación | ✅ desarrollada |
-| 29 | [0331 · Traducción y circulación de la literatura mundial](../classes/0331/README.md) | Comparación de dos traducciones de un pasaje con comentario de decisiones | ✅ desarrollada |
-| 30 | [0332 · Premios literarios y canon contemporáneo](../classes/0332/README.md) | Análisis de un premio con criterios, listas de ganadores y sesgos observables | ✅ desarrollada |
-| 31 | [0333 · Atlas de tradiciones, textos y movimientos](../classes/0333/README.md) | Atlas propio de al menos diez tradiciones con campos comunes y fuentes | ✅ desarrollada |
-| 32 | [0334 · Proyecto: mapa comparado de dos tradiciones](../classes/0334/README.md) | Mapa comparado con línea de tiempo, tabla y texto de 1000 palabras con fuentes | ✅ desarrollada |
+| 1 | [14.01 · Oralidad y epopeya antigua](../classes/14/01/README.md) | Ficha de una epopeya con rasgos orales, soporte de transmisión y edición leída | ✅ desarrollada |
+| 2 | [14.02 · Literatura mesopotámica y egipcia](../classes/14/02/README.md) | Ficha de una obra antigua con soporte, estado del texto y traducción consultada | ✅ desarrollada |
+| 3 | [14.03 · Literatura griega: épica, tragedia y filosofía](../classes/14/03/README.md) | Ficha comparada de una épica y una tragedia con género, recursos y legado | ✅ desarrollada |
+| 4 | [14.04 · Literatura latina](../classes/14/04/README.md) | Ficha de una obra latina con modelo griego, propósito político y recepción | ✅ desarrollada |
+| 5 | [14.05 · Literatura hebrea y bíblica](../classes/14/05/README.md) | Ficha de un texto bíblico como obra literaria con género, recursos y contexto | ✅ desarrollada |
+| 6 | [14.06 · Literatura india: Mahabharata, Ramayana y Panchatantra](../classes/14/06/README.md) | Ficha de una obra india con versión leída, estructura narrativa y variantes | ✅ desarrollada |
+| 7 | [14.07 · Literatura china clásica](../classes/14/07/README.md) | Ficha de un poema o texto clásico con autor, época, traducción y recursos | ✅ desarrollada |
+| 8 | [14.08 · Literatura japonesa: Heian, haiku y novela moderna](../classes/14/08/README.md) | Ficha de una obra japonesa con época, forma y comentario de un fragmento breve | ✅ desarrollada |
+| 9 | [14.09 · Literatura persa y árabe: Las mil y una noches](../classes/14/09/README.md) | Ficha de una obra persa o árabe con origen, versiones y traducciones consultadas | ✅ desarrollada |
+| 10 | [14.10 · Edad Media europea](../classes/14/10/README.md) | Ficha de una obra medieval con género, lengua, manuscrito y recepción | ✅ desarrollada |
+| 11 | [14.11 · Renacimiento y humanismo](../classes/14/11/README.md) | Ficha de movimiento con figuras, géneros nuevos y papel de la imprenta | ✅ desarrollada |
+| 12 | [14.12 · Barroco y Siglo de Oro](../classes/14/12/README.md) | Ficha de movimiento con rasgos, autores y un poema comentado | ✅ desarrollada |
+| 13 | [14.13 · Ilustración](../classes/14/13/README.md) | Ficha de movimiento con géneros, autores y límites de su universalismo | ✅ desarrollada |
+| 14 | [14.14 · Romanticismo](../classes/14/14/README.md) | Ficha de movimiento con autores, rasgos y un fragmento comparado con la Ilustración | ✅ desarrollada |
+| 15 | [14.15 · Realismo y naturalismo](../classes/14/15/README.md) | Ficha de movimiento con rasgos, autores y comparación de dos descripciones | ✅ desarrollada |
+| 16 | [14.16 · Simbolismo y modernismo](../classes/14/16/README.md) | Cuadro que distingue simbolismo, modernismo hispano y modernismo angloeuropeo | ✅ desarrollada |
+| 17 | [14.17 · Vanguardias](../classes/14/17/README.md) | Mapa de vanguardias con fechas aproximadas, lugares, rasgos y un texto de cada una | ✅ desarrollada |
+| 18 | [14.18 · Literatura posmoderna](../classes/14/18/README.md) | Ficha de movimiento con rasgos, autores y una obra con recursos metaficcionales | ✅ desarrollada |
+| 19 | [14.19 · Literatura poscolonial](../classes/14/19/README.md) | Ficha de una obra poscolonial con contexto histórico, lengua y tema principal | ✅ desarrollada |
+| 20 | [14.20 · Literatura de la diáspora](../classes/14/20/README.md) | Ficha de una obra de diáspora con lengua, tema y relación con el lugar de origen | ✅ desarrollada |
+| 21 | [14.21 · Literatura africana](../classes/14/21/README.md) | Ficha comparada de dos autores de regiones distintas con lengua y contexto | ✅ desarrollada |
+| 22 | [14.22 · Literatura latinoamericana: panorama](../classes/14/22/README.md) | Línea de tiempo comentada con diez hitos y la región de cada uno | ✅ desarrollada |
+| 23 | [14.23 · Literatura de pueblos originarios de América](../classes/14/23/README.md) | Ficha de una obra o tradición con lengua, voz autoral, traducción y contexto | ✅ desarrollada |
+| 24 | [14.24 · Literatura de mujeres: historia y reaparición](../classes/14/24/README.md) | Ficha comparada de dos autoras de épocas distintas con condiciones de escritura | ✅ desarrollada |
+| 25 | [14.25 · Literatura LGBTQ+](../classes/14/25/README.md) | Ficha de una obra con contexto de censura o apertura, recepción y fuentes verificadas | ✅ desarrollada |
+| 26 | [14.26 · Literatura infantil y juvenil mundial](../classes/14/26/README.md) | Ficha de una obra infantil o juvenil con lector previsto, texto, imagen y recepción | ✅ desarrollada |
+| 27 | [14.27 · Ciencia ficción y fantasía en el mundo](../classes/14/27/README.md) | Ficha comparada de dos obras de culturas distintas con mundo, reglas y tema | ✅ desarrollada |
+| 28 | [14.28 · Literatura digital y electrónica](../classes/14/28/README.md) | Ficha de una obra digital con plataforma, forma de lectura y estado de conservación | ✅ desarrollada |
+| 29 | [14.29 · Traducción y circulación de la literatura mundial](../classes/14/29/README.md) | Comparación de dos traducciones de un pasaje con comentario de decisiones | ✅ desarrollada |
+| 30 | [14.30 · Premios literarios y canon contemporáneo](../classes/14/30/README.md) | Análisis de un premio con criterios, listas de ganadores y sesgos observables | ✅ desarrollada |
+| 31 | [14.31 · Atlas de tradiciones, textos y movimientos](../classes/14/31/README.md) | Atlas propio de al menos diez tradiciones con campos comunes y fuentes | ✅ desarrollada |
+| 32 | [14.32 · Proyecto: mapa comparado de dos tradiciones](../classes/14/32/README.md) | Mapa comparado con línea de tiempo, tabla y texto de 1000 palabras con fuentes | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
@@ -108,193 +108,193 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Cómo se componían y transmitían las historias antes de la escritura o junto a ella? La oralidad usa fórmulas, repeticiones, ritmo y memoria colectiva; la epopeya narra hazañas de héroes y orígenes de una comunidad. Ejemplo: epítetos fijos que ayudan a recordar y a improvisar. Se discute la llamada cuestión homérica y los estudios de Milman Parry y Albert Lord. Cuesta no medir lo oral con vara escrita. Se conecta con Narrativa oral y mito de Narrativa, storytelling y personajes y con Literatura griega.
 
-**Evidencia:** Ficha de una epopeya con rasgos orales, soporte de transmisión y edición leída · [Abrir la clase →](../classes/0303/README.md)
+**Evidencia:** Ficha de una epopeya con rasgos orales, soporte de transmisión y edición leída · [Abrir la clase →](../classes/14/01/README.md)
 
 ### 02. Literatura mesopotámica y egipcia
 
 ¿Qué escribieron las primeras civilizaciones? Mesopotamia dejó textos en escritura cuneiforme sobre arcilla, entre ellos el Poema de Gilgamesh; Egipto, himnos, cuentos, textos funerarios y sapienciales sobre papiro y piedra. Ejemplo: Gilgamesh explora la amistad y el miedo a la muerte. Muchos textos son fragmentarios y su lectura depende de traducciones y reconstrucciones. Cuesta distinguir texto, copia y edición moderna. Se conecta con Cuneiforme y jeroglíficos de Historia del lenguaje y de la escritura.
 
-**Evidencia:** Ficha de una obra antigua con soporte, estado del texto y traducción consultada · [Abrir la clase →](../classes/0304/README.md)
+**Evidencia:** Ficha de una obra antigua con soporte, estado del texto y traducción consultada · [Abrir la clase →](../classes/14/02/README.md)
 
 ### 03. Literatura griega: épica, tragedia y filosofía
 
 ¿Qué géneros creó Grecia y por qué se siguen estudiando? Épica (Homero), lírica (Safo), tragedia (Esquilo, Sófocles, Eurípides), comedia (Aristófanes), historia y filosofía (Platón, Aristóteles). Ejemplo: la tragedia presenta un conflicto de valores ante el público de la ciudad. Aristóteles escribió la Poética sobre trama y personaje. Cuesta leer teatro como espectáculo y no solo como texto. Se conecta con Autores clásicos de la tradición grecolatina y con Estructura en tres actos.
 
-**Evidencia:** Ficha comparada de una épica y una tragedia con género, recursos y legado · [Abrir la clase →](../classes/0305/README.md)
+**Evidencia:** Ficha comparada de una épica y una tragedia con género, recursos y legado · [Abrir la clase →](../classes/14/03/README.md)
 
 ### 04. Literatura latina
 
 ¿Qué aportó Roma y cómo se relacionó con Grecia? Los autores latinos adaptaron géneros griegos y crearon otros: Virgilio escribió la Eneida, Ovidio las Metamorfosis, Horacio odas y epístolas, Cicerón oratoria, Séneca teatro y filosofía. Ejemplo: la Eneida organiza un origen nacional con modelo homérico. El latín fue lengua de cultura durante siglos. Cuesta apreciar la imitación como arte. Se conecta con Del latín al español de Historia del lenguaje y de la escritura.
 
-**Evidencia:** Ficha de una obra latina con modelo griego, propósito político y recepción · [Abrir la clase →](../classes/0306/README.md)
+**Evidencia:** Ficha de una obra latina con modelo griego, propósito político y recepción · [Abrir la clase →](../classes/14/04/README.md)
 
 ### 05. Literatura hebrea y bíblica
 
 ¿Cómo se estudia como literatura la tradición hebrea? La Biblia hebrea reúne relatos, leyes, poesía, profecía y sabiduría, con una larga historia de composición y transmisión. Ejemplo: el relato de José como narración con trama y giros. Se estudia su valor literario sin entrar en debates de fe. Hay textos posteriores, como el Talmud y la poesía medieval hebrea. Cuesta separar lectura literaria de religiosa. Se profundiza en La Biblia y los textos sagrados como objeto histórico-literario.
 
-**Evidencia:** Ficha de un texto bíblico como obra literaria con género, recursos y contexto · [Abrir la clase →](../classes/0307/README.md)
+**Evidencia:** Ficha de un texto bíblico como obra literaria con género, recursos y contexto · [Abrir la clase →](../classes/14/05/README.md)
 
 ### 06. Literatura india: Mahabharata, Ramayana y Panchatantra
 
 ¿Qué lugar ocupan estas obras? El Mahabharata y el Ramayana son epopeyas sánscritas de gran influencia religiosa y cultural en el sur y sudeste de Asia; el Panchatantra es una colección de fábulas con marco narrativo que viajó a otras lenguas. Ejemplo: relatos dentro de relatos. Existen versiones regionales. Cuesta el tamaño y la variedad de versiones. Se conecta con Narrativa oral y mito y con la tradición persa y árabe de Literatura persa y árabe.
 
-**Evidencia:** Ficha de una obra india con versión leída, estructura narrativa y variantes · [Abrir la clase →](../classes/0308/README.md)
+**Evidencia:** Ficha de una obra india con versión leída, estructura narrativa y variantes · [Abrir la clase →](../classes/14/06/README.md)
 
 ### 07. Literatura china clásica
 
 ¿Qué tradición poética y narrativa nace en China? Incluye el Libro de las Odas, la poesía de las dinastías Tang y Song, textos filosóficos como los de Confucio y Zhuangzi, y novelas de épocas posteriores como Sueño en el pabellón rojo. Ejemplo: un poema breve que sugiere con imágenes. Se estudia la relación entre escritura, caligrafía y examen oficial. Cuesta leer en traducción y entender las alusiones. Se conecta con Escrituras asiáticas de Historia del lenguaje y de la escritura.
 
-**Evidencia:** Ficha de un poema o texto clásico con autor, época, traducción y recursos · [Abrir la clase →](../classes/0309/README.md)
+**Evidencia:** Ficha de un poema o texto clásico con autor, época, traducción y recursos · [Abrir la clase →](../classes/14/07/README.md)
 
 ### 08. Literatura japonesa: Heian, haiku y novela moderna
 
 ¿Qué distingue la literatura japonesa? Durante el periodo Heian, mujeres de la corte escribieron obras como el Genji monogatari de Murasaki Shikibu y el Libro de la almohada de Sei Shōnagon. El haiku, con Bashō, condensa un instante en pocas sílabas. En la época moderna surge la novela con autores como Natsume Sōseki. Ejemplo: un haiku que sugiere la estación sin nombrarla. Cuesta traducir la brevedad. Se conecta con Narrativa breve y con Poesía y antipoesía.
 
-**Evidencia:** Ficha de una obra japonesa con época, forma y comentario de un fragmento breve · [Abrir la clase →](../classes/0310/README.md)
+**Evidencia:** Ficha de una obra japonesa con época, forma y comentario de un fragmento breve · [Abrir la clase →](../classes/14/08/README.md)
 
 ### 09. Literatura persa y árabe: Las mil y una noches
 
 ¿Qué legado dejan estas literaturas? La poesía persa tiene a Ferdousí, autor del Shahnameh, a Rumi, Hafez y Omar Jayam; la árabe, desde la poesía preislámica hasta autores modernos. Las mil y una noches es una colección de cuentos enmarcados con múltiples orígenes y versiones. Ejemplo: Sherezade sostiene la vida contando. Hay diferentes versiones y traducciones, algunas con adiciones. Cuesta separar tradición de exotismo. Se conecta con Literatura india y con Edad Media europea.
 
-**Evidencia:** Ficha de una obra persa o árabe con origen, versiones y traducciones consultadas · [Abrir la clase →](../classes/0311/README.md)
+**Evidencia:** Ficha de una obra persa o árabe con origen, versiones y traducciones consultadas · [Abrir la clase →](../classes/14/09/README.md)
 
 ### 10. Edad Media europea
 
 ¿Qué se escribía en Europa entre la caída de Roma y el Renacimiento? Cantares de gesta, poesía trovadoresca, crónicas, textos religiosos, la Divina comedia de Dante, los cuentos de Chaucer y el Libro de buen amor. Ejemplo: la épica castellana del Cantar de mio Cid. Gran parte circuló en manuscritos copiados a mano. Cuesta evitar el prejuicio de una época oscura. Se conecta con Escribas, copistas y scriptoria de Historia del lenguaje y de la escritura.
 
-**Evidencia:** Ficha de una obra medieval con género, lengua, manuscrito y recepción · [Abrir la clase →](../classes/0312/README.md)
+**Evidencia:** Ficha de una obra medieval con género, lengua, manuscrito y recepción · [Abrir la clase →](../classes/14/10/README.md)
 
 ### 11. Renacimiento y humanismo
 
 ¿Qué cambió con el Renacimiento? El humanismo recuperó textos clásicos, valoró al individuo y promovió el estudio de las lenguas. Petrarca, Boccaccio, Erasmo, Rabelais, Montaigne y Shakespeare muestran distintos caminos. La imprenta aceleró la circulación. Ejemplo: el ensayo de Montaigne como forma nueva de pensar por escrito. Cuesta separar idealización de práctica real. Se conecta con Imprenta y lengua estándar de Historia del lenguaje y de la escritura y Artículos, ensayo y no ficción.
 
-**Evidencia:** Ficha de movimiento con figuras, géneros nuevos y papel de la imprenta · [Abrir la clase →](../classes/0313/README.md)
+**Evidencia:** Ficha de movimiento con figuras, géneros nuevos y papel de la imprenta · [Abrir la clase →](../classes/14/11/README.md)
 
 ### 12. Barroco y Siglo de Oro
 
 ¿Cómo se escribe en un tiempo de contraste y artificio? El Barroco busca el efecto, el ingenio y el contraste entre ilusión y desengaño. En España, el Siglo de Oro reúne a Cervantes, Lope de Vega, Calderón, Góngora y Quevedo; en América, destaca Sor Juana Inés de la Cruz. Ejemplo: un soneto que juega con la brevedad de la vida. Cuesta la densidad de las imágenes. Se conecta con Cervantes y el Siglo de Oro en Autores, obras y escuelas.
 
-**Evidencia:** Ficha de movimiento con rasgos, autores y un poema comentado · [Abrir la clase →](../classes/0314/README.md)
+**Evidencia:** Ficha de movimiento con rasgos, autores y un poema comentado · [Abrir la clase →](../classes/14/12/README.md)
 
 ### 13. Ilustración
 
 ¿Qué ideas y formas literarias trajo la Ilustración? Valoró la razón, la crítica y la divulgación del conocimiento. Voltaire, Diderot, Rousseau, Swift y los ensayistas del siglo XVIII usaron la sátira, el cuento filosófico, el ensayo y la enciclopedia. Ejemplo: Cándido como cuento que critica un optimismo ingenuo. Aparecen también la novela moderna y la prensa. Cuesta ver las limitaciones de su universalismo. Se conecta con Periodismo y Artículos, ensayo y no ficción.
 
-**Evidencia:** Ficha de movimiento con géneros, autores y límites de su universalismo · [Abrir la clase →](../classes/0315/README.md)
+**Evidencia:** Ficha de movimiento con géneros, autores y límites de su universalismo · [Abrir la clase →](../classes/14/13/README.md)
 
 ### 14. Romanticismo
 
 ¿Qué propone el Romanticismo? Reivindica el sentimiento, la imaginación, la naturaleza, la libertad individual y las culturas populares. Goethe, Byron, Keats, Hugo, Bécquer, Mary Shelley y Poe son parte de su variedad. Ejemplo: Frankenstein como mezcla de ciencia, miedo y ética. Cuesta no reducirlo a lo sentimental, porque incluye lo gótico y lo político. Se conecta con Romanticismo y realismo de Autores, obras y escuelas y con Ciencia ficción y fantasía en el mundo.
 
-**Evidencia:** Ficha de movimiento con autores, rasgos y un fragmento comparado con la Ilustración · [Abrir la clase →](../classes/0316/README.md)
+**Evidencia:** Ficha de movimiento con autores, rasgos y un fragmento comparado con la Ilustración · [Abrir la clase →](../classes/14/14/README.md)
 
 ### 15. Realismo y naturalismo
 
 ¿Cómo se narra la vida social con detalle? El realismo describe personajes y ambientes con verosimilitud y atención a la sociedad: Balzac, Flaubert, Dickens, Tolstói, Galdós. El naturalismo, con Zola, añade una visión determinista inspirada en la ciencia. Ejemplo: una novela que sigue el ascenso y caída de una familia. Cuesta entender que lo real también es una construcción. Se conecta con Romanticismo y realismo y con Narrativa francesa, alemana y rusa clave.
 
-**Evidencia:** Ficha de movimiento con rasgos, autores y comparación de dos descripciones · [Abrir la clase →](../classes/0317/README.md)
+**Evidencia:** Ficha de movimiento con rasgos, autores y comparación de dos descripciones · [Abrir la clase →](../classes/14/15/README.md)
 
 ### 16. Simbolismo y modernismo
 
 ¿Qué buscan los poetas de finales del siglo XIX? El simbolismo, con Baudelaire, Verlaine, Rimbaud y Mallarmé, sugiere más que nombra y trabaja la musicalidad y la correspondencia entre sentidos. El modernismo hispanoamericano, con Darío, renueva la lengua. En lengua inglesa y alemana, el modernismo se vincula a obras como las de Joyce, Woolf, Eliot y Kafka. Ejemplo: un poema que evoca por sonidos. Cuesta distinguir términos que se usan con sentidos distintos. Se conecta con Modernismo y generación del 98.
 
-**Evidencia:** Cuadro que distingue simbolismo, modernismo hispano y modernismo angloeuropeo · [Abrir la clase →](../classes/0318/README.md)
+**Evidencia:** Cuadro que distingue simbolismo, modernismo hispano y modernismo angloeuropeo · [Abrir la clase →](../classes/14/16/README.md)
 
 ### 17. Vanguardias
 
 ¿Qué rupturas propusieron futurismo, dadaísmo, surrealismo, expresionismo y otras corrientes? Rechazaron la tradición, usaron el manifiesto, el azar, el collage y la provocación. Ejemplo: un poema hecho con palabras recortadas al azar. Muchas dialogaron con las artes visuales. Cuesta valorar sus obras más allá del escándalo. Se conecta con Vanguardias del siglo XX de Autores, obras y escuelas y con Escribir con restricciones.
 
-**Evidencia:** Mapa de vanguardias con fechas aproximadas, lugares, rasgos y un texto de cada una · [Abrir la clase →](../classes/0319/README.md)
+**Evidencia:** Mapa de vanguardias con fechas aproximadas, lugares, rasgos y un texto de cada una · [Abrir la clase →](../classes/14/17/README.md)
 
 ### 18. Literatura posmoderna
 
 ¿Qué cambia con la narrativa posmoderna? Desconfía de los grandes relatos, mezcla géneros, usa la ironía, la metaficción y el pastiche. Autores como Calvino, Pynchon, Eco o Auster ilustran enfoques variados. Ejemplo: una novela que comenta su propia construcción. El término es discutido y se usa con distintos sentidos. Cuesta definirla sin caer en un listado de rasgos. Se conecta con Cervantes y el Siglo de Oro por su juego metaficcional y con Narrador fiable y no fiable.
 
-**Evidencia:** Ficha de movimiento con rasgos, autores y una obra con recursos metaficcionales · [Abrir la clase →](../classes/0320/README.md)
+**Evidencia:** Ficha de movimiento con rasgos, autores y una obra con recursos metaficcionales · [Abrir la clase →](../classes/14/18/README.md)
 
 ### 19. Literatura poscolonial
 
 ¿Cómo escribe quien viene de territorios colonizados? Estas obras revisan el legado del colonialismo, la lengua del colonizador, la identidad y la memoria. Chinua Achebe con Todo se desmorona (1958) es un ejemplo central; el estudio crítico de Edward Said sobre el orientalismo (1978) influyó en el campo. Cuesta evitar generalizaciones sobre contextos muy distintos. Se conecta con Literatura africana, Literatura de la diáspora y Literatura africana, asiática y árabe contemporánea.
 
-**Evidencia:** Ficha de una obra poscolonial con contexto histórico, lengua y tema principal · [Abrir la clase →](../classes/0321/README.md)
+**Evidencia:** Ficha de una obra poscolonial con contexto histórico, lengua y tema principal · [Abrir la clase →](../classes/14/19/README.md)
 
 ### 20. Literatura de la diáspora
 
 ¿Qué cuentan quienes escriben desde la migración o el exilio? La diáspora trata desarraigo, doble pertenencia, lengua heredada y lengua adoptada. Ejemplo: una autora que escribe en un idioma distinto del de su familia. Incluye experiencias muy diversas. Cuesta no reducir una obra a su origen. Se conecta con Literatura poscolonial y con Traducción y circulación de la literatura mundial, porque la lengua de escritura condiciona la circulación.
 
-**Evidencia:** Ficha de una obra de diáspora con lengua, tema y relación con el lugar de origen · [Abrir la clase →](../classes/0322/README.md)
+**Evidencia:** Ficha de una obra de diáspora con lengua, tema y relación con el lugar de origen · [Abrir la clase →](../classes/14/20/README.md)
 
 ### 21. Literatura africana
 
 ¿Qué abarca la literatura africana? Es plural: hay tradiciones orales, obras en lenguas africanas y en lenguas europeas, y autores de muchas regiones, como Achebe, Wole Soyinka, Chimamanda Ngozi Adichie, Ngũgĩ wa Thiong'o o Mia Couto. Ejemplo: debate sobre escribir en lenguas africanas o europeas. Cuesta evitar hablar de África como un bloque. Se conecta con Literatura poscolonial y con Oralidad y epopeya antigua.
 
-**Evidencia:** Ficha comparada de dos autores de regiones distintas con lengua y contexto · [Abrir la clase →](../classes/0323/README.md)
+**Evidencia:** Ficha comparada de dos autores de regiones distintas con lengua y contexto · [Abrir la clase →](../classes/14/21/README.md)
 
 ### 22. Literatura latinoamericana: panorama
 
 ¿Cómo ver en conjunto una literatura de muchos países? Desde las crónicas coloniales hasta la actualidad, pasando por la independencia, el Modernismo, las vanguardias, el Boom y la narrativa reciente. Ejemplo: Sor Juana, Darío, Borges, Mistral y García Márquez como puntos de una línea. Hay diversidad regional y de lenguas. Cuesta no hablar de una sola literatura. Se conecta con Boom latinoamericano y Postboom y narrativa reciente en Autores, obras y escuelas.
 
-**Evidencia:** Línea de tiempo comentada con diez hitos y la región de cada uno · [Abrir la clase →](../classes/0324/README.md)
+**Evidencia:** Línea de tiempo comentada con diez hitos y la región de cada uno · [Abrir la clase →](../classes/14/22/README.md)
 
 ### 23. Literatura de pueblos originarios de América
 
 ¿Qué escriben y cuentan los pueblos originarios de América? Hay textos de tradición oral, obras coloniales como el Popol Vuh y escritos actuales en quechua, náhuatl, mapudungun y otras lenguas. Ejemplo: poesía mapuche contemporánea bilingüe. Se atiende al contexto, la autoría y el permiso comunitario. Cuesta evitar el folclor. Se conecta con Lenguas originarias de Chile y América y con Literatura de pueblos originarios de Autores, obras y escuelas.
 
-**Evidencia:** Ficha de una obra o tradición con lengua, voz autoral, traducción y contexto · [Abrir la clase →](../classes/0325/README.md)
+**Evidencia:** Ficha de una obra o tradición con lengua, voz autoral, traducción y contexto · [Abrir la clase →](../classes/14/23/README.md)
 
 ### 24. Literatura de mujeres: historia y reaparición
 
 ¿Por qué se habla de reaparición? Muchas autoras escribieron en cada época, pero la transmisión y el canon las dejaron atrás. Se estudian figuras como Safo, Murasaki Shikibu, Sor Juana, Jane Austen, Virginia Woolf, que en Una habitación propia (1929) analizó las condiciones materiales de la escritura, y autoras contemporáneas. Ejemplo: obras recuperadas por la crítica posterior. Cuesta evitar un listado de nombres sin lectura. Se conecta con Canon, canonicidad y debates sobre el canon.
 
-**Evidencia:** Ficha comparada de dos autoras de épocas distintas con condiciones de escritura · [Abrir la clase →](../classes/0326/README.md)
+**Evidencia:** Ficha comparada de dos autoras de épocas distintas con condiciones de escritura · [Abrir la clase →](../classes/14/24/README.md)
 
 ### 25. Literatura LGBTQ+
 
 ¿Qué lugar tiene esta literatura y cómo se estudia con rigor? Incluye obras que tratan deseo, identidad y comunidad, escritas en contextos de censura o de apertura. Ejemplo: obras que debieron circular de forma reservada y fueron leídas más tarde. Se evita proyectar categorías actuales sobre autores del pasado sin matices. Cuesta equilibrar biografía y obra. Se respeta la manera en que cada autor o autora se identificó. Se conecta con Literatura de mujeres y con Canon, canonicidad y debates sobre el canon.
 
-**Evidencia:** Ficha de una obra con contexto de censura o apertura, recepción y fuentes verificadas · [Abrir la clase →](../classes/0327/README.md)
+**Evidencia:** Ficha de una obra con contexto de censura o apertura, recepción y fuentes verificadas · [Abrir la clase →](../classes/14/25/README.md)
 
 ### 26. Literatura infantil y juvenil mundial
 
 ¿Es la literatura infantil una literatura menor? Tiene historia propia: cuentos populares recogidos por los hermanos Grimm y Perrault, Andersen, Carroll, Lindgren, y obras actuales con álbum ilustrado y novela juvenil. Ejemplo: un álbum donde imagen y texto dicen cosas distintas. Se estudia su doble destinatario, niño y adulto mediador. Cuesta evitar la condescendencia. Se conecta con Géneros y tipos de libros y con Ilustración y diseño editorial en bloques posteriores.
 
-**Evidencia:** Ficha de una obra infantil o juvenil con lector previsto, texto, imagen y recepción · [Abrir la clase →](../classes/0328/README.md)
+**Evidencia:** Ficha de una obra infantil o juvenil con lector previsto, texto, imagen y recepción · [Abrir la clase →](../classes/14/26/README.md)
 
 ### 27. Ciencia ficción y fantasía en el mundo
 
 ¿Cómo se desarrollan estos géneros en distintas culturas? Desde relatos antiguos de viajes extraordinarios hasta Frankenstein, Verne, Wells, Le Guin, Tolkien, y autores de América Latina, Asia y África. Ejemplo: obras que usan lo fantástico o lo futuro para hablar de política, de tecnología o de identidad, y que cambian de forma según la tradición donde nacen. Se estudia qué preguntas hace cada cultura a través de estos géneros. Cuesta no reducirlos a modelos anglosajones. Se conecta con Worldbuilding de fantasía y ciencia ficción y con Romanticismo.
 
-**Evidencia:** Ficha comparada de dos obras de culturas distintas con mundo, reglas y tema · [Abrir la clase →](../classes/0329/README.md)
+**Evidencia:** Ficha comparada de dos obras de culturas distintas con mundo, reglas y tema · [Abrir la clase →](../classes/14/27/README.md)
 
 ### 28. Literatura digital y electrónica
 
 ¿Qué es una literatura pensada para la pantalla? Incluye hipertexto, poesía animada, narrativa interactiva, ficción en redes y obras que usan código. Ejemplo: afternoon, a story de Michael Joyce (1990), considerada pionera del hipertexto. Se discute la preservación de obras que dependen de programas obsoletos. Cuesta valorar sin confundir novedad con calidad. Se conecta con Narrativa interactiva y ramificada y con Escritura digital y nuevas formas de Historia del lenguaje y de la escritura.
 
-**Evidencia:** Ficha de una obra digital con plataforma, forma de lectura y estado de conservación · [Abrir la clase →](../classes/0330/README.md)
+**Evidencia:** Ficha de una obra digital con plataforma, forma de lectura y estado de conservación · [Abrir la clase →](../classes/14/28/README.md)
 
 ### 29. Traducción y circulación de la literatura mundial
 
 ¿Cómo viaja una obra de una lengua a otra? Traducir es interpretar; las decisiones del traductor y del editor condicionan lo que se lee. Se estudian ideas como la Weltliteratur de Goethe y análisis de la circulación desigual entre lenguas. Ejemplo: una misma novela con dos traducciones distintas. Cuesta valorar qué se gana y qué se pierde. Se conecta con Traducción en Corrección y edición profesional y con Premios literarios y canon contemporáneo.
 
-**Evidencia:** Comparación de dos traducciones de un pasaje con comentario de decisiones · [Abrir la clase →](../classes/0331/README.md)
+**Evidencia:** Comparación de dos traducciones de un pasaje con comentario de decisiones · [Abrir la clase →](../classes/14/29/README.md)
 
 ### 30. Premios literarios y canon contemporáneo
 
 ¿Cómo influyen los premios en lo que se lee y se recuerda? Premios como el Nobel, el Cervantes, el Booker o el Goncourt aportan visibilidad y ventas, y reflejan criterios de jurados, instituciones e idiomas. Ejemplo: cómo el Nobel cambia la circulación de un autor. Hay críticas por sesgos de género, lengua y región. Cuesta distinguir prestigio de calidad. Se conecta con Canon, canonicidad y debates sobre el canon y con Premios y ferias en bloques de mercado.
 
-**Evidencia:** Análisis de un premio con criterios, listas de ganadores y sesgos observables · [Abrir la clase →](../classes/0332/README.md)
+**Evidencia:** Análisis de un premio con criterios, listas de ganadores y sesgos observables · [Abrir la clase →](../classes/14/30/README.md)
 
 ### 31. Atlas de tradiciones, textos y movimientos
 
 ¿Cómo reunir lo aprendido en un mapa consultable? El atlas organiza tradiciones, épocas, géneros y obras clave en una tabla navegable con fuentes y fecha de consulta. Ejemplo: una fila por tradición con lengua, soporte, géneros y obras recomendadas. Cuesta mantenerlo actualizado y evitar jerarquías implícitas. Se apoya en las fichas de Autores, obras y escuelas y prepara el Proyecto: mapa comparado de dos tradiciones.
 
-**Evidencia:** Atlas propio de al menos diez tradiciones con campos comunes y fuentes · [Abrir la clase →](../classes/0333/README.md)
+**Evidencia:** Atlas propio de al menos diez tradiciones con campos comunes y fuentes · [Abrir la clase →](../classes/14/31/README.md)
 
 ### 32. Proyecto: mapa comparado de dos tradiciones
 
 ¿Puedes comparar dos tradiciones sin jerarquizarlas? Se eligen dos tradiciones del bloque y se entrega un mapa comparado: línea de tiempo, géneros, soportes, obras clave, influencias mutuas, traducciones disponibles y un texto de 1000 palabras con tres hallazgos. Criterios de aceptación: datos con fuente y fecha de consulta, distinción entre hecho, inferencia y opinión, citas breves, declaración de IA. Reúne todo el bloque.
 
-**Evidencia:** Mapa comparado con línea de tiempo, tabla y texto de 1000 palabras con fuentes · [Abrir la clase →](../classes/0334/README.md)
+**Evidencia:** Mapa comparado con línea de tiempo, tabla y texto de 1000 palabras con fuentes · [Abrir la clase →](../classes/14/32/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

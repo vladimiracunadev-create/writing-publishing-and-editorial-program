@@ -12,13 +12,13 @@ estrategia, portafolio, presupuesto, equipos, derechos, riesgos, indicadores
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 21 · Editorial tradicional y cargos](../partes/21-editorial-tradicional-y-cargos.md) · clases 0458–0485
-- [Parte 37 · La editorial como empresa](../partes/37-la-editorial-como-empresa.md) · clases 0818–0841
-- [Parte 38 · Dirección y gerencia editorial](../partes/38-direccion-y-gerencia-editorial.md) · clases 0842–0863
-- [Parte 39 · Cadena de suministro, distribución y ventas](../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · clases 0864–0879
-- [Parte 40 · Marketing del libro y comunidad](../partes/40-marketing-del-libro-y-comunidad.md) · clases 0880–0905
-- [Parte 42 · Datos, analítica y economía editorial](../partes/42-datos-analitica-y-economia-editorial.md) · clases 0928–0945
-- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · clases 0796–0817
+- [Parte 21 · Editorial tradicional y cargos](../partes/21-editorial-tradicional-y-cargos.md) · clases 21.01–21.28
+- [Parte 37 · La editorial como empresa](../partes/37-la-editorial-como-empresa.md) · clases 37.01–37.24
+- [Parte 38 · Dirección y gerencia editorial](../partes/38-direccion-y-gerencia-editorial.md) · clases 38.01–38.22
+- [Parte 39 · Cadena de suministro, distribución y ventas](../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · clases 39.01–39.16
+- [Parte 40 · Marketing del libro y comunidad](../partes/40-marketing-del-libro-y-comunidad.md) · clases 40.01–40.26
+- [Parte 42 · Datos, analítica y economía editorial](../partes/42-datos-analitica-y-economia-editorial.md) · clases 42.01–42.18
+- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · clases 36.01–36.22
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -47,81 +47,81 @@ Seis etapas: industria, empresa, dirección, riesgos y gobernanza, comercial y d
 
 ### Etapa 1 — Industria y organización
 **Partes:** [Parte 21 · Editorial tradicional y cargos](../partes/21-editorial-tradicional-y-cargos.md) — 8 clases del itinerario (≈ 16 h).
-- [0458 · Panorama de la industria editorial](../classes/0458/README.md)
-- [0459 · Tipos de editorial: grande, independiente, universitaria, institucional](../classes/0459/README.md)
-- [0460 · Organigrama editorial](../classes/0460/README.md)
-- [0461 · Editor/a y director/a editorial](../classes/0461/README.md)
-- [0476 · Líneas y colecciones editoriales](../classes/0476/README.md)
-- [0477 · Catálogo: planificación y rotación](../classes/0477/README.md)
-- [0484 · Cultura de equipo y comunicación editorial](../classes/0484/README.md)
-- [0485 · Proyecto: plan de colección editorial](../classes/0485/README.md)
+- [21.01 · Panorama de la industria editorial](../classes/21/01/README.md)
+- [21.02 · Tipos de editorial: grande, independiente, universitaria, institucional](../classes/21/02/README.md)
+- [21.03 · Organigrama editorial](../classes/21/03/README.md)
+- [21.04 · Editor/a y director/a editorial](../classes/21/04/README.md)
+- [21.19 · Líneas y colecciones editoriales](../classes/21/19/README.md)
+- [21.20 · Catálogo: planificación y rotación](../classes/21/20/README.md)
+- [21.27 · Cultura de equipo y comunicación editorial](../classes/21/27/README.md)
+- [21.28 · Proyecto: plan de colección editorial](../classes/21/28/README.md)
 
 **Evidencia al cerrar la etapa:** Organigrama y mapa de procesos de una editorial real o ficticia, con responsabilidades por cargo.
 
 ### Etapa 2 — La editorial como empresa
 **Partes:** [Parte 37 · La editorial como empresa](../partes/37-la-editorial-como-empresa.md) — 8 clases del itinerario (≈ 16 h).
-- [0818 · Modelo de negocio editorial](../classes/0818/README.md)
-- [0819 · Plan editorial y de catálogo](../classes/0819/README.md)
-- [0820 · Selección de títulos y análisis de viabilidad](../classes/0820/README.md)
-- [0821 · Costos de producción de un libro](../classes/0821/README.md)
-- [0822 · Precio de venta y márgenes](../classes/0822/README.md)
-- [0823 · Punto de equilibrio y tirada](../classes/0823/README.md)
-- [0824 · Flujo de caja editorial](../classes/0824/README.md)
-- [0826 · Presupuesto anual](../classes/0826/README.md)
+- [37.01 · Modelo de negocio editorial](../classes/37/01/README.md)
+- [37.02 · Plan editorial y de catálogo](../classes/37/02/README.md)
+- [37.03 · Selección de títulos y análisis de viabilidad](../classes/37/03/README.md)
+- [37.04 · Costos de producción de un libro](../classes/37/04/README.md)
+- [37.05 · Precio de venta y márgenes](../classes/37/05/README.md)
+- [37.06 · Punto de equilibrio y tirada](../classes/37/06/README.md)
+- [37.07 · Flujo de caja editorial](../classes/37/07/README.md)
+- [37.09 · Presupuesto anual](../classes/37/09/README.md)
 
 **Evidencia al cerrar la etapa:** Presupuesto anual y flujo de caja a doce meses con supuestos documentados.
 
 ### Etapa 3 — Dirección editorial
 **Partes:** [Parte 38 · Dirección y gerencia editorial](../partes/38-direccion-y-gerencia-editorial.md) — 8 clases del itinerario (≈ 16 h).
-- [0842 · El rol del gerente editorial: mandato y alcance](../classes/0842/README.md)
-- [0843 · Estrategia editorial de tres a cinco años](../classes/0843/README.md)
-- [0844 · Gestión de portafolio de títulos y colecciones](../classes/0844/README.md)
-- [0845 · Comité editorial: diseño, reglas y decisiones](../classes/0845/README.md)
-- [0846 · Gestión de presupuestos y control de gestión](../classes/0846/README.md)
-- [0847 · Liderazgo de equipos editoriales](../classes/0847/README.md)
-- [0850 · Negociación con autores, agentes y distribuidores](../classes/0850/README.md)
-- [0852 · Calendario maestro y gestión de capacidad](../classes/0852/README.md)
+- [38.01 · El rol del gerente editorial: mandato y alcance](../classes/38/01/README.md)
+- [38.02 · Estrategia editorial de tres a cinco años](../classes/38/02/README.md)
+- [38.03 · Gestión de portafolio de títulos y colecciones](../classes/38/03/README.md)
+- [38.04 · Comité editorial: diseño, reglas y decisiones](../classes/38/04/README.md)
+- [38.05 · Gestión de presupuestos y control de gestión](../classes/38/05/README.md)
+- [38.06 · Liderazgo de equipos editoriales](../classes/38/06/README.md)
+- [38.09 · Negociación con autores, agentes y distribuidores](../classes/38/09/README.md)
+- [38.11 · Calendario maestro y gestión de capacidad](../classes/38/11/README.md)
 
 **Evidencia al cerrar la etapa:** Estrategia a tres años, reglas del comité editorial y calendario maestro con capacidad.
 
 ### Etapa 4 — Riesgos, calidad y gobernanza
 **Partes:** [Parte 38 · Dirección y gerencia editorial](../partes/38-direccion-y-gerencia-editorial.md) · [Parte 37 · La editorial como empresa](../partes/37-la-editorial-como-empresa.md) — 8 clases del itinerario (≈ 16 h).
-- [0835 · Riesgo editorial y reputación](../classes/0835/README.md)
-- [0836 · Crisis: errores, retiradas y fe de erratas](../classes/0836/README.md)
-- [0853 · Gestión de riesgos editoriales y legales](../classes/0853/README.md)
-- [0854 · Indicadores de gestión y tablero directivo](../classes/0854/README.md)
-- [0857 · Gestión de crisis y reputación](../classes/0857/README.md)
-- [0858 · Política de calidad editorial y procesos](../classes/0858/README.md)
-- [0859 · Gobernanza de datos y metadatos en la organización](../classes/0859/README.md)
-- [0862 · Ética directiva y cumplimiento](../classes/0862/README.md)
+- [37.18 · Riesgo editorial y reputación](../classes/37/18/README.md)
+- [37.19 · Crisis: errores, retiradas y fe de erratas](../classes/37/19/README.md)
+- [38.12 · Gestión de riesgos editoriales y legales](../classes/38/12/README.md)
+- [38.13 · Indicadores de gestión y tablero directivo](../classes/38/13/README.md)
+- [38.16 · Gestión de crisis y reputación](../classes/38/16/README.md)
+- [38.17 · Política de calidad editorial y procesos](../classes/38/17/README.md)
+- [38.18 · Gobernanza de datos y metadatos en la organización](../classes/38/18/README.md)
+- [38.21 · Ética directiva y cumplimiento](../classes/38/21/README.md)
 
 **Evidencia al cerrar la etapa:** Matriz de riesgos y plan de crisis, más política de calidad y de datos y metadatos.
 
 ### Etapa 5 — Comercial y mercado
 **Partes:** [Parte 39 · Cadena de suministro, distribución y ventas](../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [Parte 40 · Marketing del libro y comunidad](../partes/40-marketing-del-libro-y-comunidad.md) — 8 clases del itinerario (≈ 16 h).
-- [0864 · Cadena del libro: autor a lector](../classes/0864/README.md)
-- [0865 · Distribuidores y mayoristas](../classes/0865/README.md)
-- [0867 · Consignación, devolución y descuentos](../classes/0867/README.md)
-- [0870 · Ventas institucionales y compras públicas](../classes/0870/README.md)
-- [0877 · Datos de ventas: fuentes y uso](../classes/0877/README.md)
-- [0880 · Marketing editorial: principios](../classes/0880/README.md)
-- [0886 · Lanzamiento: calendario y plan](../classes/0886/README.md)
-- [0904 · Medición de campañas](../classes/0904/README.md)
+- [39.01 · Cadena del libro: autor a lector](../classes/39/01/README.md)
+- [39.02 · Distribuidores y mayoristas](../classes/39/02/README.md)
+- [39.04 · Consignación, devolución y descuentos](../classes/39/04/README.md)
+- [39.07 · Ventas institucionales y compras públicas](../classes/39/07/README.md)
+- [39.14 · Datos de ventas: fuentes y uso](../classes/39/14/README.md)
+- [40.01 · Marketing editorial: principios](../classes/40/01/README.md)
+- [40.07 · Lanzamiento: calendario y plan](../classes/40/07/README.md)
+- [40.25 · Medición de campañas](../classes/40/25/README.md)
 
 **Evidencia al cerrar la etapa:** Plan comercial de un título: canales, descuentos, devoluciones y métricas.
 
 ### Etapa 6 — Datos, derechos y plan de dirección
 **Partes:** [Parte 42 · Datos, analítica y economía editorial](../partes/42-datos-analitica-y-economia-editorial.md) · [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · [Parte 38 · Dirección y gerencia editorial](../partes/38-direccion-y-gerencia-editorial.md) — 8 clases del itinerario (≈ 16 h).
-- [0929 · Indicadores de ventas y rotación](../classes/0929/README.md)
-- [0932 · Panel de control editorial](../classes/0932/README.md)
-- [0938 · Pronóstico de ventas y de tirada](../classes/0938/README.md)
-- [0940 · Análisis de catálogo y portafolio](../classes/0940/README.md)
-- [0802 · Cesión, licencia y reversión de derechos](../classes/0802/README.md)
-- [0816 · Contratos modelo y negociación](../classes/0816/README.md)
-- [0817 · Proyecto: matriz de derechos de un título](../classes/0817/README.md)
-- [0863 · Proyecto: plan de dirección editorial a 12 meses](../classes/0863/README.md)
+- [42.02 · Indicadores de ventas y rotación](../classes/42/02/README.md)
+- [42.05 · Panel de control editorial](../classes/42/05/README.md)
+- [42.11 · Pronóstico de ventas y de tirada](../classes/42/11/README.md)
+- [42.13 · Análisis de catálogo y portafolio](../classes/42/13/README.md)
+- [36.07 · Cesión, licencia y reversión de derechos](../classes/36/07/README.md)
+- [36.21 · Contratos modelo y negociación](../classes/36/21/README.md)
+- [36.22 · Proyecto: matriz de derechos de un título](../classes/36/22/README.md)
+- [38.22 · Proyecto: plan de dirección editorial a 12 meses](../classes/38/22/README.md)
 
-**Evidencia al cerrar la etapa:** Tablero directivo y plan de dirección a 12 meses (proyecto 0863).
+**Evidencia al cerrar la etapa:** Tablero directivo y plan de dirección a 12 meses (proyecto 38.22).
 
 ## 🧪 Proyectos y evidencia
 

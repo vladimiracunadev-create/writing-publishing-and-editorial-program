@@ -75,12 +75,12 @@ El libro físico consume papel, tintas, energía y transporte, y genera residuos
 - [Parte 25 · Tipografía, diseño y producción física](../partes/25-tipografia-diseno-y-produccion-fisica.md).
 - [Parte 39 · Cadena de suministro, distribución y ventas](../partes/39-cadena-de-suministro-distribucion-y-ventas.md).
 - Clases recomendadas:
-  - [0581 · Sostenibilidad: papel, tintas y logística](../classes/0581/README.md)
-  - [0522 · POD versus tirada](../classes/0522/README.md)
-  - [0878 · Trazabilidad y sostenibilidad logística](../classes/0878/README.md)
-  - [1061 · Sostenibilidad ambiental del libro](../classes/1061/README.md)
-  - [1062 · Condiciones laborales en la cadena editorial](../classes/1062/README.md)
-  - [0827 · Gestión de inventario y devoluciones](../classes/0827/README.md)
+  - [25.22 · Sostenibilidad: papel, tintas y logística](../classes/25/22/README.md)
+  - [23.17 · POD versus tirada](../classes/23/17/README.md)
+  - [39.15 · Trazabilidad y sostenibilidad logística](../classes/39/15/README.md)
+  - [48.09 · Sostenibilidad ambiental del libro](../classes/48/09/README.md)
+  - [48.10 · Condiciones laborales en la cadena editorial](../classes/48/10/README.md)
+  - [37.10 · Gestión de inventario y devoluciones](../classes/37/10/README.md)
 
 ## 👥 Roles relacionados
 

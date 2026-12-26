@@ -45,12 +45,12 @@ La línea editorial, el titular final, la publicación y las decisiones legales 
 
 ## 📦 Entregables y evidencias
 
-- Noticias y notas con titular, bajada y estructura verificada (clases [0233](../classes/0233/README.md) y [0244](../classes/0244/README.md)).
-- Entrevistas publicadas con transcripción, consentimiento y edición (clases [0235](../classes/0235/README.md) y [0396](../classes/0396/README.md)).
-- Crónicas, perfiles y reportajes con dossier de fuentes (proyecto [0253](../classes/0253/README.md)).
-- Registro de verificación de datos y citas (clase [0243](../classes/0243/README.md)).
-- Piezas de periodismo de datos con hojas de cálculo y metodología (clase [0242](../classes/0242/README.md)).
-- Rectificaciones y correcciones documentadas (clase [0249](../classes/0249/README.md)).
+- Noticias y notas con titular, bajada y estructura verificada (clases [11.02](../classes/11/02/README.md) y [11.13](../classes/11/13/README.md)).
+- Entrevistas publicadas con transcripción, consentimiento y edición (clases [11.04](../classes/11/04/README.md) y [18.16](../classes/18/16/README.md)).
+- Crónicas, perfiles y reportajes con dossier de fuentes (proyecto [11.22](../classes/11/22/README.md)).
+- Registro de verificación de datos y citas (clase [11.12](../classes/11/12/README.md)).
+- Piezas de periodismo de datos con hojas de cálculo y metodología (clase [11.11](../classes/11/11/README.md)).
+- Rectificaciones y correcciones documentadas (clase [11.18](../classes/11/18/README.md)).
 - Propuesta de libro de crónica o reportaje.
 - Portafolio con enlaces, copias y créditos.
 
@@ -88,32 +88,32 @@ La línea editorial, el titular final, la publicación y las decisiones legales 
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 11 · Periodismo](../classes/0232/README.md)**
-  - [0232 · Qué es el periodismo y para qué sirve](../classes/0232/README.md)
-  - [0234 · Fuentes: tipos, verificación y protección](../classes/0234/README.md)
-  - [0235 · Entrevista periodística](../classes/0235/README.md)
-  - [0236 · Crónica](../classes/0236/README.md)
-  - [0237 · Reportaje](../classes/0237/README.md)
-  - [0243 · Verificación de hechos (fact-checking)](../classes/0243/README.md)
-  - [0249 · Ética, errores y rectificaciones](../classes/0249/README.md)
-  - [0250 · Derecho a la información y límites legales](../classes/0250/README.md)
-  - [0253 · Proyecto: reportaje con dossier de fuentes](../classes/0253/README.md)
-- **[Parte 18 · Oratoria y entrevista](../classes/0381/README.md)**
-  - [0391 · Preparar una entrevista](../classes/0391/README.md)
-  - [0392 · Tipos de pregunta y escucha en entrevista](../classes/0392/README.md)
-  - [0396 · Transcribir y editar una entrevista](../classes/0396/README.md)
-  - [0397 · Ética de la entrevista: consentimiento y citas](../classes/0397/README.md)
-  - [0398 · Proyecto: entrevista publicada con dossier](../classes/0398/README.md)
-- **[Parte 33 · Investigación y documentación](../classes/0742/README.md)**
-  - [0743 · Tipos de fuente: primaria, secundaria, terciaria](../classes/0743/README.md)
-  - [0746 · Archivos, hemerotecas y fuentes orales](../classes/0746/README.md)
-  - [0751 · Verificación de datos y cifras](../classes/0751/README.md)
-  - [0754 · Entrevistas como fuente](../classes/0754/README.md)
-- **[Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../classes/1053/README.md)**
-  - [1053 · Ética editorial: principios](../classes/1053/README.md)
-  - [1057 · Censura, autocensura y libertad de expresión](../classes/1057/README.md)
-  - [1058 · Conflictos de interés](../classes/1058/README.md)
-  - [1065 · Gestión de errores y rectificación pública](../classes/1065/README.md)
+- **[Parte 11 · Periodismo](../classes/11/01/README.md)**
+  - [11.01 · Qué es el periodismo y para qué sirve](../classes/11/01/README.md)
+  - [11.03 · Fuentes: tipos, verificación y protección](../classes/11/03/README.md)
+  - [11.04 · Entrevista periodística](../classes/11/04/README.md)
+  - [11.05 · Crónica](../classes/11/05/README.md)
+  - [11.06 · Reportaje](../classes/11/06/README.md)
+  - [11.12 · Verificación de hechos (fact-checking)](../classes/11/12/README.md)
+  - [11.18 · Ética, errores y rectificaciones](../classes/11/18/README.md)
+  - [11.19 · Derecho a la información y límites legales](../classes/11/19/README.md)
+  - [11.22 · Proyecto: reportaje con dossier de fuentes](../classes/11/22/README.md)
+- **[Parte 18 · Oratoria y entrevista](../classes/18/01/README.md)**
+  - [18.11 · Preparar una entrevista](../classes/18/11/README.md)
+  - [18.12 · Tipos de pregunta y escucha en entrevista](../classes/18/12/README.md)
+  - [18.16 · Transcribir y editar una entrevista](../classes/18/16/README.md)
+  - [18.17 · Ética de la entrevista: consentimiento y citas](../classes/18/17/README.md)
+  - [18.18 · Proyecto: entrevista publicada con dossier](../classes/18/18/README.md)
+- **[Parte 33 · Investigación y documentación](../classes/33/01/README.md)**
+  - [33.02 · Tipos de fuente: primaria, secundaria, terciaria](../classes/33/02/README.md)
+  - [33.05 · Archivos, hemerotecas y fuentes orales](../classes/33/05/README.md)
+  - [33.10 · Verificación de datos y cifras](../classes/33/10/README.md)
+  - [33.13 · Entrevistas como fuente](../classes/33/13/README.md)
+- **[Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../classes/48/01/README.md)**
+  - [48.01 · Ética editorial: principios](../classes/48/01/README.md)
+  - [48.05 · Censura, autocensura y libertad de expresión](../classes/48/05/README.md)
+  - [48.06 · Conflictos de interés](../classes/48/06/README.md)
+  - [48.13 · Gestión de errores y rectificación pública](../classes/48/13/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -128,19 +128,19 @@ La línea editorial, el titular final, la publicación y las decisiones legales 
 
 - **Modalidades:** redacción presencial, trabajo remoto, terreno y viajes según la fuente; horarios variables, con picos por coyuntura.
 - **Remuneración:** sueldo en redacciones; honorarios por nota o reportaje, por palabra o por proyecto en freelance; becas y fondos de periodismo; regalías de libros; talleres y charlas (sin cifras).
-- **Contratación:** contratos laborales o de prestación de servicios; cesión de derechos y reutilización de textos; cláusulas de protección de fuentes y defensa legal (ver [0250](../classes/0250/README.md) y [0815](../classes/0815/README.md)).
+- **Contratación:** contratos laborales o de prestación de servicios; cesión de derechos y reutilización de textos; cláusulas de protección de fuentes y defensa legal (ver [11.19](../classes/11/19/README.md) y [36.20](../classes/36/20/README.md)).
 - **Seguridad:** protocolos de seguridad física y digital en coberturas de riesgo; protección de fuentes.
 - **Estabilidad:** el sector atraviesa cambios de modelo de negocio; conviene diversificar competencias.
 
 ## ⚠️ Errores frecuentes, riesgos éticos y legales
 
 - Publicar sin contrastar; confiar en una sola fuente; copiar de otros medios sin verificar.
-- Revelar fuentes protegidas o no respetar el off the record pactado ([0234](../classes/0234/README.md)).
-- Difamación, injuria o vulneración de privacidad ([0815](../classes/0815/README.md)).
-- Conflictos de interés no declarados ([1058](../classes/1058/README.md)).
-- Citas descontextualizadas o editadas de modo engañoso ([0397](../classes/0397/README.md)).
-- Plagio y reutilización no declarada de textos propios y ajenos ([0750](../classes/0750/README.md)).
-- Uso de IA sin verificación ni transparencia ([0724](../classes/0724/README.md) y [1060](../classes/1060/README.md)).
+- Revelar fuentes protegidas o no respetar el off the record pactado ([11.03](../classes/11/03/README.md)).
+- Difamación, injuria o vulneración de privacidad ([36.20](../classes/36/20/README.md)).
+- Conflictos de interés no declarados ([48.06](../classes/48/06/README.md)).
+- Citas descontextualizadas o editadas de modo engañoso ([18.17](../classes/18/17/README.md)).
+- Plagio y reutilización no declarada de textos propios y ajenos ([33.09](../classes/33/09/README.md)).
+- Uso de IA sin verificación ni transparencia ([32.09](../classes/32/09/README.md) y [48.08](../classes/48/08/README.md)).
 - No rectificar errores o hacerlo sin visibilidad.
 
 ## ✅ Señales de que estás listo/a

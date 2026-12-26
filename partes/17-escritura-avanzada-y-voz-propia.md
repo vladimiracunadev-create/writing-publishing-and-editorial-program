@@ -67,24 +67,24 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0363 · Qué es la voz y cómo se encuentra](../classes/0363/README.md) | Dos páginas propias analizadas con una lista de tus diez decisiones de voz más repetidas. | ✅ desarrollada |
-| 2 | [0364 · Estilo: sintaxis, léxico y música de la prosa](../classes/0364/README.md) | Un párrafo tuyo reescrito en tres versiones de ritmo distinto, con notas de lo que cambia. | ✅ desarrollada |
-| 3 | [0365 · Influencias y diálogo con la tradición](../classes/0365/README.md) | Mapa de cinco influencias con un rasgo concreto heredado y otro deliberadamente distinto en cada una. | ✅ desarrollada |
-| 4 | [0366 · Obsesiones temáticas y proyecto de obra](../classes/0366/README.md) | Memoria de proyecto de una página con temas, formas, extensión prevista y calendario realista. | ✅ desarrollada |
-| 5 | [0367 · Escribir un libro de principio a fin](../classes/0367/README.md) | Plan de libro con índice provisional, metas semanales y primer tramo del borrador completado. | ✅ desarrollada |
-| 6 | [0368 · Disciplina de proyecto largo](../classes/0368/README.md) | Registro de dos semanas de escritura con horario, avance, obstáculos y un ajuste de rutina. | ✅ desarrollada |
-| 7 | [0369 · Estructuras complejas y experimentación](../classes/0369/README.md) | Un relato breve en estructura no lineal, con un esquema que explica su lógica. | ✅ desarrollada |
-| 8 | [0370 · Autoficción y escritura del yo](../classes/0370/README.md) | Texto de dos páginas del yo con nota sobre qué se inventó, qué se calló y por qué. | ✅ desarrollada |
-| 9 | [0371 · Escritura colaborativa y coescritura](../classes/0371/README.md) | Acuerdo de coescritura de una página con reparto de tareas, decisiones, créditos y salida. | ✅ desarrollada |
-| 10 | [0372 · Escribir para series y universos](../classes/0372/README.md) | Biblia de serie con personajes, cronología, reglas del mundo y esquema de tres entregas. | ✅ desarrollada |
-| 11 | [0373 · Intertextualidad, cita y apropiación](../classes/0373/README.md) | Texto propio con tres formas de intertexto señaladas y fuentes citadas correctamente. | ✅ desarrollada |
-| 12 | [0374 · Revisión profunda del manuscrito](../classes/0374/README.md) | Carpeta de revisión con mapa de capítulos, lista de problemas por capa y versión corregida. | ✅ desarrollada |
-| 13 | [0375 · Talleres, residencias y comunidades de escritores](../classes/0375/README.md) | Ficha comparativa de tres talleres o comunidades con criterios de elección y una decisión justificada. | ✅ desarrollada |
-| 14 | [0376 · Concursos, convocatorias y becas](../classes/0376/README.md) | Calendario anual de envíos con bases resumidas de cinco convocatorias y cláusulas de derechos señaladas. | ✅ desarrollada |
-| 15 | [0377 · Cómo leer y usar una devolución editorial](../classes/0377/README.md) | Tabla de una devolución real o simulada con comentario, problema de fondo, decisión y cambio. | ✅ desarrollada |
-| 16 | [0378 · Gestionar el rechazo](../classes/0378/README.md) | Registro de envíos con respuestas, aprendizajes y un protocolo personal para tras un rechazo. | ✅ desarrollada |
-| 17 | [0379 · Escribir carta de presentación y sinopsis](../classes/0379/README.md) | Carta de una página, sinopsis de una página y resumen de una frase, listos para enviar. | ✅ desarrollada |
-| 18 | [0380 · Proyecto: manuscrito de 30 páginas con carpeta de revisión](../classes/0380/README.md) | Manuscrito de treinta páginas más carpeta con versiones, revisión, devolución, carta, sinopsis y declaración de IA. | ✅ desarrollada |
+| 1 | [17.01 · Qué es la voz y cómo se encuentra](../classes/17/01/README.md) | Dos páginas propias analizadas con una lista de tus diez decisiones de voz más repetidas. | ✅ desarrollada |
+| 2 | [17.02 · Estilo: sintaxis, léxico y música de la prosa](../classes/17/02/README.md) | Un párrafo tuyo reescrito en tres versiones de ritmo distinto, con notas de lo que cambia. | ✅ desarrollada |
+| 3 | [17.03 · Influencias y diálogo con la tradición](../classes/17/03/README.md) | Mapa de cinco influencias con un rasgo concreto heredado y otro deliberadamente distinto en cada una. | ✅ desarrollada |
+| 4 | [17.04 · Obsesiones temáticas y proyecto de obra](../classes/17/04/README.md) | Memoria de proyecto de una página con temas, formas, extensión prevista y calendario realista. | ✅ desarrollada |
+| 5 | [17.05 · Escribir un libro de principio a fin](../classes/17/05/README.md) | Plan de libro con índice provisional, metas semanales y primer tramo del borrador completado. | ✅ desarrollada |
+| 6 | [17.06 · Disciplina de proyecto largo](../classes/17/06/README.md) | Registro de dos semanas de escritura con horario, avance, obstáculos y un ajuste de rutina. | ✅ desarrollada |
+| 7 | [17.07 · Estructuras complejas y experimentación](../classes/17/07/README.md) | Un relato breve en estructura no lineal, con un esquema que explica su lógica. | ✅ desarrollada |
+| 8 | [17.08 · Autoficción y escritura del yo](../classes/17/08/README.md) | Texto de dos páginas del yo con nota sobre qué se inventó, qué se calló y por qué. | ✅ desarrollada |
+| 9 | [17.09 · Escritura colaborativa y coescritura](../classes/17/09/README.md) | Acuerdo de coescritura de una página con reparto de tareas, decisiones, créditos y salida. | ✅ desarrollada |
+| 10 | [17.10 · Escribir para series y universos](../classes/17/10/README.md) | Biblia de serie con personajes, cronología, reglas del mundo y esquema de tres entregas. | ✅ desarrollada |
+| 11 | [17.11 · Intertextualidad, cita y apropiación](../classes/17/11/README.md) | Texto propio con tres formas de intertexto señaladas y fuentes citadas correctamente. | ✅ desarrollada |
+| 12 | [17.12 · Revisión profunda del manuscrito](../classes/17/12/README.md) | Carpeta de revisión con mapa de capítulos, lista de problemas por capa y versión corregida. | ✅ desarrollada |
+| 13 | [17.13 · Talleres, residencias y comunidades de escritores](../classes/17/13/README.md) | Ficha comparativa de tres talleres o comunidades con criterios de elección y una decisión justificada. | ✅ desarrollada |
+| 14 | [17.14 · Concursos, convocatorias y becas](../classes/17/14/README.md) | Calendario anual de envíos con bases resumidas de cinco convocatorias y cláusulas de derechos señaladas. | ✅ desarrollada |
+| 15 | [17.15 · Cómo leer y usar una devolución editorial](../classes/17/15/README.md) | Tabla de una devolución real o simulada con comentario, problema de fondo, decisión y cambio. | ✅ desarrollada |
+| 16 | [17.16 · Gestionar el rechazo](../classes/17/16/README.md) | Registro de envíos con respuestas, aprendizajes y un protocolo personal para tras un rechazo. | ✅ desarrollada |
+| 17 | [17.17 · Escribir carta de presentación y sinopsis](../classes/17/17/README.md) | Carta de una página, sinopsis de una página y resumen de una frase, listos para enviar. | ✅ desarrollada |
+| 18 | [17.18 · Proyecto: manuscrito de 30 páginas con carpeta de revisión](../classes/17/18/README.md) | Manuscrito de treinta páginas más carpeta con versiones, revisión, devolución, carta, sinopsis y declaración de IA. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
@@ -94,109 +94,109 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 Responde a la pregunta de qué hace que un texto suene a su autor. La idea central es que la voz no es una cualidad mística sino un patrón de decisiones: qué detalles se notan, qué distancia se toma, cuánta ironía o cuánta emoción se permite. Un ejemplo: dos personas describen la misma estación de tren, una enumera sonidos y la otra mide tiempos de espera; ya hay dos voces. Lo que suele costar es confundir voz con imitación o con rareza forzada. Se conecta con Estilo: sintaxis, léxico y música de la prosa y con Influencias y diálogo con la tradición, que bajan la idea a lo observable.
 
-**Evidencia:** Dos páginas propias analizadas con una lista de tus diez decisiones de voz más repetidas. · [Abrir la clase →](../classes/0363/README.md)
+**Evidencia:** Dos páginas propias analizadas con una lista de tus diez decisiones de voz más repetidas. · [Abrir la clase →](../classes/17/01/README.md)
 
 ### 02. Estilo: sintaxis, léxico y música de la prosa
 
 Responde a cómo se construye el estilo desde la frase. Explica la sintaxis (frases cortas o largas, subordinación, orden), el léxico (registro, precisión, repetición) y el ritmo que resulta de ambos al leer en voz alta. Un ejemplo breve: reescribir un párrafo uniendo tres frases cortas en una sola larga cambia la respiración y el tono, aunque el contenido sea idéntico. Cuesta porque el oído propio se acostumbra y deja de percibir sus tics. Se apoya en Lengua: gramática, ortografía y puntuación y en Semántica, pragmática y registro, y prepara Revisión profunda del manuscrito, donde el estilo se pule.
 
-**Evidencia:** Un párrafo tuyo reescrito en tres versiones de ritmo distinto, con notas de lo que cambia. · [Abrir la clase →](../classes/0364/README.md)
+**Evidencia:** Un párrafo tuyo reescrito en tres versiones de ritmo distinto, con notas de lo que cambia. · [Abrir la clase →](../classes/17/02/README.md)
 
 ### 03. Influencias y diálogo con la tradición
 
 Responde a la pregunta de qué debes a quienes leíste y cómo usarlo sin copiar. La idea central es que toda voz se forma en conversación: se identifican las influencias reales, se separa lo que se imita de lo que se transforma y se decide con quién se quiere discutir. Un ejemplo: quien admira la prosa seca de ciertos cuentistas puede analizar cómo logran economía y probar a trasladar ese principio a su propio tema. Lo difícil es distinguir homenaje de calco. Se vincula con Autores, obras y escuelas, con Literatura mundial y tradiciones y con Intertextualidad, cita y apropiación, que fija los límites.
 
-**Evidencia:** Mapa de cinco influencias con un rasgo concreto heredado y otro deliberadamente distinto en cada una. · [Abrir la clase →](../classes/0365/README.md)
+**Evidencia:** Mapa de cinco influencias con un rasgo concreto heredado y otro deliberadamente distinto en cada una. · [Abrir la clase →](../classes/17/03/README.md)
 
 ### 04. Obsesiones temáticas y proyecto de obra
 
 Responde a por qué vuelves una y otra vez a ciertos asuntos y cómo convertir eso en dirección. Se explica que las obsesiones (la familia, el territorio, la pérdida, el trabajo) son materia prima, y que un proyecto de obra ordena textos sueltos en un conjunto con sentido: un libro de cuentos, una trilogía, una línea de ensayos. Un ejemplo: tres cuentos sobre casas abandonadas pueden ser el núcleo de un volumen. Cuesta nombrar sin pudor lo que de verdad importa. Enlaza con Qué es la voz y cómo se encuentra y prepara Escribir un libro de principio a fin.
 
-**Evidencia:** Memoria de proyecto de una página con temas, formas, extensión prevista y calendario realista. · [Abrir la clase →](../classes/0366/README.md)
+**Evidencia:** Memoria de proyecto de una página con temas, formas, extensión prevista y calendario realista. · [Abrir la clase →](../classes/17/04/README.md)
 
 ### 05. Escribir un libro de principio a fin
 
 Responde a cómo se pasa de una idea a un manuscrito completo. La idea central es que un libro se termina por método: definir la promesa del libro, dividirlo en unidades, fijar una meta de avance y aceptar un primer borrador imperfecto. Un ejemplo: una novela corta de ochenta páginas se reparte en veinte escenas de cuatro páginas, y cada semana se cierra una. Lo que suele costar es llegar a la mitad, donde la idea inicial se agota. Se apoya en Narrativa, storytelling y personajes y se continúa en Disciplina de proyecto largo y en Revisión profunda del manuscrito.
 
-**Evidencia:** Plan de libro con índice provisional, metas semanales y primer tramo del borrador completado. · [Abrir la clase →](../classes/0367/README.md)
+**Evidencia:** Plan de libro con índice provisional, metas semanales y primer tramo del borrador completado. · [Abrir la clase →](../classes/17/05/README.md)
 
 ### 06. Disciplina de proyecto largo
 
 Responde a cómo se sostiene un proyecto durante meses sin depender del ánimo. Se trabajan rutinas, bloques de tiempo protegidos, registro de palabras o páginas, descansos planificados y manejo del bloqueo y de la comparación con otros. Un ejemplo: una autora que trabaja de día fija cuarenta minutos antes del empleo y anota cada sesión, de modo que ve el avance aun en semanas flojas. Cuesta porque la disciplina rígida se rompe y la flexible se diluye; hay que encontrar un punto propio. Se une a Oficio de escribir y alimenta Escribir un libro de principio a fin y Talleres, residencias y comunidades de escritores.
 
-**Evidencia:** Registro de dos semanas de escritura con horario, avance, obstáculos y un ajuste de rutina. · [Abrir la clase →](../classes/0368/README.md)
+**Evidencia:** Registro de dos semanas de escritura con horario, avance, obstáculos y un ajuste de rutina. · [Abrir la clase →](../classes/17/06/README.md)
 
 ### 07. Estructuras complejas y experimentación
 
 Responde a cuándo y cómo conviene romper la narración lineal. Se estudian estructuras fragmentarias, corales, epistolares, con saltos temporales o con múltiples voces, y se pregunta qué gana la historia con cada una. Un ejemplo: contar un duelo en capítulos que retroceden desde el funeral hasta la última conversación enfatiza lo que se perdió. Lo difícil es que el experimento no deje al lector sin guía; toda complejidad necesita una lógica legible. Se relaciona con Narrativa, storytelling y personajes, con Poesía y antipoesía y con Estilo: sintaxis, léxico y música de la prosa, y conduce a Autoficción y escritura del yo.
 
-**Evidencia:** Un relato breve en estructura no lineal, con un esquema que explica su lógica. · [Abrir la clase →](../classes/0369/README.md)
+**Evidencia:** Un relato breve en estructura no lineal, con un esquema que explica su lógica. · [Abrir la clase →](../classes/17/07/README.md)
 
 ### 08. Autoficción y escritura del yo
 
 Responde a cómo se escribe desde la propia vida sin traicionar a nadie ni a la verdad literaria. Distingue memoria, autobiografía, autoficción y ficción inspirada en hechos reales, y analiza el pacto que cada una propone al lector. Un ejemplo: contar una discusión familiar cambiando nombres y fusionando dos personajes plantea un problema ético y de forma a la vez. Cuesta porque la cercanía emocional vuelve ciego el juicio sobre el texto. Se conecta con Artículos, ensayo y no ficción, con Obsesiones temáticas y proyecto de obra y con Propiedad intelectual y derechos en lo que toca a privacidad, honra y personas reales.
 
-**Evidencia:** Texto de dos páginas del yo con nota sobre qué se inventó, qué se calló y por qué. · [Abrir la clase →](../classes/0370/README.md)
+**Evidencia:** Texto de dos páginas del yo con nota sobre qué se inventó, qué se calló y por qué. · [Abrir la clase →](../classes/17/08/README.md)
 
 ### 09. Escritura colaborativa y coescritura
 
 Responde a cómo escribir con otra persona sin que el texto pierda unidad ni la relación se rompa. Se tratan los modelos de colaboración (a cuatro manos, por capítulos alternados, con un editor-guionista), los acuerdos previos sobre voz, decisiones y autoría, y la gestión de desacuerdos. Un ejemplo: dos autores acuerdan que uno escribe el primer borrador y el otro lo reescribe, con una hoja de estilo común. Cuesta porque los conflictos suelen ser de ego y no de texto. Se enlaza con Escribir para series y universos, con Propiedad intelectual y derechos (contratos de coautoría) y con Qué es la voz y cómo se encuentra.
 
-**Evidencia:** Acuerdo de coescritura de una página con reparto de tareas, decisiones, créditos y salida. · [Abrir la clase →](../classes/0371/README.md)
+**Evidencia:** Acuerdo de coescritura de una página con reparto de tareas, decisiones, créditos y salida. · [Abrir la clase →](../classes/17/09/README.md)
 
 ### 10. Escribir para series y universos
 
 Responde a qué cambia cuando una historia se extiende en varios libros o en un mundo compartido. Se estudian la biblia de serie, la continuidad, el control de la información que el lector ya tiene y el equilibrio entre cada entrega autónoma y el arco general. Un ejemplo: una saga policial mantiene personajes fijos, pero cada novela resuelve un caso distinto. Lo difícil es la coherencia a lo largo de años, y no contradecirse con detalles olvidados. Se apoya en Narrativa, storytelling y personajes y en Géneros y tipos de libros, y se vincula con Adaptación, transmedia y narrativa multiformato, donde los universos viajan a otros medios.
 
-**Evidencia:** Biblia de serie con personajes, cronología, reglas del mundo y esquema de tres entregas. · [Abrir la clase →](../classes/0372/README.md)
+**Evidencia:** Biblia de serie con personajes, cronología, reglas del mundo y esquema de tres entregas. · [Abrir la clase →](../classes/17/10/README.md)
 
 ### 11. Intertextualidad, cita y apropiación
 
 Responde a cómo se dialoga con otros textos de manera legítima. Distingue la alusión, la cita, la parodia, el pastiche, la reescritura y el plagio, y explica por qué la frontera depende de la intención, del grado de transformación y de la ley aplicable; no es asesoría legal. Un ejemplo: reescribir un mito desde el punto de vista de un personaje secundario es una tradición; copiar páginas sin atribución no lo es. Cuesta decidir cuándo una referencia se vuelve dependencia. Se enlaza con Influencias y diálogo con la tradición, con Propiedad intelectual y derechos y con Intertextualidad y teoría del canon.
 
-**Evidencia:** Texto propio con tres formas de intertexto señaladas y fuentes citadas correctamente. · [Abrir la clase →](../classes/0373/README.md)
+**Evidencia:** Texto propio con tres formas de intertexto señaladas y fuentes citadas correctamente. · [Abrir la clase →](../classes/17/11/README.md)
 
 ### 12. Revisión profunda del manuscrito
 
 Responde a cómo se revisa un libro completo, por capas, sin perderse en el detalle. Propone ir de lo grande a lo pequeño: estructura y ritmo global, personajes y coherencia, escena por escena, frase por frase y, por último, errores de lengua. Un ejemplo: antes de pulir una frase se comprueba si el capítulo entero es necesario; si no lo es, la frase no merece el esfuerzo. Cuesta soltar texto querido y revisar con distancia, por lo que se recomienda dejar reposar el manuscrito. Se apoya en Escribir un libro de principio a fin y prepara Cómo leer y usar una devolución editorial y Corrección y edición profesional.
 
-**Evidencia:** Carpeta de revisión con mapa de capítulos, lista de problemas por capa y versión corregida. · [Abrir la clase →](../classes/0374/README.md)
+**Evidencia:** Carpeta de revisión con mapa de capítulos, lista de problemas por capa y versión corregida. · [Abrir la clase →](../classes/17/12/README.md)
 
 ### 13. Talleres, residencias y comunidades de escritores
 
 Responde a cuándo y cómo conviene escribir en compañía. Se comparan talleres presenciales o en línea, residencias, clubes y comunidades, con sus ventajas (lectores atentos, plazos, red) y sus riesgos (dependencia, homogeneización de estilos, críticas poco rigurosas). Un ejemplo: un grupo pequeño que se reúne cada dos semanas y entrega textos con una pregunta concreta rinde más que uno que solo comenta impresiones. Cuesta dar y recibir lectura sin defenderse. Se enlaza con Disciplina de proyecto largo y con Cómo leer y usar una devolución editorial; las condiciones de cada programa conviene verificarlas.
 
-**Evidencia:** Ficha comparativa de tres talleres o comunidades con criterios de elección y una decisión justificada. · [Abrir la clase →](../classes/0375/README.md)
+**Evidencia:** Ficha comparativa de tres talleres o comunidades con criterios de elección y una decisión justificada. · [Abrir la clase →](../classes/17/13/README.md)
 
 ### 14. Concursos, convocatorias y becas
 
 Responde a cómo se participa en certámenes, convocatorias y becas de manera informada. Se aprende a leer las bases (género, extensión, inéditos, plazos, derechos cedidos, jurado), a preparar el material y a llevar un calendario de envíos. Un ejemplo: una convocatoria que pide obra inédita y cede derechos de primera edición exige comprobar compatibilidad con otras presentaciones. Cuesta leer con cuidado las cláusulas y aceptar que la mayoría de los envíos no resulta seleccionada. Se une a Autor profesional y negocio y a Propiedad intelectual y derechos; las bases cambian, por lo que se debe verificar vigencia.
 
-**Evidencia:** Calendario anual de envíos con bases resumidas de cinco convocatorias y cláusulas de derechos señaladas. · [Abrir la clase →](../classes/0376/README.md)
+**Evidencia:** Calendario anual de envíos con bases resumidas de cinco convocatorias y cláusulas de derechos señaladas. · [Abrir la clase →](../classes/17/14/README.md)
 
 ### 15. Cómo leer y usar una devolución editorial
 
 Responde a qué hacer con los comentarios de un lector profesional, un editor o un jurado. Enseña a separar descripción, interpretación y propuesta, a detectar el problema que hay detrás de una sugerencia concreta y a decidir qué atender y qué no. Un ejemplo: la nota «el segundo acto se arrastra» puede indicar exceso de escenas repetidas, no necesariamente cortar el acto. Cuesta mantener la calma y no leer cada comentario como juicio sobre uno mismo. Se apoya en Revisión profunda del manuscrito y en Corrección y edición profesional, y se complementa con Gestionar el rechazo.
 
-**Evidencia:** Tabla de una devolución real o simulada con comentario, problema de fondo, decisión y cambio. · [Abrir la clase →](../classes/0377/README.md)
+**Evidencia:** Tabla de una devolución real o simulada con comentario, problema de fondo, decisión y cambio. · [Abrir la clase →](../classes/17/15/README.md)
 
 ### 16. Gestionar el rechazo
 
 Responde a cómo seguir escribiendo y enviando después de un no. La idea central es que el rechazo es información incompleta y parte normal del circuito: puede deberse al texto, al momento, a la línea de la editorial o a la lectura de una sola persona. Un ejemplo: un autor lleva un registro de envíos, espera un plazo prudente, analiza si hubo comentarios y ajusta lo que corresponda antes del siguiente. Cuesta separar el valor personal del resultado. Se vincula con Cómo leer y usar una devolución editorial, con Disciplina de proyecto largo y con Concursos, convocatorias y becas.
 
-**Evidencia:** Registro de envíos con respuestas, aprendizajes y un protocolo personal para tras un rechazo. · [Abrir la clase →](../classes/0378/README.md)
+**Evidencia:** Registro de envíos con respuestas, aprendizajes y un protocolo personal para tras un rechazo. · [Abrir la clase →](../classes/17/16/README.md)
 
 ### 17. Escribir carta de presentación y sinopsis
 
 Responde a cómo se presenta un manuscrito a quien no te conoce. Explica la carta (quién eres, qué envías, por qué a esa editorial o agente), la sinopsis (qué ocurre, incluido el final, en pocas líneas) y el resumen de una frase que sirve de gancho. Un ejemplo: una sinopsis de una página cuenta la historia en presente, sin adjetivos de elogio, y deja clara la tensión central. Cuesta resumir sin trivializar y sin vender de más. Se relaciona con Concursos, convocatorias y becas, con Autor profesional y negocio y con Narrativa, storytelling y personajes; las normas de envío varían, así que se verifican.
 
-**Evidencia:** Carta de una página, sinopsis de una página y resumen de una frase, listos para enviar. · [Abrir la clase →](../classes/0379/README.md)
+**Evidencia:** Carta de una página, sinopsis de una página y resumen de una frase, listos para enviar. · [Abrir la clase →](../classes/17/17/README.md)
 
 ### 18. Proyecto: manuscrito de 30 páginas con carpeta de revisión
 
 Es la entrega final del bloque. Consiste en un manuscrito propio de treinta páginas, ya revisado en varias capas, acompañado de una carpeta que documenta el proceso: memoria de proyecto, versiones, notas de revisión, devolución de al menos una lectora o lector, decisiones tomadas, declaración de uso de IA y carta con sinopsis. Criterio de aceptación: el texto muestra una voz reconocible y coherente, la carpeta evidencia revisión por capas y se justifica cada cambio importante. Integra todas las clases anteriores y prepara el paso a Corrección y edición profesional.
 
-**Evidencia:** Manuscrito de treinta páginas más carpeta con versiones, revisión, devolución, carta, sinopsis y declaración de IA. · [Abrir la clase →](../classes/0380/README.md)
+**Evidencia:** Manuscrito de treinta páginas más carpeta con versiones, revisión, devolución, carta, sinopsis y declaración de IA. · [Abrir la clase →](../classes/17/18/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

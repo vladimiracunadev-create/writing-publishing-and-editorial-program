@@ -67,20 +67,20 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [1053 · Ética editorial: principios](../classes/1053/README.md) | Análisis de un caso con principios en conflicto, decisión y justificación | 📝 ficha (por desarrollar) |
-| 2 | [1054 · Integridad académica y autoría](../classes/1054/README.md) | Tabla de contribuciones de un libro colectivo con criterio de autoría aplicado | 📝 ficha (por desarrollar) |
-| 3 | [1055 · Representación, diversidad e inclusión](../classes/1055/README.md) | Auditoría de un catálogo o colección con criterios, resultados y acciones propuestas | 📝 ficha (por desarrollar) |
-| 4 | [1056 · Sensibilidad cultural y lectores sensibles](../classes/1056/README.md) | Informe de lectura sensible con observaciones, justificación y decisión de la editorial | 📝 ficha (por desarrollar) |
-| 5 | [1057 · Censura, autocensura y libertad de expresión](../classes/1057/README.md) | Registro de un caso con riesgos, alternativas y decisión motivada | 📝 ficha (por desarrollar) |
-| 6 | [1058 · Conflictos de interés](../classes/1058/README.md) | Registro de intereses de un equipo editorial con medidas de gestión | 📝 ficha (por desarrollar) |
-| 7 | [1059 · Transparencia y trato con autores](../classes/1059/README.md) | Carta de condiciones a una persona autora con plazos, costos y derechos en lenguaje claro | 📝 ficha (por desarrollar) |
-| 8 | [1060 · Transparencia en el uso de IA](../classes/1060/README.md) | Declaración de uso de IA completa de un proyecto con tareas, supervisión y datos | 📝 ficha (por desarrollar) |
-| 9 | [1061 · Sostenibilidad ambiental del libro](../classes/1061/README.md) | Ficha de impacto de un libro con decisiones de papel, tiraje y logística justificadas | 📝 ficha (por desarrollar) |
-| 10 | [1062 · Condiciones laborales en la cadena editorial](../classes/1062/README.md) | Modelo de carta de encargo con tarifa, plazo, derechos y crédito | 📝 ficha (por desarrollar) |
-| 11 | [1063 · Bibliodiversidad y pluralidad editorial](../classes/1063/README.md) | Análisis de variedad de un catálogo o escaparate con datos y conclusiones prudentes | 📝 ficha (por desarrollar) |
-| 12 | [1064 · Lenguas minoritarias y pueblos originarios en edición](../classes/1064/README.md) | Protocolo de colaboración con una comunidad con consentimiento, autoría y aprobación | 📝 ficha (por desarrollar) |
-| 13 | [1065 · Gestión de errores y rectificación pública](../classes/1065/README.md) | Protocolo de rectificación con niveles de gravedad, responsables y modelo de aviso | 📝 ficha (por desarrollar) |
-| 14 | [1066 · Política institucional de ética editorial](../classes/1066/README.md) | Política de ética editorial de una editorial ficticia con procedimientos y responsables | 📝 ficha (por desarrollar) |
+| 1 | [48.01 · Ética editorial: principios](../classes/48/01/README.md) | Análisis de un caso con principios en conflicto, decisión y justificación | 📝 ficha (por desarrollar) |
+| 2 | [48.02 · Integridad académica y autoría](../classes/48/02/README.md) | Tabla de contribuciones de un libro colectivo con criterio de autoría aplicado | 📝 ficha (por desarrollar) |
+| 3 | [48.03 · Representación, diversidad e inclusión](../classes/48/03/README.md) | Auditoría de un catálogo o colección con criterios, resultados y acciones propuestas | 📝 ficha (por desarrollar) |
+| 4 | [48.04 · Sensibilidad cultural y lectores sensibles](../classes/48/04/README.md) | Informe de lectura sensible con observaciones, justificación y decisión de la editorial | 📝 ficha (por desarrollar) |
+| 5 | [48.05 · Censura, autocensura y libertad de expresión](../classes/48/05/README.md) | Registro de un caso con riesgos, alternativas y decisión motivada | 📝 ficha (por desarrollar) |
+| 6 | [48.06 · Conflictos de interés](../classes/48/06/README.md) | Registro de intereses de un equipo editorial con medidas de gestión | 📝 ficha (por desarrollar) |
+| 7 | [48.07 · Transparencia y trato con autores](../classes/48/07/README.md) | Carta de condiciones a una persona autora con plazos, costos y derechos en lenguaje claro | 📝 ficha (por desarrollar) |
+| 8 | [48.08 · Transparencia en el uso de IA](../classes/48/08/README.md) | Declaración de uso de IA completa de un proyecto con tareas, supervisión y datos | 📝 ficha (por desarrollar) |
+| 9 | [48.09 · Sostenibilidad ambiental del libro](../classes/48/09/README.md) | Ficha de impacto de un libro con decisiones de papel, tiraje y logística justificadas | 📝 ficha (por desarrollar) |
+| 10 | [48.10 · Condiciones laborales en la cadena editorial](../classes/48/10/README.md) | Modelo de carta de encargo con tarifa, plazo, derechos y crédito | 📝 ficha (por desarrollar) |
+| 11 | [48.11 · Bibliodiversidad y pluralidad editorial](../classes/48/11/README.md) | Análisis de variedad de un catálogo o escaparate con datos y conclusiones prudentes | 📝 ficha (por desarrollar) |
+| 12 | [48.12 · Lenguas minoritarias y pueblos originarios en edición](../classes/48/12/README.md) | Protocolo de colaboración con una comunidad con consentimiento, autoría y aprobación | 📝 ficha (por desarrollar) |
+| 13 | [48.13 · Gestión de errores y rectificación pública](../classes/48/13/README.md) | Protocolo de rectificación con niveles de gravedad, responsables y modelo de aviso | 📝 ficha (por desarrollar) |
+| 14 | [48.14 · Política institucional de ética editorial](../classes/48/14/README.md) | Política de ética editorial de una editorial ficticia con procedimientos y responsables | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -90,85 +90,85 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Qué obliga a una persona o una editorial a actuar bien, más allá de lo que la ley exige? La clase presenta principios como veracidad, respeto a las personas, independencia, transparencia, responsabilidad y cuidado del lector, y cómo se traducen en decisiones. Ejemplo: decidir si se publica un testimonio con riesgo para terceros. Cuesta cuando dos principios chocan, por ejemplo libertad de expresión y daño. No ofrece fórmula, sino método de razonamiento. Es la base de Integridad académica y autoría, Conflictos de interés y Política institucional de ética editorial.
 
-**Evidencia:** Análisis de un caso con principios en conflicto, decisión y justificación · [Abrir la clase →](../classes/1053/README.md)
+**Evidencia:** Análisis de un caso con principios en conflicto, decisión y justificación · [Abrir la clase →](../classes/48/01/README.md)
 
 ### 02. Integridad académica y autoría
 
 ¿Quién figura como autor y por qué? La clase trata plagio, autoplagio, fabricación de datos, autoría fantasma y de cortesía, y los criterios de autoría usados en publicaciones académicas. Explica cómo se detectan problemas y qué hace una editorial ante sospecha. Ejemplo: una persona que aporta datos pero no redacta, y cómo se reconoce su contribución. Cuesta distinguir cita legítima de apropiación. Se apoya en Revisión por pares de la parte científica y en Derechos morales y patrimoniales, y se completa con Gestión de errores y rectificación pública y Transparencia en el uso de IA.
 
-**Evidencia:** Tabla de contribuciones de un libro colectivo con criterio de autoría aplicado · [Abrir la clase →](../classes/1054/README.md)
+**Evidencia:** Tabla de contribuciones de un libro colectivo con criterio de autoría aplicado · [Abrir la clase →](../classes/48/02/README.md)
 
 ### 03. Representación, diversidad e inclusión
 
 ¿Quién aparece en los libros y cómo? La clase examina qué voces se publican, cómo se representan personas y colectivos y qué sesgos tiene el propio catálogo. Propone revisar autoría, personajes, imágenes y equipos editoriales con criterios explícitos, sin cuotas simplistas ni estereotipos. Ejemplo: auditar un catálogo por género, origen y temas. Cuesta pasar de la buena intención a la medición honesta. Hay debate sobre métodos. Se une a Sensibilidad cultural y lectores sensibles, a Bibliodiversidad y pluralidad editorial y a Personaje y casting en el guion.
 
-**Evidencia:** Auditoría de un catálogo o colección con criterios, resultados y acciones propuestas · [Abrir la clase →](../classes/1055/README.md)
+**Evidencia:** Auditoría de un catálogo o colección con criterios, resultados y acciones propuestas · [Abrir la clase →](../classes/48/03/README.md)
 
 ### 04. Sensibilidad cultural y lectores sensibles
 
 ¿Cómo se revisa un texto sobre una experiencia que quien escribe no vive? Los lectores sensibles aportan una lectura informada sobre cómo un texto puede representar, o dañar, a un colectivo. La clase explica su función, su remuneración, sus límites y su relación con la autonomía de la autoría. Ejemplo: señalar un estereotipo y proponer alternativas sin imponer una. Cuesta que no se convierta en censura ni en trámite. Es un tema debatido. Se une a Representación, diversidad e inclusión, a Censura, autocensura y libertad de expresión y a Lenguas minoritarias y pueblos originarios en edición.
 
-**Evidencia:** Informe de lectura sensible con observaciones, justificación y decisión de la editorial · [Abrir la clase →](../classes/1056/README.md)
+**Evidencia:** Informe de lectura sensible con observaciones, justificación y decisión de la editorial · [Abrir la clase →](../classes/48/04/README.md)
 
 ### 05. Censura, autocensura y libertad de expresión
 
 ¿Qué límites tiene lo que se publica y quién los pone? La clase distingue censura estatal, presión privada y autocensura editorial o de autoría, y repasa criterios habituales de límite, como la protección de la intimidad, la incitación a la violencia o la difamación, que dependen de cada país. Ejemplo: decidir qué hacer ante una amenaza de demanda. Cuesta separar prudencia de miedo. No es asesoría legal. Se vincula con Ética editorial: principios, con Sensibilidad cultural y lectores sensibles y con Gestión de errores y rectificación pública.
 
-**Evidencia:** Registro de un caso con riesgos, alternativas y decisión motivada · [Abrir la clase →](../classes/1057/README.md)
+**Evidencia:** Registro de un caso con riesgos, alternativas y decisión motivada · [Abrir la clase →](../classes/48/05/README.md)
 
 ### 06. Conflictos de interés
 
 ¿Qué pasa cuando quien decide tiene un interés propio? Un conflicto de interés existe cuando una relación o beneficio puede influir en un juicio profesional, aunque nadie actúe mal. La clase enseña a identificarlos, declararlos y gestionarlos: abstención, revisión independiente, separación de funciones. Ejemplo: una persona que dirige una colección y publica en ella. Cuesta aceptar que declarar no equivale a culpa. Se une a Transparencia y trato con autores, a Edición institucional y corporativa y a Integridad académica y autoría.
 
-**Evidencia:** Registro de intereses de un equipo editorial con medidas de gestión · [Abrir la clase →](../classes/1058/README.md)
+**Evidencia:** Registro de intereses de un equipo editorial con medidas de gestión · [Abrir la clase →](../classes/48/06/README.md)
 
 ### 07. Transparencia y trato con autores
 
 ¿Qué debe saber una persona que publica contigo? Condiciones del contrato, calendario, costos, liquidaciones, uso de su obra, cambios al texto y alcance de la promoción. La clase enseña a comunicar con claridad, evitar promesas vacías y reconocer prácticas abusivas, como cobros opacos o presión para renunciar a derechos. Ejemplo: una carta de condiciones comprensible. Cuesta equilibrar entusiasmo y honestidad. No es asesoría legal. Se une a Conflictos de interés y a Propiedad intelectual y derechos, y a Autor profesional y negocio.
 
-**Evidencia:** Carta de condiciones a una persona autora con plazos, costos y derechos en lenguaje claro · [Abrir la clase →](../classes/1059/README.md)
+**Evidencia:** Carta de condiciones a una persona autora con plazos, costos y derechos en lenguaje claro · [Abrir la clase →](../classes/48/07/README.md)
 
 ### 08. Transparencia en el uso de IA
 
 ¿Cómo se informa que se usó inteligencia artificial? La clase propone declarar qué herramienta se usó, para qué tarea, con qué supervisión humana y qué datos se compartieron. Distingue asistencia, generación y análisis, y trata riesgos de errores, sesgos, confidencialidad y derechos. Ejemplo: usar la declaración de uso de IA del repositorio en un capítulo. Cuesta definir un umbral razonable. Las políticas de plataformas y editoriales cambian y deben verificarse. Se une a la parte IA aplicada al ecosistema editorial, a Integridad académica y autoría y a Transparencia y trato con autores.
 
-**Evidencia:** Declaración de uso de IA completa de un proyecto con tareas, supervisión y datos · [Abrir la clase →](../classes/1060/README.md)
+**Evidencia:** Declaración de uso de IA completa de un proyecto con tareas, supervisión y datos · [Abrir la clase →](../classes/48/08/README.md)
 
 ### 09. Sostenibilidad ambiental del libro
 
 ¿Cuál es el impacto ambiental de un libro y cómo se reduce? Papel, tintas, transporte, devoluciones y desperdicio de ejemplares impactan; lo digital también tiene costos de energía. La clase enseña a preguntar por origen del papel, certificaciones, tirajes ajustados, impresión bajo demanda y logística. Ejemplo: comparar dos opciones de producción con criterios declarados. Cuesta comparar con datos fiables y evitar afirmaciones vagas. Las certificaciones y cifras deben verificarse. Se vincula con Tipografía, diseño y producción física, con Cadena de suministro, distribución y ventas y con Costos de producción de un libro.
 
-**Evidencia:** Ficha de impacto de un libro con decisiones de papel, tiraje y logística justificadas · [Abrir la clase →](../classes/1061/README.md)
+**Evidencia:** Ficha de impacto de un libro con decisiones de papel, tiraje y logística justificadas · [Abrir la clase →](../classes/48/09/README.md)
 
 ### 10. Condiciones laborales en la cadena editorial
 
 ¿Quién trabaja en la cadena del libro y en qué condiciones? Traductoras, correctoras, ilustradores, diseñadoras y editores externos suelen ser freelance; las condiciones incluyen tarifas, plazos, derechos y estabilidad. La clase analiza prácticas justas: cartas de encargo, pago puntual, plazos razonables y créditos. Ejemplo: revisar un encargo con plazo imposible. Cuesta ajustar presupuestos. Las normas laborales y tarifas dependen del país. Se une a Ética en el set y la sala de ensayo, a Transparencia y trato con autores y a La editorial como empresa.
 
-**Evidencia:** Modelo de carta de encargo con tarifa, plazo, derechos y crédito · [Abrir la clase →](../classes/1062/README.md)
+**Evidencia:** Modelo de carta de encargo con tarifa, plazo, derechos y crédito · [Abrir la clase →](../classes/48/10/README.md)
 
 ### 11. Bibliodiversidad y pluralidad editorial
 
 ¿Qué se pierde cuando el mercado se concentra? La bibliodiversidad se refiere a la variedad de títulos, voces, temas, lenguas y editoriales disponibles. La clase examina concentración, algoritmos, visibilidad de editoriales independientes y políticas públicas, sin tratar la concentración como mala por definición. Ejemplo: analizar qué porcentaje de un escaparate procede de pocos grupos, con datos declarados. Cuesta medirla. Se une a Panorama de la industria editorial, a Representación, diversidad e inclusión y a Lenguas minoritarias y pueblos originarios en edición.
 
-**Evidencia:** Análisis de variedad de un catálogo o escaparate con datos y conclusiones prudentes · [Abrir la clase →](../classes/1063/README.md)
+**Evidencia:** Análisis de variedad de un catálogo o escaparate con datos y conclusiones prudentes · [Abrir la clase →](../classes/48/11/README.md)
 
 ### 12. Lenguas minoritarias y pueblos originarios en edición
 
 ¿Cómo se publica con respeto en lenguas con pocas hablantes? Implica trabajar con comunidades, reconocer autoría colectiva, tratar el consentimiento y la propiedad de saberes tradicionales y cuidar la ortografía y los sistemas de escritura. La clase explica modelos de colaboración y los riesgos de extractivismo cultural. Ejemplo: acordar con una comunidad quién aprueba la versión final. Cuesta la falta de normas ortográficas comunes. Se vincula con Lenguas originarias de la parte de historia del lenguaje, con Sensibilidad cultural y lectores sensibles y con Edición de mapas, atlas y cartografía.
 
-**Evidencia:** Protocolo de colaboración con una comunidad con consentimiento, autoría y aprobación · [Abrir la clase →](../classes/1064/README.md)
+**Evidencia:** Protocolo de colaboración con una comunidad con consentimiento, autoría y aprobación · [Abrir la clase →](../classes/48/12/README.md)
 
 ### 13. Gestión de errores y rectificación pública
 
 ¿Qué se hace cuando una publicación contiene un error? La clase distingue errata, error de hecho y problema grave, y describe pasos: reconocer, corregir, informar a quien se vio afectado, anotar la versión y prevenir. Ejemplo: una fe de erratas en una edición digital con fecha y descripción del cambio. Cuesta superar el miedo a reconocer. La rectificación puede tener efectos legales y depende del país. Se une a Integridad académica y autoría, a Censura, autocensura y libertad de expresión y a Política institucional de ética editorial.
 
-**Evidencia:** Protocolo de rectificación con niveles de gravedad, responsables y modelo de aviso · [Abrir la clase →](../classes/1065/README.md)
+**Evidencia:** Protocolo de rectificación con niveles de gravedad, responsables y modelo de aviso · [Abrir la clase →](../classes/48/13/README.md)
 
 ### 14. Política institucional de ética editorial
 
 ¿Cómo se convierte la ética en práctica del equipo? Una política institucional recoge principios, procedimientos y responsables: declaración de conflictos, uso de IA, trato con autores, representación, sostenibilidad, condiciones laborales y rectificación. La clase enseña a redactarla, difundirla, formar al equipo y revisarla. Criterio de aceptación: es breve, aplicable, asigna responsables y fija un procedimiento de queja. Ejemplo: un documento de tres páginas con anexos. Cuesta que no quede como adorno. Integra todas las clases de la parte y se usa en el portafolio final.
 
-**Evidencia:** Política de ética editorial de una editorial ficticia con procedimientos y responsables · [Abrir la clase →](../classes/1066/README.md)
+**Evidencia:** Política de ética editorial de una editorial ficticia con procedimientos y responsables · [Abrir la clase →](../classes/48/14/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

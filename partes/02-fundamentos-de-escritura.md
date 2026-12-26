@@ -66,22 +66,22 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0015 · Por qué escribir y para quién](../classes/0015/README.md) | Ficha con tres textos propios, su propósito y su lector previsto | ✅ desarrollada |
-| 2 | [0016 · Hábito de escritura y rutinas sostenibles](../classes/0016/README.md) | Plan de rutina semanal y registro de dos semanas de práctica | ✅ desarrollada |
-| 3 | [0017 · Escritura libre, borrador y versión](../classes/0017/README.md) | Un texto en sus tres estados: escritura libre, borrador y versión | ✅ desarrollada |
-| 4 | [0018 · Proceso de escritura: planificar, escribir, revisar](../classes/0018/README.md) | Mapa personal del proceso aplicado a un texto real de una página | ✅ desarrollada |
-| 5 | [0019 · La frase, el párrafo y el texto](../classes/0019/README.md) | Tres párrafos de una sola idea cada uno, con su frase tema marcada | ✅ desarrollada |
-| 6 | [0020 · Claridad, concisión y precisión](../classes/0020/README.md) | Un párrafo de 150 palabras reducido con la lista de cambios justificados | ✅ desarrollada |
-| 7 | [0021 · Tono, registro y destinatario](../classes/0021/README.md) | El mismo mensaje reescrito para tres destinatarios con el registro justificado | ✅ desarrollada |
-| 8 | [0022 · Tipos de texto: narrar, describir, exponer, argumentar](../classes/0022/README.md) | Cuatro textos breves sobre un mismo tema, uno por cada modo | ✅ desarrollada |
-| 9 | [0023 · Bloqueo de escritor y cómo trabajarlo](../classes/0023/README.md) | Protocolo personal de tres pasos para desbloquearte, probado una vez | ✅ desarrollada |
-| 10 | [0024 · Escritura a mano y escritura digital](../classes/0024/README.md) | Registro comparativo de la misma tarea hecha a mano y en pantalla | ✅ desarrollada |
-| 11 | [0025 · Copiar, imitar y transformar: aprendizaje por modelos](../classes/0025/README.md) | Un modelo copiado, una imitación y una transformación, con la fuente citada | ✅ desarrollada |
-| 12 | [0026 · Reescritura como método](../classes/0026/README.md) | Una pieza reescrita en tres pasadas, con cada versión guardada | ✅ desarrollada |
-| 13 | [0027 · Feedback: pedirlo, recibirlo y usarlo](../classes/0027/README.md) | Hoja de feedback con tres preguntas, respuestas recibidas y decisiones tomadas | ✅ desarrollada |
-| 14 | [0028 · Portafolio inicial de escritura](../classes/0028/README.md) | Portafolio con cuatro piezas, sus versiones y una reflexión por pieza | ✅ desarrollada |
-| 15 | [0029 · Ética básica: autoría, citas y plagio](../classes/0029/README.md) | Ficha de fuentes con citas correctas y declaración de uso de ayudas | ✅ desarrollada |
-| 16 | [0030 · Proyecto: texto breve con tres versiones](../classes/0030/README.md) | Tres versiones fechadas, registro de cambios y reflexión final de una página | ✅ desarrollada |
+| 1 | [02.01 · Por qué escribir y para quién](../classes/02/01/README.md) | Ficha con tres textos propios, su propósito y su lector previsto | ✅ desarrollada |
+| 2 | [02.02 · Hábito de escritura y rutinas sostenibles](../classes/02/02/README.md) | Plan de rutina semanal y registro de dos semanas de práctica | ✅ desarrollada |
+| 3 | [02.03 · Escritura libre, borrador y versión](../classes/02/03/README.md) | Un texto en sus tres estados: escritura libre, borrador y versión | ✅ desarrollada |
+| 4 | [02.04 · Proceso de escritura: planificar, escribir, revisar](../classes/02/04/README.md) | Mapa personal del proceso aplicado a un texto real de una página | ✅ desarrollada |
+| 5 | [02.05 · La frase, el párrafo y el texto](../classes/02/05/README.md) | Tres párrafos de una sola idea cada uno, con su frase tema marcada | ✅ desarrollada |
+| 6 | [02.06 · Claridad, concisión y precisión](../classes/02/06/README.md) | Un párrafo de 150 palabras reducido con la lista de cambios justificados | ✅ desarrollada |
+| 7 | [02.07 · Tono, registro y destinatario](../classes/02/07/README.md) | El mismo mensaje reescrito para tres destinatarios con el registro justificado | ✅ desarrollada |
+| 8 | [02.08 · Tipos de texto: narrar, describir, exponer, argumentar](../classes/02/08/README.md) | Cuatro textos breves sobre un mismo tema, uno por cada modo | ✅ desarrollada |
+| 9 | [02.09 · Bloqueo de escritor y cómo trabajarlo](../classes/02/09/README.md) | Protocolo personal de tres pasos para desbloquearte, probado una vez | ✅ desarrollada |
+| 10 | [02.10 · Escritura a mano y escritura digital](../classes/02/10/README.md) | Registro comparativo de la misma tarea hecha a mano y en pantalla | ✅ desarrollada |
+| 11 | [02.11 · Copiar, imitar y transformar: aprendizaje por modelos](../classes/02/11/README.md) | Un modelo copiado, una imitación y una transformación, con la fuente citada | ✅ desarrollada |
+| 12 | [02.12 · Reescritura como método](../classes/02/12/README.md) | Una pieza reescrita en tres pasadas, con cada versión guardada | ✅ desarrollada |
+| 13 | [02.13 · Feedback: pedirlo, recibirlo y usarlo](../classes/02/13/README.md) | Hoja de feedback con tres preguntas, respuestas recibidas y decisiones tomadas | ✅ desarrollada |
+| 14 | [02.14 · Portafolio inicial de escritura](../classes/02/14/README.md) | Portafolio con cuatro piezas, sus versiones y una reflexión por pieza | ✅ desarrollada |
+| 15 | [02.15 · Ética básica: autoría, citas y plagio](../classes/02/15/README.md) | Ficha de fuentes con citas correctas y declaración de uso de ayudas | ✅ desarrollada |
+| 16 | [02.16 · Proyecto: texto breve con tres versiones](../classes/02/16/README.md) | Tres versiones fechadas, registro de cambios y reflexión final de una página | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
@@ -91,97 +91,97 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 Responde la pregunta que ordena todo lo demás: ¿para qué escribo y quién me va a leer? Un mensaje de aviso a un vecino, un diario íntimo y una propuesta a una editorial piden decisiones distintas de contenido y de forma. Verás que el propósito (informar, convencer, contar, recordarse algo) y el lector previsto fijan qué incluir y qué dejar fuera. Lo que cuesta es escribir pensando en un público vago. Prepara el terreno para Tono, registro y destinatario y para el diagnóstico de lector de la parte 1.
 
-**Evidencia:** Ficha con tres textos propios, su propósito y su lector previsto · [Abrir la clase →](../classes/0015/README.md)
+**Evidencia:** Ficha con tres textos propios, su propósito y su lector previsto · [Abrir la clase →](../classes/02/01/README.md)
 
 ### 02. Hábito de escritura y rutinas sostenibles
 
 Trata de cómo conseguir que escribir ocurra con regularidad, no solo cuando hay ganas. Una rutina viable es pequeña: por ejemplo, quince minutos a la misma hora, con una meta de tiempo y no de calidad. Se explica cómo elegir lugar, cómo registrar lo hecho y cómo recuperar el ritmo tras una semana perdida sin culparse. Lo difícil es sostener la constancia cuando falla la motivación. Se apoya en Hábito lector: tiempo, lugar y metas de la parte 1 y alimenta Portafolio inicial de escritura.
 
-**Evidencia:** Plan de rutina semanal y registro de dos semanas de práctica · [Abrir la clase →](../classes/0016/README.md)
+**Evidencia:** Plan de rutina semanal y registro de dos semanas de práctica · [Abrir la clase →](../classes/02/02/README.md)
 
 ### 03. Escritura libre, borrador y versión
 
 Distingue tres estados de un texto que suelen confundirse. La escritura libre es escribir sin parar ni corregir, para encontrar ideas. El borrador es un primer intento ordenado, aún imperfecto. La versión es una etapa cerrada que podrías entregar. Un ejemplo: diez minutos de escritura libre sobre tu barrio, un borrador con tres ideas ordenadas y una versión pulida de un párrafo. Cuesta no corregir mientras se escribe. Prepara Proceso de escritura: planificar, escribir, revisar.
 
-**Evidencia:** Un texto en sus tres estados: escritura libre, borrador y versión · [Abrir la clase →](../classes/0017/README.md)
+**Evidencia:** Un texto en sus tres estados: escritura libre, borrador y versión · [Abrir la clase →](../classes/02/03/README.md)
 
 ### 04. Proceso de escritura: planificar, escribir, revisar
 
 Presenta el proceso como tres actividades que se repiten, no como un camino recto. Planificar es decidir propósito, lector e ideas; escribir es producir texto; revisar es juzgarlo y mejorarlo. Por ejemplo, para una carta de reclamación planificas los hechos y lo que pides, escribes el cuerpo y revisas el tono. El error habitual es mezclar las tres a la vez y bloquearse. Se conecta con Escritura libre, borrador y versión, y se profundiza en Planificación en Oficio de escribir (parte 6).
 
-**Evidencia:** Mapa personal del proceso aplicado a un texto real de una página · [Abrir la clase →](../classes/0018/README.md)
+**Evidencia:** Mapa personal del proceso aplicado a un texto real de una página · [Abrir la clase →](../classes/02/04/README.md)
 
 ### 05. La frase, el párrafo y el texto
 
 Explica las tres escalas del texto y cómo se construyen unas sobre otras. La frase expresa una idea completa; el párrafo reúne frases en torno a una sola idea principal; el texto organiza párrafos con un hilo. Un ejemplo: un párrafo sobre por qué leer, con una frase tema, dos de apoyo y una de cierre. Cuesta mantener una idea por párrafo y no mezclar varias. Es la base de Claridad, concisión y precisión y de la sintaxis de la parte 3.
 
-**Evidencia:** Tres párrafos de una sola idea cada uno, con su frase tema marcada · [Abrir la clase →](../classes/0019/README.md)
+**Evidencia:** Tres párrafos de una sola idea cada uno, con su frase tema marcada · [Abrir la clase →](../classes/02/05/README.md)
 
 ### 06. Claridad, concisión y precisión
 
 Tres virtudes que se entrenan distinto. Claridad es que el lector entienda a la primera; concisión, que no sobren palabras; precisión, que cada palabra diga lo que quieres decir. Verás cómo «hizo una mejora de los procesos» pasa a «mejoró los procesos» y cuándo recortar empobrece. Lo que suele costar es detectar relleno propio. Trabaja sobre La frase, el párrafo y el texto y anticipa Tono, registro y destinatario; la teoría de la ambigüedad aparece en la parte 4.
 
-**Evidencia:** Un párrafo de 150 palabras reducido con la lista de cambios justificados · [Abrir la clase →](../classes/0020/README.md)
+**Evidencia:** Un párrafo de 150 palabras reducido con la lista de cambios justificados · [Abrir la clase →](../classes/02/06/README.md)
 
 ### 07. Tono, registro y destinatario
 
 Muestra cómo el mismo contenido se escribe distinto según a quién te diriges. El tono es la actitud (cercana, seria, irónica); el registro, el nivel de formalidad. Un ejemplo: avisar de un retraso a un amigo y al cliente de una editorial. Se enseña a elegir y mantener un registro sin saltar de uno a otro. Cuesta calibrar la formalidad cuando no conoces al lector. Se apoya en Por qué escribir y para quién y se amplía en Cortesía y registro formal e informal (parte 4).
 
-**Evidencia:** El mismo mensaje reescrito para tres destinatarios con el registro justificado · [Abrir la clase →](../classes/0021/README.md)
+**Evidencia:** El mismo mensaje reescrito para tres destinatarios con el registro justificado · [Abrir la clase →](../classes/02/07/README.md)
 
 ### 08. Tipos de texto: narrar, describir, exponer, argumentar
 
 Presenta cuatro modos básicos de escribir y la pregunta que responde cada uno: narrar cuenta qué pasó, describir muestra cómo es algo, exponer explica y argumentar defiende una postura. Un mismo tema, el mercado de libros usados, puede abordarse de los cuatro modos. Lo que cuesta es notar que casi todo texto real los mezcla y decidir cuál manda. Conecta con Lectura de textos expositivos y argumentativos de la parte 5 y con el Oficio de escribir de la parte 6.
 
-**Evidencia:** Cuatro textos breves sobre un mismo tema, uno por cada modo · [Abrir la clase →](../classes/0022/README.md)
+**Evidencia:** Cuatro textos breves sobre un mismo tema, uno por cada modo · [Abrir la clase →](../classes/02/08/README.md)
 
 ### 09. Bloqueo de escritor y cómo trabajarlo
 
 Aborda lo que ocurre cuando no sale nada y qué hacer. Se distinguen causas frecuentes: perfeccionismo, miedo al juicio, falta de plan, cansancio. Cada una tiene una respuesta distinta: bajar la exigencia con escritura libre, definir el siguiente paso mínimo, cambiar de lugar o descansar. Un ejemplo: pasar de «escribir el capítulo» a «escribir tres frases malas sobre la escena». Lo difícil es reconocer la causa. Se relaciona con Hábito de escritura y rutinas sostenibles y con Escritura libre, borrador y versión.
 
-**Evidencia:** Protocolo personal de tres pasos para desbloquearte, probado una vez · [Abrir la clase →](../classes/0023/README.md)
+**Evidencia:** Protocolo personal de tres pasos para desbloquearte, probado una vez · [Abrir la clase →](../classes/02/09/README.md)
 
 ### 10. Escritura a mano y escritura digital
 
 Compara soportes sin dogmas. La mano ralentiza y puede favorecer la reflexión; el teclado permite velocidad, reordenar y guardar versiones. Se revisan ventajas prácticas de cada uno: cuándo conviene planificar a mano y redactar en pantalla, cómo organizar archivos y copias de seguridad. El ejemplo es escribir el mismo párrafo por ambas vías y notar las diferencias. Cuesta dejar de depender de un solo hábito. Anticipa herramientas de la parte 24, Software y producción editorial.
 
-**Evidencia:** Registro comparativo de la misma tarea hecha a mano y en pantalla · [Abrir la clase →](../classes/0024/README.md)
+**Evidencia:** Registro comparativo de la misma tarea hecha a mano y en pantalla · [Abrir la clase →](../classes/02/10/README.md)
 
 ### 11. Copiar, imitar y transformar: aprendizaje por modelos
 
 Defiende que se aprende a escribir observando cómo escriben otros. Copiar un párrafo ayuda a notar el ritmo; imitar su estructura con otro contenido enseña la forma; transformarlo lo lleva a tu voz. Un ejemplo: copiar el arranque de un cuento, imitarlo con tu propia escena y luego cambiarlo. Lo delicado es distinguir ejercicio de plagio, por eso se cita siempre la fuente. Se apoya en lo leído en la parte 1 y enlaza con Ética básica: autoría, citas y plagio.
 
-**Evidencia:** Un modelo copiado, una imitación y una transformación, con la fuente citada · [Abrir la clase →](../classes/0025/README.md)
+**Evidencia:** Un modelo copiado, una imitación y una transformación, con la fuente citada · [Abrir la clase →](../classes/02/11/README.md)
 
 ### 12. Reescritura como método
 
 Enseña que revisar no es corregir erratas, sino volver a pensar el texto. Se trabaja por capas: primero contenido y orden, luego párrafos, luego frases y palabras, al final ortografía. Un ejemplo: tomar un borrador, mover un párrafo al inicio, cortar un tercio y comprobar que se entiende mejor. Cuesta soltar frases que nos gustan pero no sirven. Es el método central del bloque y base de la Corrección y edición profesional de la parte 19.
 
-**Evidencia:** Una pieza reescrita en tres pasadas, con cada versión guardada · [Abrir la clase →](../classes/0026/README.md)
+**Evidencia:** Una pieza reescrita en tres pasadas, con cada versión guardada · [Abrir la clase →](../classes/02/12/README.md)
 
 ### 13. Feedback: pedirlo, recibirlo y usarlo
 
 Trata del intercambio con lectores como herramienta de mejora. Se enseña a pedir una lectura útil con preguntas concretas (¿dónde te perdiste?, ¿qué entendiste?), a escuchar sin defenderse y a decidir qué comentarios aplicar. Un ejemplo: darle un texto a una persona y anotar solo sus dudas, sin explicar nada. Lo difícil es separar el comentario sobre el texto del juicio sobre uno mismo. Se apoya en Reescritura como método y conecta con Club de lectura y discusión guiada de la parte 5.
 
-**Evidencia:** Hoja de feedback con tres preguntas, respuestas recibidas y decisiones tomadas · [Abrir la clase →](../classes/0027/README.md)
+**Evidencia:** Hoja de feedback con tres preguntas, respuestas recibidas y decisiones tomadas · [Abrir la clase →](../classes/02/13/README.md)
 
 ### 14. Portafolio inicial de escritura
 
 Muestra cómo reunir tu trabajo para ver tu progreso. Un portafolio no es una carpeta de textos sueltos: incluye piezas seleccionadas, versiones, una reflexión breve sobre cada una y un criterio de selección explícito. Un ejemplo: cuatro textos de géneros distintos con una nota de media página sobre qué aprendiste. Cuesta elegir y justificar. Es el germen del Portafolio profesional del escritor de la parte 49 y reúne lo producido desde Por qué escribir y para quién.
 
-**Evidencia:** Portafolio con cuatro piezas, sus versiones y una reflexión por pieza · [Abrir la clase →](../classes/0028/README.md)
+**Evidencia:** Portafolio con cuatro piezas, sus versiones y una reflexión por pieza · [Abrir la clase →](../classes/02/14/README.md)
 
 ### 15. Ética básica: autoría, citas y plagio
 
 Define qué significa firmar un texto y cuándo hay que citar. Copiar sin decirlo es plagio; parafrasear sin fuente también puede serlo; usar ayuda de una herramienta de inteligencia artificial exige declararlo. Un ejemplo: citar entre comillas una frase ajena con autor y obra, y señalar qué parte de un resumen fue asistida. Cuesta saber dónde acaba la influencia y empieza la copia. Es la base de Propiedad intelectual y derechos (parte 36) y Ética, sostenibilidad y responsabilidad editorial (parte 48). No es asesoría legal.
 
-**Evidencia:** Ficha de fuentes con citas correctas y declaración de uso de ayudas · [Abrir la clase →](../classes/0029/README.md)
+**Evidencia:** Ficha de fuentes con citas correctas y declaración de uso de ayudas · [Abrir la clase →](../classes/02/15/README.md)
 
 ### 16. Proyecto: texto breve con tres versiones
 
 Cierra el bloque con un entregable. Eliges un propósito y un lector, y escribes un texto de entre 400 y 800 palabras en tres versiones: borrador, versión revisada tras feedback y versión final. Entregas las tres, un registro de cambios y una reflexión corta. El criterio de aceptación: cada versión es claramente distinta y mejor, el cambio se justifica con ejemplos y las fuentes y ayudas están declaradas. Reúne todo lo anterior y alimenta el Portafolio de la parte 49.
 
-**Evidencia:** Tres versiones fechadas, registro de cambios y reflexión final de una página · [Abrir la clase →](../classes/0030/README.md)
+**Evidencia:** Tres versiones fechadas, registro de cambios y reflexión final de una página · [Abrir la clase →](../classes/02/16/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

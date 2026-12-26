@@ -82,25 +82,25 @@ La decisión final sobre formato, presupuesto de papel y fechas pertenece a la g
 
 ## 🎓 Ruta de formación en este programa
 
-- [Parte 25 · Tipografía, diseño y producción física](../classes/0560/README.md)
-  - [0560 · Anatomía de la letra y familias tipográficas](../classes/0560/README.md)
-  - [0562 · Legibilidad y lectura continua](../classes/0562/README.md)
-  - [0564 · Espaciado: interletra, interlínea, justificación](../classes/0564/README.md)
-  - [0565 · Retícula, mancha y márgenes](../classes/0565/README.md)
-  - [0566 · Jerarquías y estilos de párrafo](../classes/0566/README.md)
-  - [0569 · Resolución, formatos de imagen y PDF/X](../classes/0569/README.md)
-- [Parte 24 · Software y producción editorial](../classes/0531/README.md)
-  - [0544 · Adobe InDesign](../classes/0544/README.md)
-  - [0545 · Affinity Publisher](../classes/0545/README.md)
-  - [0546 · Scribus y alternativas libres](../classes/0546/README.md)
-  - [0553 · Automatización editorial: macros, scripts y plantillas](../classes/0553/README.md)
-  - [0558 · Copias de seguridad y gestión de archivos](../classes/0558/README.md)
-- [Parte 20 · Construcción integral de un libro](../classes/0435/README.md)
-  - [0435 · Anatomía del libro: partes y paratextos](../classes/0435/README.md)
-  - [0445 · Maquetación: mancha, márgenes y retícula](../classes/0445/README.md)
-  - [0446 · Jerarquía tipográfica interior](../classes/0446/README.md)
-  - [0451 · Originales para imprenta: PDF/X](../classes/0451/README.md)
-  - [0457 · Proyecto: maqueta completa de un libro](../classes/0457/README.md)
+- [Parte 25 · Tipografía, diseño y producción física](../classes/25/01/README.md)
+  - [25.01 · Anatomía de la letra y familias tipográficas](../classes/25/01/README.md)
+  - [25.03 · Legibilidad y lectura continua](../classes/25/03/README.md)
+  - [25.05 · Espaciado: interletra, interlínea, justificación](../classes/25/05/README.md)
+  - [25.06 · Retícula, mancha y márgenes](../classes/25/06/README.md)
+  - [25.07 · Jerarquías y estilos de párrafo](../classes/25/07/README.md)
+  - [25.10 · Resolución, formatos de imagen y PDF/X](../classes/25/10/README.md)
+- [Parte 24 · Software y producción editorial](../classes/24/01/README.md)
+  - [24.14 · Adobe InDesign](../classes/24/14/README.md)
+  - [24.15 · Affinity Publisher](../classes/24/15/README.md)
+  - [24.16 · Scribus y alternativas libres](../classes/24/16/README.md)
+  - [24.23 · Automatización editorial: macros, scripts y plantillas](../classes/24/23/README.md)
+  - [24.28 · Copias de seguridad y gestión de archivos](../classes/24/28/README.md)
+- [Parte 20 · Construcción integral de un libro](../classes/20/01/README.md)
+  - [20.01 · Anatomía del libro: partes y paratextos](../classes/20/01/README.md)
+  - [20.11 · Maquetación: mancha, márgenes y retícula](../classes/20/11/README.md)
+  - [20.12 · Jerarquía tipográfica interior](../classes/20/12/README.md)
+  - [20.17 · Originales para imprenta: PDF/X](../classes/20/17/README.md)
+  - [20.23 · Proyecto: maqueta completa de un libro](../classes/20/23/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -122,7 +122,7 @@ Empleadores típicos: editoriales de todos los tamaños, imprentas con estudio p
 ## ⚠️ Errores frecuentes, riesgos éticos y legales
 
 - Usar fuentes sin licencia editorial o de impresión; verificar siempre la licencia.
-- Insertar imágenes sin permiso ni verificación de derechos; ver la clase 0447.
+- Insertar imágenes sin permiso ni verificación de derechos; ver la clase 20.13.
 - Maquetar sobre un texto no cerrado: cada cambio tardío multiplica el costo.
 - Justificar sin controlar ríos, o reducir márgenes para ahorrar páginas a costa de legibilidad.
 - Entregar PDF con fuentes sin incrustar, imágenes a baja resolución o color en RGB.

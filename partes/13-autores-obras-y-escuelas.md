@@ -67,39 +67,39 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0270 · Cómo estudiar a un autor sin copiarlo](../classes/0270/README.md) | Cuaderno de lectura con tres mecanismos de un autor, citas y prueba propia | ✅ desarrollada |
-| 2 | [0271 · Canon, canonicidad y debates sobre el canon](../classes/0271/README.md) | Ensayo breve que compara dos listas canónicas y señala qué incluyen y excluyen | ✅ desarrollada |
-| 3 | [0272 · Autores clásicos de la tradición grecolatina](../classes/0272/README.md) | Ficha de una obra clásica con género, recursos, traducción usada y legado | ✅ desarrollada |
-| 4 | [0273 · Cervantes y el Siglo de Oro](../classes/0273/README.md) | Ficha del Quijote con tres recursos narrativos y una escena comentada | ✅ desarrollada |
-| 5 | [0274 · Romanticismo y realismo](../classes/0274/README.md) | Ficha de movimiento para cada corriente con rasgos, obras y un fragmento comparado | ✅ desarrollada |
-| 6 | [0275 · Modernismo y generación del 98](../classes/0275/README.md) | Cuadro comparativo de ambos movimientos con autores, rasgos y un texto de cada uno | ✅ desarrollada |
-| 7 | [0276 · Vanguardias del siglo XX](../classes/0276/README.md) | Ficha de movimiento con manifiestos, técnicas y un ejercicio de aplicación | ✅ desarrollada |
-| 8 | [0277 · Boom latinoamericano](../classes/0277/README.md) | Ficha de movimiento con autores, obras, factores editoriales y críticas | ✅ desarrollada |
-| 9 | [0278 · Postboom y narrativa reciente](../classes/0278/README.md) | Ficha de movimiento con rasgos, autores representativos y contraste con el Boom | ✅ desarrollada |
-| 10 | [0279 · Borges](../classes/0279/README.md) | Ficha de autor con un cuento analizado y un mecanismo reconstruido | ✅ desarrollada |
-| 11 | [0280 · García Márquez](../classes/0280/README.md) | Ficha de autor con análisis de una escena de tono realista-mágico | ✅ desarrollada |
-| 12 | [0281 · Cortázar](../classes/0281/README.md) | Ficha de autor con un cuento fantástico analizado y esquema de su estructura | ✅ desarrollada |
-| 13 | [0282 · Vargas Llosa](../classes/0282/README.md) | Ficha de autor con mapa de estructura de una novela y comentario sobre su técnica | ✅ desarrollada |
-| 14 | [0283 · Rulfo](../classes/0283/README.md) | Ficha de autor con análisis de un cuento y diagrama de voces de una escena | ✅ desarrollada |
-| 15 | [0284 · Gabriela Mistral](../classes/0284/README.md) | Ficha de autora con un poema analizado y su contexto biográfico verificado | ✅ desarrollada |
-| 16 | [0285 · Pablo Neruda](../classes/0285/README.md) | Ficha de autor con una oda analizada y una cronología de sus etapas | ✅ desarrollada |
-| 17 | [0286 · Vicente Huidobro](../classes/0286/README.md) | Ficha de autor con un poema o fragmento analizado y definición propia de creacionismo | ✅ desarrollada |
-| 18 | [0287 · Nicanor Parra](../classes/0287/README.md) | Ficha de autor con un antipoema analizado y un ejercicio propio de registro coloquial | ✅ desarrollada |
-| 19 | [0288 · María Luisa Bombal](../classes/0288/README.md) | Ficha de autora con análisis de un pasaje y discusión de su recepción | ✅ desarrollada |
-| 20 | [0289 · Manuel Rojas](../classes/0289/README.md) | Ficha de autor con una escena analizada y comparada con una escena de otro autor | ✅ desarrollada |
-| 21 | [0290 · José Donoso](../classes/0290/README.md) | Ficha de autor con análisis de un recurso narrativo y su efecto en el lector | ✅ desarrollada |
-| 22 | [0291 · Roberto Bolaño](../classes/0291/README.md) | Ficha de autor con mapa de voces de una novela y reflexión sobre su recepción | ✅ desarrollada |
-| 23 | [0292 · Isabel Allende](../classes/0292/README.md) | Ficha de autora con análisis de una saga familiar y datos de circulación verificados | ✅ desarrollada |
-| 24 | [0293 · Autoras latinoamericanas contemporáneas](../classes/0293/README.md) | Ficha comparada de dos autoras con obra, tema, técnica y fuente verificada | ✅ desarrollada |
-| 25 | [0294 · Narrativa chilena actual](../classes/0294/README.md) | Panorama de cinco obras recientes con ficha, fecha de consulta y comentario | ✅ desarrollada |
-| 26 | [0295 · Literatura de pueblos originarios](../classes/0295/README.md) | Ficha de una obra con lengua, autoría, contexto y notas sobre traducción | ✅ desarrollada |
-| 27 | [0296 · Narrativa anglosajona clave](../classes/0296/README.md) | Ficha comparada de dos autores con técnica, obra y fragmento comentado | ✅ desarrollada |
-| 28 | [0297 · Narrativa francesa, alemana y rusa clave](../classes/0297/README.md) | Ficha de movimiento para una tradición con tres autores y una escena comparada | ✅ desarrollada |
-| 29 | [0298 · Literatura africana, asiática y árabe contemporánea](../classes/0298/README.md) | Ficha comparada de dos autores de regiones distintas con contexto y traducción usada | ✅ desarrollada |
-| 30 | [0299 · Atlas: cómo construir una ficha de autor](../classes/0299/README.md) | Plantilla de ficha de autor rellenada con un caso real y fuentes anotadas | ✅ desarrollada |
-| 31 | [0300 · Atlas: cómo construir una ficha de obra](../classes/0300/README.md) | Ficha de obra completa de una novela o libro de poemas con evidencias citadas | ✅ desarrollada |
-| 32 | [0301 · Atlas: cómo construir una ficha de movimiento](../classes/0301/README.md) | Ficha de movimiento con rasgos, figuras, obras, polémicas y fuentes | ✅ desarrollada |
-| 33 | [0302 · Proyecto: ficha de autor con lectura guiada](../classes/0302/README.md) | Ficha de autor, dos fichas de obra y lectura guiada con fuentes y citas breves | ✅ desarrollada |
+| 1 | [13.01 · Cómo estudiar a un autor sin copiarlo](../classes/13/01/README.md) | Cuaderno de lectura con tres mecanismos de un autor, citas y prueba propia | ✅ desarrollada |
+| 2 | [13.02 · Canon, canonicidad y debates sobre el canon](../classes/13/02/README.md) | Ensayo breve que compara dos listas canónicas y señala qué incluyen y excluyen | ✅ desarrollada |
+| 3 | [13.03 · Autores clásicos de la tradición grecolatina](../classes/13/03/README.md) | Ficha de una obra clásica con género, recursos, traducción usada y legado | ✅ desarrollada |
+| 4 | [13.04 · Cervantes y el Siglo de Oro](../classes/13/04/README.md) | Ficha del Quijote con tres recursos narrativos y una escena comentada | ✅ desarrollada |
+| 5 | [13.05 · Romanticismo y realismo](../classes/13/05/README.md) | Ficha de movimiento para cada corriente con rasgos, obras y un fragmento comparado | ✅ desarrollada |
+| 6 | [13.06 · Modernismo y generación del 98](../classes/13/06/README.md) | Cuadro comparativo de ambos movimientos con autores, rasgos y un texto de cada uno | ✅ desarrollada |
+| 7 | [13.07 · Vanguardias del siglo XX](../classes/13/07/README.md) | Ficha de movimiento con manifiestos, técnicas y un ejercicio de aplicación | ✅ desarrollada |
+| 8 | [13.08 · Boom latinoamericano](../classes/13/08/README.md) | Ficha de movimiento con autores, obras, factores editoriales y críticas | ✅ desarrollada |
+| 9 | [13.09 · Postboom y narrativa reciente](../classes/13/09/README.md) | Ficha de movimiento con rasgos, autores representativos y contraste con el Boom | ✅ desarrollada |
+| 10 | [13.10 · Borges](../classes/13/10/README.md) | Ficha de autor con un cuento analizado y un mecanismo reconstruido | ✅ desarrollada |
+| 11 | [13.11 · García Márquez](../classes/13/11/README.md) | Ficha de autor con análisis de una escena de tono realista-mágico | ✅ desarrollada |
+| 12 | [13.12 · Cortázar](../classes/13/12/README.md) | Ficha de autor con un cuento fantástico analizado y esquema de su estructura | ✅ desarrollada |
+| 13 | [13.13 · Vargas Llosa](../classes/13/13/README.md) | Ficha de autor con mapa de estructura de una novela y comentario sobre su técnica | ✅ desarrollada |
+| 14 | [13.14 · Rulfo](../classes/13/14/README.md) | Ficha de autor con análisis de un cuento y diagrama de voces de una escena | ✅ desarrollada |
+| 15 | [13.15 · Gabriela Mistral](../classes/13/15/README.md) | Ficha de autora con un poema analizado y su contexto biográfico verificado | ✅ desarrollada |
+| 16 | [13.16 · Pablo Neruda](../classes/13/16/README.md) | Ficha de autor con una oda analizada y una cronología de sus etapas | ✅ desarrollada |
+| 17 | [13.17 · Vicente Huidobro](../classes/13/17/README.md) | Ficha de autor con un poema o fragmento analizado y definición propia de creacionismo | ✅ desarrollada |
+| 18 | [13.18 · Nicanor Parra](../classes/13/18/README.md) | Ficha de autor con un antipoema analizado y un ejercicio propio de registro coloquial | ✅ desarrollada |
+| 19 | [13.19 · María Luisa Bombal](../classes/13/19/README.md) | Ficha de autora con análisis de un pasaje y discusión de su recepción | ✅ desarrollada |
+| 20 | [13.20 · Manuel Rojas](../classes/13/20/README.md) | Ficha de autor con una escena analizada y comparada con una escena de otro autor | ✅ desarrollada |
+| 21 | [13.21 · José Donoso](../classes/13/21/README.md) | Ficha de autor con análisis de un recurso narrativo y su efecto en el lector | ✅ desarrollada |
+| 22 | [13.22 · Roberto Bolaño](../classes/13/22/README.md) | Ficha de autor con mapa de voces de una novela y reflexión sobre su recepción | ✅ desarrollada |
+| 23 | [13.23 · Isabel Allende](../classes/13/23/README.md) | Ficha de autora con análisis de una saga familiar y datos de circulación verificados | ✅ desarrollada |
+| 24 | [13.24 · Autoras latinoamericanas contemporáneas](../classes/13/24/README.md) | Ficha comparada de dos autoras con obra, tema, técnica y fuente verificada | ✅ desarrollada |
+| 25 | [13.25 · Narrativa chilena actual](../classes/13/25/README.md) | Panorama de cinco obras recientes con ficha, fecha de consulta y comentario | ✅ desarrollada |
+| 26 | [13.26 · Literatura de pueblos originarios](../classes/13/26/README.md) | Ficha de una obra con lengua, autoría, contexto y notas sobre traducción | ✅ desarrollada |
+| 27 | [13.27 · Narrativa anglosajona clave](../classes/13/27/README.md) | Ficha comparada de dos autores con técnica, obra y fragmento comentado | ✅ desarrollada |
+| 28 | [13.28 · Narrativa francesa, alemana y rusa clave](../classes/13/28/README.md) | Ficha de movimiento para una tradición con tres autores y una escena comparada | ✅ desarrollada |
+| 29 | [13.29 · Literatura africana, asiática y árabe contemporánea](../classes/13/29/README.md) | Ficha comparada de dos autores de regiones distintas con contexto y traducción usada | ✅ desarrollada |
+| 30 | [13.30 · Atlas: cómo construir una ficha de autor](../classes/13/30/README.md) | Plantilla de ficha de autor rellenada con un caso real y fuentes anotadas | ✅ desarrollada |
+| 31 | [13.31 · Atlas: cómo construir una ficha de obra](../classes/13/31/README.md) | Ficha de obra completa de una novela o libro de poemas con evidencias citadas | ✅ desarrollada |
+| 32 | [13.32 · Atlas: cómo construir una ficha de movimiento](../classes/13/32/README.md) | Ficha de movimiento con rasgos, figuras, obras, polémicas y fuentes | ✅ desarrollada |
+| 33 | [13.33 · Proyecto: ficha de autor con lectura guiada](../classes/13/33/README.md) | Ficha de autor, dos fichas de obra y lectura guiada con fuentes y citas breves | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
@@ -109,199 +109,199 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Cómo se aprende de un autor sin convertirse en su imitación? Se estudian mecanismos (cómo organiza una escena, cómo usa el tono) y no frases, y se registra cada hallazgo con cita breve y fuente. Ejemplo: describir cómo un autor abre sus cuentos con una acción ya empezada y probar el mismo mecanismo con otro contenido. Cuesta distinguir influencia de calco. Se plantean límites éticos y de derechos, y se declara el uso de IA. Se conecta con Voz, estilo y tono y con Escritura avanzada y voz propia.
 
-**Evidencia:** Cuaderno de lectura con tres mecanismos de un autor, citas y prueba propia · [Abrir la clase →](../classes/0270/README.md)
+**Evidencia:** Cuaderno de lectura con tres mecanismos de un autor, citas y prueba propia · [Abrir la clase →](../classes/13/01/README.md)
 
 ### 02. Canon, canonicidad y debates sobre el canon
 
 ¿Quién decide qué obras valen la pena y con qué criterios? El canon es el conjunto de obras que una cultura considera dignas de transmitirse, y cambia con épocas, escuelas, mercados y poderes. Ejemplo: autoras relegadas durante décadas y recuperadas después. Se revisan argumentos a favor y en contra del canon, entre ellos el de Harold Bloom y las críticas de enfoques feministas y poscoloniales. Cuesta no tomar un canon como natural. Se relaciona con Premios literarios y canon contemporáneo y Literatura de mujeres.
 
-**Evidencia:** Ensayo breve que compara dos listas canónicas y señala qué incluyen y excluyen · [Abrir la clase →](../classes/0271/README.md)
+**Evidencia:** Ensayo breve que compara dos listas canónicas y señala qué incluyen y excluyen · [Abrir la clase →](../classes/13/02/README.md)
 
 ### 03. Autores clásicos de la tradición grecolatina
 
 ¿Por qué aún se leen Homero, Sófocles, Virgilio u Ovidio? Sus obras fijaron géneros (épica, tragedia, lírica, fábula) y recursos como la invocación, el coro o la metamorfosis que la literatura posterior reutiliza. Ejemplo: seguir cómo la Odisea organiza un regreso en forma de pruebas. Cuesta leer en traducción y reconocer lo que se pierde. Se trabaja con ediciones anotadas. Se conecta con Literatura griega: épica, tragedia y filosofía y Literatura latina, de Literatura mundial y tradiciones.
 
-**Evidencia:** Ficha de una obra clásica con género, recursos, traducción usada y legado · [Abrir la clase →](../classes/0272/README.md)
+**Evidencia:** Ficha de una obra clásica con género, recursos, traducción usada y legado · [Abrir la clase →](../classes/13/03/README.md)
 
 ### 04. Cervantes y el Siglo de Oro
 
 ¿Qué hace del Quijote una obra fundacional de la novela moderna? Publicado en dos partes (1605 y 1615), combina parodia, metaficción y personajes que cambian en diálogo. Ejemplo: cómo don Quijote y Sancho se influyen mutuamente. El Siglo de Oro incluye también a Lope de Vega, Calderón, Góngora, Quevedo y la picaresca. Cuesta leer el castellano antiguo sin perder el humor. Se usan ediciones anotadas. Se enlaza con Barroco y Siglo de Oro en Literatura mundial y tradiciones.
 
-**Evidencia:** Ficha del Quijote con tres recursos narrativos y una escena comentada · [Abrir la clase →](../classes/0273/README.md)
+**Evidencia:** Ficha del Quijote con tres recursos narrativos y una escena comentada · [Abrir la clase →](../classes/13/04/README.md)
 
 ### 05. Romanticismo y realismo
 
 ¿Cómo se pasa del culto a la emoción y al individuo a la observación minuciosa de la sociedad? El Romanticismo reivindica el sentimiento, la naturaleza y la libertad creativa; el realismo, la descripción verosímil de la vida cotidiana y las clases sociales. Ejemplo: contrastar una escena de paisaje romántico con una de oficina realista. Cuesta no reducir cada movimiento a etiquetas. Se conecta con Realismo y naturalismo y Romanticismo en Literatura mundial y tradiciones.
 
-**Evidencia:** Ficha de movimiento para cada corriente con rasgos, obras y un fragmento comparado · [Abrir la clase →](../classes/0274/README.md)
+**Evidencia:** Ficha de movimiento para cada corriente con rasgos, obras y un fragmento comparado · [Abrir la clase →](../classes/13/05/README.md)
 
 ### 06. Modernismo y generación del 98
 
 ¿Qué renovó la lengua literaria hispana a finales del siglo XIX y comienzos del XX? El Modernismo, con Rubén Darío como figura central, buscó musicalidad, imágenes nuevas y cosmopolitismo; la generación del 98 española reflexionó sobre la identidad y la crisis del país. Ejemplo: comparar un poema modernista y un ensayo noventayochista. Cuesta distinguir ambos movimientos y su relación. Se enlaza con Simbolismo y modernismo y con Poesía y antipoesía.
 
-**Evidencia:** Cuadro comparativo de ambos movimientos con autores, rasgos y un texto de cada uno · [Abrir la clase →](../classes/0275/README.md)
+**Evidencia:** Cuadro comparativo de ambos movimientos con autores, rasgos y un texto de cada uno · [Abrir la clase →](../classes/13/06/README.md)
 
 ### 07. Vanguardias del siglo XX
 
 ¿Qué buscaban el ultraísmo, el creacionismo, el surrealismo, el futurismo y otras vanguardias? Rompieron con la tradición, probaron la ruptura sintáctica, el azar y el manifiesto. Ejemplo: un poema sin puntuación que usa el espacio de la página como recurso. Se trata de entender sus aportes sin idealizar su radicalismo. Cuesta separar el gesto de la obra. Se conecta con Vicente Huidobro, con Vanguardias en Literatura mundial y tradiciones y con Escribir con restricciones.
 
-**Evidencia:** Ficha de movimiento con manifiestos, técnicas y un ejercicio de aplicación · [Abrir la clase →](../classes/0276/README.md)
+**Evidencia:** Ficha de movimiento con manifiestos, técnicas y un ejercicio de aplicación · [Abrir la clase →](../classes/13/07/README.md)
 
 ### 08. Boom latinoamericano
 
 ¿Qué fue el Boom? Fue el momento, desde los años sesenta, en que novelistas latinoamericanos como Cortázar, García Márquez, Vargas Llosa y Fuentes ganaron lectores internacionales con apoyo de editoriales, agentes y traducciones. Ejemplo: cómo una novela escrita en un país circuló en varios. Hay debates sobre sus límites: pocas mujeres, mucho peso del mercado. Cuesta separar fenómeno editorial de calidad literaria. Se relaciona con Postboom y narrativa reciente y con Traducción y circulación de la literatura mundial.
 
-**Evidencia:** Ficha de movimiento con autores, obras, factores editoriales y críticas · [Abrir la clase →](../classes/0277/README.md)
+**Evidencia:** Ficha de movimiento con autores, obras, factores editoriales y críticas · [Abrir la clase →](../classes/13/08/README.md)
 
 ### 09. Postboom y narrativa reciente
 
 ¿Qué vino después de las grandes novelas totales? El Postboom prefiere historias más íntimas, la vida cotidiana, la ironía, la cultura popular y el desencanto político. Ejemplo: novelas de ambiente urbano y voces menos grandilocuentes. Hay obras de distintas generaciones que dialogan con el Boom y lo discuten. Cuesta fijar fronteras exactas. Se conecta con Isabel Allende, Roberto Bolaño y con Autoras latinoamericanas contemporáneas.
 
-**Evidencia:** Ficha de movimiento con rasgos, autores representativos y contraste con el Boom · [Abrir la clase →](../classes/0278/README.md)
+**Evidencia:** Ficha de movimiento con rasgos, autores representativos y contraste con el Boom · [Abrir la clase →](../classes/13/09/README.md)
 
 ### 10. Borges
 
 ¿Por qué se estudia a Jorge Luis Borges? Sus cuentos, como los de Ficciones (1944) y El Aleph (1949), condensan en pocas páginas ideas sobre el infinito, la identidad y la lectura, con una prosa económica y exacta. Ejemplo: la biblioteca como metáfora del universo. Se estudian su uso de la erudición real e inventada y la construcción del final. Cuesta no copiar su estilo. Se conecta con Narrativa breve: cuento, microrrelato y flash fiction y con Narrador fiable y no fiable.
 
-**Evidencia:** Ficha de autor con un cuento analizado y un mecanismo reconstruido · [Abrir la clase →](../classes/0279/README.md)
+**Evidencia:** Ficha de autor con un cuento analizado y un mecanismo reconstruido · [Abrir la clase →](../classes/13/10/README.md)
 
 ### 11. García Márquez
 
 ¿Qué aprendemos de Gabriel García Márquez? Su novela Cien años de soledad (1967) hizo célebre el realismo mágico: lo extraordinario narrado con la misma naturalidad que lo cotidiano. Ejemplo: una lluvia de flores amarillas contada sin explicación. Recibió el Premio Nobel en 1982. También escribió periodismo, cuentos y novelas más cortas. Cuesta distinguir realismo mágico de fantasía. Se conecta con Construcción de mundo y con Realismo mágico en Géneros y tipos de libros.
 
-**Evidencia:** Ficha de autor con análisis de una escena de tono realista-mágico · [Abrir la clase →](../classes/0280/README.md)
+**Evidencia:** Ficha de autor con análisis de una escena de tono realista-mágico · [Abrir la clase →](../classes/13/11/README.md)
 
 ### 12. Cortázar
 
 ¿Qué propone Julio Cortázar? En Rayuela (1963) invita a leer la novela en más de un orden y en cuentos como los de Bestiario o Final del juego lo fantástico irrumpe en la vida cotidiana. Ejemplo: un cuento donde la rutina se rompe con un hecho extraño, sin explicarlo. Hay en su obra juego, oralidad y reflexión sobre el lector. Cuesta imitar su ritmo. Se conecta con Estructura no lineal y flashbacks y con Escribir con restricciones.
 
-**Evidencia:** Ficha de autor con un cuento fantástico analizado y esquema de su estructura · [Abrir la clase →](../classes/0281/README.md)
+**Evidencia:** Ficha de autor con un cuento fantástico analizado y esquema de su estructura · [Abrir la clase →](../classes/13/12/README.md)
 
 ### 13. Vargas Llosa
 
 ¿Qué ofrece la obra de Mario Vargas Llosa para estudiar? Sus novelas, desde La ciudad y los perros (1963), son ejemplos de construcción técnica: varios planos temporales, voces alternadas y vasos comunicantes. Recibió el Premio Nobel en 2010. También escribió ensayo sobre la novela. Ejemplo: seguir cómo una novela alterna dos tiempos para generar significado. Su postura política fue objeto de debate. Se enlaza con Narración coral y multiperspectiva y Estructura no lineal y flashbacks.
 
-**Evidencia:** Ficha de autor con mapa de estructura de una novela y comentario sobre su técnica · [Abrir la clase →](../classes/0282/README.md)
+**Evidencia:** Ficha de autor con mapa de estructura de una novela y comentario sobre su técnica · [Abrir la clase →](../classes/13/13/README.md)
 
 ### 14. Rulfo
 
 ¿Cómo logra Juan Rulfo tanto con tan poco? Con El llano en llamas (1953) y Pedro Páramo (1955) construyó un mundo de voces, silencios y muertos que hablan. Ejemplo: cómo la sequedad de la frase refleja la sequedad del paisaje. La obra es breve, por lo que se puede leer completa y reiteradamente. Cuesta seguir los saltos entre tiempos y voces. Se conecta con Voz, estilo y tono, Ambientación y atmósfera y Narración coral y multiperspectiva.
 
-**Evidencia:** Ficha de autor con análisis de un cuento y diagrama de voces de una escena · [Abrir la clase →](../classes/0283/README.md)
+**Evidencia:** Ficha de autor con análisis de un cuento y diagrama de voces de una escena · [Abrir la clase →](../classes/13/14/README.md)
 
 ### 15. Gabriela Mistral
 
 ¿Qué representa Gabriela Mistral? Poeta, maestra y diplomática chilena, recibió el Premio Nobel de Literatura en 1945, primera persona latinoamericana en lograrlo. Entre sus libros están Desolación (1922) y Tala (1938). Ejemplo: cómo un poema sobre el duelo usa un lenguaje cotidiano con intensidad. También escribió prosa sobre educación y América. Cuesta superar la imagen escolar reducida a la poesía infantil. Se conecta con Literatura de mujeres: historia y reaparición y Poesía y antipoesía.
 
-**Evidencia:** Ficha de autora con un poema analizado y su contexto biográfico verificado · [Abrir la clase →](../classes/0284/README.md)
+**Evidencia:** Ficha de autora con un poema analizado y su contexto biográfico verificado · [Abrir la clase →](../classes/13/15/README.md)
 
 ### 16. Pablo Neruda
 
 ¿Por qué sigue siendo leído Pablo Neruda? Recibió el Premio Nobel en 1971 y su obra recorre el amor, la política y las cosas del mundo, desde Veinte poemas de amor y una canción desesperada (1924) hasta Canto general y las Odas elementales. Ejemplo: una oda a un objeto cotidiano. Se estudian la imagen, el ritmo y la voz. Cuesta separar obra y debates sobre su vida. Se conecta con Poesía y antipoesía y Literatura latinoamericana: panorama.
 
-**Evidencia:** Ficha de autor con una oda analizada y una cronología de sus etapas · [Abrir la clase →](../classes/0285/README.md)
+**Evidencia:** Ficha de autor con una oda analizada y una cronología de sus etapas · [Abrir la clase →](../classes/13/16/README.md)
 
 ### 17. Vicente Huidobro
 
 ¿Qué propuso Vicente Huidobro? Fue el principal impulsor del creacionismo, que defendía que el poema crea una realidad propia y no imita la natural. Su poema largo Altazor (1931) explora el lenguaje hasta su descomposición. Ejemplo: caligramas que usan la forma visual. Su polémica con otros vanguardistas por la prioridad de la idea es parte del debate. Cuesta separar juego formal de profundidad. Se conecta con Vanguardias del siglo XX y Nicanor Parra.
 
-**Evidencia:** Ficha de autor con un poema o fragmento analizado y definición propia de creacionismo · [Abrir la clase →](../classes/0286/README.md)
+**Evidencia:** Ficha de autor con un poema o fragmento analizado y definición propia de creacionismo · [Abrir la clase →](../classes/13/17/README.md)
 
 ### 18. Nicanor Parra
 
 ¿Qué es la antipoesía? Nicanor Parra, con Poemas y antipoemas (1954), propuso una poesía de lenguaje coloquial, humor y desconfianza ante lo solemne. Ejemplo: un poema que se burla de la propia solemnidad poética. Su obra influyó en generaciones posteriores. Se estudian el uso del habla, la ironía y el artefacto. Cuesta captar la seriedad bajo el humor. Se conecta con Humor y comedia, con Poesía y antipoesía y con Vicente Huidobro.
 
-**Evidencia:** Ficha de autor con un antipoema analizado y un ejercicio propio de registro coloquial · [Abrir la clase →](../classes/0287/README.md)
+**Evidencia:** Ficha de autor con un antipoema analizado y un ejercicio propio de registro coloquial · [Abrir la clase →](../classes/13/18/README.md)
 
 ### 19. María Luisa Bombal
 
 ¿Por qué recuperar a María Luisa Bombal? Autora chilena de La última niebla (1934) y La amortajada (1938), exploró la interioridad femenina, el sueño y la muerte con un lenguaje poético y una técnica narrativa singular. Ejemplo: un relato donde la frontera entre sueño y realidad se desdibuja. Fue leída tardíamente en su valor. Cuesta ubicarla entre movimientos. Se conecta con Literatura de mujeres: historia y reaparición y con Narrador fiable y no fiable.
 
-**Evidencia:** Ficha de autora con análisis de un pasaje y discusión de su recepción · [Abrir la clase →](../classes/0288/README.md)
+**Evidencia:** Ficha de autora con análisis de un pasaje y discusión de su recepción · [Abrir la clase →](../classes/13/19/README.md)
 
 ### 20. Manuel Rojas
 
 ¿Qué ofrece la narrativa de Manuel Rojas? Autor chileno de Hijo de ladrón (1951), retrató la vida de trabajadores, vagabundos y marginados con una prosa directa y una mirada social. Ejemplo: cómo narra la experiencia del trabajo y la calle sin sentimentalismo. Es una obra clave del realismo chileno del siglo XX. Cuesta ver su modernidad técnica bajo la sencillez. Se conecta con Realismo y naturalismo y con Narrativa chilena actual.
 
-**Evidencia:** Ficha de autor con una escena analizada y comparada con una escena de otro autor · [Abrir la clase →](../classes/0289/README.md)
+**Evidencia:** Ficha de autor con una escena analizada y comparada con una escena de otro autor · [Abrir la clase →](../classes/13/20/README.md)
 
 ### 21. José Donoso
 
 ¿Cómo narra José Donoso lo siniestro y lo social? Autor chileno de Coronación (1957) y El obsceno pájaro de la noche (1970), exploró la decadencia de las clases altas, lo grotesco y la identidad fragmentada. Ejemplo: una casa que concentra tensiones sociales. Su estilo es denso y difícil. Participó en el Boom como figura vinculada y a la vez crítica. Cuesta la lectura de El obsceno pájaro de la noche. Se conecta con Boom latinoamericano y Narrador fiable y no fiable.
 
-**Evidencia:** Ficha de autor con análisis de un recurso narrativo y su efecto en el lector · [Abrir la clase →](../classes/0290/README.md)
+**Evidencia:** Ficha de autor con análisis de un recurso narrativo y su efecto en el lector · [Abrir la clase →](../classes/13/21/README.md)
 
 ### 22. Roberto Bolaño
 
 ¿Qué representa Roberto Bolaño para la narrativa reciente? Escritor chileno que vivió en México y España, publicó Los detectives salvajes (1998) y la novela póstuma 2666. Su obra mezcla poesía, detective y crítica de la vida literaria. Ejemplo: una novela construida con voces de testigos. Cuesta ordenar sus múltiples universos y evitar la mitología del autor. Se conecta con Postboom y narrativa reciente y Narración coral y multiperspectiva.
 
-**Evidencia:** Ficha de autor con mapa de voces de una novela y reflexión sobre su recepción · [Abrir la clase →](../classes/0291/README.md)
+**Evidencia:** Ficha de autor con mapa de voces de una novela y reflexión sobre su recepción · [Abrir la clase →](../classes/13/22/README.md)
 
 ### 23. Isabel Allende
 
 ¿Por qué es tan leída Isabel Allende? Autora chilena de La casa de los espíritus (1982), su obra combina historia familiar, política y elementos fantásticos con una narración clara y accesible. Es una de las escritoras en español más traducidas. Ejemplo: una saga familiar que sigue varias generaciones. Hay debates sobre su relación con el realismo mágico y con la crítica académica. Cuesta separar éxito de valoración. Se conecta con Serie y sagas: continuidad y arcos y Literatura de mujeres.
 
-**Evidencia:** Ficha de autora con análisis de una saga familiar y datos de circulación verificados · [Abrir la clase →](../classes/0292/README.md)
+**Evidencia:** Ficha de autora con análisis de una saga familiar y datos de circulación verificados · [Abrir la clase →](../classes/13/23/README.md)
 
 ### 24. Autoras latinoamericanas contemporáneas
 
 ¿Qué escriben hoy las autoras latinoamericanas? Hay una generación amplia con obras que tratan cuerpo, violencia, memoria y familia, con formas que mezclan crónica, ficción y ensayo. Ejemplo: relatos breves de lo cotidiano con tensión sostenida. Se estudian sin reducirlas a una etiqueta. Cuesta elegir una selección representativa y verificarla. Se conecta con Literatura de mujeres: historia y reaparición y con Postboom y narrativa reciente.
 
-**Evidencia:** Ficha comparada de dos autoras con obra, tema, técnica y fuente verificada · [Abrir la clase →](../classes/0293/README.md)
+**Evidencia:** Ficha comparada de dos autoras con obra, tema, técnica y fuente verificada · [Abrir la clase →](../classes/13/24/README.md)
 
 ### 25. Narrativa chilena actual
 
 ¿Qué se publica y se lee hoy en Chile? Hay narradores de varias generaciones, editoriales independientes y regiones diversas, con temas como memoria, desigualdad, territorio y vida urbana. Ejemplo: novelas de dictadura y posdictadura frente a relatos de la vida cotidiana actual. Cuesta distinguir lo notable de lo mediático. Se usan reseñas, catálogos y premios con fecha de consulta. Se conecta con Manuel Rojas, José Donoso y Roberto Bolaño.
 
-**Evidencia:** Panorama de cinco obras recientes con ficha, fecha de consulta y comentario · [Abrir la clase →](../classes/0294/README.md)
+**Evidencia:** Panorama de cinco obras recientes con ficha, fecha de consulta y comentario · [Abrir la clase →](../classes/13/25/README.md)
 
 ### 26. Literatura de pueblos originarios
 
 ¿Qué es la literatura de pueblos originarios y cómo se estudia con respeto? Incluye tradición oral, poesía, relatos y obras actuales en lenguas originarias y en español, como las de autores mapuche. Ejemplo: un poema bilingüe con traducción. Se aprende a citar al autor, la comunidad y la lengua. Cuesta no tratarla como folclor y reconocer la diversidad. Se conecta con Lenguas originarias de Chile y América y con Literatura de pueblos originarios de América en Literatura mundial y tradiciones.
 
-**Evidencia:** Ficha de una obra con lengua, autoría, contexto y notas sobre traducción · [Abrir la clase →](../classes/0295/README.md)
+**Evidencia:** Ficha de una obra con lengua, autoría, contexto y notas sobre traducción · [Abrir la clase →](../classes/13/26/README.md)
 
 ### 27. Narrativa anglosajona clave
 
 ¿Qué autores de lengua inglesa conviene conocer y por qué? Hay una tradición que va de Austen y Dickens a Joyce, Woolf, Faulkner, Hemingway y a autoras y autores contemporáneos. Ejemplo: comparar el monólogo interior de Woolf con la sobriedad de Hemingway. Se estudian técnicas, no solo nombres. Cuesta leer en traducción y elegir un recorte. Se conecta con Realismo y naturalismo y Vanguardias del siglo XX.
 
-**Evidencia:** Ficha comparada de dos autores con técnica, obra y fragmento comentado · [Abrir la clase →](../classes/0296/README.md)
+**Evidencia:** Ficha comparada de dos autores con técnica, obra y fragmento comentado · [Abrir la clase →](../classes/13/27/README.md)
 
 ### 28. Narrativa francesa, alemana y rusa clave
 
 ¿Qué aportan estas tres tradiciones? La francesa desarrolló la novela realista con Balzac, Flaubert y Proust; la alemana, la novela de formación y la reflexión filosófica con Goethe y Mann; la rusa, la novela psicológica y social con Tolstói, Dostoievski y Chéjov. Ejemplo: seguir cómo Flaubert cuida el estilo. Cuesta la traducción y la cantidad de nombres. Se conecta con Romanticismo y realismo y con Traducción y circulación de la literatura mundial.
 
-**Evidencia:** Ficha de movimiento para una tradición con tres autores y una escena comparada · [Abrir la clase →](../classes/0297/README.md)
+**Evidencia:** Ficha de movimiento para una tradición con tres autores y una escena comparada · [Abrir la clase →](../classes/13/28/README.md)
 
 ### 29. Literatura africana, asiática y árabe contemporánea
 
 ¿Qué se escribe hoy fuera de Europa y América? Autores como Chinua Achebe, Naguib Mahfuz, Haruki Murakami o Han Kang, entre otros, tratan colonialismo, modernización, familia y memoria. Ejemplo: un autor que narra una comunidad frente al cambio colonial. Cuesta acceder a buenas traducciones y evitar exotismo. Se conecta con Literatura poscolonial, Literatura africana y Literatura de la diáspora en Literatura mundial y tradiciones.
 
-**Evidencia:** Ficha comparada de dos autores de regiones distintas con contexto y traducción usada · [Abrir la clase →](../classes/0298/README.md)
+**Evidencia:** Ficha comparada de dos autores de regiones distintas con contexto y traducción usada · [Abrir la clase →](../classes/13/29/README.md)
 
 ### 30. Atlas: cómo construir una ficha de autor
 
 ¿Qué debe incluir una ficha de autor útil? Datos verificados (vida y obra), contexto, temas, técnicas, recepción, obras clave con edición usada y citas breves con página. Ejemplo: una ficha que separe hecho documentado de interpretación propia. Cuesta no mezclar biografía con juicio. Se reutiliza para el proyecto final. Se conecta con Atlas: cómo construir una ficha de obra y con Cómo estudiar a un autor sin copiarlo.
 
-**Evidencia:** Plantilla de ficha de autor rellenada con un caso real y fuentes anotadas · [Abrir la clase →](../classes/0299/README.md)
+**Evidencia:** Plantilla de ficha de autor rellenada con un caso real y fuentes anotadas · [Abrir la clase →](../classes/13/30/README.md)
 
 ### 31. Atlas: cómo construir una ficha de obra
 
 ¿Cómo se registra una obra para poder volver a ella? Una ficha de obra incluye datos de edición, resumen sin destripar, estructura, voz, temas, técnicas, contexto de publicación, recepción y citas breves. Ejemplo: una ficha de Pedro Páramo con su estructura de fragmentos. Cuesta resumir sin interpretar. Se usa para comparar obras. Se conecta con Atlas: cómo construir una ficha de autor y Análisis narrativo de una obra completa.
 
-**Evidencia:** Ficha de obra completa de una novela o libro de poemas con evidencias citadas · [Abrir la clase →](../classes/0300/README.md)
+**Evidencia:** Ficha de obra completa de una novela o libro de poemas con evidencias citadas · [Abrir la clase →](../classes/13/31/README.md)
 
 ### 32. Atlas: cómo construir una ficha de movimiento
 
 ¿Cómo se describe un movimiento literario sin caricaturizarlo? Una ficha de movimiento recoge fechas aproximadas, lugares, contexto histórico, rasgos, figuras, obras clave, controversias y relaciones con otros movimientos. Ejemplo: una ficha de Vanguardias del siglo XX que distingue ramas. Cuesta aceptar límites difusos. Se enfatiza la fecha de consulta y las fuentes. Se conecta con Atlas: cómo construir una ficha de autor y con Atlas de tradiciones, textos y movimientos.
 
-**Evidencia:** Ficha de movimiento con rasgos, figuras, obras, polémicas y fuentes · [Abrir la clase →](../classes/0301/README.md)
+**Evidencia:** Ficha de movimiento con rasgos, figuras, obras, polémicas y fuentes · [Abrir la clase →](../classes/13/32/README.md)
 
 ### 33. Proyecto: ficha de autor con lectura guiada
 
 ¿Puedes estudiar a un autor con rigor y producir un material reutilizable? Se elige un autor del bloque o de tu interés, se leen al menos dos obras completas o selección extensa, y se entrega una ficha de autor, dos fichas de obra y una lectura guiada de 800 a 1200 palabras con preguntas y citas breves. Criterios de aceptación: datos verificados con fuente, mecanismos descritos sin copiar, declaración de IA. Reúne todo el bloque.
 
-**Evidencia:** Ficha de autor, dos fichas de obra y lectura guiada con fuentes y citas breves · [Abrir la clase →](../classes/0302/README.md)
+**Evidencia:** Ficha de autor, dos fichas de obra y lectura guiada con fuentes y citas breves · [Abrir la clase →](../classes/13/33/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

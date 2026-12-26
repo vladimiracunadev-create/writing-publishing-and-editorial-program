@@ -67,28 +67,28 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0077 · Niveles de comprensión: literal, inferencial, crítico](../classes/0077/README.md) | Preguntas de los tres niveles aplicadas a un mismo texto | ✅ desarrollada |
-| 2 | [0078 · Idea principal, tesis y argumentos](../classes/0078/README.md) | Esquema de un texto con idea principal, tesis y argumentos numerados | ✅ desarrollada |
-| 3 | [0079 · Inferencias y supuestos implícitos](../classes/0079/README.md) | Lista de supuestos implícitos de un texto, cada uno con su evidencia | ✅ desarrollada |
-| 4 | [0080 · Estructura textual y organizadores](../classes/0080/README.md) | Mapa de estructura de un capítulo con sus organizadores señalados | ✅ desarrollada |
-| 5 | [0081 · Lectura de textos expositivos](../classes/0081/README.md) | Resumen estructurado y glosario de un texto expositivo | ✅ desarrollada |
-| 6 | [0082 · Lectura de textos argumentativos](../classes/0082/README.md) | Tabla de argumentos de un texto con tipo y valoración de cada uno | ✅ desarrollada |
-| 7 | [0083 · Detectar sesgos y posicionamiento del autor](../classes/0083/README.md) | Análisis comparado de dos tratamientos de un mismo hecho | ✅ desarrollada |
-| 8 | [0084 · Falacias y razonamiento defectuoso](../classes/0084/README.md) | Catálogo de cinco falacias halladas en textos reales, con análisis | ✅ desarrollada |
-| 9 | [0085 · Evaluar fuentes y su fiabilidad](../classes/0085/README.md) | Ficha de evaluación de tres fuentes con criterios y decisión final | ✅ desarrollada |
-| 10 | [0086 · Desinformación, noticias falsas y verificación](../classes/0086/README.md) | Informe de verificación de una afirmación dudosa con rastro de fuentes | ✅ desarrollada |
-| 11 | [0087 · Lectura de datos, tablas y gráficos](../classes/0087/README.md) | Lectura anotada de una tabla y un gráfico con sus límites señalados | ✅ desarrollada |
-| 12 | [0088 · Lectura de imágenes, portadas e ilustraciones](../classes/0088/README.md) | Análisis escrito de dos portadas con descripción, lectura y valoración | ✅ desarrollada |
-| 13 | [0089 · Lectura de paratextos: prólogos, notas y epígrafes](../classes/0089/README.md) | Inventario de los paratextos de un libro con la función de cada uno | ✅ desarrollada |
-| 14 | [0090 · Lectura comparada de dos obras](../classes/0090/README.md) | Cuadro comparativo de dos obras con una conclusión argumentada | ✅ desarrollada |
-| 15 | [0091 · Resumen, síntesis y reseña breve](../classes/0091/README.md) | Un resumen, una síntesis y una reseña breve de textos distintos | ✅ desarrollada |
-| 16 | [0092 · Ficha de lectura profesional](../classes/0092/README.md) | Cinco fichas de lectura completas con cita y valoración fundamentada | ✅ desarrollada |
-| 17 | [0093 · Club de lectura y discusión guiada](../classes/0093/README.md) | Guía de discusión con preguntas y registro de la sesión realizada | ✅ desarrollada |
-| 18 | [0094 · Lectura de manuscritos ajenos](../classes/0094/README.md) | Informe de lectura de un manuscrito breve con fortalezas y problemas priorizados | ✅ desarrollada |
-| 19 | [0095 · Lectura de contratos y condiciones editoriales](../classes/0095/README.md) | Resumen anotado de un contrato de ejemplo con preguntas para un profesional | ✅ desarrollada |
-| 20 | [0096 · Lectura de informes de lectura editorial](../classes/0096/README.md) | Análisis de dos informes de lectura con las diferencias explicadas | ✅ desarrollada |
-| 21 | [0097 · Proyecto: dossier de lectura crítica](../classes/0097/README.md) | Dossier de 8 a 12 páginas con ficha, análisis, reseña y fuentes evaluadas | ✅ desarrollada |
-| 22 | [0098 · Evaluación: comprensión crítica](../classes/0098/README.md) | Prueba resuelta con rúbrica aplicada y plan de repaso si procede | ✅ desarrollada |
+| 1 | [05.01 · Niveles de comprensión: literal, inferencial, crítico](../classes/05/01/README.md) | Preguntas de los tres niveles aplicadas a un mismo texto | ✅ desarrollada |
+| 2 | [05.02 · Idea principal, tesis y argumentos](../classes/05/02/README.md) | Esquema de un texto con idea principal, tesis y argumentos numerados | ✅ desarrollada |
+| 3 | [05.03 · Inferencias y supuestos implícitos](../classes/05/03/README.md) | Lista de supuestos implícitos de un texto, cada uno con su evidencia | ✅ desarrollada |
+| 4 | [05.04 · Estructura textual y organizadores](../classes/05/04/README.md) | Mapa de estructura de un capítulo con sus organizadores señalados | ✅ desarrollada |
+| 5 | [05.05 · Lectura de textos expositivos](../classes/05/05/README.md) | Resumen estructurado y glosario de un texto expositivo | ✅ desarrollada |
+| 6 | [05.06 · Lectura de textos argumentativos](../classes/05/06/README.md) | Tabla de argumentos de un texto con tipo y valoración de cada uno | ✅ desarrollada |
+| 7 | [05.07 · Detectar sesgos y posicionamiento del autor](../classes/05/07/README.md) | Análisis comparado de dos tratamientos de un mismo hecho | ✅ desarrollada |
+| 8 | [05.08 · Falacias y razonamiento defectuoso](../classes/05/08/README.md) | Catálogo de cinco falacias halladas en textos reales, con análisis | ✅ desarrollada |
+| 9 | [05.09 · Evaluar fuentes y su fiabilidad](../classes/05/09/README.md) | Ficha de evaluación de tres fuentes con criterios y decisión final | ✅ desarrollada |
+| 10 | [05.10 · Desinformación, noticias falsas y verificación](../classes/05/10/README.md) | Informe de verificación de una afirmación dudosa con rastro de fuentes | ✅ desarrollada |
+| 11 | [05.11 · Lectura de datos, tablas y gráficos](../classes/05/11/README.md) | Lectura anotada de una tabla y un gráfico con sus límites señalados | ✅ desarrollada |
+| 12 | [05.12 · Lectura de imágenes, portadas e ilustraciones](../classes/05/12/README.md) | Análisis escrito de dos portadas con descripción, lectura y valoración | ✅ desarrollada |
+| 13 | [05.13 · Lectura de paratextos: prólogos, notas y epígrafes](../classes/05/13/README.md) | Inventario de los paratextos de un libro con la función de cada uno | ✅ desarrollada |
+| 14 | [05.14 · Lectura comparada de dos obras](../classes/05/14/README.md) | Cuadro comparativo de dos obras con una conclusión argumentada | ✅ desarrollada |
+| 15 | [05.15 · Resumen, síntesis y reseña breve](../classes/05/15/README.md) | Un resumen, una síntesis y una reseña breve de textos distintos | ✅ desarrollada |
+| 16 | [05.16 · Ficha de lectura profesional](../classes/05/16/README.md) | Cinco fichas de lectura completas con cita y valoración fundamentada | ✅ desarrollada |
+| 17 | [05.17 · Club de lectura y discusión guiada](../classes/05/17/README.md) | Guía de discusión con preguntas y registro de la sesión realizada | ✅ desarrollada |
+| 18 | [05.18 · Lectura de manuscritos ajenos](../classes/05/18/README.md) | Informe de lectura de un manuscrito breve con fortalezas y problemas priorizados | ✅ desarrollada |
+| 19 | [05.19 · Lectura de contratos y condiciones editoriales](../classes/05/19/README.md) | Resumen anotado de un contrato de ejemplo con preguntas para un profesional | ✅ desarrollada |
+| 20 | [05.20 · Lectura de informes de lectura editorial](../classes/05/20/README.md) | Análisis de dos informes de lectura con las diferencias explicadas | ✅ desarrollada |
+| 21 | [05.21 · Proyecto: dossier de lectura crítica](../classes/05/21/README.md) | Dossier de 8 a 12 páginas con ficha, análisis, reseña y fuentes evaluadas | ✅ desarrollada |
+| 22 | [05.22 · Evaluación: comprensión crítica](../classes/05/22/README.md) | Prueba resuelta con rúbrica aplicada y plan de repaso si procede | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
@@ -98,133 +98,133 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 Presenta tres niveles de lectura que se apoyan unos en otros. El literal recoge lo que el texto dice; el inferencial, lo que sugiere sin decir; el crítico, lo que valoras de ello. Ejemplo: de una noticia sobre cierre de librerías sacas el dato, deduces la causa probable y juzgas si la evidencia alcanza. Cuesta saltar al juicio sin haber leído literalmente. Es la base de todas las clases siguientes y se conecta con Qué es leer: decodificar, comprender, interpretar de la parte 1.
 
-**Evidencia:** Preguntas de los tres niveles aplicadas a un mismo texto · [Abrir la clase →](../classes/0077/README.md)
+**Evidencia:** Preguntas de los tres niveles aplicadas a un mismo texto · [Abrir la clase →](../classes/05/01/README.md)
 
 ### 02. Idea principal, tesis y argumentos
 
 Enseña a separar de qué trata un texto, qué afirma y con qué razones. La idea principal resume el contenido; la tesis es la afirmación que el autor defiende; los argumentos son las razones que la sostienen. Ejemplo: en una columna sobre bibliotecas, la tesis es que deben ampliar horarios y los argumentos son datos de uso y comparaciones. Cuesta no confundir tema con tesis. Prepara Estructura textual y organizadores y Lectura de textos argumentativos.
 
-**Evidencia:** Esquema de un texto con idea principal, tesis y argumentos numerados · [Abrir la clase →](../classes/0078/README.md)
+**Evidencia:** Esquema de un texto con idea principal, tesis y argumentos numerados · [Abrir la clase →](../classes/05/02/README.md)
 
 ### 03. Inferencias y supuestos implícitos
 
 Trata de lo que un texto da por hecho sin decirlo. Una inferencia es una conclusión razonable a partir de lo dicho; un supuesto implícito es una idea que el autor necesita para que su argumento funcione. Ejemplo: «Como las ventas bajaron, hay que despedir» supone que no existe otra solución. Cuesta explicitar lo obvio para el autor. Se conecta con Implicaturas e intención del hablante de la parte 4 y con Falacias y razonamiento defectuoso.
 
-**Evidencia:** Lista de supuestos implícitos de un texto, cada uno con su evidencia · [Abrir la clase →](../classes/0079/README.md)
+**Evidencia:** Lista de supuestos implícitos de un texto, cada uno con su evidencia · [Abrir la clase →](../classes/05/03/README.md)
 
 ### 04. Estructura textual y organizadores
 
 Muestra cómo se organiza un texto: introducción, desarrollo y cierre, o patrones como causa y efecto, comparación, problema y solución, cronología. Los organizadores (títulos, conectores, listas) guían al lector. Ejemplo: reconocer que un capítulo sigue un patrón de problema y solución facilita resumirlo. Cuesta ver la estructura cuando está oculta. Apoya a Lectura de textos expositivos y se conecta con Coherencia y cohesión textual de la parte 4.
 
-**Evidencia:** Mapa de estructura de un capítulo con sus organizadores señalados · [Abrir la clase →](../classes/0080/README.md)
+**Evidencia:** Mapa de estructura de un capítulo con sus organizadores señalados · [Abrir la clase →](../classes/05/04/README.md)
 
 ### 05. Lectura de textos expositivos
 
 Enseña a leer textos que explican: manuales, divulgación, entradas de enciclopedia. El objetivo es captar conceptos, relaciones y definiciones. Se practica con subrayado selectivo, glosario propio y preguntas previas. Ejemplo: leer un capítulo sobre cómo se imprime un libro y reconstruir las etapas en orden. Cuesta no perder el hilo con vocabulario técnico. Se relaciona con Tipos de texto: narrar, describir, exponer, argumentar de la parte 2 y con la divulgación de la parte 8.
 
-**Evidencia:** Resumen estructurado y glosario de un texto expositivo · [Abrir la clase →](../classes/0081/README.md)
+**Evidencia:** Resumen estructurado y glosario de un texto expositivo · [Abrir la clase →](../classes/05/05/README.md)
 
 ### 06. Lectura de textos argumentativos
 
 Se dedica a textos que buscan convencer: editoriales, ensayos, cartas al director. Se aprende a identificar la tesis, el tipo de argumento (datos, ejemplos, autoridad, analogía) y la fuerza de cada uno. Ejemplo: separar en una columna qué es opinión, qué es dato y qué es apelación emocional. Cuesta evaluar sin dejarse llevar por la forma. Se apoya en Idea principal, tesis y argumentos y anticipa Falacias y razonamiento defectuoso y Artículos, ensayo y no ficción de la parte 12.
 
-**Evidencia:** Tabla de argumentos de un texto con tipo y valoración de cada uno · [Abrir la clase →](../classes/0082/README.md)
+**Evidencia:** Tabla de argumentos de un texto con tipo y valoración de cada uno · [Abrir la clase →](../classes/05/06/README.md)
 
 ### 07. Detectar sesgos y posicionamiento del autor
 
 Todo texto se escribe desde un lugar. Se aprende a ver qué se omite, qué adjetivos cargan la información, qué voces se citan y cuáles no, y qué intereses puede tener quien escribe. Ejemplo: comparar cómo dos medios titulan la misma noticia. Un sesgo no invalida un texto, pero obliga a leerlo con contexto. Cuesta ver el propio sesgo al leer. Se conecta con Connotación y denotación de la parte 4 y con Periodismo (parte 11).
 
-**Evidencia:** Análisis comparado de dos tratamientos de un mismo hecho · [Abrir la clase →](../classes/0083/README.md)
+**Evidencia:** Análisis comparado de dos tratamientos de un mismo hecho · [Abrir la clase →](../classes/05/07/README.md)
 
 ### 08. Falacias y razonamiento defectuoso
 
 Trata de errores de razonamiento que parecen válidos: ataque a la persona, falso dilema, generalización apresurada, apelación a la autoridad, pendiente resbaladiza. Ejemplo: «Es un autor exitoso, así que su opinión sobre edición debe ser correcta». Lo importante es describir el fallo con precisión y no usar la etiqueta como insulto. Cuesta distinguir un argumento débil de uno falaz. Se apoya en Inferencias y supuestos implícitos y prepara Evaluar fuentes y su fiabilidad.
 
-**Evidencia:** Catálogo de cinco falacias halladas en textos reales, con análisis · [Abrir la clase →](../classes/0084/README.md)
+**Evidencia:** Catálogo de cinco falacias halladas en textos reales, con análisis · [Abrir la clase →](../classes/05/08/README.md)
 
 ### 09. Evaluar fuentes y su fiabilidad
 
 Enseña a decidir cuánto confiar en una fuente. Se miran la autoría, el organismo que respalda, la fecha, el método, la existencia de revisión y la transparencia sobre fines o financiamiento. Ejemplo: comparar un artículo revisado por pares, una nota periodística y un blog sobre el mismo dato. Cuesta evitar la regla simplista de que una fuente siempre es buena o mala. Alimenta Desinformación, noticias falsas y verificación y Investigación y documentación de la parte 33.
 
-**Evidencia:** Ficha de evaluación de tres fuentes con criterios y decisión final · [Abrir la clase →](../classes/0085/README.md)
+**Evidencia:** Ficha de evaluación de tres fuentes con criterios y decisión final · [Abrir la clase →](../classes/05/09/README.md)
 
 ### 10. Desinformación, noticias falsas y verificación
 
 Aborda cómo circulan los contenidos falsos o engañosos y cómo verificarlos. Se distinguen error, rumor, manipulación y desinformación deliberada, y se practican pasos de comprobación: buscar la fuente original, verificar fecha y contexto, contrastar con otras fuentes, revisar imágenes. Ejemplo: rastrear una cita atribuida a un escritor hasta su origen. Cuesta frenar el impulso de compartir. Se conecta con Evaluar fuentes y su fiabilidad y con Periodismo (parte 11).
 
-**Evidencia:** Informe de verificación de una afirmación dudosa con rastro de fuentes · [Abrir la clase →](../classes/0086/README.md)
+**Evidencia:** Informe de verificación de una afirmación dudosa con rastro de fuentes · [Abrir la clase →](../classes/05/10/README.md)
 
 ### 11. Lectura de datos, tablas y gráficos
 
 Enseña a leer la información numérica que acompaña a muchos textos. Se revisan ejes, escalas, unidades, fuente del dato y lo que el gráfico no muestra. Ejemplo: un gráfico de ventas de libros con eje truncado que exagera una caída. Lo que cuesta es desconfiar de la imagen sin descartarla. Es la base de lectura de cifras que se amplía en Datos, analítica y economía editorial (parte 42) y que apoya Evaluar fuentes y su fiabilidad.
 
-**Evidencia:** Lectura anotada de una tabla y un gráfico con sus límites señalados · [Abrir la clase →](../classes/0087/README.md)
+**Evidencia:** Lectura anotada de una tabla y un gráfico con sus límites señalados · [Abrir la clase →](../classes/05/11/README.md)
 
 ### 12. Lectura de imágenes, portadas e ilustraciones
 
 Trata la imagen como texto. Una portada comunica género, tono y público antes de que leas una línea; una ilustración añade o contradice lo escrito. Se analizan composición, color, tipografía y relación con el contenido. Ejemplo: comparar dos portadas de la misma novela y decir a qué lector apunta cada una. Cuesta describir antes de interpretar. Se conecta con Tipografía, diseño y producción física (parte 25) y con Libros de imágenes y primeros lectores de la parte 8.
 
-**Evidencia:** Análisis escrito de dos portadas con descripción, lectura y valoración · [Abrir la clase →](../classes/0088/README.md)
+**Evidencia:** Análisis escrito de dos portadas con descripción, lectura y valoración · [Abrir la clase →](../classes/05/12/README.md)
 
 ### 13. Lectura de paratextos: prólogos, notas y epígrafes
 
 Explica que un libro es más que su texto principal. Prólogo, índice, notas, epígrafe, dedicatoria, solapa, contraportada y créditos orientan la lectura y dicen cómo se hizo la obra. Ejemplo: la página de créditos revela editorial, edición, ISBN y traductor. Cuesta saltarse estas partes por costumbre. Se relaciona con Metadatos, identificadores y descubribilidad (parte 27) y con la anatomía del libro de Construcción integral de un libro (parte 20).
 
-**Evidencia:** Inventario de los paratextos de un libro con la función de cada uno · [Abrir la clase →](../classes/0089/README.md)
+**Evidencia:** Inventario de los paratextos de un libro con la función de cada uno · [Abrir la clase →](../classes/05/13/README.md)
 
 ### 14. Lectura comparada de dos obras
 
 Enseña a leer dos obras a la luz una de la otra. Se eligen criterios (tema, estructura, voz, público) y se contrastan con evidencias concretas. Ejemplo: dos novelas sobre migración, comparadas por punto de vista y final. Lo difícil es no derivar en una lista de parecidos y diferencias sin conclusión. Se apoya en Lectura de ficción versus lectura de no ficción de la parte 1 y prepara Resumen, síntesis y reseña breve.
 
-**Evidencia:** Cuadro comparativo de dos obras con una conclusión argumentada · [Abrir la clase →](../classes/0090/README.md)
+**Evidencia:** Cuadro comparativo de dos obras con una conclusión argumentada · [Abrir la clase →](../classes/05/14/README.md)
 
 ### 15. Resumen, síntesis y reseña breve
 
 Distingue tres productos escritos. El resumen reduce un texto fiel a su orden; la síntesis integra varios textos en una visión propia; la reseña informa y valora para un lector que decide si leer. Ejemplo: resumir un capítulo en cien palabras y reseñar una novela en trescientas. Cuesta mantener la fidelidad sin copiar. Se conecta con Claridad, concisión y precisión de la parte 2 y prepara Ficha de lectura profesional.
 
-**Evidencia:** Un resumen, una síntesis y una reseña breve de textos distintos · [Abrir la clase →](../classes/0091/README.md)
+**Evidencia:** Un resumen, una síntesis y una reseña breve de textos distintos · [Abrir la clase →](../classes/05/15/README.md)
 
 ### 16. Ficha de lectura profesional
 
 Muestra cómo registrar una lectura de modo reutilizable: datos bibliográficos completos, tema, resumen, citas con página, valoración y utilidad para un proyecto. Ejemplo: una ficha que permite, meses después, recordar por qué un ensayo importa para tu investigación. Cuesta ser breve sin perder lo esencial. Retoma la Bitácora de lectura y ficha de obra de la parte 1 con más rigor, y es insumo de Investigación y documentación (parte 33).
 
-**Evidencia:** Cinco fichas de lectura completas con cita y valoración fundamentada · [Abrir la clase →](../classes/0092/README.md)
+**Evidencia:** Cinco fichas de lectura completas con cita y valoración fundamentada · [Abrir la clase →](../classes/05/16/README.md)
 
 ### 17. Club de lectura y discusión guiada
 
 Trata de leer en conjunto. Se diseñan preguntas abiertas, se modera para que hablen todos y se cuida que la discusión parta del texto y no de impresiones sueltas. Ejemplo: preparar cinco preguntas sobre una novela corta y dirigir una sesión de cuarenta minutos. Cuesta escuchar posturas distintas sin zanjarlas. Se conecta con Feedback: pedirlo, recibirlo y usarlo de la parte 2 y con la comunidad lectora de Marketing del libro y comunidad (parte 40).
 
-**Evidencia:** Guía de discusión con preguntas y registro de la sesión realizada · [Abrir la clase →](../classes/0093/README.md)
+**Evidencia:** Guía de discusión con preguntas y registro de la sesión realizada · [Abrir la clase →](../classes/05/17/README.md)
 
 ### 18. Lectura de manuscritos ajenos
 
 Enseña a leer un manuscrito que no es tuyo, con respeto al autor y método. Se lee primero entero, sin corregir, para captar el conjunto; luego se evalúa estructura, voz, ritmo y público. Ejemplo: devolver a un autor tres fortalezas, tres problemas principales y sugerencias priorizadas. Cuesta separar el gusto personal del juicio de oficio. Prepara Lectura de informes de lectura editorial y la evaluación de originales de Editorial tradicional y cargos (parte 21).
 
-**Evidencia:** Informe de lectura de un manuscrito breve con fortalezas y problemas priorizados · [Abrir la clase →](../classes/0094/README.md)
+**Evidencia:** Informe de lectura de un manuscrito breve con fortalezas y problemas priorizados · [Abrir la clase →](../classes/05/18/README.md)
 
 ### 19. Lectura de contratos y condiciones editoriales
 
 Introduce cómo leer un contrato editorial: partes, objeto, derechos cedidos, territorio, duración, remuneración, plazos y cláusulas de salida. Ejemplo: leer un contrato de ejemplo y subrayar qué derechos se ceden y por cuánto tiempo. Cuesta el lenguaje jurídico y la tentación de firmar sin entender. Esta clase enseña a leer y a hacer preguntas; no es asesoría legal y depende de la ley aplicable. Se amplía en Propiedad intelectual y derechos (parte 36) y Autor profesional y negocio (parte 22).
 
-**Evidencia:** Resumen anotado de un contrato de ejemplo con preguntas para un profesional · [Abrir la clase →](../classes/0095/README.md)
+**Evidencia:** Resumen anotado de un contrato de ejemplo con preguntas para un profesional · [Abrir la clase →](../classes/05/19/README.md)
 
 ### 20. Lectura de informes de lectura editorial
 
 Enseña a leer y entender los informes que una editorial elabora sobre un original: resumen, análisis, valoración de mercado y recomendación. Ejemplo: contrastar dos informes sobre un mismo manuscrito y ver por qué recomiendan cosas distintas. Cuesta leer entre líneas el criterio editorial. Se conecta con Lectura de manuscritos ajenos y con el trabajo de comité de Editorial tradicional y cargos (parte 21).
 
-**Evidencia:** Análisis de dos informes de lectura con las diferencias explicadas · [Abrir la clase →](../classes/0096/README.md)
+**Evidencia:** Análisis de dos informes de lectura con las diferencias explicadas · [Abrir la clase →](../classes/05/20/README.md)
 
 ### 21. Proyecto: dossier de lectura crítica
 
 Entregable que reúne el bloque. Eliges una obra y su contexto, y preparas un dossier con ficha de lectura, análisis de tesis o estructura, evaluación de fuentes citadas, lectura de paratextos, una reseña y un cuadro de limitaciones. Criterio de aceptación: cada afirmación se apoya en evidencia del texto, las fuentes están valoradas y se declara cualquier ayuda externa. Integra todas las clases anteriores y es insumo del portafolio de la parte 49.
 
-**Evidencia:** Dossier de 8 a 12 páginas con ficha, análisis, reseña y fuentes evaluadas · [Abrir la clase →](../classes/0097/README.md)
+**Evidencia:** Dossier de 8 a 12 páginas con ficha, análisis, reseña y fuentes evaluadas · [Abrir la clase →](../classes/05/21/README.md)
 
 ### 22. Evaluación: comprensión crítica
 
 Prueba de cierre del bloque. Se lee un texto nuevo y se responde por escrito: niveles de comprensión, tesis y argumentos, supuestos, sesgos, falacias, calidad de fuentes y lectura de un dato. Se evalúa con la rúbrica del programa. Lo que cuesta es sostener el análisis en un tiempo limitado. Sirve para decidir si pasas a las partes siguientes o repasas clases concretas, y retoma lo trabajado desde Niveles de comprensión: literal, inferencial, crítico.
 
-**Evidencia:** Prueba resuelta con rúbrica aplicada y plan de repaso si procede · [Abrir la clase →](../classes/0098/README.md)
+**Evidencia:** Prueba resuelta con rúbrica aplicada y plan de repaso si procede · [Abrir la clase →](../classes/05/22/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

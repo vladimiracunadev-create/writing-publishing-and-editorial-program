@@ -65,32 +65,32 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0880 · Marketing editorial: principios](../classes/0880/README.md) | Resumen de una página con los principios de marketing aplicados a tu libro y los límites del presupuesto. | 📝 ficha (por desarrollar) |
-| 2 | [0881 · Público objetivo y posicionamiento](../classes/0881/README.md) | Ficha de público con dos perfiles de lector, comparables en el mercado, y frase de posicionamiento. | 📝 ficha (por desarrollar) |
-| 3 | [0882 · Título, subtítulo y portada como marketing](../classes/0882/README.md) | Tres propuestas de título y portada con prueba a cinco lectores del público objetivo y decisión razonada. | 📝 ficha (por desarrollar) |
-| 4 | [0883 · Sinopsis, solapas y textos de venta](../classes/0883/README.md) | Paquete de textos de venta con frase gancho, dos sinopsis, biografía y texto de solapa. | 📝 ficha (por desarrollar) |
-| 5 | [0884 · Dossier de prensa y nota de prensa](../classes/0884/README.md) | Dossier de prensa de dos páginas y nota de prensa de una página con datos verificados. | 📝 ficha (por desarrollar) |
-| 6 | [0885 · Relaciones con medios y reseñistas](../classes/0885/README.md) | Lista de veinte contactos con criterio de afinidad, mensaje personalizado modelo y registro de seguimiento. | 📝 ficha (por desarrollar) |
-| 7 | [0886 · Lanzamiento: calendario y plan](../classes/0886/README.md) | Calendario de lanzamiento semana a semana con responsables, presupuesto y metas medibles. | 📝 ficha (por desarrollar) |
-| 8 | [0887 · Presentaciones y eventos](../classes/0887/README.md) | Guion de una presentación de cuarenta minutos con convocatoria, orden del acto y recogida de contactos. | 📝 ficha (por desarrollar) |
-| 9 | [0888 · Ferias, festivales y circuitos literarios](../classes/0888/README.md) | Evaluación de tres ferias o festivales con costo, público, retorno esperado y decisión. | 📝 ficha (por desarrollar) |
-| 10 | [0889 · Booktubers, bookstagram y booktok](../classes/0889/README.md) | Lista de diez creadores afines con criterio, propuesta de colaboración y forma de declarar el acuerdo. | 📝 ficha (por desarrollar) |
-| 11 | [0890 · Redes sociales para libros](../classes/0890/README.md) | Plan de contenidos de un mes con plataforma elegida, tipos de publicación, frecuencia y objetivo. | 📝 ficha (por desarrollar) |
-| 12 | [0891 · Newsletter y marketing de correo](../classes/0891/README.md) | Diseño de boletín con formulario de alta, texto de bienvenida, calendario y tres envíos redactados. | 📝 ficha (por desarrollar) |
-| 13 | [0892 · Sitio web y SEO](../classes/0892/README.md) | Página de libro publicada o maquetada con metadatos, textos optimizados y lista de verificación de SEO. | 📝 ficha (por desarrollar) |
-| 14 | [0893 · Publicidad paga: Amazon Ads, Meta y otras](../classes/0893/README.md) | Plan de campaña de prueba con presupuesto, segmentación, dos anuncios, criterio de parada y registro. | 📝 ficha (por desarrollar) |
-| 15 | [0894 · Reseñas y prelectores (ARC)](../classes/0894/README.md) | Programa de prelectores con lista, plazo, mensaje de solicitud y política de reseñas honestas. | 📝 ficha (por desarrollar) |
-| 16 | [0895 · Comunidad de lectores y clubes](../classes/0895/README.md) | Guía de lectura de diez preguntas y plan para acercarse a cinco clubes de lectura. | 📝 ficha (por desarrollar) |
-| 17 | [0896 · Alianzas con librerías y bibliotecas](../classes/0896/README.md) | Propuesta tipo para libreros y bibliotecarios con condiciones, materiales y calendario de actividades. | 📝 ficha (por desarrollar) |
-| 18 | [0897 · Premios y reconocimientos](../classes/0897/README.md) | Calendario de premios elegidos con bases leídas, costo, plazo y justificación de la postulación. | 📝 ficha (por desarrollar) |
-| 19 | [0898 · Marketing de fondo y largo plazo](../classes/0898/README.md) | Plan de revitalización de un libro de fondo con cuatro acciones, calendario y medida de resultado. | 📝 ficha (por desarrollar) |
-| 20 | [0899 · Marketing de no ficción y autoridad](../classes/0899/README.md) | Plan de autoridad con tres contenidos de apoyo, tres plataformas de presencia y tema de cada uno. | 📝 ficha (por desarrollar) |
-| 21 | [0900 · Marketing de literatura infantil](../classes/0900/README.md) | Plan para adultos mediadores con guía didáctica, materiales para aula y política de privacidad con menores. | 📝 ficha (por desarrollar) |
-| 22 | [0901 · Marketing de poesía y nichos](../classes/0901/README.md) | Mapa de circuito de un nicho con diez espacios de difusión y plan de presencia anual. | 📝 ficha (por desarrollar) |
-| 23 | [0902 · Merchandising y extensiones de marca](../classes/0902/README.md) | Ficha de un producto derivado con costo, margen, tirada, riesgo y relación con el libro. | 📝 ficha (por desarrollar) |
-| 24 | [0903 · Ética del marketing: reseñas falsas y manipulación](../classes/0903/README.md) | Código de ética de marketing de una página con prácticas permitidas, prohibidas y declaraciones obligatorias. | 📝 ficha (por desarrollar) |
-| 25 | [0904 · Medición de campañas](../classes/0904/README.md) | Informe de una campaña con meta, indicadores, resultados, costos y conclusiones sobre qué repetir. | 📝 ficha (por desarrollar) |
-| 26 | [0905 · Proyecto: plan de marketing de lanzamiento](../classes/0905/README.md) | Plan de lanzamiento con calendario, presupuesto, textos, código ético, metas medibles y declaración de IA. | 📝 ficha (por desarrollar) |
+| 1 | [40.01 · Marketing editorial: principios](../classes/40/01/README.md) | Resumen de una página con los principios de marketing aplicados a tu libro y los límites del presupuesto. | 📝 ficha (por desarrollar) |
+| 2 | [40.02 · Público objetivo y posicionamiento](../classes/40/02/README.md) | Ficha de público con dos perfiles de lector, comparables en el mercado, y frase de posicionamiento. | 📝 ficha (por desarrollar) |
+| 3 | [40.03 · Título, subtítulo y portada como marketing](../classes/40/03/README.md) | Tres propuestas de título y portada con prueba a cinco lectores del público objetivo y decisión razonada. | 📝 ficha (por desarrollar) |
+| 4 | [40.04 · Sinopsis, solapas y textos de venta](../classes/40/04/README.md) | Paquete de textos de venta con frase gancho, dos sinopsis, biografía y texto de solapa. | 📝 ficha (por desarrollar) |
+| 5 | [40.05 · Dossier de prensa y nota de prensa](../classes/40/05/README.md) | Dossier de prensa de dos páginas y nota de prensa de una página con datos verificados. | 📝 ficha (por desarrollar) |
+| 6 | [40.06 · Relaciones con medios y reseñistas](../classes/40/06/README.md) | Lista de veinte contactos con criterio de afinidad, mensaje personalizado modelo y registro de seguimiento. | 📝 ficha (por desarrollar) |
+| 7 | [40.07 · Lanzamiento: calendario y plan](../classes/40/07/README.md) | Calendario de lanzamiento semana a semana con responsables, presupuesto y metas medibles. | 📝 ficha (por desarrollar) |
+| 8 | [40.08 · Presentaciones y eventos](../classes/40/08/README.md) | Guion de una presentación de cuarenta minutos con convocatoria, orden del acto y recogida de contactos. | 📝 ficha (por desarrollar) |
+| 9 | [40.09 · Ferias, festivales y circuitos literarios](../classes/40/09/README.md) | Evaluación de tres ferias o festivales con costo, público, retorno esperado y decisión. | 📝 ficha (por desarrollar) |
+| 10 | [40.10 · Booktubers, bookstagram y booktok](../classes/40/10/README.md) | Lista de diez creadores afines con criterio, propuesta de colaboración y forma de declarar el acuerdo. | 📝 ficha (por desarrollar) |
+| 11 | [40.11 · Redes sociales para libros](../classes/40/11/README.md) | Plan de contenidos de un mes con plataforma elegida, tipos de publicación, frecuencia y objetivo. | 📝 ficha (por desarrollar) |
+| 12 | [40.12 · Newsletter y marketing de correo](../classes/40/12/README.md) | Diseño de boletín con formulario de alta, texto de bienvenida, calendario y tres envíos redactados. | 📝 ficha (por desarrollar) |
+| 13 | [40.13 · Sitio web y SEO](../classes/40/13/README.md) | Página de libro publicada o maquetada con metadatos, textos optimizados y lista de verificación de SEO. | 📝 ficha (por desarrollar) |
+| 14 | [40.14 · Publicidad paga: Amazon Ads, Meta y otras](../classes/40/14/README.md) | Plan de campaña de prueba con presupuesto, segmentación, dos anuncios, criterio de parada y registro. | 📝 ficha (por desarrollar) |
+| 15 | [40.15 · Reseñas y prelectores (ARC)](../classes/40/15/README.md) | Programa de prelectores con lista, plazo, mensaje de solicitud y política de reseñas honestas. | 📝 ficha (por desarrollar) |
+| 16 | [40.16 · Comunidad de lectores y clubes](../classes/40/16/README.md) | Guía de lectura de diez preguntas y plan para acercarse a cinco clubes de lectura. | 📝 ficha (por desarrollar) |
+| 17 | [40.17 · Alianzas con librerías y bibliotecas](../classes/40/17/README.md) | Propuesta tipo para libreros y bibliotecarios con condiciones, materiales y calendario de actividades. | 📝 ficha (por desarrollar) |
+| 18 | [40.18 · Premios y reconocimientos](../classes/40/18/README.md) | Calendario de premios elegidos con bases leídas, costo, plazo y justificación de la postulación. | 📝 ficha (por desarrollar) |
+| 19 | [40.19 · Marketing de fondo y largo plazo](../classes/40/19/README.md) | Plan de revitalización de un libro de fondo con cuatro acciones, calendario y medida de resultado. | 📝 ficha (por desarrollar) |
+| 20 | [40.20 · Marketing de no ficción y autoridad](../classes/40/20/README.md) | Plan de autoridad con tres contenidos de apoyo, tres plataformas de presencia y tema de cada uno. | 📝 ficha (por desarrollar) |
+| 21 | [40.21 · Marketing de literatura infantil](../classes/40/21/README.md) | Plan para adultos mediadores con guía didáctica, materiales para aula y política de privacidad con menores. | 📝 ficha (por desarrollar) |
+| 22 | [40.22 · Marketing de poesía y nichos](../classes/40/22/README.md) | Mapa de circuito de un nicho con diez espacios de difusión y plan de presencia anual. | 📝 ficha (por desarrollar) |
+| 23 | [40.23 · Merchandising y extensiones de marca](../classes/40/23/README.md) | Ficha de un producto derivado con costo, margen, tirada, riesgo y relación con el libro. | 📝 ficha (por desarrollar) |
+| 24 | [40.24 · Ética del marketing: reseñas falsas y manipulación](../classes/40/24/README.md) | Código de ética de marketing de una página con prácticas permitidas, prohibidas y declaraciones obligatorias. | 📝 ficha (por desarrollar) |
+| 25 | [40.25 · Medición de campañas](../classes/40/25/README.md) | Informe de una campaña con meta, indicadores, resultados, costos y conclusiones sobre qué repetir. | 📝 ficha (por desarrollar) |
+| 26 | [40.26 · Proyecto: plan de marketing de lanzamiento](../classes/40/26/README.md) | Plan de lanzamiento con calendario, presupuesto, textos, código ético, metas medibles y declaración de IA. | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -100,157 +100,157 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Qué es promocionar un libro con honestidad? La clase presenta los principios: conocer al lector, comunicar el valor del libro, estar presente donde esa persona busca y medir. Un libro no se vende solo por existir, y tampoco por gritar más fuerte. Ejemplo: un ensayo sobre jardinería urbana se promueve en comunidades de jardinería y no en foros generales. Lo que cuesta es renunciar a la fantasía de que un solo canal lo resolverá. Se conecta con Público objetivo y posicionamiento y con Autor profesional y negocio (parte 22).
 
-**Evidencia:** Resumen de una página con los principios de marketing aplicados a tu libro y los límites del presupuesto. · [Abrir la clase →](../classes/0880/README.md)
+**Evidencia:** Resumen de una página con los principios de marketing aplicados a tu libro y los límites del presupuesto. · [Abrir la clase →](../classes/40/01/README.md)
 
 ### 02. Público objetivo y posicionamiento
 
 ¿Para quién es este libro y por qué lo elegiría? La clase enseña a describir al lector concreto: qué lee, dónde se informa, qué problema o deseo tiene. El posicionamiento resume qué lugar ocupa el libro frente a otros. Ejemplo: una novela negra ambientada en un puerto se dirige a lectores de novela negra regional, no a todos los de novela. Lo habitual es definir públicos demasiado amplios. Se usa evidencia, no suposiciones. Prepara Título, subtítulo y portada como marketing y Sinopsis, solapas y textos de venta.
 
-**Evidencia:** Ficha de público con dos perfiles de lector, comparables en el mercado, y frase de posicionamiento. · [Abrir la clase →](../classes/0881/README.md)
+**Evidencia:** Ficha de público con dos perfiles de lector, comparables en el mercado, y frase de posicionamiento. · [Abrir la clase →](../classes/40/02/README.md)
 
 ### 03. Título, subtítulo y portada como marketing
 
 El título, el subtítulo y la portada son lo primero que ve el lector y tienen que decir de qué trata, para quién y qué tono tiene. La clase examina cómo se prueban: comparando con libros del género, mostrando versiones a lectores objetivo y mirando cómo se ven en miniatura en una tienda en línea. Ejemplo: un subtítulo que aclara el tema en un ensayo de título poético. Lo difícil es separar el gusto propio del efecto en el lector. Se conecta con Tipografía, diseño y producción física (parte 25).
 
-**Evidencia:** Tres propuestas de título y portada con prueba a cinco lectores del público objetivo y decisión razonada. · [Abrir la clase →](../classes/0882/README.md)
+**Evidencia:** Tres propuestas de título y portada con prueba a cinco lectores del público objetivo y decisión razonada. · [Abrir la clase →](../classes/40/03/README.md)
 
 ### 04. Sinopsis, solapas y textos de venta
 
 El texto de venta convence en pocos segundos. La clase enseña a escribir una frase gancho, una sinopsis de cien palabras y otra de trescientas, una biografía de autor y el texto de solapa y contraportada. Ejemplo: contar el conflicto central sin desvelar el final. Se evitan superlativos vacíos y se cuida que cada afirmación pueda sostenerse. Lo habitual es resumir la trama en lugar de mostrar por qué leerlo. Los textos se reutilizan en metadatos. Se une con Metadatos, identificadores y descubribilidad (parte 27).
 
-**Evidencia:** Paquete de textos de venta con frase gancho, dos sinopsis, biografía y texto de solapa. · [Abrir la clase →](../classes/0883/README.md)
+**Evidencia:** Paquete de textos de venta con frase gancho, dos sinopsis, biografía y texto de solapa. · [Abrir la clase →](../classes/40/04/README.md)
 
 ### 05. Dossier de prensa y nota de prensa
 
 Un dossier de prensa reúne lo que un periodista necesita: ficha del libro, sinopsis, biografía, imágenes, citas verificables, contacto. La nota de prensa anuncia una novedad con un titular claro y datos útiles en el primer párrafo. Ejemplo: enviar una nota que explica por qué el libro importa esta semana. Lo difícil es escribir como noticia y no como publicidad. Se verifican todos los datos antes de enviar. Se conecta con Periodismo (parte 11) y con Relaciones con medios y reseñistas.
 
-**Evidencia:** Dossier de prensa de dos páginas y nota de prensa de una página con datos verificados. · [Abrir la clase →](../classes/0884/README.md)
+**Evidencia:** Dossier de prensa de dos páginas y nota de prensa de una página con datos verificados. · [Abrir la clase →](../classes/40/05/README.md)
 
 ### 06. Relaciones con medios y reseñistas
 
 ¿Cómo se consigue que alguien hable de un libro? La clase trata cómo elaborar una lista de medios y personas afines, cómo escribir un primer contacto breve y personal, cómo hacer seguimiento sin presionar y cómo agradecer. Ejemplo: enviar el libro solo a quien reseña ese género. Lo habitual es enviar mensajes masivos. No hay garantía de cobertura. Se respeta la independencia del reseñista y no se pagan reseñas encubiertas. Se une con Dossier de prensa y nota de prensa y con Ética del marketing: reseñas falsas y manipulación.
 
-**Evidencia:** Lista de veinte contactos con criterio de afinidad, mensaje personalizado modelo y registro de seguimiento. · [Abrir la clase →](../classes/0885/README.md)
+**Evidencia:** Lista de veinte contactos con criterio de afinidad, mensaje personalizado modelo y registro de seguimiento. · [Abrir la clase →](../classes/40/06/README.md)
 
 ### 07. Lanzamiento: calendario y plan
 
 Un lanzamiento reúne acciones en torno a una fecha. La clase enseña a planificar desde tres meses antes hasta tres meses después: anuncio, preventa, envío de ejemplares, reseñas, presentación, publicidad y balance. Ejemplo: concentrar las acciones la semana de salida para generar visibilidad. Lo difícil es evitar saturar al público o agotar el presupuesto al principio. Se define qué éxito se espera. Se coordina con la distribución. Se une con Cadena de suministro, distribución y ventas (parte 39) y Medición de campañas.
 
-**Evidencia:** Calendario de lanzamiento semana a semana con responsables, presupuesto y metas medibles. · [Abrir la clase →](../classes/0886/README.md)
+**Evidencia:** Calendario de lanzamiento semana a semana con responsables, presupuesto y metas medibles. · [Abrir la clase →](../classes/40/07/README.md)
 
 ### 08. Presentaciones y eventos
 
 Una presentación de libro es una conversación pública que da razones para leer. La clase trata cómo elegir el lugar, quién acompaña al autor, cómo estructurar el acto, cuánto debe durar, cómo convocar y cómo aprovechar la presencia para vender y recoger contactos. Ejemplo: una presentación breve con lectura de un fragmento y preguntas. Lo habitual es hablar demasiado del autor y poco del libro. También se cuidan accesibilidad y costos. Se relaciona con Oratoria y entrevista (parte 18) y con Ferias, festivales y circuitos literarios.
 
-**Evidencia:** Guion de una presentación de cuarenta minutos con convocatoria, orden del acto y recogida de contactos. · [Abrir la clase →](../classes/0887/README.md)
+**Evidencia:** Guion de una presentación de cuarenta minutos con convocatoria, orden del acto y recogida de contactos. · [Abrir la clase →](../classes/40/08/README.md)
 
 ### 09. Ferias, festivales y circuitos literarios
 
 Las ferias y festivales concentran lectores, libreros y prensa, pero tienen costos y condiciones. La clase enseña a evaluar si conviene participar según público, costo, ventas posibles y contactos, a preparar un espacio y a atender. Ejemplo: elegir un festival pequeño de la propia región antes que una gran feria costosa. Las tarifas y calendarios cambian y se verifican. Lo difícil es medir el retorno. Se une con Presentaciones y eventos y con Alianzas con librerías y bibliotecas.
 
-**Evidencia:** Evaluación de tres ferias o festivales con costo, público, retorno esperado y decisión. · [Abrir la clase →](../classes/0888/README.md)
+**Evidencia:** Evaluación de tres ferias o festivales con costo, público, retorno esperado y decisión. · [Abrir la clase →](../classes/40/09/README.md)
 
 ### 10. Booktubers, bookstagram y booktok
 
 Los creadores de contenido recomiendan libros a comunidades que confían en su gusto. La clase explica cómo identificarlos por afinidad y no por tamaño, cómo contactarlos con respeto, qué condiciones proponer y cómo declarar los acuerdos. Ejemplo: un creador pequeño de un género específico puede llegar mejor que uno enorme y generalista. Las plataformas y su alcance cambian rápido. Lo difícil es preservar su independencia. La publicidad debe señalarse según las normas aplicables. Se une con Redes sociales para libros.
 
-**Evidencia:** Lista de diez creadores afines con criterio, propuesta de colaboración y forma de declarar el acuerdo. · [Abrir la clase →](../classes/0889/README.md)
+**Evidencia:** Lista de diez creadores afines con criterio, propuesta de colaboración y forma de declarar el acuerdo. · [Abrir la clase →](../classes/40/10/README.md)
 
 ### 11. Redes sociales para libros
 
 Las redes sirven para mostrar el libro, conversar con lectores y construir presencia, no solo para anunciar. La clase enseña a elegir una o dos plataformas según el público, a definir qué se publica, con qué frecuencia y con qué tono, y a no depender de una sola cuenta. Ejemplo: compartir fragmentos, procesos de escritura y recomendaciones, no solo enlaces de compra. Las normas y alcances de cada red cambian. Lo habitual es abandonar a las pocas semanas. Se conecta con Newsletter y marketing de correo.
 
-**Evidencia:** Plan de contenidos de un mes con plataforma elegida, tipos de publicación, frecuencia y objetivo. · [Abrir la clase →](../classes/0890/README.md)
+**Evidencia:** Plan de contenidos de un mes con plataforma elegida, tipos de publicación, frecuencia y objetivo. · [Abrir la clase →](../classes/40/11/README.md)
 
 ### 12. Newsletter y marketing de correo
 
 Un boletín por correo llega a personas que dieron su permiso y no depende de un algoritmo. La clase trata cómo reunir suscriptores con consentimiento, qué enviar, con qué frecuencia y cómo medir apertura y clics. Ejemplo: un boletín mensual con adelantos, recomendaciones y noticias de lanzamiento. Las normas de privacidad y consentimiento dependen de la ley aplicable y no es asesoría legal. Lo difícil es sostener el ritmo. Se une con Sitio web y SEO y con Comunidad de lectores y clubes.
 
-**Evidencia:** Diseño de boletín con formulario de alta, texto de bienvenida, calendario y tres envíos redactados. · [Abrir la clase →](../classes/0891/README.md)
+**Evidencia:** Diseño de boletín con formulario de alta, texto de bienvenida, calendario y tres envíos redactados. · [Abrir la clase →](../classes/40/12/README.md)
 
 ### 13. Sitio web y SEO
 
 El sitio web es la casa propia del libro y del autor. La clase enseña qué debe tener: página de cada libro, enlaces de compra, biografía, contacto y suscripción. SEO es el conjunto de prácticas que ayudan a que una página aparezca en buscadores: títulos claros, textos útiles, datos estructurados y velocidad. Ejemplo: una página de libro con sinopsis, reseñas verificables y enlaces a varias tiendas. Los algoritmos cambian. Se vincula con Metadatos, identificadores y descubribilidad (parte 27).
 
-**Evidencia:** Página de libro publicada o maquetada con metadatos, textos optimizados y lista de verificación de SEO. · [Abrir la clase →](../classes/0892/README.md)
+**Evidencia:** Página de libro publicada o maquetada con metadatos, textos optimizados y lista de verificación de SEO. · [Abrir la clase →](../classes/40/13/README.md)
 
 ### 14. Publicidad paga: Amazon Ads, Meta y otras
 
 La publicidad paga compra visibilidad. La clase explica cómo funcionan las subastas por palabras clave y por segmentación, cómo definir un presupuesto pequeño, cómo escribir un anuncio, qué medir y cuándo parar. Ejemplo: empezar con una cifra baja, probar dos anuncios y comparar el costo por venta. Las plataformas, reglas y precios cambian y se verifican. Lo difícil es no gastar sin medir. No hay garantía de retorno. Se une con Medición de campañas y con Marketing de fondo y largo plazo.
 
-**Evidencia:** Plan de campaña de prueba con presupuesto, segmentación, dos anuncios, criterio de parada y registro. · [Abrir la clase →](../classes/0893/README.md)
+**Evidencia:** Plan de campaña de prueba con presupuesto, segmentación, dos anuncios, criterio de parada y registro. · [Abrir la clase →](../classes/40/14/README.md)
 
 ### 15. Reseñas y prelectores (ARC)
 
 Los lectores previos reciben el libro antes de salir y pueden ofrecer reseñas honestas. La clase trata cómo reunir un grupo de prelectores, qué enviar, qué plazos pedir, cómo pedir reseña sin condicionar el sentido de la opinión y cómo agradecer. Ejemplo: enviar el archivo a veinte lectores del género seis semanas antes. Se declara la gratuidad del ejemplar según la norma de cada plataforma. Lo difícil es no presionar. Se relaciona con Ética del marketing: reseñas falsas y manipulación.
 
-**Evidencia:** Programa de prelectores con lista, plazo, mensaje de solicitud y política de reseñas honestas. · [Abrir la clase →](../classes/0894/README.md)
+**Evidencia:** Programa de prelectores con lista, plazo, mensaje de solicitud y política de reseñas honestas. · [Abrir la clase →](../classes/40/15/README.md)
 
 ### 16. Comunidad de lectores y clubes
 
 Una comunidad es un grupo que comparte intereses y se habla entre sí, más allá de comprar. La clase enseña a participar en clubes de lectura, ofrecer guías de lectura, crear espacios propios y escuchar. Ejemplo: preparar preguntas de discusión para clubes y ofrecer una charla con el autor. Una comunidad crece despacio y no se compra. Lo habitual es hablar solo de ventas. Se respeta la privacidad de los miembros. Se une con Newsletter y marketing de correo y con Psicología del lector (parte 34).
 
-**Evidencia:** Guía de lectura de diez preguntas y plan para acercarse a cinco clubes de lectura. · [Abrir la clase →](../classes/0895/README.md)
+**Evidencia:** Guía de lectura de diez preguntas y plan para acercarse a cinco clubes de lectura. · [Abrir la clase →](../classes/40/16/README.md)
 
 ### 17. Alianzas con librerías y bibliotecas
 
 Las librerías y bibliotecas son puntos de encuentro con lectores y prescriptores. La clase trata cómo presentar un libro a un librero, cómo ofrecer condiciones claras, cómo organizar actividades conjuntas y cómo acercarse a bibliotecas, con sus programas de adquisición y sus clubes. Ejemplo: proponer una presentación en una librería de barrio con ejemplares en depósito. Los acuerdos comerciales varían. Lo difícil es sostener la relación después. Se conecta con Cadena de suministro, distribución y ventas (parte 39).
 
-**Evidencia:** Propuesta tipo para libreros y bibliotecarios con condiciones, materiales y calendario de actividades. · [Abrir la clase →](../classes/0896/README.md)
+**Evidencia:** Propuesta tipo para libreros y bibliotecarios con condiciones, materiales y calendario de actividades. · [Abrir la clase →](../classes/40/17/README.md)
 
 ### 18. Premios y reconocimientos
 
 Los premios dan visibilidad, pero tienen costos, bases y probabilidades bajas. La clase enseña a revisar bases, plazos, derechos exigidos y reputación del premio, a decidir a cuáles postular y a usar los resultados en la comunicación. Ejemplo: escoger tres premios afines al género en lugar de postular a todos. Las convocatorias cambian cada año y se verifican. Se desconfía de los que cobran por premiar. Se une con Relaciones con medios y reseñistas.
 
-**Evidencia:** Calendario de premios elegidos con bases leídas, costo, plazo y justificación de la postulación. · [Abrir la clase →](../classes/0897/README.md)
+**Evidencia:** Calendario de premios elegidos con bases leídas, costo, plazo y justificación de la postulación. · [Abrir la clase →](../classes/40/18/README.md)
 
 ### 19. Marketing de fondo y largo plazo
 
 El libro que salió hace dos años sigue vendiendo si alguien lo mantiene visible. La clase trata campañas de fondo: reediciones, nuevos formatos, temporadas, aniversarios, ofertas temporales y revisión de metadatos y portada. Ejemplo: relanzar un libro cuando una película o noticia vuelve actual el tema. Lo difícil es sostener un esfuerzo sin la energía de la novedad. Se prioriza con datos de ventas. Se une con Gestión de portafolio de títulos y colecciones de la parte 38 y con Metadatos, identificadores y descubribilidad (parte 27).
 
-**Evidencia:** Plan de revitalización de un libro de fondo con cuatro acciones, calendario y medida de resultado. · [Abrir la clase →](../classes/0898/README.md)
+**Evidencia:** Plan de revitalización de un libro de fondo con cuatro acciones, calendario y medida de resultado. · [Abrir la clase →](../classes/40/19/README.md)
 
 ### 20. Marketing de no ficción y autoridad
 
 En no ficción, el autor vende también su credibilidad. La clase enseña a construir autoridad con artículos, charlas, entrevistas, cursos y recursos útiles, y a vincular el libro con esa presencia. Ejemplo: un autor de finanzas personales ofrece una guía gratuita y usa el libro como profundización. Se cuidan la exactitud y la humildad: la autoridad se pierde con un error. No se prometen resultados al lector. Se une con Investigación para no ficción (parte 33) y con Artículos, ensayo y no ficción (parte 12).
 
-**Evidencia:** Plan de autoridad con tres contenidos de apoyo, tres plataformas de presencia y tema de cada uno. · [Abrir la clase →](../classes/0899/README.md)
+**Evidencia:** Plan de autoridad con tres contenidos de apoyo, tres plataformas de presencia y tema de cada uno. · [Abrir la clase →](../classes/40/20/README.md)
 
 ### 21. Marketing de literatura infantil
 
 Quien compra y quien lee un libro infantil no son la misma persona. La clase trata cómo dirigirse a madres, padres, docentes y bibliotecarios, y a la vez cuidar lo que ven los niños. Ejemplo: ofrecer fichas de actividades para el aula junto al libro. Se tiene especial cuidado con la privacidad de menores y con las normas sobre publicidad dirigida a ellos, que dependen de la ley aplicable. Lo difícil es mostrar el valor sin infantilizar. Se une con Psicología del lector (parte 34).
 
-**Evidencia:** Plan para adultos mediadores con guía didáctica, materiales para aula y política de privacidad con menores. · [Abrir la clase →](../classes/0900/README.md)
+**Evidencia:** Plan para adultos mediadores con guía didáctica, materiales para aula y política de privacidad con menores. · [Abrir la clase →](../classes/40/21/README.md)
 
 ### 22. Marketing de poesía y nichos
 
 La poesía y otros nichos tienen públicos pequeños, fieles y muy conectados. La clase enseña a trabajar con recitales, revistas, redes de talleres, ferias específicas y suscripción. Ejemplo: vender un poemario en lecturas y por correo a una comunidad que ya sigue al autor. Se acepta que las cifras serán modestas y se mide de otro modo: relaciones y continuidad. Lo difícil es no copiar estrategias de bestsellers. Se vincula con Poesía y antipoesía (parte 9).
 
-**Evidencia:** Mapa de circuito de un nicho con diez espacios de difusión y plan de presencia anual. · [Abrir la clase →](../classes/0901/README.md)
+**Evidencia:** Mapa de circuito de un nicho con diez espacios de difusión y plan de presencia anual. · [Abrir la clase →](../classes/40/22/README.md)
 
 ### 23. Merchandising y extensiones de marca
 
 El merchandising y las extensiones, como marcapáginas, láminas, ediciones especiales o experiencias, pueden aumentar el vínculo con el libro, pero no siempre dejan ganancia. La clase enseña a calcular costo, margen, inventario y riesgo, y a decidir si el producto refuerza la obra. Ejemplo: una edición limitada para lectores fieles con tirada corta. Se respetan derechos de ilustraciones y licencias. Lo habitual es producir demasiado. Se une con Costos de producción de un libro de la parte 37.
 
-**Evidencia:** Ficha de un producto derivado con costo, margen, tirada, riesgo y relación con el libro. · [Abrir la clase →](../classes/0902/README.md)
+**Evidencia:** Ficha de un producto derivado con costo, margen, tirada, riesgo y relación con el libro. · [Abrir la clase →](../classes/40/23/README.md)
 
 ### 24. Ética del marketing: reseñas falsas y manipulación
 
 Prometer lo que el libro no es, comprar reseñas, crear cuentas falsas o manipular clasificaciones daña al lector y al sector. La clase traza la frontera entre persuadir y engañar, revisa las normas de plataformas y de consumo, que cambian y dependen de la ley aplicable, y propone un código propio. Ejemplo: pedir reseñas a lectores reales sin condicionar su sentido es legítimo; pagarlas sin declararlo, no. Se usa IA con transparencia. Se amplía en Ética, sostenibilidad y responsabilidad editorial (parte 48).
 
-**Evidencia:** Código de ética de marketing de una página con prácticas permitidas, prohibidas y declaraciones obligatorias. · [Abrir la clase →](../classes/0903/README.md)
+**Evidencia:** Código de ética de marketing de una página con prácticas permitidas, prohibidas y declaraciones obligatorias. · [Abrir la clase →](../classes/40/24/README.md)
 
 ### 25. Medición de campañas
 
 Sin medición, no se sabe qué funcionó. La clase enseña a fijar una meta antes de actuar, a elegir indicadores como alcance, visitas, suscripciones, ventas y costo por venta, y a leer resultados con cautela: correlación no es causa. Ejemplo: comparar ventas de las semanas con y sin campaña, teniendo en cuenta otros factores. Los datos de plataformas son parciales. Lo difícil es resistirse a medir solo lo fácil. Se une con Datos, analítica y economía editorial (parte 42).
 
-**Evidencia:** Informe de una campaña con meta, indicadores, resultados, costos y conclusiones sobre qué repetir. · [Abrir la clase →](../classes/0904/README.md)
+**Evidencia:** Informe de una campaña con meta, indicadores, resultados, costos y conclusiones sobre qué repetir. · [Abrir la clase →](../classes/40/25/README.md)
 
 ### 26. Proyecto: plan de marketing de lanzamiento
 
 Es la integración del bloque. Entregas el plan de marketing de lanzamiento de un libro real o hipotético: público y posicionamiento, paquete de textos, título y portada probados, dossier de prensa, calendario semanal, selección de canales con presupuesto, plan de prelectores, código de ética y sistema de medición con metas. Criterio de aceptación: cada acción tiene responsable, fecha, costo y manera de medirse, y ninguna afirmación del texto de venta carece de sustento. Se declara el uso de IA. Reúne Público objetivo y posicionamiento, Lanzamiento: calendario y plan y Medición de campañas.
 
-**Evidencia:** Plan de lanzamiento con calendario, presupuesto, textos, código ético, metas medibles y declaración de IA. · [Abrir la clase →](../classes/0905/README.md)
+**Evidencia:** Plan de lanzamiento con calendario, presupuesto, textos, código ético, metas medibles y declaración de IA. · [Abrir la clase →](../classes/40/26/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

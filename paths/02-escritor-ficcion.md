@@ -12,13 +12,13 @@ premisa, estructura, personaje, voz, géneros, revisión, manuscrito, envío a e
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 02 · Fundamentos de escritura](../partes/02-fundamentos-de-escritura.md) · clases 0015–0030
-- [Parte 03 · Lengua: gramática, ortografía y puntuación](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md) · clases 0031–0060
-- [Parte 06 · Oficio de escribir](../partes/06-oficio-de-escribir.md) · clases 0099–0124
-- [Parte 07 · Narrativa, storytelling y personajes](../partes/07-narrativa-storytelling-y-personajes.md) · clases 0125–0158
-- [Parte 08 · Géneros y tipos de libros](../partes/08-generos-y-tipos-de-libros.md) · clases 0159–0197
-- [Parte 17 · Escritura avanzada y voz propia](../partes/17-escritura-avanzada-y-voz-propia.md) · clases 0363–0380
-- [Parte 13 · Autores, obras y escuelas](../partes/13-autores-obras-y-escuelas.md) · clases 0270–0302
+- [Parte 02 · Fundamentos de escritura](../partes/02-fundamentos-de-escritura.md) · clases 02.01–02.16
+- [Parte 03 · Lengua: gramática, ortografía y puntuación](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md) · clases 03.01–03.30
+- [Parte 06 · Oficio de escribir](../partes/06-oficio-de-escribir.md) · clases 06.01–06.26
+- [Parte 07 · Narrativa, storytelling y personajes](../partes/07-narrativa-storytelling-y-personajes.md) · clases 07.01–07.34
+- [Parte 08 · Géneros y tipos de libros](../partes/08-generos-y-tipos-de-libros.md) · clases 08.01–08.39
+- [Parte 17 · Escritura avanzada y voz propia](../partes/17-escritura-avanzada-y-voz-propia.md) · clases 17.01–17.18
+- [Parte 13 · Autores, obras y escuelas](../partes/13-autores-obras-y-escuelas.md) · clases 13.01–13.33
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -46,77 +46,77 @@ Seis etapas. La Etapa 1 consolida hábito y lengua; las Etapas 2 y 3 son el núc
 
 ### Etapa 1 — Hábito, proceso y lengua
 **Partes:** [Parte 02 · Fundamentos de escritura](../partes/02-fundamentos-de-escritura.md) · [Parte 03 · Lengua: gramática, ortografía y puntuación](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md) — 8 clases del itinerario (≈ 16 h).
-- [0016 · Hábito de escritura y rutinas sostenibles](../classes/0016/README.md)
-- [0018 · Proceso de escritura: planificar, escribir, revisar](../classes/0018/README.md)
-- [0023 · Bloqueo de escritor y cómo trabajarlo](../classes/0023/README.md)
-- [0026 · Reescritura como método](../classes/0026/README.md)
-- [0027 · Feedback: pedirlo, recibirlo y usarlo](../classes/0027/README.md)
-- [0037 · Signos de puntuación: punto, coma y punto y coma](../classes/0037/README.md)
-- [0047 · Oraciones largas, cortas y ritmo](../classes/0047/README.md)
-- [0058 · Ejercicio de normalización de un texto](../classes/0058/README.md)
+- [02.02 · Hábito de escritura y rutinas sostenibles](../classes/02/02/README.md)
+- [02.04 · Proceso de escritura: planificar, escribir, revisar](../classes/02/04/README.md)
+- [02.09 · Bloqueo de escritor y cómo trabajarlo](../classes/02/09/README.md)
+- [02.12 · Reescritura como método](../classes/02/12/README.md)
+- [02.13 · Feedback: pedirlo, recibirlo y usarlo](../classes/02/13/README.md)
+- [03.07 · Signos de puntuación: punto, coma y punto y coma](../classes/03/07/README.md)
+- [03.17 · Oraciones largas, cortas y ritmo](../classes/03/17/README.md)
+- [03.28 · Ejercicio de normalización de un texto](../classes/03/28/README.md)
 
 **Evidencia al cerrar la etapa:** Portafolio inicial con tres versiones de un texto breve y un diario de proceso de ocho semanas.
 
 ### Etapa 2 — Oficio de escribir
 **Partes:** [Parte 06 · Oficio de escribir](../partes/06-oficio-de-escribir.md) — 8 clases del itinerario (≈ 16 h).
-- [0099 · Idea, premisa y propuesta](../classes/0099/README.md)
-- [0101 · Planificación: esquema, mapa y tratamiento](../classes/0101/README.md)
-- [0102 · Escribir escenas y bloques](../classes/0102/README.md)
-- [0103 · Descripción: detalle, selección y economía](../classes/0103/README.md)
-- [0104 · Diálogo: función, ritmo y subtexto](../classes/0104/README.md)
-- [0106 · Punto de vista y distancia narrativa](../classes/0106/README.md)
-- [0108 · Ritmo y estructura del capítulo](../classes/0108/README.md)
-- [0111 · Mostrar y contar](../classes/0111/README.md)
+- [06.01 · Idea, premisa y propuesta](../classes/06/01/README.md)
+- [06.03 · Planificación: esquema, mapa y tratamiento](../classes/06/03/README.md)
+- [06.04 · Escribir escenas y bloques](../classes/06/04/README.md)
+- [06.05 · Descripción: detalle, selección y economía](../classes/06/05/README.md)
+- [06.06 · Diálogo: función, ritmo y subtexto](../classes/06/06/README.md)
+- [06.08 · Punto de vista y distancia narrativa](../classes/06/08/README.md)
+- [06.10 · Ritmo y estructura del capítulo](../classes/06/10/README.md)
+- [06.13 · Mostrar y contar](../classes/06/13/README.md)
 
 **Evidencia al cerrar la etapa:** Capítulo o relato de 3.000–5.000 palabras con escena, diálogo y punto de vista justificados.
 
 ### Etapa 3 — Narrativa y personajes
 **Partes:** [Parte 07 · Narrativa, storytelling y personajes](../partes/07-narrativa-storytelling-y-personajes.md) — 8 clases del itinerario (≈ 16 h).
-- [0125 · Qué es una historia: acontecimiento, conflicto y cambio](../classes/0125/README.md)
-- [0126 · Estructura en tres actos](../classes/0126/README.md)
-- [0130 · Conflicto interno y externo](../classes/0130/README.md)
-- [0133 · Personaje: deseo, necesidad y miedo](../classes/0133/README.md)
-- [0134 · Arco de transformación](../classes/0134/README.md)
-- [0138 · Voz del personaje](../classes/0138/README.md)
-- [0145 · Narrador fiable y no fiable](../classes/0145/README.md)
-- [0149 · Final: cierre, final abierto y resonancia](../classes/0149/README.md)
+- [07.01 · Qué es una historia: acontecimiento, conflicto y cambio](../classes/07/01/README.md)
+- [07.02 · Estructura en tres actos](../classes/07/02/README.md)
+- [07.06 · Conflicto interno y externo](../classes/07/06/README.md)
+- [07.09 · Personaje: deseo, necesidad y miedo](../classes/07/09/README.md)
+- [07.10 · Arco de transformación](../classes/07/10/README.md)
+- [07.14 · Voz del personaje](../classes/07/14/README.md)
+- [07.21 · Narrador fiable y no fiable](../classes/07/21/README.md)
+- [07.25 · Final: cierre, final abierto y resonancia](../classes/07/25/README.md)
 
 **Evidencia al cerrar la etapa:** Biografía de personajes principales, mapa de arcos y estructura elegida y argumentada.
 
 ### Etapa 4 — Género, tradición y mercado
 **Partes:** [Parte 08 · Géneros y tipos de libros](../partes/08-generos-y-tipos-de-libros.md) · [Parte 13 · Autores, obras y escuelas](../partes/13-autores-obras-y-escuelas.md) — 8 clases del itinerario (≈ 16 h).
-- [0159 · Qué es un género y cómo se negocia](../classes/0159/README.md)
-- [0162 · Novela policial y negra](../classes/0162/README.md)
-- [0166 · Fantasía](../classes/0166/README.md)
-- [0168 · Realismo mágico y literatura fantástica](../classes/0168/README.md)
-- [0176 · Cuento y antología](../classes/0176/README.md)
-- [0270 · Cómo estudiar a un autor sin copiarlo](../classes/0270/README.md)
-- [0279 · Borges](../classes/0279/README.md)
-- [0291 · Roberto Bolaño](../classes/0291/README.md)
+- [08.01 · Qué es un género y cómo se negocia](../classes/08/01/README.md)
+- [08.04 · Novela policial y negra](../classes/08/04/README.md)
+- [08.08 · Fantasía](../classes/08/08/README.md)
+- [08.10 · Realismo mágico y literatura fantástica](../classes/08/10/README.md)
+- [08.18 · Cuento y antología](../classes/08/18/README.md)
+- [13.01 · Cómo estudiar a un autor sin copiarlo](../classes/13/01/README.md)
+- [13.10 · Borges](../classes/13/10/README.md)
+- [13.22 · Roberto Bolaño](../classes/13/22/README.md)
 
 **Evidencia al cerrar la etapa:** Informe de posicionamiento: género, lectores, tres obras comparables y qué haces distinto.
 
 ### Etapa 5 — Voz y manuscrito
 **Partes:** [Parte 17 · Escritura avanzada y voz propia](../partes/17-escritura-avanzada-y-voz-propia.md) · [Parte 06 · Oficio de escribir](../partes/06-oficio-de-escribir.md) — 8 clases del itinerario (≈ 16 h).
-- [0116 · Edición en frío del propio texto](../classes/0116/README.md)
-- [0117 · Revisión por capas: estructura, escena, frase](../classes/0117/README.md)
-- [0363 · Qué es la voz y cómo se encuentra](../classes/0363/README.md)
-- [0364 · Estilo: sintaxis, léxico y música de la prosa](../classes/0364/README.md)
-- [0367 · Escribir un libro de principio a fin](../classes/0367/README.md)
-- [0368 · Disciplina de proyecto largo](../classes/0368/README.md)
-- [0374 · Revisión profunda del manuscrito](../classes/0374/README.md)
-- [0380 · Proyecto: manuscrito de 30 páginas con carpeta de revisión](../classes/0380/README.md)
+- [06.18 · Edición en frío del propio texto](../classes/06/18/README.md)
+- [06.19 · Revisión por capas: estructura, escena, frase](../classes/06/19/README.md)
+- [17.01 · Qué es la voz y cómo se encuentra](../classes/17/01/README.md)
+- [17.02 · Estilo: sintaxis, léxico y música de la prosa](../classes/17/02/README.md)
+- [17.05 · Escribir un libro de principio a fin](../classes/17/05/README.md)
+- [17.06 · Disciplina de proyecto largo](../classes/17/06/README.md)
+- [17.12 · Revisión profunda del manuscrito](../classes/17/12/README.md)
+- [17.18 · Proyecto: manuscrito de 30 páginas con carpeta de revisión](../classes/17/18/README.md)
 
-**Evidencia al cerrar la etapa:** Manuscrito de 30 páginas con carpeta de revisión (proyecto 0380), con registro de cambios entre versiones.
+**Evidencia al cerrar la etapa:** Manuscrito de 30 páginas con carpeta de revisión (proyecto 17.18), con registro de cambios entre versiones.
 
 ### Etapa 6 — Salir al mundo
 **Partes:** [Parte 07 · Narrativa, storytelling y personajes](../partes/07-narrativa-storytelling-y-personajes.md) · [Parte 17 · Escritura avanzada y voz propia](../partes/17-escritura-avanzada-y-voz-propia.md) — 6 clases del itinerario (≈ 12 h).
-- [0158 · Proyecto: sinopsis y escaleta de una novela](../classes/0158/README.md)
-- [0375 · Talleres, residencias y comunidades de escritores](../classes/0375/README.md)
-- [0376 · Concursos, convocatorias y becas](../classes/0376/README.md)
-- [0377 · Cómo leer y usar una devolución editorial](../classes/0377/README.md)
-- [0378 · Gestionar el rechazo](../classes/0378/README.md)
-- [0379 · Escribir carta de presentación y sinopsis](../classes/0379/README.md)
+- [07.34 · Proyecto: sinopsis y escaleta de una novela](../classes/07/34/README.md)
+- [17.13 · Talleres, residencias y comunidades de escritores](../classes/17/13/README.md)
+- [17.14 · Concursos, convocatorias y becas](../classes/17/14/README.md)
+- [17.15 · Cómo leer y usar una devolución editorial](../classes/17/15/README.md)
+- [17.16 · Gestionar el rechazo](../classes/17/16/README.md)
+- [17.17 · Escribir carta de presentación y sinopsis](../classes/17/17/README.md)
 
 **Evidencia al cerrar la etapa:** Paquete de envío: sinopsis, escaleta, carta de presentación y lista de destinos con plazos; registro de rechazos y aprendizajes.
 

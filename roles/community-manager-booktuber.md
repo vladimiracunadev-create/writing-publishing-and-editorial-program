@@ -83,20 +83,20 @@ El rol importa porque la visibilidad de libros nuevos, de fondo y de autores ind
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 40 · Marketing del libro y comunidad](../classes/0880/README.md)** (clases 0880–0905)
-  - [0881 · Público objetivo y posicionamiento](../classes/0881/README.md)
-  - [0889 · Booktubers, bookstagram y booktok](../classes/0889/README.md)
-  - [0890 · Redes sociales para libros](../classes/0890/README.md)
-  - [0891 · Newsletter y marketing de correo](../classes/0891/README.md)
-  - [0894 · Reseñas y prelectores (ARC)](../classes/0894/README.md)
-  - [0895 · Comunidad de lectores y clubes](../classes/0895/README.md)
-  - [0903 · Ética del marketing: reseñas falsas y manipulación](../classes/0903/README.md)
-  - [0904 · Medición de campañas](../classes/0904/README.md)
-- **[Parte 34 · Psicología del lector](../classes/0760/README.md)** (clases 0760–0777)
-  - [0769 · Gustos, identidad y comunidad lectora](../classes/0769/README.md)
-  - [0770 · Lectura social: reseñas y recomendaciones](../classes/0770/README.md)
-  - [0772 · Lectura digital: atención y pantallas](../classes/0772/README.md)
-  - [0775 · Perfil de lector: personas objetivo](../classes/0775/README.md)
+- **[Parte 40 · Marketing del libro y comunidad](../classes/40/01/README.md)** (clases 40.01–40.26)
+  - [40.02 · Público objetivo y posicionamiento](../classes/40/02/README.md)
+  - [40.10 · Booktubers, bookstagram y booktok](../classes/40/10/README.md)
+  - [40.11 · Redes sociales para libros](../classes/40/11/README.md)
+  - [40.12 · Newsletter y marketing de correo](../classes/40/12/README.md)
+  - [40.15 · Reseñas y prelectores (ARC)](../classes/40/15/README.md)
+  - [40.16 · Comunidad de lectores y clubes](../classes/40/16/README.md)
+  - [40.24 · Ética del marketing: reseñas falsas y manipulación](../classes/40/24/README.md)
+  - [40.25 · Medición de campañas](../classes/40/25/README.md)
+- **[Parte 34 · Psicología del lector](../classes/34/01/README.md)** (clases 34.01–34.18)
+  - [34.10 · Gustos, identidad y comunidad lectora](../classes/34/10/README.md)
+  - [34.11 · Lectura social: reseñas y recomendaciones](../classes/34/11/README.md)
+  - [34.13 · Lectura digital: atención y pantallas](../classes/34/13/README.md)
+  - [34.16 · Perfil de lector: personas objetivo](../classes/34/16/README.md)
 
 ## 📈 Progresión de carrera
 

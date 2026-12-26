@@ -10,6 +10,9 @@ El repositorio es un **programa profesional de aprendizaje**, no un índice tem�
 - Todo lo derivado (clases base, `classes/README.md`, `partes/`, `data/*`, `docs/PROGRAMA-MAESTRO.md`, `docs/syllabus.md`) se regenera con `python3 scripts/build_curriculum.py`. **No edites a mano los archivos generados**: se sobrescriben.
 - Para desarrollar una clase con contenido propio, marca su estado en [`docs/ESTADO.md`](docs/ESTADO.md) y protégela en el generador (ver [CONTRIBUTING](CONTRIBUTING.md)).
 
+## Numeración por bloque
+Cada bloque numera sus clases desde 01 y la cantidad es la que el tema necesite. Se citan como **bloque.clase** (`07.34`); no existe numeración acumulada. Tras añadir o mover clases, ejecuta `python3 scripts/renumerar.py` antes de regenerar (ver [CONTRIBUTING](CONTRIBUTING.md#numeración)).
+
 ## Contenido clase a clase
 - Explicar qué es, cómo funciona, por qué importa, cómo se relaciona con lo anterior, cómo se aplica y cuáles son sus límites.
 - Desarrollar causas, decisiones y consecuencias; no limitarse a enumerar herramientas, siglas o recomendaciones.

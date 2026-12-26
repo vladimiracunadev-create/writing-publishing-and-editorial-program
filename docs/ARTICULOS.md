@@ -79,14 +79,14 @@
 
 Clases recomendadas:
 
-- [0254 · Qué es un artículo y qué es un ensayo](../classes/0254/README.md)
-- [0255 · Tesis, argumento y estructura](../classes/0255/README.md)
-- [0258 · Artículo de divulgación](../classes/0258/README.md)
-- [0259 · Artículo de opinión](../classes/0259/README.md)
-- [0239 · Opinión y columna](../classes/0239/README.md)
-- [0244 · Titulares, bajadas y copetes](../classes/0244/README.md)
-- [0247 · Periodismo digital y SEO](../classes/0247/README.md)
-- [0269 · Proyecto: ensayo de 3.000 palabras con aparato crítico](../classes/0269/README.md)
+- [12.01 · Qué es un artículo y qué es un ensayo](../classes/12/01/README.md)
+- [12.02 · Tesis, argumento y estructura](../classes/12/02/README.md)
+- [12.05 · Artículo de divulgación](../classes/12/05/README.md)
+- [12.06 · Artículo de opinión](../classes/12/06/README.md)
+- [11.08 · Opinión y columna](../classes/11/08/README.md)
+- [11.13 · Titulares, bajadas y copetes](../classes/11/13/README.md)
+- [11.16 · Periodismo digital y SEO](../classes/11/16/README.md)
+- [12.16 · Proyecto: ensayo de 3.000 palabras con aparato crítico](../classes/12/16/README.md)
 
 ## 👥 Roles relacionados
 

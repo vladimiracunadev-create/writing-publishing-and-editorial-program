@@ -67,40 +67,40 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0125 · Qué es una historia: acontecimiento, conflicto y cambio](../classes/0125/README.md) | Tres sucesos reescritos como historias, con deseo, obstáculo y cambio señalados | ✅ desarrollada |
-| 2 | [0126 · Estructura en tres actos](../classes/0126/README.md) | Mapa de tres actos de una obra conocida con puntos de giro marcados | ✅ desarrollada |
-| 3 | [0127 · Viaje del héroe y monomito](../classes/0127/README.md) | Análisis de una historia con etapas del viaje y observaciones donde no encaja | ✅ desarrollada |
-| 4 | [0128 · Estructuras alternativas: en cinco actos, kishōtenketsu, mosaico](../classes/0128/README.md) | Una misma anécdota esbozada en tres estructuras distintas con comparación | ✅ desarrollada |
-| 5 | [0129 · Trama y subtrama](../classes/0129/README.md) | Gráfico de trama y subtramas de una obra con puntos de cruce | ✅ desarrollada |
-| 6 | [0130 · Conflicto interno y externo](../classes/0130/README.md) | Cuadro de conflictos internos y externos de un protagonista con su manifestación en escenas | ✅ desarrollada |
-| 7 | [0131 · Tensión, suspenso y sorpresa](../classes/0131/README.md) | Escena reescrita en suspenso y en sorpresa, con nota sobre qué cambia | ✅ desarrollada |
-| 8 | [0132 · Escena y secuencia](../classes/0132/README.md) | Escaleta de una secuencia de cinco escenas con objetivo y resultado de cada una | ✅ desarrollada |
-| 9 | [0133 · Personaje: deseo, necesidad y miedo](../classes/0133/README.md) | Ficha de personaje con deseo, necesidad, miedo y tres escenas que los muestran | ✅ desarrollada |
-| 10 | [0134 · Arco de transformación](../classes/0134/README.md) | Línea de arco de un personaje con las decisiones que lo marcan | ✅ desarrollada |
-| 11 | [0135 · Protagonista, antagonista y secundarios](../classes/0135/README.md) | Reparto con función narrativa de cada personaje y razón de su presencia | ✅ desarrollada |
-| 12 | [0136 · Personajes complejos y ambiguos](../classes/0136/README.md) | Perfil de un personaje ambiguo con tres escenas que sostienen su contradicción | ✅ desarrollada |
-| 13 | [0137 · Caracterización directa e indirecta](../classes/0137/README.md) | Presentación de un personaje en 300 palabras solo con caracterización indirecta | ✅ desarrollada |
-| 14 | [0138 · Voz del personaje](../classes/0138/README.md) | Diálogo a tres voces con prueba de lectura sin nombres y ajustes | ✅ desarrollada |
-| 15 | [0139 · Relaciones entre personajes](../classes/0139/README.md) | Mapa de relaciones con tipo de vínculo, tensión y evolución prevista | ✅ desarrollada |
-| 16 | [0140 · Construcción de mundo](../classes/0140/README.md) | Ficha de mundo con diez reglas y tres detalles de vida cotidiana | ✅ desarrollada |
-| 17 | [0141 · Worldbuilding de fantasía y ciencia ficción](../classes/0141/README.md) | Documento de reglas de un mundo inventado con consecuencias y costos | ✅ desarrollada |
-| 18 | [0142 · Ambientación y atmósfera](../classes/0142/README.md) | Descripción de un lugar con atmósfera definida y detalles que la producen | ✅ desarrollada |
-| 19 | [0143 · Tema y mensaje](../classes/0143/README.md) | Enunciado de tema de una obra con tres escenas que lo encarnan | ✅ desarrollada |
-| 20 | [0144 · Motivos y símbolos](../classes/0144/README.md) | Tabla de motivos de una obra con apariciones y función de cada uno | ✅ desarrollada |
-| 21 | [0145 · Narrador fiable y no fiable](../classes/0145/README.md) | Fragmento narrado por un narrador no fiable con lista de pistas disponibles | ✅ desarrollada |
-| 22 | [0146 · Narración coral y multiperspectiva](../classes/0146/README.md) | Esquema de una narración con cuatro voces y qué aporta cada una | ✅ desarrollada |
-| 23 | [0147 · Estructura no lineal y flashbacks](../classes/0147/README.md) | Línea de tiempo cronológica frente a línea de lectura con justificación de cada salto | ✅ desarrollada |
-| 24 | [0148 · Giros, revelaciones y anticlímax](../classes/0148/README.md) | Diseño de un giro con tres pistas previas y relectura del antes | ✅ desarrollada |
-| 25 | [0149 · Final: cierre, final abierto y resonancia](../classes/0149/README.md) | Tres finales alternativos de una misma historia con comparación de efectos | ✅ desarrollada |
-| 26 | [0150 · Storytelling no literario: marca, discurso y educación](../classes/0150/README.md) | Historia de 300 palabras para un contexto no literario con revisión de veracidad | ✅ desarrollada |
-| 27 | [0151 · Narrativa breve: cuento, microrrelato y flash fiction](../classes/0151/README.md) | Tres textos breves de 100, 500 y 1500 palabras sobre una misma premisa | ✅ desarrollada |
-| 28 | [0152 · Novela corta y novela larga](../classes/0152/README.md) | Plan de capítulos para una novela corta y uno para una larga con diferencias señaladas | ✅ desarrollada |
-| 29 | [0153 · Serie y sagas: continuidad y arcos](../classes/0153/README.md) | Biblia de serie con cronología, personajes y arcos por entrega | ✅ desarrollada |
-| 30 | [0154 · Narrativa interactiva y ramificada](../classes/0154/README.md) | Mapa de ramas de una historia interactiva con cinco decisiones y tres finales | ✅ desarrollada |
-| 31 | [0155 · Narrativa oral y mito](../classes/0155/README.md) | Ficha de un relato oral con recursos de memoria, variantes y fuente | ✅ desarrollada |
-| 32 | [0156 · Errores de trama frecuentes](../classes/0156/README.md) | Diagnóstico de trama de un borrador con errores clasificados y correcciones propuestas | ✅ desarrollada |
-| 33 | [0157 · Análisis narrativo de una obra completa](../classes/0157/README.md) | Informe de análisis de 1200 palabras con citas breves y conclusiones | ✅ desarrollada |
-| 34 | [0158 · Proyecto: sinopsis y escaleta de una novela](../classes/0158/README.md) | Sinopsis de una página, escaleta de escenas, fichas de personajes y diagnóstico de trama | ✅ desarrollada |
+| 1 | [07.01 · Qué es una historia: acontecimiento, conflicto y cambio](../classes/07/01/README.md) | Tres sucesos reescritos como historias, con deseo, obstáculo y cambio señalados | ✅ desarrollada |
+| 2 | [07.02 · Estructura en tres actos](../classes/07/02/README.md) | Mapa de tres actos de una obra conocida con puntos de giro marcados | ✅ desarrollada |
+| 3 | [07.03 · Viaje del héroe y monomito](../classes/07/03/README.md) | Análisis de una historia con etapas del viaje y observaciones donde no encaja | ✅ desarrollada |
+| 4 | [07.04 · Estructuras alternativas: en cinco actos, kishōtenketsu, mosaico](../classes/07/04/README.md) | Una misma anécdota esbozada en tres estructuras distintas con comparación | ✅ desarrollada |
+| 5 | [07.05 · Trama y subtrama](../classes/07/05/README.md) | Gráfico de trama y subtramas de una obra con puntos de cruce | ✅ desarrollada |
+| 6 | [07.06 · Conflicto interno y externo](../classes/07/06/README.md) | Cuadro de conflictos internos y externos de un protagonista con su manifestación en escenas | ✅ desarrollada |
+| 7 | [07.07 · Tensión, suspenso y sorpresa](../classes/07/07/README.md) | Escena reescrita en suspenso y en sorpresa, con nota sobre qué cambia | ✅ desarrollada |
+| 8 | [07.08 · Escena y secuencia](../classes/07/08/README.md) | Escaleta de una secuencia de cinco escenas con objetivo y resultado de cada una | ✅ desarrollada |
+| 9 | [07.09 · Personaje: deseo, necesidad y miedo](../classes/07/09/README.md) | Ficha de personaje con deseo, necesidad, miedo y tres escenas que los muestran | ✅ desarrollada |
+| 10 | [07.10 · Arco de transformación](../classes/07/10/README.md) | Línea de arco de un personaje con las decisiones que lo marcan | ✅ desarrollada |
+| 11 | [07.11 · Protagonista, antagonista y secundarios](../classes/07/11/README.md) | Reparto con función narrativa de cada personaje y razón de su presencia | ✅ desarrollada |
+| 12 | [07.12 · Personajes complejos y ambiguos](../classes/07/12/README.md) | Perfil de un personaje ambiguo con tres escenas que sostienen su contradicción | ✅ desarrollada |
+| 13 | [07.13 · Caracterización directa e indirecta](../classes/07/13/README.md) | Presentación de un personaje en 300 palabras solo con caracterización indirecta | ✅ desarrollada |
+| 14 | [07.14 · Voz del personaje](../classes/07/14/README.md) | Diálogo a tres voces con prueba de lectura sin nombres y ajustes | ✅ desarrollada |
+| 15 | [07.15 · Relaciones entre personajes](../classes/07/15/README.md) | Mapa de relaciones con tipo de vínculo, tensión y evolución prevista | ✅ desarrollada |
+| 16 | [07.16 · Construcción de mundo](../classes/07/16/README.md) | Ficha de mundo con diez reglas y tres detalles de vida cotidiana | ✅ desarrollada |
+| 17 | [07.17 · Worldbuilding de fantasía y ciencia ficción](../classes/07/17/README.md) | Documento de reglas de un mundo inventado con consecuencias y costos | ✅ desarrollada |
+| 18 | [07.18 · Ambientación y atmósfera](../classes/07/18/README.md) | Descripción de un lugar con atmósfera definida y detalles que la producen | ✅ desarrollada |
+| 19 | [07.19 · Tema y mensaje](../classes/07/19/README.md) | Enunciado de tema de una obra con tres escenas que lo encarnan | ✅ desarrollada |
+| 20 | [07.20 · Motivos y símbolos](../classes/07/20/README.md) | Tabla de motivos de una obra con apariciones y función de cada uno | ✅ desarrollada |
+| 21 | [07.21 · Narrador fiable y no fiable](../classes/07/21/README.md) | Fragmento narrado por un narrador no fiable con lista de pistas disponibles | ✅ desarrollada |
+| 22 | [07.22 · Narración coral y multiperspectiva](../classes/07/22/README.md) | Esquema de una narración con cuatro voces y qué aporta cada una | ✅ desarrollada |
+| 23 | [07.23 · Estructura no lineal y flashbacks](../classes/07/23/README.md) | Línea de tiempo cronológica frente a línea de lectura con justificación de cada salto | ✅ desarrollada |
+| 24 | [07.24 · Giros, revelaciones y anticlímax](../classes/07/24/README.md) | Diseño de un giro con tres pistas previas y relectura del antes | ✅ desarrollada |
+| 25 | [07.25 · Final: cierre, final abierto y resonancia](../classes/07/25/README.md) | Tres finales alternativos de una misma historia con comparación de efectos | ✅ desarrollada |
+| 26 | [07.26 · Storytelling no literario: marca, discurso y educación](../classes/07/26/README.md) | Historia de 300 palabras para un contexto no literario con revisión de veracidad | ✅ desarrollada |
+| 27 | [07.27 · Narrativa breve: cuento, microrrelato y flash fiction](../classes/07/27/README.md) | Tres textos breves de 100, 500 y 1500 palabras sobre una misma premisa | ✅ desarrollada |
+| 28 | [07.28 · Novela corta y novela larga](../classes/07/28/README.md) | Plan de capítulos para una novela corta y uno para una larga con diferencias señaladas | ✅ desarrollada |
+| 29 | [07.29 · Serie y sagas: continuidad y arcos](../classes/07/29/README.md) | Biblia de serie con cronología, personajes y arcos por entrega | ✅ desarrollada |
+| 30 | [07.30 · Narrativa interactiva y ramificada](../classes/07/30/README.md) | Mapa de ramas de una historia interactiva con cinco decisiones y tres finales | ✅ desarrollada |
+| 31 | [07.31 · Narrativa oral y mito](../classes/07/31/README.md) | Ficha de un relato oral con recursos de memoria, variantes y fuente | ✅ desarrollada |
+| 32 | [07.32 · Errores de trama frecuentes](../classes/07/32/README.md) | Diagnóstico de trama de un borrador con errores clasificados y correcciones propuestas | ✅ desarrollada |
+| 33 | [07.33 · Análisis narrativo de una obra completa](../classes/07/33/README.md) | Informe de análisis de 1200 palabras con citas breves y conclusiones | ✅ desarrollada |
+| 34 | [07.34 · Proyecto: sinopsis y escaleta de una novela](../classes/07/34/README.md) | Sinopsis de una página, escaleta de escenas, fichas de personajes y diagnóstico de trama | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
@@ -110,205 +110,205 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Qué distingue una historia de una crónica de hechos? Un acontecimiento es algo que sucede; una historia es un acontecimiento que afecta a alguien que quiere algo, se enfrenta a un obstáculo y termina distinto. Ejemplo: «llovió y se inundó la casa» es un hecho; «una mujer intenta salvar los libros de su padre durante la inundación» es una historia. Cuesta distinguir tema de historia. Fundamenta Estructura en tres actos y Conflicto interno y externo, y retoma Idea, premisa y propuesta del bloque anterior.
 
-**Evidencia:** Tres sucesos reescritos como historias, con deseo, obstáculo y cambio señalados · [Abrir la clase →](../classes/0125/README.md)
+**Evidencia:** Tres sucesos reescritos como historias, con deseo, obstáculo y cambio señalados · [Abrir la clase →](../classes/07/01/README.md)
 
 ### 02. Estructura en tres actos
 
 ¿Cómo se organiza una historia en inicio, desarrollo y desenlace? El modelo de tres actos plantea el mundo y el problema, complica la situación hasta una crisis y resuelve. Ejemplo: en una historia de mudanza, el primer acto presenta la decisión, el segundo acumula pérdidas y el tercero la acepta. Es un modelo de análisis, no una receta. Cuesta no convertirlo en plantilla rígida. Se conecta con Viaje del héroe y monomito y con Escena y secuencia, y se aplica en Proyecto: sinopsis y escaleta de una novela.
 
-**Evidencia:** Mapa de tres actos de una obra conocida con puntos de giro marcados · [Abrir la clase →](../classes/0126/README.md)
+**Evidencia:** Mapa de tres actos de una obra conocida con puntos de giro marcados · [Abrir la clase →](../classes/07/02/README.md)
 
 ### 03. Viaje del héroe y monomito
 
 ¿Qué dice el modelo del viaje del héroe y qué no? Joseph Campbell propuso el monomito, un patrón de partida, iniciación y regreso hallado en mitos de muchas culturas; después fue adaptado a guiones y novelas. Ejemplo: alguien deja su pueblo, supera pruebas y vuelve cambiado. Cuesta aceptar que el modelo es una generalización con críticas: no todas las culturas ni historias siguen ese camino. Se compara con Estructura en tres actos, con Estructuras alternativas: en cinco actos, kishōtenketsu, mosaico y con Narrativa oral y mito.
 
-**Evidencia:** Análisis de una historia con etapas del viaje y observaciones donde no encaja · [Abrir la clase →](../classes/0127/README.md)
+**Evidencia:** Análisis de una historia con etapas del viaje y observaciones donde no encaja · [Abrir la clase →](../classes/07/03/README.md)
 
 ### 04. Estructuras alternativas: en cinco actos, kishōtenketsu, mosaico
 
 ¿Hay otras maneras de organizar una historia? El esquema de cinco actos, usado en el teatro clásico, divide en exposición, ascenso, clímax, descenso y desenlace. El kishōtenketsu, de tradición del extremo oriente, presenta, desarrolla, introduce un giro sin conflicto central y concilia. El mosaico junta fragmentos que adquieren sentido en conjunto. Ejemplo: un relato donde el giro es un cambio de perspectiva y no un enfrentamiento. Cuesta salir del molde conflicto-clímax. Amplía Estructura en tres actos y Viaje del héroe y monomito.
 
-**Evidencia:** Una misma anécdota esbozada en tres estructuras distintas con comparación · [Abrir la clase →](../classes/0128/README.md)
+**Evidencia:** Una misma anécdota esbozada en tres estructuras distintas con comparación · [Abrir la clase →](../classes/07/04/README.md)
 
 ### 05. Trama y subtrama
 
 ¿Cómo se relacionan la historia principal y las secundarias? La trama es la cadena de causas y efectos; la subtrama es una línea paralela que se cruza con la principal y la enriquece. Ejemplo: mientras una detective persigue a un estafador, su relación con su hija se deteriora y ambos conflictos se tocan en el clímax. Cuesta que la subtrama no sea un relleno desconectado. Se vincula con Conflicto interno y externo y con Serie y sagas: continuidad y arcos.
 
-**Evidencia:** Gráfico de trama y subtramas de una obra con puntos de cruce · [Abrir la clase →](../classes/0129/README.md)
+**Evidencia:** Gráfico de trama y subtramas de una obra con puntos de cruce · [Abrir la clase →](../classes/07/05/README.md)
 
 ### 06. Conflicto interno y externo
 
 ¿Contra qué lucha un personaje? El conflicto externo es la oposición del entorno, de otras personas o de la naturaleza; el interno, la contradicción dentro del personaje: miedo, creencia, deseo opuesto. Las historias más ricas combinan ambos. Ejemplo: alguien quiere ganar un concurso, pero teme descubrir que no es bueno. Cuesta hacer visible el conflicto interno sin explicarlo. Se conecta con Personaje: deseo, necesidad y miedo y con Arco de transformación.
 
-**Evidencia:** Cuadro de conflictos internos y externos de un protagonista con su manifestación en escenas · [Abrir la clase →](../classes/0130/README.md)
+**Evidencia:** Cuadro de conflictos internos y externos de un protagonista con su manifestación en escenas · [Abrir la clase →](../classes/07/06/README.md)
 
 ### 07. Tensión, suspenso y sorpresa
 
 ¿Qué mantiene al lector pendiente? La tensión nace de la incertidumbre sobre algo que importa; el suspenso, de saber algo que el personaje ignora; la sorpresa, de un dato que reorienta lo anterior. Ejemplo clásico: mostrar una bomba bajo la mesa, y luego una conversación trivial. Cuesta dosificar información sin hacer trampa. Se trabaja con Ritmo y estructura del capítulo y se enlaza con Giros, revelaciones y anticlímax.
 
-**Evidencia:** Escena reescrita en suspenso y en sorpresa, con nota sobre qué cambia · [Abrir la clase →](../classes/0131/README.md)
+**Evidencia:** Escena reescrita en suspenso y en sorpresa, con nota sobre qué cambia · [Abrir la clase →](../classes/07/07/README.md)
 
 ### 08. Escena y secuencia
 
 ¿Cómo se encadenan las escenas? Una secuencia reúne varias escenas que persiguen un mismo objetivo mayor, como preparar un robo o reconciliarse. Cada escena aporta un avance o un revés y empuja a la siguiente. Ejemplo: tres escenas para conseguir un permiso, cada una con un obstáculo mayor. Cuesta ver cuándo una escena no empuja. Se apoya en Escribir escenas y bloques del bloque anterior y prepara Errores de trama frecuentes y la escaleta del proyecto final.
 
-**Evidencia:** Escaleta de una secuencia de cinco escenas con objetivo y resultado de cada una · [Abrir la clase →](../classes/0132/README.md)
+**Evidencia:** Escaleta de una secuencia de cinco escenas con objetivo y resultado de cada una · [Abrir la clase →](../classes/07/08/README.md)
 
 ### 09. Personaje: deseo, necesidad y miedo
 
 ¿Qué mueve a un personaje? El deseo es lo que cree querer; la necesidad, lo que de verdad le falta; el miedo, lo que le impide actuar. La tensión entre los tres genera acción. Ejemplo: un hombre quiere ganar un ascenso, necesita reconciliarse con su familia y teme parecer débil. Cuesta definir un deseo concreto y no abstracto. Se conecta con Conflicto interno y externo, con Arco de transformación y con Construcción de mundo.
 
-**Evidencia:** Ficha de personaje con deseo, necesidad, miedo y tres escenas que los muestran · [Abrir la clase →](../classes/0133/README.md)
+**Evidencia:** Ficha de personaje con deseo, necesidad, miedo y tres escenas que los muestran · [Abrir la clase →](../classes/07/09/README.md)
 
 ### 10. Arco de transformación
 
 ¿Cómo cambia un personaje a lo largo de una historia? Un arco puede ser positivo (aprende), negativo (se corrompe) o plano (mantiene su verdad mientras cambia el mundo). El cambio debe ser gradual, causado por eventos y visible en decisiones. Ejemplo: de la evasión al compromiso, a través de tres decisiones cada vez más costosas. Cuesta evitar el cambio repentino. Se vincula con Personaje: deseo, necesidad y miedo y con Final: cierre, final abierto y resonancia.
 
-**Evidencia:** Línea de arco de un personaje con las decisiones que lo marcan · [Abrir la clase →](../classes/0134/README.md)
+**Evidencia:** Línea de arco de un personaje con las decisiones que lo marcan · [Abrir la clase →](../classes/07/10/README.md)
 
 ### 11. Protagonista, antagonista y secundarios
 
 ¿Qué función cumple cada personaje en la historia? El protagonista impulsa la acción; el antagonista se opone con fuerza real y razones propias; los secundarios sirven de apoyo, espejo o contraste. Ejemplo: un mentor que también oculta algo. Cuesta evitar antagonistas caricaturescos y secundarios sin vida propia. Se pregunta por qué existe cada personaje. Prepara Personajes complejos y ambiguos y Relaciones entre personajes.
 
-**Evidencia:** Reparto con función narrativa de cada personaje y razón de su presencia · [Abrir la clase →](../classes/0135/README.md)
+**Evidencia:** Reparto con función narrativa de cada personaje y razón de su presencia · [Abrir la clase →](../classes/07/11/README.md)
 
 ### 12. Personajes complejos y ambiguos
 
 ¿Cómo se evita el personaje plano? Un personaje complejo tiene contradicciones: valores en conflicto, aciertos y fallas, razones que el lector puede entender sin aprobar. Ejemplo: un juez severo que oculta una falta propia. La ambigüedad no es confusión: es consistencia en medio de la contradicción. Cuesta no justificarlo todo ni no condenarlo. Amplía Protagonista, antagonista y secundarios y se relaciona con Caracterización directa e indirecta.
 
-**Evidencia:** Perfil de un personaje ambiguo con tres escenas que sostienen su contradicción · [Abrir la clase →](../classes/0136/README.md)
+**Evidencia:** Perfil de un personaje ambiguo con tres escenas que sostienen su contradicción · [Abrir la clase →](../classes/07/12/README.md)
 
 ### 13. Caracterización directa e indirecta
 
 ¿Cómo se da a conocer a un personaje? La directa lo describe o lo califica (el narrador dice que es tímido); la indirecta lo revela por acciones, elecciones, objetos, palabras y la reacción de otros. Ejemplo: mostrar generosidad dejando que pague un café a un desconocido sin que nadie lo vea. Cuesta no depender de adjetivos. Se enlaza con Mostrar y contar del bloque anterior y con Voz del personaje.
 
-**Evidencia:** Presentación de un personaje en 300 palabras solo con caracterización indirecta · [Abrir la clase →](../classes/0137/README.md)
+**Evidencia:** Presentación de un personaje en 300 palabras solo con caracterización indirecta · [Abrir la clase →](../classes/07/13/README.md)
 
 ### 14. Voz del personaje
 
 ¿Cómo habla y piensa cada personaje? La voz incluye léxico, ritmo, silencios, muletillas, registro y temas que evita. Ejemplo: dos personajes dan la misma mala noticia, uno con frases cortas y secas, otro con rodeos. Cuesta evitar que todos suenen como el autor. Se prueba cubriendo los nombres y comprobando si se distingue quién habla. Se apoya en Diálogo: función, ritmo y subtexto y en Voz, estilo y tono.
 
-**Evidencia:** Diálogo a tres voces con prueba de lectura sin nombres y ajustes · [Abrir la clase →](../classes/0138/README.md)
+**Evidencia:** Diálogo a tres voces con prueba de lectura sin nombres y ajustes · [Abrir la clase →](../classes/07/14/README.md)
 
 ### 15. Relaciones entre personajes
 
 ¿Qué dicen las relaciones de una historia? Los vínculos (alianza, rivalidad, dependencia, deuda) generan conflicto y revelan carácter. Cada relación tiene una historia, un desequilibrio de poder y una evolución. Ejemplo: dos hermanas que se cuidan y se resienten por lo mismo. Cuesta mantener la relación en movimiento y no estática. Se conecta con Protagonista, antagonista y secundarios y con Narración coral y multiperspectiva.
 
-**Evidencia:** Mapa de relaciones con tipo de vínculo, tensión y evolución prevista · [Abrir la clase →](../classes/0139/README.md)
+**Evidencia:** Mapa de relaciones con tipo de vínculo, tensión y evolución prevista · [Abrir la clase →](../classes/07/15/README.md)
 
 ### 16. Construcción de mundo
 
 ¿Qué necesita saber el autor sobre el mundo donde ocurre su historia? Lugares, reglas sociales, economía, creencias, historia y vida cotidiana. No todo se muestra: se conoce más de lo que se cuenta. Ejemplo: un pueblo minero donde el calendario se rige por los turnos. Cuesta evitar el volcado de información. Se usa la técnica de detalle significativo. Prepara Worldbuilding de fantasía y ciencia ficción y Ambientación y atmósfera.
 
-**Evidencia:** Ficha de mundo con diez reglas y tres detalles de vida cotidiana · [Abrir la clase →](../classes/0140/README.md)
+**Evidencia:** Ficha de mundo con diez reglas y tres detalles de vida cotidiana · [Abrir la clase →](../classes/07/16/README.md)
 
 ### 17. Worldbuilding de fantasía y ciencia ficción
 
 ¿Qué cambia cuando el mundo es inventado? Hay que definir qué es distinto (magia, tecnología, especie) y qué consecuencias tiene en la economía, la política y la vida diaria. Ejemplo: si existe una tecnología de viajes rápidos, cambia el comercio y la familia. Cuesta mantener coherencia y no explicar de más. Las reglas deben tener costo. Amplía Construcción de mundo y se relaciona con Ciencia ficción y fantasía en el mundo, en Literatura mundial y tradiciones.
 
-**Evidencia:** Documento de reglas de un mundo inventado con consecuencias y costos · [Abrir la clase →](../classes/0141/README.md)
+**Evidencia:** Documento de reglas de un mundo inventado con consecuencias y costos · [Abrir la clase →](../classes/07/17/README.md)
 
 ### 18. Ambientación y atmósfera
 
 ¿Cómo se crea la sensación de un lugar? La ambientación es dónde y cuándo ocurre la historia; la atmósfera es el clima emocional que provoca. Se logra con selección de detalles, ritmo y lenguaje sensorial. Ejemplo: un pasillo de hospital descrito con ruidos y olores que crean incomodidad. Cuesta evitar el postal de turista. Se vincula con Descripción: detalle, selección y economía y con Lenguaje sensorial del bloque anterior.
 
-**Evidencia:** Descripción de un lugar con atmósfera definida y detalles que la producen · [Abrir la clase →](../classes/0142/README.md)
+**Evidencia:** Descripción de un lugar con atmósfera definida y detalles que la producen · [Abrir la clase →](../classes/07/18/README.md)
 
 ### 19. Tema y mensaje
 
 ¿De qué trata realmente una historia, más allá de la trama? El tema es la pregunta o idea que atraviesa la obra, como la lealtad frente a la verdad. El mensaje, cuando existe, es una postura. Ejemplo: una novela sobre una herencia cuyo tema es el perdón. Cuesta no moralizar ni predicar. Se muestra en decisiones y consecuencias, no en discursos. Se conecta con Motivos y símbolos y con Final: cierre, final abierto y resonancia.
 
-**Evidencia:** Enunciado de tema de una obra con tres escenas que lo encarnan · [Abrir la clase →](../classes/0143/README.md)
+**Evidencia:** Enunciado de tema de una obra con tres escenas que lo encarnan · [Abrir la clase →](../classes/07/19/README.md)
 
 ### 20. Motivos y símbolos
 
 ¿Cómo se refuerzan las ideas sin explicarlas? Un motivo es un elemento que se repite (el agua, una puerta, una canción) y un símbolo es un objeto o imagen que representa algo más. Ejemplo: un reloj detenido que reaparece en escenas clave. Cuesta evitar el simbolismo forzado. Los mejores símbolos nacen de la historia misma. Se relaciona con Tema y mensaje y con Subtexto y sugerencia del bloque anterior.
 
-**Evidencia:** Tabla de motivos de una obra con apariciones y función de cada uno · [Abrir la clase →](../classes/0144/README.md)
+**Evidencia:** Tabla de motivos de una obra con apariciones y función de cada uno · [Abrir la clase →](../classes/07/20/README.md)
 
 ### 21. Narrador fiable y no fiable
 
 ¿Hasta qué punto podemos creer a quien narra? Un narrador fiable ofrece información verificable; uno no fiable miente, se engaña, omite o interpreta mal. Ejemplo: alguien cuenta su inocencia, pero los detalles lo contradicen. Cuesta sostener la ambigüedad y dar al lector pistas justas. Se apoya en Punto de vista y distancia narrativa y se conecta con Giros, revelaciones y anticlímax.
 
-**Evidencia:** Fragmento narrado por un narrador no fiable con lista de pistas disponibles · [Abrir la clase →](../classes/0145/README.md)
+**Evidencia:** Fragmento narrado por un narrador no fiable con lista de pistas disponibles · [Abrir la clase →](../classes/07/21/README.md)
 
 ### 22. Narración coral y multiperspectiva
 
 ¿Cómo se cuenta con varios narradores o puntos de vista? Se alternan voces que ven el mismo hecho o hechos distintos que se unen. Requiere distinguir voces, equilibrar el peso de cada una y organizar la entrega de información. Ejemplo: un accidente visto por cuatro testigos. Cuesta evitar la repetición y mantener la tensión. Se conecta con Relaciones entre personajes y Estructura no lineal y flashbacks.
 
-**Evidencia:** Esquema de una narración con cuatro voces y qué aporta cada una · [Abrir la clase →](../classes/0146/README.md)
+**Evidencia:** Esquema de una narración con cuatro voces y qué aporta cada una · [Abrir la clase →](../classes/07/22/README.md)
 
 ### 23. Estructura no lineal y flashbacks
 
 ¿Cuándo conviene romper el orden cronológico? Un flashback entrega pasado en el momento en que ilumina el presente; un salto adelante crea expectativa. Ejemplo: contar el final de una amistad y retroceder para ver cómo empezó. Cuesta no confundir al lector: se usan marcas claras de tiempo. No debe ser un truco. Se conecta con Tiempo verbal y manejo del tiempo y con Giros, revelaciones y anticlímax.
 
-**Evidencia:** Línea de tiempo cronológica frente a línea de lectura con justificación de cada salto · [Abrir la clase →](../classes/0147/README.md)
+**Evidencia:** Línea de tiempo cronológica frente a línea de lectura con justificación de cada salto · [Abrir la clase →](../classes/07/23/README.md)
 
 ### 24. Giros, revelaciones y anticlímax
 
 ¿Cómo se cambia el rumbo de una historia con justicia hacia el lector? Un giro cambia la dirección; una revelación aporta información que recontextualiza; un anticlímax frustra una expectativa de forma deliberada. Todo giro debe estar preparado por pistas anteriores. Ejemplo: descubrir que un aliado informaba al enemigo y reinterpretar escenas previas. Cuesta evitar el truco gratuito. Se conecta con Tensión, suspenso y sorpresa y Narrador fiable y no fiable.
 
-**Evidencia:** Diseño de un giro con tres pistas previas y relectura del antes · [Abrir la clase →](../classes/0148/README.md)
+**Evidencia:** Diseño de un giro con tres pistas previas y relectura del antes · [Abrir la clase →](../classes/07/24/README.md)
 
 ### 25. Final: cierre, final abierto y resonancia
 
 ¿Cómo termina bien una historia? Un final cierra el conflicto central y da sentido al cambio; puede ser cerrado, abierto o ambiguo, pero siempre responde a lo prometido. La resonancia es lo que queda después de leer. Ejemplo: un final que retoma la imagen inicial con otro sentido. Cuesta no apresurar ni dejar cabos sueltos sin querer. Se vincula con Aperturas y cierres del bloque anterior y con Arco de transformación.
 
-**Evidencia:** Tres finales alternativos de una misma historia con comparación de efectos · [Abrir la clase →](../classes/0149/README.md)
+**Evidencia:** Tres finales alternativos de una misma historia con comparación de efectos · [Abrir la clase →](../classes/07/25/README.md)
 
 ### 26. Storytelling no literario: marca, discurso y educación
 
 ¿Se aplican estas técnicas fuera de la ficción? El storytelling usa historias para explicar una marca, convencer en un discurso o enseñar en un aula. Requiere un protagonista identificable, un problema real y un cambio verificable. Ejemplo: contar el caso de un cliente en lugar de listar beneficios. Cuesta no manipular ni inventar datos: la historia debe ser veraz. Se conecta con Oratoria y entrevista y con la ética de Derechos y ética editorial.
 
-**Evidencia:** Historia de 300 palabras para un contexto no literario con revisión de veracidad · [Abrir la clase →](../classes/0150/README.md)
+**Evidencia:** Historia de 300 palabras para un contexto no literario con revisión de veracidad · [Abrir la clase →](../classes/07/26/README.md)
 
 ### 27. Narrativa breve: cuento, microrrelato y flash fiction
 
 ¿Qué cambia cuando hay pocas palabras? En un cuento todo debe contar: una situación, un cambio, un final preciso. El microrrelato condensa en pocas líneas, con elipsis y sugerencia; la flash fiction ocupa un espacio similar con mayor énfasis en el giro. Ejemplo: una historia entera en la escena de una despedida. Cuesta renunciar a lo accesorio. Se relaciona con Escribir con restricciones y Cuento y relato en Géneros y tipos de libros.
 
-**Evidencia:** Tres textos breves de 100, 500 y 1500 palabras sobre una misma premisa · [Abrir la clase →](../classes/0151/README.md)
+**Evidencia:** Tres textos breves de 100, 500 y 1500 palabras sobre una misma premisa · [Abrir la clase →](../classes/07/27/README.md)
 
 ### 28. Novela corta y novela larga
 
 ¿Cómo cambia la planificación con la extensión? La novela corta sostiene una sola línea con pocos personajes; la larga admite subtramas, saltos de tiempo y reparto amplio. Ejemplo: una historia de un solo viaje frente a una saga familiar. Cuesta mantener la tensión en distancias largas y distribuir la información. Se usan mapas de capítulos y puntos de control. Se conecta con Trama y subtrama y con Construcción integral de un libro.
 
-**Evidencia:** Plan de capítulos para una novela corta y uno para una larga con diferencias señaladas · [Abrir la clase →](../classes/0152/README.md)
+**Evidencia:** Plan de capítulos para una novela corta y uno para una larga con diferencias señaladas · [Abrir la clase →](../classes/07/28/README.md)
 
 ### 29. Serie y sagas: continuidad y arcos
 
 ¿Cómo se cuenta a lo largo de varios libros o episodios? Hay que manejar arcos individuales y arcos de serie, mantener continuidad de datos y dosificar misterios. Ejemplo: cada libro cierra un caso, pero un conflicto mayor avanza. Cuesta evitar contradicciones y el desgaste. Se usa una biblia de serie con personajes, cronología y reglas. Se relaciona con Trama y subtrama y con Construcción de mundo.
 
-**Evidencia:** Biblia de serie con cronología, personajes y arcos por entrega · [Abrir la clase →](../classes/0153/README.md)
+**Evidencia:** Biblia de serie con cronología, personajes y arcos por entrega · [Abrir la clase →](../classes/07/29/README.md)
 
 ### 30. Narrativa interactiva y ramificada
 
 ¿Cómo se cuenta cuando el lector decide? En textos ramificados, juegos narrativos y ficción interactiva, la historia se organiza como un mapa de decisiones y consecuencias. Ejemplo: una aventura de decisiones con tres finales. Cuesta controlar la explosión de ramas y mantener coherencia. Se usan diagramas y variables. Se conecta con Literatura digital y electrónica en Literatura mundial y tradiciones y con Estructuras alternativas: en cinco actos, kishōtenketsu, mosaico.
 
-**Evidencia:** Mapa de ramas de una historia interactiva con cinco decisiones y tres finales · [Abrir la clase →](../classes/0154/README.md)
+**Evidencia:** Mapa de ramas de una historia interactiva con cinco decisiones y tres finales · [Abrir la clase →](../classes/07/30/README.md)
 
 ### 31. Narrativa oral y mito
 
 ¿Cómo se cuentan las historias sin escritura? La narrativa oral usa repetición, fórmulas, ritmo y memoria colectiva; los mitos explican orígenes y valores de una comunidad. Ejemplo: un relato de origen transmitido por generaciones con variantes. Cuesta no tratar lo oral como primitivo ni ajeno. Se respeta el contexto de cada pueblo. Se conecta con Viaje del héroe y monomito y con Oralidad y epopeya antigua en Literatura mundial y tradiciones.
 
-**Evidencia:** Ficha de un relato oral con recursos de memoria, variantes y fuente · [Abrir la clase →](../classes/0155/README.md)
+**Evidencia:** Ficha de un relato oral con recursos de memoria, variantes y fuente · [Abrir la clase →](../classes/07/31/README.md)
 
 ### 32. Errores de trama frecuentes
 
 ¿Qué falla con más frecuencia en una historia? Entre los problemas comunes están los agujeros de lógica, las coincidencias que resuelven el conflicto, los personajes que actúan sin motivo, el ritmo desigual y el final precipitado. Ejemplo: un héroe que se salva por un aliado no presentado antes. Cuesta ver fallos en el propio texto. Se usa una lista de verificación. Se vincula con Tensión, suspenso y sorpresa y con Revisión por capas del bloque anterior.
 
-**Evidencia:** Diagnóstico de trama de un borrador con errores clasificados y correcciones propuestas · [Abrir la clase →](../classes/0156/README.md)
+**Evidencia:** Diagnóstico de trama de un borrador con errores clasificados y correcciones propuestas · [Abrir la clase →](../classes/07/32/README.md)
 
 ### 33. Análisis narrativo de una obra completa
 
 ¿Cómo leer una obra para entender cómo funciona? Se analiza estructura, personajes, mundo, tema, narrador y final con evidencia del texto. Ejemplo: explicar cómo una novela usa un objeto recurrente para sostener un tema. Se cita con brevedad y se distingue descripción de interpretación. Cuesta no resumir en lugar de analizar. Se apoya en Lectura crítica y comprensión y prepara el Proyecto: sinopsis y escaleta de una novela.
 
-**Evidencia:** Informe de análisis de 1200 palabras con citas breves y conclusiones · [Abrir la clase →](../classes/0157/README.md)
+**Evidencia:** Informe de análisis de 1200 palabras con citas breves y conclusiones · [Abrir la clase →](../classes/07/33/README.md)
 
 ### 34. Proyecto: sinopsis y escaleta de una novela
 
 ¿Puedes planificar una novela completa? Se entrega una sinopsis de una página y una escaleta de 25 a 40 escenas con objetivo, conflicto y cambio, más fichas de personajes principales y de mundo. Criterio de aceptación: cada escena tiene un propósito; la estructura elegida está justificada; los personajes tienen deseo, necesidad y miedo; hay un diagnóstico de errores de trama aplicado. Reúne todo el bloque y prepara Construcción integral de un libro.
 
-**Evidencia:** Sinopsis de una página, escaleta de escenas, fichas de personajes y diagnóstico de trama · [Abrir la clase →](../classes/0158/README.md)
+**Evidencia:** Sinopsis de una página, escaleta de escenas, fichas de personajes y diagnóstico de trama · [Abrir la clase →](../classes/07/34/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

@@ -73,12 +73,12 @@ Ningún libro ni artículo está libre de errores. Lo que distingue a una editor
 - [Parte 37 · La editorial como empresa](../partes/37-la-editorial-como-empresa.md).
 - [Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md).
 - Clases recomendadas:
-  - [0647 · Retractaciones y correcciones](../classes/0647/README.md)
-  - [0646 · Integridad: plagio, fabricación y revistas depredadoras](../classes/0646/README.md)
-  - [0836 · Crisis: errores, retiradas y fe de erratas](../classes/0836/README.md)
-  - [1065 · Gestión de errores y rectificación pública](../classes/1065/README.md)
-  - [0876 · Gestión de stock y reimpresiones](../classes/0876/README.md)
-  - [1074 · Simulador: crisis editorial](../classes/1074/README.md)
+  - [28.20 · Retractaciones y correcciones](../classes/28/20/README.md)
+  - [28.19 · Integridad: plagio, fabricación y revistas depredadoras](../classes/28/19/README.md)
+  - [37.19 · Crisis: errores, retiradas y fe de erratas](../classes/37/19/README.md)
+  - [48.13 · Gestión de errores y rectificación pública](../classes/48/13/README.md)
+  - [39.13 · Gestión de stock y reimpresiones](../classes/39/13/README.md)
+  - [49.08 · Simulador: crisis editorial](../classes/49/08/README.md)
 
 ## 👥 Roles relacionados
 

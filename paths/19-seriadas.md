@@ -9,11 +9,11 @@
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md) · clases 0658–0671
-- [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md) · clases 0628–0657
-- [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md) · clases 0399–0434
-- [Parte 21 · Editorial tradicional y cargos](../partes/21-editorial-tradicional-y-cargos.md) · clases 0458–0485
-- [Parte 37 · La editorial como empresa](../partes/37-la-editorial-como-empresa.md) · clases 0818–0841
+- [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md) · clases 29.01–29.14
+- [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md) · clases 28.01–28.30
+- [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md) · clases 19.01–19.36
+- [Parte 21 · Editorial tradicional y cargos](../partes/21-editorial-tradicional-y-cargos.md) · clases 21.01–21.28
+- [Parte 37 · La editorial como empresa](../partes/37-la-editorial-como-empresa.md) · clases 37.01–37.24
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -41,12 +41,12 @@ Seis etapas; cada una agrega una capa a la publicación.
 
 **Partes:** [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md) y [Parte 21 · Editorial tradicional y cargos](../partes/21-editorial-tradicional-y-cargos.md)
 
-- [0658 · Qué es una publicación seriada](../classes/0658/README.md)
-- [0659 · Línea editorial y consejo editorial](../classes/0659/README.md)
-- [0660 · Periodicidad, números y volúmenes](../classes/0660/README.md)
-- [0661 · Convocatorias y calendarios](../classes/0661/README.md)
-- [0665 · Revistas culturales y literarias](../classes/0665/README.md)
-- [0476 · Líneas y colecciones editoriales](../classes/0476/README.md)
+- [29.01 · Qué es una publicación seriada](../classes/29/01/README.md)
+- [29.02 · Línea editorial y consejo editorial](../classes/29/02/README.md)
+- [29.03 · Periodicidad, números y volúmenes](../classes/29/03/README.md)
+- [29.04 · Convocatorias y calendarios](../classes/29/04/README.md)
+- [29.08 · Revistas culturales y literarias](../classes/29/08/README.md)
+- [21.19 · Líneas y colecciones editoriales](../classes/21/19/README.md)
 
 **Evidencia al cerrar la etapa:** documento de línea editorial: público, secciones, periodicidad y diferenciadores.
 
@@ -54,13 +54,13 @@ Seis etapas; cada una agrega una capa a la publicación.
 
 **Partes:** [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md)
 
-- [0399 · Qué es editar: tipos de edición](../classes/0399/README.md)
-- [0402 · Edición de línea](../classes/0402/README.md)
-- [0403 · Corrección de estilo](../classes/0403/README.md)
-- [0405 · Corrección de pruebas](../classes/0405/README.md)
-- [0413 · Consistencia: nombres, cronología, datos](../classes/0413/README.md)
-- [0414 · Verificación de datos y citas](../classes/0414/README.md)
-- [0415 · Uso de la hoja de estilo editorial](../classes/0415/README.md)
+- [19.01 · Qué es editar: tipos de edición](../classes/19/01/README.md)
+- [19.04 · Edición de línea](../classes/19/04/README.md)
+- [19.05 · Corrección de estilo](../classes/19/05/README.md)
+- [19.07 · Corrección de pruebas](../classes/19/07/README.md)
+- [19.15 · Consistencia: nombres, cronología, datos](../classes/19/15/README.md)
+- [19.16 · Verificación de datos y citas](../classes/19/16/README.md)
+- [19.17 · Uso de la hoja de estilo editorial](../classes/19/17/README.md)
 
 **Evidencia al cerrar la etapa:** hoja de estilo de la revista y un número simulado corregido con errores sembrados.
 
@@ -68,12 +68,12 @@ Seis etapas; cada una agrega una capa a la publicación.
 
 **Partes:** [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md) y [Parte 21 · Editorial tradicional y cargos](../partes/21-editorial-tradicional-y-cargos.md)
 
-- [0663 · Producción de un número](../classes/0663/README.md)
-- [0664 · Diseño de revista](../classes/0664/README.md)
-- [0481 · Calendario de producción](../classes/0481/README.md)
-- [0482 · Edición de colecciones y series](../classes/0482/README.md)
-- [0666 · Newsletters y boletines](../classes/0666/README.md)
-- [0667 · Fanzines y publicación independiente](../classes/0667/README.md)
+- [29.06 · Producción de un número](../classes/29/06/README.md)
+- [29.07 · Diseño de revista](../classes/29/07/README.md)
+- [21.24 · Calendario de producción](../classes/21/24/README.md)
+- [21.25 · Edición de colecciones y series](../classes/21/25/README.md)
+- [29.09 · Newsletters y boletines](../classes/29/09/README.md)
+- [29.10 · Fanzines y publicación independiente](../classes/29/10/README.md)
 
 **Evidencia al cerrar la etapa:** calendario de producción de un número y maqueta de dos secciones tipo.
 
@@ -81,10 +81,10 @@ Seis etapas; cada una agrega una capa a la publicación.
 
 **Partes:** [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md) y [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md)
 
-- [0662 · Gestión de colaboraciones y evaluación](../classes/0662/README.md)
-- [0630 · Revisión por pares: modelos y ética](../classes/0630/README.md)
-- [0636 · Gestión de revisiones y decisiones editoriales](../classes/0636/README.md)
-- [0637 · Plataformas editoriales: OJS y otras](../classes/0637/README.md)
+- [29.05 · Gestión de colaboraciones y evaluación](../classes/29/05/README.md)
+- [28.03 · Revisión por pares: modelos y ética](../classes/28/03/README.md)
+- [28.09 · Gestión de revisiones y decisiones editoriales](../classes/28/09/README.md)
+- [28.10 · Plataformas editoriales: OJS y otras](../classes/28/10/README.md)
 
 **Evidencia al cerrar la etapa:** protocolo de recepción, evaluación y respuesta a colaboradores.
 
@@ -92,12 +92,12 @@ Seis etapas; cada una agrega una capa a la publicación.
 
 **Partes:** [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md) y [Parte 37 · La editorial como empresa](../partes/37-la-editorial-como-empresa.md)
 
-- [0668 · Financiamiento, suscripciones y publicidad](../classes/0668/README.md)
-- [0669 · Indexación y visibilidad de revistas](../classes/0669/README.md)
-- [0670 · Archivo y preservación de números anteriores](../classes/0670/README.md)
-- [0818 · Modelo de negocio editorial](../classes/0818/README.md)
-- [0833 · Indicadores clave de una editorial (KPI)](../classes/0833/README.md)
-- [0869 · Ventas directas y suscripciones](../classes/0869/README.md)
+- [29.11 · Financiamiento, suscripciones y publicidad](../classes/29/11/README.md)
+- [29.12 · Indexación y visibilidad de revistas](../classes/29/12/README.md)
+- [29.13 · Archivo y preservación de números anteriores](../classes/29/13/README.md)
+- [37.01 · Modelo de negocio editorial](../classes/37/01/README.md)
+- [37.16 · Indicadores clave de una editorial (KPI)](../classes/37/16/README.md)
+- [39.06 · Ventas directas y suscripciones](../classes/39/06/README.md)
 
 **Evidencia al cerrar la etapa:** modelo de ingresos y costos de un año y plan de archivo de números anteriores.
 
@@ -105,9 +105,9 @@ Seis etapas; cada una agrega una capa a la publicación.
 
 **Partes:** [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md) y [Parte 37 · La editorial como empresa](../partes/37-la-editorial-como-empresa.md)
 
-- [0671 · Proyecto: plan editorial de una revista](../classes/0671/README.md)
-- [0836 · Crisis: errores, retiradas y fe de erratas](../classes/0836/README.md)
-- [0433 · Simulador: corregir un manuscrito con errores sembrados](../classes/0433/README.md)
+- [29.14 · Proyecto: plan editorial de una revista](../classes/29/14/README.md)
+- [37.19 · Crisis: errores, retiradas y fe de erratas](../classes/37/19/README.md)
+- [19.35 · Simulador: corregir un manuscrito con errores sembrados](../classes/19/35/README.md)
 
 **Evidencia al cerrar la etapa:** plan editorial completo con política de errores y fe de erratas.
 

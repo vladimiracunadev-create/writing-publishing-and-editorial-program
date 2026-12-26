@@ -4,6 +4,12 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y 
 
 ## [Sin publicar]
 
+### Cambiado
+- **Numeración propia por bloque:** cada bloque numera sus clases desde 01; una clase se cita como bloque.clase y vive en `classes/BB/CC/`. Se actualizaron rutas, roles, guías, índices y navegación. Los enlaces a las direcciones antiguas dejan de funcionar; la [tabla de equivalencias](docs/EQUIVALENCIAS-NUMERACION.md) indica la nueva de cada clase.
+- Navegación de cada clase: clase anterior y siguiente, bloque anterior y siguiente, bloque, índice e inicio.
+- Orden interno: en el bloque 19, las pruebas de imprenta, los archivos digitales y la corrección asistida pasan antes de la relación con el autor; en el bloque 44, el pitch pasa antes del simulador.
+- El glosario enlaza cada término con su bloque y sus clases.
+
 ### Contenido
 - **583 clases desarrolladas** (bloques 01 a 25), cada una con al menos 5.000 palabras, ejemplo guiado, práctica, ejercicios, autoevaluación, evidencia, fuentes y figuras SVG. Fuente en `data/clases/`, validada por `scripts/clases.py`.
 - Fichas y clases de Affinity Publisher y Sigil actualizadas (consulta del 2026-12-25).

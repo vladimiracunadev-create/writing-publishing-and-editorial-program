@@ -99,14 +99,14 @@ La automatización puede ayudar con metadatos, conversiones, QA y campañas, per
 - [Parte 32 · IA aplicada al ecosistema editorial](../partes/32-ia-aplicada-al-ecosistema-editorial.md).
 - [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) para derechos e IA.
 - Clases recomendadas:
-  - [0716 · IA y edición: panorama y vocabulario](../classes/0716/README.md)
-  - [0717 · IA asistida vs generada](../classes/0717/README.md)
-  - [0724 · Alucinaciones y fact-checking](../classes/0724/README.md)
-  - [0731 · Copyright, procedencia y privacidad](../classes/0731/README.md)
-  - [0732 · Políticas de plataformas sobre IA](../classes/0732/README.md)
-  - [0733 · Humano vs IA vs humano+IA](../classes/0733/README.md)
-  - [0740 · Registro de procedencia de intervenciones](../classes/0740/README.md)
-  - [0741 · Proyecto humano+IA auditable](../classes/0741/README.md)
+  - [32.01 · IA y edición: panorama y vocabulario](../classes/32/01/README.md)
+  - [32.02 · IA asistida vs generada](../classes/32/02/README.md)
+  - [32.09 · Alucinaciones y fact-checking](../classes/32/09/README.md)
+  - [32.16 · Copyright, procedencia y privacidad](../classes/32/16/README.md)
+  - [32.17 · Políticas de plataformas sobre IA](../classes/32/17/README.md)
+  - [32.18 · Humano vs IA vs humano+IA](../classes/32/18/README.md)
+  - [32.25 · Registro de procedencia de intervenciones](../classes/32/25/README.md)
+  - [32.26 · Proyecto humano+IA auditable](../classes/32/26/README.md)
 
 ## 👥 Roles relacionados
 

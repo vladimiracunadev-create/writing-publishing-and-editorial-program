@@ -1,10 +1,10 @@
 # 📊 Estado del programa
 
-Resumen verificable y sin adornos. Última revisión: **2026-12-20** · versión **0.1.0**.
+Resumen verificable y sin adornos. Última revisión: **2026-12-25** · versión **0.1.0**.
 
 | Elemento | Estado |
 |---|---|
-| Temario: 50 partes y 1.097 clases con título propio | ✅ completo y auditado (`scripts/audit.py`) |
+| Temario: 50 partes y 1.097 clases con título propio, numeradas por bloque | ✅ completo y auditado (`scripts/audit.py`) |
 | Estructura de cada clase (propósito, taller, errores, ejercicios, evidencia, evaluación) | ✅ en todas |
 | Catálogo de 57 roles con ficha detallada | ✅ redactado; 🟡 pendiente de revisión por profesionales de cada área |
 | 29 rutas (01–29) y ruta de adaptación transmedia, con etapas, clases y proyectos | ✅ redactadas; 🟡 pendientes de revisión experta |

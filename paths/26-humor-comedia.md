@@ -40,12 +40,12 @@ Más perfiles en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 04 · Semántica, pragmática y registro](../partes/04-semantica-pragmatica-y-registro.md)
 
-- [0063 · Polisemia y ambigüedad](../classes/0063/README.md)
-- [0064 · Denotación y connotación](../classes/0064/README.md)
-- [0065 · Figuras retóricas y su función](../classes/0065/README.md)
-- [0067 · Implicaturas e intención del hablante](../classes/0067/README.md)
-- [0069 · Cortesía y registro formal e informal](../classes/0069/README.md)
-- [0074 · Ironía, sarcasmo y humor verbal](../classes/0074/README.md)
+- [04.03 · Polisemia y ambigüedad](../classes/04/03/README.md)
+- [04.04 · Denotación y connotación](../classes/04/04/README.md)
+- [04.05 · Figuras retóricas y su función](../classes/04/05/README.md)
+- [04.07 · Implicaturas e intención del hablante](../classes/04/07/README.md)
+- [04.09 · Cortesía y registro formal e informal](../classes/04/09/README.md)
+- [04.14 · Ironía, sarcasmo y humor verbal](../classes/04/14/README.md)
 
 **Evidencia al cerrar la etapa:** análisis de diez chistes ajenos identificando mecanismo e implicatura.
 
@@ -53,12 +53,12 @@ Más perfiles en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 10 · Humor y comedia](../partes/10-humor-y-comedia.md)
 
-- [0218 · Teorías del humor: incongruencia, superioridad, alivio](../classes/0218/README.md)
-- [0219 · Tipos de humor: ironía, parodia, sátira, absurdo](../classes/0219/README.md)
-- [0220 · Timing, ritmo y economía cómica](../classes/0220/README.md)
-- [0221 · Estructura del chiste y del remate](../classes/0221/README.md)
-- [0225 · Parodia y pastiche](../classes/0225/README.md)
-- [0226 · Humor gráfico y viñeta](../classes/0226/README.md)
+- [10.01 · Teorías del humor: incongruencia, superioridad, alivio](../classes/10/01/README.md)
+- [10.02 · Tipos de humor: ironía, parodia, sátira, absurdo](../classes/10/02/README.md)
+- [10.03 · Timing, ritmo y economía cómica](../classes/10/03/README.md)
+- [10.04 · Estructura del chiste y del remate](../classes/10/04/README.md)
+- [10.08 · Parodia y pastiche](../classes/10/08/README.md)
+- [10.09 · Humor gráfico y viñeta](../classes/10/09/README.md)
 
 **Evidencia al cerrar la etapa:** catálogo propio de mecanismos con un ejemplo original por cada uno.
 
@@ -66,12 +66,12 @@ Más perfiles en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 10](../partes/10-humor-y-comedia.md) y [Parte 07 · Narrativa, storytelling y personajes](../partes/07-narrativa-storytelling-y-personajes.md)
 
-- [0222 · Humor en la narrativa](../classes/0222/README.md)
-- [0223 · Comedia de situación y de personajes](../classes/0223/README.md)
-- [0227 · Escribir monólogos y stand-up](../classes/0227/README.md)
-- [0111 · Mostrar y contar](../classes/0111/README.md)
-- [0112 · Subtexto y sugerencia](../classes/0112/README.md)
-- [0104 · Diálogo: función, ritmo y subtexto](../classes/0104/README.md)
+- [10.05 · Humor en la narrativa](../classes/10/05/README.md)
+- [10.06 · Comedia de situación y de personajes](../classes/10/06/README.md)
+- [10.10 · Escribir monólogos y stand-up](../classes/10/10/README.md)
+- [06.13 · Mostrar y contar](../classes/06/13/README.md)
+- [06.14 · Subtexto y sugerencia](../classes/06/14/README.md)
+- [06.06 · Diálogo: función, ritmo y subtexto](../classes/06/06/README.md)
 
 **Evidencia al cerrar la etapa:** escena cómica narrativa y un monólogo de tres minutos con versión revisada tras lectura en voz alta.
 
@@ -79,12 +79,12 @@ Más perfiles en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 10](../partes/10-humor-y-comedia.md) y [Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md)
 
-- [0224 · Sátira política y social](../classes/0224/README.md)
-- [0228 · Límites, ética y daño en el humor](../classes/0228/README.md)
-- [0229 · Humor y traducción](../classes/0229/README.md)
-- [1055 · Representación, diversidad e inclusión](../classes/1055/README.md)
-- [1056 · Sensibilidad cultural y lectores sensibles](../classes/1056/README.md)
-- [1057 · Censura, autocensura y libertad de expresión](../classes/1057/README.md)
+- [10.07 · Sátira política y social](../classes/10/07/README.md)
+- [10.11 · Límites, ética y daño en el humor](../classes/10/11/README.md)
+- [10.12 · Humor y traducción](../classes/10/12/README.md)
+- [48.03 · Representación, diversidad e inclusión](../classes/48/03/README.md)
+- [48.04 · Sensibilidad cultural y lectores sensibles](../classes/48/04/README.md)
+- [48.05 · Censura, autocensura y libertad de expresión](../classes/48/05/README.md)
 
 **Evidencia al cerrar la etapa:** memo ético de una pieza satírica: blanco, riesgo y decisión tomada.
 
@@ -92,11 +92,11 @@ Más perfiles en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 10](../partes/10-humor-y-comedia.md) y [Parte 06 · Oficio de escribir](../partes/06-oficio-de-escribir.md)
 
-- [0230 · Editar libros de humor](../classes/0230/README.md)
-- [0231 · Proyecto: pieza cómica con análisis de mecanismos](../classes/0231/README.md)
-- [0116 · Edición en frío del propio texto](../classes/0116/README.md)
-- [0117 · Revisión por capas: estructura, escena, frase](../classes/0117/README.md)
-- [0122 · Taller de escritura: dinámica y retroalimentación](../classes/0122/README.md)
+- [10.13 · Editar libros de humor](../classes/10/13/README.md)
+- [10.14 · Proyecto: pieza cómica con análisis de mecanismos](../classes/10/14/README.md)
+- [06.18 · Edición en frío del propio texto](../classes/06/18/README.md)
+- [06.19 · Revisión por capas: estructura, escena, frase](../classes/06/19/README.md)
+- [06.24 · Taller de escritura: dinámica y retroalimentación](../classes/06/24/README.md)
 
 **Evidencia al cerrar la etapa:** pieza cómica final con análisis de mecanismos y retroalimentación de un taller.
 
@@ -104,7 +104,7 @@ Más perfiles en el [índice de roles](../roles/README.md).
 
 - **Cuaderno de mecanismos.** Criterio de aceptación: cada entrada tiene ejemplo propio y explicación breve. Plantilla: [bitácora de lectura](../templates/bitacora-de-lectura.md).
 - **Monólogo de tres minutos.** Criterio de aceptación: setup y remate identificables, probado ante público real. Plantilla: [evidencia de clase](../templates/evidencia-de-clase.md).
-- **Parodia o pastiche.** Criterio de aceptación: reconoce el original y lo transforma; revisión de límites de derechos (ver la clase [0800 · Excepciones y límites: cita, parodia, educación](../classes/0800/README.md)). Plantilla: [matriz de derechos](../templates/matriz-de-derechos.md).
+- **Parodia o pastiche.** Criterio de aceptación: reconoce el original y lo transforma; revisión de límites de derechos (ver la clase [36.05 · Excepciones y límites: cita, parodia, educación](../classes/36/05/README.md)). Plantilla: [matriz de derechos](../templates/matriz-de-derechos.md).
 - **Pieza final con análisis.** Criterio de aceptación: pieza más ensayo breve de mecanismos; ver [Humor y comedia](../docs/HUMOR-COMEDIA.md). Plantilla: [informe de edición](../templates/informe-de-edicion.md).
 
 ## 🧰 Herramientas y estándares
@@ -146,11 +146,11 @@ Más perfiles en el [índice de roles](../roles/README.md).
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 10 · Humor y comedia](../partes/10-humor-y-comedia.md) · clases 0218–0231
-- [Parte 04 · Semántica, pragmática y registro](../partes/04-semantica-pragmatica-y-registro.md) · clases 0061–0076
-- [Parte 07 · Narrativa, storytelling y personajes](../partes/07-narrativa-storytelling-y-personajes.md) · clases 0125–0158
-- [Parte 06 · Oficio de escribir](../partes/06-oficio-de-escribir.md) · clases 0099–0124
-- [Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · clases 1053–1066
+- [Parte 10 · Humor y comedia](../partes/10-humor-y-comedia.md) · clases 10.01–10.14
+- [Parte 04 · Semántica, pragmática y registro](../partes/04-semantica-pragmatica-y-registro.md) · clases 04.01–04.16
+- [Parte 07 · Narrativa, storytelling y personajes](../partes/07-narrativa-storytelling-y-personajes.md) · clases 07.01–07.34
+- [Parte 06 · Oficio de escribir](../partes/06-oficio-de-escribir.md) · clases 06.01–06.26
+- [Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · clases 48.01–48.14
 <!-- partes:fin -->
 
 ---

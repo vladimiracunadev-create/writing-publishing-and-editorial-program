@@ -65,24 +65,24 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0778 · Historia del audiolibro](../classes/0778/README.md) | Línea de tiempo comentada con diez hitos del audiolibro y la fuente de cada uno. | 📝 ficha (por desarrollar) |
-| 2 | [0779 · Mercado y plataformas de audiolibros](../classes/0779/README.md) | Cuadro comparativo de tres plataformas con condiciones, formato exigido y fecha de consulta. | 📝 ficha (por desarrollar) |
-| 3 | [0780 · Adaptar un texto para el oído](../classes/0780/README.md) | Versión adaptada de un capítulo con lista de cambios, justificación y aprobación del autor. | 📝 ficha (por desarrollar) |
-| 4 | [0781 · Narración: voz, interpretación y ritmo](../classes/0781/README.md) | Grabación de dos minutos de un pasaje con ficha de decisiones de voz y ritmo. | 📝 ficha (por desarrollar) |
-| 5 | [0782 · Dirigir una narración](../classes/0782/README.md) | Hoja de dirección de una sesión con tomas, correcciones pedidas y decisiones finales. | 📝 ficha (por desarrollar) |
-| 6 | [0783 · Guion de grabación y preparación del texto](../classes/0783/README.md) | Guion marcado de un capítulo con glosario de pronunciación y plan de sesiones. | 📝 ficha (por desarrollar) |
-| 7 | [0784 · Estudio, equipo y acústica](../classes/0784/README.md) | Informe de prueba del espacio con nivel de ruido, eco y mejoras aplicadas, con audios antes y después. | 📝 ficha (por desarrollar) |
-| 8 | [0785 · Grabación, edición y masterización](../classes/0785/README.md) | Capítulo editado y masterizado con archivo original, archivo final y registro de procesos aplicados. | 📝 ficha (por desarrollar) |
-| 9 | [0786 · Estándares técnicos de entrega (ACX y otros)](../classes/0786/README.md) | Informe de verificación técnica de un archivo contra los requisitos de una plataforma, con fecha. | 📝 ficha (por desarrollar) |
-| 10 | [0787 · Metadatos y archivos de audio](../classes/0787/README.md) | Hoja de metadatos completa de un audiolibro y estructura de carpetas y nombres de archivo. | 📝 ficha (por desarrollar) |
-| 11 | [0788 · Podcast narrativo y ficción sonora](../classes/0788/README.md) | Guion y boceto sonoro de un episodio de tres minutos con lista de sonidos y licencias. | 📝 ficha (por desarrollar) |
-| 12 | [0789 · Radioteatro y dramatización](../classes/0789/README.md) | Guion dramatizado de una escena con reparto, indicaciones sonoras y grabación de prueba. | 📝 ficha (por desarrollar) |
-| 13 | [0790 · Voces sintéticas: ventajas, riesgos y ética](../classes/0790/README.md) | Política escrita de uso de voz sintética con casos permitidos, aviso al oyente y consentimiento requerido. | 📝 ficha (por desarrollar) |
-| 14 | [0791 · Derechos de audio y contratos con narradores](../classes/0791/README.md) | Borrador de contrato con narrador con cláusulas de cesión, pago, plazos y crédito, para revisión profesional. | 📝 ficha (por desarrollar) |
-| 15 | [0792 · Costos y modelos de negocio](../classes/0792/README.md) | Presupuesto de producción y proyección de retorno de un título, con supuestos explícitos. | 📝 ficha (por desarrollar) |
-| 16 | [0793 · Accesibilidad en audio](../classes/0793/README.md) | Lista de verificación de accesibilidad de un audiolibro con transcripción y navegación probadas. | 📝 ficha (por desarrollar) |
-| 17 | [0794 · Marketing de audiolibros](../classes/0794/README.md) | Plan de promoción de un audiolibro con muestra de audio, calendario y medición. | 📝 ficha (por desarrollar) |
-| 18 | [0795 · Proyecto: capítulo de audiolibro producido](../classes/0795/README.md) | Capítulo producido con archivo original, final, informe técnico, metadatos y declaración de uso de IA. | 📝 ficha (por desarrollar) |
+| 1 | [35.01 · Historia del audiolibro](../classes/35/01/README.md) | Línea de tiempo comentada con diez hitos del audiolibro y la fuente de cada uno. | 📝 ficha (por desarrollar) |
+| 2 | [35.02 · Mercado y plataformas de audiolibros](../classes/35/02/README.md) | Cuadro comparativo de tres plataformas con condiciones, formato exigido y fecha de consulta. | 📝 ficha (por desarrollar) |
+| 3 | [35.03 · Adaptar un texto para el oído](../classes/35/03/README.md) | Versión adaptada de un capítulo con lista de cambios, justificación y aprobación del autor. | 📝 ficha (por desarrollar) |
+| 4 | [35.04 · Narración: voz, interpretación y ritmo](../classes/35/04/README.md) | Grabación de dos minutos de un pasaje con ficha de decisiones de voz y ritmo. | 📝 ficha (por desarrollar) |
+| 5 | [35.05 · Dirigir una narración](../classes/35/05/README.md) | Hoja de dirección de una sesión con tomas, correcciones pedidas y decisiones finales. | 📝 ficha (por desarrollar) |
+| 6 | [35.06 · Guion de grabación y preparación del texto](../classes/35/06/README.md) | Guion marcado de un capítulo con glosario de pronunciación y plan de sesiones. | 📝 ficha (por desarrollar) |
+| 7 | [35.07 · Estudio, equipo y acústica](../classes/35/07/README.md) | Informe de prueba del espacio con nivel de ruido, eco y mejoras aplicadas, con audios antes y después. | 📝 ficha (por desarrollar) |
+| 8 | [35.08 · Grabación, edición y masterización](../classes/35/08/README.md) | Capítulo editado y masterizado con archivo original, archivo final y registro de procesos aplicados. | 📝 ficha (por desarrollar) |
+| 9 | [35.09 · Estándares técnicos de entrega (ACX y otros)](../classes/35/09/README.md) | Informe de verificación técnica de un archivo contra los requisitos de una plataforma, con fecha. | 📝 ficha (por desarrollar) |
+| 10 | [35.10 · Metadatos y archivos de audio](../classes/35/10/README.md) | Hoja de metadatos completa de un audiolibro y estructura de carpetas y nombres de archivo. | 📝 ficha (por desarrollar) |
+| 11 | [35.11 · Podcast narrativo y ficción sonora](../classes/35/11/README.md) | Guion y boceto sonoro de un episodio de tres minutos con lista de sonidos y licencias. | 📝 ficha (por desarrollar) |
+| 12 | [35.12 · Radioteatro y dramatización](../classes/35/12/README.md) | Guion dramatizado de una escena con reparto, indicaciones sonoras y grabación de prueba. | 📝 ficha (por desarrollar) |
+| 13 | [35.13 · Voces sintéticas: ventajas, riesgos y ética](../classes/35/13/README.md) | Política escrita de uso de voz sintética con casos permitidos, aviso al oyente y consentimiento requerido. | 📝 ficha (por desarrollar) |
+| 14 | [35.14 · Derechos de audio y contratos con narradores](../classes/35/14/README.md) | Borrador de contrato con narrador con cláusulas de cesión, pago, plazos y crédito, para revisión profesional. | 📝 ficha (por desarrollar) |
+| 15 | [35.15 · Costos y modelos de negocio](../classes/35/15/README.md) | Presupuesto de producción y proyección de retorno de un título, con supuestos explícitos. | 📝 ficha (por desarrollar) |
+| 16 | [35.16 · Accesibilidad en audio](../classes/35/16/README.md) | Lista de verificación de accesibilidad de un audiolibro con transcripción y navegación probadas. | 📝 ficha (por desarrollar) |
+| 17 | [35.17 · Marketing de audiolibros](../classes/35/17/README.md) | Plan de promoción de un audiolibro con muestra de audio, calendario y medición. | 📝 ficha (por desarrollar) |
+| 18 | [35.18 · Proyecto: capítulo de audiolibro producido](../classes/35/18/README.md) | Capítulo producido con archivo original, final, informe técnico, metadatos y declaración de uso de IA. | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -92,109 +92,109 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿De dónde viene el libro que se escucha? La clase recorre la tradición oral, la lectura en voz alta, las grabaciones para personas ciegas, los discos y casetes, el paso al formato digital y el crecimiento en plataformas. El hilo central es que cada soporte cambió quién escuchaba, dónde y cuánto duraba una obra. Un ejemplo: las lecturas para personas con discapacidad visual mostraron que escuchar es una forma plena de leer. Lo que cuesta es no tomar el audiolibro como invento reciente. Se conecta con Mercado y plataformas de audiolibros e Historia del libro y de la edición (parte 41).
 
-**Evidencia:** Línea de tiempo comentada con diez hitos del audiolibro y la fuente de cada uno. · [Abrir la clase →](../classes/0778/README.md)
+**Evidencia:** Línea de tiempo comentada con diez hitos del audiolibro y la fuente de cada uno. · [Abrir la clase →](../classes/35/01/README.md)
 
 ### 02. Mercado y plataformas de audiolibros
 
 ¿Cómo llega un audiolibro al oyente? La clase describe los canales: tiendas, suscripciones, bibliotecas, plataformas propias y venta directa, y cómo se reparte el ingreso en cada modelo. Verás qué géneros y duraciones suelen funcionar y por qué un catálogo en español tiene condiciones distintas de uno en inglés. Las políticas y porcentajes de cada plataforma cambian, hay que verificar su vigencia. Un ejemplo es comparar si un título conviene en exclusiva o en varios canales. Prepara Costos y modelos de negocio y Metadatos y archivos de audio.
 
-**Evidencia:** Cuadro comparativo de tres plataformas con condiciones, formato exigido y fecha de consulta. · [Abrir la clase →](../classes/0779/README.md)
+**Evidencia:** Cuadro comparativo de tres plataformas con condiciones, formato exigido y fecha de consulta. · [Abrir la clase →](../classes/35/02/README.md)
 
 ### 03. Adaptar un texto para el oído
 
 Lo que se lee bien no siempre se escucha bien. La clase muestra cómo preparar el texto: frases largas con incisos que el oído pierde, notas al pie, tablas, listas e imágenes que no se pueden oír, y cifras o siglas difíciles de pronunciar. Un ejemplo: una nota al pie se convierte en una frase integrada o se omite con acuerdo del autor. Lo difícil es respetar la obra al cambiarla. Conviene tener el permiso del titular. Enlaza con Guion de grabación y preparación del texto y con Accesibilidad en audio.
 
-**Evidencia:** Versión adaptada de un capítulo con lista de cambios, justificación y aprobación del autor. · [Abrir la clase →](../classes/0780/README.md)
+**Evidencia:** Versión adaptada de un capítulo con lista de cambios, justificación y aprobación del autor. · [Abrir la clase →](../classes/35/03/README.md)
 
 ### 04. Narración: voz, interpretación y ritmo
 
 ¿Qué hace buena a una narración? La clase trata respiración, dicción, volumen, pausas, tono y los límites entre narrar e interpretar. Un narrador de novela distingue personajes sin caricaturizarlos; uno de no ficción busca claridad y calidez. Ejemplo: leer un diálogo con dos cambios sutiles de timbre en lugar de voces exageradas. Lo que cuesta es sostener la energía durante horas sin vicios de entonación. Practicarás con un pasaje y compararás grabaciones. Se enlaza con Dirigir una narración y con Oratoria y entrevista (parte 18).
 
-**Evidencia:** Grabación de dos minutos de un pasaje con ficha de decisiones de voz y ritmo. · [Abrir la clase →](../classes/0781/README.md)
+**Evidencia:** Grabación de dos minutos de un pasaje con ficha de decisiones de voz y ritmo. · [Abrir la clase →](../classes/35/04/README.md)
 
 ### 05. Dirigir una narración
 
 El director de audiolibro cuida que el resultado sirva a la obra. La clase explica su papel: preparar al narrador, escuchar tomas, señalar errores de lectura, de pronunciación y de continuidad, y decidir cuándo repetir. Ejemplo: detectar que un personaje cambió de tono sin motivo entre dos sesiones y repetir el pasaje. Cuesta dar indicaciones claras sin imponer una interpretación. Se trabaja con una hoja de seguimiento. Depende de Narración: voz, interpretación y ritmo y de Guion de grabación y preparación del texto.
 
-**Evidencia:** Hoja de dirección de una sesión con tomas, correcciones pedidas y decisiones finales. · [Abrir la clase →](../classes/0782/README.md)
+**Evidencia:** Hoja de dirección de una sesión con tomas, correcciones pedidas y decisiones finales. · [Abrir la clase →](../classes/35/05/README.md)
 
 ### 06. Guion de grabación y preparación del texto
 
 Antes de grabar se prepara un guion que anticipa problemas. La clase enseña a marcar el texto con pausas, énfasis y pronunciaciones, a elaborar una lista de nombres propios y términos extranjeros, a definir voces de personajes y a dividir el trabajo en sesiones. Ejemplo: consultar cómo se pronuncia un topónimo antes de grabar cuatro horas. Lo habitual es descubrir las dudas en plena sesión. Se une con Adaptar un texto para el oído y con Estudio, equipo y acústica.
 
-**Evidencia:** Guion marcado de un capítulo con glosario de pronunciación y plan de sesiones. · [Abrir la clase →](../classes/0783/README.md)
+**Evidencia:** Guion marcado de un capítulo con glosario de pronunciación y plan de sesiones. · [Abrir la clase →](../classes/35/06/README.md)
 
 ### 07. Estudio, equipo y acústica
 
 El sonido de una grabación depende más del espacio que del micrófono. La clase explica cómo el eco, el ruido de fondo y las reflexiones deterioran la voz, y cómo reducirlos con materiales blandos y buena ubicación. Verás qué hace un micrófono, una interfaz de audio y un filtro antipop, y cuándo vale la pena invertir. Un ejemplo: grabar en un armario cubierto con mantas puede superar a una sala vacía con mejor micrófono. Lo que cuesta es oír el defecto sin prueba. Prepara Grabación, edición y masterización.
 
-**Evidencia:** Informe de prueba del espacio con nivel de ruido, eco y mejoras aplicadas, con audios antes y después. · [Abrir la clase →](../classes/0784/README.md)
+**Evidencia:** Informe de prueba del espacio con nivel de ruido, eco y mejoras aplicadas, con audios antes y después. · [Abrir la clase →](../classes/35/07/README.md)
 
 ### 08. Grabación, edición y masterización
 
 Tres etapas con objetivos distintos. En la grabación se capta una voz limpia y a nivel adecuado; en la edición se eliminan errores, respiraciones excesivas y ruidos y se unen tomas; en la masterización se ajusta el volumen y la uniformidad para cumplir la entrega. Ejemplo: un capítulo con sesiones en días distintos exige igualar timbre y nivel. Lo difícil es no sobreprocesar la voz. Se verifica con medidores y con escucha. Se apoya en Estudio, equipo y acústica y alimenta Estándares técnicos de entrega (ACX y otros).
 
-**Evidencia:** Capítulo editado y masterizado con archivo original, archivo final y registro de procesos aplicados. · [Abrir la clase →](../classes/0785/README.md)
+**Evidencia:** Capítulo editado y masterizado con archivo original, archivo final y registro de procesos aplicados. · [Abrir la clase →](../classes/35/08/README.md)
 
 ### 09. Estándares técnicos de entrega (ACX y otros)
 
 Las plataformas exigen parámetros técnicos para aceptar un archivo: formato, nivel de volumen, ruido de fondo, silencios al inicio y fin, y estructura de capítulos. La clase explica qué mide cada requisito y cómo comprobarlo con un analizador. ACX es un caso conocido, pero las especificaciones cambian y hay que verificarlas en la fuente oficial. Ejemplo: un archivo rechazado por ruido de fondo se corrige con mejor registro, no con más filtros. Se conecta con Grabación, edición y masterización y con Metadatos y archivos de audio.
 
-**Evidencia:** Informe de verificación técnica de un archivo contra los requisitos de una plataforma, con fecha. · [Abrir la clase →](../classes/0786/README.md)
+**Evidencia:** Informe de verificación técnica de un archivo contra los requisitos de una plataforma, con fecha. · [Abrir la clase →](../classes/35/09/README.md)
 
 ### 10. Metadatos y archivos de audio
 
 Un audiolibro necesita datos que lo identifiquen y lo hagan encontrable: título, autoría, narración, duración, idioma, sinopsis, materia y portada con medidas propias. La clase explica cómo se incrustan en el archivo y cómo se declaran a las plataformas, y cómo se nombran y organizan los capítulos. Un error de narrador mal escrito dificulta la búsqueda del oyente. Se relaciona con Metadatos, identificadores y descubribilidad (parte 27) y con Estándares técnicos de entrega (ACX y otros).
 
-**Evidencia:** Hoja de metadatos completa de un audiolibro y estructura de carpetas y nombres de archivo. · [Abrir la clase →](../classes/0787/README.md)
+**Evidencia:** Hoja de metadatos completa de un audiolibro y estructura de carpetas y nombres de archivo. · [Abrir la clase →](../classes/35/10/README.md)
 
 ### 11. Podcast narrativo y ficción sonora
 
 El podcast narrativo cuenta con voz, música y efectos una historia o una investigación, y la ficción sonora crea mundos solo con sonido. La clase analiza guion, estructura en episodios, uso del silencio, música y mezcla, y las diferencias con un audiolibro. Ejemplo: en una escena de ficción sonora, el sonido de una puerta puede sustituir una descripción entera. Lo difícil es no saturar. Se usa material sonoro con licencia y se cita su origen. Se conecta con Radioteatro y dramatización y con Adaptación, transmedia y narrativa multiformato (parte 44).
 
-**Evidencia:** Guion y boceto sonoro de un episodio de tres minutos con lista de sonidos y licencias. · [Abrir la clase →](../classes/0788/README.md)
+**Evidencia:** Guion y boceto sonoro de un episodio de tres minutos con lista de sonidos y licencias. · [Abrir la clase →](../classes/35/11/README.md)
 
 ### 12. Radioteatro y dramatización
 
 El radioteatro dramatiza una obra con reparto, narración mínima y recursos sonoros. La clase explica cómo adaptar un relato a diálogos, cómo se diferencian personajes solo por la voz, cómo se dirige un reparto y cómo se mezclan efectos y música sin tapar las palabras. Ejemplo: convertir un cuento corto en una escena con tres voces y un ambiente. Cuesta mantener claro quién habla. Se basa en Dirigir una narración y se vincula con Guion, dramaturgia y escritura audiovisual (parte 45).
 
-**Evidencia:** Guion dramatizado de una escena con reparto, indicaciones sonoras y grabación de prueba. · [Abrir la clase →](../classes/0789/README.md)
+**Evidencia:** Guion dramatizado de una escena con reparto, indicaciones sonoras y grabación de prueba. · [Abrir la clase →](../classes/35/12/README.md)
 
 ### 13. Voces sintéticas: ventajas, riesgos y ética
 
 Una voz sintética genera locución a partir de texto y puede abaratar y acelerar una producción. La clase examina qué logra y qué no: errores de entonación, falta de interpretación, pronunciaciones erróneas. Trata también el consentimiento y la compensación cuando se clona la voz de una persona, el aviso al oyente de que la voz es sintética y las reglas de cada plataforma, que cambian. Ejemplo: decidir si usar voz sintética para una guía técnica pero no para una novela. Se apoya en IA aplicada al ecosistema editorial (parte 32).
 
-**Evidencia:** Política escrita de uso de voz sintética con casos permitidos, aviso al oyente y consentimiento requerido. · [Abrir la clase →](../classes/0790/README.md)
+**Evidencia:** Política escrita de uso de voz sintética con casos permitidos, aviso al oyente y consentimiento requerido. · [Abrir la clase →](../classes/35/13/README.md)
 
 ### 14. Derechos de audio y contratos con narradores
 
 Un audiolibro involucra derechos del texto, de la grabación y de la interpretación. La clase explica qué se debe pedir al titular del libro, qué cede o conserva el narrador, y qué modelos de pago existen: tarifa fija, reparto de regalías o mixto. Ejemplo: un contrato que no aclare si la grabación sirve para otras plataformas genera conflictos. Los contratos y leyes dependen de la jurisdicción y esto no es asesoría legal. Se conecta con Propiedad intelectual y derechos (parte 36) y con Costos y modelos de negocio.
 
-**Evidencia:** Borrador de contrato con narrador con cláusulas de cesión, pago, plazos y crédito, para revisión profesional. · [Abrir la clase →](../classes/0791/README.md)
+**Evidencia:** Borrador de contrato con narrador con cláusulas de cesión, pago, plazos y crédito, para revisión profesional. · [Abrir la clase →](../classes/35/14/README.md)
 
 ### 15. Costos y modelos de negocio
 
 Producir un audiolibro cuesta tiempo de narración, dirección, edición y masterización, y su retorno depende del canal. La clase enseña a elaborar un presupuesto por hora terminada, a calcular cuánto debe venderse para recuperar la inversión y a comparar tarifa fija con reparto de regalías. Ejemplo: un libro de cincuenta mil palabras supone muchas horas de trabajo detrás de pocas horas de audio. Lo difícil es estimar demanda. Las condiciones de las plataformas cambian y se verifican. Se apoya en Mercado y plataformas de audiolibros.
 
-**Evidencia:** Presupuesto de producción y proyección de retorno de un título, con supuestos explícitos. · [Abrir la clase →](../classes/0792/README.md)
+**Evidencia:** Presupuesto de producción y proyección de retorno de un título, con supuestos explícitos. · [Abrir la clase →](../classes/35/15/README.md)
 
 ### 16. Accesibilidad en audio
 
 El audio amplía la lectura para personas ciegas, con baja visión, dislexia o dificultades de lectura, pero también tiene barreras: personas sordas o con problemas de audición requieren transcripción. La clase trata navegación por capítulos, velocidad de reproducción, descripción de elementos no verbales y la oferta de transcripciones o texto alternativo. Ejemplo: anunciar verbalmente el contenido de una tabla que no puede leerse. Lo habitual es pensar la accesibilidad al final. Se relaciona con Digital publishing, EPUB y accesibilidad (parte 26).
 
-**Evidencia:** Lista de verificación de accesibilidad de un audiolibro con transcripción y navegación probadas. · [Abrir la clase →](../classes/0793/README.md)
+**Evidencia:** Lista de verificación de accesibilidad de un audiolibro con transcripción y navegación probadas. · [Abrir la clase →](../classes/35/16/README.md)
 
 ### 17. Marketing de audiolibros
 
 ¿Cómo se da a conocer un audiolibro? La clase trata el uso de muestras de audio, la ficha en plataformas, el trabajo con el narrador como parte de la promoción, las reseñas, las listas y la combinación con el libro impreso o digital. Ejemplo: una muestra de dos minutos del pasaje más intenso suele decir más que una descripción. Se evita la manipulación de reseñas. Cuesta medir qué acciones funcionan. Se vincula con Marketing del libro y comunidad (parte 40) y con Metadatos y archivos de audio.
 
-**Evidencia:** Plan de promoción de un audiolibro con muestra de audio, calendario y medición. · [Abrir la clase →](../classes/0794/README.md)
+**Evidencia:** Plan de promoción de un audiolibro con muestra de audio, calendario y medición. · [Abrir la clase →](../classes/35/17/README.md)
 
 ### 18. Proyecto: capítulo de audiolibro producido
 
 Es la integración del bloque. Entregas un capítulo de audiolibro terminado, de entre cinco y diez minutos, a partir de un texto con permiso. Incluye texto adaptado, guion de grabación con pronunciaciones, grabación original, archivo editado y masterizado, informe de verificación técnica, hoja de metadatos y declaración del uso de IA. Criterio de aceptación: el archivo cumple los requisitos técnicos elegidos y una persona ajena entiende el capítulo sin ver el texto. Reúne Adaptar un texto para el oído, Grabación, edición y masterización y Estándares técnicos de entrega (ACX y otros).
 
-**Evidencia:** Capítulo producido con archivo original, final, informe técnico, metadatos y declaración de uso de IA. · [Abrir la clase →](../classes/0795/README.md)
+**Evidencia:** Capítulo producido con archivo original, final, informe técnico, metadatos y declaración de uso de IA. · [Abrir la clase →](../classes/35/18/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

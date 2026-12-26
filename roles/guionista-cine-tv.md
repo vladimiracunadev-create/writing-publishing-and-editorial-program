@@ -43,15 +43,15 @@ El trabajo varía mucho según el contexto. En cine independiente es habitual es
 
 ## 📦 Entregables y evidencias
 
-- Logline y sinopsis de una página por proyecto (ver clase [1006](../classes/1006/README.md)).
+- Logline y sinopsis de una página por proyecto (ver clase [45.23](../classes/45/23/README.md)).
 - Escaleta y tratamiento con secuencias.
 - Guion completo en formato estándar, con versiones fechadas.
-- Biblia de serie: premisa, personajes, mundo, arcos de temporada y episodios (clase [0991](../classes/0991/README.md)).
+- Biblia de serie: premisa, personajes, mundo, arcos de temporada y episodios (clase [45.08](../classes/45/08/README.md)).
 - Dossier de pitch para productores, fondos y laboratorios.
-- Registro del guion y cadena de titularidad (clase [1005](../classes/1005/README.md)).
-- Guion de cortometraje con carpeta de desarrollo (proyecto [1007](../classes/1007/README.md)).
+- Registro del guion y cadena de titularidad (clase [45.22](../classes/45/22/README.md)).
+- Guion de cortometraje con carpeta de desarrollo (proyecto [45.24](../classes/45/24/README.md)).
 - Notas de reescritura y registro de decisiones.
-- Adaptaciones: análisis de obra de origen y tratamiento adaptado (clase [0966](../classes/0966/README.md)).
+- Adaptaciones: análisis de obra de origen y tratamiento adaptado (clase [44.03](../classes/44/03/README.md)).
 
 ## 🧩 Competencias y herramientas
 
@@ -87,27 +87,27 @@ El trabajo varía mucho según el contexto. En cine independiente es habitual es
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 45 · Guion, dramaturgia y escritura audiovisual](../classes/0984/README.md)**
-  - [0984 · Lenguaje audiovisual para escritores](../classes/0984/README.md)
-  - [0985 · Formato de guion cinematográfico](../classes/0985/README.md)
-  - [0986 · Estructura del largometraje](../classes/0986/README.md)
-  - [0988 · Diálogo cinematográfico y subtexto](../classes/0988/README.md)
-  - [0991 · Guion de series: biblia y arco de temporada](../classes/0991/README.md)
-  - [0992 · Sala de guionistas y trabajo colaborativo](../classes/0992/README.md)
-  - [1004 · Reescrituras, notas de producción y desarrollo](../classes/1004/README.md)
-  - [1007 · Proyecto: guion de un cortometraje con carpeta de desarrollo](../classes/1007/README.md)
-- **[Parte 07 · Narrativa, storytelling y personajes](../classes/0125/README.md)**
-  - [0126 · Estructura en tres actos](../classes/0126/README.md)
-  - [0132 · Escena y secuencia](../classes/0132/README.md)
-  - [0133 · Personaje: deseo, necesidad y miedo](../classes/0133/README.md)
-  - [0134 · Arco de transformación](../classes/0134/README.md)
-  - [0148 · Giros, revelaciones y anticlímax](../classes/0148/README.md)
-- **[Parte 44 · Adaptación, transmedia y narrativa multiformato](../classes/0964/README.md)**
-  - [0964 · Adaptar no es copiar: fidelidad, transformación y medio](../classes/0964/README.md)
-  - [0965 · Del libro al cine: lenguaje audiovisual y núcleo dramático](../classes/0965/README.md)
-  - [0967 · Libro a serie: biblia, piloto, episodios y temporadas](../classes/0967/README.md)
-  - [0975 · Derechos audiovisuales, opción, adaptación y derivados](../classes/0975/README.md)
-  - [0977 · Pitch de adaptación, dossier, tratamiento y paquete](../classes/0977/README.md)
+- **[Parte 45 · Guion, dramaturgia y escritura audiovisual](../classes/45/01/README.md)**
+  - [45.01 · Lenguaje audiovisual para escritores](../classes/45/01/README.md)
+  - [45.02 · Formato de guion cinematográfico](../classes/45/02/README.md)
+  - [45.03 · Estructura del largometraje](../classes/45/03/README.md)
+  - [45.05 · Diálogo cinematográfico y subtexto](../classes/45/05/README.md)
+  - [45.08 · Guion de series: biblia y arco de temporada](../classes/45/08/README.md)
+  - [45.09 · Sala de guionistas y trabajo colaborativo](../classes/45/09/README.md)
+  - [45.21 · Reescrituras, notas de producción y desarrollo](../classes/45/21/README.md)
+  - [45.24 · Proyecto: guion de un cortometraje con carpeta de desarrollo](../classes/45/24/README.md)
+- **[Parte 07 · Narrativa, storytelling y personajes](../classes/07/01/README.md)**
+  - [07.02 · Estructura en tres actos](../classes/07/02/README.md)
+  - [07.08 · Escena y secuencia](../classes/07/08/README.md)
+  - [07.09 · Personaje: deseo, necesidad y miedo](../classes/07/09/README.md)
+  - [07.10 · Arco de transformación](../classes/07/10/README.md)
+  - [07.24 · Giros, revelaciones y anticlímax](../classes/07/24/README.md)
+- **[Parte 44 · Adaptación, transmedia y narrativa multiformato](../classes/44/01/README.md)**
+  - [44.01 · Adaptar no es copiar: fidelidad, transformación y medio](../classes/44/01/README.md)
+  - [44.02 · Del libro al cine: lenguaje audiovisual y núcleo dramático](../classes/44/02/README.md)
+  - [44.04 · Libro a serie: biblia, piloto, episodios y temporadas](../classes/44/04/README.md)
+  - [44.12 · Derechos audiovisuales, opción, adaptación y derivados](../classes/44/12/README.md)
+  - [44.18 · Pitch de adaptación, dossier, tratamiento y paquete](../classes/44/18/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -122,20 +122,20 @@ El trabajo varía mucho según el contexto. En cine independiente es habitual es
 
 - **Modalidades:** trabajo remoto o en sala, con picos de intensidad en desarrollo y reescritura; presencia en set solo en algunos proyectos.
 - **Remuneración:** pago por guion o por tratamiento, por episodio, por temporada o por semana de sala; opciones y compra de derechos; regalías o participación en algunos acuerdos; honorarios por consultoría; fondos y premios.
-- **Contratación:** contratos de encargo o cesión de derechos con cláusulas sobre créditos, reescrituras, reversión y obra por encargo (ver clases [0798](../classes/0798/README.md), [0804](../classes/0804/README.md) y [0975](../classes/0975/README.md)).
+- **Contratación:** contratos de encargo o cesión de derechos con cláusulas sobre créditos, reescrituras, reversión y obra por encargo (ver clases [36.03](../classes/36/03/README.md), [36.09](../classes/36/09/README.md) y [44.12](../classes/44/12/README.md)).
 - **Créditos:** su asignación sigue reglas de contrato, gremio o práctica del sector y debe pactarse por escrito.
 - **Sin ingresos garantizados:** el desarrollo puede ser largo y no pagado si no hay contrato; conviene negociar hitos de pago.
 
 ## ⚠️ Errores frecuentes, riesgos éticos y legales
 
 - Escribir en lenguaje literario no filmable; descripciones largas y dirección de cámara excesiva.
-- Compartir guiones sin registro ni acuerdo de confidencialidad ([1005](../classes/1005/README.md)).
-- Adaptar una obra sin opción ni licencia ([0975](../classes/0975/README.md)).
+- Compartir guiones sin registro ni acuerdo de confidencialidad ([45.22](../classes/45/22/README.md)).
+- Adaptar una obra sin opción ni licencia ([44.12](../classes/44/12/README.md)).
 - Ceder derechos o reescrituras sin pacto de crédito y pago.
-- Reproducir música, marcas o imágenes sin permiso ([1025](../classes/1025/README.md)).
+- Reproducir música, marcas o imágenes sin permiso ([46.18](../classes/46/18/README.md)).
 - Trabajo no remunerado prolongado a cambio de promesas.
-- Prácticas dañinas en sala o en el set ([1034](../classes/1034/README.md)).
-- Representaciones estereotipadas o sin documentación sensible ([1056](../classes/1056/README.md)).
+- Prácticas dañinas en sala o en el set ([46.27](../classes/46/27/README.md)).
+- Representaciones estereotipadas o sin documentación sensible ([48.04](../classes/48/04/README.md)).
 
 ## ✅ Señales de que estás listo/a
 

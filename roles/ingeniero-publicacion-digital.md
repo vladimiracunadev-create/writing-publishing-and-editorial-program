@@ -81,25 +81,25 @@ El diseño visual lo define la dirección de arte; el contenido, edición; las p
 
 ## 🎓 Ruta de formación en este programa
 
-- [Parte 26 · Digital publishing, EPUB y accesibilidad](../classes/0584/README.md)
-  - [0585 · EPUB: estructura y paquete](../classes/0585/README.md)
-  - [0586 · EPUB reflowable y fixed layout](../classes/0586/README.md)
-  - [0587 · CSS para ebooks y compatibilidad en lectores](../classes/0587/README.md)
-  - [0588 · Navegación, tabla de contenido y landmarks](../classes/0588/README.md)
-  - [0590 · Validación con EPUBCheck](../classes/0590/README.md)
-  - [0604 · Proyecto: EPUB3 accesible validado](../classes/0604/README.md)
-- [Parte 24 · Software y producción editorial](../classes/0531/README.md)
-  - [0538 · Pandoc y conversión de formatos](../classes/0538/README.md)
-  - [0550 · Sigil](../classes/0550/README.md)
-  - [0551 · Calibre](../classes/0551/README.md)
-  - [0552 · HTML/CSS para EPUB](../classes/0552/README.md)
-  - [0557 · QA digital](../classes/0557/README.md)
-  - [0559 · Proyecto EPUB + PDF](../classes/0559/README.md)
-- [Parte 27 · Metadatos, identificadores y descubribilidad](../classes/0606/README.md)
-  - [0607 · ISBN: estructura, asignación y errores](../classes/0607/README.md)
-  - [0614 · Dublin Core y esquemas simples](../classes/0614/README.md)
-  - [0617 · Metadatos para plataformas de autopublicación](../classes/0617/README.md)
-  - [0622 · Metadatos en EPUB y PDF](../classes/0622/README.md)
+- [Parte 26 · Digital publishing, EPUB y accesibilidad](../classes/26/01/README.md)
+  - [26.02 · EPUB: estructura y paquete](../classes/26/02/README.md)
+  - [26.03 · EPUB reflowable y fixed layout](../classes/26/03/README.md)
+  - [26.04 · CSS para ebooks y compatibilidad en lectores](../classes/26/04/README.md)
+  - [26.05 · Navegación, tabla de contenido y landmarks](../classes/26/05/README.md)
+  - [26.07 · Validación con EPUBCheck](../classes/26/07/README.md)
+  - [26.21 · Proyecto: EPUB3 accesible validado](../classes/26/21/README.md)
+- [Parte 24 · Software y producción editorial](../classes/24/01/README.md)
+  - [24.08 · Pandoc y conversión de formatos](../classes/24/08/README.md)
+  - [24.20 · Sigil](../classes/24/20/README.md)
+  - [24.21 · Calibre](../classes/24/21/README.md)
+  - [24.22 · HTML/CSS para EPUB](../classes/24/22/README.md)
+  - [24.27 · QA digital](../classes/24/27/README.md)
+  - [24.29 · Proyecto EPUB + PDF](../classes/24/29/README.md)
+- [Parte 27 · Metadatos, identificadores y descubribilidad](../classes/27/01/README.md)
+  - [27.02 · ISBN: estructura, asignación y errores](../classes/27/02/README.md)
+  - [27.09 · Dublin Core y esquemas simples](../classes/27/09/README.md)
+  - [27.12 · Metadatos para plataformas de autopublicación](../classes/27/12/README.md)
+  - [27.17 · Metadatos en EPUB y PDF](../classes/27/17/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -123,7 +123,7 @@ Empleadores típicos: editoriales, empresas de conversión, distribuidores digit
 - Fijar tamaños de fuente y márgenes que impiden el ajuste del lector.
 - No incrustar o licenciar correctamente las fuentes.
 - Omitir texto alternativo y metadatos de accesibilidad.
-- Aplicar DRM sin informar sus implicaciones a la editorial y los lectores (clase 0602).
+- Aplicar DRM sin informar sus implicaciones a la editorial y los lectores (clase 26.19).
 - Subir a tiendas sin verificar que identificadores y metadatos coinciden con los del impreso.
 - No conservar los archivos fuente ni documentar el flujo.
 

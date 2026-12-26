@@ -64,20 +64,20 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0001 · Qué es leer: decodificar, comprender, interpretar](../classes/0001/README.md) | Un cuadro propio con los tres niveles ilustrados con fragmentos que hayas leído. | ✅ desarrollada |
-| 2 | [0002 · Escucha activa y atención sostenida](../classes/0002/README.md) | Resumen de tres ideas de una charla escuchada, con una pregunta que quedó abierta. | ✅ desarrollada |
-| 3 | [0003 · Lectura lenta, lectura rápida y relectura](../classes/0003/README.md) | Tres fragmentos leídos a distinto ritmo, con nota de qué ganaste y perdiste en cada uno. | ✅ desarrollada |
-| 4 | [0004 · Tipos de lector: curioso, estudiante, crítico, profesional](../classes/0004/README.md) | Mapa personal que ubica tus lecturas recientes en uno o más de los cuatro perfiles. | ✅ desarrollada |
-| 5 | [0005 · Vocabulario y mundo conceptual del lector](../classes/0005/README.md) | Lista de veinte palabras nuevas de una lectura, con significado por contexto y verificación en diccionario. | ✅ desarrollada |
-| 6 | [0006 · Lectura en voz alta y prosodia](../classes/0006/README.md) | Grabación breve leyendo un texto y una nota con tres decisiones de pausa o énfasis. | ✅ desarrollada |
-| 7 | [0007 · Anotar, subrayar y registrar lo leído](../classes/0007/README.md) | Una página anotada con tu sistema de marcas y una leyenda que lo explique. | ✅ desarrollada |
-| 8 | [0008 · Lectura de ficción versus lectura de no ficción](../classes/0008/README.md) | Tabla comparativa de dos lecturas (una ficción, una no ficción) con qué buscaste en cada una. | ✅ desarrollada |
-| 9 | [0009 · Lectura en pantalla, papel y audio](../classes/0009/README.md) | Registro de una misma lectura en dos soportes con tu valoración de atención y comprensión. | ✅ desarrollada |
-| 10 | [0010 · Lectura en lengua materna y en segunda lengua](../classes/0010/README.md) | Resumen en español de un texto breve en otra lengua, con las palabras clave que te frenaron. | ✅ desarrollada |
-| 11 | [0011 · Hábito lector: tiempo, lugar y metas](../classes/0011/README.md) | Plan de lectura de cuatro semanas con horario, lugar, meta y regla para días fallidos. | ✅ desarrollada |
-| 12 | [0012 · Bitácora de lectura y ficha de obra](../classes/0012/README.md) | Una bitácora de dos semanas y tres fichas de obra completas con la plantilla. | ✅ desarrollada |
-| 13 | [0013 · Desmontar un texto: estructura, voz y propósito](../classes/0013/README.md) | Esquema de un texto de tu elección con estructura, voz, propósito y una frase de evidencia por cada uno. | ✅ desarrollada |
-| 14 | [0014 · Proyecto: diagnóstico personal de lector](../classes/0014/README.md) | Documento de diagnóstico de dos a tres páginas con evidencia y plan de mejora a tres meses. | ✅ desarrollada |
+| 1 | [01.01 · Qué es leer: decodificar, comprender, interpretar](../classes/01/01/README.md) | Un cuadro propio con los tres niveles ilustrados con fragmentos que hayas leído. | ✅ desarrollada |
+| 2 | [01.02 · Escucha activa y atención sostenida](../classes/01/02/README.md) | Resumen de tres ideas de una charla escuchada, con una pregunta que quedó abierta. | ✅ desarrollada |
+| 3 | [01.03 · Lectura lenta, lectura rápida y relectura](../classes/01/03/README.md) | Tres fragmentos leídos a distinto ritmo, con nota de qué ganaste y perdiste en cada uno. | ✅ desarrollada |
+| 4 | [01.04 · Tipos de lector: curioso, estudiante, crítico, profesional](../classes/01/04/README.md) | Mapa personal que ubica tus lecturas recientes en uno o más de los cuatro perfiles. | ✅ desarrollada |
+| 5 | [01.05 · Vocabulario y mundo conceptual del lector](../classes/01/05/README.md) | Lista de veinte palabras nuevas de una lectura, con significado por contexto y verificación en diccionario. | ✅ desarrollada |
+| 6 | [01.06 · Lectura en voz alta y prosodia](../classes/01/06/README.md) | Grabación breve leyendo un texto y una nota con tres decisiones de pausa o énfasis. | ✅ desarrollada |
+| 7 | [01.07 · Anotar, subrayar y registrar lo leído](../classes/01/07/README.md) | Una página anotada con tu sistema de marcas y una leyenda que lo explique. | ✅ desarrollada |
+| 8 | [01.08 · Lectura de ficción versus lectura de no ficción](../classes/01/08/README.md) | Tabla comparativa de dos lecturas (una ficción, una no ficción) con qué buscaste en cada una. | ✅ desarrollada |
+| 9 | [01.09 · Lectura en pantalla, papel y audio](../classes/01/09/README.md) | Registro de una misma lectura en dos soportes con tu valoración de atención y comprensión. | ✅ desarrollada |
+| 10 | [01.10 · Lectura en lengua materna y en segunda lengua](../classes/01/10/README.md) | Resumen en español de un texto breve en otra lengua, con las palabras clave que te frenaron. | ✅ desarrollada |
+| 11 | [01.11 · Hábito lector: tiempo, lugar y metas](../classes/01/11/README.md) | Plan de lectura de cuatro semanas con horario, lugar, meta y regla para días fallidos. | ✅ desarrollada |
+| 12 | [01.12 · Bitácora de lectura y ficha de obra](../classes/01/12/README.md) | Una bitácora de dos semanas y tres fichas de obra completas con la plantilla. | ✅ desarrollada |
+| 13 | [01.13 · Desmontar un texto: estructura, voz y propósito](../classes/01/13/README.md) | Esquema de un texto de tu elección con estructura, voz, propósito y una frase de evidencia por cada uno. | ✅ desarrollada |
+| 14 | [01.14 · Proyecto: diagnóstico personal de lector](../classes/01/14/README.md) | Documento de diagnóstico de dos a tres páginas con evidencia y plan de mejora a tres meses. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
@@ -87,85 +87,85 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Qué ocurre exactamente cuando lees? La clase separa tres niveles: decodificar (convertir signos en palabras), comprender (entender lo que el texto dice) e interpretar (decidir qué quiere decir y para qué). Un ejemplo: puedes leer en voz alta una cláusula de contrato sin errores y no haber comprendido sus consecuencias. Suele costar aceptar que se puede decodificar sin comprender. Sirve de mapa para el resto del bloque y se conecta con Desmontar un texto: estructura, voz y propósito y con la parte 5, Lectura crítica y comprensión.
 
-**Evidencia:** Un cuadro propio con los tres niveles ilustrados con fragmentos que hayas leído. · [Abrir la clase →](../classes/0001/README.md)
+**Evidencia:** Un cuadro propio con los tres niveles ilustrados con fragmentos que hayas leído. · [Abrir la clase →](../classes/01/01/README.md)
 
 ### 02. Escucha activa y atención sostenida
 
 Escuchar no es oír. La clase explica qué distingue a quien escucha activamente: sigue el hilo, anticipa, pregunta y retiene lo esencial. Un ejemplo práctico: oír una conferencia de veinte minutos y escribir después tres ideas principales sin mirar apuntes. Lo difícil suele ser sostener la atención cuando el tema no te atrae o cuando el ruido compite. Prepara el terreno para Lectura en voz alta y prosodia y para la parte 18, Oratoria y entrevista, donde escuchar bien es una herramienta de trabajo.
 
-**Evidencia:** Resumen de tres ideas de una charla escuchada, con una pregunta que quedó abierta. · [Abrir la clase →](../classes/0002/README.md)
+**Evidencia:** Resumen de tres ideas de una charla escuchada, con una pregunta que quedó abierta. · [Abrir la clase →](../classes/01/02/README.md)
 
 ### 03. Lectura lenta, lectura rápida y relectura
 
 ¿Cuándo conviene leer despacio, cuándo saltar y cuándo volver atrás? La clase presenta tres modos y los asocia a propósitos. Leer rápido sirve para ubicar un tema o decidir si un libro vale la pena. Leer lento sirve para poesía, contratos o pruebas de imprenta. Releer sirve para ver lo que la primera vez se escapó. Suele costar renunciar a la idea de que más rápido siempre es mejor. Se conecta con Anotar, subrayar y registrar lo leído y con la corrección de pruebas de la parte 19.
 
-**Evidencia:** Tres fragmentos leídos a distinto ritmo, con nota de qué ganaste y perdiste en cada uno. · [Abrir la clase →](../classes/0003/README.md)
+**Evidencia:** Tres fragmentos leídos a distinto ritmo, con nota de qué ganaste y perdiste en cada uno. · [Abrir la clase →](../classes/01/03/README.md)
 
 ### 04. Tipos de lector: curioso, estudiante, crítico, profesional
 
 No todos leemos con el mismo fin. La clase describe cuatro perfiles: el lector curioso, que explora; el estudiante, que debe retener; el crítico, que evalúa; y el profesional, que lee para producir algo (corregir, editar, traducir). Un ejemplo: la misma novela la lee distinto quien disfruta del viaje y quien debe redactar un informe de lectura. Lo que cuesta es reconocer que cambias de perfil según el encargo. Se conecta con Proyecto: diagnóstico personal de lector y con la parte 34, Psicología del lector.
 
-**Evidencia:** Mapa personal que ubica tus lecturas recientes en uno o más de los cuatro perfiles. · [Abrir la clase →](../classes/0004/README.md)
+**Evidencia:** Mapa personal que ubica tus lecturas recientes en uno o más de los cuatro perfiles. · [Abrir la clase →](../classes/01/04/README.md)
 
 ### 05. Vocabulario y mundo conceptual del lector
 
 Entiendes un texto en la medida en que conoces sus palabras y las ideas que hay detrás. La clase muestra cómo el vocabulario y los conocimientos previos funcionan como un andamio: dos personas leen el mismo párrafo sobre imprenta y una entiende «tipo móvil» y la otra no. Aprenderás a detectar palabras que bloquean, a inferirlas por contexto y a buscarlas con criterio. Lo difícil es no saltarse lo que no se entiende. Se conecta con la parte 4, Semántica, pragmática y registro, y con Lectura en lengua materna y en segunda lengua.
 
-**Evidencia:** Lista de veinte palabras nuevas de una lectura, con significado por contexto y verificación en diccionario. · [Abrir la clase →](../classes/0005/README.md)
+**Evidencia:** Lista de veinte palabras nuevas de una lectura, con significado por contexto y verificación en diccionario. · [Abrir la clase →](../classes/01/05/README.md)
 
 ### 06. Lectura en voz alta y prosodia
 
 Leer en voz alta obliga a decidir cómo suena el texto: dónde pausar, qué subir, qué bajar. La clase explica la prosodia (ritmo, entonación, énfasis) y cómo la puntuación la guía. Un ejemplo: la misma frase con una coma desplazada cambia de sentido al leerla en voz alta. Suele costar el pudor de oírse y mantener un ritmo natural. Sirve a quien corrige, porque el oído detecta tropiezos que el ojo perdona, y prepara para la parte 35, Audiolibro y oralidad.
 
-**Evidencia:** Grabación breve leyendo un texto y una nota con tres decisiones de pausa o énfasis. · [Abrir la clase →](../classes/0006/README.md)
+**Evidencia:** Grabación breve leyendo un texto y una nota con tres decisiones de pausa o énfasis. · [Abrir la clase →](../classes/01/06/README.md)
 
 ### 07. Anotar, subrayar y registrar lo leído
 
 Subrayar todo es no subrayar nada. La clase propone un sistema simple de marcas (idea central, duda, cita, desacuerdo) y distingue anotar en el margen de registrar fuera del libro. Un ejemplo: ante un capítulo de ensayo, subrayas solo la tesis y los argumentos y resumes el resto en tus palabras. Cuesta resistir el subrayado decorativo. Es la base de Bitácora de lectura y ficha de obra, y de la parte 33, Investigación y documentación.
 
-**Evidencia:** Una página anotada con tu sistema de marcas y una leyenda que lo explique. · [Abrir la clase →](../classes/0007/README.md)
+**Evidencia:** Una página anotada con tu sistema de marcas y una leyenda que lo explique. · [Abrir la clase →](../classes/01/07/README.md)
 
 ### 08. Lectura de ficción versus lectura de no ficción
 
 Un cuento y un informe piden contratos de lectura distintos. En ficción aceptas un mundo inventado y atiendes a voz, trama y personajes. En no ficción buscas afirmaciones que se puedan comprobar. La clase compara ambos modos con un mismo tema tratado en novela y en ensayo. Lo difícil es no exigir a la ficción lo que se exige a un informe, ni al revés. Se conecta con la parte 7, Narrativa, storytelling y personajes, y con la parte 12, Artículos, ensayo y no ficción.
 
-**Evidencia:** Tabla comparativa de dos lecturas (una ficción, una no ficción) con qué buscaste en cada una. · [Abrir la clase →](../classes/0008/README.md)
+**Evidencia:** Tabla comparativa de dos lecturas (una ficción, una no ficción) con qué buscaste en cada una. · [Abrir la clase →](../classes/01/08/README.md)
 
 ### 09. Lectura en pantalla, papel y audio
 
 El soporte influye en cómo lees. La clase compara pantalla, papel y audio en atención, retención, comodidad y accesibilidad. Un ejemplo: un artículo largo leído en el móvil entre notificaciones frente al mismo texto impreso. No hay un soporte ganador: depende del texto y del propósito, y de si tienes una discapacidad visual o de lectura. Lo que cuesta es probar sin prejuicios. Prepara el camino a la parte 26, Digital publishing, EPUB y accesibilidad, y a la parte 35, Audiolibro y oralidad.
 
-**Evidencia:** Registro de una misma lectura en dos soportes con tu valoración de atención y comprensión. · [Abrir la clase →](../classes/0009/README.md)
+**Evidencia:** Registro de una misma lectura en dos soportes con tu valoración de atención y comprensión. · [Abrir la clase →](../classes/01/09/README.md)
 
 ### 10. Lectura en lengua materna y en segunda lengua
 
 Leer en otro idioma exige más recursos: vocabulario, gramática y referencias culturales. La clase explica estrategias para no ahogarse: leer por gist primero, inferir palabras, usar diccionario con moderación y releer. Un ejemplo: un artículo en inglés sobre derechos de autor, leído en dos pasadas. Suele costar la paciencia y el miedo a no entenderlo todo. Es útil para la parte 31, Localización, traducción e internacionalización, y para consultar fuentes que no están en tu lengua.
 
-**Evidencia:** Resumen en español de un texto breve en otra lengua, con las palabras clave que te frenaron. · [Abrir la clase →](../classes/0010/README.md)
+**Evidencia:** Resumen en español de un texto breve en otra lengua, con las palabras clave que te frenaron. · [Abrir la clase →](../classes/01/10/README.md)
 
 ### 11. Hábito lector: tiempo, lugar y metas
 
 Un hábito se construye con condiciones concretas, no con propósitos vagos. La clase propone fijar un horario realista, un lugar estable y una meta pequeña y medible, por ejemplo veinte minutos diarios o un libro al mes según tu vida. Un ejemplo: atar la lectura a una rutina que ya tienes, como el café de la mañana. Lo difícil es sostenerlo cuando falla un día; se explica cómo retomar sin culpa. Alimenta la Bitácora de lectura y ficha de obra.
 
-**Evidencia:** Plan de lectura de cuatro semanas con horario, lugar, meta y regla para días fallidos. · [Abrir la clase →](../classes/0011/README.md)
+**Evidencia:** Plan de lectura de cuatro semanas con horario, lugar, meta y regla para días fallidos. · [Abrir la clase →](../classes/01/11/README.md)
 
 ### 12. Bitácora de lectura y ficha de obra
 
 ¿Cómo recuerdas dentro de un año lo que leíste hoy? La clase presenta dos herramientas. La bitácora es el diario cronológico: fecha, título, impresión, ideas. La ficha de obra es el registro estable de una obra: autoría, edición, tema, estructura y citas útiles. Un ejemplo: la ficha de una novela con tres escenas clave y dos frases memorables con su página. Cuesta mantener el registro constante. Será material para la parte 5, Lectura crítica y comprensión, y la parte 43, Crítica y teoría literaria.
 
-**Evidencia:** Una bitácora de dos semanas y tres fichas de obra completas con la plantilla. · [Abrir la clase →](../classes/0012/README.md)
+**Evidencia:** Una bitácora de dos semanas y tres fichas de obra completas con la plantilla. · [Abrir la clase →](../classes/01/12/README.md)
 
 ### 13. Desmontar un texto: estructura, voz y propósito
 
 Desmontar es abrir el texto como un mecanismo. La clase enseña a identificar su estructura (partes y orden), su voz (quién habla y con qué tono) y su propósito (qué busca provocar en el lector). Un ejemplo: una columna de opinión de 600 palabras reducida a un esquema de párrafos con la función de cada uno. Lo difícil es separar lo que el texto dice de lo que tú esperabas. Es la herramienta central de la parte 6, Oficio de escribir, y de la crítica y la edición posteriores.
 
-**Evidencia:** Esquema de un texto de tu elección con estructura, voz, propósito y una frase de evidencia por cada uno. · [Abrir la clase →](../classes/0013/README.md)
+**Evidencia:** Esquema de un texto de tu elección con estructura, voz, propósito y una frase de evidencia por cada uno. · [Abrir la clase →](../classes/01/13/README.md)
 
 ### 14. Proyecto: diagnóstico personal de lector
 
 Proyecto de cierre. Reúnes lo aprendido en un diagnóstico de ti mismo como lector: qué tipo de lector eres según el momento, qué ritmos usas, qué soportes te sirven, qué vocabulario te falta, qué hábitos sostienes. Se entrega un documento de dos a tres páginas con evidencia (tu bitácora, tres fichas, un texto desmontado) y un plan de mejora a tres meses. Criterio de aceptación: cada afirmación sobre ti tiene un ejemplo concreto tomado de tus registros. Conecta con todas las clases anteriores y con la parte 2, Fundamentos de escritura.
 
-**Evidencia:** Documento de diagnóstico de dos a tres páginas con evidencia y plan de mejora a tres meses. · [Abrir la clase →](../classes/0014/README.md)
+**Evidencia:** Documento de diagnóstico de dos a tres páginas con evidencia y plan de mejora a tres meses. · [Abrir la clase →](../classes/01/14/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

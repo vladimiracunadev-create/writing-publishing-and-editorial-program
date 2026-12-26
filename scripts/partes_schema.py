@@ -10,10 +10,11 @@ def palabras(s):
     return len(str(s).split())
 
 
-def validar(n, data=None):
+def validar(n, data=None, titulos=None):
     """Devuelve la lista de problemas del bloque n (vacía si todo está bien)."""
-    cur = json.loads((ROOT / "data/curriculum.json").read_text(encoding="utf-8"))
-    titulos = [x["title"] for x in cur if x["part"] == n]
+    if titulos is None:
+        cur = json.loads((ROOT / "data/curriculum.json").read_text(encoding="utf-8"))
+        titulos = [x["title"] for x in cur if x["part"] == n]
     f = ROOT / "data/partes" / f"{n:02d}.json"
     errs = []
     if data is None:

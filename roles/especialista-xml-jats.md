@@ -81,23 +81,23 @@ El contenido y su aceptación corresponden al editor/a académico y al comité; 
 
 ## 🎓 Ruta de formación en este programa
 
-- [Parte 28 · Publicación científica y editorial académica](../classes/0628/README.md)
-  - [0628 · Ecosistema de la publicación científica](../classes/0628/README.md)
-  - [0637 · Plataformas editoriales: OJS y otras](../classes/0637/README.md)
-  - [0638 · JATS XML: fundamentos](../classes/0638/README.md)
-  - [0639 · Flujo de producción con XML](../classes/0639/README.md)
-  - [0640 · Citas, referencias y gestores bibliográficos](../classes/0640/README.md)
-  - [0644 · Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc](../classes/0644/README.md)
-- [Parte 26 · Digital publishing, EPUB y accesibilidad](../classes/0584/README.md)
-  - [0585 · EPUB: estructura y paquete](../classes/0585/README.md)
-  - [0590 · Validación con EPUBCheck](../classes/0590/README.md)
-  - [0592 · PDF accesible](../classes/0592/README.md)
-  - [0593 · Accesibilidad: principios WCAG y EPUB Accessibility](../classes/0593/README.md)
-- [Parte 27 · Metadatos, identificadores y descubribilidad](../classes/0606/README.md)
-  - [0608 · ISSN, DOI, ORCID y otros identificadores](../classes/0608/README.md)
-  - [0614 · Dublin Core y esquemas simples](../classes/0614/README.md)
-  - [0620 · Calidad de metadatos y auditoría](../classes/0620/README.md)
-  - [0623 · Datos de autoridad y control de nombres](../classes/0623/README.md)
+- [Parte 28 · Publicación científica y editorial académica](../classes/28/01/README.md)
+  - [28.01 · Ecosistema de la publicación científica](../classes/28/01/README.md)
+  - [28.10 · Plataformas editoriales: OJS y otras](../classes/28/10/README.md)
+  - [28.11 · JATS XML: fundamentos](../classes/28/11/README.md)
+  - [28.12 · Flujo de producción con XML](../classes/28/12/README.md)
+  - [28.13 · Citas, referencias y gestores bibliográficos](../classes/28/13/README.md)
+  - [28.17 · Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc](../classes/28/17/README.md)
+- [Parte 26 · Digital publishing, EPUB y accesibilidad](../classes/26/01/README.md)
+  - [26.02 · EPUB: estructura y paquete](../classes/26/02/README.md)
+  - [26.07 · Validación con EPUBCheck](../classes/26/07/README.md)
+  - [26.09 · PDF accesible](../classes/26/09/README.md)
+  - [26.10 · Accesibilidad: principios WCAG y EPUB Accessibility](../classes/26/10/README.md)
+- [Parte 27 · Metadatos, identificadores y descubribilidad](../classes/27/01/README.md)
+  - [27.03 · ISSN, DOI, ORCID y otros identificadores](../classes/27/03/README.md)
+  - [27.09 · Dublin Core y esquemas simples](../classes/27/09/README.md)
+  - [27.15 · Calidad de metadatos y auditoría](../classes/27/15/README.md)
+  - [27.18 · Datos de autoridad y control de nombres](../classes/27/18/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -121,8 +121,8 @@ Empleadores típicos: editoriales científicas, editoriales universitarias, cons
 - Referencias mal normalizadas que rompen el enlace a DOI o a bases de datos.
 - Omitir licencias o declaraciones de financiamiento y conflictos de interés.
 - Modificar el contenido del autor durante el marcado sin comunicarlo.
-- No conservar el XML original ni versiones, dificultando correcciones y retractaciones (clase 0647).
-- Pasar por alto datos personales en metadatos o ficheros suplementarios (clase 0944).
+- No conservar el XML original ni versiones, dificultando correcciones y retractaciones (clase 28.20).
+- Pasar por alto datos personales en metadatos o ficheros suplementarios (clase 42.17).
 - Depender de una herramienta propietaria sin plan de salida.
 
 ## ✅ Señales de que estás listo/a

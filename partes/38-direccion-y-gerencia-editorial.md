@@ -65,28 +65,28 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0842 · El rol del gerente editorial: mandato y alcance](../classes/0842/README.md) | Documento de mandato con responsabilidades, autoridad, límites de decisión y medidas de éxito del puesto. | 📝 ficha (por desarrollar) |
-| 2 | [0843 · Estrategia editorial de tres a cinco años](../classes/0843/README.md) | Documento de estrategia con diagnóstico, posicionamiento, tres objetivos medibles y lista de renuncias. | 📝 ficha (por desarrollar) |
-| 3 | [0844 · Gestión de portafolio de títulos y colecciones](../classes/0844/README.md) | Matriz de portafolio con clasificación de cada título, decisión propuesta y criterio aplicado. | 📝 ficha (por desarrollar) |
-| 4 | [0845 · Comité editorial: diseño, reglas y decisiones](../classes/0845/README.md) | Reglamento del comité con composición, criterios, procedimiento de voto y modelo de acta. | 📝 ficha (por desarrollar) |
-| 5 | [0846 · Gestión de presupuestos y control de gestión](../classes/0846/README.md) | Informe de control con presupuesto, real, desviaciones explicadas y decisiones tomadas para un trimestre. | 📝 ficha (por desarrollar) |
-| 6 | [0847 · Liderazgo de equipos editoriales](../classes/0847/README.md) | Plan de liderazgo con rituales de equipo, reglas de retroalimentación y manejo de conflictos. | 📝 ficha (por desarrollar) |
-| 7 | [0848 · Contratación, onboarding y desarrollo de talento](../classes/0848/README.md) | Perfil de puesto, prueba de selección y plan de incorporación de treinta días para un cargo. | 📝 ficha (por desarrollar) |
-| 8 | [0849 · Gestión de autores clave y relaciones de largo plazo](../classes/0849/README.md) | Plan de relación con tres autores clave con calendario de contacto, compromisos y riesgos. | 📝 ficha (por desarrollar) |
-| 9 | [0850 · Negociación con autores, agentes y distribuidores](../classes/0850/README.md) | Hoja de preparación de una negociación con intereses, alternativas, límites y concesiones previstas. | 📝 ficha (por desarrollar) |
-| 10 | [0851 · Gestión de proveedores: imprentas, diseño, traducción](../classes/0851/README.md) | Registro de proveedores con evaluación, condiciones pactadas y alternativa para cada servicio crítico. | 📝 ficha (por desarrollar) |
-| 11 | [0852 · Calendario maestro y gestión de capacidad](../classes/0852/README.md) | Calendario maestro anual con carga por área, cuellos de botella detectados y ajustes propuestos. | 📝 ficha (por desarrollar) |
-| 12 | [0853 · Gestión de riesgos editoriales y legales](../classes/0853/README.md) | Procedimiento de revisión previa a publicación con lista de verificación y responsable de cada control. | 📝 ficha (por desarrollar) |
-| 13 | [0854 · Indicadores de gestión y tablero directivo](../classes/0854/README.md) | Tablero de seis indicadores con definición, fuente, umbral y lectura de una tendencia de tres meses. | 📝 ficha (por desarrollar) |
-| 14 | [0855 · Transformación digital de la editorial](../classes/0855/README.md) | Hoja de ruta de transformación con procesos priorizados, herramienta, costo, riesgo y responsable. | 📝 ficha (por desarrollar) |
-| 15 | [0856 · Gestión del cambio y comunicación interna](../classes/0856/README.md) | Plan de comunicación de un cambio con mensajes, canales, calendario y forma de recoger objeciones. | 📝 ficha (por desarrollar) |
-| 16 | [0857 · Gestión de crisis y reputación](../classes/0857/README.md) | Protocolo de crisis directivo con roles, árbol de decisión, comunicados modelo y registro. | 📝 ficha (por desarrollar) |
-| 17 | [0858 · Política de calidad editorial y procesos](../classes/0858/README.md) | Manual de calidad de una página por etapa con criterios de aceptación y lista de verificación. | 📝 ficha (por desarrollar) |
-| 18 | [0859 · Gobernanza de datos y metadatos en la organización](../classes/0859/README.md) | Política de datos con responsables, registro maestro de títulos, reglas de acceso y plan de respaldo. | 📝 ficha (por desarrollar) |
-| 19 | [0860 · Alianzas, coediciones y fusiones](../classes/0860/README.md) | Evaluación de una alianza o adquisición con análisis de compatibilidad, riesgos y plan de integración. | 📝 ficha (por desarrollar) |
-| 20 | [0861 · Sucesión, continuidad y gestión del conocimiento](../classes/0861/README.md) | Plan de continuidad con puestos críticos, relevos, documentación esencial y respaldo de accesos. | 📝 ficha (por desarrollar) |
-| 21 | [0862 · Ética directiva y cumplimiento](../classes/0862/README.md) | Código de conducta directivo con casos de conflicto de interés y canal de denuncia. | 📝 ficha (por desarrollar) |
-| 22 | [0863 · Proyecto: plan de dirección editorial a 12 meses](../classes/0863/README.md) | Plan de dirección con objetivos, indicadores, calendario, riesgos, tablero y declaración de uso de IA. | 📝 ficha (por desarrollar) |
+| 1 | [38.01 · El rol del gerente editorial: mandato y alcance](../classes/38/01/README.md) | Documento de mandato con responsabilidades, autoridad, límites de decisión y medidas de éxito del puesto. | 📝 ficha (por desarrollar) |
+| 2 | [38.02 · Estrategia editorial de tres a cinco años](../classes/38/02/README.md) | Documento de estrategia con diagnóstico, posicionamiento, tres objetivos medibles y lista de renuncias. | 📝 ficha (por desarrollar) |
+| 3 | [38.03 · Gestión de portafolio de títulos y colecciones](../classes/38/03/README.md) | Matriz de portafolio con clasificación de cada título, decisión propuesta y criterio aplicado. | 📝 ficha (por desarrollar) |
+| 4 | [38.04 · Comité editorial: diseño, reglas y decisiones](../classes/38/04/README.md) | Reglamento del comité con composición, criterios, procedimiento de voto y modelo de acta. | 📝 ficha (por desarrollar) |
+| 5 | [38.05 · Gestión de presupuestos y control de gestión](../classes/38/05/README.md) | Informe de control con presupuesto, real, desviaciones explicadas y decisiones tomadas para un trimestre. | 📝 ficha (por desarrollar) |
+| 6 | [38.06 · Liderazgo de equipos editoriales](../classes/38/06/README.md) | Plan de liderazgo con rituales de equipo, reglas de retroalimentación y manejo de conflictos. | 📝 ficha (por desarrollar) |
+| 7 | [38.07 · Contratación, onboarding y desarrollo de talento](../classes/38/07/README.md) | Perfil de puesto, prueba de selección y plan de incorporación de treinta días para un cargo. | 📝 ficha (por desarrollar) |
+| 8 | [38.08 · Gestión de autores clave y relaciones de largo plazo](../classes/38/08/README.md) | Plan de relación con tres autores clave con calendario de contacto, compromisos y riesgos. | 📝 ficha (por desarrollar) |
+| 9 | [38.09 · Negociación con autores, agentes y distribuidores](../classes/38/09/README.md) | Hoja de preparación de una negociación con intereses, alternativas, límites y concesiones previstas. | 📝 ficha (por desarrollar) |
+| 10 | [38.10 · Gestión de proveedores: imprentas, diseño, traducción](../classes/38/10/README.md) | Registro de proveedores con evaluación, condiciones pactadas y alternativa para cada servicio crítico. | 📝 ficha (por desarrollar) |
+| 11 | [38.11 · Calendario maestro y gestión de capacidad](../classes/38/11/README.md) | Calendario maestro anual con carga por área, cuellos de botella detectados y ajustes propuestos. | 📝 ficha (por desarrollar) |
+| 12 | [38.12 · Gestión de riesgos editoriales y legales](../classes/38/12/README.md) | Procedimiento de revisión previa a publicación con lista de verificación y responsable de cada control. | 📝 ficha (por desarrollar) |
+| 13 | [38.13 · Indicadores de gestión y tablero directivo](../classes/38/13/README.md) | Tablero de seis indicadores con definición, fuente, umbral y lectura de una tendencia de tres meses. | 📝 ficha (por desarrollar) |
+| 14 | [38.14 · Transformación digital de la editorial](../classes/38/14/README.md) | Hoja de ruta de transformación con procesos priorizados, herramienta, costo, riesgo y responsable. | 📝 ficha (por desarrollar) |
+| 15 | [38.15 · Gestión del cambio y comunicación interna](../classes/38/15/README.md) | Plan de comunicación de un cambio con mensajes, canales, calendario y forma de recoger objeciones. | 📝 ficha (por desarrollar) |
+| 16 | [38.16 · Gestión de crisis y reputación](../classes/38/16/README.md) | Protocolo de crisis directivo con roles, árbol de decisión, comunicados modelo y registro. | 📝 ficha (por desarrollar) |
+| 17 | [38.17 · Política de calidad editorial y procesos](../classes/38/17/README.md) | Manual de calidad de una página por etapa con criterios de aceptación y lista de verificación. | 📝 ficha (por desarrollar) |
+| 18 | [38.18 · Gobernanza de datos y metadatos en la organización](../classes/38/18/README.md) | Política de datos con responsables, registro maestro de títulos, reglas de acceso y plan de respaldo. | 📝 ficha (por desarrollar) |
+| 19 | [38.19 · Alianzas, coediciones y fusiones](../classes/38/19/README.md) | Evaluación de una alianza o adquisición con análisis de compatibilidad, riesgos y plan de integración. | 📝 ficha (por desarrollar) |
+| 20 | [38.20 · Sucesión, continuidad y gestión del conocimiento](../classes/38/20/README.md) | Plan de continuidad con puestos críticos, relevos, documentación esencial y respaldo de accesos. | 📝 ficha (por desarrollar) |
+| 21 | [38.21 · Ética directiva y cumplimiento](../classes/38/21/README.md) | Código de conducta directivo con casos de conflicto de interés y canal de denuncia. | 📝 ficha (por desarrollar) |
+| 22 | [38.22 · Proyecto: plan de dirección editorial a 12 meses](../classes/38/22/README.md) | Plan de dirección con objetivos, indicadores, calendario, riesgos, tablero y declaración de uso de IA. | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -96,133 +96,133 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Qué se espera de quien dirige y qué no? La clase define el mandato: responder por resultados editoriales, económicos y de equipo ante un propietario o directorio, con límites claros de autoridad. Ejemplo: un gerente puede aprobar títulos hasta cierto costo, pero necesita acuerdo del comité para superar ese monto. Verás la diferencia entre decidir, delegar y supervisar. Lo que cuesta es soltar el trabajo técnico que se hacía antes. Se apoya en Editorial tradicional y cargos (parte 21) y prepara Estrategia editorial de tres a cinco años.
 
-**Evidencia:** Documento de mandato con responsabilidades, autoridad, límites de decisión y medidas de éxito del puesto. · [Abrir la clase →](../classes/0842/README.md)
+**Evidencia:** Documento de mandato con responsabilidades, autoridad, límites de decisión y medidas de éxito del puesto. · [Abrir la clase →](../classes/38/01/README.md)
 
 ### 02. Estrategia editorial de tres a cinco años
 
 La estrategia dice dónde quiere estar la editorial y qué renunciará a hacer para llegar. La clase enseña a partir de un diagnóstico de fortalezas, mercado y recursos, a elegir un posicionamiento, a fijar objetivos medibles y a traducirlos en iniciativas anuales. Ejemplo: decidir concentrarse en ensayo y no en novela porque se tiene mejor red de autores. Lo difícil es escribir lo que no se hará. Se alimenta de Modelo de negocio editorial de la parte 37 y orienta Gestión de portafolio de títulos y colecciones.
 
-**Evidencia:** Documento de estrategia con diagnóstico, posicionamiento, tres objetivos medibles y lista de renuncias. · [Abrir la clase →](../classes/0843/README.md)
+**Evidencia:** Documento de estrategia con diagnóstico, posicionamiento, tres objetivos medibles y lista de renuncias. · [Abrir la clase →](../classes/38/02/README.md)
 
 ### 03. Gestión de portafolio de títulos y colecciones
 
 El catálogo es una cartera: títulos nuevos, fondo estable y apuestas. La clase enseña a clasificar títulos por aporte económico y por valor cultural, a decidir reediciones, descatalogaciones y cierre de colecciones, y a equilibrar riesgo. Ejemplo: un fondo de ventas lentas pero constantes sostiene la caja mientras se arriesga con novedades. Cuesta descatalogar un título querido. Los datos de ventas guían, no deciden solos. Se conecta con Plan editorial y de catálogo de la parte 37 y con Comité editorial: diseño, reglas y decisiones.
 
-**Evidencia:** Matriz de portafolio con clasificación de cada título, decisión propuesta y criterio aplicado. · [Abrir la clase →](../classes/0844/README.md)
+**Evidencia:** Matriz de portafolio con clasificación de cada título, decisión propuesta y criterio aplicado. · [Abrir la clase →](../classes/38/03/README.md)
 
 ### 04. Comité editorial: diseño, reglas y decisiones
 
 El comité es el órgano donde se decide qué se publica. La clase trata su composición, la frecuencia, los criterios de evaluación, cómo se presentan los títulos, cómo se vota y cómo se registran las decisiones y los desacuerdos. Ejemplo: una ficha común para que todos juzguen lo mismo y un acta con razones. Lo habitual es que el gusto del más influyente domine. Se pactan reglas para evitar conflictos de interés. Se une con Gobernanza y toma de decisiones de la parte 37 y con Gestión de portafolio de títulos y colecciones.
 
-**Evidencia:** Reglamento del comité con composición, criterios, procedimiento de voto y modelo de acta. · [Abrir la clase →](../classes/0845/README.md)
+**Evidencia:** Reglamento del comité con composición, criterios, procedimiento de voto y modelo de acta. · [Abrir la clase →](../classes/38/04/README.md)
 
 ### 05. Gestión de presupuestos y control de gestión
 
 Dirigir exige comparar lo previsto con lo real y reaccionar. La clase enseña a seguir el presupuesto por título y por área, a analizar desviaciones, a reasignar recursos y a informar con claridad. Ejemplo: un sobrecosto de impresión se compensa con un recorte de tirada en otro título, con aprobación explícita. Lo difícil es distinguir una desviación puntual de un cambio estructural. Se apoya en Presupuesto anual de la parte 37 y alimenta Indicadores de gestión y tablero directivo.
 
-**Evidencia:** Informe de control con presupuesto, real, desviaciones explicadas y decisiones tomadas para un trimestre. · [Abrir la clase →](../classes/0846/README.md)
+**Evidencia:** Informe de control con presupuesto, real, desviaciones explicadas y decisiones tomadas para un trimestre. · [Abrir la clase →](../classes/38/05/README.md)
 
 ### 06. Liderazgo de equipos editoriales
 
 Un equipo editorial combina oficios con ritmos distintos: edición, corrección, diseño, comercial. La clase trata cómo fijar prioridades, dar retroalimentación, tratar conflictos, delegar con claridad y sostener la calidad bajo presión. Ejemplo: una reunión semanal breve con prioridades visibles evita que cada persona trabaje en lo que cree urgente. Lo habitual es confundir liderar con controlar. Los estilos dependen de la cultura y del equipo. Se vincula con Formación de equipos y cultura editorial de la parte 37.
 
-**Evidencia:** Plan de liderazgo con rituales de equipo, reglas de retroalimentación y manejo de conflictos. · [Abrir la clase →](../classes/0847/README.md)
+**Evidencia:** Plan de liderazgo con rituales de equipo, reglas de retroalimentación y manejo de conflictos. · [Abrir la clase →](../classes/38/06/README.md)
 
 ### 07. Contratación, onboarding y desarrollo de talento
 
 Una editorial vive de sus personas. La clase explica cómo definir un perfil, cómo evaluar candidatos con tareas reales, cómo incorporar a alguien en sus primeras semanas y cómo planificar su crecimiento. Ejemplo: una prueba de corrección de cuatro páginas dice más que una entrevista general. Las condiciones laborales dependen de la ley aplicable y esto no es asesoría legal. Lo difícil es retener a quienes aprenden rápido. Se conecta con Liderazgo de equipos editoriales.
 
-**Evidencia:** Perfil de puesto, prueba de selección y plan de incorporación de treinta días para un cargo. · [Abrir la clase →](../classes/0848/README.md)
+**Evidencia:** Perfil de puesto, prueba de selección y plan de incorporación de treinta días para un cargo. · [Abrir la clase →](../classes/38/07/README.md)
 
 ### 08. Gestión de autores clave y relaciones de largo plazo
 
 Los autores centrales sostienen el catálogo y también la identidad de la casa. La clase trata cómo cuidar la relación: comunicación regular, transparencia en liquidaciones, planificación de obra y manejo de expectativas. Ejemplo: una reunión anual con un autor para revisar ventas y proyectos evita sorpresas. Cuesta decir que una obra no está lista. Las promesas se hacen por escrito y se cumplen. Se une con Negociación con autores, agentes y distribuidores y con Anticipos y regalías de la parte 37.
 
-**Evidencia:** Plan de relación con tres autores clave con calendario de contacto, compromisos y riesgos. · [Abrir la clase →](../classes/0849/README.md)
+**Evidencia:** Plan de relación con tres autores clave con calendario de contacto, compromisos y riesgos. · [Abrir la clase →](../classes/38/08/README.md)
 
 ### 09. Negociación con autores, agentes y distribuidores
 
 Negociar es buscar un acuerdo que ambas partes puedan sostener. La clase enseña a preparar la negociación: intereses, alternativas, límites, concesiones posibles. Ejemplo: ante la petición de un anticipo alto, ofrecer mayor porcentaje a partir de cierto número de ventas. Las prácticas de agentes y distribuidores varían por país. Lo habitual es negociar solo el precio. Los acuerdos se formalizan por escrito con revisión profesional; esto no es asesoría legal. Se apoya en Gestión de autores clave y relaciones de largo plazo.
 
-**Evidencia:** Hoja de preparación de una negociación con intereses, alternativas, límites y concesiones previstas. · [Abrir la clase →](../classes/0850/README.md)
+**Evidencia:** Hoja de preparación de una negociación con intereses, alternativas, límites y concesiones previstas. · [Abrir la clase →](../classes/38/09/README.md)
 
 ### 10. Gestión de proveedores: imprentas, diseño, traducción
 
 Los proveedores condicionan calidad, plazo y costo. La clase enseña a calificarlos con criterios, a pedir presupuestos comparables, a acordar niveles de servicio, a evaluar su desempeño y a no depender de uno solo. Ejemplo: una imprenta con retrasos reiterados se sustituye por otra tras una prueba. Lo difícil es mantener la relación sin perder exigencia. Se pactan derechos y confidencialidad. Se relaciona con Contratación de freelancers y proveedores de la parte 37 y con Calendario maestro y gestión de capacidad.
 
-**Evidencia:** Registro de proveedores con evaluación, condiciones pactadas y alternativa para cada servicio crítico. · [Abrir la clase →](../classes/0851/README.md)
+**Evidencia:** Registro de proveedores con evaluación, condiciones pactadas y alternativa para cada servicio crítico. · [Abrir la clase →](../classes/38/10/README.md)
 
 ### 11. Calendario maestro y gestión de capacidad
 
 Un calendario maestro muestra todos los títulos del año con sus etapas y recursos. La clase enseña a calcular la capacidad del equipo, a detectar cuellos de botella y a decidir qué adelantar, mover o cancelar. Ejemplo: tres novedades que llegan juntas a corrección saturan a un solo corrector. Lo habitual es prometer fechas sin mirar capacidad. Se incluye un margen para imprevistos. Se une con Gestión de proyectos y equipos de la parte 37 y con Gestión de proveedores: imprentas, diseño, traducción.
 
-**Evidencia:** Calendario maestro anual con carga por área, cuellos de botella detectados y ajustes propuestos. · [Abrir la clase →](../classes/0852/README.md)
+**Evidencia:** Calendario maestro anual con carga por área, cuellos de botella detectados y ajustes propuestos. · [Abrir la clase →](../classes/38/11/README.md)
 
 ### 12. Gestión de riesgos editoriales y legales
 
 La dirección responde por los riesgos de lo que se publica: difamación, derechos de terceros, privacidad, errores de hecho, incumplimientos contractuales. La clase enseña a revisar contratos, permisos y contenidos sensibles antes de publicar y a definir quién decide cuando hay duda. Ejemplo: un libro con personas reales identificables pide revisión de un profesional. Todo depende de la ley aplicable y no es asesoría legal. Cuesta frenar un título que ya se anunció. Se conecta con Riesgo editorial y reputación de la parte 37.
 
-**Evidencia:** Procedimiento de revisión previa a publicación con lista de verificación y responsable de cada control. · [Abrir la clase →](../classes/0853/README.md)
+**Evidencia:** Procedimiento de revisión previa a publicación con lista de verificación y responsable de cada control. · [Abrir la clase →](../classes/38/12/README.md)
 
 ### 13. Indicadores de gestión y tablero directivo
 
 El tablero reúne pocos indicadores que permiten decidir. La clase enseña a elegir indicadores por objetivo estratégico, a definirlos de modo inequívoco, a fijar umbrales y a presentar tendencias, no solo cifras. Ejemplo: seguir ventas, margen, plazos de producción, devoluciones y satisfacción de autores. Lo difícil es que el tablero no se convierta en fin en sí mismo. Se actualiza con una frecuencia fija. Se apoya en Indicadores clave de una editorial (KPI) de la parte 37 y en Datos, analítica y economía editorial (parte 42).
 
-**Evidencia:** Tablero de seis indicadores con definición, fuente, umbral y lectura de una tendencia de tres meses. · [Abrir la clase →](../classes/0854/README.md)
+**Evidencia:** Tablero de seis indicadores con definición, fuente, umbral y lectura de una tendencia de tres meses. · [Abrir la clase →](../classes/38/13/README.md)
 
 ### 14. Transformación digital de la editorial
 
 Digitalizar no es comprar programas; es rediseñar procesos para trabajar mejor. La clase trata flujos de producción digital, gestión de archivos y versiones, ventas en línea, formatos digitales y automatización de tareas repetitivas, con una evaluación sensata de costo y beneficio. Ejemplo: sustituir el intercambio de manuscritos por correo con un sistema de control de versiones. Lo difícil es cambiar hábitos. Se evalúa seguridad y dependencia de proveedores. Se relaciona con Software y producción editorial (parte 24) y con IA aplicada al ecosistema editorial (parte 32).
 
-**Evidencia:** Hoja de ruta de transformación con procesos priorizados, herramienta, costo, riesgo y responsable. · [Abrir la clase →](../classes/0855/README.md)
+**Evidencia:** Hoja de ruta de transformación con procesos priorizados, herramienta, costo, riesgo y responsable. · [Abrir la clase →](../classes/38/14/README.md)
 
 ### 15. Gestión del cambio y comunicación interna
 
 Los cambios fallan por falta de explicación y no solo por mal diseño. La clase enseña a anunciar un cambio con su motivo, a escuchar resistencias, a probarlo en pequeño y a medir si funciona. Ejemplo: introducir un nuevo sistema de producción primero en un título y luego en todos. La comunicación interna es regular, clara y bidireccional. Lo habitual es informar tarde. Se une con Liderazgo de equipos editoriales y con Transformación digital de la editorial.
 
-**Evidencia:** Plan de comunicación de un cambio con mensajes, canales, calendario y forma de recoger objeciones. · [Abrir la clase →](../classes/0856/README.md)
+**Evidencia:** Plan de comunicación de un cambio con mensajes, canales, calendario y forma de recoger objeciones. · [Abrir la clase →](../classes/38/15/README.md)
 
 ### 16. Gestión de crisis y reputación
 
 En una crisis, la dirección debe decidir rápido con poca información. La clase enseña a formar un equipo de crisis, a establecer hechos, a elegir portavoz, a comunicar con honestidad y a documentar. Ejemplo: ante una acusación pública contra un autor, verificar hechos, revisar contratos y definir una postura antes de responder. Lo difícil es resistir la reacción impulsiva. Las consecuencias legales dependen de la ley aplicable. Se amplía Crisis: errores, retiradas y fe de erratas de la parte 37 con mirada directiva.
 
-**Evidencia:** Protocolo de crisis directivo con roles, árbol de decisión, comunicados modelo y registro. · [Abrir la clase →](../classes/0857/README.md)
+**Evidencia:** Protocolo de crisis directivo con roles, árbol de decisión, comunicados modelo y registro. · [Abrir la clase →](../classes/38/16/README.md)
 
 ### 17. Política de calidad editorial y procesos
 
 La calidad se garantiza con procesos y no solo con talento individual. La clase enseña a definir estándares por etapa: criterios de aceptación de un original, niveles de corrección, revisión de pruebas y control de impresión. Ejemplo: una lista de control de maquetación evita errores repetidos. Se mide con errores detectados antes y después de publicar. Lo habitual es documentar poco. Se une con Corrección y edición profesional (parte 19) y con Gobernanza de datos y metadatos en la organización.
 
-**Evidencia:** Manual de calidad de una página por etapa con criterios de aceptación y lista de verificación. · [Abrir la clase →](../classes/0858/README.md)
+**Evidencia:** Manual de calidad de una página por etapa con criterios de aceptación y lista de verificación. · [Abrir la clase →](../classes/38/17/README.md)
 
 ### 18. Gobernanza de datos y metadatos en la organización
 
 Los datos de títulos, contratos, ventas y metadatos son un activo que debe cuidarse. La clase enseña a definir quién es responsable de cada dato, dónde está la fuente única de verdad, cómo se corrige y quién accede. Ejemplo: un solo registro maestro de títulos evita que el sitio web, la distribuidora y el contrato tengan datos distintos. Se contemplan privacidad y respaldo. Se relaciona con Metadatos, identificadores y descubribilidad (parte 27).
 
-**Evidencia:** Política de datos con responsables, registro maestro de títulos, reglas de acceso y plan de respaldo. · [Abrir la clase →](../classes/0859/README.md)
+**Evidencia:** Política de datos con responsables, registro maestro de títulos, reglas de acceso y plan de respaldo. · [Abrir la clase →](../classes/38/18/README.md)
 
 ### 19. Alianzas, coediciones y fusiones
 
 Crecer o sobrevivir puede exigir aliarse. La clase presenta tipos de alianza: coedición, distribución compartida, adquisición de un sello, fusión. Enseña a evaluar compatibilidad de catálogos, cultura y cifras, y a planificar la integración. Ejemplo: comprar un sello pequeño con fondo valioso pero equipo sin relevo. Se revisan derechos y contratos antes de cerrar y no es asesoría legal. Lo difícil es integrar culturas. Se vincula con Alianzas, coediciones y distribución de la parte 37.
 
-**Evidencia:** Evaluación de una alianza o adquisición con análisis de compatibilidad, riesgos y plan de integración. · [Abrir la clase →](../classes/0860/README.md)
+**Evidencia:** Evaluación de una alianza o adquisición con análisis de compatibilidad, riesgos y plan de integración. · [Abrir la clase →](../classes/38/19/README.md)
 
 ### 20. Sucesión, continuidad y gestión del conocimiento
 
 ¿Qué ocurre si la persona clave se va? La clase enseña a documentar procesos y relaciones, a formar relevos, a definir quién sustituye a quién y a conservar contratos, archivos y claves en un lugar seguro. Ejemplo: un manual de contactos y procesos permitió que una editorial continuara tras la salida de su gerente. Cuesta documentar lo que se hace de memoria. Se une con Política de calidad editorial y procesos y con Gobernanza de datos y metadatos en la organización.
 
-**Evidencia:** Plan de continuidad con puestos críticos, relevos, documentación esencial y respaldo de accesos. · [Abrir la clase →](../classes/0861/README.md)
+**Evidencia:** Plan de continuidad con puestos críticos, relevos, documentación esencial y respaldo de accesos. · [Abrir la clase →](../classes/38/20/README.md)
 
 ### 21. Ética directiva y cumplimiento
 
 Dirigir implica poder, y el poder exige reglas. La clase trata conflictos de interés, trato justo a autores y equipo, transparencia en liquidaciones, protección de datos, condiciones laborales y uso responsable de la IA. Ejemplo: no publicar un título de un familiar sin que decida otra persona. Las normas dependen de la ley aplicable y no es asesoría legal. Lo habitual es normalizar prácticas dudosas. Se relaciona con Ética, sostenibilidad y responsabilidad editorial (parte 48).
 
-**Evidencia:** Código de conducta directivo con casos de conflicto de interés y canal de denuncia. · [Abrir la clase →](../classes/0862/README.md)
+**Evidencia:** Código de conducta directivo con casos de conflicto de interés y canal de denuncia. · [Abrir la clase →](../classes/38/21/README.md)
 
 ### 22. Proyecto: plan de dirección editorial a 12 meses
 
 Es la integración del bloque. Entregas un plan de dirección a doce meses para una editorial real o imaginaria: mandato, diagnóstico, estrategia, portafolio, reglas del comité, presupuesto y control, calendario con capacidad, matriz de riesgos, tablero, plan de comunicación de un cambio y plan de continuidad. Criterio de aceptación: cada objetivo tiene indicador, responsable y fecha, y las cifras coinciden entre secciones. Se declara el uso de IA. Reúne Estrategia editorial de tres a cinco años, Calendario maestro y gestión de capacidad y Gestión de riesgos editoriales y legales.
 
-**Evidencia:** Plan de dirección con objetivos, indicadores, calendario, riesgos, tablero y declaración de uso de IA. · [Abrir la clase →](../classes/0863/README.md)
+**Evidencia:** Plan de dirección con objetivos, indicadores, calendario, riesgos, tablero y declaración de uso de IA. · [Abrir la clase →](../classes/38/22/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

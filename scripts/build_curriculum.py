@@ -2,7 +2,7 @@
 """Genera clases, datos y documentos derivados desde curriculum_source.py.
 
 Uso: python3 scripts/build_curriculum.py
-Escribe: classes/NNNN/README.md, classes/README.md, data/curriculum.{json,csv},
+Escribe: classes/BB/CC/README.md (bloque/clase), classes/README.md, data/curriculum.{json,csv},
 data/manifest.json, docs/PROGRAMA-MAESTRO.md y los bloques marcados del README.
 """
 import csv
@@ -23,7 +23,6 @@ import clases as CL  # noqa: E402
 VERSION = (ROOT / "VERSION").read_text().strip()
 TPL = (ROOT / "scripts/templates/clase.md").read_text(encoding="utf-8")
 TAIL = (ROOT / "scripts/templates/maestro-cola.md").read_text(encoding="utf-8")
-W = 4
 ROLES = json.loads((ROOT / "data/roles.json").read_text(encoding="utf-8"))
 role_parts = {}  # parte -> [(slug, nombre)]
 for fam, fname, rs in ROLES:
@@ -35,17 +34,40 @@ for fam, fname, rs in ROLES:
 def slug(s):
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")[:60]
-fmt = lambda n: f"{n:0{W}d}"
+fmt = lambda L: f"{L['part']:02d}/{L['lesson']:02d}"  # carpeta de una clase: bloque/clase
 
-parts, lessons, n = [], [], 0
+parts, lessons = [], []
 for pi, (title, desc, body) in enumerate(PARTS, 1):
     titles = [l.strip() for l in body.strip().splitlines() if l.strip()]
-    first = n + 1
     for li, t in enumerate(titles, 1):
-        n += 1
-        lessons.append(dict(id=n, part=pi, lesson=li, title=t))
-    parts.append(dict(n=pi, title=title, desc=desc, first=first, last=n, count=len(titles)))
-total = n
+        lessons.append(dict(code=f"{pi:02d}.{li:02d}", part=pi, lesson=li, title=t))
+    parts.append(dict(n=pi, title=title, desc=desc, count=len(titles)))
+total = len(lessons)
+
+
+def rango(p):
+    return f"{p['n']:02d}.01–{p['n']:02d}.{p['count']:02d}"
+
+
+def nav_clase(i, p):
+    """Barras de navegación de la clase i: clase anterior/siguiente y bloque anterior/siguiente."""
+    def enlace(j, delante):
+        if not 0 <= j < total:
+            return "⛔ última clase" if delante else "⛔ primera clase"
+        o = lessons[j]
+        t = f"Clase {o['code']}" + ("" if o["part"] == p["n"] else " (otro bloque)")
+        return f"[{t} →](../../{fmt(o)}/README.md)" if delante else f"[← {t}](../../{fmt(o)}/README.md)"
+
+    def bloque(k, delante):
+        if not 1 <= k <= len(parts):
+            return "⛔ último bloque" if delante else "⛔ primer bloque"
+        t = f"Bloque {k:02d}"
+        return f"[{t} {'⏭' if delante else ''}](../../../partes/{parts[k-1]['file']})" if delante else f"[⏮ {t}](../../../partes/{parts[k-1]['file']})"
+
+    clases_ = " · ".join([enlace(i - 1, False), f"[📘 Bloque {p['n']:02d}](../../../partes/{p['file']})",
+                         "[📋 Índice](../../README.md)", "[🏠 Inicio](../../../README.md)", enlace(i + 1, True)])
+    bloques_ = bloque(p["n"] - 1, False) + " · " + bloque(p["n"] + 1, True)
+    return clases_, bloques_
 
 def que_se_estudia(L):
     d = BLOQUES.get(L["part"])
@@ -59,7 +81,7 @@ def roles_line(pn):
     rs = role_parts.get(pn, [])
     if not rs:
         return ""
-    return "**Roles que más usan esta parte:** " + " · ".join(f"[{n}](../../roles/{s}.md)" for s, n in rs[:6]) + "\n\n"
+    return "**Roles que más usan esta parte:** " + " · ".join(f"[{n}](../../../roles/{s}.md)" for s, n in rs[:6]) + "\n\n"
 
 
 # --- contenido pedagógico por bloque (data/partes/NN.json), si existe
@@ -68,7 +90,7 @@ for p_ in parts:
     f_ = ROOT / "data/partes" / f"{p_['n']:02d}.json"
     if f_.is_file():
         d_ = json.loads(f_.read_text(encoding="utf-8"))
-        errs_ = validar_bloque(p_["n"], d_)
+        errs_ = validar_bloque(p_["n"], d_, [L["title"] for L in lessons if L["part"] == p_["n"]])
         if errs_:
             print(f"AVISO parte {p_['n']:02d}: contenido pedagógico no válido, se omite: {errs_[:2]}")
         else:
@@ -76,66 +98,64 @@ for p_ in parts:
 for p_ in parts:
     p_["file"] = f"{p_['n']:02d}-{slug(p_['title'])}.md"
 
-# --- clases desarrolladas: un bloque se publica solo cuando todas sus clases son válidas
+# --- clases desarrolladas: cada una se publica si su archivo es válido; así, añadir una
+# clase a un bloque ya desarrollado no devuelve las demás a ficha
 DESARROLLADAS = set()
-for p_ in parts:
-    ids_ = range(p_["first"], p_["last"] + 1)
-    errs_ = {i: CL.validar(i) for i in ids_ if (CL.DIR / f"{i:04d}.md").is_file()}
-    if len(errs_) == p_["count"] and not any(errs_.values()):
-        DESARROLLADAS.update(ids_)
-    elif errs_:
-        print(f"AVISO bloque {p_['n']:02d} incompleto, no se publica: {len(errs_)}/{p_['count']} archivos, {sum(map(bool, errs_.values()))} no válidos")
+for L in lessons:
+    if CL.ruta(L["code"]).is_file():
+        errs_ = CL.validar(L["code"])
+        if errs_:
+            print(f"AVISO clase {L['code']} no válida, no se publica: {errs_[0]}")
+        else:
+            DESARROLLADAS.add(L["code"])
 
 
-def pagina_desarrollada(L, p):
-    meta, cuerpo = CL.leer(L["id"])
+def pagina_desarrollada(i, L, p):
+    meta, cuerpo = CL.leer(L["code"])
     sv = ROOT / "assets/diagramas/clases"
     sv.mkdir(parents=True, exist_ok=True)
-    for i, f in enumerate(meta["figuras"], 1):
-        (sv / f"{fmt(L['id'])}-{i}.svg").write_text(CL.svg(f), encoding="utf-8")
-        cuerpo = cuerpo.replace(f"{{{{figura:{i}}}}}", f"![{f['alt']}](../../assets/diagramas/clases/{fmt(L['id'])}-{i}.svg)")
-    n = L["id"]
-    barra = " · ".join([
-        f"[← {fmt(n-1)}](../{fmt(n-1)}/README.md)" if n > 1 else "⛔ primera clase",
-        f"[📘 Bloque {p['n']:02d}](../../partes/{p['file']})",
-        "[🏠 README principal](../../README.md)",
-        f"[{fmt(n+1)} →](../{fmt(n+1)}/README.md)" if n < total else "⛔ última clase"])
-    return (f'<div align="center">\n\n# 📗 Clase {fmt(n)} — {L["title"]}\n\n'
+    base = fmt(L).replace("/", "-")
+    for k, f in enumerate(meta["figuras"], 1):
+        (sv / f"{base}-{k}.svg").write_text(CL.svg(f), encoding="utf-8")
+        cuerpo = cuerpo.replace(f"{{{{figura:{k}}}}}", f"![{f['alt']}](../../../assets/diagramas/clases/{base}-{k}.svg)")
+    barra, bloques_ = nav_clase(i, p)
+    return (f'<div align="center">\n\n# 📗 Clase {L["code"]} — {L["title"]}\n\n'
             f'**Bloque {p["n"]:02d} · {p["title"]} · clase {L["lesson"]} de {p["count"]}**\n\n'
             f'![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-{VERSION}-7c5cff?style=flat-square)\n\n'
-            f'**{barra}**\n\n</div>\n\n---\n\n{roles_line(L["part"])}{cuerpo}\n\n---\n\n'
-            f'<div align="center">\n\n**{barra}**\n\n[📋 Índice de clases](../README.md) · [📖 Glosario general](../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../templates/declaracion-uso-ia.md)\n\nContenido educativo bajo [CC BY-NC-SA 4.0](../../LICENSE-CONTENT.md). No es asesoría legal ni garantiza empleo o ingresos.\n\n</div>\n')
+            f'**{barra}**\n\n{bloques_}\n\n</div>\n\n---\n\n{roles_line(L["part"])}{cuerpo}\n\n---\n\n'
+            f'<div align="center">\n\n**{barra}**\n\n{bloques_}\n\n[📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)\n\nContenido educativo bajo [CC BY-NC-SA 4.0](../../../LICENSE-CONTENT.md). No es asesoría legal ni garantiza empleo o ingresos.\n\n</div>\n')
 
 
 # --- clases
+for p_ in parts:
+    p_["file"] = f"{p_['n']:02d}-{slug(p_['title'])}.md"
 shutil.rmtree(ROOT / "classes", ignore_errors=True)
 shutil.rmtree(ROOT / "assets/diagramas/clases", ignore_errors=True)
-for L in lessons:
+for i, L in enumerate(lessons):
     p = parts[L["part"] - 1]
-    prev_ = f"[← {fmt(L['id']-1)}](../{fmt(L['id']-1)}/README.md)" if L["id"] > 1 else "—"
-    next_ = f"[{fmt(L['id']+1)} →](../{fmt(L['id']+1)}/README.md)" if L["id"] < total else "—"
+    barra, bloques_ = nav_clase(i, p)
     head = (
-        f"# Clase {fmt(L['id'])} — {L['title']}\n\n"
-        f"**Parte {p['n']:02d} · {p['title']} · clase {L['lesson']}/{p['count']}**\n\n"
-        f"[🏠 Programa](../../README.md) · [📋 Índice de clases](../README.md) · {prev_} · {next_}\n\n"
-        f"**Bloque:** [{p['n']:02d} · {p['title']}](../../partes/{p['file']})\n\n"
+        f"# Clase {L['code']} — {L['title']}\n\n"
+        f"**Bloque {p['n']:02d} · {p['title']} · clase {L['lesson']} de {p['count']}**\n\n"
+        f"{barra}\n\n{bloques_}\n\n"
         f"{roles_line(L['part'])}"
         f"{que_se_estudia(L)}"
         f"## Propósito\n"
-        f"Construir una competencia utilizable sobre **{L['title']}**, dentro de la parte "
+        f"Construir una competencia utilizable sobre **{L['title']}**, dentro del bloque "
         f"«{p['title']}», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.\n\n"
     )
-    d = ROOT / "classes" / fmt(L["id"])
+    d = ROOT / "classes" / fmt(L)
     d.mkdir(parents=True)
-    (d / "README.md").write_text(pagina_desarrollada(L, p) if L["id"] in DESARROLLADAS else head + TPL, encoding="utf-8")
+    pie = f"\n---\n\n{barra}\n\n{bloques_}\n"
+    (d / "README.md").write_text(pagina_desarrollada(i, L, p) if L["code"] in DESARROLLADAS else head + TPL.rstrip("\n") + "\n" + pie, encoding="utf-8")
 
 idx = ["# 📋 Índice de clases\n",
-       f"**{total} clases en {len(parts)} partes** de tamaño variable (de {min(p['count'] for p in parts)} a {max(p['count'] for p in parts)} clases por parte, según el alcance de cada tema).\n"]
+       f"**{total} clases en {len(parts)} bloques.** Cada bloque numera sus clases desde 01 y una clase se cita como **bloque.clase**. Son de tamaño variable (de {min(p['count'] for p in parts)} a {max(p['count'] for p in parts)} clases por bloque, según el alcance de cada tema). Numeración anterior: [equivalencias](../docs/EQUIVALENCIAS-NUMERACION.md).\n"]
 for p in parts:
     idx.append(f"\n## Parte {p['n']:02d} — {p['title']} · {p['count']} clases\n\n_{p['desc']}_\n")
     for L in lessons:
         if L["part"] == p["n"]:
-            idx.append(f"- [{fmt(L['id'])} · {L['title']}]({fmt(L['id'])}/README.md)")
+            idx.append(f"- [{L['code']} · {L['title']}]({fmt(L)}/README.md)")
 (ROOT / "classes/README.md").write_text("\n".join(idx) + "\n", encoding="utf-8")
 
 # --- datos
@@ -143,9 +163,9 @@ for p in parts:
     [dict(L, part_title=parts[L["part"] - 1]["title"]) for L in lessons], ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 with open(ROOT / "data/curriculum.csv", "w", encoding="utf-8", newline="") as f:
     w = csv.writer(f)
-    w.writerow(["id", "part", "lesson", "title", "part_title"])
+    w.writerow(["code", "part", "lesson", "title", "part_title"])
     for L in lessons:
-        w.writerow([L["id"], L["part"], L["lesson"], L["title"], parts[L["part"] - 1]["title"]])
+        w.writerow([L["code"], L["part"], L["lesson"], L["title"], parts[L["part"] - 1]["title"]])
 sizes = [p["count"] for p in parts]
 (ROOT / "data/manifest.json").write_text(json.dumps({
     "program": "Programa Integral del Libro y la Edición",
@@ -160,14 +180,14 @@ sizes = [p["count"] for p in parts]
 pm = [f"# Programa maestro\n\n## {len(parts)} partes · {total} clases\n",
       "El tamaño de cada parte depende de su alcance; el programa no es un número cerrado y crece añadiendo clases en [`scripts/curriculum_source.py`](../scripts/curriculum_source.py).\n"]
 for p in parts:
-    pm.append(f"{p['n']:02d}. **{p['title']}** — clases {fmt(p['first'])}–{fmt(p['last'])} ({p['count']})")
+    pm.append(f"{p['n']:02d}. **{p['title']}** — clases {rango(p)} ({p['count']})")
 (ROOT / "docs/PROGRAMA-MAESTRO.md").write_text("\n".join(pm) + "\n\n" + TAIL, encoding="utf-8")
 
 # --- README: tabla de partes y cifras
 rows = ["| Bloque | Tema | Qué se aprende | Clases | Guía |", "|--:|---|---|--:|---|"]
 for p in parts:
     resumen = BLOQUES[p["n"]]["resumen"] if p["n"] in BLOQUES else p["desc"]
-    rows.append(f"| **{p['n']:02d}** | [{p['title']}](partes/{p['file']}) | {resumen} | [{p['count']}](classes/{fmt(p['first'])}/README.md) | {'📘' if p['n'] in BLOQUES else '📝'}{' ✅ clases' if p['first'] in DESARROLLADAS else ''} |")
+    rows.append(f"| **{p['n']:02d}** | [{p['title']}](partes/{p['file']}) | {resumen} | [{p['count']}](classes/{p['n']:02d}/01/README.md) | {'📘' if p['n'] in BLOQUES else '📝'}{' ✅ clases' if all(f"{p['n']:02d}.{i:02d}" in DESARROLLADAS for i in range(1, p['count'] + 1)) else ''} |")
 rd = (ROOT / "README.md").read_text(encoding="utf-8")
 rd = re.sub(r"<!-- partes:inicio -->.*?<!-- partes:fin -->", lambda m: "<!-- partes:inicio -->\n" + "\n".join(rows) + "\n<!-- partes:fin -->", rd, flags=re.S)
 rd = rd.replace("{TOTAL}", str(total))
@@ -190,12 +210,12 @@ for p in parts:
     out = [f"# Parte {p['n']:02d} — {p['title']}\n",
            f"[🏠 Programa](../README.md) · [🗂️ Partes](README.md) · [📋 Clases](../classes/README.md) · {pv} · {nx}\n",
            f"> {p['desc']}\n",
-           f"**{p['count']} clases** ({fmt(p['first'])}–{fmt(p['last'])}) · **~{int(p['count']*HPC)} h** estimadas (≈{p['count']*HPC/10:.1f} semanas a 10 h/semana).\n",
+           f"**{p['count']} clases** ({rango(p)}) · **~{int(p['count']*HPC)} h** estimadas (≈{p['count']*HPC/10:.1f} semanas a 10 h/semana).\n",
            "## 🧭 Recorrido clase por clase\n",
            "| Orden | Clase | Qué se trabaja | Evidencia |", "|--:|---|---|---|"]
     for L in ls:
         ev = "Artefacto de cierre del proyecto" if L["title"].startswith(("Proyecto", "Simulador", "Capstone")) else "Evidencia de clase (ver plantilla)"
-        out.append(f"| {L['lesson']} | [{fmt(L['id'])}](../classes/{fmt(L['id'])}/README.md) | {L['title']} | {ev} |")
+        out.append(f"| {L['lesson']} | [{L['code']}](../classes/{fmt(L)}/README.md) | {L['title']} | {ev} |")
     out += ["", "## 👥 Roles que más usan esta parte\n"]
     out += [f"- [{n}](../roles/{s}.md)" for s, n in rl] or ["- Formación transversal para todos los roles."]
     out += ["", "## 📎 Cómo cerrar la parte\n",
@@ -307,7 +327,7 @@ for name, ps in PATHS.items():
     f = ROOT / "paths" / f"{name}.md"
     txt = f.read_text(encoding="utf-8")
     block = ("<!-- partes:inicio -->\n## Partes del programa que recorre\n"
-             + "\n".join(f"- [Parte {x:02d} · {pname[x]['title']}](../partes/{pname[x]['file']}) · clases {fmt(pname[x]['first'])}–{fmt(pname[x]['last'])}" for x in ps)
+             + "\n".join(f"- [Parte {x:02d} · {pname[x]['title']}](../partes/{pname[x]['file']}) · clases {rango(pname[x])}" for x in ps)
              + "\n<!-- partes:fin -->")
     if "<!-- partes:inicio -->" in txt:
         txt = re.sub(r"<!-- partes:inicio -->.*?<!-- partes:fin -->", lambda m: block, txt, flags=re.S)

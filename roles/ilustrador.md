@@ -81,22 +81,22 @@ La aprobación de bocetos y arte final corresponde al editor/a o la dirección d
 
 ## 🎓 Ruta de formación en este programa
 
-- [Parte 25 · Tipografía, diseño y producción física](../classes/0560/README.md)
-  - [0567 · Cubierta: composición, color y lectura](../classes/0567/README.md)
-  - [0568 · Color: RGB, CMYK y Pantone](../classes/0568/README.md)
-  - [0569 · Resolución, formatos de imagen y PDF/X](../classes/0569/README.md)
-  - [0577 · Pruebas de color y pruebas de máquina](../classes/0577/README.md)
-- [Parte 08 · Géneros y tipos de libros](../classes/0159/README.md)
-  - [0173 · Literatura infantil y álbum ilustrado](../classes/0173/README.md)
-  - [0174 · Libros de imágenes y primeros lectores](../classes/0174/README.md)
-  - [0175 · Cómic, manga y novela gráfica](../classes/0175/README.md)
-  - [0187 · Libros de arte y fotografía](../classes/0187/README.md)
-- [Parte 20 · Construcción integral de un libro](../classes/0435/README.md)
-  - [0439 · Portada, contraportada y solapas](../classes/0439/README.md)
-  - [0447 · Ilustraciones, figuras y permisos](../classes/0447/README.md)
-  - [0448 · Diseño de cubierta](../classes/0448/README.md)
-  - [0449 · Cubierta: briefing con el diseñador](../classes/0449/README.md)
-  - [0457 · Proyecto: maqueta completa de un libro](../classes/0457/README.md)
+- [Parte 25 · Tipografía, diseño y producción física](../classes/25/01/README.md)
+  - [25.08 · Cubierta: composición, color y lectura](../classes/25/08/README.md)
+  - [25.09 · Color: RGB, CMYK y Pantone](../classes/25/09/README.md)
+  - [25.10 · Resolución, formatos de imagen y PDF/X](../classes/25/10/README.md)
+  - [25.18 · Pruebas de color y pruebas de máquina](../classes/25/18/README.md)
+- [Parte 08 · Géneros y tipos de libros](../classes/08/01/README.md)
+  - [08.15 · Literatura infantil y álbum ilustrado](../classes/08/15/README.md)
+  - [08.16 · Libros de imágenes y primeros lectores](../classes/08/16/README.md)
+  - [08.17 · Cómic, manga y novela gráfica](../classes/08/17/README.md)
+  - [08.29 · Libros de arte y fotografía](../classes/08/29/README.md)
+- [Parte 20 · Construcción integral de un libro](../classes/20/01/README.md)
+  - [20.05 · Portada, contraportada y solapas](../classes/20/05/README.md)
+  - [20.13 · Ilustraciones, figuras y permisos](../classes/20/13/README.md)
+  - [20.14 · Diseño de cubierta](../classes/20/14/README.md)
+  - [20.15 · Cubierta: briefing con el diseñador](../classes/20/15/README.md)
+  - [20.23 · Proyecto: maqueta completa de un libro](../classes/20/23/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -121,8 +121,8 @@ Empleadores típicos: editoriales, agencias de ilustración, estudios de diseño
 - Usar fotografías o referencias con derechos sin transformación suficiente ni permiso.
 - Entregar arte en baja resolución o en RGB para una impresión CMYK.
 - Aceptar un número ilimitado de cambios sin pactarlo.
-- Imitar el estilo de un artista vivo hasta confundir autoría, o presentar como propia obra generada con IA sin declararlo; ver la clase 0726.
-- Representaciones estereotipadas de personas o culturas; revisar con lectores sensibles (clase 1056).
+- Imitar el estilo de un artista vivo hasta confundir autoría, o presentar como propia obra generada con IA sin declararlo; ver la clase 32.11.
+- Representaciones estereotipadas de personas o culturas; revisar con lectores sensibles (clase 48.04).
 - No conservar los originales ni los archivos de trabajo.
 
 ## ✅ Señales de que estás listo/a

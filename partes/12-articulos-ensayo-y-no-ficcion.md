@@ -65,22 +65,22 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0254 · Qué es un artículo y qué es un ensayo](../classes/0254/README.md) | Cuadro comparativo propio de artículo y ensayo con dos textos reales clasificados y justificados. | ✅ desarrollada |
-| 2 | [0255 · Tesis, argumento y estructura](../classes/0255/README.md) | Una tesis en una frase, esquema de argumento con tres razones y una objeción prevista. | ✅ desarrollada |
-| 3 | [0256 · Ensayo personal](../classes/0256/README.md) | Ensayo personal de 800 palabras con anécdota, giro reflexivo y cierre que generalice. | ✅ desarrollada |
-| 4 | [0257 · Ensayo crítico y académico](../classes/0257/README.md) | Ensayo breve con pregunta de investigación, estado de la cuestión en un párrafo y análisis citado. | ✅ desarrollada |
-| 5 | [0258 · Artículo de divulgación](../classes/0258/README.md) | Artículo de 700 palabras que traduce una fuente técnica, con glosario de términos y revisión de un lector no experto. | ✅ desarrollada |
-| 6 | [0259 · Artículo de opinión](../classes/0259/README.md) | Artículo de opinión de 600 palabras con postura, tres razones comprobadas y una objeción respondida. | ✅ desarrollada |
-| 7 | [0260 · Artículo científico: estructura IMRyD](../classes/0260/README.md) | Esquema IMRyD de un estudio imaginario o real, con una oración que resuma cada sección. | ✅ desarrollada |
-| 8 | [0261 · Reseña de libro](../classes/0261/README.md) | Reseña de 500 palabras con criterio explícito de valoración y ejemplos citados. | ✅ desarrollada |
-| 9 | [0262 · Texto de no ficción narrativa](../classes/0262/README.md) | Texto narrativo de 1.000 palabras con tabla de verificación que enlaza cada afirmación con su fuente. | ✅ desarrollada |
-| 10 | [0263 · Ensayo visual y fotoensayo](../classes/0263/README.md) | Fotoensayo de 6 a 10 imágenes con secuencia justificada, pies de foto y registro de permisos. | ✅ desarrollada |
-| 11 | [0264 · Citas, referencias y bibliografía](../classes/0264/README.md) | Cinco citas correctas, dos paráfrasis atribuidas y una bibliografía coherente con ellas. | ✅ desarrollada |
-| 12 | [0265 · Estilos de citación: APA, Chicago, MLA, Vancouver](../classes/0265/README.md) | Tabla con una misma fuente referenciada en los cuatro estilos y una lista de diferencias. | ✅ desarrollada |
-| 13 | [0266 · Notas al pie y aparato crítico](../classes/0266/README.md) | Texto con diez notas clasificadas por función y comprobación de numeración y remisiones. | ✅ desarrollada |
-| 14 | [0267 · Escribir una propuesta de libro de no ficción](../classes/0267/README.md) | Propuesta de 5 a 8 páginas con sinopsis, público, comparables, índice comentado y capítulo de muestra. | ✅ desarrollada |
-| 15 | [0268 · Edición de no ficción: verificación y estructura](../classes/0268/README.md) | Informe de edición de una página con mapa de estructura y lista de verificación de datos. | ✅ desarrollada |
-| 16 | [0269 · Proyecto: ensayo de 3.000 palabras con aparato crítico](../classes/0269/README.md) | Ensayo final de 3.000 palabras, bibliografía, ficha de fuentes y declaración de procedencia. | ✅ desarrollada |
+| 1 | [12.01 · Qué es un artículo y qué es un ensayo](../classes/12/01/README.md) | Cuadro comparativo propio de artículo y ensayo con dos textos reales clasificados y justificados. | ✅ desarrollada |
+| 2 | [12.02 · Tesis, argumento y estructura](../classes/12/02/README.md) | Una tesis en una frase, esquema de argumento con tres razones y una objeción prevista. | ✅ desarrollada |
+| 3 | [12.03 · Ensayo personal](../classes/12/03/README.md) | Ensayo personal de 800 palabras con anécdota, giro reflexivo y cierre que generalice. | ✅ desarrollada |
+| 4 | [12.04 · Ensayo crítico y académico](../classes/12/04/README.md) | Ensayo breve con pregunta de investigación, estado de la cuestión en un párrafo y análisis citado. | ✅ desarrollada |
+| 5 | [12.05 · Artículo de divulgación](../classes/12/05/README.md) | Artículo de 700 palabras que traduce una fuente técnica, con glosario de términos y revisión de un lector no experto. | ✅ desarrollada |
+| 6 | [12.06 · Artículo de opinión](../classes/12/06/README.md) | Artículo de opinión de 600 palabras con postura, tres razones comprobadas y una objeción respondida. | ✅ desarrollada |
+| 7 | [12.07 · Artículo científico: estructura IMRyD](../classes/12/07/README.md) | Esquema IMRyD de un estudio imaginario o real, con una oración que resuma cada sección. | ✅ desarrollada |
+| 8 | [12.08 · Reseña de libro](../classes/12/08/README.md) | Reseña de 500 palabras con criterio explícito de valoración y ejemplos citados. | ✅ desarrollada |
+| 9 | [12.09 · Texto de no ficción narrativa](../classes/12/09/README.md) | Texto narrativo de 1.000 palabras con tabla de verificación que enlaza cada afirmación con su fuente. | ✅ desarrollada |
+| 10 | [12.10 · Ensayo visual y fotoensayo](../classes/12/10/README.md) | Fotoensayo de 6 a 10 imágenes con secuencia justificada, pies de foto y registro de permisos. | ✅ desarrollada |
+| 11 | [12.11 · Citas, referencias y bibliografía](../classes/12/11/README.md) | Cinco citas correctas, dos paráfrasis atribuidas y una bibliografía coherente con ellas. | ✅ desarrollada |
+| 12 | [12.12 · Estilos de citación: APA, Chicago, MLA, Vancouver](../classes/12/12/README.md) | Tabla con una misma fuente referenciada en los cuatro estilos y una lista de diferencias. | ✅ desarrollada |
+| 13 | [12.13 · Notas al pie y aparato crítico](../classes/12/13/README.md) | Texto con diez notas clasificadas por función y comprobación de numeración y remisiones. | ✅ desarrollada |
+| 14 | [12.14 · Escribir una propuesta de libro de no ficción](../classes/12/14/README.md) | Propuesta de 5 a 8 páginas con sinopsis, público, comparables, índice comentado y capítulo de muestra. | ✅ desarrollada |
+| 15 | [12.15 · Edición de no ficción: verificación y estructura](../classes/12/15/README.md) | Informe de edición de una página con mapa de estructura y lista de verificación de datos. | ✅ desarrollada |
+| 16 | [12.16 · Proyecto: ensayo de 3.000 palabras con aparato crítico](../classes/12/16/README.md) | Ensayo final de 3.000 palabras, bibliografía, ficha de fuentes y declaración de procedencia. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
@@ -90,97 +90,97 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 Responde a la pregunta de cómo se diferencian dos textos que parecen primos. El artículo suele informar o persuadir a un público delimitado y se organiza alrededor de un hecho o tema. El ensayo explora una idea con voz propia y admite el rodeo. Ejemplo: una nota sobre el cierre de librerías barriales es artículo; una reflexión sobre qué perdemos cuando una calle ya no tiene librería es ensayo. Cuesta aceptar que la frontera es de grado, no tajante. Conecta con Tesis, argumento y estructura, donde se concreta el esqueleto de ambos, y con Periodismo.
 
-**Evidencia:** Cuadro comparativo propio de artículo y ensayo con dos textos reales clasificados y justificados. · [Abrir la clase →](../classes/0254/README.md)
+**Evidencia:** Cuadro comparativo propio de artículo y ensayo con dos textos reales clasificados y justificados. · [Abrir la clase →](../classes/12/01/README.md)
 
 ### 02. Tesis, argumento y estructura
 
 Responde a qué afirmas, por qué y en qué orden. La tesis es la afirmación central que alguien podría discutir; el argumento es la cadena de razones y pruebas que la sostiene; la estructura es el orden que hace esa cadena legible. Ejemplo: «los libros de bolsillo ampliaron el público lector» necesita datos, un caso y una objeción atendida. Lo que suele costar es formular una tesis discutible en lugar de un tema. Prepara el terreno para todas las clases de formas siguientes y para Argumentación oral y refutación en Oratoria y entrevista.
 
-**Evidencia:** Una tesis en una frase, esquema de argumento con tres razones y una objeción prevista. · [Abrir la clase →](../classes/0255/README.md)
+**Evidencia:** Una tesis en una frase, esquema de argumento con tres razones y una objeción prevista. · [Abrir la clase →](../classes/12/02/README.md)
 
 ### 03. Ensayo personal
 
 Responde a cómo usar la experiencia propia sin que el texto se vuelva un diario. El ensayo personal parte de un episodio vivido para llegar a una idea que interese a otros. Ejemplo: contar la mudanza de tu biblioteca para pensar qué significa conservar. El riesgo habitual es quedarse en la anécdota sin extraer sentido, o exagerar el yo. Se apoya en Tesis, argumento y estructura y dialoga con Escritura avanzada y voz propia, donde se afina el estilo. Pide honestidad: lo narrado debe ser verdadero.
 
-**Evidencia:** Ensayo personal de 800 palabras con anécdota, giro reflexivo y cierre que generalice. · [Abrir la clase →](../classes/0256/README.md)
+**Evidencia:** Ensayo personal de 800 palabras con anécdota, giro reflexivo y cierre que generalice. · [Abrir la clase →](../classes/12/03/README.md)
 
 ### 04. Ensayo crítico y académico
 
 Responde a cómo discutir una obra o una teoría con evidencia y mesura. El ensayo crítico evalúa; el académico además se inserta en una conversación previa de especialistas y la cita. Ejemplo: sostener que una novela reformula el motivo del viaje, apoyándose en pasajes y en dos lecturas críticas anteriores. Cuesta distinguir el resumen del análisis y no atribuir al autor lo que es interpretación tuya. Se conecta con Crítica y teoría literaria y con Citas, referencias y bibliografía.
 
-**Evidencia:** Ensayo breve con pregunta de investigación, estado de la cuestión en un párrafo y análisis citado. · [Abrir la clase →](../classes/0257/README.md)
+**Evidencia:** Ensayo breve con pregunta de investigación, estado de la cuestión en un párrafo y análisis citado. · [Abrir la clase →](../classes/12/04/README.md)
 
 ### 05. Artículo de divulgación
 
 Responde a cómo explicar algo complejo a quien no es especialista sin falsearlo. Divulgar es traducir, no simplificar hasta el error. Ejemplo: explicar cómo funciona un número ISBN a lectores de librería usando analogías y un caso real. Se cuida la precisión, se define cada término técnico y se evita la jerga. Lo difícil es decidir qué dejar fuera sin distorsionar. Se relaciona con Artículo científico: estructura IMRyD, que suele ser su fuente, y con Lectura crítica y comprensión.
 
-**Evidencia:** Artículo de 700 palabras que traduce una fuente técnica, con glosario de términos y revisión de un lector no experto. · [Abrir la clase →](../classes/0258/README.md)
+**Evidencia:** Artículo de 700 palabras que traduce una fuente técnica, con glosario de términos y revisión de un lector no experto. · [Abrir la clase →](../classes/12/05/README.md)
 
 ### 06. Artículo de opinión
 
 Responde a cómo sostener una postura con autoridad sin caer en el desahogo. El artículo de opinión toma partido, pero se apoya en hechos verificables y reconoce la mejor objeción contraria. Ejemplo: defender que las bibliotecas escolares deben abrir por la tarde, con datos de uso y un contraargumento sobre costos. Cuesta separar lo que se sabe de lo que se cree. Se vincula con Periodismo, por la distinción entre información y opinión, y con Debate y moderación en Oratoria y entrevista.
 
-**Evidencia:** Artículo de opinión de 600 palabras con postura, tres razones comprobadas y una objeción respondida. · [Abrir la clase →](../classes/0259/README.md)
+**Evidencia:** Artículo de opinión de 600 palabras con postura, tres razones comprobadas y una objeción respondida. · [Abrir la clase →](../classes/12/06/README.md)
 
 ### 07. Artículo científico: estructura IMRyD
 
 Responde a cómo se ordena un informe de investigación para que otro pueda juzgarlo y replicarlo. IMRyD significa introducción, métodos, resultados y discusión. Cada parte responde una pregunta: qué se preguntó, cómo se averiguó, qué se halló y qué significa. Ejemplo: un estudio sobre hábitos de lectura de estudiantes, con muestra, instrumento y límites declarados. Cuesta mantener los resultados separados de su interpretación. Es la base de Publicación científica y editorial académica y se entiende mejor tras Tesis, argumento y estructura.
 
-**Evidencia:** Esquema IMRyD de un estudio imaginario o real, con una oración que resuma cada sección. · [Abrir la clase →](../classes/0260/README.md)
+**Evidencia:** Esquema IMRyD de un estudio imaginario o real, con una oración que resuma cada sección. · [Abrir la clase →](../classes/12/07/README.md)
 
 ### 08. Reseña de libro
 
 Responde a cómo informar y valorar un libro para ayudar a decidir su lectura. Una buena reseña dice de qué trata, qué intenta, si lo logra y para quién sirve, con ejemplos del texto. Ejemplo: reseñar una novela destacando estructura y voz sin revelar el desenlace. Cuesta evitar el resumen interminable o el elogio vacío. Se emparenta con Ensayo crítico y académico, por la valoración fundada, y con Marketing del libro y comunidad, donde las reseñas influyen en la recepción.
 
-**Evidencia:** Reseña de 500 palabras con criterio explícito de valoración y ejemplos citados. · [Abrir la clase →](../classes/0261/README.md)
+**Evidencia:** Reseña de 500 palabras con criterio explícito de valoración y ejemplos citados. · [Abrir la clase →](../classes/12/08/README.md)
 
 ### 09. Texto de no ficción narrativa
 
 Responde a cómo contar hechos reales con recursos de la narración sin inventar nada. Usa escenas, personajes reales, tensión y ritmo, pero cada dato debe tener fuente. Ejemplo: reconstruir la jornada de una imprenta que cierra, con entrevistas y archivo. Lo que más cuesta es resistir la tentación de rellenar huecos con imaginación; lo que no consta se declara. Conecta con Narrativa, storytelling y personajes, con Periodismo y con Ética de la entrevista: consentimiento y citas.
 
-**Evidencia:** Texto narrativo de 1.000 palabras con tabla de verificación que enlaza cada afirmación con su fuente. · [Abrir la clase →](../classes/0262/README.md)
+**Evidencia:** Texto narrativo de 1.000 palabras con tabla de verificación que enlaza cada afirmación con su fuente. · [Abrir la clase →](../classes/12/09/README.md)
 
 ### 10. Ensayo visual y fotoensayo
 
 Responde a cómo argumentar combinando imagen y texto. En un fotoensayo la secuencia de imágenes sostiene la tesis y el texto guía, contextualiza o contrasta. Ejemplo: seis fotografías de fachadas de librerías con pies breves que muestren una transformación del barrio. Cuesta que las imágenes dejen de ser ilustración y se conviertan en argumento, y obtener permisos de uso. Se relaciona con Tipografía, diseño y producción física y con Propiedad intelectual y derechos, por los derechos de imagen.
 
-**Evidencia:** Fotoensayo de 6 a 10 imágenes con secuencia justificada, pies de foto y registro de permisos. · [Abrir la clase →](../classes/0263/README.md)
+**Evidencia:** Fotoensayo de 6 a 10 imágenes con secuencia justificada, pies de foto y registro de permisos. · [Abrir la clase →](../classes/12/10/README.md)
 
 ### 11. Citas, referencias y bibliografía
 
 Responde a cómo reconocer el trabajo ajeno de modo que otros puedan hallarlo. Citar es incorporar palabras o ideas con atribución; referenciar es dar los datos para localizar la fuente; la bibliografía las reúne. Ejemplo: una cita textual breve entre comillas con autoría, año y página, y su entrada completa al final. Lo habitual es mezclar cita con paráfrasis y omitir páginas. Prepara Estilos de citación: APA, Chicago, MLA, Vancouver y enlaza con Propiedad intelectual y derechos, sobre cita lícita.
 
-**Evidencia:** Cinco citas correctas, dos paráfrasis atribuidas y una bibliografía coherente con ellas. · [Abrir la clase →](../classes/0264/README.md)
+**Evidencia:** Cinco citas correctas, dos paráfrasis atribuidas y una bibliografía coherente con ellas. · [Abrir la clase →](../classes/12/11/README.md)
 
 ### 12. Estilos de citación: APA, Chicago, MLA, Vancouver
 
 Responde a qué sistema usar y cómo aplicarlo sin mezclar. APA, muy usado en ciencias sociales, cita por autoría y fecha. Chicago ofrece notas y bibliografía o autoría y fecha. MLA, común en humanidades, usa autoría y página. Vancouver, en biomedicina, numera las fuentes. Ejemplo: la misma obra escrita en los cuatro estilos. Cuesta la constancia: elegir uno y mantenerlo. Verifica la edición vigente de cada manual. Se une a Publicación científica y editorial académica.
 
-**Evidencia:** Tabla con una misma fuente referenciada en los cuatro estilos y una lista de diferencias. · [Abrir la clase →](../classes/0265/README.md)
+**Evidencia:** Tabla con una misma fuente referenciada en los cuatro estilos y una lista de diferencias. · [Abrir la clase →](../classes/12/12/README.md)
 
 ### 13. Notas al pie y aparato crítico
 
 Responde a qué va en el cuerpo del texto y qué se relega a notas. Las notas amplían, aclaran, remiten o discuten sin interrumpir el hilo. El aparato crítico agrupa notas, citas, bibliografía, índices y variantes textuales. Ejemplo: una nota que explica un término técnico y otra que remite a una fuente secundaria. Cuesta no abusar: una nota que contiene la idea principal pertenece al cuerpo. Se relaciona con Corrección y edición profesional y con Edición educativa, técnica y especializada.
 
-**Evidencia:** Texto con diez notas clasificadas por función y comprobación de numeración y remisiones. · [Abrir la clase →](../classes/0266/README.md)
+**Evidencia:** Texto con diez notas clasificadas por función y comprobación de numeración y remisiones. · [Abrir la clase →](../classes/12/13/README.md)
 
 ### 14. Escribir una propuesta de libro de no ficción
 
 Responde a cómo convencer a una editorial de que un libro de no ficción merece existir. La propuesta presenta tema, tesis, público, comparables, estructura por capítulos, plan de trabajo y un capítulo de muestra. Ejemplo: propuesta para un libro sobre la historia del libro de bolsillo en tu país. Cuesta justificar el público y comparar con honestidad. Se conecta con Editorial tradicional y cargos, Autor profesional y negocio y Construcción integral de un libro.
 
-**Evidencia:** Propuesta de 5 a 8 páginas con sinopsis, público, comparables, índice comentado y capítulo de muestra. · [Abrir la clase →](../classes/0267/README.md)
+**Evidencia:** Propuesta de 5 a 8 páginas con sinopsis, público, comparables, índice comentado y capítulo de muestra. · [Abrir la clase →](../classes/12/14/README.md)
 
 ### 15. Edición de no ficción: verificación y estructura
 
 Responde a cómo revisar un original de no ficción antes de publicarlo. Se edita en dos planos: la estructura, que decide si el argumento avanza, y la verificación, que comprueba datos, citas y nombres. Ejemplo: detectar que un capítulo adelanta su conclusión y que una fecha no coincide con la fuente. Cuesta decidir qué verificar primero, y por eso se prioriza lo que más daño haría si fuera falso. Enlaza con Corrección y edición profesional y con Ética, sostenibilidad y responsabilidad editorial.
 
-**Evidencia:** Informe de edición de una página con mapa de estructura y lista de verificación de datos. · [Abrir la clase →](../classes/0268/README.md)
+**Evidencia:** Informe de edición de una página con mapa de estructura y lista de verificación de datos. · [Abrir la clase →](../classes/12/15/README.md)
 
 ### 16. Proyecto: ensayo de 3.000 palabras con aparato crítico
 
 Es la clase que reúne todo el bloque. Entregas un ensayo de unas 3.000 palabras con tesis explícita, argumento ordenado, al menos ocho fuentes verificables, estilo de citación consistente, notas con función y bibliografía. Criterio de aceptación: una persona ajena debe poder localizar cada cita, y la tesis debe resumirse en una frase sin perder fidelidad. Se declara cualquier uso de IA. Cuesta cerrar a tiempo y mantener la coherencia del aparato. Retoma todas las clases anteriores.
 
-**Evidencia:** Ensayo final de 3.000 palabras, bibliografía, ficha de fuentes y declaración de procedencia. · [Abrir la clase →](../classes/0269/README.md)
+**Evidencia:** Ensayo final de 3.000 palabras, bibliografía, ficha de fuentes y declaración de procedencia. · [Abrir la clase →](../classes/12/16/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

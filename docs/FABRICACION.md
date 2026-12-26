@@ -73,17 +73,17 @@ Un libro puede estar bien escrito y bien diseñado, y aun así fallar en la impr
 
 ## 🎓 Dónde se aprende en el programa
 
-- [Parte 25 · Tipografía, diseño y producción física](../partes/25-tipografia-diseno-y-produccion-fisica.md): clases 0568 a 0580 sobre color, papel, encuadernación, acabados y preprensa.
+- [Parte 25 · Tipografía, diseño y producción física](../partes/25-tipografia-diseno-y-produccion-fisica.md): clases 25.09 a 25.21 sobre color, papel, encuadernación, acabados y preprensa.
 - [Parte 20 · Construcción integral de un libro](../partes/20-construccion-integral-de-un-libro.md).
 - Clases recomendadas:
-  - [0570 · Papel: tipos, gramaje y volumen](../classes/0570/README.md)
-  - [0572 · Encuadernación: rústica, tapa dura, cosido, hot-melt](../classes/0572/README.md)
-  - [0573 · Acabados: laminado, barniz, estampado](../classes/0573/README.md)
-  - [0574 · Offset, digital y tirada corta](../classes/0574/README.md)
-  - [0576 · Preprensa: sangrado, trazado y troquel](../classes/0576/README.md)
-  - [0577 · Pruebas de color y pruebas de máquina](../classes/0577/README.md)
-  - [0579 · Cotización y trato con imprentas](../classes/0579/README.md)
-  - [0583 · Proyecto: especificación técnica para imprenta](../classes/0583/README.md)
+  - [25.11 · Papel: tipos, gramaje y volumen](../classes/25/11/README.md)
+  - [25.13 · Encuadernación: rústica, tapa dura, cosido, hot-melt](../classes/25/13/README.md)
+  - [25.14 · Acabados: laminado, barniz, estampado](../classes/25/14/README.md)
+  - [25.15 · Offset, digital y tirada corta](../classes/25/15/README.md)
+  - [25.17 · Preprensa: sangrado, trazado y troquel](../classes/25/17/README.md)
+  - [25.18 · Pruebas de color y pruebas de máquina](../classes/25/18/README.md)
+  - [25.20 · Cotización y trato con imprentas](../classes/25/20/README.md)
+  - [25.24 · Proyecto: especificación técnica para imprenta](../classes/25/24/README.md)
 
 ## 👥 Roles relacionados
 

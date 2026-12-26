@@ -45,14 +45,14 @@ La aprobación final del mensaje suele corresponder a marketing, a la dirección
 
 ## 📦 Entregables y evidencias
 
-- Sinopsis largas y cortas por título, con variantes por canal (clase [0883](../classes/0883/README.md)).
+- Sinopsis largas y cortas por título, con variantes por canal (clase [40.04](../classes/40/04/README.md)).
 - Textos de solapa, contraportada y ficha de tienda.
-- Dossier y nota de prensa (clase [0884](../classes/0884/README.md)).
-- Boletines y correos a libreros, prensa y lectores (clase [0891](../classes/0891/README.md)).
-- Textos de sitio web con enfoque de buscadores (clase [0892](../classes/0892/README.md)).
+- Dossier y nota de prensa (clase [40.05](../classes/40/05/README.md)).
+- Boletines y correos a libreros, prensa y lectores (clase [40.12](../classes/40/12/README.md)).
+- Textos de sitio web con enfoque de buscadores (clase [40.13](../classes/40/13/README.md)).
 - Guiones breves para video, audio y redes.
 - Guía de tono y estilo de marca o de línea editorial.
-- Informes de resultados de campañas (clase [0904](../classes/0904/README.md)).
+- Informes de resultados de campañas (clase [40.25](../classes/40/25/README.md)).
 - Portafolio profesional con piezas y contexto.
 
 ## 🧩 Competencias y herramientas
@@ -89,28 +89,28 @@ La aprobación final del mensaje suele corresponder a marketing, a la dirección
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 06 · Oficio de escribir](../classes/0099/README.md)**
-  - [0105 · Voz, estilo y tono](../classes/0105/README.md)
-  - [0115 · Precisión léxica](../classes/0115/README.md)
-  - [0120 · Escribir por encargo](../classes/0120/README.md)
-  - [0121 · Escribir con restricciones](../classes/0121/README.md)
-- **[Parte 02 · Fundamentos de escritura](../classes/0015/README.md)**
-  - [0019 · La frase, el párrafo y el texto](../classes/0019/README.md)
-  - [0020 · Claridad, concisión y precisión](../classes/0020/README.md)
-  - [0021 · Tono, registro y destinatario](../classes/0021/README.md)
-  - [0026 · Reescritura como método](../classes/0026/README.md)
-- **[Parte 40 · Marketing del libro y comunidad](../classes/0880/README.md)**
-  - [0881 · Público objetivo y posicionamiento](../classes/0881/README.md)
-  - [0882 · Título, subtítulo y portada como marketing](../classes/0882/README.md)
-  - [0883 · Sinopsis, solapas y textos de venta](../classes/0883/README.md)
-  - [0884 · Dossier de prensa y nota de prensa](../classes/0884/README.md)
-  - [0892 · Sitio web y SEO](../classes/0892/README.md)
-  - [0903 · Ética del marketing: reseñas falsas y manipulación](../classes/0903/README.md)
-- **[Parte 27 · Metadatos, identificadores y descubribilidad](../classes/0606/README.md)**
-  - [0606 · Qué son los metadatos y por qué importan](../classes/0606/README.md)
-  - [0615 · Palabras clave y categorías en tiendas](../classes/0615/README.md)
-  - [0616 · Sinopsis, texto de ventas y SEO](../classes/0616/README.md)
-  - [0624 · Descubribilidad en buscadores y catálogos](../classes/0624/README.md)
+- **[Parte 06 · Oficio de escribir](../classes/06/01/README.md)**
+  - [06.07 · Voz, estilo y tono](../classes/06/07/README.md)
+  - [06.17 · Precisión léxica](../classes/06/17/README.md)
+  - [06.22 · Escribir por encargo](../classes/06/22/README.md)
+  - [06.23 · Escribir con restricciones](../classes/06/23/README.md)
+- **[Parte 02 · Fundamentos de escritura](../classes/02/01/README.md)**
+  - [02.05 · La frase, el párrafo y el texto](../classes/02/05/README.md)
+  - [02.06 · Claridad, concisión y precisión](../classes/02/06/README.md)
+  - [02.07 · Tono, registro y destinatario](../classes/02/07/README.md)
+  - [02.12 · Reescritura como método](../classes/02/12/README.md)
+- **[Parte 40 · Marketing del libro y comunidad](../classes/40/01/README.md)**
+  - [40.02 · Público objetivo y posicionamiento](../classes/40/02/README.md)
+  - [40.03 · Título, subtítulo y portada como marketing](../classes/40/03/README.md)
+  - [40.04 · Sinopsis, solapas y textos de venta](../classes/40/04/README.md)
+  - [40.05 · Dossier de prensa y nota de prensa](../classes/40/05/README.md)
+  - [40.13 · Sitio web y SEO](../classes/40/13/README.md)
+  - [40.24 · Ética del marketing: reseñas falsas y manipulación](../classes/40/24/README.md)
+- **[Parte 27 · Metadatos, identificadores y descubribilidad](../classes/27/01/README.md)**
+  - [27.01 · Qué son los metadatos y por qué importan](../classes/27/01/README.md)
+  - [27.10 · Palabras clave y categorías en tiendas](../classes/27/10/README.md)
+  - [27.11 · Sinopsis, texto de ventas y SEO](../classes/27/11/README.md)
+  - [27.19 · Descubribilidad en buscadores y catálogos](../classes/27/19/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -125,20 +125,20 @@ La aprobación final del mensaje suele corresponder a marketing, a la dirección
 
 - **Modalidades:** presencial, híbrida o remota; ritmo ligado a calendarios de lanzamiento y campañas.
 - **Remuneración:** sueldo en relación de dependencia; honorarios por pieza, por palabra, por hora o por proyecto en freelance; retainers mensuales con clientes recurrentes (sin cifras aquí).
-- **Contratación:** contrato de trabajo o de prestación de servicios; cláusulas de cesión de derechos del texto, de confidencialidad y de revisiones incluidas (ver [0120](../classes/0120/README.md) y [0798](../classes/0798/README.md)).
+- **Contratación:** contrato de trabajo o de prestación de servicios; cláusulas de cesión de derechos del texto, de confidencialidad y de revisiones incluidas (ver [06.22](../classes/06/22/README.md) y [36.03](../classes/36/03/README.md)).
 - **Plazos:** cortos y con múltiples rondas de aprobación; conviene pactar el número de revisiones.
 - **Portafolio:** acordar por escrito qué piezas pueden mostrarse.
 
 ## ⚠️ Errores frecuentes, riesgos éticos y legales
 
 - Prometer lo que el libro no ofrece; spoilers innecesarios o comparaciones engañosas.
-- Reseñas falsas o testimonios inventados ([0903](../classes/0903/README.md)).
-- Plagiar sinopsis o textos de la competencia ([0809](../classes/0809/README.md)).
-- Usar nombres, marcas o citas de terceros sin permiso ([0810](../classes/0810/README.md)).
+- Reseñas falsas o testimonios inventados ([40.24](../classes/40/24/README.md)).
+- Plagiar sinopsis o textos de la competencia ([36.14](../classes/36/14/README.md)).
+- Usar nombres, marcas o citas de terceros sin permiso ([36.15](../classes/36/15/README.md)).
 - Publicidad sin identificar como tal cuando la normativa lo exige.
-- Tratar datos de lectores sin base legal ([0814](../classes/0814/README.md)).
+- Tratar datos de lectores sin base legal ([36.19](../classes/36/19/README.md)).
 - Relleno de palabras clave que perjudica la lectura.
-- Uso de IA sin revisión ni transparencia ([0728](../classes/0728/README.md) y [1060](../classes/1060/README.md)).
+- Uso de IA sin revisión ni transparencia ([32.13](../classes/32/13/README.md) y [48.08](../classes/48/08/README.md)).
 
 ## ✅ Señales de que estás listo/a
 

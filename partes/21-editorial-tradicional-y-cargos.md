@@ -62,34 +62,34 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0458 · Panorama de la industria editorial](../classes/0458/README.md) | Mapa de la cadena del libro con actores, funciones y flujo del dinero. | ✅ desarrollada |
-| 2 | [0459 · Tipos de editorial: grande, independiente, universitaria, institucional](../classes/0459/README.md) | Cuadro comparativo de cuatro editoriales reales por tipo, catálogo y criterio. | ✅ desarrollada |
-| 3 | [0460 · Organigrama editorial](../classes/0460/README.md) | Organigrama de una editorial pequeña y otro de una grande con funciones. | ✅ desarrollada |
-| 4 | [0461 · Editor/a y director/a editorial](../classes/0461/README.md) | Descripción del puesto con responsabilidades, decisiones y entregas habituales. | ✅ desarrollada |
-| 5 | [0462 · Editor de adquisiciones y comité de lectura](../classes/0462/README.md) | Informe de lectura de un manuscrito con criterios y recomendación razonada. | ✅ desarrollada |
-| 6 | [0463 · Editor de producción y gestor de proyectos](../classes/0463/README.md) | Hoja de seguimiento de producción de un título con hitos, costes y responsables. | ✅ desarrollada |
-| 7 | [0464 · Corrector y revisor](../classes/0464/README.md) | Ficha del puesto con ejemplo de duda planteada al autor y registro de cambios. | ✅ desarrollada |
-| 8 | [0465 · Diseñador/a editorial y maquetador/a](../classes/0465/README.md) | Resumen del encargo de diseño de una colección con elementos fijos y variables. | ✅ desarrollada |
-| 9 | [0466 · Ilustrador/a y portadista](../classes/0466/README.md) | Encargo de ilustración por escrito con alcance, plazos, rondas y cesión. | ✅ desarrollada |
-| 10 | [0467 · Agente literario](../classes/0467/README.md) | Esquema de lo que hace un agente, qué cobra y qué ofrece a cada parte. | ✅ desarrollada |
-| 11 | [0468 · Traductor/a literario](../classes/0468/README.md) | Hoja de encargo de traducción con alcance, plazos, derechos y gestión de dudas. | ✅ desarrollada |
-| 12 | [0469 · Responsable de derechos](../classes/0469/README.md) | Registro de derechos de tres títulos con territorio, idioma, plazo y estado. | ✅ desarrollada |
-| 13 | [0470 · Responsable de marketing y comunicación](../classes/0470/README.md) | Plan de lanzamiento de un título con público, mensajes, acciones y calendario. | ✅ desarrollada |
-| 14 | [0471 · Responsable de ventas y distribución](../classes/0471/README.md) | Ficha comercial de un título con canales, condiciones y argumentos de venta. | ✅ desarrollada |
-| 15 | [0472 · Prensa y relaciones públicas](../classes/0472/README.md) | Nota de prensa y lista de medios para un título, con enfoque por medio. | ✅ desarrollada |
-| 16 | [0473 · Community manager editorial](../classes/0473/README.md) | Calendario de contenidos de un mes con tono, formatos y reglas de moderación. | ✅ desarrollada |
-| 17 | [0474 · Responsable de metadatos](../classes/0474/README.md) | Hoja de metadatos de un título validada contra la ficha oficial. | ✅ desarrollada |
-| 18 | [0475 · Bibliotecario/a editorial y documentalista](../classes/0475/README.md) | Plan de archivo editorial con estructura de carpetas, nombres y copias de seguridad. | ✅ desarrollada |
-| 19 | [0476 · Líneas y colecciones editoriales](../classes/0476/README.md) | Definición de una colección con criterio, público, formato y reglas de entrada. | ✅ desarrollada |
-| 20 | [0477 · Catálogo: planificación y rotación](../classes/0477/README.md) | Plan de catálogo de dos temporadas con novedades, fondo y criterios de rotación. | ✅ desarrollada |
-| 21 | [0478 · Recepción de manuscritos y comité](../classes/0478/README.md) | Protocolo de recepción de originales con plazos, formularios y modelo de respuesta. | ✅ desarrollada |
-| 22 | [0479 · Contrato de edición](../classes/0479/README.md) | Contrato modelo anotado con cláusulas clave y preguntas para un profesional. | ✅ desarrollada |
-| 23 | [0480 · Anticipos, regalías y liquidaciones](../classes/0480/README.md) | Liquidación simulada con ventas, devoluciones, reserva y saldo, con cálculo comentado. | ✅ desarrollada |
-| 24 | [0481 · Calendario de producción](../classes/0481/README.md) | Calendario retroactivo de un título con hitos, responsables y márgenes. | ✅ desarrollada |
-| 25 | [0482 · Edición de colecciones y series](../classes/0482/README.md) | Manual de serie con reglas de diseño, estructura, numeración y calendario. | ✅ desarrollada |
-| 26 | [0483 · Edición de coediciones](../classes/0483/README.md) | Acuerdo de coedición modelo con reparto de tareas, costes, derechos y créditos. | ✅ desarrollada |
-| 27 | [0484 · Cultura de equipo y comunicación editorial](../classes/0484/README.md) | Guía de comunicación del equipo con canales, reuniones, actas y escalado. | ✅ desarrollada |
-| 28 | [0485 · Proyecto: plan de colección editorial](../classes/0485/README.md) | Plan de colección con criterio, tres fichas, calendario, presupuesto, contrato y lanzamiento. | ✅ desarrollada |
+| 1 | [21.01 · Panorama de la industria editorial](../classes/21/01/README.md) | Mapa de la cadena del libro con actores, funciones y flujo del dinero. | ✅ desarrollada |
+| 2 | [21.02 · Tipos de editorial: grande, independiente, universitaria, institucional](../classes/21/02/README.md) | Cuadro comparativo de cuatro editoriales reales por tipo, catálogo y criterio. | ✅ desarrollada |
+| 3 | [21.03 · Organigrama editorial](../classes/21/03/README.md) | Organigrama de una editorial pequeña y otro de una grande con funciones. | ✅ desarrollada |
+| 4 | [21.04 · Editor/a y director/a editorial](../classes/21/04/README.md) | Descripción del puesto con responsabilidades, decisiones y entregas habituales. | ✅ desarrollada |
+| 5 | [21.05 · Editor de adquisiciones y comité de lectura](../classes/21/05/README.md) | Informe de lectura de un manuscrito con criterios y recomendación razonada. | ✅ desarrollada |
+| 6 | [21.06 · Editor de producción y gestor de proyectos](../classes/21/06/README.md) | Hoja de seguimiento de producción de un título con hitos, costes y responsables. | ✅ desarrollada |
+| 7 | [21.07 · Corrector y revisor](../classes/21/07/README.md) | Ficha del puesto con ejemplo de duda planteada al autor y registro de cambios. | ✅ desarrollada |
+| 8 | [21.08 · Diseñador/a editorial y maquetador/a](../classes/21/08/README.md) | Resumen del encargo de diseño de una colección con elementos fijos y variables. | ✅ desarrollada |
+| 9 | [21.09 · Ilustrador/a y portadista](../classes/21/09/README.md) | Encargo de ilustración por escrito con alcance, plazos, rondas y cesión. | ✅ desarrollada |
+| 10 | [21.10 · Agente literario](../classes/21/10/README.md) | Esquema de lo que hace un agente, qué cobra y qué ofrece a cada parte. | ✅ desarrollada |
+| 11 | [21.11 · Traductor/a literario](../classes/21/11/README.md) | Hoja de encargo de traducción con alcance, plazos, derechos y gestión de dudas. | ✅ desarrollada |
+| 12 | [21.12 · Responsable de derechos](../classes/21/12/README.md) | Registro de derechos de tres títulos con territorio, idioma, plazo y estado. | ✅ desarrollada |
+| 13 | [21.13 · Responsable de marketing y comunicación](../classes/21/13/README.md) | Plan de lanzamiento de un título con público, mensajes, acciones y calendario. | ✅ desarrollada |
+| 14 | [21.14 · Responsable de ventas y distribución](../classes/21/14/README.md) | Ficha comercial de un título con canales, condiciones y argumentos de venta. | ✅ desarrollada |
+| 15 | [21.15 · Prensa y relaciones públicas](../classes/21/15/README.md) | Nota de prensa y lista de medios para un título, con enfoque por medio. | ✅ desarrollada |
+| 16 | [21.16 · Community manager editorial](../classes/21/16/README.md) | Calendario de contenidos de un mes con tono, formatos y reglas de moderación. | ✅ desarrollada |
+| 17 | [21.17 · Responsable de metadatos](../classes/21/17/README.md) | Hoja de metadatos de un título validada contra la ficha oficial. | ✅ desarrollada |
+| 18 | [21.18 · Bibliotecario/a editorial y documentalista](../classes/21/18/README.md) | Plan de archivo editorial con estructura de carpetas, nombres y copias de seguridad. | ✅ desarrollada |
+| 19 | [21.19 · Líneas y colecciones editoriales](../classes/21/19/README.md) | Definición de una colección con criterio, público, formato y reglas de entrada. | ✅ desarrollada |
+| 20 | [21.20 · Catálogo: planificación y rotación](../classes/21/20/README.md) | Plan de catálogo de dos temporadas con novedades, fondo y criterios de rotación. | ✅ desarrollada |
+| 21 | [21.21 · Recepción de manuscritos y comité](../classes/21/21/README.md) | Protocolo de recepción de originales con plazos, formularios y modelo de respuesta. | ✅ desarrollada |
+| 22 | [21.22 · Contrato de edición](../classes/21/22/README.md) | Contrato modelo anotado con cláusulas clave y preguntas para un profesional. | ✅ desarrollada |
+| 23 | [21.23 · Anticipos, regalías y liquidaciones](../classes/21/23/README.md) | Liquidación simulada con ventas, devoluciones, reserva y saldo, con cálculo comentado. | ✅ desarrollada |
+| 24 | [21.24 · Calendario de producción](../classes/21/24/README.md) | Calendario retroactivo de un título con hitos, responsables y márgenes. | ✅ desarrollada |
+| 25 | [21.25 · Edición de colecciones y series](../classes/21/25/README.md) | Manual de serie con reglas de diseño, estructura, numeración y calendario. | ✅ desarrollada |
+| 26 | [21.26 · Edición de coediciones](../classes/21/26/README.md) | Acuerdo de coedición modelo con reparto de tareas, costes, derechos y créditos. | ✅ desarrollada |
+| 27 | [21.27 · Cultura de equipo y comunicación editorial](../classes/21/27/README.md) | Guía de comunicación del equipo con canales, reuniones, actas y escalado. | ✅ desarrollada |
+| 28 | [21.28 · Proyecto: plan de colección editorial](../classes/21/28/README.md) | Plan de colección con criterio, tres fichas, calendario, presupuesto, contrato y lanzamiento. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
@@ -99,169 +99,169 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Cómo está organizada la industria que lleva un libro del autor al lector? La clase describe la cadena: autor, agente, editorial, imprenta, distribución, librería y biblioteca, y los modelos tradicional, independiente y de autopublicación. Un ejemplo: seguir un libro desde el manuscrito hasta una librería y ver quién cobra en cada paso. Cuesta no asumir que todos los países funcionan igual. Se conecta con la parte 39, Cadena de suministro, distribución y ventas, y con Tipos de editorial: grande, independiente, universitaria, institucional, que detalla a los actores.
 
-**Evidencia:** Mapa de la cadena del libro con actores, funciones y flujo del dinero. · [Abrir la clase →](../classes/0458/README.md)
+**Evidencia:** Mapa de la cadena del libro con actores, funciones y flujo del dinero. · [Abrir la clase →](../classes/21/01/README.md)
 
 ### 02. Tipos de editorial: grande, independiente, universitaria, institucional
 
 ¿En qué se diferencian las editoriales según su tamaño y finalidad? La clase compara grupos editoriales, sellos independientes, editoriales universitarias e institucionales por catálogo, financiación, velocidad, riesgo y relación con el autor. Un ejemplo: una novela literaria que encaja mejor en un sello independiente que en un gran grupo, y por qué. Cuesta no confundir tamaño con calidad. Se conecta con Panorama de la industria editorial, con Organigrama editorial y con la parte 28, Publicación científica y editorial académica.
 
-**Evidencia:** Cuadro comparativo de cuatro editoriales reales por tipo, catálogo y criterio. · [Abrir la clase →](../classes/0459/README.md)
+**Evidencia:** Cuadro comparativo de cuatro editoriales reales por tipo, catálogo y criterio. · [Abrir la clase →](../classes/21/02/README.md)
 
 ### 03. Organigrama editorial
 
 ¿Quién depende de quién en una casa editorial y cómo fluye el trabajo? La clase dibuja organigramas de una editorial pequeña, donde una persona cumple varios cargos, y de una grande, con departamentos separados, y muestra cómo se solapan funciones. Un ejemplo: en un sello de cinco personas, el editor decide, corrige y negocia derechos. Cuesta ver que los cargos describen funciones y no siempre personas distintas. Se conecta con Editor/a y director/a editorial y con Cultura de equipo y comunicación editorial, al final del bloque.
 
-**Evidencia:** Organigrama de una editorial pequeña y otro de una grande con funciones. · [Abrir la clase →](../classes/0460/README.md)
+**Evidencia:** Organigrama de una editorial pequeña y otro de una grande con funciones. · [Abrir la clase →](../classes/21/03/README.md)
 
 ### 04. Editor/a y director/a editorial
 
 ¿Quién define la identidad del catálogo y responde por él? La clase explica el papel del editor, que acompaña al autor y al texto, y del director editorial, que fija la línea, el presupuesto y las prioridades. Un ejemplo: un director que decide cerrar una colección porque no cumple objetivos mientras el editor defiende un título. Cuesta equilibrar criterio literario y viabilidad económica. Se conecta con Líneas y colecciones editoriales, con Catálogo: planificación y rotación y con la parte 38, Dirección y gerencia editorial.
 
-**Evidencia:** Descripción del puesto con responsabilidades, decisiones y entregas habituales. · [Abrir la clase →](../classes/0461/README.md)
+**Evidencia:** Descripción del puesto con responsabilidades, decisiones y entregas habituales. · [Abrir la clase →](../classes/21/04/README.md)
 
 ### 05. Editor de adquisiciones y comité de lectura
 
 ¿Cómo se decide qué manuscritos entran al catálogo? La clase presenta al editor de adquisiciones, que busca y evalúa títulos, y al comité de lectura, que contrasta criterios mediante informes y votación. Un ejemplo: tres lectores dan dictámenes distintos sobre una novela y el comité pide una segunda lectura. Cuesta fundamentar un juicio con criterios y no con gusto. Se conecta con Recepción de manuscritos y comité, con Agente literario y con la parte 5, Lectura crítica y comprensión, de donde proviene la técnica de dictamen.
 
-**Evidencia:** Informe de lectura de un manuscrito con criterios y recomendación razonada. · [Abrir la clase →](../classes/0462/README.md)
+**Evidencia:** Informe de lectura de un manuscrito con criterios y recomendación razonada. · [Abrir la clase →](../classes/21/05/README.md)
 
 ### 06. Editor de producción y gestor de proyectos
 
 ¿Quién hace que el libro llegue a tiempo y con la calidad pactada? La clase presenta al responsable de producción: pide presupuestos, coordina corrección, diseño e imprenta, vigila plazos y costes y controla las pruebas. Un ejemplo: la imprenta avisa de un retraso de papel y el responsable reordena el calendario. Cuesta mantener la coordinación cuando hay muchos libros en paralelo. Se conecta con Calendario de producción, con Dossier de producción de la parte 20 y con la parte 25, Tipografía, diseño y producción física.
 
-**Evidencia:** Hoja de seguimiento de producción de un título con hitos, costes y responsables. · [Abrir la clase →](../classes/0463/README.md)
+**Evidencia:** Hoja de seguimiento de producción de un título con hitos, costes y responsables. · [Abrir la clase →](../classes/21/06/README.md)
 
 ### 07. Corrector y revisor
 
 ¿Qué aporta quien revisa el texto dentro de la editorial y qué límites tiene? La clase distingue al corrector de estilo, al ortotipográfico y al de pruebas, y muestra cómo se integran al flujo con hoja de estilo y consulta al autor. Un ejemplo: el corrector detecta una cronología inconsistente y la devuelve como duda, sin reescribir. Cuesta intervenir lo necesario sin invadir la voz del autor. Se conecta con la parte 19, Corrección y edición profesional, y con Editor de producción y gestor de proyectos.
 
-**Evidencia:** Ficha del puesto con ejemplo de duda planteada al autor y registro de cambios. · [Abrir la clase →](../classes/0464/README.md)
+**Evidencia:** Ficha del puesto con ejemplo de duda planteada al autor y registro de cambios. · [Abrir la clase →](../classes/21/07/README.md)
 
 ### 08. Diseñador/a editorial y maquetador/a
 
 ¿Quién da forma visual al libro y a la colección? La clase explica el trabajo de diseño de cubiertas, de interiores y de identidad de colección, y el de maquetación, que aplica el diseño a cada título con estilos y plantillas. Un ejemplo: una colección con una misma retícula y un esquema de color que la hace reconocible en la mesa de novedades. Cuesta distinguir creatividad de consistencia. Se conecta con Diseño de cubierta y Maquetación: mancha, márgenes y retícula de la parte 20, y con la parte 25.
 
-**Evidencia:** Resumen del encargo de diseño de una colección con elementos fijos y variables. · [Abrir la clase →](../classes/0465/README.md)
+**Evidencia:** Resumen del encargo de diseño de una colección con elementos fijos y variables. · [Abrir la clase →](../classes/21/08/README.md)
 
 ### 09. Ilustrador/a y portadista
 
 ¿Cómo se trabaja con quien crea las imágenes del libro? La clase trata el encargo de ilustración y de portada: briefing, referencias, boceto, rondas de cambio, formato de entrega y cesión de derechos, que depende de la ley aplicable. Un ejemplo: una ilustradora entrega tres bocetos, el editor elige uno y se pacta qué usos autoriza el contrato. Cuesta pactar por escrito el alcance de la cesión. Se conecta con Ilustraciones, figuras y permisos y Cubierta: briefing con el diseñador, de la parte 20, y con la parte 36.
 
-**Evidencia:** Encargo de ilustración por escrito con alcance, plazos, rondas y cesión. · [Abrir la clase →](../classes/0466/README.md)
+**Evidencia:** Encargo de ilustración por escrito con alcance, plazos, rondas y cesión. · [Abrir la clase →](../classes/21/09/README.md)
 
 ### 10. Agente literario
 
 ¿Qué hace un agente y por qué algunas editoriales solo reciben manuscritos por su vía? La clase explica su función: evaluar, preparar y ofrecer obras, negociar contratos y vender derechos, normalmente a cambio de un porcentaje; verificar siempre las condiciones concretas. Un ejemplo: un agente que prepara una propuesta y la envía a tres editoriales a la vez. Cuesta saber que su modelo varía por país y mercado. Se conecta con Editor de adquisiciones y comité de lectura y con la parte 22, Autor profesional y negocio, en Agentes: cómo buscarlos y qué ofrecen.
 
-**Evidencia:** Esquema de lo que hace un agente, qué cobra y qué ofrece a cada parte. · [Abrir la clase →](../classes/0467/README.md)
+**Evidencia:** Esquema de lo que hace un agente, qué cobra y qué ofrece a cada parte. · [Abrir la clase →](../classes/21/10/README.md)
 
 ### 11. Traductor/a literario
 
 ¿Qué papel cumple la persona que lleva una obra a otro idioma dentro de la editorial? La clase trata el encargo, la tarifa o el pago por palabra o por página según el pacto, los derechos del traductor, la consulta de dudas y la revisión conjunta. Un ejemplo: un traductor y un editor discuten cómo verter un juego de palabras sin perder el sentido. Cuesta reconocer la traducción como autoría y no como trámite. Se conecta con la parte 31, Localización, traducción e internacionalización, y con Responsable de derechos.
 
-**Evidencia:** Hoja de encargo de traducción con alcance, plazos, derechos y gestión de dudas. · [Abrir la clase →](../classes/0468/README.md)
+**Evidencia:** Hoja de encargo de traducción con alcance, plazos, derechos y gestión de dudas. · [Abrir la clase →](../classes/21/11/README.md)
 
 ### 12. Responsable de derechos
 
 ¿Quién compra, vende y controla los derechos de las obras? La clase explica la gestión de derechos de traducción, de adaptaciones y de formatos, el seguimiento de contratos, plazos y reversiones, y la relación con agentes y ferias. Un ejemplo: la editorial vende los derechos de traducción de un título a otro país con una duración limitada. Cuesta llevar el control de qué derechos están disponibles y cuáles no. Se conecta con Contrato de edición, con la parte 36, Propiedad intelectual y derechos, y con Derechos y licencias subsidiarias, de la parte 22.
 
-**Evidencia:** Registro de derechos de tres títulos con territorio, idioma, plazo y estado. · [Abrir la clase →](../classes/0469/README.md)
+**Evidencia:** Registro de derechos de tres títulos con territorio, idioma, plazo y estado. · [Abrir la clase →](../classes/21/12/README.md)
 
 ### 13. Responsable de marketing y comunicación
 
 ¿Quién diseña cómo se da a conocer un libro? La clase presenta la planificación de lanzamiento: público objetivo, mensaje, materiales, calendario y medición, y la coordinación con ventas, prensa y redes. Un ejemplo: un plan de lanzamiento de un ensayo que comienza meses antes con materiales para libreros. Cuesta medir resultados sin prometer cifras. Se conecta con Responsable de ventas y distribución, con Prensa y relaciones públicas y con la parte 40, Marketing del libro y comunidad.
 
-**Evidencia:** Plan de lanzamiento de un título con público, mensajes, acciones y calendario. · [Abrir la clase →](../classes/0470/README.md)
+**Evidencia:** Plan de lanzamiento de un título con público, mensajes, acciones y calendario. · [Abrir la clase →](../classes/21/13/README.md)
 
 ### 14. Responsable de ventas y distribución
 
 ¿Cómo llega el libro a las librerías y qué se negocia? La clase explica la labor del equipo comercial: presentación de novedades a libreros, descuentos, condiciones de devolución, reposición y relación con el distribuidor. Un ejemplo: un vendedor decide qué títulos destacar en una reunión con una cadena de librerías. Cuesta entender que las condiciones comerciales cambian según el canal y el país. Se conecta con la parte 39, Cadena de suministro, distribución y ventas, y con Responsable de metadatos.
 
-**Evidencia:** Ficha comercial de un título con canales, condiciones y argumentos de venta. · [Abrir la clase →](../classes/0471/README.md)
+**Evidencia:** Ficha comercial de un título con canales, condiciones y argumentos de venta. · [Abrir la clase →](../classes/21/14/README.md)
 
 ### 15. Prensa y relaciones públicas
 
 ¿Cómo se consigue que un libro aparezca en medios y eventos? La clase trata el dossier de prensa, la nota de prensa, el envío de ejemplares, las entrevistas y la gestión de presentaciones, con el trato honesto hacia periodistas. Un ejemplo: una nota de prensa de una sola página con un dato noticioso en el primer párrafo. Cuesta ofrecer algo útil al periodista y no solo pedir espacio. Se conecta con Responsable de marketing y comunicación, con la parte 11, Periodismo, y con Reseñas, prensa y reputación, de la parte 22.
 
-**Evidencia:** Nota de prensa y lista de medios para un título, con enfoque por medio. · [Abrir la clase →](../classes/0472/README.md)
+**Evidencia:** Nota de prensa y lista de medios para un título, con enfoque por medio. · [Abrir la clase →](../classes/21/15/README.md)
 
 ### 16. Community manager editorial
 
 ¿Quién conversa con los lectores en nombre del sello? La clase describe el trabajo en redes y boletines: calendario de contenidos, tono, moderación, atención a lectores y coordinación con autores. Un ejemplo: una serie de publicaciones sobre el proceso de un libro que atrae a lectores antes del lanzamiento. Cuesta mantener una voz coherente sin dejar de ser útil. Se conecta con Responsable de marketing y comunicación, con la parte 40, Marketing del libro y comunidad, y con Relación con lectores y comunidad, de la parte 22.
 
-**Evidencia:** Calendario de contenidos de un mes con tono, formatos y reglas de moderación. · [Abrir la clase →](../classes/0473/README.md)
+**Evidencia:** Calendario de contenidos de un mes con tono, formatos y reglas de moderación. · [Abrir la clase →](../classes/21/16/README.md)
 
 ### 17. Responsable de metadatos
 
 ¿Quién se asegura de que el libro esté bien descrito en todos los catálogos? La clase presenta las tareas: mantener la ficha, las categorías, las palabras clave, los identificadores y los envíos a distribuidores y tiendas, con control de calidad. Un ejemplo: corregir un subtítulo que difiere entre dos tiendas y que impide que se agrupen las ediciones. Cuesta mantener la coherencia cuando hay muchos canales. Se conecta con Ficha del libro y metadatos, de la parte 20, y con la parte 27, Metadatos, identificadores y descubribilidad.
 
-**Evidencia:** Hoja de metadatos de un título validada contra la ficha oficial. · [Abrir la clase →](../classes/0474/README.md)
+**Evidencia:** Hoja de metadatos de un título validada contra la ficha oficial. · [Abrir la clase →](../classes/21/17/README.md)
 
 ### 18. Bibliotecario/a editorial y documentalista
 
 ¿Quién conserva y organiza la memoria de la editorial? La clase trata el archivo de originales, contratos, pruebas y materiales gráficos, la catalogación del fondo propio, la consulta de fuentes para los editores y la preservación digital. Un ejemplo: localizar la versión definitiva de un título descatalogado para reeditarlo. Cuesta documentar mientras se trabaja y no cuando se necesita. Se conecta con la parte 30, Bibliotecología, catalogación y preservación, y con la parte 33, Investigación y documentación.
 
-**Evidencia:** Plan de archivo editorial con estructura de carpetas, nombres y copias de seguridad. · [Abrir la clase →](../classes/0475/README.md)
+**Evidencia:** Plan de archivo editorial con estructura de carpetas, nombres y copias de seguridad. · [Abrir la clase →](../classes/21/18/README.md)
 
 ### 19. Líneas y colecciones editoriales
 
 ¿Cómo se agrupan los libros para que el lector los reconozca? La clase explica qué es una línea, una colección y un sello, cómo se define su criterio de contenido y de diseño, y cómo se decide abrir o cerrar una. Un ejemplo: una colección de narrativa breve con formato, precio y estilo gráfico comunes. Cuesta delimitar el criterio sin hacerlo tan estrecho que falten títulos. Se conecta con Editor/a y director/a editorial, con Catálogo: planificación y rotación y con Edición de colecciones y series.
 
-**Evidencia:** Definición de una colección con criterio, público, formato y reglas de entrada. · [Abrir la clase →](../classes/0476/README.md)
+**Evidencia:** Definición de una colección con criterio, público, formato y reglas de entrada. · [Abrir la clase →](../classes/21/19/README.md)
 
 ### 20. Catálogo: planificación y rotación
 
 ¿Cómo se decide cuántos libros publicar, cuándo y cuáles mantener vivos? La clase trata la planificación por temporadas, el equilibrio entre novedades y fondo, la rotación, las reimpresiones y el descatalogado. Un ejemplo: una editorial que concentra todas sus novedades en septiembre y satura a su equipo y a las librerías. Cuesta decidir con datos y no con entusiasmo. Se conecta con Líneas y colecciones editoriales, con Calendario de producción y con la parte 42, Datos, analítica y economía editorial.
 
-**Evidencia:** Plan de catálogo de dos temporadas con novedades, fondo y criterios de rotación. · [Abrir la clase →](../classes/0477/README.md)
+**Evidencia:** Plan de catálogo de dos temporadas con novedades, fondo y criterios de rotación. · [Abrir la clase →](../classes/21/20/README.md)
 
 ### 21. Recepción de manuscritos y comité
 
 ¿Cómo se gestiona la llegada de originales? La clase describe el circuito: convocatoria o recepción, registro, primera lectura, informes, comité, decisión y respuesta al autor. Un ejemplo: una editorial que responde a cada envío con un plazo claro y un criterio, aunque la respuesta sea negativa. Cuesta responder con respeto y sin prometer lo que no se puede cumplir. Se conecta con Editor de adquisiciones y comité de lectura, con Propuesta de libro y carta a editoriales de la parte 22 y con el Contrato de edición.
 
-**Evidencia:** Protocolo de recepción de originales con plazos, formularios y modelo de respuesta. · [Abrir la clase →](../classes/0478/README.md)
+**Evidencia:** Protocolo de recepción de originales con plazos, formularios y modelo de respuesta. · [Abrir la clase →](../classes/21/21/README.md)
 
 ### 22. Contrato de edición
 
 ¿Qué se pacta entre autor y editorial cuando se acepta un libro? La clase lee un contrato tipo: objeto, derechos cedidos, territorio, duración, formatos, anticipo, porcentajes, obligaciones de publicar, reversión y rescisión. Un ejemplo: subrayar tres cláusulas que cambian mucho el valor del acuerdo y formular preguntas. Cuesta leer con atención lo que parece estándar. Lo jurídico depende de la ley aplicable y esto no es asesoría legal. Se conecta con Contratos: cláusulas clave, de la parte 22, y con la parte 36.
 
-**Evidencia:** Contrato modelo anotado con cláusulas clave y preguntas para un profesional. · [Abrir la clase →](../classes/0479/README.md)
+**Evidencia:** Contrato modelo anotado con cláusulas clave y preguntas para un profesional. · [Abrir la clase →](../classes/21/22/README.md)
 
 ### 23. Anticipos, regalías y liquidaciones
 
 ¿Cómo se paga al autor y cómo se comprueba? La clase explica el anticipo como pago a cuenta de regalías, el porcentaje sobre precio de venta o ingreso neto según el pacto, las reservas por devoluciones y el informe periódico de liquidación. Un ejemplo: una liquidación semestral donde el anticipo aún no se ha recuperado y no se debe nada adicional. Cuesta leer las liquidaciones, que usan términos como ejemplares vendidos, devueltos y en reserva. Se conecta con Contrato de edición y con Anticipos y flujo de caja, de la parte 22.
 
-**Evidencia:** Liquidación simulada con ventas, devoluciones, reserva y saldo, con cálculo comentado. · [Abrir la clase →](../classes/0480/README.md)
+**Evidencia:** Liquidación simulada con ventas, devoluciones, reserva y saldo, con cálculo comentado. · [Abrir la clase →](../classes/21/23/README.md)
 
 ### 24. Calendario de producción
 
 ¿Qué pasos y plazos llevan un libro de la aceptación a la librería? La clase construye un calendario hacia atrás desde la fecha de salida: cierre de texto, corrección, maqueta, pruebas, cubierta, imprenta, distribución y lanzamiento, con márgenes de seguridad. Un ejemplo: un retraso de dos semanas en corrección que desplaza todo el calendario. Cuesta estimar plazos reales y proteger los de revisión. Se conecta con Editor de producción y gestor de proyectos y con Dossier de producción de la parte 20.
 
-**Evidencia:** Calendario retroactivo de un título con hitos, responsables y márgenes. · [Abrir la clase →](../classes/0481/README.md)
+**Evidencia:** Calendario retroactivo de un título con hitos, responsables y márgenes. · [Abrir la clase →](../classes/21/24/README.md)
 
 ### 25. Edición de colecciones y series
 
 ¿Qué cambia al editar un conjunto de libros y no un título aislado? La clase trata la coherencia entre volúmenes, la numeración, la reedición de obras completas, la gestión de autores múltiples y la continuidad de diseño. Un ejemplo: una serie de ensayos breves con la misma estructura de capítulos y un prólogo común. Cuesta mantener criterio y calendario cuando un volumen se retrasa. Se conecta con Líneas y colecciones editoriales, con Edición de coediciones y con la parte 29, Revistas y publicaciones seriadas.
 
-**Evidencia:** Manual de serie con reglas de diseño, estructura, numeración y calendario. · [Abrir la clase →](../classes/0482/README.md)
+**Evidencia:** Manual de serie con reglas de diseño, estructura, numeración y calendario. · [Abrir la clase →](../classes/21/25/README.md)
 
 ### 26. Edición de coediciones
 
 ¿Cómo se publica un libro entre dos o más editoriales? La clase explica los motivos, como compartir costes o llegar a otros mercados, y lo que debe quedar escrito: reparto de costes, ingresos, derechos, identificadores, créditos y responsable de cada tarea. Un ejemplo: dos sellos de países distintos que imprimen una edición común con portadas propias. Cuesta definir quién decide en caso de desacuerdo. Se conecta con Contrato de edición, con Responsable de derechos y con la parte 31, Localización, traducción e internacionalización.
 
-**Evidencia:** Acuerdo de coedición modelo con reparto de tareas, costes, derechos y créditos. · [Abrir la clase →](../classes/0483/README.md)
+**Evidencia:** Acuerdo de coedición modelo con reparto de tareas, costes, derechos y créditos. · [Abrir la clase →](../classes/21/26/README.md)
 
 ### 27. Cultura de equipo y comunicación editorial
 
 ¿Cómo trabajan juntas personas con funciones y tiempos distintos? La clase trata reuniones útiles, canales de comunicación, documentación de decisiones, gestión de conflictos entre criterio editorial y comercial, y retroalimentación respetuosa. Un ejemplo: una reunión semanal de veinte minutos que reemplaza una cadena de correos confusos. Cuesta que las decisiones queden escritas. Se conecta con Organigrama editorial, con la parte 38, Dirección y gerencia editorial, y con Gestión de proyectos editoriales: Notion, Trello, Airtable, de la parte 24.
 
-**Evidencia:** Guía de comunicación del equipo con canales, reuniones, actas y escalado. · [Abrir la clase →](../classes/0484/README.md)
+**Evidencia:** Guía de comunicación del equipo con canales, reuniones, actas y escalado. · [Abrir la clase →](../classes/21/27/README.md)
 
 ### 28. Proyecto: plan de colección editorial
 
 Esta clase integra el bloque. Se entrega un plan de colección: definición y público, criterio de selección, tres títulos candidatos con ficha, organigrama mínimo con cargos asignados, calendario de producción de un año, presupuesto simple, modelo de contrato resumido y plan de lanzamiento de un título. Criterio de aceptación: las piezas son coherentes entre sí, cada decisión se justifica por escrito, los cálculos se pueden repetir y se declara cualquier uso de IA. Lo que suele costar es cuadrar dinero, tiempo y criterio editorial. Reúne las clases de Panorama de la industria editorial a Cultura de equipo y comunicación editorial.
 
-**Evidencia:** Plan de colección con criterio, tres fichas, calendario, presupuesto, contrato y lanzamiento. · [Abrir la clase →](../classes/0485/README.md)
+**Evidencia:** Plan de colección con criterio, tres fichas, calendario, presupuesto, contrato y lanzamiento. · [Abrir la clase →](../classes/21/28/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

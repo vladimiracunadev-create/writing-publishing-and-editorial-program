@@ -81,14 +81,14 @@
 
 Clases recomendadas:
 
-- [0946 · Qué es la crítica literaria](../classes/0946/README.md)
-- [0947 · Teoría literaria: panorama](../classes/0947/README.md)
-- [0958 · Intertextualidad y teoría del canon](../classes/0958/README.md)
-- [0961 · Escribir una reseña](../classes/0961/README.md)
-- [0962 · Escribir un ensayo crítico](../classes/0962/README.md)
-- [0261 · Reseña de libro](../classes/0261/README.md)
-- [0252 · Periodismo cultural y reseña](../classes/0252/README.md)
-- [0963 · Proyecto: lectura crítica de una obra con marco teórico](../classes/0963/README.md)
+- [43.01 · Qué es la crítica literaria](../classes/43/01/README.md)
+- [43.02 · Teoría literaria: panorama](../classes/43/02/README.md)
+- [43.13 · Intertextualidad y teoría del canon](../classes/43/13/README.md)
+- [43.16 · Escribir una reseña](../classes/43/16/README.md)
+- [43.17 · Escribir un ensayo crítico](../classes/43/17/README.md)
+- [12.08 · Reseña de libro](../classes/12/08/README.md)
+- [11.21 · Periodismo cultural y reseña](../classes/11/21/README.md)
+- [43.18 · Proyecto: lectura crítica de una obra con marco teórico](../classes/43/18/README.md)
 
 ## 👥 Roles relacionados
 

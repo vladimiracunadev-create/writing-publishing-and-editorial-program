@@ -11,7 +11,7 @@
 ## Dónde se edita cada cosa
 | Quieres cambiar… | Edita | Luego |
 |---|---|---|
-| Una clase nueva, un título o el orden | `scripts/curriculum_source.py` | `python3 scripts/build_curriculum.py` |
+| Una clase nueva o el orden | `scripts/curriculum_source.py` y `data/partes/NN.json` | `python3 scripts/renumerar.py` y luego `python3 scripts/build_curriculum.py` |
 | Un rol (ficha) | `roles/<slug>.md`; catálogo en `data/roles.json` | `python3 scripts/audit.py` |
 | Las partes que recorre una ruta | `data/paths.json` | `python3 scripts/build_curriculum.py` |
 | Una pregunta de autoevaluación | `autoevaluaciones/preguntas.json` | `python3 scripts/audit.py` |
@@ -19,9 +19,17 @@
 
 > No edites a mano `classes/`, `partes/`, `data/curriculum.*`, `data/manifest.json`, `docs/syllabus.md`, `docs/PROGRAMA-MAESTRO.md`, `roles/README.md` ni `paths/README.md`: se regeneran. El CI falla si hay diferencias sin regenerar.
 
+## Numeración
+Cada bloque numera sus clases desde 01, sin cantidad fija. Una clase se cita como **bloque.clase** (`07.34`), vive en `classes/07/34/` y, si está desarrollada, su fuente es `data/clases/07/34.md`.
+
+- Añadir, insertar o mover clases dentro de un bloque solo cambia la numeración de ese bloque. `scripts/renumerar.py` mueve los archivos y actualiza las citas; ejecútalo **antes** de regenerar.
+- Un bloque nuevo se agrega al final, para no alterar los demás.
+- Para cambiar un título, actualiza a la vez `data/curriculum.json` y `data/partes/NN.json`: el título identifica la clase al renumerar.
+- Escribe las citas como «clase BB.CC» o con un enlace cuyo texto empiece por BB.CC, para que la herramienta las reconozca.
+
 ## Flujo
 1. Abre un *issue* (usa las plantillas) o comenta uno existente.
-2. Haz un *fork* y crea una rama: `git checkout -b mejora/clase-123`.
+2. Haz un *fork* y crea una rama: `git checkout -b mejora/clase-07-34`.
 3. Cambia lo mínimo necesario y ejecuta la auditoría:
    ```bash
    python3 scripts/audit.py
@@ -33,7 +41,7 @@
 - **No copiar** textos con derechos: se estudian mecanismos, no se reproducen voces ni obras.
 - **Mantener la estructura** de cada clase (propósito, resultados, taller, errores, ejercicios, evidencia, evaluación).
 - **Declarar el uso de IA** (herramienta, propósito, verificación humana, decisión final).
-- Español claro; no renumerar clases ni romper enlaces.
+- Español claro; no dejar numeraciones ni enlaces desactualizados.
 
 ## Licencia de las contribuciones
 El contenido aportado se licencia bajo [CC BY-NC-SA 4.0](LICENSE-CONTENT.md); el código, bajo [MIT](LICENSE).

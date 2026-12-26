@@ -76,13 +76,13 @@ La tipografía es la interfaz del libro. Un texto mal compuesto cansa, hace perd
 - [Parte 25 · Tipografía, diseño y producción física](../partes/25-tipografia-diseno-y-produccion-fisica.md).
 - [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md), para la ortotipografía del corrector.
 - Clases recomendadas:
-  - [0560 · Anatomía de la letra y familias tipográficas](../classes/0560/README.md)
-  - [0562 · Legibilidad y lectura continua](../classes/0562/README.md)
-  - [0564 · Espaciado: interletra, interlínea, justificación](../classes/0564/README.md)
-  - [0565 · Retícula, mancha y márgenes](../classes/0565/README.md)
-  - [0566 · Jerarquías y estilos de párrafo](../classes/0566/README.md)
-  - [0418 · Tipografía para correctores: comillas, rayas, espacios](../classes/0418/README.md)
-  - [0446 · Jerarquía tipográfica interior](../classes/0446/README.md)
+  - [25.01 · Anatomía de la letra y familias tipográficas](../classes/25/01/README.md)
+  - [25.03 · Legibilidad y lectura continua](../classes/25/03/README.md)
+  - [25.05 · Espaciado: interletra, interlínea, justificación](../classes/25/05/README.md)
+  - [25.06 · Retícula, mancha y márgenes](../classes/25/06/README.md)
+  - [25.07 · Jerarquías y estilos de párrafo](../classes/25/07/README.md)
+  - [19.20 · Tipografía para correctores: comillas, rayas, espacios](../classes/19/20/README.md)
+  - [20.12 · Jerarquía tipográfica interior](../classes/20/12/README.md)
 
 ## 👥 Roles relacionados
 

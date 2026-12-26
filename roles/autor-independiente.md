@@ -43,15 +43,15 @@ Existen modelos variados: publicación en exclusiva con una tienda, distribució
 
 ## 📦 Entregables y evidencias
 
-- Manuscrito final revisado por edición de desarrollo y corrección (ver clase [0436](../classes/0436/README.md)).
-- Archivos finales: EPUB validado, PDF de interior y PDF de cubierta para impresión (clases [0512](../classes/0512/README.md) y [0451](../classes/0451/README.md)).
-- Ficha de metadatos completa con descripción, categorías y palabras clave (clase [0513](../classes/0513/README.md)).
-- ISBN asignados por formato y registro de ediciones (clase [0511](../classes/0511/README.md)).
-- Prueba física y lista de verificación final (clases [0523](../classes/0523/README.md) y [0456](../classes/0456/README.md)).
-- Plan de lanzamiento con calendario, prelectores y reseñas (clases [0886](../classes/0886/README.md) y [0894](../classes/0894/README.md)).
-- Hoja de costos, precios y regalías esperadas (clase [0514](../classes/0514/README.md)).
+- Manuscrito final revisado por edición de desarrollo y corrección (ver clase [20.02](../classes/20/02/README.md)).
+- Archivos finales: EPUB validado, PDF de interior y PDF de cubierta para impresión (clases [23.07](../classes/23/07/README.md) y [20.17](../classes/20/17/README.md)).
+- Ficha de metadatos completa con descripción, categorías y palabras clave (clase [23.08](../classes/23/08/README.md)).
+- ISBN asignados por formato y registro de ediciones (clase [23.06](../classes/23/06/README.md)).
+- Prueba física y lista de verificación final (clases [23.18](../classes/23/18/README.md) y [20.22](../classes/20/22/README.md)).
+- Plan de lanzamiento con calendario, prelectores y reseñas (clases [40.07](../classes/40/07/README.md) y [40.15](../classes/40/15/README.md)).
+- Hoja de costos, precios y regalías esperadas (clase [23.09](../classes/23/09/README.md)).
 - Sitio web o página de autor y lista de correo.
-- Plan de carrera a cinco años (clase [0505](../classes/0505/README.md)).
+- Plan de carrera a cinco años (clase [22.20](../classes/22/20/README.md)).
 
 ## 🧩 Competencias y herramientas
 
@@ -88,31 +88,31 @@ Existen modelos variados: publicación en exclusiva con una tienda, distribució
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 22 · Autor profesional y negocio](../classes/0486/README.md)**
-  - [0486 · El autor como profesional](../classes/0486/README.md)
-  - [0487 · Marca de autor y posicionamiento](../classes/0487/README.md)
-  - [0493 · Ingresos del autor: regalías, becas, talleres, charlas](../classes/0493/README.md)
-  - [0494 · Fiscalidad del autor](../classes/0494/README.md)
-  - [0500 · Seudónimos y múltiples marcas](../classes/0500/README.md)
-  - [0503 · Autor híbrido: tradicional y autopublicado](../classes/0503/README.md)
-- **[Parte 23 · Autopublicación y plataformas online](../classes/0506/README.md)**
-  - [0506 · Autopublicación: panorama y decisiones](../classes/0506/README.md)
-  - [0507 · Amazon KDP: flujo, políticas, ventajas y desventajas](../classes/0507/README.md)
-  - [0511 · ISBN, ASIN, sello y ediciones](../classes/0511/README.md)
-  - [0525 · Comparativa de plataformas](../classes/0525/README.md)
-  - [0529 · Auditoría prepublicación](../classes/0529/README.md)
-  - [0530 · Proyecto de autopublicación](../classes/0530/README.md)
-- **[Parte 40 · Marketing del libro y comunidad](../classes/0880/README.md)**
-  - [0880 · Marketing editorial: principios](../classes/0880/README.md)
-  - [0883 · Sinopsis, solapas y textos de venta](../classes/0883/README.md)
-  - [0886 · Lanzamiento: calendario y plan](../classes/0886/README.md)
-  - [0891 · Newsletter y marketing de correo](../classes/0891/README.md)
-  - [0903 · Ética del marketing: reseñas falsas y manipulación](../classes/0903/README.md)
-- **[Parte 20 · Construcción integral de un libro](../classes/0435/README.md)**
-  - [0435 · Anatomía del libro: partes y paratextos](../classes/0435/README.md)
-  - [0454 · ISBN y depósito legal](../classes/0454/README.md)
-  - [0456 · Lista de verificación final antes de publicar](../classes/0456/README.md)
-  - [0457 · Proyecto: maqueta completa de un libro](../classes/0457/README.md)
+- **[Parte 22 · Autor profesional y negocio](../classes/22/01/README.md)**
+  - [22.01 · El autor como profesional](../classes/22/01/README.md)
+  - [22.02 · Marca de autor y posicionamiento](../classes/22/02/README.md)
+  - [22.08 · Ingresos del autor: regalías, becas, talleres, charlas](../classes/22/08/README.md)
+  - [22.09 · Fiscalidad del autor](../classes/22/09/README.md)
+  - [22.15 · Seudónimos y múltiples marcas](../classes/22/15/README.md)
+  - [22.18 · Autor híbrido: tradicional y autopublicado](../classes/22/18/README.md)
+- **[Parte 23 · Autopublicación y plataformas online](../classes/23/01/README.md)**
+  - [23.01 · Autopublicación: panorama y decisiones](../classes/23/01/README.md)
+  - [23.02 · Amazon KDP: flujo, políticas, ventajas y desventajas](../classes/23/02/README.md)
+  - [23.06 · ISBN, ASIN, sello y ediciones](../classes/23/06/README.md)
+  - [23.20 · Comparativa de plataformas](../classes/23/20/README.md)
+  - [23.24 · Auditoría prepublicación](../classes/23/24/README.md)
+  - [23.25 · Proyecto de autopublicación](../classes/23/25/README.md)
+- **[Parte 40 · Marketing del libro y comunidad](../classes/40/01/README.md)**
+  - [40.01 · Marketing editorial: principios](../classes/40/01/README.md)
+  - [40.04 · Sinopsis, solapas y textos de venta](../classes/40/04/README.md)
+  - [40.07 · Lanzamiento: calendario y plan](../classes/40/07/README.md)
+  - [40.12 · Newsletter y marketing de correo](../classes/40/12/README.md)
+  - [40.24 · Ética del marketing: reseñas falsas y manipulación](../classes/40/24/README.md)
+- **[Parte 20 · Construcción integral de un libro](../classes/20/01/README.md)**
+  - [20.01 · Anatomía del libro: partes y paratextos](../classes/20/01/README.md)
+  - [20.20 · ISBN y depósito legal](../classes/20/20/README.md)
+  - [20.22 · Lista de verificación final antes de publicar](../classes/20/22/README.md)
+  - [20.23 · Proyecto: maqueta completa de un libro](../classes/20/23/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -128,18 +128,18 @@ Existen modelos variados: publicación en exclusiva con una tienda, distribució
 - **Modalidades:** trabajo remoto y flexible, con picos en producción y lanzamiento; exige autogestión del tiempo.
 - **Remuneración:** regalías de plataformas (porcentaje del precio de venta tras costos de impresión o comisiones), ventas directas, suscripciones o entregas por plataformas de lectura, mecenazgo, talleres y charlas, derechos subsidiarios.
 - **Contratación:** contratos de servicios con editores freelance, correctores y diseñadores (tarifa por palabra, por página o por proyecto); términos y condiciones de cada plataforma; licencias de uso de imágenes y fuentes.
-- **Obligaciones:** inscripción de actividad, facturación o boletas, retenciones de plataformas extranjeras e impuestos según país (clases [0494](../classes/0494/README.md) y [0527](../classes/0527/README.md)).
+- **Obligaciones:** inscripción de actividad, facturación o boletas, retenciones de plataformas extranjeras e impuestos según país (clases [22.09](../classes/22/09/README.md) y [23.22](../classes/23/22/README.md)).
 - **Riesgo:** el capital de producción y marketing recae en el autor.
 
 ## ⚠️ Errores frecuentes, riesgos éticos y legales
 
 - Publicar sin edición ni corrección; portadas genéricas que no corresponden al género.
-- Metadatos pobres o engañosos; categorías y palabras clave mal elegidas ([0513](../classes/0513/README.md) y [0620](../classes/0620/README.md)).
-- Reseñas falsas, intercambios de reseñas o manipulación de ranking ([0903](../classes/0903/README.md) y [0528](../classes/0528/README.md)).
-- Incumplir políticas de plataformas sobre contenido generado por IA ([0732](../classes/0732/README.md)).
-- Usar imágenes, fuentes o música sin licencia ([0808](../classes/0808/README.md)).
+- Metadatos pobres o engañosos; categorías y palabras clave mal elegidas ([23.08](../classes/23/08/README.md) y [27.15](../classes/27/15/README.md)).
+- Reseñas falsas, intercambios de reseñas o manipulación de ranking ([40.24](../classes/40/24/README.md) y [23.23](../classes/23/23/README.md)).
+- Incumplir políticas de plataformas sobre contenido generado por IA ([32.17](../classes/32/17/README.md)).
+- Usar imágenes, fuentes o música sin licencia ([36.13](../classes/36/13/README.md)).
 - Firmar con servicios de "publicación asistida" de coste elevado y condiciones abusivas.
-- No registrar ISBN propios ni conservar archivos fuente y copias de seguridad ([0558](../classes/0558/README.md)).
+- No registrar ISBN propios ni conservar archivos fuente y copias de seguridad ([24.28](../classes/24/28/README.md)).
 - Descuidar impuestos y retenciones.
 
 ## ✅ Señales de que estás listo/a

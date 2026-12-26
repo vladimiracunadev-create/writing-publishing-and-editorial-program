@@ -62,26 +62,26 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0486 · El autor como profesional](../classes/0486/README.md) | Declaración escrita de metas profesionales con definición propia de éxito y plazos. | ✅ desarrollada |
-| 2 | [0487 · Marca de autor y posicionamiento](../classes/0487/README.md) | Declaración de marca de autor con frase de posicionamiento, público y tres referentes. | ✅ desarrollada |
-| 3 | [0488 · Plataforma de autor: sitio, boletín y redes](../classes/0488/README.md) | Plan mínimo de plataforma con sitio, boletín y una red, con calendario mensual. | ✅ desarrollada |
-| 4 | [0489 · Propuesta de libro y carta a editoriales](../classes/0489/README.md) | Propuesta completa con sinopsis, esquema, muestra y carta adaptada a una editorial. | ✅ desarrollada |
-| 5 | [0490 · Agentes: cómo buscarlos y qué ofrecen](../classes/0490/README.md) | Lista comparada de tres agencias con criterios, señales de alerta y carta de consulta. | ✅ desarrollada |
-| 6 | [0491 · Contratos: cláusulas clave](../classes/0491/README.md) | Tabla de cláusulas clave de un contrato modelo con riesgos y preguntas al profesional. | ✅ desarrollada |
-| 7 | [0492 · Derechos y licencias subsidiarias](../classes/0492/README.md) | Inventario de derechos de una obra con estado, titular, territorio y plazo. | ✅ desarrollada |
-| 8 | [0493 · Ingresos del autor: regalías, becas, talleres, charlas](../classes/0493/README.md) | Mapa personal de fuentes de ingreso con tipo, frecuencia y riesgo de cada una. | ✅ desarrollada |
-| 9 | [0494 · Fiscalidad del autor](../classes/0494/README.md) | Carpeta de registro fiscal con modelo de factura y lista de preguntas para un asesor. | ✅ desarrollada |
-| 10 | [0495 · Anticipos y flujo de caja](../classes/0495/README.md) | Hoja de flujo de caja a doce meses con ingresos seguros, probables y gastos. | ✅ desarrollada |
-| 11 | [0496 · Gestión del tiempo creativo](../classes/0496/README.md) | Semana tipo con bloques de escritura, gestión y descanso, y registro de dos semanas. | ✅ desarrollada |
-| 12 | [0497 · Ferias, festivales y presentaciones](../classes/0497/README.md) | Guion de presentación de diez minutos y lista de materiales para un evento. | ✅ desarrollada |
-| 13 | [0498 · Relación con lectores y comunidad](../classes/0498/README.md) | Plan de comunicación con lectores con canal, frecuencia, tipos de contenido y reglas. | ✅ desarrollada |
-| 14 | [0499 · Reseñas, prensa y reputación](../classes/0499/README.md) | Protocolo de reseñas con solicitud, respuesta a críticas y reglas éticas propias. | ✅ desarrollada |
-| 15 | [0500 · Seudónimos y múltiples marcas](../classes/0500/README.md) | Plan de marcas con razón de cada nombre, cuentas separadas y registro legal. | ✅ desarrollada |
-| 16 | [0501 · Escribir como oficio freelance](../classes/0501/README.md) | Modelo de presupuesto y contrato de servicios con alcance, plazos y revisiones. | ✅ desarrollada |
-| 17 | [0502 · Crowdfunding y mecenazgo](../classes/0502/README.md) | Presupuesto de campaña con costes de recompensas, envíos, comisiones y plan de entrega. | ✅ desarrollada |
-| 18 | [0503 · Autor híbrido: tradicional y autopublicado](../classes/0503/README.md) | Matriz de decisión por obra con vía, razones, riesgos y cláusulas a vigilar. | ✅ desarrollada |
-| 19 | [0504 · Salud, hábitos y sostenibilidad del escritor](../classes/0504/README.md) | Plan personal de hábitos con señales de alerta y a quién acudir. | ✅ desarrollada |
-| 20 | [0505 · Plan de carrera a cinco años](../classes/0505/README.md) | Plan quinquenal con metas, acciones trimestrales, presupuesto, riesgos y revisiones. | ✅ desarrollada |
+| 1 | [22.01 · El autor como profesional](../classes/22/01/README.md) | Declaración escrita de metas profesionales con definición propia de éxito y plazos. | ✅ desarrollada |
+| 2 | [22.02 · Marca de autor y posicionamiento](../classes/22/02/README.md) | Declaración de marca de autor con frase de posicionamiento, público y tres referentes. | ✅ desarrollada |
+| 3 | [22.03 · Plataforma de autor: sitio, boletín y redes](../classes/22/03/README.md) | Plan mínimo de plataforma con sitio, boletín y una red, con calendario mensual. | ✅ desarrollada |
+| 4 | [22.04 · Propuesta de libro y carta a editoriales](../classes/22/04/README.md) | Propuesta completa con sinopsis, esquema, muestra y carta adaptada a una editorial. | ✅ desarrollada |
+| 5 | [22.05 · Agentes: cómo buscarlos y qué ofrecen](../classes/22/05/README.md) | Lista comparada de tres agencias con criterios, señales de alerta y carta de consulta. | ✅ desarrollada |
+| 6 | [22.06 · Contratos: cláusulas clave](../classes/22/06/README.md) | Tabla de cláusulas clave de un contrato modelo con riesgos y preguntas al profesional. | ✅ desarrollada |
+| 7 | [22.07 · Derechos y licencias subsidiarias](../classes/22/07/README.md) | Inventario de derechos de una obra con estado, titular, territorio y plazo. | ✅ desarrollada |
+| 8 | [22.08 · Ingresos del autor: regalías, becas, talleres, charlas](../classes/22/08/README.md) | Mapa personal de fuentes de ingreso con tipo, frecuencia y riesgo de cada una. | ✅ desarrollada |
+| 9 | [22.09 · Fiscalidad del autor](../classes/22/09/README.md) | Carpeta de registro fiscal con modelo de factura y lista de preguntas para un asesor. | ✅ desarrollada |
+| 10 | [22.10 · Anticipos y flujo de caja](../classes/22/10/README.md) | Hoja de flujo de caja a doce meses con ingresos seguros, probables y gastos. | ✅ desarrollada |
+| 11 | [22.11 · Gestión del tiempo creativo](../classes/22/11/README.md) | Semana tipo con bloques de escritura, gestión y descanso, y registro de dos semanas. | ✅ desarrollada |
+| 12 | [22.12 · Ferias, festivales y presentaciones](../classes/22/12/README.md) | Guion de presentación de diez minutos y lista de materiales para un evento. | ✅ desarrollada |
+| 13 | [22.13 · Relación con lectores y comunidad](../classes/22/13/README.md) | Plan de comunicación con lectores con canal, frecuencia, tipos de contenido y reglas. | ✅ desarrollada |
+| 14 | [22.14 · Reseñas, prensa y reputación](../classes/22/14/README.md) | Protocolo de reseñas con solicitud, respuesta a críticas y reglas éticas propias. | ✅ desarrollada |
+| 15 | [22.15 · Seudónimos y múltiples marcas](../classes/22/15/README.md) | Plan de marcas con razón de cada nombre, cuentas separadas y registro legal. | ✅ desarrollada |
+| 16 | [22.16 · Escribir como oficio freelance](../classes/22/16/README.md) | Modelo de presupuesto y contrato de servicios con alcance, plazos y revisiones. | ✅ desarrollada |
+| 17 | [22.17 · Crowdfunding y mecenazgo](../classes/22/17/README.md) | Presupuesto de campaña con costes de recompensas, envíos, comisiones y plan de entrega. | ✅ desarrollada |
+| 18 | [22.18 · Autor híbrido: tradicional y autopublicado](../classes/22/18/README.md) | Matriz de decisión por obra con vía, razones, riesgos y cláusulas a vigilar. | ✅ desarrollada |
+| 19 | [22.19 · Salud, hábitos y sostenibilidad del escritor](../classes/22/19/README.md) | Plan personal de hábitos con señales de alerta y a quién acudir. | ✅ desarrollada |
+| 20 | [22.20 · Plan de carrera a cinco años](../classes/22/20/README.md) | Plan quinquenal con metas, acciones trimestrales, presupuesto, riesgos y revisiones. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
@@ -91,121 +91,121 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Qué cambia cuando alguien pasa de escribir por impulso a trabajar como autor? La clase presenta el oficio como combinación de creación, producción, relación con el público y gestión, y propone una definición propia de qué significa ser profesional según tus metas: vivir de ello, complementar ingresos o publicar con constancia. Un ejemplo: dos autores con la misma novela, uno con calendario y otro sin él. Cuesta aceptar que escribir también es administrar. Se conecta con Plan de carrera a cinco años y con la parte 17, Escritura avanzada y voz propia.
 
-**Evidencia:** Declaración escrita de metas profesionales con definición propia de éxito y plazos. · [Abrir la clase →](../classes/0486/README.md)
+**Evidencia:** Declaración escrita de metas profesionales con definición propia de éxito y plazos. · [Abrir la clase →](../classes/22/01/README.md)
 
 ### 02. Marca de autor y posicionamiento
 
 ¿Cómo se explica en pocas palabras qué escribes y para quién? La clase define la marca de autor como la promesa coherente que unen tu temática, tu tono y tu imagen pública, y el posicionamiento como el lugar que ocupas frente a otros autores. Un ejemplo: una autora de novela histórica sobre mujeres artesanas que resume su propuesta en una frase y la usa en todos sus textos. Cuesta decidir un foco sin renunciar a la creatividad. Se conecta con Plataforma de autor: sitio, boletín y redes y con la parte 40, Marketing del libro y comunidad.
 
-**Evidencia:** Declaración de marca de autor con frase de posicionamiento, público y tres referentes. · [Abrir la clase →](../classes/0487/README.md)
+**Evidencia:** Declaración de marca de autor con frase de posicionamiento, público y tres referentes. · [Abrir la clase →](../classes/22/02/README.md)
 
 ### 03. Plataforma de autor: sitio, boletín y redes
 
 ¿Dónde se encuentran tus lectores contigo y qué te pertenece de ese espacio? La clase compara sitio web propio, boletín por correo y redes sociales: qué controlas, qué alquilas y cuánto esfuerzo exige cada uno, y propone empezar con un núcleo mínimo. Un ejemplo: una página con biografía, libros y un formulario de boletín, y una sola red elegida. Cuesta mantener la constancia sin agotarte. Se conecta con Relación con lectores y comunidad, con Marca de autor y posicionamiento y con la parte 40, Marketing del libro y comunidad.
 
-**Evidencia:** Plan mínimo de plataforma con sitio, boletín y una red, con calendario mensual. · [Abrir la clase →](../classes/0488/README.md)
+**Evidencia:** Plan mínimo de plataforma con sitio, boletín y una red, con calendario mensual. · [Abrir la clase →](../classes/22/03/README.md)
 
 ### 04. Propuesta de libro y carta a editoriales
 
 ¿Cómo se presenta un libro para que una editorial lo lea? La clase enseña a preparar una propuesta con sinopsis, esquema, muestra, comparables, público y biografía, y una carta breve y personalizada que cumpla las bases de cada editorial. Un ejemplo: una carta de tres párrafos con gancho, descripción y presentación del autor, sin elogios propios. Cuesta resumir y ser honesto sobre el público. Se conecta con Recepción de manuscritos y comité, de la parte 21, y con Agentes: cómo buscarlos y qué ofrecen.
 
-**Evidencia:** Propuesta completa con sinopsis, esquema, muestra y carta adaptada a una editorial. · [Abrir la clase →](../classes/0489/README.md)
+**Evidencia:** Propuesta completa con sinopsis, esquema, muestra y carta adaptada a una editorial. · [Abrir la clase →](../classes/22/04/README.md)
 
 ### 05. Agentes: cómo buscarlos y qué ofrecen
 
 ¿Conviene tener un agente y cómo se encuentra uno de confianza? La clase explica qué hace un agente, cómo se comprueba su trayectoria, qué señales de alerta existen, como cobrar por leer originales, y cómo es una carta de consulta. Un ejemplo: comparar dos agencias por títulos representados, condiciones y transparencia. Cuesta distinguir un servicio legítimo de uno que se aprovecha de la ilusión del autor. Se conecta con Agente literario, de la parte 21, con Propuesta de libro y carta a editoriales y con Contratos: cláusulas clave.
 
-**Evidencia:** Lista comparada de tres agencias con criterios, señales de alerta y carta de consulta. · [Abrir la clase →](../classes/0490/README.md)
+**Evidencia:** Lista comparada de tres agencias con criterios, señales de alerta y carta de consulta. · [Abrir la clase →](../classes/22/05/README.md)
 
 ### 06. Contratos: cláusulas clave
 
 ¿Qué debe mirar un autor antes de firmar? La clase repasa la cesión de derechos, el territorio, la duración, los formatos, el anticipo, los porcentajes, la obligación de publicar, la opción sobre próximas obras, la reversión y la rescisión. Un ejemplo: una cláusula de cesión por toda la vida legal de la obra frente a una de siete años renovable. Cuesta leer con calma un documento largo. Esto no es asesoría legal; depende de la ley aplicable. Se conecta con Contrato de edición, de la parte 21, y con la parte 36, Propiedad intelectual y derechos.
 
-**Evidencia:** Tabla de cláusulas clave de un contrato modelo con riesgos y preguntas al profesional. · [Abrir la clase →](../classes/0491/README.md)
+**Evidencia:** Tabla de cláusulas clave de un contrato modelo con riesgos y preguntas al profesional. · [Abrir la clase →](../classes/22/06/README.md)
 
 ### 07. Derechos y licencias subsidiarias
 
 ¿Qué derechos puede vender o conservar un autor además de la edición principal? La clase distingue derechos de traducción, audiolibro, adaptación audiovisual, ediciones de bolsillo, club de lectores, extractos y formato digital, y explica la lógica de cederlos por separado, por territorio y por plazo. Un ejemplo: un autor que cede la edición en papel pero conserva el audiolibro. Cuesta seguir qué se cedió y a quién. Se conecta con Responsable de derechos, de la parte 21, con Contratos: cláusulas clave y con la parte 36.
 
-**Evidencia:** Inventario de derechos de una obra con estado, titular, territorio y plazo. · [Abrir la clase →](../classes/0492/README.md)
+**Evidencia:** Inventario de derechos de una obra con estado, titular, territorio y plazo. · [Abrir la clase →](../classes/22/07/README.md)
 
 ### 08. Ingresos del autor: regalías, becas, talleres, charlas
 
 ¿De dónde puede venir el dinero de un autor? La clase mapea fuentes: regalías, anticipos, becas y premios, talleres, charlas, colaboraciones, escritura por encargo y derechos secundarios, y enseña a no depender de una sola. Un ejemplo: una poeta que combina un taller trimestral, una beca puntual y regalías pequeñas. Cuesta aceptar que los ingresos son irregulares y que no hay cifras garantizadas. Se conecta con Anticipos y flujo de caja, con Fiscalidad del autor y con Escribir como oficio freelance.
 
-**Evidencia:** Mapa personal de fuentes de ingreso con tipo, frecuencia y riesgo de cada una. · [Abrir la clase →](../classes/0493/README.md)
+**Evidencia:** Mapa personal de fuentes de ingreso con tipo, frecuencia y riesgo de cada una. · [Abrir la clase →](../classes/22/08/README.md)
 
 ### 09. Fiscalidad del autor
 
 ¿Cómo tributa lo que ganas escribiendo? La clase explica la lógica general: distinguir ingresos por derechos de autor, por servicios y por premios, facturar, retenciones, deducción de gastos y obligaciones periódicas, siempre dependiendo del país y de tu situación. Un ejemplo: una autora que guarda facturas y recibos de gastos relacionados con la escritura desde enero. Cuesta que las reglas varían por jurisdicción y cambian; esto no es asesoría tributaria. Se conecta con Ingresos del autor: regalías, becas, talleres, charlas y con Anticipos y flujo de caja.
 
-**Evidencia:** Carpeta de registro fiscal con modelo de factura y lista de preguntas para un asesor. · [Abrir la clase →](../classes/0494/README.md)
+**Evidencia:** Carpeta de registro fiscal con modelo de factura y lista de preguntas para un asesor. · [Abrir la clase →](../classes/22/09/README.md)
 
 ### 10. Anticipos y flujo de caja
 
 ¿Cómo se sostiene un autor entre un pago y otro? La clase trata el calendario real de cobros, el efecto del anticipo repartido en hitos, la liquidación semestral y la necesidad de un fondo de reserva, con una hoja de previsión a doce meses. Un ejemplo: un autor que recibe la mitad del anticipo a la firma y el resto a la entrega, y planifica gastos hasta entonces. Cuesta separar el ingreso esperado del ingreso seguro. Se conecta con Anticipos, regalías y liquidaciones de la parte 21 y con Fiscalidad del autor.
 
-**Evidencia:** Hoja de flujo de caja a doce meses con ingresos seguros, probables y gastos. · [Abrir la clase →](../classes/0495/README.md)
+**Evidencia:** Hoja de flujo de caja a doce meses con ingresos seguros, probables y gastos. · [Abrir la clase →](../classes/22/10/README.md)
 
 ### 11. Gestión del tiempo creativo
 
 ¿Cómo se protege el tiempo de escribir cuando hay otras obligaciones? La clase propone medir el tiempo real, fijar bloques, definir metas por proceso y no solo por resultado, y separar el tiempo de crear del de gestionar y promocionar. Un ejemplo: un autor con empleo que reserva tres sesiones de noventa minutos por semana y las defiende. Cuesta tolerar el avance lento. Se conecta con Salud, hábitos y sostenibilidad del escritor, con Plan de carrera a cinco años y con la parte 6, Oficio de escribir.
 
-**Evidencia:** Semana tipo con bloques de escritura, gestión y descanso, y registro de dos semanas. · [Abrir la clase →](../classes/0496/README.md)
+**Evidencia:** Semana tipo con bloques de escritura, gestión y descanso, y registro de dos semanas. · [Abrir la clase →](../classes/22/11/README.md)
 
 ### 12. Ferias, festivales y presentaciones
 
 ¿Cómo se aprovecha un evento con lectores? La clase prepara la participación: elegir qué ferias o festivales tienen sentido, solicitar espacio, ensayar una presentación breve, llevar materiales, firmar ejemplares y dar seguimiento después. Un ejemplo: una charla de quince minutos con una lectura de dos minutos y una pregunta al público. Cuesta hablar de la propia obra sin sonar publicitario. Se conecta con la parte 18, Oratoria y entrevista, con Relación con lectores y comunidad y con Prensa y relaciones públicas, de la parte 21.
 
-**Evidencia:** Guion de presentación de diez minutos y lista de materiales para un evento. · [Abrir la clase →](../classes/0497/README.md)
+**Evidencia:** Guion de presentación de diez minutos y lista de materiales para un evento. · [Abrir la clase →](../classes/22/12/README.md)
 
 ### 13. Relación con lectores y comunidad
 
 ¿Cómo se construye una relación duradera con quienes te leen? La clase trata el contacto directo mediante boletín, clubes de lectura, redes y eventos, con atención a la privacidad y a los límites personales. Un ejemplo: un boletín mensual que comparte avances y lecturas, no solo anuncios de venta. Cuesta mantener una conversación honesta con límites sanos. Se conecta con Plataforma de autor: sitio, boletín y redes, con Community manager editorial, de la parte 21, y con la parte 34, Psicología del lector.
 
-**Evidencia:** Plan de comunicación con lectores con canal, frecuencia, tipos de contenido y reglas. · [Abrir la clase →](../classes/0498/README.md)
+**Evidencia:** Plan de comunicación con lectores con canal, frecuencia, tipos de contenido y reglas. · [Abrir la clase →](../classes/22/13/README.md)
 
 ### 14. Reseñas, prensa y reputación
 
 ¿Cómo se manejan las críticas y la presencia en medios? La clase explica cómo solicitar reseñas de manera ética, cómo responder a críticas sin discutir, qué hacer ante una reseña injusta y por qué no se compran reseñas. Un ejemplo: agradecer una reseña crítica sin responder en público y usarla para revisar un punto. Cuesta tomar distancia emocional. Se conecta con Prensa y relaciones públicas, de la parte 21, con la parte 43, Crítica y teoría literaria, y con la parte 48, Ética, sostenibilidad y responsabilidad editorial.
 
-**Evidencia:** Protocolo de reseñas con solicitud, respuesta a críticas y reglas éticas propias. · [Abrir la clase →](../classes/0499/README.md)
+**Evidencia:** Protocolo de reseñas con solicitud, respuesta a críticas y reglas éticas propias. · [Abrir la clase →](../classes/22/14/README.md)
 
 ### 15. Seudónimos y múltiples marcas
 
 ¿Cuándo conviene escribir con otro nombre? La clase analiza razones para usar seudónimo: cambio de género, privacidad, evitar confusiones o separar proyectos, y sus implicaciones prácticas con contratos, cuentas, impuestos y derechos, que dependen de la ley aplicable. Un ejemplo: un autor de ensayo que publica novela romántica bajo un nombre distinto. Cuesta organizar la identidad sin duplicar el trabajo. Se conecta con Marca de autor y posicionamiento, con Contratos: cláusulas clave y con Autor híbrido: tradicional y autopublicado.
 
-**Evidencia:** Plan de marcas con razón de cada nombre, cuentas separadas y registro legal. · [Abrir la clase →](../classes/0500/README.md)
+**Evidencia:** Plan de marcas con razón de cada nombre, cuentas separadas y registro legal. · [Abrir la clase →](../classes/22/15/README.md)
 
 ### 16. Escribir como oficio freelance
 
 ¿Cómo se trabaja por encargo con clientes? La clase trata propuestas, presupuestos, contratos de servicios, plazos, rondas de cambios, derechos sobre el texto y cómo decir que no a un encargo inviable. Un ejemplo: un presupuesto por proyecto con alcance cerrado y dos rondas de revisión incluidas. Cuesta valorar el propio trabajo sin cifras de referencia universales. Se conecta con la parte 2, Fundamentos de escritura, con Ingresos del autor: regalías, becas, talleres, charlas y con la parte 48 para encargos con dilemas éticos.
 
-**Evidencia:** Modelo de presupuesto y contrato de servicios con alcance, plazos y revisiones. · [Abrir la clase →](../classes/0501/README.md)
+**Evidencia:** Modelo de presupuesto y contrato de servicios con alcance, plazos y revisiones. · [Abrir la clase →](../classes/22/16/README.md)
 
 ### 17. Crowdfunding y mecenazgo
 
 ¿Se puede financiar un libro con apoyo directo de lectores? La clase compara campañas puntuales de crowdfunding y apoyo recurrente, con cómo diseñar recompensas, calcular costes reales de cumplirlas y comunicar con transparencia, sabiendo que las condiciones de cada plataforma deben verificarse. Un ejemplo: una campaña con ejemplares firmados cuyo envío casi se come el margen por no calcular el correo. Cuesta prometer solo lo que puedes cumplir. Se conecta con Plataforma de autor: sitio, boletín y redes y con la parte 23, Autopublicación y plataformas online.
 
-**Evidencia:** Presupuesto de campaña con costes de recompensas, envíos, comisiones y plan de entrega. · [Abrir la clase →](../classes/0502/README.md)
+**Evidencia:** Presupuesto de campaña con costes de recompensas, envíos, comisiones y plan de entrega. · [Abrir la clase →](../classes/22/17/README.md)
 
 ### 18. Autor híbrido: tradicional y autopublicado
 
 ¿Se puede publicar por ambas vías a la vez? La clase explica el modelo híbrido: ceder unas obras a una editorial y publicar otras por cuenta propia, cuidando cláusulas de exclusividad y de opción, calendarios y coherencia de marca. Un ejemplo: un autor que publica su serie con una editorial y sus relatos breves en autopublicación. Cuesta reconocer que no es lo mismo «híbrido» como estrategia que servicios de pago que se presentan con ese nombre. Se conecta con Contratos: cláusulas clave, con Seudónimos y múltiples marcas y con la parte 23.
 
-**Evidencia:** Matriz de decisión por obra con vía, razones, riesgos y cláusulas a vigilar. · [Abrir la clase →](../classes/0503/README.md)
+**Evidencia:** Matriz de decisión por obra con vía, razones, riesgos y cláusulas a vigilar. · [Abrir la clase →](../classes/22/18/README.md)
 
 ### 19. Salud, hábitos y sostenibilidad del escritor
 
 ¿Cómo se escribe durante años sin deteriorarse? La clase trata ergonomía, sueño, pausas, aislamiento, bloqueos y presión por producir, y propone hábitos concretos y señales para pedir ayuda profesional. Un ejemplo: una autora con dolor de espalda que reorganiza su puesto y alterna escritura con caminatas. Cuesta tratar el descanso como parte del trabajo. Esto no sustituye atención médica ni psicológica. Se conecta con Gestión del tiempo creativo, con la parte 17, Escritura avanzada y voz propia, y con Plan de carrera a cinco años.
 
-**Evidencia:** Plan personal de hábitos con señales de alerta y a quién acudir. · [Abrir la clase →](../classes/0504/README.md)
+**Evidencia:** Plan personal de hábitos con señales de alerta y a quién acudir. · [Abrir la clase →](../classes/22/19/README.md)
 
 ### 20. Plan de carrera a cinco años
 
 Esta clase integra el bloque. Se entrega un plan escalonado: metas anuales de escritura, publicación y ingresos, con acciones trimestrales, presupuesto, riesgos y puntos de revisión. Un ejemplo: un autor que fija terminar un manuscrito, enviar propuestas y ahorrar un fondo en el primer año. Criterio de aceptación: metas medibles y realistas, hipótesis explícitas de ingresos sin cifras inventadas, dependencias identificadas y revisión anual escrita. Cuesta no prometer lo que no se controla. Reúne todo el bloque y prepara la parte 50, Carrera, innovación y proyecto final.
 
-**Evidencia:** Plan quinquenal con metas, acciones trimestrales, presupuesto, riesgos y revisiones. · [Abrir la clase →](../classes/0505/README.md)
+**Evidencia:** Plan quinquenal con metas, acciones trimestrales, presupuesto, riesgos y revisiones. · [Abrir la clase →](../classes/22/20/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

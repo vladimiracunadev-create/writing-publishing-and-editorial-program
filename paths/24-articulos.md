@@ -40,13 +40,13 @@ Detalle de perfiles en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 05 · Lectura crítica y comprensión](../partes/05-lectura-critica-y-comprension.md)
 
-- [0078 · Idea principal, tesis y argumentos](../classes/0078/README.md)
-- [0082 · Lectura de textos argumentativos](../classes/0082/README.md)
-- [0083 · Detectar sesgos y posicionamiento del autor](../classes/0083/README.md)
-- [0084 · Falacias y razonamiento defectuoso](../classes/0084/README.md)
-- [0085 · Evaluar fuentes y su fiabilidad](../classes/0085/README.md)
-- [0089 · Lectura de paratextos: prólogos, notas y epígrafes](../classes/0089/README.md)
-- [0092 · Ficha de lectura profesional](../classes/0092/README.md)
+- [05.02 · Idea principal, tesis y argumentos](../classes/05/02/README.md)
+- [05.06 · Lectura de textos argumentativos](../classes/05/06/README.md)
+- [05.07 · Detectar sesgos y posicionamiento del autor](../classes/05/07/README.md)
+- [05.08 · Falacias y razonamiento defectuoso](../classes/05/08/README.md)
+- [05.09 · Evaluar fuentes y su fiabilidad](../classes/05/09/README.md)
+- [05.13 · Lectura de paratextos: prólogos, notas y epígrafes](../classes/05/13/README.md)
+- [05.16 · Ficha de lectura profesional](../classes/05/16/README.md)
 
 **Evidencia al cerrar la etapa:** dos fichas de lectura profesional de artículos de opinión con tesis, argumentos y falacias señaladas.
 
@@ -54,13 +54,13 @@ Detalle de perfiles en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 12 · Artículos, ensayo y no ficción](../partes/12-articulos-ensayo-y-no-ficcion.md)
 
-- [0254 · Qué es un artículo y qué es un ensayo](../classes/0254/README.md)
-- [0255 · Tesis, argumento y estructura](../classes/0255/README.md)
-- [0256 · Ensayo personal](../classes/0256/README.md)
-- [0257 · Ensayo crítico y académico](../classes/0257/README.md)
-- [0258 · Artículo de divulgación](../classes/0258/README.md)
-- [0259 · Artículo de opinión](../classes/0259/README.md)
-- [0262 · Texto de no ficción narrativa](../classes/0262/README.md)
+- [12.01 · Qué es un artículo y qué es un ensayo](../classes/12/01/README.md)
+- [12.02 · Tesis, argumento y estructura](../classes/12/02/README.md)
+- [12.03 · Ensayo personal](../classes/12/03/README.md)
+- [12.04 · Ensayo crítico y académico](../classes/12/04/README.md)
+- [12.05 · Artículo de divulgación](../classes/12/05/README.md)
+- [12.06 · Artículo de opinión](../classes/12/06/README.md)
+- [12.09 · Texto de no ficción narrativa](../classes/12/09/README.md)
 
 **Evidencia al cerrar la etapa:** tres textos cortos (divulgación, opinión, ensayo personal) sobre un mismo tema, con tesis explícita en cada uno.
 
@@ -68,13 +68,13 @@ Detalle de perfiles en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 12](../partes/12-articulos-ensayo-y-no-ficcion.md) y [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md)
 
-- [0264 · Citas, referencias y bibliografía](../classes/0264/README.md)
-- [0265 · Estilos de citación: APA, Chicago, MLA, Vancouver](../classes/0265/README.md)
-- [0266 · Notas al pie y aparato crítico](../classes/0266/README.md)
-- [0748 · Gestión de notas y bibliografía](../classes/0748/README.md)
-- [0749 · Zotero y gestores de referencias](../classes/0749/README.md)
-- [0750 · Citas, paráfrasis y plagio](../classes/0750/README.md)
-- [0747 · Evaluación de fuentes](../classes/0747/README.md)
+- [12.11 · Citas, referencias y bibliografía](../classes/12/11/README.md)
+- [12.12 · Estilos de citación: APA, Chicago, MLA, Vancouver](../classes/12/12/README.md)
+- [12.13 · Notas al pie y aparato crítico](../classes/12/13/README.md)
+- [33.07 · Gestión de notas y bibliografía](../classes/33/07/README.md)
+- [33.08 · Zotero y gestores de referencias](../classes/33/08/README.md)
+- [33.09 · Citas, paráfrasis y plagio](../classes/33/09/README.md)
+- [33.06 · Evaluación de fuentes](../classes/33/06/README.md)
 
 **Evidencia al cerrar la etapa:** ensayo con bibliografía completa en un estilo elegido y verificación de que cada cita existe.
 
@@ -82,12 +82,12 @@ Detalle de perfiles en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 12](../partes/12-articulos-ensayo-y-no-ficcion.md) y [Parte 43 · Crítica y teoría literaria](../partes/43-critica-y-teoria-literaria.md)
 
-- [0261 · Reseña de libro](../classes/0261/README.md)
-- [0263 · Ensayo visual y fotoensayo](../classes/0263/README.md)
-- [0961 · Escribir una reseña](../classes/0961/README.md)
-- [0962 · Escribir un ensayo crítico](../classes/0962/README.md)
-- [0260 · Artículo científico: estructura IMRyD](../classes/0260/README.md)
-- [0239 · Opinión y columna](../classes/0239/README.md)
+- [12.08 · Reseña de libro](../classes/12/08/README.md)
+- [12.10 · Ensayo visual y fotoensayo](../classes/12/10/README.md)
+- [43.16 · Escribir una reseña](../classes/43/16/README.md)
+- [43.17 · Escribir un ensayo crítico](../classes/43/17/README.md)
+- [12.07 · Artículo científico: estructura IMRyD](../classes/12/07/README.md)
+- [11.08 · Opinión y columna](../classes/11/08/README.md)
 
 **Evidencia al cerrar la etapa:** una reseña de libro y un ensayo crítico, ambos con criterio de valoración explícito.
 
@@ -95,11 +95,11 @@ Detalle de perfiles en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md) y [Parte 12](../partes/12-articulos-ensayo-y-no-ficcion.md)
 
-- [0267 · Escribir una propuesta de libro de no ficción](../classes/0267/README.md)
-- [0268 · Edición de no ficción: verificación y estructura](../classes/0268/README.md)
-- [0269 · Proyecto: ensayo de 3.000 palabras con aparato crítico](../classes/0269/README.md)
-- [0247 · Periodismo digital y SEO](../classes/0247/README.md)
-- [1060 · Transparencia en el uso de IA](../classes/1060/README.md)
+- [12.14 · Escribir una propuesta de libro de no ficción](../classes/12/14/README.md)
+- [12.15 · Edición de no ficción: verificación y estructura](../classes/12/15/README.md)
+- [12.16 · Proyecto: ensayo de 3.000 palabras con aparato crítico](../classes/12/16/README.md)
+- [11.16 · Periodismo digital y SEO](../classes/11/16/README.md)
+- [48.08 · Transparencia en el uso de IA](../classes/48/08/README.md)
 
 **Evidencia al cerrar la etapa:** ensayo de 3.000 palabras con aparato crítico, versión adaptada a newsletter y propuesta de libro.
 
@@ -149,12 +149,12 @@ Detalle de perfiles en el [índice de roles](../roles/README.md).
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 12 · Artículos, ensayo y no ficción](../partes/12-articulos-ensayo-y-no-ficcion.md) · clases 0254–0269
-- [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md) · clases 0742–0759
-- [Parte 05 · Lectura crítica y comprensión](../partes/05-lectura-critica-y-comprension.md) · clases 0077–0098
-- [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md) · clases 0399–0434
-- [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md) · clases 0628–0657
-- [Parte 43 · Crítica y teoría literaria](../partes/43-critica-y-teoria-literaria.md) · clases 0946–0963
+- [Parte 12 · Artículos, ensayo y no ficción](../partes/12-articulos-ensayo-y-no-ficcion.md) · clases 12.01–12.16
+- [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md) · clases 33.01–33.18
+- [Parte 05 · Lectura crítica y comprensión](../partes/05-lectura-critica-y-comprension.md) · clases 05.01–05.22
+- [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md) · clases 19.01–19.36
+- [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md) · clases 28.01–28.30
+- [Parte 43 · Crítica y teoría literaria](../partes/43-critica-y-teoria-literaria.md) · clases 43.01–43.18
 <!-- partes:fin -->
 
 ---

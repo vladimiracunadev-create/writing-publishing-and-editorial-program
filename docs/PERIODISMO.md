@@ -82,14 +82,14 @@
 
 Clases recomendadas:
 
-- [0233 · Noticia: valor noticioso y pirámide invertida](../classes/0233/README.md)
-- [0234 · Fuentes: tipos, verificación y protección](../classes/0234/README.md)
-- [0236 · Crónica](../classes/0236/README.md)
-- [0237 · Reportaje](../classes/0237/README.md)
-- [0242 · Periodismo de datos](../classes/0242/README.md)
-- [0243 · Verificación de hechos (fact-checking)](../classes/0243/README.md)
-- [0249 · Ética, errores y rectificaciones](../classes/0249/README.md)
-- [0253 · Proyecto: reportaje con dossier de fuentes](../classes/0253/README.md)
+- [11.02 · Noticia: valor noticioso y pirámide invertida](../classes/11/02/README.md)
+- [11.03 · Fuentes: tipos, verificación y protección](../classes/11/03/README.md)
+- [11.05 · Crónica](../classes/11/05/README.md)
+- [11.06 · Reportaje](../classes/11/06/README.md)
+- [11.11 · Periodismo de datos](../classes/11/11/README.md)
+- [11.12 · Verificación de hechos (fact-checking)](../classes/11/12/README.md)
+- [11.18 · Ética, errores y rectificaciones](../classes/11/18/README.md)
+- [11.22 · Proyecto: reportaje con dossier de fuentes](../classes/11/22/README.md)
 
 ## 👥 Roles relacionados
 

@@ -67,28 +67,28 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0906 · Orígenes: tablillas, rollos y papiros](../classes/0906/README.md) | Cuadro comparativo de tres soportes antiguos con material, uso, ventajas, límites y un ejemplo de cada uno. | 📝 ficha (por desarrollar) |
-| 2 | [0907 · Códice y libro manuscrito](../classes/0907/README.md) | Esquema anatómico de un códice con partes, materiales y una explicación de por qué mejoró la consulta. | 📝 ficha (por desarrollar) |
-| 3 | [0908 · Scriptoria, copistas y bibliotecas medievales](../classes/0908/README.md) | Ficha de un manuscrito medieval real con soporte, copista, contenido y tipo de errores esperables. | 📝 ficha (por desarrollar) |
-| 4 | [0909 · Papel y su difusión](../classes/0909/README.md) | Mapa o línea de tiempo de la difusión del papel con fuentes citadas para cada etapa. | 📝 ficha (por desarrollar) |
-| 5 | [0910 · Gutenberg y la imprenta de tipos móviles](../classes/0910/README.md) | Diagrama del proceso de impresión con tipos móviles y un párrafo que separa hechos documentados de leyenda. | 📝 ficha (por desarrollar) |
-| 6 | [0911 · Incunables y primeros impresores](../classes/0911/README.md) | Análisis de un incunable consultado en línea con datos de impresor, lugar, formato y rasgos heredados del manuscrito. | 📝 ficha (por desarrollar) |
-| 7 | [0912 · Edición renacentista y Aldo Manuzio](../classes/0912/README.md) | Ficha del trabajo editorial de Manuzio con tres decisiones de formato y de texto, y su efecto. | 📝 ficha (por desarrollar) |
-| 8 | [0913 · Libro, Reforma y censura](../classes/0913/README.md) | Cronología comentada de cinco episodios de impresión y control con fuente y consecuencia de cada uno. | 📝 ficha (por desarrollar) |
-| 9 | [0914 · Imprenta en América](../classes/0914/README.md) | Línea de tiempo de los primeros talleres de imprenta en América con fuentes y lenguas impresas. | 📝 ficha (por desarrollar) |
-| 10 | [0915 · Del siglo XVIII al XIX: prensa y alfabetización](../classes/0915/README.md) | Informe breve sobre un folletín o periódico del periodo con público, formato, precio y modo de lectura. | 📝 ficha (por desarrollar) |
-| 11 | [0916 · Industrialización del libro](../classes/0916/README.md) | Esquema comparativo de producción artesanal e industrial con costos, tiradas y consecuencias para el lector. | 📝 ficha (por desarrollar) |
-| 12 | [0917 · Edición moderna: colecciones y bolsillo](../classes/0917/README.md) | Análisis de una colección histórica con criterio de selección, diseño y público al que apuntaba. | 📝 ficha (por desarrollar) |
-| 13 | [0918 · Editoriales latinoamericanas y chilenas: historia](../classes/0918/README.md) | Línea de tiempo de la edición en Chile con cinco hitos, fuente de cada uno y una pregunta pendiente. | 📝 ficha (por desarrollar) |
-| 14 | [0919 · Edición en el siglo XX: grandes casas](../classes/0919/README.md) | Estudio de caso de una casa editorial del siglo XX con fundación, catálogo, estrategia y fuentes. | 📝 ficha (por desarrollar) |
-| 15 | [0920 · Libro de bolsillo y revolución del paperback](../classes/0920/README.md) | Ficha de un sello de bolsillo con formato, precio relativo, canales de venta y catálogo inicial. | 📝 ficha (por desarrollar) |
-| 16 | [0921 · Edición independiente y contracultura](../classes/0921/README.md) | Ficha de un proyecto editorial independiente con contexto, formato, circuito de venta y desafíos. | 📝 ficha (por desarrollar) |
-| 17 | [0922 · Edición digital y Kindle](../classes/0922/README.md) | Resumen comparativo entre libro impreso y digital con costos, distribución, ventajas y límites, con fecha de consulta. | 📝 ficha (por desarrollar) |
-| 18 | [0923 · Autopublicación y plataformas](../classes/0923/README.md) | Cuadro con tres plataformas de autopublicación: modelo, condiciones, derechos y fecha de consulta. | 📝 ficha (por desarrollar) |
-| 19 | [0924 · Historia de la censura y del índice](../classes/0924/README.md) | Tabla de cinco casos de censura con época, autoridad, mecanismo y efecto sobre la circulación. | 📝 ficha (por desarrollar) |
-| 20 | [0925 · Historia de las bibliotecas](../classes/0925/README.md) | Línea de tiempo comparada de cinco tipos de biblioteca con función, público y modo de organización. | 📝 ficha (por desarrollar) |
-| 21 | [0926 · Historia de los derechos de autor](../classes/0926/README.md) | Cronología comentada de cinco hitos de derechos de autor con propósito y beneficiarios de cada uno. | 📝 ficha (por desarrollar) |
-| 22 | [0927 · Futuro del libro: escenarios](../classes/0927/README.md) | Documento de tres escenarios con supuestos, señales observables, riesgos y oportunidades para un oficio editorial. | 📝 ficha (por desarrollar) |
+| 1 | [41.01 · Orígenes: tablillas, rollos y papiros](../classes/41/01/README.md) | Cuadro comparativo de tres soportes antiguos con material, uso, ventajas, límites y un ejemplo de cada uno. | 📝 ficha (por desarrollar) |
+| 2 | [41.02 · Códice y libro manuscrito](../classes/41/02/README.md) | Esquema anatómico de un códice con partes, materiales y una explicación de por qué mejoró la consulta. | 📝 ficha (por desarrollar) |
+| 3 | [41.03 · Scriptoria, copistas y bibliotecas medievales](../classes/41/03/README.md) | Ficha de un manuscrito medieval real con soporte, copista, contenido y tipo de errores esperables. | 📝 ficha (por desarrollar) |
+| 4 | [41.04 · Papel y su difusión](../classes/41/04/README.md) | Mapa o línea de tiempo de la difusión del papel con fuentes citadas para cada etapa. | 📝 ficha (por desarrollar) |
+| 5 | [41.05 · Gutenberg y la imprenta de tipos móviles](../classes/41/05/README.md) | Diagrama del proceso de impresión con tipos móviles y un párrafo que separa hechos documentados de leyenda. | 📝 ficha (por desarrollar) |
+| 6 | [41.06 · Incunables y primeros impresores](../classes/41/06/README.md) | Análisis de un incunable consultado en línea con datos de impresor, lugar, formato y rasgos heredados del manuscrito. | 📝 ficha (por desarrollar) |
+| 7 | [41.07 · Edición renacentista y Aldo Manuzio](../classes/41/07/README.md) | Ficha del trabajo editorial de Manuzio con tres decisiones de formato y de texto, y su efecto. | 📝 ficha (por desarrollar) |
+| 8 | [41.08 · Libro, Reforma y censura](../classes/41/08/README.md) | Cronología comentada de cinco episodios de impresión y control con fuente y consecuencia de cada uno. | 📝 ficha (por desarrollar) |
+| 9 | [41.09 · Imprenta en América](../classes/41/09/README.md) | Línea de tiempo de los primeros talleres de imprenta en América con fuentes y lenguas impresas. | 📝 ficha (por desarrollar) |
+| 10 | [41.10 · Del siglo XVIII al XIX: prensa y alfabetización](../classes/41/10/README.md) | Informe breve sobre un folletín o periódico del periodo con público, formato, precio y modo de lectura. | 📝 ficha (por desarrollar) |
+| 11 | [41.11 · Industrialización del libro](../classes/41/11/README.md) | Esquema comparativo de producción artesanal e industrial con costos, tiradas y consecuencias para el lector. | 📝 ficha (por desarrollar) |
+| 12 | [41.12 · Edición moderna: colecciones y bolsillo](../classes/41/12/README.md) | Análisis de una colección histórica con criterio de selección, diseño y público al que apuntaba. | 📝 ficha (por desarrollar) |
+| 13 | [41.13 · Editoriales latinoamericanas y chilenas: historia](../classes/41/13/README.md) | Línea de tiempo de la edición en Chile con cinco hitos, fuente de cada uno y una pregunta pendiente. | 📝 ficha (por desarrollar) |
+| 14 | [41.14 · Edición en el siglo XX: grandes casas](../classes/41/14/README.md) | Estudio de caso de una casa editorial del siglo XX con fundación, catálogo, estrategia y fuentes. | 📝 ficha (por desarrollar) |
+| 15 | [41.15 · Libro de bolsillo y revolución del paperback](../classes/41/15/README.md) | Ficha de un sello de bolsillo con formato, precio relativo, canales de venta y catálogo inicial. | 📝 ficha (por desarrollar) |
+| 16 | [41.16 · Edición independiente y contracultura](../classes/41/16/README.md) | Ficha de un proyecto editorial independiente con contexto, formato, circuito de venta y desafíos. | 📝 ficha (por desarrollar) |
+| 17 | [41.17 · Edición digital y Kindle](../classes/41/17/README.md) | Resumen comparativo entre libro impreso y digital con costos, distribución, ventajas y límites, con fecha de consulta. | 📝 ficha (por desarrollar) |
+| 18 | [41.18 · Autopublicación y plataformas](../classes/41/18/README.md) | Cuadro con tres plataformas de autopublicación: modelo, condiciones, derechos y fecha de consulta. | 📝 ficha (por desarrollar) |
+| 19 | [41.19 · Historia de la censura y del índice](../classes/41/19/README.md) | Tabla de cinco casos de censura con época, autoridad, mecanismo y efecto sobre la circulación. | 📝 ficha (por desarrollar) |
+| 20 | [41.20 · Historia de las bibliotecas](../classes/41/20/README.md) | Línea de tiempo comparada de cinco tipos de biblioteca con función, público y modo de organización. | 📝 ficha (por desarrollar) |
+| 21 | [41.21 · Historia de los derechos de autor](../classes/41/21/README.md) | Cronología comentada de cinco hitos de derechos de autor con propósito y beneficiarios de cada uno. | 📝 ficha (por desarrollar) |
+| 22 | [41.22 · Futuro del libro: escenarios](../classes/41/22/README.md) | Documento de tres escenarios con supuestos, señales observables, riesgos y oportunidades para un oficio editorial. | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -98,133 +98,133 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 Responde a cómo se guardó la palabra antes del libro tal como lo conocemos. Compara soportes: tablillas de arcilla, rollos de papiro y otros materiales, con sus ventajas de durabilidad, peso y manejo. Un ejemplo: leer un rollo exige desenrollarlo con las dos manos, lo que hace incómodo consultar un pasaje concreto. Lo que cuesta es no proyectar nuestras costumbres de lectura sobre esas sociedades, donde leer muchas veces era leer en voz alta y en grupo. Se conecta con Historia del lenguaje y de la escritura y prepara Códice y libro manuscrito, donde la consulta cambia de forma.
 
-**Evidencia:** Cuadro comparativo de tres soportes antiguos con material, uso, ventajas, límites y un ejemplo de cada uno. · [Abrir la clase →](../classes/0906/README.md)
+**Evidencia:** Cuadro comparativo de tres soportes antiguos con material, uso, ventajas, límites y un ejemplo de cada uno. · [Abrir la clase →](../classes/41/01/README.md)
 
 ### 02. Códice y libro manuscrito
 
 Responde a por qué el códice, páginas cosidas entre tapas, desplazó al rollo. La idea central es que el códice permite abrir por cualquier página, escribir por ambas caras y guardar más texto en menos espacio, lo que favorece el estudio, el derecho y la liturgia. Un ejemplo: buscar un artículo de una ley en un códice es inmediato; en un rollo, lento. Cuesta entender que un cambio de formato altera cómo se organiza el saber. Se vincula con La Biblia y los textos sagrados como objeto histórico-literario y con Scriptoria, copistas y bibliotecas medievales.
 
-**Evidencia:** Esquema anatómico de un códice con partes, materiales y una explicación de por qué mejoró la consulta. · [Abrir la clase →](../classes/0907/README.md)
+**Evidencia:** Esquema anatómico de un códice con partes, materiales y una explicación de por qué mejoró la consulta. · [Abrir la clase →](../classes/41/02/README.md)
 
 ### 03. Scriptoria, copistas y bibliotecas medievales
 
 Responde a quién copiaba los libros en la Edad Media y con qué consecuencias. Se estudian monasterios, copistas, iluminadores y bibliotecas, el costo del pergamino y el trabajo, y los errores de copia que viajan de manuscrito en manuscrito. Un ejemplo: dos copias del mismo texto pueden diferir en una palabra, y los filólogos reconstruyen la versión original comparándolas. Cuesta imaginar una cultura donde cada ejemplar es único. Se enlaza con Corrección y edición profesional, que hereda la pregunta del error, y con Historia de las bibliotecas.
 
-**Evidencia:** Ficha de un manuscrito medieval real con soporte, copista, contenido y tipo de errores esperables. · [Abrir la clase →](../classes/0908/README.md)
+**Evidencia:** Ficha de un manuscrito medieval real con soporte, copista, contenido y tipo de errores esperables. · [Abrir la clase →](../classes/41/03/README.md)
 
 ### 04. Papel y su difusión
 
 Responde a cómo el papel abarató la escritura y preparó la imprenta. Se sigue su origen en Asia, su paso por el mundo islámico y su llegada a Europa, con la instalación de molinos y la fabricación a partir de trapos. Un ejemplo: un libro en papel cuesta una fracción del pergamino, lo que amplía su público. Lo difícil es no reducirlo a una línea recta de difusión, porque hubo rutas, intermediarios y resistencias. Se relaciona con Tipografía, diseño y producción física, donde el papel sigue siendo una decisión central, y con Gutenberg y la imprenta de tipos móviles.
 
-**Evidencia:** Mapa o línea de tiempo de la difusión del papel con fuentes citadas para cada etapa. · [Abrir la clase →](../classes/0909/README.md)
+**Evidencia:** Mapa o línea de tiempo de la difusión del papel con fuentes citadas para cada etapa. · [Abrir la clase →](../classes/41/04/README.md)
 
 ### 05. Gutenberg y la imprenta de tipos móviles
 
 Responde a qué inventó realmente Gutenberg y por qué importó. La idea central es que la imprenta de tipos móviles combinó piezas metálicas reutilizables, tinta adecuada y prensa, lo que permitió producir muchos ejemplares iguales. Un ejemplo: un taller que antes copiaba una Biblia en años podía producir una edición mayor en menos tiempo. Cuesta separar el mito del inventor solitario de la historia de una técnica con antecedentes, en Asia y en Europa. Se une a Papel y su difusión y abre Incunables y primeros impresores, donde se ve el negocio.
 
-**Evidencia:** Diagrama del proceso de impresión con tipos móviles y un párrafo que separa hechos documentados de leyenda. · [Abrir la clase →](../classes/0910/README.md)
+**Evidencia:** Diagrama del proceso de impresión con tipos móviles y un párrafo que separa hechos documentados de leyenda. · [Abrir la clase →](../classes/41/05/README.md)
 
 ### 06. Incunables y primeros impresores
 
 Responde a cómo era el libro impreso en sus primeras décadas. Los incunables, impresos antes de 1501, imitaban el manuscrito, con ornamentos añadidos a mano, y los impresores eran a la vez técnicos, empresarios y a veces editores. Un ejemplo: un taller financiaba una tirada y debía venderla rápido para no quebrar. Cuesta ver que la imprenta no fue éxito inmediato, sino negocio arriesgado con muchas quiebras. Se enlaza con La editorial como empresa, que trata esos mismos dilemas de capital, y con Edición renacentista y Aldo Manuzio.
 
-**Evidencia:** Análisis de un incunable consultado en línea con datos de impresor, lugar, formato y rasgos heredados del manuscrito. · [Abrir la clase →](../classes/0911/README.md)
+**Evidencia:** Análisis de un incunable consultado en línea con datos de impresor, lugar, formato y rasgos heredados del manuscrito. · [Abrir la clase →](../classes/41/06/README.md)
 
 ### 07. Edición renacentista y Aldo Manuzio
 
 Responde a cómo se profesionalizó la edición en el Renacimiento. Se estudia la figura de Aldo Manuzio en Venecia: ediciones de clásicos, formato pequeño y manejable, tipos más legibles, cuidado filológico y un equipo de colaboradores. Un ejemplo: un libro en formato de bolsillo para llevar a pasear, precedente del libro portátil. Cuesta distinguir el mérito personal de las condiciones de su ciudad y de su mercado. Se relaciona con Tipografía, diseño y producción física y con Corrección y edición profesional, además de ser un antecedente de Libro de bolsillo y revolución del paperback.
 
-**Evidencia:** Ficha del trabajo editorial de Manuzio con tres decisiones de formato y de texto, y su efecto. · [Abrir la clase →](../classes/0912/README.md)
+**Evidencia:** Ficha del trabajo editorial de Manuzio con tres decisiones de formato y de texto, y su efecto. · [Abrir la clase →](../classes/41/07/README.md)
 
 ### 08. Libro, Reforma y censura
 
 Responde a cómo la imprenta alimentó los conflictos religiosos y políticos del siglo XVI. Se ve cómo la Reforma usó panfletos y traducciones, cómo las autoridades respondieron con licencias, control previo y listas de libros prohibidos, y cómo los impresores se adaptaron. Un ejemplo: un impresor que publica un sermón polémico se arriesga a multas o cierre. Cuesta evitar el relato simple de libertad contra opresión, porque ambos bandos usaron el control. Se conecta con Historia de la censura y del índice y con La Biblia y los textos sagrados como objeto histórico-literario.
 
-**Evidencia:** Cronología comentada de cinco episodios de impresión y control con fuente y consecuencia de cada uno. · [Abrir la clase →](../classes/0913/README.md)
+**Evidencia:** Cronología comentada de cinco episodios de impresión y control con fuente y consecuencia de cada uno. · [Abrir la clase →](../classes/41/08/README.md)
 
 ### 09. Imprenta en América
 
 Responde a cómo y para qué llegó la imprenta al continente. Se estudian los primeros talleres de la época colonial, ligados a la administración y a la evangelización, la producción de catecismos, gramáticas y documentos, y la dependencia de importaciones. Un ejemplo: un impresor colonial necesitaba licencia y papel traído de Europa. Cuesta evitar el eurocentrismo y reconocer también la circulación de libros y las culturas indígenas de escritura. Se vincula con Historia del lenguaje y de la escritura y con Editoriales latinoamericanas y chilenas: historia, donde se retoma el hilo.
 
-**Evidencia:** Línea de tiempo de los primeros talleres de imprenta en América con fuentes y lenguas impresas. · [Abrir la clase →](../classes/0914/README.md)
+**Evidencia:** Línea de tiempo de los primeros talleres de imprenta en América con fuentes y lenguas impresas. · [Abrir la clase →](../classes/41/09/README.md)
 
 ### 10. Del siglo XVIII al XIX: prensa y alfabetización
 
 Responde a cómo se amplió el público lector. Se estudia el auge de periódicos, gacetas y folletines, las bibliotecas de préstamo, la ampliación de la escuela y el cruce entre prensa y literatura, con novelas publicadas por entregas. Un ejemplo: un lector espera cada semana el nuevo capítulo de una novela en el periódico. Cuesta medir la alfabetización con datos de épocas en que no se registraba. Se relaciona con Periodismo y con Industrialización del libro, que aporta la maquinaria, y con Historia de los derechos de autor.
 
-**Evidencia:** Informe breve sobre un folletín o periódico del periodo con público, formato, precio y modo de lectura. · [Abrir la clase →](../classes/0915/README.md)
+**Evidencia:** Informe breve sobre un folletín o periódico del periodo con público, formato, precio y modo de lectura. · [Abrir la clase →](../classes/41/10/README.md)
 
 ### 11. Industrialización del libro
 
 Responde a cómo la máquina transformó la producción. Se tratan la prensa mecánica, el papel de pulpa, la composición mecánica, la encuadernación en serie, el ferrocarril y la reducción del precio. Un ejemplo: una editorial puede pasar de tiradas de cientos a miles con costos unitarios menores. Cuesta ver que la industrialización cambió también el oficio: aparecen departamentos, jornadas y catálogos masivos. Se une a Tipografía, diseño y producción física, a Cadena de suministro, distribución y ventas y a La editorial como empresa, que formalizan lo que aquí surge.
 
-**Evidencia:** Esquema comparativo de producción artesanal e industrial con costos, tiradas y consecuencias para el lector. · [Abrir la clase →](../classes/0916/README.md)
+**Evidencia:** Esquema comparativo de producción artesanal e industrial con costos, tiradas y consecuencias para el lector. · [Abrir la clase →](../classes/41/11/README.md)
 
 ### 12. Edición moderna: colecciones y bolsillo
 
 Responde a cómo la edición se organizó en colecciones con identidad. Se explican las colecciones temáticas, la serie con diseño reconocible, el director de colección y la selección de obras con criterio. Un ejemplo: una colección de clásicos con diseño uniforme se vende como conjunto y fideliza lectores. Cuesta distinguir línea editorial real de simple etiqueta. Se conecta con Dirección y gerencia editorial, donde se decide el catálogo, con Marketing del libro y comunidad y con Libro de bolsillo y revolución del paperback, que continúa la historia.
 
-**Evidencia:** Análisis de una colección histórica con criterio de selección, diseño y público al que apuntaba. · [Abrir la clase →](../classes/0917/README.md)
+**Evidencia:** Análisis de una colección histórica con criterio de selección, diseño y público al que apuntaba. · [Abrir la clase →](../classes/41/12/README.md)
 
 ### 13. Editoriales latinoamericanas y chilenas: historia
 
 Responde a cómo se formó el mundo editorial de la región y de Chile. Se revisan los primeros talleres y la prensa decimonónica, las casas que crecieron en el siglo XX, el papel del Estado en la edición, y los vaivenes entre expansión, censura y crisis. Un ejemplo: una editorial estatal puede llegar a lectores masivos, pero depende de la política del momento. Cuesta encontrar fuentes confiables y evitar generalizar de un país a otro. Se une a Imprenta en América, a Edición en el siglo XX: grandes casas y a Historia de la censura y del índice; los datos específicos deben verificarse.
 
-**Evidencia:** Línea de tiempo de la edición en Chile con cinco hitos, fuente de cada uno y una pregunta pendiente. · [Abrir la clase →](../classes/0918/README.md)
+**Evidencia:** Línea de tiempo de la edición en Chile con cinco hitos, fuente de cada uno y una pregunta pendiente. · [Abrir la clase →](../classes/41/13/README.md)
 
 ### 14. Edición en el siglo XX: grandes casas
 
 Responde a cómo surgieron los grandes grupos y sellos prestigiosos. Se estudia la construcción de catálogos de autor, la figura del editor como descubridor, la profesionalización de los agentes literarios y la concentración en conglomerados. Un ejemplo: una casa que apuesta por un autor desconocido y lo acompaña durante años forma un fondo valioso. Cuesta separar el mito del editor genial de las condiciones económicas de su éxito. Se vincula con Editorial tradicional y cargos, con La editorial como empresa y con Economía de la industria del libro.
 
-**Evidencia:** Estudio de caso de una casa editorial del siglo XX con fundación, catálogo, estrategia y fuentes. · [Abrir la clase →](../classes/0919/README.md)
+**Evidencia:** Estudio de caso de una casa editorial del siglo XX con fundación, catálogo, estrategia y fuentes. · [Abrir la clase →](../classes/41/14/README.md)
 
 ### 15. Libro de bolsillo y revolución del paperback
 
 Responde a cómo el libro barato y portátil amplió el público. Se estudian los formatos económicos, la venta en quioscos y estaciones, la edición en rústica de gran tirada y colecciones que llevaron los clásicos y la novedad a más lectores. Un ejemplo: un título conocido sale en rústica a un precio bajo y llega a nuevas audiencias. Cuesta distinguir popularización de pérdida de calidad, un debate recurrente. Se conecta con Edición moderna: colecciones y bolsillo, con Edición en el siglo XX: grandes casas y con Cadena de suministro, distribución y ventas.
 
-**Evidencia:** Ficha de un sello de bolsillo con formato, precio relativo, canales de venta y catálogo inicial. · [Abrir la clase →](../classes/0920/README.md)
+**Evidencia:** Ficha de un sello de bolsillo con formato, precio relativo, canales de venta y catálogo inicial. · [Abrir la clase →](../classes/41/15/README.md)
 
 ### 16. Edición independiente y contracultura
 
 Responde a cómo pequeños sellos y circuitos alternativos publicaron lo que las casas grandes no. Se ven las editoriales de resistencia, fanzines, imprentas artesanales, revistas literarias, ediciones de poesía y los modelos cooperativos. Un ejemplo: un colectivo imprime plaquettes con baja tirada y las vende en ferias y librerías amigas. Cuesta sostener económicamente esos proyectos y a la vez mantener independencia. Se relaciona con Poesía y antipoesía, con Revistas y publicaciones seriadas y con Editoriales latinoamericanas y chilenas: historia, y anticipa Autopublicación y plataformas.
 
-**Evidencia:** Ficha de un proyecto editorial independiente con contexto, formato, circuito de venta y desafíos. · [Abrir la clase →](../classes/0921/README.md)
+**Evidencia:** Ficha de un proyecto editorial independiente con contexto, formato, circuito de venta y desafíos. · [Abrir la clase →](../classes/41/16/README.md)
 
 ### 17. Edición digital y Kindle
 
 Responde a cómo el libro digital cambió la producción y la venta. Se explican los formatos y lectores electrónicos, el papel de las grandes tiendas en línea, la política de precios, los cambios en la lectura y la convivencia con el papel. Un ejemplo: una novela se publica en papel y en digital con el mismo texto y precios distintos. Cuesta evitar pronósticos extremos, como la desaparición del papel, que no se cumplieron. Se une a Digital publishing, EPUB y accesibilidad, a Metadatos, identificadores y descubribilidad y a Autopublicación y plataformas; las políticas comerciales requieren verificar vigencia.
 
-**Evidencia:** Resumen comparativo entre libro impreso y digital con costos, distribución, ventajas y límites, con fecha de consulta. · [Abrir la clase →](../classes/0922/README.md)
+**Evidencia:** Resumen comparativo entre libro impreso y digital con costos, distribución, ventajas y límites, con fecha de consulta. · [Abrir la clase →](../classes/41/17/README.md)
 
 ### 18. Autopublicación y plataformas
 
 Responde a cómo y por qué creció la publicación sin editorial. Se estudian las plataformas de impresión bajo demanda, las tiendas digitales, la edición por suscripción y la aparición de comunidades de autores. Un ejemplo: un autor publica por su cuenta, controla el precio y paga por edición, diseño y promoción. Cuesta distinguir autopublicación de calidad y simple volumen sin criterio. Se enlaza con Autopublicación y plataformas online, con Autor profesional y negocio y con Economía de plataformas y algoritmos; las condiciones de cada plataforma cambian y se verifican.
 
-**Evidencia:** Cuadro con tres plataformas de autopublicación: modelo, condiciones, derechos y fecha de consulta. · [Abrir la clase →](../classes/0923/README.md)
+**Evidencia:** Cuadro con tres plataformas de autopublicación: modelo, condiciones, derechos y fecha de consulta. · [Abrir la clase →](../classes/41/18/README.md)
 
 ### 19. Historia de la censura y del índice
 
 Responde a cómo los poderes han controlado qué se imprime y qué se lee. Se estudian licencias previas, listas de libros prohibidos, quema de libros, censuras políticas modernas y formas actuales, como presiones económicas y moderación en plataformas. Un ejemplo: un libro prohibido aumenta su fama y circula en copias clandestinas. Cuesta tratar el tema sin simplificar: no toda restricción tiene el mismo origen ni la misma legitimidad. Se vincula con Libro, Reforma y censura, con Ética, sostenibilidad y responsabilidad editorial y con Propiedad intelectual y derechos.
 
-**Evidencia:** Tabla de cinco casos de censura con época, autoridad, mecanismo y efecto sobre la circulación. · [Abrir la clase →](../classes/0924/README.md)
+**Evidencia:** Tabla de cinco casos de censura con época, autoridad, mecanismo y efecto sobre la circulación. · [Abrir la clase →](../classes/41/19/README.md)
 
 ### 20. Historia de las bibliotecas
 
 Responde a quién ha guardado el conocimiento y cómo se ha organizado. Recorre bibliotecas antiguas, monásticas, universitarias, nacionales, populares y digitales, y los criterios para reunir, catalogar y prestar. Un ejemplo: una biblioteca pública permite el acceso a lectores que no pueden comprar libros. Cuesta evitar el relato de un único gran incendio, porque la pérdida del saber fue gradual y compleja. Se une a Bibliotecología, catalogación y preservación, a Scriptoria, copistas y bibliotecas medievales y a Metadatos, identificadores y descubribilidad.
 
-**Evidencia:** Línea de tiempo comparada de cinco tipos de biblioteca con función, público y modo de organización. · [Abrir la clase →](../classes/0925/README.md)
+**Evidencia:** Línea de tiempo comparada de cinco tipos de biblioteca con función, público y modo de organización. · [Abrir la clase →](../classes/41/20/README.md)
 
 ### 21. Historia de los derechos de autor
 
 Responde a cómo se llegó a reconocer al autor como titular de derechos. Se estudian los privilegios de impresión, las primeras leyes de copyright, la propiedad literaria del siglo XIX, los convenios internacionales y los debates actuales sobre plazos y digital. Un ejemplo: una ley antigua protegía al impresor, no al autor. Cuesta reconocer que las reglas varían por país y época; no es asesoría legal. Se conecta con Propiedad intelectual y derechos, con Historia de la censura y del índice y con Economía del autor, donde el derecho se convierte en ingreso.
 
-**Evidencia:** Cronología comentada de cinco hitos de derechos de autor con propósito y beneficiarios de cada uno. · [Abrir la clase →](../classes/0926/README.md)
+**Evidencia:** Cronología comentada de cinco hitos de derechos de autor con propósito y beneficiarios de cada uno. · [Abrir la clase →](../classes/41/21/README.md)
 
 ### 22. Futuro del libro: escenarios
 
 Responde a cómo pensar el futuro del libro sin adivinar. Propone construir escenarios: cambios posibles en soportes, hábitos de lectura, inteligencia artificial, distribución y regulación, con señales a vigilar y supuestos explícitos. Un ejemplo: un escenario donde la lectura se fragmenta y otro donde se concentra en pocos formatos premium. Cuesta evitar profecías definitivas; la historia del bloque muestra que casi todas fallan. Se une a IA aplicada al ecosistema editorial, a Datos, analítica y economía editorial y a Carrera, innovación y proyecto final.
 
-**Evidencia:** Documento de tres escenarios con supuestos, señales observables, riesgos y oportunidades para un oficio editorial. · [Abrir la clase →](../classes/0927/README.md)
+**Evidencia:** Documento de tres escenarios con supuestos, señales observables, riesgos y oportunidades para un oficio editorial. · [Abrir la clase →](../classes/41/22/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

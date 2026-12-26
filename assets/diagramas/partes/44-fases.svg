@@ -12,18 +12,17 @@
 <line x1="278" y1="130.0" x2="312" y2="130.0" stroke="#7c5cff" stroke-width="2.5" marker-end="url(#fl)"/>
 <rect x="318" y="70" width="250" height="120" rx="12" fill="#dcebff" stroke="#1f6feb" stroke-width="2"/>
 <text x="332" y="96" font-size="12" fill="#555" font-family="Helvetica,Arial,sans-serif">Fase 2</text>
-<text x="332" y="120" font-size="15" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">Derechos, industria y</text>
-<text x="332" y="138" font-size="15" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">presentación</text>
-<text x="332" y="174" font-size="13" fill="#333" font-family="Helvetica,Arial,sans-serif">clases 11–14 · 4 clases</text>
+<text x="332" y="120" font-size="15" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">Derechos e industria</text>
+<text x="332" y="174" font-size="13" fill="#333" font-family="Helvetica,Arial,sans-serif">clases 11–13 · 3 clases</text>
 <line x1="572" y1="130.0" x2="606" y2="130.0" stroke="#7c5cff" stroke-width="2.5" marker-end="url(#fl)"/>
 <rect x="612" y="70" width="250" height="120" rx="12" fill="#d9f2e3" stroke="#2e8b57" stroke-width="2"/>
 <text x="626" y="96" font-size="12" fill="#555" font-family="Helvetica,Arial,sans-serif">Fase 3</text>
 <text x="626" y="120" font-size="15" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">Oficio: guion, imagen y lengua</text>
-<text x="626" y="174" font-size="13" fill="#333" font-family="Helvetica,Arial,sans-serif">clases 15–18 · 4 clases</text>
+<text x="626" y="174" font-size="13" fill="#333" font-family="Helvetica,Arial,sans-serif">clases 14–17 · 4 clases</text>
 <line x1="866" y1="130.0" x2="900" y2="130.0" stroke="#7c5cff" stroke-width="2.5" marker-end="url(#fl)"/>
 <rect x="906" y="70" width="250" height="120" rx="12" fill="#ece6ff" stroke="#7c5cff" stroke-width="2"/>
 <text x="920" y="96" font-size="12" fill="#555" font-family="Helvetica,Arial,sans-serif">Fase 4</text>
-<text x="920" y="120" font-size="15" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">Integración: simulador y</text>
+<text x="920" y="120" font-size="15" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">Presentación, simulador y</text>
 <text x="920" y="138" font-size="15" font-weight="bold" fill="#1a1a2e" font-family="Helvetica,Arial,sans-serif">proyecto</text>
-<text x="920" y="174" font-size="13" fill="#333" font-family="Helvetica,Arial,sans-serif">clases 19–20 · 2 clases</text>
+<text x="920" y="174" font-size="13" fill="#333" font-family="Helvetica,Arial,sans-serif">clases 18–20 · 3 clases</text>
 </svg>

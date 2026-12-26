@@ -40,12 +40,12 @@ Perfiles completos en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 34 · Psicología del lector](../partes/34-psicologia-del-lector.md) y [Parte 40 · Marketing del libro y comunidad](../partes/40-marketing-del-libro-y-comunidad.md)
 
-- [0880 · Marketing editorial: principios](../classes/0880/README.md)
-- [0881 · Público objetivo y posicionamiento](../classes/0881/README.md)
-- [0768 · Decisión de compra: portada, título y sinopsis](../classes/0768/README.md)
-- [0775 · Perfil de lector: personas objetivo](../classes/0775/README.md)
-- [0776 · Pruebas con lectores y grupos de enfoque](../classes/0776/README.md)
-- [0777 · Proyecto: estudio de lector para un título](../classes/0777/README.md)
+- [40.01 · Marketing editorial: principios](../classes/40/01/README.md)
+- [40.02 · Público objetivo y posicionamiento](../classes/40/02/README.md)
+- [34.09 · Decisión de compra: portada, título y sinopsis](../classes/34/09/README.md)
+- [34.16 · Perfil de lector: personas objetivo](../classes/34/16/README.md)
+- [34.17 · Pruebas con lectores y grupos de enfoque](../classes/34/17/README.md)
+- [34.18 · Proyecto: estudio de lector para un título](../classes/34/18/README.md)
 
 **Evidencia al cerrar la etapa:** perfil de lector objetivo con hipótesis validadas con al menos cinco lectores reales.
 
@@ -53,12 +53,12 @@ Perfiles completos en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 40](../partes/40-marketing-del-libro-y-comunidad.md)
 
-- [0882 · Título, subtítulo y portada como marketing](../classes/0882/README.md)
-- [0883 · Sinopsis, solapas y textos de venta](../classes/0883/README.md)
-- [0892 · Sitio web y SEO](../classes/0892/README.md)
-- [0894 · Reseñas y prelectores (ARC)](../classes/0894/README.md)
-- [0898 · Marketing de fondo y largo plazo](../classes/0898/README.md)
-- [0899 · Marketing de no ficción y autoridad](../classes/0899/README.md)
+- [40.03 · Título, subtítulo y portada como marketing](../classes/40/03/README.md)
+- [40.04 · Sinopsis, solapas y textos de venta](../classes/40/04/README.md)
+- [40.13 · Sitio web y SEO](../classes/40/13/README.md)
+- [40.15 · Reseñas y prelectores (ARC)](../classes/40/15/README.md)
+- [40.19 · Marketing de fondo y largo plazo](../classes/40/19/README.md)
+- [40.20 · Marketing de no ficción y autoridad](../classes/40/20/README.md)
 
 **Evidencia al cerrar la etapa:** título, subtítulo, sinopsis, solapa y texto de ficha coherentes con la cubierta y los metadatos.
 
@@ -66,13 +66,13 @@ Perfiles completos en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 40](../partes/40-marketing-del-libro-y-comunidad.md)
 
-- [0884 · Dossier de prensa y nota de prensa](../classes/0884/README.md)
-- [0885 · Relaciones con medios y reseñistas](../classes/0885/README.md)
-- [0889 · Booktubers, bookstagram y booktok](../classes/0889/README.md)
-- [0890 · Redes sociales para libros](../classes/0890/README.md)
-- [0891 · Newsletter y marketing de correo](../classes/0891/README.md)
-- [0895 · Comunidad de lectores y clubes](../classes/0895/README.md)
-- [0896 · Alianzas con librerías y bibliotecas](../classes/0896/README.md)
+- [40.05 · Dossier de prensa y nota de prensa](../classes/40/05/README.md)
+- [40.06 · Relaciones con medios y reseñistas](../classes/40/06/README.md)
+- [40.10 · Booktubers, bookstagram y booktok](../classes/40/10/README.md)
+- [40.11 · Redes sociales para libros](../classes/40/11/README.md)
+- [40.12 · Newsletter y marketing de correo](../classes/40/12/README.md)
+- [40.16 · Comunidad de lectores y clubes](../classes/40/16/README.md)
+- [40.17 · Alianzas con librerías y bibliotecas](../classes/40/17/README.md)
 
 **Evidencia al cerrar la etapa:** dossier de prensa, calendario editorial de redes y newsletter, y lista de aliados (librerías, clubes, bibliotecas).
 
@@ -80,13 +80,13 @@ Perfiles completos en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 40](../partes/40-marketing-del-libro-y-comunidad.md) y [Parte 39 · Cadena de suministro, distribución y ventas](../partes/39-cadena-de-suministro-distribucion-y-ventas.md)
 
-- [0886 · Lanzamiento: calendario y plan](../classes/0886/README.md)
-- [0887 · Presentaciones y eventos](../classes/0887/README.md)
-- [0888 · Ferias, festivales y circuitos literarios](../classes/0888/README.md)
-- [0893 · Publicidad paga: Amazon Ads, Meta y otras](../classes/0893/README.md)
-- [0866 · Librerías: independientes, cadenas y online](../classes/0866/README.md)
-- [0871 · Ferias del libro y eventos](../classes/0871/README.md)
-- [0874 · Comercio electrónico y marketplace](../classes/0874/README.md)
+- [40.07 · Lanzamiento: calendario y plan](../classes/40/07/README.md)
+- [40.08 · Presentaciones y eventos](../classes/40/08/README.md)
+- [40.09 · Ferias, festivales y circuitos literarios](../classes/40/09/README.md)
+- [40.14 · Publicidad paga: Amazon Ads, Meta y otras](../classes/40/14/README.md)
+- [39.03 · Librerías: independientes, cadenas y online](../classes/39/03/README.md)
+- [39.08 · Ferias del libro y eventos](../classes/39/08/README.md)
+- [39.11 · Comercio electrónico y marketplace](../classes/39/11/README.md)
 
 **Evidencia al cerrar la etapa:** plan de lanzamiento de 12 semanas con presupuesto y responsables.
 
@@ -94,13 +94,13 @@ Perfiles completos en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 42 · Datos, analítica y economía editorial](../partes/42-datos-analitica-y-economia-editorial.md) y [Parte 22 · Autor profesional y negocio](../partes/22-autor-profesional-y-negocio.md)
 
-- [0904 · Medición de campañas](../classes/0904/README.md)
-- [0942 · Economía del autor](../classes/0942/README.md)
-- [0943 · Economía de plataformas y algoritmos](../classes/0943/README.md)
-- [0903 · Ética del marketing: reseñas falsas y manipulación](../classes/0903/README.md)
-- [0487 · Marca de autor y posicionamiento](../classes/0487/README.md)
-- [0488 · Plataforma de autor: sitio, boletín y redes](../classes/0488/README.md)
-- [0505 · Plan de carrera a cinco años](../classes/0505/README.md)
+- [40.25 · Medición de campañas](../classes/40/25/README.md)
+- [42.15 · Economía del autor](../classes/42/15/README.md)
+- [42.16 · Economía de plataformas y algoritmos](../classes/42/16/README.md)
+- [40.24 · Ética del marketing: reseñas falsas y manipulación](../classes/40/24/README.md)
+- [22.02 · Marca de autor y posicionamiento](../classes/22/02/README.md)
+- [22.03 · Plataforma de autor: sitio, boletín y redes](../classes/22/03/README.md)
+- [22.20 · Plan de carrera a cinco años](../classes/22/20/README.md)
 
 **Evidencia al cerrar la etapa:** informe de resultados, regla de ética de reseñas y plan de carrera a cinco años.
 
@@ -150,11 +150,11 @@ Perfiles completos en el [índice de roles](../roles/README.md).
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 40 · Marketing del libro y comunidad](../partes/40-marketing-del-libro-y-comunidad.md) · clases 0880–0905
-- [Parte 39 · Cadena de suministro, distribución y ventas](../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · clases 0864–0879
-- [Parte 42 · Datos, analítica y economía editorial](../partes/42-datos-analitica-y-economia-editorial.md) · clases 0928–0945
-- [Parte 22 · Autor profesional y negocio](../partes/22-autor-profesional-y-negocio.md) · clases 0486–0505
-- [Parte 34 · Psicología del lector](../partes/34-psicologia-del-lector.md) · clases 0760–0777
+- [Parte 40 · Marketing del libro y comunidad](../partes/40-marketing-del-libro-y-comunidad.md) · clases 40.01–40.26
+- [Parte 39 · Cadena de suministro, distribución y ventas](../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · clases 39.01–39.16
+- [Parte 42 · Datos, analítica y economía editorial](../partes/42-datos-analitica-y-economia-editorial.md) · clases 42.01–42.18
+- [Parte 22 · Autor profesional y negocio](../partes/22-autor-profesional-y-negocio.md) · clases 22.01–22.20
+- [Parte 34 · Psicología del lector](../partes/34-psicologia-del-lector.md) · clases 34.01–34.18
 <!-- partes:fin -->
 
 ---

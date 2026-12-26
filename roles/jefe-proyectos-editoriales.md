@@ -82,25 +82,25 @@ Su valor está en la visibilidad: quién hace qué, para cuándo, con qué depen
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 24 · Software y producción editorial](../classes/0531/README.md)**
-  - [0531 · Elegir herramientas: criterios y flujo de trabajo](../classes/0531/README.md)
-  - [0540 · Control de versiones con Git para textos](../classes/0540/README.md)
-  - [0554 · Sistemas de gestión editorial y DAM](../classes/0554/README.md)
-  - [0555 · Gestión de proyectos editoriales: Notion, Trello, Airtable](../classes/0555/README.md)
-  - [0556 · Colaboración y control de cambios](../classes/0556/README.md)
-  - [0558 · Copias de seguridad y gestión de archivos](../classes/0558/README.md)
-- **[Parte 20 · Construcción integral de un libro](../classes/0435/README.md)**
-  - [0436 · De la idea al manuscrito final](../classes/0436/README.md)
-  - [0453 · Ficha del libro y metadatos](../classes/0453/README.md)
-  - [0455 · Dossier de producción](../classes/0455/README.md)
-  - [0456 · Lista de verificación final antes de publicar](../classes/0456/README.md)
-  - [0457 · Proyecto: maqueta completa de un libro](../classes/0457/README.md)
-- **[Parte 38 · Dirección y gerencia editorial](../classes/0842/README.md)**
-  - [0851 · Gestión de proveedores: imprentas, diseño, traducción](../classes/0851/README.md)
-  - [0852 · Calendario maestro y gestión de capacidad](../classes/0852/README.md)
-  - [0853 · Gestión de riesgos editoriales y legales](../classes/0853/README.md)
-  - [0858 · Política de calidad editorial y procesos](../classes/0858/README.md)
-  - [0863 · Proyecto: plan de dirección editorial a 12 meses](../classes/0863/README.md)
+- **[Parte 24 · Software y producción editorial](../classes/24/01/README.md)**
+  - [24.01 · Elegir herramientas: criterios y flujo de trabajo](../classes/24/01/README.md)
+  - [24.10 · Control de versiones con Git para textos](../classes/24/10/README.md)
+  - [24.24 · Sistemas de gestión editorial y DAM](../classes/24/24/README.md)
+  - [24.25 · Gestión de proyectos editoriales: Notion, Trello, Airtable](../classes/24/25/README.md)
+  - [24.26 · Colaboración y control de cambios](../classes/24/26/README.md)
+  - [24.28 · Copias de seguridad y gestión de archivos](../classes/24/28/README.md)
+- **[Parte 20 · Construcción integral de un libro](../classes/20/01/README.md)**
+  - [20.02 · De la idea al manuscrito final](../classes/20/02/README.md)
+  - [20.19 · Ficha del libro y metadatos](../classes/20/19/README.md)
+  - [20.21 · Dossier de producción](../classes/20/21/README.md)
+  - [20.22 · Lista de verificación final antes de publicar](../classes/20/22/README.md)
+  - [20.23 · Proyecto: maqueta completa de un libro](../classes/20/23/README.md)
+- **[Parte 38 · Dirección y gerencia editorial](../classes/38/01/README.md)**
+  - [38.10 · Gestión de proveedores: imprentas, diseño, traducción](../classes/38/10/README.md)
+  - [38.11 · Calendario maestro y gestión de capacidad](../classes/38/11/README.md)
+  - [38.12 · Gestión de riesgos editoriales y legales](../classes/38/12/README.md)
+  - [38.17 · Política de calidad editorial y procesos](../classes/38/17/README.md)
+  - [38.22 · Proyecto: plan de dirección editorial a 12 meses](../classes/38/22/README.md)
 
 ## 📈 Progresión de carrera
 

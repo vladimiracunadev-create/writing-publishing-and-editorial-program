@@ -67,22 +67,22 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0061 · Significado, sentido y referencia](../classes/0061/README.md) | Tabla con diez palabras: significado, sentido en una frase y referencia. | ✅ desarrollada |
-| 2 | [0062 · Sinonimia, antonimia y campos semánticos](../classes/0062/README.md) | Un campo semántico propio de 20 palabras con matices anotados entre sinónimos. | ✅ desarrollada |
-| 3 | [0063 · Polisemia y ambigüedad](../classes/0063/README.md) | Diez frases ambiguas con dos lecturas explícitas y una versión reescrita sin ambigüedad. | ✅ desarrollada |
-| 4 | [0064 · Denotación y connotación](../classes/0064/README.md) | Texto neutral reescrito en tres tonos mediante cambio de léxico, con comentario de cada elección. | ✅ desarrollada |
-| 5 | [0065 · Figuras retóricas y su función](../classes/0065/README.md) | Inventario de ocho figuras halladas en textos reales, con su función en cada caso. | ✅ desarrollada |
-| 6 | [0066 · Metáfora y metonimia](../classes/0066/README.md) | Veinte expresiones clasificadas como metáfora o metonimia, con tres metáforas nuevas propias. | ✅ desarrollada |
-| 7 | [0067 · Implicaturas e intención del hablante](../classes/0067/README.md) | Seis diálogos breves con el mensaje implícito de cada uno explicado en una frase. | ✅ desarrollada |
-| 8 | [0068 · Actos de habla](../classes/0068/README.md) | Análisis de seis mensajes editoriales reales o simulados: acto realizado y condiciones de éxito. | ✅ desarrollada |
-| 9 | [0069 · Cortesía y registro formal e informal](../classes/0069/README.md) | Mismo mensaje redactado en tres registros, con una nota sobre qué cambió y por qué. | ✅ desarrollada |
-| 10 | [0070 · Marcadores discursivos](../classes/0070/README.md) | Un párrafo propio con cinco marcadores de funciones distintas, justificado uno por uno. | ✅ desarrollada |
-| 11 | [0071 · Coherencia y cohesión textual](../classes/0071/README.md) | Diagnóstico de un texto defectuoso en dos columnas, coherencia y cohesión, con su versión corregida. | ✅ desarrollada |
-| 12 | [0072 · Anáfora, deixis y referencia textual](../classes/0072/README.md) | Texto con cadenas de referencia marcadas con colores y tres ambigüedades resueltas. | ✅ desarrollada |
-| 13 | [0073 · Texto, discurso y género discursivo](../classes/0073/README.md) | Ficha comparativa de cuatro géneros editoriales: propósito, estructura, registro y errores típicos. | ✅ desarrollada |
-| 14 | [0074 · Ironía, sarcasmo y humor verbal](../classes/0074/README.md) | Cinco mensajes con ironía reescritos para que no se malinterpreten, y uno al revés. | ✅ desarrollada |
-| 15 | [0075 · Léxico especializado y terminología](../classes/0075/README.md) | Glosario de 25 términos de un ámbito elegido, con definición propia y fuente consultada. | ✅ desarrollada |
-| 16 | [0076 · Proyecto: análisis pragmático de un texto](../classes/0076/README.md) | Informe de análisis de 2 a 3 páginas y versión reescrita del texto elegido. | ✅ desarrollada |
+| 1 | [04.01 · Significado, sentido y referencia](../classes/04/01/README.md) | Tabla con diez palabras: significado, sentido en una frase y referencia. | ✅ desarrollada |
+| 2 | [04.02 · Sinonimia, antonimia y campos semánticos](../classes/04/02/README.md) | Un campo semántico propio de 20 palabras con matices anotados entre sinónimos. | ✅ desarrollada |
+| 3 | [04.03 · Polisemia y ambigüedad](../classes/04/03/README.md) | Diez frases ambiguas con dos lecturas explícitas y una versión reescrita sin ambigüedad. | ✅ desarrollada |
+| 4 | [04.04 · Denotación y connotación](../classes/04/04/README.md) | Texto neutral reescrito en tres tonos mediante cambio de léxico, con comentario de cada elección. | ✅ desarrollada |
+| 5 | [04.05 · Figuras retóricas y su función](../classes/04/05/README.md) | Inventario de ocho figuras halladas en textos reales, con su función en cada caso. | ✅ desarrollada |
+| 6 | [04.06 · Metáfora y metonimia](../classes/04/06/README.md) | Veinte expresiones clasificadas como metáfora o metonimia, con tres metáforas nuevas propias. | ✅ desarrollada |
+| 7 | [04.07 · Implicaturas e intención del hablante](../classes/04/07/README.md) | Seis diálogos breves con el mensaje implícito de cada uno explicado en una frase. | ✅ desarrollada |
+| 8 | [04.08 · Actos de habla](../classes/04/08/README.md) | Análisis de seis mensajes editoriales reales o simulados: acto realizado y condiciones de éxito. | ✅ desarrollada |
+| 9 | [04.09 · Cortesía y registro formal e informal](../classes/04/09/README.md) | Mismo mensaje redactado en tres registros, con una nota sobre qué cambió y por qué. | ✅ desarrollada |
+| 10 | [04.10 · Marcadores discursivos](../classes/04/10/README.md) | Un párrafo propio con cinco marcadores de funciones distintas, justificado uno por uno. | ✅ desarrollada |
+| 11 | [04.11 · Coherencia y cohesión textual](../classes/04/11/README.md) | Diagnóstico de un texto defectuoso en dos columnas, coherencia y cohesión, con su versión corregida. | ✅ desarrollada |
+| 12 | [04.12 · Anáfora, deixis y referencia textual](../classes/04/12/README.md) | Texto con cadenas de referencia marcadas con colores y tres ambigüedades resueltas. | ✅ desarrollada |
+| 13 | [04.13 · Texto, discurso y género discursivo](../classes/04/13/README.md) | Ficha comparativa de cuatro géneros editoriales: propósito, estructura, registro y errores típicos. | ✅ desarrollada |
+| 14 | [04.14 · Ironía, sarcasmo y humor verbal](../classes/04/14/README.md) | Cinco mensajes con ironía reescritos para que no se malinterpreten, y uno al revés. | ✅ desarrollada |
+| 15 | [04.15 · Léxico especializado y terminología](../classes/04/15/README.md) | Glosario de 25 términos de un ámbito elegido, con definición propia y fuente consultada. | ✅ desarrollada |
+| 16 | [04.16 · Proyecto: análisis pragmático de un texto](../classes/04/16/README.md) | Informe de análisis de 2 a 3 páginas y versión reescrita del texto elegido. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
@@ -92,97 +92,97 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Qué quiere decir una palabra? La clase separa tres cosas que solemos mezclar: el significado (lo que registra el diccionario), el sentido (lo que la palabra quiere decir en esta frase concreta) y la referencia (la cosa o persona a la que apunta). «Capital» puede significar ciudad principal, dinero o letra mayúscula; en «la capital de Chile» su sentido es uno solo y su referencia, una ciudad. Suele costar porque en la vida diaria no notamos la diferencia. Es la base de todas las clases siguientes, y se retoma en Polisemia y ambigüedad.
 
-**Evidencia:** Tabla con diez palabras: significado, sentido en una frase y referencia. · [Abrir la clase →](../classes/0061/README.md)
+**Evidencia:** Tabla con diez palabras: significado, sentido en una frase y referencia. · [Abrir la clase →](../classes/04/01/README.md)
 
 ### 02. Sinonimia, antonimia y campos semánticos
 
 ¿Hay palabras que significan lo mismo? Casi nunca del todo. La clase enseña que los sinónimos comparten parte del significado pero difieren en registro, intensidad o uso: «terminar», «concluir» y «acabar» no siempre son intercambiables. Aprendes también a ordenar el vocabulario en campos semánticos (todo lo relativo al mar, al libro, a la edición) y a ver que los antónimos pueden ser graduales («frío–caliente») o excluyentes («vivo–muerto»). Lo difícil es resistir la tentación de cambiar una palabra repetida por cualquier sinónimo. Prepara Precisión léxica, en Oficio de escribir.
 
-**Evidencia:** Un campo semántico propio de 20 palabras con matices anotados entre sinónimos. · [Abrir la clase →](../classes/0062/README.md)
+**Evidencia:** Un campo semántico propio de 20 palabras con matices anotados entre sinónimos. · [Abrir la clase →](../classes/04/02/README.md)
 
 ### 03. Polisemia y ambigüedad
 
 Una palabra con varios sentidos (polisemia) no es lo mismo que dos palabras distintas que suenan igual (homonimia), y ninguna de las dos es lo mismo que una frase ambigua. La clase da herramientas para reconocer cada caso y decidir cuándo conviene aclarar. «Vi al hombre con el telescopio» tiene dos lecturas; en una novela puede ser un juego, en unas instrucciones, un riesgo. Costará distinguir la ambigüedad léxica de la sintáctica, que se apoya en lo visto en Lengua: gramática, ortografía y puntuación. Conecta con Significado, sentido y referencia.
 
-**Evidencia:** Diez frases ambiguas con dos lecturas explícitas y una versión reescrita sin ambigüedad. · [Abrir la clase →](../classes/0063/README.md)
+**Evidencia:** Diez frases ambiguas con dos lecturas explícitas y una versión reescrita sin ambigüedad. · [Abrir la clase →](../classes/04/03/README.md)
 
 ### 04. Denotación y connotación
 
 Además de lo que una palabra nombra (denotación), carga asociaciones, valoraciones y emociones (connotación). «Delgado», «flaco» y «esbelto» denotan algo parecido, pero connotan cosas muy distintas. En un texto informativo conviene vigilar la connotación para no sesgar; en uno literario se usa a propósito. Esta clase te entrena a leer con las dos capas y a elegir la palabra según el efecto que buscas. Suele costar porque las connotaciones varían entre países y generaciones. Es previa a Figuras retóricas y su función y a Ironía, sarcasmo y humor verbal.
 
-**Evidencia:** Texto neutral reescrito en tres tonos mediante cambio de léxico, con comentario de cada elección. · [Abrir la clase →](../classes/0064/README.md)
+**Evidencia:** Texto neutral reescrito en tres tonos mediante cambio de léxico, con comentario de cada elección. · [Abrir la clase →](../classes/04/04/README.md)
 
 ### 05. Figuras retóricas y su función
 
 Una figura retórica es un uso especial del lenguaje que busca un efecto: comparar, exagerar, repetir, contrastar. La clase no pide memorizar listas, sino preguntarse para qué sirve cada figura. La hipérbole de «te lo dije mil veces» enfatiza; el paralelismo da ritmo y memorabilidad en un eslogan o un discurso. Verás figuras de sentido, de construcción y de repetición, con ejemplos del lenguaje cotidiano y publicitario. Lo difícil es no adornar por adornar. Abre el camino a Metáfora y metonimia y se reutiliza en Metáforas propias y clichés, de Oficio de escribir.
 
-**Evidencia:** Inventario de ocho figuras halladas en textos reales, con su función en cada caso. · [Abrir la clase →](../classes/0065/README.md)
+**Evidencia:** Inventario de ocho figuras halladas en textos reales, con su función en cada caso. · [Abrir la clase →](../classes/04/05/README.md)
 
 ### 06. Metáfora y metonimia
 
 Son las dos figuras más productivas de la lengua. La metáfora identifica dos cosas por semejanza («el tiempo es oro»); la metonimia sustituye una cosa por otra cercana («leer a Cervantes» por leer su obra, «la corona» por la monarquía). La clase muestra que muchas expresiones cotidianas son metáforas ya gastadas y enseña a reconocer cuándo una metáfora aclara y cuándo confunde. Suele costar separar metáfora de comparación y de metonimia. Se aplica después en Metáforas propias y clichés y en la lectura de Poesía y antipoesía.
 
-**Evidencia:** Veinte expresiones clasificadas como metáfora o metonimia, con tres metáforas nuevas propias. · [Abrir la clase →](../classes/0066/README.md)
+**Evidencia:** Veinte expresiones clasificadas como metáfora o metonimia, con tres metáforas nuevas propias. · [Abrir la clase →](../classes/04/06/README.md)
 
 ### 07. Implicaturas e intención del hablante
 
 Muchas veces comunicamos más de lo que decimos. Si alguien pregunta «¿tienes hora?» no espera un «sí». Y si a la pregunta «¿cómo está el libro?» alguien responde «tiene una portada bonita», entendemos que el resto no es tan bueno. A eso se le llama implicatura: un significado que se deduce del contexto y de las expectativas de la conversación. La clase enseña a detectarlas en diálogos, reseñas y correos. Lo difícil es no sobreinterpretar. Se conecta con Inferencias y supuestos implícitos, en Lectura crítica y comprensión, y con Subtexto y sugerencia.
 
-**Evidencia:** Seis diálogos breves con el mensaje implícito de cada uno explicado en una frase. · [Abrir la clase →](../classes/0067/README.md)
+**Evidencia:** Seis diálogos breves con el mensaje implícito de cada uno explicado en una frase. · [Abrir la clase →](../classes/04/07/README.md)
 
 ### 08. Actos de habla
 
 Decir algo es, a menudo, hacer algo: prometer, ordenar, pedir disculpas, bautizar, declarar. La clase presenta los actos de habla y su dependencia del contexto: «te declaro socio» solo funciona si quien lo dice tiene autoridad para hacerlo. Verás ejemplos de la vida editorial: una oferta de contrato, un rechazo, una invitación a un taller, una cláusula. Aprendes a identificar qué acto realiza una frase y si lo hace con éxito o de manera ambigua. Suele costar ver que una pregunta puede ser en realidad una orden. Es la base de Cortesía y registro formal e informal.
 
-**Evidencia:** Análisis de seis mensajes editoriales reales o simulados: acto realizado y condiciones de éxito. · [Abrir la clase →](../classes/0068/README.md)
+**Evidencia:** Análisis de seis mensajes editoriales reales o simulados: acto realizado y condiciones de éxito. · [Abrir la clase →](../classes/04/08/README.md)
 
 ### 09. Cortesía y registro formal e informal
 
 ¿Cómo se ajusta lo que decimos a quien lo recibe? La clase estudia el registro (formal, informal, técnico, coloquial) y las estrategias de cortesía: atenuar una crítica, pedir sin imponer, rechazar sin herir. Compara un mismo mensaje a una autora novel, a un jefe de producción y a un amigo. Hay diferencias por país: el «usted» y el «tú» no se reparten igual en todos los lugares. Lo que más cuesta es mantener el registro estable a lo largo del texto. Se conecta con Tono, registro y destinatario, de Fundamentos de escritura.
 
-**Evidencia:** Mismo mensaje redactado en tres registros, con una nota sobre qué cambió y por qué. · [Abrir la clase →](../classes/0069/README.md)
+**Evidencia:** Mismo mensaje redactado en tres registros, con una nota sobre qué cambió y por qué. · [Abrir la clase →](../classes/04/09/README.md)
 
 ### 10. Marcadores discursivos
 
 Palabras como «sin embargo», «por ejemplo», «en cambio» o «así pues» no añaden información, pero dicen cómo se relaciona lo que viene con lo anterior: contraste, ejemplo, consecuencia, cierre. La clase los agrupa por función y enseña a elegir el correcto. Un «además» donde debía ir un «sin embargo» cambia el sentido del párrafo. También se muestra el error contrario, el exceso de conectores que vuelve pesado el texto. Es un puente hacia Coherencia y cohesión textual y se pone en práctica al reescribir en Reescritura como método.
 
-**Evidencia:** Un párrafo propio con cinco marcadores de funciones distintas, justificado uno por uno. · [Abrir la clase →](../classes/0070/README.md)
+**Evidencia:** Un párrafo propio con cinco marcadores de funciones distintas, justificado uno por uno. · [Abrir la clase →](../classes/04/10/README.md)
 
 ### 11. Coherencia y cohesión textual
 
 Un texto coherente tiene sentido global: cada parte aporta al conjunto y no se contradice. Un texto cohesionado está bien atado en su superficie: repeticiones, pronombres y conectores enlazan las frases. Pueden darse por separado: un texto puede estar muy cohesionado y ser incoherente, o al revés. La clase te da una lista de verificación para diagnosticar ambos problemas en un borrador y repararlos. Suele costar porque quien escribe «ve» la coherencia que tiene en la cabeza. Se retoma en Revisión por capas: estructura, escena, frase, de Oficio de escribir.
 
-**Evidencia:** Diagnóstico de un texto defectuoso en dos columnas, coherencia y cohesión, con su versión corregida. · [Abrir la clase →](../classes/0071/README.md)
+**Evidencia:** Diagnóstico de un texto defectuoso en dos columnas, coherencia y cohesión, con su versión corregida. · [Abrir la clase →](../classes/04/11/README.md)
 
 ### 12. Anáfora, deixis y referencia textual
 
 ¿A quién se refiere ese «él»? La anáfora usa pronombres y otras palabras para retomar lo ya dicho; la deixis señala desde el punto de vista de quien habla: «aquí», «ahora», «yo», «este». Cuando la referencia es difusa, el lector tiene que adivinar. La clase enseña a rastrear cadenas de referencia y a arreglarlas. Un ejemplo típico: «Marta le dijo a Laura que había ganado el premio», ¿quién ganó? Esto es especialmente delicado en traducción y en textos legales. Complementa Concordancia y régimen preposicional y prepara Punto de vista y distancia narrativa.
 
-**Evidencia:** Texto con cadenas de referencia marcadas con colores y tres ambigüedades resueltas. · [Abrir la clase →](../classes/0072/README.md)
+**Evidencia:** Texto con cadenas de referencia marcadas con colores y tres ambigüedades resueltas. · [Abrir la clase →](../classes/04/12/README.md)
 
 ### 13. Texto, discurso y género discursivo
 
 Un texto es una unidad de comunicación; un discurso es ese texto situado en un contexto y con un propósito; un género discursivo es una forma estable que reconocemos: carta, reseña, contraportada, informe, cláusula. La clase te enseña a reconocer los rasgos típicos de cada género y a ver qué se espera de ti cuando escribes uno. Una solicitud de beca y un poema no se juzgan con los mismos criterios. Suele costar entender que romper un género es posible, pero solo si se conoce. Se continúa en Tipos de texto: narrar, describir, exponer, argumentar y en Géneros y tipos de libros.
 
-**Evidencia:** Ficha comparativa de cuatro géneros editoriales: propósito, estructura, registro y errores típicos. · [Abrir la clase →](../classes/0073/README.md)
+**Evidencia:** Ficha comparativa de cuatro géneros editoriales: propósito, estructura, registro y errores típicos. · [Abrir la clase →](../classes/04/13/README.md)
 
 ### 14. Ironía, sarcasmo y humor verbal
 
 La ironía dice lo contrario de lo que se piensa y confía en que el lector lo note. El sarcasmo es una ironía con intención de herir. El humor verbal juega con la polisemia, la ambigüedad o el doble sentido. La clase estudia cómo se construyen y por qué se pierden por escrito, donde faltan el tono de voz y el gesto. Una ironía mal calibrada en un correo editorial puede arruinar una relación profesional. Se apoya en Implicaturas e intención del hablante y en Polisemia y ambigüedad, y prepara Humor y comedia, otro bloque del programa.
 
-**Evidencia:** Cinco mensajes con ironía reescritos para que no se malinterpreten, y uno al revés. · [Abrir la clase →](../classes/0074/README.md)
+**Evidencia:** Cinco mensajes con ironía reescritos para que no se malinterpreten, y uno al revés. · [Abrir la clase →](../classes/04/14/README.md)
 
 ### 15. Léxico especializado y terminología
 
 Cada oficio tiene su vocabulario: en edición, «galerada», «colofón», «tirada» o «cuadernillo» designan cosas precisas. La clase distingue entre jerga, tecnicismo y término normalizado, y explica cómo se construye un glosario fiable. Verás cuándo conviene usar el término técnico y cuándo explicarlo, según quién lee. Lo difícil es mantener coherencia: si una vez dices «prueba» y otra «galerada», el lector no sabrá si hablas de lo mismo. Se vincula con Diccionarios, corpus y manuales de estilo y con la gestión de glosarios en la edición profesional.
 
-**Evidencia:** Glosario de 25 términos de un ámbito elegido, con definición propia y fuente consultada. · [Abrir la clase →](../classes/0075/README.md)
+**Evidencia:** Glosario de 25 términos de un ámbito elegido, con definición propia y fuente consultada. · [Abrir la clase →](../classes/04/15/README.md)
 
 ### 16. Proyecto: análisis pragmático de un texto
 
 Cierre del bloque: eliges un texto real y breve (una contraportada, una carta editorial, un correo de rechazo, una cláusula) y lo analizas con todo lo aprendido. Entregas un informe de dos o tres páginas que identifique significados y connotaciones, figuras, implicaturas y actos de habla, registro, cohesión y referencias dudosas, y proponga una versión mejorada. Criterio de aceptación: cada observación debe señalar la frase exacta y explicar su efecto, y la reescritura debe resolver al menos tres problemas detectados. Usa las clases anteriores como lista de comprobación.
 
-**Evidencia:** Informe de análisis de 2 a 3 páginas y versión reescrita del texto elegido. · [Abrir la clase →](../classes/0076/README.md)
+**Evidencia:** Informe de análisis de 2 a 3 páginas y versión reescrita del texto elegido. · [Abrir la clase →](../classes/04/16/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

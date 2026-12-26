@@ -84,25 +84,25 @@ Las decisiones de contenido y de voz corresponden al autor; las normas de la cas
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 19 · Corrección y edición profesional](../classes/0399/README.md)**
-  - [0402 · Edición de línea](../classes/0402/README.md)
-  - [0403 · Corrección de estilo](../classes/0403/README.md)
-  - [0412 · Control de cambios en Word y Google Docs](../classes/0412/README.md)
-  - [0415 · Uso de la hoja de estilo editorial](../classes/0415/README.md)
-  - [0426 · Cómo negociar cambios con el autor](../classes/0426/README.md)
-  - [0433 · Simulador: corregir un manuscrito con errores sembrados](../classes/0433/README.md)
-- **[Parte 03 · Lengua: gramática, ortografía y puntuación](../classes/0031/README.md)**
-  - [0043 · Concordancia y régimen preposicional](../classes/0043/README.md)
-  - [0047 · Oraciones largas, cortas y ritmo](../classes/0047/README.md)
-  - [0049 · Queísmo, dequeísmo, laísmo, leísmo y loísmo](../classes/0049/README.md)
-  - [0050 · Gerundio, infinitivo y participio: usos y abusos](../classes/0050/README.md)
-  - [0055 · Normas de la RAE y ASALE: cómo consultarlas](../classes/0055/README.md)
-  - [0059 · Proyecto: guía de estilo personal](../classes/0059/README.md)
-- **[Parte 04 · Semántica, pragmática y registro](../classes/0061/README.md)**
-  - [0063 · Polisemia y ambigüedad](../classes/0063/README.md)
-  - [0069 · Cortesía y registro formal e informal](../classes/0069/README.md)
-  - [0071 · Coherencia y cohesión textual](../classes/0071/README.md)
-  - [0075 · Léxico especializado y terminología](../classes/0075/README.md)
+- **[Parte 19 · Corrección y edición profesional](../classes/19/01/README.md)**
+  - [19.04 · Edición de línea](../classes/19/04/README.md)
+  - [19.05 · Corrección de estilo](../classes/19/05/README.md)
+  - [19.14 · Control de cambios en Word y Google Docs](../classes/19/14/README.md)
+  - [19.17 · Uso de la hoja de estilo editorial](../classes/19/17/README.md)
+  - [19.31 · Cómo negociar cambios con el autor](../classes/19/31/README.md)
+  - [19.35 · Simulador: corregir un manuscrito con errores sembrados](../classes/19/35/README.md)
+- **[Parte 03 · Lengua: gramática, ortografía y puntuación](../classes/03/01/README.md)**
+  - [03.13 · Concordancia y régimen preposicional](../classes/03/13/README.md)
+  - [03.17 · Oraciones largas, cortas y ritmo](../classes/03/17/README.md)
+  - [03.19 · Queísmo, dequeísmo, laísmo, leísmo y loísmo](../classes/03/19/README.md)
+  - [03.20 · Gerundio, infinitivo y participio: usos y abusos](../classes/03/20/README.md)
+  - [03.25 · Normas de la RAE y ASALE: cómo consultarlas](../classes/03/25/README.md)
+  - [03.29 · Proyecto: guía de estilo personal](../classes/03/29/README.md)
+- **[Parte 04 · Semántica, pragmática y registro](../classes/04/01/README.md)**
+  - [04.03 · Polisemia y ambigüedad](../classes/04/03/README.md)
+  - [04.09 · Cortesía y registro formal e informal](../classes/04/09/README.md)
+  - [04.11 · Coherencia y cohesión textual](../classes/04/11/README.md)
+  - [04.15 · Léxico especializado y terminología](../classes/04/15/README.md)
 
 ## 📈 Progresión de carrera
 

@@ -82,24 +82,24 @@ En editoriales pequeñas el rol lo ejerce la dirección o un solo gestor; en las
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 36 · Propiedad intelectual y derechos](../classes/0796/README.md)**
-  - [0796 · Derecho de autor: principios](../classes/0796/README.md)
-  - [0797 · Derechos morales y patrimoniales](../classes/0797/README.md)
-  - [0802 · Cesión, licencia y reversión de derechos](../classes/0802/README.md)
-  - [0803 · Derechos subsidiarios: traducción, audio, adaptación](../classes/0803/README.md)
-  - [0816 · Contratos modelo y negociación](../classes/0816/README.md)
-  - [0817 · Proyecto: matriz de derechos de un título](../classes/0817/README.md)
-- **[Parte 31 · Localización, traducción e internacionalización](../classes/0696/README.md)**
-  - [0700 · Traducción y derechos: licencias y contratos](../classes/0700/README.md)
-  - [0701 · Cómo vender derechos de traducción](../classes/0701/README.md)
-  - [0702 · Ferias internacionales de derechos](../classes/0702/README.md)
-  - [0713 · Mercados y territorios editoriales](../classes/0713/README.md)
-  - [0714 · Proyecto: dossier de localización](../classes/0714/README.md)
-- **[Parte 44 · Adaptación, transmedia y narrativa multiformato](../classes/0964/README.md)**
-  - [0964 · Adaptar no es copiar: fidelidad, transformación y medio](../classes/0964/README.md)
-  - [0975 · Derechos audiovisuales, opción, adaptación y derivados](../classes/0975/README.md)
-  - [0977 · Pitch de adaptación, dossier, tratamiento y paquete](../classes/0977/README.md)
-  - [0981 · Adaptar un clásico: dominio público y reescrituras](../classes/0981/README.md)
+- **[Parte 36 · Propiedad intelectual y derechos](../classes/36/01/README.md)**
+  - [36.01 · Derecho de autor: principios](../classes/36/01/README.md)
+  - [36.02 · Derechos morales y patrimoniales](../classes/36/02/README.md)
+  - [36.07 · Cesión, licencia y reversión de derechos](../classes/36/07/README.md)
+  - [36.08 · Derechos subsidiarios: traducción, audio, adaptación](../classes/36/08/README.md)
+  - [36.21 · Contratos modelo y negociación](../classes/36/21/README.md)
+  - [36.22 · Proyecto: matriz de derechos de un título](../classes/36/22/README.md)
+- **[Parte 31 · Localización, traducción e internacionalización](../classes/31/01/README.md)**
+  - [31.05 · Traducción y derechos: licencias y contratos](../classes/31/05/README.md)
+  - [31.06 · Cómo vender derechos de traducción](../classes/31/06/README.md)
+  - [31.07 · Ferias internacionales de derechos](../classes/31/07/README.md)
+  - [31.18 · Mercados y territorios editoriales](../classes/31/18/README.md)
+  - [31.19 · Proyecto: dossier de localización](../classes/31/19/README.md)
+- **[Parte 44 · Adaptación, transmedia y narrativa multiformato](../classes/44/01/README.md)**
+  - [44.01 · Adaptar no es copiar: fidelidad, transformación y medio](../classes/44/01/README.md)
+  - [44.12 · Derechos audiovisuales, opción, adaptación y derivados](../classes/44/12/README.md)
+  - [44.18 · Pitch de adaptación, dossier, tratamiento y paquete](../classes/44/18/README.md)
+  - [44.17 · Adaptar un clásico: dominio público y reescrituras](../classes/44/17/README.md)
 
 ## 📈 Progresión de carrera
 

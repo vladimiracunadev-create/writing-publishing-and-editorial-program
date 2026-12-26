@@ -27,12 +27,12 @@
 
 ## 🔧 Cómo se hace
 
-1. **Decide el alcance** con el editor: qué índices y para qué público (ver [0684 · Indexación de libros: índices analíticos](../classes/0684/README.md)).
+1. **Decide el alcance** con el editor: qué índices y para qué público (ver [30.13 · Indexación de libros: índices analíticos](../classes/30/13/README.md)).
 2. **Define la política**: profundidad, cuántos niveles, tratamiento de nombres, alfabetización (letra por letra o palabra por palabra) y orden de variantes.
 3. **Espera a las pruebas de página** estables; la indexación depende de la paginación final o de anclas en el ebook.
 4. **Lee y marca conceptos**, no palabras; anota sinónimos y relaciones.
 5. **Construye entradas** con subentradas, remisiones y rangos de localizadores.
-6. **Usa software** de indexación o la función del programa de maquetación; revisa lo generado con criterio humano (ver [0685 · Indexación automática y asistida](../classes/0685/README.md)).
+6. **Usa software** de indexación o la función del programa de maquetación; revisa lo generado con criterio humano (ver [30.14 · Indexación automática y asistida](../classes/30/14/README.md)).
 7. **Edita el índice**: consolida duplicados, equilibra entradas, comprueba remisiones.
 8. **Maqueta** en columnas, con indentación clara y márgenes de legibilidad.
 9. **Valida** muestreando 10 a 20 entradas contra el texto y verificando que todos los vínculos del ebook funcionen.
@@ -77,12 +77,12 @@
 
 Partes: [Parte 30 · Bibliotecología, catalogación y preservación](../partes/30-bibliotecologia-catalogacion-y-preservacion.md) y [Parte 20 · Construcción integral de un libro](../partes/20-construccion-integral-de-un-libro.md).
 
-- [0684 · Indexación de libros: índices analíticos](../classes/0684/README.md)
-- [0685 · Indexación automática y asistida](../classes/0685/README.md)
-- [0675 · Encabezamientos de materia y tesauros](../classes/0675/README.md)
-- [0678 · Control de autoridades](../classes/0678/README.md)
-- [0748 · Gestión de notas y bibliografía](../classes/0748/README.md)
-- [0588 · Navegación, tabla de contenido y landmarks](../classes/0588/README.md)
+- [30.13 · Indexación de libros: índices analíticos](../classes/30/13/README.md)
+- [30.14 · Indexación automática y asistida](../classes/30/14/README.md)
+- [30.04 · Encabezamientos de materia y tesauros](../classes/30/04/README.md)
+- [30.07 · Control de autoridades](../classes/30/07/README.md)
+- [33.07 · Gestión de notas y bibliografía](../classes/33/07/README.md)
+- [26.05 · Navegación, tabla de contenido y landmarks](../classes/26/05/README.md)
 
 ## 👥 Roles relacionados
 

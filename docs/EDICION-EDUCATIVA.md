@@ -75,12 +75,12 @@ Un material educativo se usa de manera distinta de un libro de lectura: se consu
 - [Parte 47 · Edición educativa, técnica y especializada](../partes/47-edicion-educativa-tecnica-y-especializada.md).
 - [Parte 34 · Psicología del lector](../partes/34-psicologia-del-lector.md).
 - Clases recomendadas:
-  - [1036 · Edición educativa: currículo, aula y evaluación](../classes/1036/README.md)
-  - [1037 · Libros de texto: estructura y didáctica](../classes/1037/README.md)
-  - [1038 · Material para docentes y recursos digitales](../classes/1038/README.md)
-  - [1039 · Edición para lectura inicial y alfabetización](../classes/1039/README.md)
-  - [1050 · Edición de libros para personas con discapacidad](../classes/1050/README.md)
-  - [1052 · Proyecto: manual técnico o texto educativo completo](../classes/1052/README.md)
+  - [47.01 · Edición educativa: currículo, aula y evaluación](../classes/47/01/README.md)
+  - [47.02 · Libros de texto: estructura y didáctica](../classes/47/02/README.md)
+  - [47.03 · Material para docentes y recursos digitales](../classes/47/03/README.md)
+  - [47.04 · Edición para lectura inicial y alfabetización](../classes/47/04/README.md)
+  - [47.15 · Edición de libros para personas con discapacidad](../classes/47/15/README.md)
+  - [47.17 · Proyecto: manual técnico o texto educativo completo](../classes/47/17/README.md)
 
 ## 👥 Roles relacionados
 

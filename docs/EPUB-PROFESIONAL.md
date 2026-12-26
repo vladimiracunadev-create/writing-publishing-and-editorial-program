@@ -26,12 +26,12 @@
 
 ## 🔧 Cómo se hace
 
-1. **Parte de una fuente limpia**: manuscrito con estilos semánticos (ver [0537 · Markdown](../classes/0537/README.md) y [0538 · Pandoc y conversión de formatos](../classes/0538/README.md)).
+1. **Parte de una fuente limpia**: manuscrito con estilos semánticos (ver [24.07 · Markdown](../classes/24/07/README.md) y [24.08 · Pandoc y conversión de formatos](../classes/24/08/README.md)).
 2. **Decide el tipo**: reflowable por defecto; fixed layout solo si el diseño es contenido.
 3. **Construye el paquete**: documentos XHTML, hoja de estilos, imágenes optimizadas, fuentes con licencia de incrustación.
 4. **Declara metadatos** en el package document: título, idioma, identificador, responsables, fecha y accesibilidad.
 5. **Genera navegación**: tabla de contenido jerárquica, landmarks y, si procede, lista de páginas.
-6. **Estiliza con prudencia**: CSS simple, unidades relativas, sin bloquear preferencias del lector; prueba compatibilidad (ver [0587 · CSS para ebooks y compatibilidad en lectores](../classes/0587/README.md)).
+6. **Estiliza con prudencia**: CSS simple, unidades relativas, sin bloquear preferencias del lector; prueba compatibilidad (ver [26.04 · CSS para ebooks y compatibilidad en lectores](../classes/26/04/README.md)).
 7. **Cuida multimedia**: imágenes con alt, fuentes subconjuntadas, audio y video solo si el lector lo soporta.
 8. **Valida** con EPUBCheck y corrige errores y advertencias.
 9. **Prueba en dispositivos y apps reales** (e-ink, móvil, escritorio, Kindle tras conversión).
@@ -76,14 +76,14 @@
 
 Parte de referencia: [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md). Producción de apoyo en [Parte 24 · Software y producción editorial](../partes/24-software-y-produccion-editorial.md).
 
-- [0585 · EPUB: estructura y paquete](../classes/0585/README.md)
-- [0586 · EPUB reflowable y fixed layout](../classes/0586/README.md)
-- [0587 · CSS para ebooks y compatibilidad en lectores](../classes/0587/README.md)
-- [0588 · Navegación, tabla de contenido y landmarks](../classes/0588/README.md)
-- [0589 · Imágenes, fuentes y multimedia en EPUB](../classes/0589/README.md)
-- [0590 · Validación con EPUBCheck](../classes/0590/README.md)
-- [0591 · Ebooks en Kindle y conversión](../classes/0591/README.md)
-- [0604 · Proyecto: EPUB3 accesible validado](../classes/0604/README.md)
+- [26.02 · EPUB: estructura y paquete](../classes/26/02/README.md)
+- [26.03 · EPUB reflowable y fixed layout](../classes/26/03/README.md)
+- [26.04 · CSS para ebooks y compatibilidad en lectores](../classes/26/04/README.md)
+- [26.05 · Navegación, tabla de contenido y landmarks](../classes/26/05/README.md)
+- [26.06 · Imágenes, fuentes y multimedia en EPUB](../classes/26/06/README.md)
+- [26.07 · Validación con EPUBCheck](../classes/26/07/README.md)
+- [26.08 · Ebooks en Kindle y conversión](../classes/26/08/README.md)
+- [26.21 · Proyecto: EPUB3 accesible validado](../classes/26/21/README.md)
 
 ## 👥 Roles relacionados
 

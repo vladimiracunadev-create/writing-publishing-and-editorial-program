@@ -81,14 +81,14 @@
 
 Clases recomendadas:
 
-- [0352 · Pictogramas e ideogramas](../classes/0352/README.md)
-- [0353 · Cuneiforme y jeroglíficos](../classes/0353/README.md)
-- [0354 · Alfabetos: fenicio, griego, latino](../classes/0354/README.md)
-- [0355 · Escrituras asiáticas](../classes/0355/README.md)
-- [0356 · Soportes de la escritura: arcilla, papiro, pergamino, papel](../classes/0356/README.md)
-- [0357 · Del rollo al códice](../classes/0357/README.md)
-- [0358 · Escribas, copistas y scriptoria](../classes/0358/README.md)
-- [0361 · Escritura digital y nuevas formas](../classes/0361/README.md)
+- [16.06 · Pictogramas e ideogramas](../classes/16/06/README.md)
+- [16.07 · Cuneiforme y jeroglíficos](../classes/16/07/README.md)
+- [16.08 · Alfabetos: fenicio, griego, latino](../classes/16/08/README.md)
+- [16.09 · Escrituras asiáticas](../classes/16/09/README.md)
+- [16.10 · Soportes de la escritura: arcilla, papiro, pergamino, papel](../classes/16/10/README.md)
+- [16.11 · Del rollo al códice](../classes/16/11/README.md)
+- [16.12 · Escribas, copistas y scriptoria](../classes/16/12/README.md)
+- [16.15 · Escritura digital y nuevas formas](../classes/16/15/README.md)
 
 ## 👥 Roles relacionados
 

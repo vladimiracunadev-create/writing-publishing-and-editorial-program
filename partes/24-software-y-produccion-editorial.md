@@ -62,35 +62,35 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0531 · Elegir herramientas: criterios y flujo de trabajo](../classes/0531/README.md) | Matriz de decisión con criterios ponderados y flujo de trabajo elegido para un proyecto. | ✅ desarrollada |
-| 2 | [0532 · Word y estilos](../classes/0532/README.md) | Documento de prueba con estilos limpios, notas automáticas y mapa de encabezados. | ✅ desarrollada |
-| 3 | [0533 · Google Docs](../classes/0533/README.md) | Documento compartido con comentarios, sugerencias y versión exportada verificada. | ✅ desarrollada |
-| 4 | [0534 · LibreOffice](../classes/0534/README.md) | Documento en formato abierto exportado a PDF con registro de diferencias respecto de Word. | ✅ desarrollada |
-| 5 | [0535 · Scrivener](../classes/0535/README.md) | Proyecto con carpetas, fichas y una compilación exportada a un formato de entrega. | ✅ desarrollada |
-| 6 | [0536 · Obsidian](../classes/0536/README.md) | Bóveda de notas con diez fuentes enlazadas a un esquema de capítulos. | ✅ desarrollada |
-| 7 | [0537 · Markdown](../classes/0537/README.md) | Capítulo breve en Markdown con encabezados, listas, tabla, nota y verificación de conversión. | ✅ desarrollada |
-| 8 | [0538 · Pandoc y conversión de formatos](../classes/0538/README.md) | Script de conversión documentado que transforma un texto en EPUB y en DOCX. | ✅ desarrollada |
-| 9 | [0539 · LaTeX](../classes/0539/README.md) | Documento breve compuesto en LaTeX con referencias cruzadas, bibliografía y PDF generado. | ✅ desarrollada |
-| 10 | [0540 · Control de versiones con Git para textos](../classes/0540/README.md) | Repositorio de un capítulo con cinco cambios descritos y una rama fusionada. | ✅ desarrollada |
-| 11 | [0541 · Reedsy Studio](../classes/0541/README.md) | Libro de prueba exportado a EPUB y PDF con nota de límites detectados. | ✅ desarrollada |
-| 12 | [0542 · Atticus](../classes/0542/README.md) | Libro de prueba maquetado con plantilla y exportaciones comparadas con otra herramienta. | ✅ desarrollada |
-| 13 | [0543 · Vellum y herramientas de maquetación sencillas](../classes/0543/README.md) | Interior maquetado con vista previa y comparación de cuatro decisiones de estilo. | ✅ desarrollada |
-| 14 | [0544 · Adobe InDesign](../classes/0544/README.md) | Maqueta de ocho páginas con páginas maestras, estilos, PDF/X y informe de preflight. | ✅ desarrollada |
-| 15 | [0545 · Affinity Publisher](../classes/0545/README.md) | Capítulo maquetado con estilos y exportación PDF más tabla de diferencias con InDesign. | ✅ desarrollada |
-| 16 | [0546 · Scribus y alternativas libres](../classes/0546/README.md) | Libro breve maquetado con herramienta libre y PDF verificado contra especificaciones. | ✅ desarrollada |
-| 17 | [0547 · Photoshop, GIMP y tratamiento de imagen](../classes/0547/README.md) | Imagen en dos versiones, para imprenta y para EPUB, con ficha de parámetros. | ✅ desarrollada |
-| 18 | [0548 · Illustrator, Inkscape y vectores](../classes/0548/README.md) | Diagrama vectorial exportado a PDF y SVG con fuentes convertidas o incrustadas. | ✅ desarrollada |
-| 19 | [0549 · Kindle Create](../classes/0549/README.md) | Archivo preparado en la herramienta con revisión en vista previa y notas de problemas. | ✅ desarrollada |
-| 20 | [0550 · Sigil](../classes/0550/README.md) | EPUB corregido con tabla de contenido funcional y lista de cambios en el código. | ✅ desarrollada |
-| 21 | [0551 · Calibre](../classes/0551/README.md) | Registro de una conversión con metadatos editados, resultado comparado y problemas. | ✅ desarrollada |
-| 22 | [0552 · HTML/CSS para EPUB](../classes/0552/README.md) | Hoja de estilo para un EPUB con estructura HTML limpia probada en dos lectores. | ✅ desarrollada |
-| 23 | [0553 · Automatización editorial: macros, scripts y plantillas](../classes/0553/README.md) | Script o macro documentado con ejemplos de entrada y salida y prueba en copia. | ✅ desarrollada |
-| 24 | [0554 · Sistemas de gestión editorial y DAM](../classes/0554/README.md) | Esquema de organización de activos con convenciones de nombre, metadatos y permisos. | ✅ desarrollada |
-| 25 | [0555 · Gestión de proyectos editoriales: Notion, Trello, Airtable](../classes/0555/README.md) | Tablero de proyecto con estados, responsables y fechas para un título de prueba. | ✅ desarrollada |
-| 26 | [0556 · Colaboración y control de cambios](../classes/0556/README.md) | Protocolo de colaboración con reglas de versión, revisión y cierre aplicado a un texto. | ✅ desarrollada |
-| 27 | [0557 · QA digital](../classes/0557/README.md) | Informe de QA con casos de prueba, dispositivos, hallazgos y correcciones. | ✅ desarrollada |
-| 28 | [0558 · Copias de seguridad y gestión de archivos](../classes/0558/README.md) | Plan de copias con ubicaciones, frecuencia, nomenclatura y prueba de restauración registrada. | ✅ desarrollada |
-| 29 | [0559 · Proyecto EPUB + PDF](../classes/0559/README.md) | EPUB y PDF del mismo contenido con flujo documentado, informe de QA y declaración de IA. | ✅ desarrollada |
+| 1 | [24.01 · Elegir herramientas: criterios y flujo de trabajo](../classes/24/01/README.md) | Matriz de decisión con criterios ponderados y flujo de trabajo elegido para un proyecto. | ✅ desarrollada |
+| 2 | [24.02 · Word y estilos](../classes/24/02/README.md) | Documento de prueba con estilos limpios, notas automáticas y mapa de encabezados. | ✅ desarrollada |
+| 3 | [24.03 · Google Docs](../classes/24/03/README.md) | Documento compartido con comentarios, sugerencias y versión exportada verificada. | ✅ desarrollada |
+| 4 | [24.04 · LibreOffice](../classes/24/04/README.md) | Documento en formato abierto exportado a PDF con registro de diferencias respecto de Word. | ✅ desarrollada |
+| 5 | [24.05 · Scrivener](../classes/24/05/README.md) | Proyecto con carpetas, fichas y una compilación exportada a un formato de entrega. | ✅ desarrollada |
+| 6 | [24.06 · Obsidian](../classes/24/06/README.md) | Bóveda de notas con diez fuentes enlazadas a un esquema de capítulos. | ✅ desarrollada |
+| 7 | [24.07 · Markdown](../classes/24/07/README.md) | Capítulo breve en Markdown con encabezados, listas, tabla, nota y verificación de conversión. | ✅ desarrollada |
+| 8 | [24.08 · Pandoc y conversión de formatos](../classes/24/08/README.md) | Script de conversión documentado que transforma un texto en EPUB y en DOCX. | ✅ desarrollada |
+| 9 | [24.09 · LaTeX](../classes/24/09/README.md) | Documento breve compuesto en LaTeX con referencias cruzadas, bibliografía y PDF generado. | ✅ desarrollada |
+| 10 | [24.10 · Control de versiones con Git para textos](../classes/24/10/README.md) | Repositorio de un capítulo con cinco cambios descritos y una rama fusionada. | ✅ desarrollada |
+| 11 | [24.11 · Reedsy Studio](../classes/24/11/README.md) | Libro de prueba exportado a EPUB y PDF con nota de límites detectados. | ✅ desarrollada |
+| 12 | [24.12 · Atticus](../classes/24/12/README.md) | Libro de prueba maquetado con plantilla y exportaciones comparadas con otra herramienta. | ✅ desarrollada |
+| 13 | [24.13 · Vellum y herramientas de maquetación sencillas](../classes/24/13/README.md) | Interior maquetado con vista previa y comparación de cuatro decisiones de estilo. | ✅ desarrollada |
+| 14 | [24.14 · Adobe InDesign](../classes/24/14/README.md) | Maqueta de ocho páginas con páginas maestras, estilos, PDF/X y informe de preflight. | ✅ desarrollada |
+| 15 | [24.15 · Affinity Publisher](../classes/24/15/README.md) | Capítulo maquetado con estilos y exportación PDF más tabla de diferencias con InDesign. | ✅ desarrollada |
+| 16 | [24.16 · Scribus y alternativas libres](../classes/24/16/README.md) | Libro breve maquetado con herramienta libre y PDF verificado contra especificaciones. | ✅ desarrollada |
+| 17 | [24.17 · Photoshop, GIMP y tratamiento de imagen](../classes/24/17/README.md) | Imagen en dos versiones, para imprenta y para EPUB, con ficha de parámetros. | ✅ desarrollada |
+| 18 | [24.18 · Illustrator, Inkscape y vectores](../classes/24/18/README.md) | Diagrama vectorial exportado a PDF y SVG con fuentes convertidas o incrustadas. | ✅ desarrollada |
+| 19 | [24.19 · Kindle Create](../classes/24/19/README.md) | Archivo preparado en la herramienta con revisión en vista previa y notas de problemas. | ✅ desarrollada |
+| 20 | [24.20 · Sigil](../classes/24/20/README.md) | EPUB corregido con tabla de contenido funcional y lista de cambios en el código. | ✅ desarrollada |
+| 21 | [24.21 · Calibre](../classes/24/21/README.md) | Registro de una conversión con metadatos editados, resultado comparado y problemas. | ✅ desarrollada |
+| 22 | [24.22 · HTML/CSS para EPUB](../classes/24/22/README.md) | Hoja de estilo para un EPUB con estructura HTML limpia probada en dos lectores. | ✅ desarrollada |
+| 23 | [24.23 · Automatización editorial: macros, scripts y plantillas](../classes/24/23/README.md) | Script o macro documentado con ejemplos de entrada y salida y prueba en copia. | ✅ desarrollada |
+| 24 | [24.24 · Sistemas de gestión editorial y DAM](../classes/24/24/README.md) | Esquema de organización de activos con convenciones de nombre, metadatos y permisos. | ✅ desarrollada |
+| 25 | [24.25 · Gestión de proyectos editoriales: Notion, Trello, Airtable](../classes/24/25/README.md) | Tablero de proyecto con estados, responsables y fechas para un título de prueba. | ✅ desarrollada |
+| 26 | [24.26 · Colaboración y control de cambios](../classes/24/26/README.md) | Protocolo de colaboración con reglas de versión, revisión y cierre aplicado a un texto. | ✅ desarrollada |
+| 27 | [24.27 · QA digital](../classes/24/27/README.md) | Informe de QA con casos de prueba, dispositivos, hallazgos y correcciones. | ✅ desarrollada |
+| 28 | [24.28 · Copias de seguridad y gestión de archivos](../classes/24/28/README.md) | Plan de copias con ubicaciones, frecuencia, nomenclatura y prueba de restauración registrada. | ✅ desarrollada |
+| 29 | [24.29 · Proyecto EPUB + PDF](../classes/24/29/README.md) | EPUB y PDF del mismo contenido con flujo documentado, informe de QA y declaración de IA. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
@@ -100,175 +100,175 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Cómo se decide con qué programas trabajar sin dejarse llevar por la moda? La clase propone criterios: qué producto final necesitas, quién colabora, qué formatos aceptan los destinos, coste, curva de aprendizaje, dependencia de un proveedor y salida de datos. Un ejemplo: comparar dos flujos para una novela, uno con un solo programa y otro con texto plano y maquetación aparte. Cuesta separar lo que te gusta de lo que tu proyecto necesita. Se conecta con Automatización editorial: macros, scripts y plantillas y con Copias de seguridad y gestión de archivos.
 
-**Evidencia:** Matriz de decisión con criterios ponderados y flujo de trabajo elegido para un proyecto. · [Abrir la clase →](../classes/0531/README.md)
+**Evidencia:** Matriz de decisión con criterios ponderados y flujo de trabajo elegido para un proyecto. · [Abrir la clase →](../classes/24/01/README.md)
 
 ### 02. Word y estilos
 
 ¿Qué ventaja tiene usar estilos en lugar de dar formato a mano? La clase enseña a definir estilos de párrafo y carácter, a usar encabezados reales, listas y notas automáticas, y a evitar tabulaciones y espacios dobles. Un ejemplo: cambiar de una vez la sangría de todos los párrafos al modificar un solo estilo. Cuesta renunciar al formato manual, que parece más rápido. Se conecta con Jerarquía tipográfica interior, de la parte 20, con Colaboración y control de cambios y con la parte 19, Corrección y edición profesional.
 
-**Evidencia:** Documento de prueba con estilos limpios, notas automáticas y mapa de encabezados. · [Abrir la clase →](../classes/0532/README.md)
+**Evidencia:** Documento de prueba con estilos limpios, notas automáticas y mapa de encabezados. · [Abrir la clase →](../classes/24/02/README.md)
 
 ### 03. Google Docs
 
 ¿Cuándo conviene escribir y editar en un documento en línea compartido? La clase trata sus fortalezas, como colaboración simultánea, comentarios y sugerencias, y sus límites: control fino de formato, dependencia de conexión y de la cuenta, y exportación. Un ejemplo: un autor y un corrector que resuelven comentarios en un mismo archivo. Cuesta mantener un historial claro de versiones. Se conecta con Colaboración y control de cambios, con Word y estilos y con Copias de seguridad y gestión de archivos.
 
-**Evidencia:** Documento compartido con comentarios, sugerencias y versión exportada verificada. · [Abrir la clase →](../classes/0533/README.md)
+**Evidencia:** Documento compartido con comentarios, sugerencias y versión exportada verificada. · [Abrir la clase →](../classes/24/03/README.md)
 
 ### 04. LibreOffice
 
 ¿Qué ofrece una suite ofimática libre y gratuita para escribir y preparar libros? La clase muestra Writer con estilos, formatos abiertos, exportación a PDF y EPUB cuando sea posible, y compatibilidad con archivos de Word. Un ejemplo: abrir un documento de Word y comprobar qué estilos se conservan. Cuesta aceptar diferencias de apariencia al pasar de un programa a otro. Se conecta con Word y estilos, con Elegir herramientas: criterios y flujo de trabajo y con Pandoc y conversión de formatos.
 
-**Evidencia:** Documento en formato abierto exportado a PDF con registro de diferencias respecto de Word. · [Abrir la clase →](../classes/0534/README.md)
+**Evidencia:** Documento en formato abierto exportado a PDF con registro de diferencias respecto de Word. · [Abrir la clase →](../classes/24/04/README.md)
 
 ### 05. Scrivener
 
 ¿Cómo se organiza un proyecto largo con muchas piezas? La clase presenta la carpeta de proyecto, el cuaderno de investigación, el tablero de fichas, los metadatos por escena y la exportación mediante compilación a varios formatos. Un ejemplo: reordenar escenas de una novela en el tablero y compilar un borrador para el corrector. Cuesta entender la compilación. Verificar versión y licencia vigentes. Se conecta con Estructura de un libro de ficción, de la parte 20, con Obsidian y con la parte 6, Oficio de escribir.
 
-**Evidencia:** Proyecto con carpetas, fichas y una compilación exportada a un formato de entrega. · [Abrir la clase →](../classes/0535/README.md)
+**Evidencia:** Proyecto con carpetas, fichas y una compilación exportada a un formato de entrega. · [Abrir la clase →](../classes/24/05/README.md)
 
 ### 06. Obsidian
 
 ¿Cómo se construye una base de notas conectadas para investigar y escribir? La clase explica notas en Markdown, enlaces internos, etiquetas, plantillas y gráfico de relaciones, y cómo se usan en no ficción o en construcción de mundos. Un ejemplo: una nota por fuente que enlaza a los capítulos donde se usa. Cuesta mantener el orden cuando crece el número de notas. Los datos quedan en archivos locales de texto. Se conecta con Markdown, con la parte 33, Investigación y documentación, y con Control de versiones con Git para textos.
 
-**Evidencia:** Bóveda de notas con diez fuentes enlazadas a un esquema de capítulos. · [Abrir la clase →](../classes/0536/README.md)
+**Evidencia:** Bóveda de notas con diez fuentes enlazadas a un esquema de capítulos. · [Abrir la clase →](../classes/24/06/README.md)
 
 ### 07. Markdown
 
 ¿Por qué escribir con marcas simples en vez de un procesador gráfico? La clase enseña la sintaxis: encabezados, énfasis, listas, enlaces, imágenes, citas y tablas, y explica su valor: texto plano portable, legible por humanos y convertible a muchos formatos. Un ejemplo: un capítulo en Markdown que se convierte luego a HTML y a PDF. Cuesta aceptar que el aspecto lo define otra herramienta. Se conecta con Pandoc y conversión de formatos, con Obsidian y con HTML/CSS para EPUB.
 
-**Evidencia:** Capítulo breve en Markdown con encabezados, listas, tabla, nota y verificación de conversión. · [Abrir la clase →](../classes/0537/README.md)
+**Evidencia:** Capítulo breve en Markdown con encabezados, listas, tabla, nota y verificación de conversión. · [Abrir la clase →](../classes/24/07/README.md)
 
 ### 08. Pandoc y conversión de formatos
 
 ¿Cómo se pasa un texto de un formato a otro sin rehacerlo? La clase presenta Pandoc como conversor de línea de comandos entre Markdown, Word, HTML y EPUB, con plantillas y archivos de configuración. Un ejemplo: convertir un manuscrito de Word a Markdown y de allí a EPUB con una hoja de estilo propia. Cuesta usar la línea de comandos por primera vez y aceptar que no toda conversión es perfecta. Se conecta con Markdown, con Archivos digitales: EPUB y PDF, de la parte 20, y con HTML/CSS para EPUB.
 
-**Evidencia:** Script de conversión documentado que transforma un texto en EPUB y en DOCX. · [Abrir la clase →](../classes/0538/README.md)
+**Evidencia:** Script de conversión documentado que transforma un texto en EPUB y en DOCX. · [Abrir la clase →](../classes/24/08/README.md)
 
 ### 09. LaTeX
 
 ¿Cuándo conviene componer un libro con un sistema de marcas? La clase presenta LaTeX como sistema de composición con control preciso de fórmulas, referencias, bibliografía e índices, y su curva de aprendizaje. Un ejemplo: un manual técnico con ecuaciones numeradas y referencias cruzadas. Cuesta la sintaxis y los mensajes de error. Es excesivo para una novela sencilla. Se conecta con la parte 28, Publicación científica y editorial académica, con la parte 47, Edición educativa, técnica y especializada, y con Markdown.
 
-**Evidencia:** Documento breve compuesto en LaTeX con referencias cruzadas, bibliografía y PDF generado. · [Abrir la clase →](../classes/0539/README.md)
+**Evidencia:** Documento breve compuesto en LaTeX con referencias cruzadas, bibliografía y PDF generado. · [Abrir la clase →](../classes/24/09/README.md)
 
 ### 10. Control de versiones con Git para textos
 
 ¿Cómo se guarda la historia de un texto y se vuelve a un punto anterior? La clase enseña los conceptos de repositorio, cambio guardado con mensaje, rama y fusión, y su uso en textos en formato plano, con límites con archivos binarios. Un ejemplo: probar una reescritura en una rama y fusionarla o descartarla. Cuesta entender las ramas. Se conecta con Colaboración y control de cambios, con Copias de seguridad y gestión de archivos y con Markdown.
 
-**Evidencia:** Repositorio de un capítulo con cinco cambios descritos y una rama fusionada. · [Abrir la clase →](../classes/0540/README.md)
+**Evidencia:** Repositorio de un capítulo con cinco cambios descritos y una rama fusionada. · [Abrir la clase →](../classes/24/10/README.md)
 
 ### 11. Reedsy Studio
 
 ¿Qué ofrece un editor en línea pensado para producir libros? La clase estudia un entorno que combina escritura, maquetación básica y exportación a formatos de libro, con sus plantillas y límites de personalización. Un ejemplo: subir un manuscrito, elegir un estilo y exportar EPUB y PDF. Cuesta comprobar qué libertad real ofrece. Verificar funciones y condiciones vigentes en el sitio oficial. Se conecta con Atticus, con Vellum y herramientas de maquetación sencillas y con la parte 23, Autopublicación y plataformas online.
 
-**Evidencia:** Libro de prueba exportado a EPUB y PDF con nota de límites detectados. · [Abrir la clase →](../classes/0541/README.md)
+**Evidencia:** Libro de prueba exportado a EPUB y PDF con nota de límites detectados. · [Abrir la clase →](../classes/24/11/README.md)
 
 ### 12. Atticus
 
 ¿Qué aporta una aplicación de escritura y maquetación de compra única o suscripción para autores independientes? La clase muestra su flujo de importación, plantillas, elementos del libro y exportación a varios formatos, y lo compara con otras opciones. Un ejemplo: preparar una novela con capítulos, página de derechos y exportar archivos para dos tiendas. Cuesta valorar el coste frente a alternativas gratuitas. Verificar precio y funciones vigentes. Se conecta con Vellum y herramientas de maquetación sencillas, con Reedsy Studio y con la parte 23.
 
-**Evidencia:** Libro de prueba maquetado con plantilla y exportaciones comparadas con otra herramienta. · [Abrir la clase →](../classes/0542/README.md)
+**Evidencia:** Libro de prueba maquetado con plantilla y exportaciones comparadas con otra herramienta. · [Abrir la clase →](../classes/24/12/README.md)
 
 ### 13. Vellum y herramientas de maquetación sencillas
 
 ¿Cómo se obtiene un interior cuidado con poca complejidad técnica? La clase examina herramientas de maquetación guiada: estilos predefinidos, vista previa por dispositivo y exportación directa, con sus limitaciones de personalización y plataforma. Un ejemplo: maquetar una novela y comparar la vista en papel y en lector digital. Cuesta saber cuándo la simplicidad se vuelve un límite. Verificar plataforma y condiciones vigentes. Se conecta con Atticus, con Adobe InDesign, que ofrece control total, y con Kindle Create.
 
-**Evidencia:** Interior maquetado con vista previa y comparación de cuatro decisiones de estilo. · [Abrir la clase →](../classes/0543/README.md)
+**Evidencia:** Interior maquetado con vista previa y comparación de cuatro decisiones de estilo. · [Abrir la clase →](../classes/24/13/README.md)
 
 ### 14. Adobe InDesign
 
 ¿Qué permite una herramienta profesional de maquetación? La clase presenta páginas maestras, estilos de párrafo y carácter, marcos de texto enlazados, tablas, imágenes vinculadas, preflight y exportación a PDF/X y EPUB. Un ejemplo: maquetar un libro de ensayo con notas, imágenes y un índice. Cuesta la complejidad de la interfaz y el coste de suscripción; verificar vigencia. Se conecta con Maquetación: mancha, márgenes y retícula y Originales para imprenta: PDF/X, de la parte 20, y con la parte 25, Tipografía, diseño y producción física.
 
-**Evidencia:** Maqueta de ocho páginas con páginas maestras, estilos, PDF/X y informe de preflight. · [Abrir la clase →](../classes/0544/README.md)
+**Evidencia:** Maqueta de ocho páginas con páginas maestras, estilos, PDF/X y informe de preflight. · [Abrir la clase →](../classes/24/14/README.md)
 
 ### 15. Affinity Publisher
 
 ¿Qué alternativas hay para la maquetación profesional? La clase estudia esta aplicación de maquetación: estilos, páginas maestras, integración con editores de imagen y vector de la misma familia, y exportación a PDF. Un ejemplo: maquetar un folleto y un capítulo y comparar el resultado con InDesign. Cuesta evaluar funciones frente a un estándar de la industria y su compatibilidad. Verificar licencia y versión vigentes. Se conecta con Adobe InDesign, con Scribus y alternativas libres y con Illustrator, Inkscape y vectores.
 
-**Evidencia:** Capítulo maquetado con estilos y exportación PDF más tabla de diferencias con InDesign. · [Abrir la clase →](../classes/0545/README.md)
+**Evidencia:** Capítulo maquetado con estilos y exportación PDF más tabla de diferencias con InDesign. · [Abrir la clase →](../classes/24/15/README.md)
 
 ### 16. Scribus y alternativas libres
 
 ¿Se puede maquetar con software libre? La clase presenta Scribus como programa de código abierto con marcos, estilos, gestión de color y exportación a PDF, y menciona otras vías libres. Un ejemplo: preparar un libro de poemas con una maqueta sencilla. Cuesta que la interfaz y los flujos son distintos de los comerciales. Se evalúa si el resultado cumple las especificaciones de imprenta. Se conecta con Affinity Publisher, con Adobe InDesign y con la parte 25.
 
-**Evidencia:** Libro breve maquetado con herramienta libre y PDF verificado contra especificaciones. · [Abrir la clase →](../classes/0546/README.md)
+**Evidencia:** Libro breve maquetado con herramienta libre y PDF verificado contra especificaciones. · [Abrir la clase →](../classes/24/16/README.md)
 
 ### 17. Photoshop, GIMP y tratamiento de imagen
 
 ¿Cómo se prepara una imagen rasterizada para un libro? La clase trata resolución, tamaño, recorte, corrección de tono y color, modo RGB y CMYK, formatos y compresión, con Photoshop y la alternativa libre GIMP. Un ejemplo: preparar una fotografía a 300 píxeles por pulgada para impresión y una versión liviana para EPUB. Cuesta no sobrescribir el original. Se conecta con Ilustraciones, figuras y permisos, de la parte 20, con Illustrator, Inkscape y vectores y con Pruebas de color y ploteado.
 
-**Evidencia:** Imagen en dos versiones, para imprenta y para EPUB, con ficha de parámetros. · [Abrir la clase →](../classes/0547/README.md)
+**Evidencia:** Imagen en dos versiones, para imprenta y para EPUB, con ficha de parámetros. · [Abrir la clase →](../classes/24/17/README.md)
 
 ### 18. Illustrator, Inkscape y vectores
 
 ¿Para qué sirven los gráficos vectoriales en un libro? La clase explica trazados, curvas y escalabilidad, y se aplica en diagramas, logotipos, mapas e ilustraciones, con Illustrator e Inkscape. Un ejemplo: un diagrama vectorial que se mantiene nítido en cualquier tamaño y se exporta a SVG para el EPUB. Cuesta pensar en trazos y no en píxeles. Se conecta con Photoshop, GIMP y tratamiento de imagen, con Ilustrador/a y portadista, de la parte 21, y con Imágenes, fuentes y multimedia en EPUB, de la parte 26.
 
-**Evidencia:** Diagrama vectorial exportado a PDF y SVG con fuentes convertidas o incrustadas. · [Abrir la clase →](../classes/0548/README.md)
+**Evidencia:** Diagrama vectorial exportado a PDF y SVG con fuentes convertidas o incrustadas. · [Abrir la clase →](../classes/24/18/README.md)
 
 ### 19. Kindle Create
 
 ¿Qué herramienta ayuda a preparar un libro para el ecosistema de Amazon? La clase presenta Kindle Create como utilidad para formatear e inspeccionar un libro antes de subirlo, con sus plantillas, vista previa y límites. Un ejemplo: importar un documento y generar un archivo para publicación digital. Cuesta que las especificaciones y herramientas de la plataforma cambian; verificar vigencia en la documentación oficial. Se conecta con Ebooks en Kindle y conversión, de la parte 26, con Calibre y con la parte 23, Autopublicación y plataformas online.
 
-**Evidencia:** Archivo preparado en la herramienta con revisión en vista previa y notas de problemas. · [Abrir la clase →](../classes/0549/README.md)
+**Evidencia:** Archivo preparado en la herramienta con revisión en vista previa y notas de problemas. · [Abrir la clase →](../classes/24/19/README.md)
 
 ### 20. Sigil
 
 ¿Cómo se edita un EPUB por dentro? La clase presenta Sigil como editor de EPUB con vista de código y vista previa, gestión de manifiesto, hojas de estilo y tabla de contenido. Un ejemplo: corregir un EPUB cuya tabla de contenido no navega bien. Cuesta moverse entre código y vista previa. Se conecta con EPUB: estructura y paquete, de la parte 26, con HTML/CSS para EPUB y con Calibre, que sirve para convertir y revisar.
 
-**Evidencia:** EPUB corregido con tabla de contenido funcional y lista de cambios en el código. · [Abrir la clase →](../classes/0550/README.md)
+**Evidencia:** EPUB corregido con tabla de contenido funcional y lista de cambios en el código. · [Abrir la clase →](../classes/24/20/README.md)
 
 ### 21. Calibre
 
 ¿Qué hace un gestor de bibliotecas digitales y conversor de formatos? La clase muestra cómo organizar una colección de libros electrónicos, editar metadatos, convertir entre formatos y revisar la salida, con sus límites de calidad. Un ejemplo: convertir un EPUB a otro formato y comparar las diferencias visibles. Cuesta aceptar que una conversión automática puede degradar el resultado. Se conecta con Sigil, con Pandoc y conversión de formatos y con la parte 30, Bibliotecología, catalogación y preservación.
 
-**Evidencia:** Registro de una conversión con metadatos editados, resultado comparado y problemas. · [Abrir la clase →](../classes/0551/README.md)
+**Evidencia:** Registro de una conversión con metadatos editados, resultado comparado y problemas. · [Abrir la clase →](../classes/24/21/README.md)
 
 ### 22. HTML/CSS para EPUB
 
 ¿Qué necesitas saber de HTML y CSS para controlar el aspecto de un EPUB? La clase explica estructura semántica, etiquetas de encabezado y párrafo, clases, estilos para texto, imágenes y listas, y las propiedades que los lectores suelen respetar. Un ejemplo: definir una hoja de estilo con sangría de primera línea y control de saltos. Cuesta que cada lector interpreta el estilo de manera algo distinta. Se conecta con Markdown, con CSS para ebooks y compatibilidad en lectores, de la parte 26, y con Sigil.
 
-**Evidencia:** Hoja de estilo para un EPUB con estructura HTML limpia probada en dos lectores. · [Abrir la clase →](../classes/0552/README.md)
+**Evidencia:** Hoja de estilo para un EPUB con estructura HTML limpia probada en dos lectores. · [Abrir la clase →](../classes/24/22/README.md)
 
 ### 23. Automatización editorial: macros, scripts y plantillas
 
 ¿Qué tareas repetitivas pueden hacerse solas? La clase enseña a identificar pasos mecánicos, como buscar dobles espacios, aplicar estilos o renombrar archivos, y a resolverlos con macros, scripts simples y plantillas, siempre con copia previa y prueba. Un ejemplo: una macro que sustituye comillas rectas por tipográficas y registra los cambios. Cuesta no automatizar lo que aún no se entiende. Se conecta con Word y estilos, con Pandoc y conversión de formatos y con la parte 32, IA aplicada al ecosistema editorial.
 
-**Evidencia:** Script o macro documentado con ejemplos de entrada y salida y prueba en copia. · [Abrir la clase →](../classes/0553/README.md)
+**Evidencia:** Script o macro documentado con ejemplos de entrada y salida y prueba en copia. · [Abrir la clase →](../classes/24/23/README.md)
 
 ### 24. Sistemas de gestión editorial y DAM
 
 ¿Cómo se guardan y encuentran los archivos de muchos libros? La clase explica los sistemas de gestión de contenidos editoriales y los de gestión de activos digitales, o DAM: versiones, metadatos de archivos, permisos y búsqueda. Un ejemplo: localizar la portada vigente y su licencia de imagen en segundos. Cuesta definir convenciones de nombre y mantenerlas. Se conecta con Bibliotecario/a editorial y documentalista, de la parte 21, con Copias de seguridad y gestión de archivos y con la parte 27.
 
-**Evidencia:** Esquema de organización de activos con convenciones de nombre, metadatos y permisos. · [Abrir la clase →](../classes/0554/README.md)
+**Evidencia:** Esquema de organización de activos con convenciones de nombre, metadatos y permisos. · [Abrir la clase →](../classes/24/24/README.md)
 
 ### 25. Gestión de proyectos editoriales: Notion, Trello, Airtable
 
 ¿Cómo se coordinan tareas, plazos y responsables de un libro? La clase compara herramientas de tableros, bases y listas: Notion, Trello y Airtable, y diseña un flujo de estados, desde manuscrito recibido hasta publicado. Un ejemplo: un tablero con una tarjeta por título y listas por etapa. Cuesta evitar sobrecargar el sistema. Verificar planes y condiciones vigentes. Se conecta con Calendario de producción y Editor de producción y gestor de proyectos, de la parte 21, y con la parte 38.
 
-**Evidencia:** Tablero de proyecto con estados, responsables y fechas para un título de prueba. · [Abrir la clase →](../classes/0555/README.md)
+**Evidencia:** Tablero de proyecto con estados, responsables y fechas para un título de prueba. · [Abrir la clase →](../classes/24/25/README.md)
 
 ### 26. Colaboración y control de cambios
 
 ¿Cómo se trabaja entre varias personas sobre un mismo texto sin perder cambios? La clase trata control de cambios, comentarios, nombres de archivo versionados, ronda única de integración y resolución de conflictos, en procesadores y en repositorios. Un ejemplo: un autor y un corrector intercambian un documento con cambios visibles y se aceptan en una sola pasada. Cuesta acordar quién integra y cuándo. Se conecta con Google Docs, con Control de versiones con Git para textos y con la parte 19, Corrección y edición profesional.
 
-**Evidencia:** Protocolo de colaboración con reglas de versión, revisión y cierre aplicado a un texto. · [Abrir la clase →](../classes/0556/README.md)
+**Evidencia:** Protocolo de colaboración con reglas de versión, revisión y cierre aplicado a un texto. · [Abrir la clase →](../classes/24/26/README.md)
 
 ### 27. QA digital
 
 ¿Cómo se comprueba que un archivo digital funciona? La clase propone listas de verificación: validación técnica, lectura en varios dispositivos, enlaces, imágenes, tabla de contenido, metadatos y accesibilidad básica, con registro de hallazgos. Un ejemplo: detectar que un EPUB abre en un lector pero falla en otro. Cuesta probar de verdad en varios entornos. Se conecta con Validación con EPUBCheck, de la parte 26, con Lista de verificación final antes de publicar, de la parte 20, y con Proyecto EPUB + PDF.
 
-**Evidencia:** Informe de QA con casos de prueba, dispositivos, hallazgos y correcciones. · [Abrir la clase →](../classes/0557/README.md)
+**Evidencia:** Informe de QA con casos de prueba, dispositivos, hallazgos y correcciones. · [Abrir la clase →](../classes/24/27/README.md)
 
 ### 28. Copias de seguridad y gestión de archivos
 
 ¿Cómo se evita perder el trabajo? La clase presenta la regla de varias copias en medios y lugares distintos, la nomenclatura de archivos, la estructura de carpetas, el archivo de versiones finales y la comprobación de que la copia se puede restaurar. Un ejemplo: un disco que falla y una copia en la nube que permite recuperar el manuscrito. Cuesta comprobar la restauración, no solo hacer la copia. Se conecta con Sistemas de gestión editorial y DAM, con Control de versiones con Git para textos y con Dossier de producción, de la parte 20.
 
-**Evidencia:** Plan de copias con ubicaciones, frecuencia, nomenclatura y prueba de restauración registrada. · [Abrir la clase →](../classes/0558/README.md)
+**Evidencia:** Plan de copias con ubicaciones, frecuencia, nomenclatura y prueba de restauración registrada. · [Abrir la clase →](../classes/24/28/README.md)
 
 ### 29. Proyecto EPUB + PDF
 
 Esta clase integra el bloque. Se entrega un mismo contenido de unas diez a quince páginas, producido como EPUB y como PDF para imprenta, con una cadena documentada de herramientas, hoja de estilo, imágenes preparadas, metadatos y control de calidad. Criterio de aceptación: ambos archivos abren sin errores, el EPUB pasa una validación, el PDF cumple una especificación elegida, el flujo se puede repetir con las instrucciones y se declara el uso de IA. Cuesta mantener un solo origen de contenido. Reúne Elegir herramientas: criterios y flujo de trabajo, Markdown, Pandoc y conversión de formatos, Adobe InDesign y QA digital.
 
-**Evidencia:** EPUB y PDF del mismo contenido con flujo documentado, informe de QA y declaración de IA. · [Abrir la clase →](../classes/0559/README.md)
+**Evidencia:** EPUB y PDF del mismo contenido con flujo documentado, informe de QA y declaración de IA. · [Abrir la clase →](../classes/24/29/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

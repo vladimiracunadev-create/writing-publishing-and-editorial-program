@@ -27,17 +27,17 @@
 
 ## 🔧 Cómo se hace
 
-1. **Define la contribución** y la pregunta de investigación; decide el tipo de artículo (ver [0633 · Estructura de un artículo científico](../classes/0633/README.md)).
-2. **Elige la revista** por alcance, audiencia, políticas de acceso y evaluación; verifica que sea legítima (ver [0646 · Integridad: plagio, fabricación y revistas depredadoras](../classes/0646/README.md)).
-3. **Prepara el manuscrito** según las instrucciones a autores: estructura, referencias, figuras, declaraciones éticas y de datos (ver [0634 · Preparar un manuscrito para revisión](../classes/0634/README.md)).
+1. **Define la contribución** y la pregunta de investigación; decide el tipo de artículo (ver [28.06 · Estructura de un artículo científico](../classes/28/06/README.md)).
+2. **Elige la revista** por alcance, audiencia, políticas de acceso y evaluación; verifica que sea legítima (ver [28.19 · Integridad: plagio, fabricación y revistas depredadoras](../classes/28/19/README.md)).
+3. **Prepara el manuscrito** según las instrucciones a autores: estructura, referencias, figuras, declaraciones éticas y de datos (ver [28.07 · Preparar un manuscrito para revisión](../classes/28/07/README.md)).
 4. **Define la autoría** con criterios explícitos y registra contribuciones y afiliaciones con identificadores (ver [IDENTIFICADORES](IDENTIFICADORES.md)).
-5. **Considera preprint y repositorio** según la política de la revista (ver [0650 · Preprints y ciencia abierta](../classes/0650/README.md)).
+5. **Considera preprint y repositorio** según la política de la revista (ver [28.23 · Preprints y ciencia abierta](../classes/28/23/README.md)).
 6. **Envía y sigue el proceso**: revisión editorial inicial, evaluación externa, decisión.
-7. **Responde a revisores** con una carta ordenada, cambios trazables y justificación de lo no aceptado (ver [0635 · Cartas de respuesta a revisores](../classes/0635/README.md)).
+7. **Responde a revisores** con una carta ordenada, cambios trazables y justificación de lo no aceptado (ver [28.08 · Cartas de respuesta a revisores](../classes/28/08/README.md)).
 8. **Cierra la producción**: galeradas, correcciones, DOI y licencia (ver [JATS](JATS.md)).
-9. **Comparte datos y materiales** con licencia clara (ver [0643 · Datos abiertos y reproducibilidad](../classes/0643/README.md)).
-10. **Comunica el resultado** a públicos no especializados (ver [0656 · Comunicación científica y divulgación](../classes/0656/README.md)).
-11. **Mantén la corrección del registro**: fe de erratas o retractación cuando proceda (ver [0647 · Retractaciones y correcciones](../classes/0647/README.md)).
+9. **Comparte datos y materiales** con licencia clara (ver [28.16 · Datos abiertos y reproducibilidad](../classes/28/16/README.md)).
+10. **Comunica el resultado** a públicos no especializados (ver [28.29 · Comunicación científica y divulgación](../classes/28/29/README.md)).
+11. **Mantén la corrección del registro**: fe de erratas o retractación cuando proceda (ver [28.20 · Retractaciones y correcciones](../classes/28/20/README.md)).
 
 ## ⚖️ Decisiones y criterios
 
@@ -78,14 +78,14 @@
 
 Parte de referencia: [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md). Complementos: [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md).
 
-- [0628 · Ecosistema de la publicación científica](../classes/0628/README.md)
-- [0630 · Revisión por pares: modelos y ética](../classes/0630/README.md)
-- [0631 · Acceso abierto: vías, licencias y políticas](../classes/0631/README.md)
-- [0636 · Gestión de revisiones y decisiones editoriales](../classes/0636/README.md)
-- [0645 · Indicadores bibliométricos y su crítica](../classes/0645/README.md)
-- [0648 · Derechos de autor y licencias Creative Commons en ciencia](../classes/0648/README.md)
-- [0655 · Traducción científica](../classes/0655/README.md)
-- [0657 · Proyecto: dossier editorial de un artículo hasta su publicación](../classes/0657/README.md)
+- [28.01 · Ecosistema de la publicación científica](../classes/28/01/README.md)
+- [28.03 · Revisión por pares: modelos y ética](../classes/28/03/README.md)
+- [28.04 · Acceso abierto: vías, licencias y políticas](../classes/28/04/README.md)
+- [28.09 · Gestión de revisiones y decisiones editoriales](../classes/28/09/README.md)
+- [28.18 · Indicadores bibliométricos y su crítica](../classes/28/18/README.md)
+- [28.21 · Derechos de autor y licencias Creative Commons en ciencia](../classes/28/21/README.md)
+- [28.28 · Traducción científica](../classes/28/28/README.md)
+- [28.30 · Proyecto: dossier editorial de un artículo hasta su publicación](../classes/28/30/README.md)
 
 ## 👥 Roles relacionados
 

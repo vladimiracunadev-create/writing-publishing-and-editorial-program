@@ -28,7 +28,7 @@
 ## 🔧 Cómo se hace
 
 1. **Pregunta qué identificas**: ¿edición?, ¿serie?, ¿artículo?, ¿persona?, ¿institución?, ¿producto en tienda?
-2. **Libros**: obtén ISBN de la agencia nacional correspondiente; asigna uno por edición y formato (impreso, EPUB, PDF, audio) y regístralo en metadatos y en el depósito legal cuando proceda (ver [0607 · ISBN: estructura, asignación y errores](../classes/0607/README.md) y [0683 · Depósito legal y bibliotecas nacionales](../classes/0683/README.md)).
+2. **Libros**: obtén ISBN de la agencia nacional correspondiente; asigna uno por edición y formato (impreso, EPUB, PDF, audio) y regístralo en metadatos y en el depósito legal cuando proceda (ver [27.02 · ISBN: estructura, asignación y errores](../classes/27/02/README.md) y [30.12 · Depósito legal y bibliotecas nacionales](../classes/30/12/README.md)).
 3. **Revistas**: solicita ISSN a la agencia correspondiente; mantén ISSN-L entre versiones y cambia el ISSN cuando cambie el título conforme a las reglas vigentes.
 4. **Artículos y capítulos**: registra DOI mediante una agencia de registro y mantén el enlace del destino actualizado.
 5. **Personas**: invita a autores a registrar su ORCID y a asociarlo al envío; no lo completes por ellos.
@@ -76,13 +76,13 @@
 
 Parte de referencia: [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md).
 
-- [0607 · ISBN: estructura, asignación y errores](../classes/0607/README.md)
-- [0608 · ISSN, DOI, ORCID y otros identificadores](../classes/0608/README.md)
-- [0609 · ISNI, GTIN y códigos de barras](../classes/0609/README.md)
-- [0623 · Datos de autoridad y control de nombres](../classes/0623/README.md)
-- [0625 · Gestión de metadatos a escala](../classes/0625/README.md)
-- [0627 · Simulador: corregir un feed ONIX defectuoso](../classes/0627/README.md)
-- [0689 · Persistencia de enlaces y URN](../classes/0689/README.md)
+- [27.02 · ISBN: estructura, asignación y errores](../classes/27/02/README.md)
+- [27.03 · ISSN, DOI, ORCID y otros identificadores](../classes/27/03/README.md)
+- [27.04 · ISNI, GTIN y códigos de barras](../classes/27/04/README.md)
+- [27.18 · Datos de autoridad y control de nombres](../classes/27/18/README.md)
+- [27.20 · Gestión de metadatos a escala](../classes/27/20/README.md)
+- [27.22 · Simulador: corregir un feed ONIX defectuoso](../classes/27/22/README.md)
+- [30.18 · Persistencia de enlaces y URN](../classes/30/18/README.md)
 
 ## 👥 Roles relacionados
 

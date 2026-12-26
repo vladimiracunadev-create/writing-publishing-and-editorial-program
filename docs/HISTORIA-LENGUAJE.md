@@ -80,14 +80,14 @@
 
 Clases recomendadas:
 
-- [0347 · Origen del lenguaje](../classes/0347/README.md)
-- [0348 · Familias lingüísticas](../classes/0348/README.md)
-- [0349 · Del latín al español](../classes/0349/README.md)
-- [0350 · Historia del español en América](../classes/0350/README.md)
-- [0351 · Lenguas originarias de Chile y América](../classes/0351/README.md)
-- [0054 · Variedades del español: Chile, Latinoamérica, España](../classes/0054/README.md)
-- [0051 · Barbarismos, extranjerismos y calcos](../classes/0051/README.md)
-- [0069 · Cortesía y registro formal e informal](../classes/0069/README.md)
+- [16.01 · Origen del lenguaje](../classes/16/01/README.md)
+- [16.02 · Familias lingüísticas](../classes/16/02/README.md)
+- [16.03 · Del latín al español](../classes/16/03/README.md)
+- [16.04 · Historia del español en América](../classes/16/04/README.md)
+- [16.05 · Lenguas originarias de Chile y América](../classes/16/05/README.md)
+- [03.24 · Variedades del español: Chile, Latinoamérica, España](../classes/03/24/README.md)
+- [03.21 · Barbarismos, extranjerismos y calcos](../classes/03/21/README.md)
+- [04.09 · Cortesía y registro formal e informal](../classes/04/09/README.md)
 
 ## 👥 Roles relacionados
 

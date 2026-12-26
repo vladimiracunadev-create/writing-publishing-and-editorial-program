@@ -81,23 +81,23 @@ La aprobación final es del editor/a o publisher; en autopublicación, del autor
 
 ## 🎓 Ruta de formación en este programa
 
-- [Parte 25 · Tipografía, diseño y producción física](../classes/0560/README.md)
-  - [0562 · Legibilidad y lectura continua](../classes/0562/README.md)
-  - [0567 · Cubierta: composición, color y lectura](../classes/0567/README.md)
-  - [0568 · Color: RGB, CMYK y Pantone](../classes/0568/README.md)
-  - [0572 · Encuadernación: rústica, tapa dura, cosido, hot-melt](../classes/0572/README.md)
-  - [0573 · Acabados: laminado, barniz, estampado](../classes/0573/README.md)
-  - [0576 · Preprensa: sangrado, trazado y troquel](../classes/0576/README.md)
-- [Parte 40 · Marketing del libro y comunidad](../classes/0880/README.md)
-  - [0881 · Público objetivo y posicionamiento](../classes/0881/README.md)
-  - [0882 · Título, subtítulo y portada como marketing](../classes/0882/README.md)
-  - [0883 · Sinopsis, solapas y textos de venta](../classes/0883/README.md)
-  - [0893 · Publicidad paga: Amazon Ads, Meta y otras](../classes/0893/README.md)
-- [Parte 20 · Construcción integral de un libro](../classes/0435/README.md)
-  - [0439 · Portada, contraportada y solapas](../classes/0439/README.md)
-  - [0448 · Diseño de cubierta](../classes/0448/README.md)
-  - [0449 · Cubierta: briefing con el diseñador](../classes/0449/README.md)
-  - [0450 · Pruebas de color y ploteado](../classes/0450/README.md)
+- [Parte 25 · Tipografía, diseño y producción física](../classes/25/01/README.md)
+  - [25.03 · Legibilidad y lectura continua](../classes/25/03/README.md)
+  - [25.08 · Cubierta: composición, color y lectura](../classes/25/08/README.md)
+  - [25.09 · Color: RGB, CMYK y Pantone](../classes/25/09/README.md)
+  - [25.13 · Encuadernación: rústica, tapa dura, cosido, hot-melt](../classes/25/13/README.md)
+  - [25.14 · Acabados: laminado, barniz, estampado](../classes/25/14/README.md)
+  - [25.17 · Preprensa: sangrado, trazado y troquel](../classes/25/17/README.md)
+- [Parte 40 · Marketing del libro y comunidad](../classes/40/01/README.md)
+  - [40.02 · Público objetivo y posicionamiento](../classes/40/02/README.md)
+  - [40.03 · Título, subtítulo y portada como marketing](../classes/40/03/README.md)
+  - [40.04 · Sinopsis, solapas y textos de venta](../classes/40/04/README.md)
+  - [40.14 · Publicidad paga: Amazon Ads, Meta y otras](../classes/40/14/README.md)
+- [Parte 20 · Construcción integral de un libro](../classes/20/01/README.md)
+  - [20.05 · Portada, contraportada y solapas](../classes/20/05/README.md)
+  - [20.14 · Diseño de cubierta](../classes/20/14/README.md)
+  - [20.15 · Cubierta: briefing con el diseñador](../classes/20/15/README.md)
+  - [20.16 · Pruebas de color y ploteado](../classes/20/16/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -123,7 +123,7 @@ Empleadores típicos: editoriales, estudios de diseño, plataformas de autopubli
 - Calcular mal el lomo o no considerar el gramaje real del papel.
 - Usar imágenes de banco con licencias que no cubren venta comercial o tiradas altas.
 - Copiar una cubierta existente o reutilizar imágenes de otra obra sin permiso.
-- Usar imagen generada con IA sin conocer su procedencia ni las políticas de plataformas (clases 0726 y 0732).
+- Usar imagen generada con IA sin conocer su procedencia ni las políticas de plataformas (clases 32.11 y 32.17).
 - Estereotipos o apropiación cultural en las imágenes.
 
 ## ✅ Señales de que estás listo/a

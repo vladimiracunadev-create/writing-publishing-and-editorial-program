@@ -12,10 +12,10 @@ derecho de autor, licencias, contratos, permisos, traducción, adaptación, IA
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · clases 0796–0817
-- [Parte 31 · Localización, traducción e internacionalización](../partes/31-localizacion-traduccion-e-internacionalizacion.md) · clases 0696–0715
-- [Parte 44 · Adaptación, transmedia y narrativa multiformato](../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · clases 0964–0983
-- [Parte 22 · Autor profesional y negocio](../partes/22-autor-profesional-y-negocio.md) · clases 0486–0505
+- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · clases 36.01–36.22
+- [Parte 31 · Localización, traducción e internacionalización](../partes/31-localizacion-traduccion-e-internacionalizacion.md) · clases 31.01–31.20
+- [Parte 44 · Adaptación, transmedia y narrativa multiformato](../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · clases 44.01–44.20
+- [Parte 22 · Autor profesional y negocio](../partes/22-autor-profesional-y-negocio.md) · clases 22.01–22.20
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -43,75 +43,75 @@ Seis etapas: principios, contratos, riesgos, traducción, adaptación y negocio 
 
 ### Etapa 1 — Principios de propiedad intelectual
 **Partes:** [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) — 8 clases del itinerario (≈ 16 h).
-- [0796 · Derecho de autor: principios](../classes/0796/README.md)
-- [0797 · Derechos morales y patrimoniales](../classes/0797/README.md)
-- [0798 · Obra, titularidad y obra por encargo](../classes/0798/README.md)
-- [0799 · Plazos de protección y dominio público](../classes/0799/README.md)
-- [0800 · Excepciones y límites: cita, parodia, educación](../classes/0800/README.md)
-- [0805 · Copyright, copyleft y Creative Commons](../classes/0805/README.md)
-- [0806 · Registros de obra y depósito](../classes/0806/README.md)
-- [0807 · Gestión colectiva y sociedades de autores](../classes/0807/README.md)
+- [36.01 · Derecho de autor: principios](../classes/36/01/README.md)
+- [36.02 · Derechos morales y patrimoniales](../classes/36/02/README.md)
+- [36.03 · Obra, titularidad y obra por encargo](../classes/36/03/README.md)
+- [36.04 · Plazos de protección y dominio público](../classes/36/04/README.md)
+- [36.05 · Excepciones y límites: cita, parodia, educación](../classes/36/05/README.md)
+- [36.10 · Copyright, copyleft y Creative Commons](../classes/36/10/README.md)
+- [36.11 · Registros de obra y depósito](../classes/36/11/README.md)
+- [36.12 · Gestión colectiva y sociedades de autores](../classes/36/12/README.md)
 
 **Evidencia al cerrar la etapa:** Glosario de derechos con ejemplos y una línea de tiempo de protección de tres obras reales.
 
 ### Etapa 2 — Contratos y licencias
 **Partes:** [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) — 8 clases del itinerario (≈ 16 h).
-- [0801 · Contrato de edición: cláusulas](../classes/0801/README.md)
-- [0802 · Cesión, licencia y reversión de derechos](../classes/0802/README.md)
-- [0803 · Derechos subsidiarios: traducción, audio, adaptación](../classes/0803/README.md)
-- [0804 · Derechos audiovisuales y derivados](../classes/0804/README.md)
-- [0808 · Permisos de imágenes, textos y música](../classes/0808/README.md)
-- [0810 · Marcas, títulos y nombres](../classes/0810/README.md)
-- [0816 · Contratos modelo y negociación](../classes/0816/README.md)
-- [0817 · Proyecto: matriz de derechos de un título](../classes/0817/README.md)
+- [36.06 · Contrato de edición: cláusulas](../classes/36/06/README.md)
+- [36.07 · Cesión, licencia y reversión de derechos](../classes/36/07/README.md)
+- [36.08 · Derechos subsidiarios: traducción, audio, adaptación](../classes/36/08/README.md)
+- [36.09 · Derechos audiovisuales y derivados](../classes/36/09/README.md)
+- [36.13 · Permisos de imágenes, textos y música](../classes/36/13/README.md)
+- [36.15 · Marcas, títulos y nombres](../classes/36/15/README.md)
+- [36.21 · Contratos modelo y negociación](../classes/36/21/README.md)
+- [36.22 · Proyecto: matriz de derechos de un título](../classes/36/22/README.md)
 
-**Evidencia al cerrar la etapa:** Matriz de derechos de un título (proyecto 0817) y comentario de un contrato modelo.
+**Evidencia al cerrar la etapa:** Matriz de derechos de un título (proyecto 36.22) y comentario de un contrato modelo.
 
 ### Etapa 3 — Riesgos y entorno digital
 **Partes:** [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) — 6 clases del itinerario (≈ 12 h).
-- [0809 · Plagio, apropiación e inspiración](../classes/0809/README.md)
-- [0811 · Piratería y gestión de infracciones](../classes/0811/README.md)
-- [0812 · Derechos y plataformas digitales](../classes/0812/README.md)
-- [0813 · Derechos e inteligencia artificial](../classes/0813/README.md)
-- [0814 · Protección de datos de autores y lectores](../classes/0814/README.md)
-- [0815 · Derecho a la información, difamación y privacidad](../classes/0815/README.md)
+- [36.14 · Plagio, apropiación e inspiración](../classes/36/14/README.md)
+- [36.16 · Piratería y gestión de infracciones](../classes/36/16/README.md)
+- [36.17 · Derechos y plataformas digitales](../classes/36/17/README.md)
+- [36.18 · Derechos e inteligencia artificial](../classes/36/18/README.md)
+- [36.19 · Protección de datos de autores y lectores](../classes/36/19/README.md)
+- [36.20 · Derecho a la información, difamación y privacidad](../classes/36/20/README.md)
 
 **Evidencia al cerrar la etapa:** Mapa de riesgos con casos de plagio, difamación, privacidad e IA y cómo se abordan.
 
 ### Etapa 4 — Traducción, mercados y territorios
 **Partes:** [Parte 31 · Localización, traducción e internacionalización](../partes/31-localizacion-traduccion-e-internacionalizacion.md) — 8 clases del itinerario (≈ 16 h).
-- [0700 · Traducción y derechos: licencias y contratos](../classes/0700/README.md)
-- [0701 · Cómo vender derechos de traducción](../classes/0701/README.md)
-- [0702 · Ferias internacionales de derechos](../classes/0702/README.md)
-- [0708 · Metadatos y precios internacionales](../classes/0708/README.md)
-- [0711 · Traducción con IA: límites y revisión humana](../classes/0711/README.md)
-- [0712 · Ética de la traducción: fidelidad y visibilidad del traductor](../classes/0712/README.md)
-- [0713 · Mercados y territorios editoriales](../classes/0713/README.md)
-- [0714 · Proyecto: dossier de localización](../classes/0714/README.md)
+- [31.05 · Traducción y derechos: licencias y contratos](../classes/31/05/README.md)
+- [31.06 · Cómo vender derechos de traducción](../classes/31/06/README.md)
+- [31.07 · Ferias internacionales de derechos](../classes/31/07/README.md)
+- [31.13 · Metadatos y precios internacionales](../classes/31/13/README.md)
+- [31.16 · Traducción con IA: límites y revisión humana](../classes/31/16/README.md)
+- [31.17 · Ética de la traducción: fidelidad y visibilidad del traductor](../classes/31/17/README.md)
+- [31.18 · Mercados y territorios editoriales](../classes/31/18/README.md)
+- [31.19 · Proyecto: dossier de localización](../classes/31/19/README.md)
 
 **Evidencia al cerrar la etapa:** Dossier de venta de derechos de traducción con ficha, oferta y propuesta de contrato.
 
 ### Etapa 5 — Adaptación y derechos derivados
 **Partes:** [Parte 44 · Adaptación, transmedia y narrativa multiformato](../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) — 7 clases del itinerario (≈ 14 h).
-- [0964 · Adaptar no es copiar: fidelidad, transformación y medio](../classes/0964/README.md)
-- [0973 · Novelización: cine, serie, juego o podcast hacia libro](../classes/0973/README.md)
-- [0975 · Derechos audiovisuales, opción, adaptación y derivados](../classes/0975/README.md)
-- [0976 · Industria y cargos de cine, TV, teatro y transmedia](../classes/0976/README.md)
-- [0977 · Pitch de adaptación, dossier, tratamiento y paquete](../classes/0977/README.md)
-- [0981 · Adaptar un clásico: dominio público y reescrituras](../classes/0981/README.md)
-- [0982 · Simulador: adaptar una misma obra a tres medios](../classes/0982/README.md)
+- [44.01 · Adaptar no es copiar: fidelidad, transformación y medio](../classes/44/01/README.md)
+- [44.10 · Novelización: cine, serie, juego o podcast hacia libro](../classes/44/10/README.md)
+- [44.12 · Derechos audiovisuales, opción, adaptación y derivados](../classes/44/12/README.md)
+- [44.13 · Industria y cargos de cine, TV, teatro y transmedia](../classes/44/13/README.md)
+- [44.18 · Pitch de adaptación, dossier, tratamiento y paquete](../classes/44/18/README.md)
+- [44.17 · Adaptar un clásico: dominio público y reescrituras](../classes/44/17/README.md)
+- [44.19 · Simulador: adaptar una misma obra a tres medios](../classes/44/19/README.md)
 
 **Evidencia al cerrar la etapa:** Cuadro de derechos de adaptación (opción, cesión, reserva) para un título y tres medios.
 
 ### Etapa 6 — El autor y el negocio de los derechos
 **Partes:** [Parte 22 · Autor profesional y negocio](../partes/22-autor-profesional-y-negocio.md) — 7 clases del itinerario (≈ 14 h).
-- [0489 · Propuesta de libro y carta a editoriales](../classes/0489/README.md)
-- [0490 · Agentes: cómo buscarlos y qué ofrecen](../classes/0490/README.md)
-- [0491 · Contratos: cláusulas clave](../classes/0491/README.md)
-- [0492 · Derechos y licencias subsidiarias](../classes/0492/README.md)
-- [0494 · Fiscalidad del autor](../classes/0494/README.md)
-- [0500 · Seudónimos y múltiples marcas](../classes/0500/README.md)
-- [0503 · Autor híbrido: tradicional y autopublicado](../classes/0503/README.md)
+- [22.04 · Propuesta de libro y carta a editoriales](../classes/22/04/README.md)
+- [22.05 · Agentes: cómo buscarlos y qué ofrecen](../classes/22/05/README.md)
+- [22.06 · Contratos: cláusulas clave](../classes/22/06/README.md)
+- [22.07 · Derechos y licencias subsidiarias](../classes/22/07/README.md)
+- [22.09 · Fiscalidad del autor](../classes/22/09/README.md)
+- [22.15 · Seudónimos y múltiples marcas](../classes/22/15/README.md)
+- [22.18 · Autor híbrido: tradicional y autopublicado](../classes/22/18/README.md)
 
 **Evidencia al cerrar la etapa:** Plan de gestión de derechos para un autor con distintos formatos y territorios.
 

@@ -81,14 +81,14 @@
 
 Clases recomendadas:
 
-- [0218 · Teorías del humor: incongruencia, superioridad, alivio](../classes/0218/README.md)
-- [0220 · Timing, ritmo y economía cómica](../classes/0220/README.md)
-- [0221 · Estructura del chiste y del remate](../classes/0221/README.md)
-- [0224 · Sátira política y social](../classes/0224/README.md)
-- [0225 · Parodia y pastiche](../classes/0225/README.md)
-- [0227 · Escribir monólogos y stand-up](../classes/0227/README.md)
-- [0228 · Límites, ética y daño en el humor](../classes/0228/README.md)
-- [0229 · Humor y traducción](../classes/0229/README.md)
+- [10.01 · Teorías del humor: incongruencia, superioridad, alivio](../classes/10/01/README.md)
+- [10.03 · Timing, ritmo y economía cómica](../classes/10/03/README.md)
+- [10.04 · Estructura del chiste y del remate](../classes/10/04/README.md)
+- [10.07 · Sátira política y social](../classes/10/07/README.md)
+- [10.08 · Parodia y pastiche](../classes/10/08/README.md)
+- [10.10 · Escribir monólogos y stand-up](../classes/10/10/README.md)
+- [10.11 · Límites, ética y daño en el humor](../classes/10/11/README.md)
+- [10.12 · Humor y traducción](../classes/10/12/README.md)
 
 ## 👥 Roles relacionados
 

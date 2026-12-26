@@ -67,28 +67,28 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0796 · Derecho de autor: principios](../classes/0796/README.md) | Resumen propio de principios con cinco ejemplos de lo protegido y lo no protegido | 📝 ficha (por desarrollar) |
-| 2 | [0797 · Derechos morales y patrimoniales](../classes/0797/README.md) | Cuadro de derechos morales y patrimoniales con un ejemplo editorial de cada uno | 📝 ficha (por desarrollar) |
-| 3 | [0798 · Obra, titularidad y obra por encargo](../classes/0798/README.md) | Matriz de titularidad de los elementos de un libro: texto, portada, ilustraciones y fotos | 📝 ficha (por desarrollar) |
-| 4 | [0799 · Plazos de protección y dominio público](../classes/0799/README.md) | Tabla de plazos de tres países para un mismo autor con fuente legal citada | 📝 ficha (por desarrollar) |
-| 5 | [0800 · Excepciones y límites: cita, parodia, educación](../classes/0800/README.md) | Análisis de cinco casos de uso con decisión, fundamento y duda pendiente | 📝 ficha (por desarrollar) |
-| 6 | [0801 · Contrato de edición: cláusulas](../classes/0801/README.md) | Lista comentada de cláusulas de un contrato con riesgos y preguntas para el autor | 📝 ficha (por desarrollar) |
-| 7 | [0802 · Cesión, licencia y reversión de derechos](../classes/0802/README.md) | Redacción de una cláusula de reversión con condiciones y plazos justificados | 📝 ficha (por desarrollar) |
-| 8 | [0803 · Derechos subsidiarios: traducción, audio, adaptación](../classes/0803/README.md) | Inventario de derechos subsidiarios de un título con estado, titular y posible comprador | 📝 ficha (por desarrollar) |
-| 9 | [0804 · Derechos audiovisuales y derivados](../classes/0804/README.md) | Esquema de contrato de opción con plazos, pagos y derechos reservados por el autor | 📝 ficha (por desarrollar) |
-| 10 | [0805 · Copyright, copyleft y Creative Commons](../classes/0805/README.md) | Elección razonada de una licencia para un título con pros, contras y texto de aviso | 📝 ficha (por desarrollar) |
-| 11 | [0806 · Registros de obra y depósito](../classes/0806/README.md) | Guía de trámites de registro y depósito de un país con organismos, plazos y costos verificados | 📝 ficha (por desarrollar) |
-| 12 | [0807 · Gestión colectiva y sociedades de autores](../classes/0807/README.md) | Ficha comparativa de dos sociedades de gestión con servicios, requisitos y cesiones | 📝 ficha (por desarrollar) |
-| 13 | [0808 · Permisos de imágenes, textos y música](../classes/0808/README.md) | Carta de solicitud de permiso y registro de permisos para un libro con material ajeno | 📝 ficha (por desarrollar) |
-| 14 | [0809 · Plagio, apropiación e inspiración](../classes/0809/README.md) | Informe comparativo de dos textos con criterios de similitud y conclusión prudente | 📝 ficha (por desarrollar) |
-| 15 | [0810 · Marcas, títulos y nombres](../classes/0810/README.md) | Búsqueda previa de un título y nombre de colección con resultados y riesgos | 📝 ficha (por desarrollar) |
-| 16 | [0811 · Piratería y gestión de infracciones](../classes/0811/README.md) | Protocolo de respuesta a una infracción con pasos, plantillas y criterios de escalada | 📝 ficha (por desarrollar) |
-| 17 | [0812 · Derechos y plataformas digitales](../classes/0812/README.md) | Resumen de los términos de dos plataformas con licencias concedidas y fecha de consulta | 📝 ficha (por desarrollar) |
-| 18 | [0813 · Derechos e inteligencia artificial](../classes/0813/README.md) | Cláusula de IA para un contrato con permisos, prohibiciones y declaración de uso | 📝 ficha (por desarrollar) |
-| 19 | [0814 · Protección de datos de autores y lectores](../classes/0814/README.md) | Registro de tratamientos de datos de una editorial con finalidad, base y plazo | 📝 ficha (por desarrollar) |
-| 20 | [0815 · Derecho a la información, difamación y privacidad](../classes/0815/README.md) | Lista de verificación de riesgo legal para un manuscrito con personas reales | 📝 ficha (por desarrollar) |
-| 21 | [0816 · Contratos modelo y negociación](../classes/0816/README.md) | Contrato modelo comentado con puntos negociables y propuesta alternativa | 📝 ficha (por desarrollar) |
-| 22 | [0817 · Proyecto: matriz de derechos de un título](../classes/0817/README.md) | Matriz de derechos completa con documentos de respaldo y plan de riesgos | 📝 ficha (por desarrollar) |
+| 1 | [36.01 · Derecho de autor: principios](../classes/36/01/README.md) | Resumen propio de principios con cinco ejemplos de lo protegido y lo no protegido | 📝 ficha (por desarrollar) |
+| 2 | [36.02 · Derechos morales y patrimoniales](../classes/36/02/README.md) | Cuadro de derechos morales y patrimoniales con un ejemplo editorial de cada uno | 📝 ficha (por desarrollar) |
+| 3 | [36.03 · Obra, titularidad y obra por encargo](../classes/36/03/README.md) | Matriz de titularidad de los elementos de un libro: texto, portada, ilustraciones y fotos | 📝 ficha (por desarrollar) |
+| 4 | [36.04 · Plazos de protección y dominio público](../classes/36/04/README.md) | Tabla de plazos de tres países para un mismo autor con fuente legal citada | 📝 ficha (por desarrollar) |
+| 5 | [36.05 · Excepciones y límites: cita, parodia, educación](../classes/36/05/README.md) | Análisis de cinco casos de uso con decisión, fundamento y duda pendiente | 📝 ficha (por desarrollar) |
+| 6 | [36.06 · Contrato de edición: cláusulas](../classes/36/06/README.md) | Lista comentada de cláusulas de un contrato con riesgos y preguntas para el autor | 📝 ficha (por desarrollar) |
+| 7 | [36.07 · Cesión, licencia y reversión de derechos](../classes/36/07/README.md) | Redacción de una cláusula de reversión con condiciones y plazos justificados | 📝 ficha (por desarrollar) |
+| 8 | [36.08 · Derechos subsidiarios: traducción, audio, adaptación](../classes/36/08/README.md) | Inventario de derechos subsidiarios de un título con estado, titular y posible comprador | 📝 ficha (por desarrollar) |
+| 9 | [36.09 · Derechos audiovisuales y derivados](../classes/36/09/README.md) | Esquema de contrato de opción con plazos, pagos y derechos reservados por el autor | 📝 ficha (por desarrollar) |
+| 10 | [36.10 · Copyright, copyleft y Creative Commons](../classes/36/10/README.md) | Elección razonada de una licencia para un título con pros, contras y texto de aviso | 📝 ficha (por desarrollar) |
+| 11 | [36.11 · Registros de obra y depósito](../classes/36/11/README.md) | Guía de trámites de registro y depósito de un país con organismos, plazos y costos verificados | 📝 ficha (por desarrollar) |
+| 12 | [36.12 · Gestión colectiva y sociedades de autores](../classes/36/12/README.md) | Ficha comparativa de dos sociedades de gestión con servicios, requisitos y cesiones | 📝 ficha (por desarrollar) |
+| 13 | [36.13 · Permisos de imágenes, textos y música](../classes/36/13/README.md) | Carta de solicitud de permiso y registro de permisos para un libro con material ajeno | 📝 ficha (por desarrollar) |
+| 14 | [36.14 · Plagio, apropiación e inspiración](../classes/36/14/README.md) | Informe comparativo de dos textos con criterios de similitud y conclusión prudente | 📝 ficha (por desarrollar) |
+| 15 | [36.15 · Marcas, títulos y nombres](../classes/36/15/README.md) | Búsqueda previa de un título y nombre de colección con resultados y riesgos | 📝 ficha (por desarrollar) |
+| 16 | [36.16 · Piratería y gestión de infracciones](../classes/36/16/README.md) | Protocolo de respuesta a una infracción con pasos, plantillas y criterios de escalada | 📝 ficha (por desarrollar) |
+| 17 | [36.17 · Derechos y plataformas digitales](../classes/36/17/README.md) | Resumen de los términos de dos plataformas con licencias concedidas y fecha de consulta | 📝 ficha (por desarrollar) |
+| 18 | [36.18 · Derechos e inteligencia artificial](../classes/36/18/README.md) | Cláusula de IA para un contrato con permisos, prohibiciones y declaración de uso | 📝 ficha (por desarrollar) |
+| 19 | [36.19 · Protección de datos de autores y lectores](../classes/36/19/README.md) | Registro de tratamientos de datos de una editorial con finalidad, base y plazo | 📝 ficha (por desarrollar) |
+| 20 | [36.20 · Derecho a la información, difamación y privacidad](../classes/36/20/README.md) | Lista de verificación de riesgo legal para un manuscrito con personas reales | 📝 ficha (por desarrollar) |
+| 21 | [36.21 · Contratos modelo y negociación](../classes/36/21/README.md) | Contrato modelo comentado con puntos negociables y propuesta alternativa | 📝 ficha (por desarrollar) |
+| 22 | [36.22 · Proyecto: matriz de derechos de un título](../classes/36/22/README.md) | Matriz de derechos completa con documentos de respaldo y plan de riesgos | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -98,133 +98,133 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Qué protege el derecho de autor y qué no? Se explica que protege la expresión original de una obra, no las ideas, los hechos ni los métodos, y que la protección nace con la creación en la mayoría de los sistemas. Ejemplo: dos novelas pueden tratar de un naufragio, pero solo cada texto concreto está protegido. Cuesta separar idea de expresión. Se presentan el Convenio de Berna y las leyes nacionales como marco. Abre el bloque y se conecta con Derechos morales y patrimoniales.
 
-**Evidencia:** Resumen propio de principios con cinco ejemplos de lo protegido y lo no protegido · [Abrir la clase →](../classes/0796/README.md)
+**Evidencia:** Resumen propio de principios con cinco ejemplos de lo protegido y lo no protegido · [Abrir la clase →](../classes/36/01/README.md)
 
 ### 02. Derechos morales y patrimoniales
 
 ¿Qué facultades tiene un autor sobre su obra? Los derechos morales protegen el vínculo personal: reconocimiento de autoría e integridad de la obra, entre otros. Los patrimoniales permiten explotar la obra económicamente: reproducir, distribuir, comunicar, traducir. Ejemplo: un autor cede la edición pero sigue figurando como tal. Cuesta que el alcance de los derechos morales varía según el país. Se conecta con Cesión, licencia y reversión de derechos y con Contrato de edición: cláusulas.
 
-**Evidencia:** Cuadro de derechos morales y patrimoniales con un ejemplo editorial de cada uno · [Abrir la clase →](../classes/0797/README.md)
+**Evidencia:** Cuadro de derechos morales y patrimoniales con un ejemplo editorial de cada uno · [Abrir la clase →](../classes/36/02/README.md)
 
 ### 03. Obra, titularidad y obra por encargo
 
 ¿Quién es el titular de una obra? Generalmente el autor, pero hay casos de obra colectiva, coautoría, obra por encargo y creación en relación laboral. Ejemplo: un diseñador que realiza una portada por encargo de la editorial. Cuesta que las reglas varían según el país y que el contrato debe aclarar lo que la ley deja abierto. Depende de la ley aplicable. Se conecta con Contrato de edición: cláusulas y con Permisos de imágenes, textos y música.
 
-**Evidencia:** Matriz de titularidad de los elementos de un libro: texto, portada, ilustraciones y fotos · [Abrir la clase →](../classes/0798/README.md)
+**Evidencia:** Matriz de titularidad de los elementos de un libro: texto, portada, ilustraciones y fotos · [Abrir la clase →](../classes/36/03/README.md)
 
 ### 04. Plazos de protección y dominio público
 
 ¿Hasta cuándo dura la protección y qué pasa después? En muchos países el plazo general es la vida del autor más un número de años que varía por ley, y luego la obra pasa al dominio público. Ejemplo: reeditar una novela cuyo autor falleció hace muchas décadas. Cuesta que traducciones, ediciones críticas e ilustraciones pueden tener titulares distintos. Hay que verificar el plazo en el país correspondiente. Se conecta con Excepciones y límites: cita, parodia, educación y con Copyright, copyleft y Creative Commons.
 
-**Evidencia:** Tabla de plazos de tres países para un mismo autor con fuente legal citada · [Abrir la clase →](../classes/0799/README.md)
+**Evidencia:** Tabla de plazos de tres países para un mismo autor con fuente legal citada · [Abrir la clase →](../classes/36/04/README.md)
 
 ### 05. Excepciones y límites: cita, parodia, educación
 
 ¿Cuándo se puede usar una obra sin permiso? La ley establece excepciones, como la cita con fines de crítica o estudio, usos educativos, parodia y accesibilidad para personas con discapacidad, siempre con condiciones. Ejemplo: citar un párrafo breve con su fuente en un ensayo. Cuesta que la extensión, el fin y el país cambian lo permitido. No hay un número mágico de palabras. Se conecta con Plagio, apropiación e inspiración y con Permisos de imágenes, textos y música.
 
-**Evidencia:** Análisis de cinco casos de uso con decisión, fundamento y duda pendiente · [Abrir la clase →](../classes/0800/README.md)
+**Evidencia:** Análisis de cinco casos de uso con decisión, fundamento y duda pendiente · [Abrir la clase →](../classes/36/05/README.md)
 
 ### 06. Contrato de edición: cláusulas
 
 ¿Qué dice un contrato entre autor y editorial? Se estudian objeto, derechos cedidos, territorio, idioma, plazo, remuneración, anticipo, entrega, obligaciones de publicar, cuentas, devoluciones y terminación. Ejemplo: una cláusula de territorio que limita la venta a un país. Cuesta leer con atención y no firmar bajo presión. Los contratos se negocian y la ley fija mínimos en algunos países. Es la base de Cesión, licencia y reversión de derechos y de Contratos modelo y negociación.
 
-**Evidencia:** Lista comentada de cláusulas de un contrato con riesgos y preguntas para el autor · [Abrir la clase →](../classes/0801/README.md)
+**Evidencia:** Lista comentada de cláusulas de un contrato con riesgos y preguntas para el autor · [Abrir la clase →](../classes/36/06/README.md)
 
 ### 07. Cesión, licencia y reversión de derechos
 
 ¿Se vende la obra o se autoriza su uso? La cesión transfiere derechos y la licencia autoriza usos concretos, con alcance, plazo y territorio. La reversión devuelve los derechos al autor, por ejemplo si el libro se agota o no se explota. Ejemplo: licencia exclusiva por cinco años. Cuesta distinguir exclusiva de no exclusiva y entender qué queda con el autor. Se conecta con Derechos subsidiarios: traducción, audio, adaptación.
 
-**Evidencia:** Redacción de una cláusula de reversión con condiciones y plazos justificados · [Abrir la clase →](../classes/0802/README.md)
+**Evidencia:** Redacción de una cláusula de reversión con condiciones y plazos justificados · [Abrir la clase →](../classes/36/07/README.md)
 
 ### 08. Derechos subsidiarios: traducción, audio, adaptación
 
 ¿Qué otros derechos tiene una obra además de la edición impresa? Se tratan traducción, audiolibro, edición digital, club de lectores, extractos y adaptación. Ejemplo: vender los derechos de traducción a una editorial extranjera mediante una agencia. Cuesta decidir qué derechos ceder con el contrato principal y cuáles reservar. Se conecta con Localización, traducción e internacionalización y con Audiolibro y oralidad.
 
-**Evidencia:** Inventario de derechos subsidiarios de un título con estado, titular y posible comprador · [Abrir la clase →](../classes/0803/README.md)
+**Evidencia:** Inventario de derechos subsidiarios de un título con estado, titular y posible comprador · [Abrir la clase →](../classes/36/08/README.md)
 
 ### 09. Derechos audiovisuales y derivados
 
 ¿Qué se necesita para llevar un libro al cine, la televisión, el teatro o a productos derivados? Se revisan opciones, cesiones, participación del autor, derechos de personajes y de marca. Ejemplo: un contrato de opción que reserva la obra por un tiempo para desarrollar un proyecto. Cuesta valorar un derecho que aún no se explota. Se conecta con Adaptación libro, cine, serie, teatro y con Adaptación, transmedia y narrativa multiformato.
 
-**Evidencia:** Esquema de contrato de opción con plazos, pagos y derechos reservados por el autor · [Abrir la clase →](../classes/0804/README.md)
+**Evidencia:** Esquema de contrato de opción con plazos, pagos y derechos reservados por el autor · [Abrir la clase →](../classes/36/09/README.md)
 
 ### 10. Copyright, copyleft y Creative Commons
 
 ¿Qué licencias permiten compartir y reutilizar? Se compara el modelo de reserva de derechos, el copyleft que obliga a compartir bajo las mismas condiciones y las licencias Creative Commons con sus condiciones de atribución, uso no comercial, sin obra derivada y compartir igual. Ejemplo: publicar un libro de texto con licencia abierta. Cuesta elegir una licencia sin entender sus efectos. Se conecta con Plazos de protección y dominio público y con Edición educativa, técnica y especializada.
 
-**Evidencia:** Elección razonada de una licencia para un título con pros, contras y texto de aviso · [Abrir la clase →](../classes/0805/README.md)
+**Evidencia:** Elección razonada de una licencia para un título con pros, contras y texto de aviso · [Abrir la clase →](../classes/36/10/README.md)
 
 ### 11. Registros de obra y depósito
 
 ¿Hay que registrar una obra para protegerla? En general la protección nace sin registro, pero registrar facilita la prueba de autoría y de titularidad, y el depósito legal cumple una función de preservación. Ejemplo: registro en el organismo de derechos intelectuales y depósito en la biblioteca nacional según la ley aplicable. Cuesta distinguir registro de depósito legal e ISBN. Se conecta con ISBN, ASIN, sello y ediciones y con Bibliotecología, catalogación y preservación.
 
-**Evidencia:** Guía de trámites de registro y depósito de un país con organismos, plazos y costos verificados · [Abrir la clase →](../classes/0806/README.md)
+**Evidencia:** Guía de trámites de registro y depósito de un país con organismos, plazos y costos verificados · [Abrir la clase →](../classes/36/11/README.md)
 
 ### 12. Gestión colectiva y sociedades de autores
 
 ¿Quién cobra por usos que el autor no puede controlar uno a uno? Las sociedades de gestión colectiva administran derechos como reprografía, préstamo, copia privada y ejecución pública, según el país. Ejemplo: fotocopias de un libro en una universidad. Cuesta saber cuándo afiliarse y qué se cede. Se conecta con Excepciones y límites: cita, parodia, educación y con Bibliotecas, escuela y mediación lectora.
 
-**Evidencia:** Ficha comparativa de dos sociedades de gestión con servicios, requisitos y cesiones · [Abrir la clase →](../classes/0807/README.md)
+**Evidencia:** Ficha comparativa de dos sociedades de gestión con servicios, requisitos y cesiones · [Abrir la clase →](../classes/36/12/README.md)
 
 ### 13. Permisos de imágenes, textos y música
 
 ¿Cómo se pide autorización para incluir material ajeno? Se identifica el titular, se define uso, territorio, plazo, medios y formato, se negocia el precio y se guarda constancia. Ejemplo: pedir permiso para reproducir un poema entero en un libro. Cuesta rastrear titulares y reconocer que el permiso de una imagen no siempre incluye su uso comercial. Se conecta con Obra, titularidad y obra por encargo y con la Auditoría prepublicación en Autopublicación y plataformas online.
 
-**Evidencia:** Carta de solicitud de permiso y registro de permisos para un libro con material ajeno · [Abrir la clase →](../classes/0808/README.md)
+**Evidencia:** Carta de solicitud de permiso y registro de permisos para un libro con material ajeno · [Abrir la clase →](../classes/36/13/README.md)
 
 ### 14. Plagio, apropiación e inspiración
 
 ¿Dónde termina la influencia y empieza la copia? Se distinguen plagio, copia sustancial, apropiación artística, homenaje e inspiración, y se muestran criterios habituales de análisis. Ejemplo: dos textos con una trama parecida pero distinta expresión. Cuesta separar el ámbito jurídico del ético y del académico. Se conecta con Ética básica: autoría, citas y plagio en Fundamentos de escritura y con Derecho de autor: principios.
 
-**Evidencia:** Informe comparativo de dos textos con criterios de similitud y conclusión prudente · [Abrir la clase →](../classes/0809/README.md)
+**Evidencia:** Informe comparativo de dos textos con criterios de similitud y conclusión prudente · [Abrir la clase →](../classes/36/14/README.md)
 
 ### 15. Marcas, títulos y nombres
 
 ¿Se puede proteger un título o un nombre de personaje? Los títulos sueltos suelen tener protección limitada por derecho de autor, pero pueden protegerse como marca o por competencia desleal en ciertos casos. Ejemplo: una colección con nombre registrado como marca. Cuesta que la protección depende del país y de la clase de producto. Se conecta con Derechos audiovisuales y derivados y con Metadatos, identificadores y descubribilidad.
 
-**Evidencia:** Búsqueda previa de un título y nombre de colección con resultados y riesgos · [Abrir la clase →](../classes/0810/README.md)
+**Evidencia:** Búsqueda previa de un título y nombre de colección con resultados y riesgos · [Abrir la clase →](../classes/36/15/README.md)
 
 ### 16. Piratería y gestión de infracciones
 
 ¿Qué se hace cuando alguien copia o distribuye un libro sin permiso? Se revisan formas de infracción, avisos de retirada a plataformas, cartas de requerimiento y acciones legales, y el costo y el efecto real de cada una. Ejemplo: solicitar la baja de un archivo en un sitio de descargas. Cuesta decidir cuándo vale la pena actuar. Se conecta con Derechos y plataformas digitales y con Cadena de suministro, distribución y ventas.
 
-**Evidencia:** Protocolo de respuesta a una infracción con pasos, plantillas y criterios de escalada · [Abrir la clase →](../classes/0811/README.md)
+**Evidencia:** Protocolo de respuesta a una infracción con pasos, plantillas y criterios de escalada · [Abrir la clase →](../classes/36/16/README.md)
 
 ### 17. Derechos y plataformas digitales
 
 ¿Cómo se aplican los derechos en tiendas, redes y servicios de contenido? Se tratan términos de servicio, licencias que el autor otorga a la plataforma, filtros, mecanismos de notificación y retirada, y responsabilidad de intermediarios. Ejemplo: leer qué licencia concede un autor al subir un texto a una plataforma de lectura. Cuesta que los términos cambian. Hay que verificar vigencia. Se conecta con Autopublicación y plataformas online.
 
-**Evidencia:** Resumen de los términos de dos plataformas con licencias concedidas y fecha de consulta · [Abrir la clase →](../classes/0812/README.md)
+**Evidencia:** Resumen de los términos de dos plataformas con licencias concedidas y fecha de consulta · [Abrir la clase →](../classes/36/17/README.md)
 
 ### 18. Derechos e inteligencia artificial
 
 ¿Qué ocurre con la autoría y los derechos cuando interviene una IA? La clase presenta preguntas abiertas: entrenamiento con obras protegidas, autoría de textos o imágenes generadas, uso de voces y estilos, y políticas de plataformas. Ejemplo: contrato que prohíbe usar el libro para entrenar modelos. Cuesta que la ley y la jurisprudencia están en evolución y varían por país. Se conecta con IA aplicada al ecosistema editorial y con Plagio, apropiación e inspiración.
 
-**Evidencia:** Cláusula de IA para un contrato con permisos, prohibiciones y declaración de uso · [Abrir la clase →](../classes/0813/README.md)
+**Evidencia:** Cláusula de IA para un contrato con permisos, prohibiciones y declaración de uso · [Abrir la clase →](../classes/36/18/README.md)
 
 ### 19. Protección de datos de autores y lectores
 
 ¿Cómo se manejan los datos personales en una editorial? Se tratan principios de legalidad, finalidad, consentimiento, minimización, seguridad y derechos de las personas, y casos como listas de correo, ventas directas y contratos con autores. Ejemplo: recoger correos para un boletín con consentimiento claro. Cuesta que la ley varía según el país y que algunas se aplican fuera de su territorio. Se conecta con Ventas directas y suscripciones y con Investigación de lectores y encuestas.
 
-**Evidencia:** Registro de tratamientos de datos de una editorial con finalidad, base y plazo · [Abrir la clase →](../classes/0814/README.md)
+**Evidencia:** Registro de tratamientos de datos de una editorial con finalidad, base y plazo · [Abrir la clase →](../classes/36/19/README.md)
 
 ### 20. Derecho a la información, difamación y privacidad
 
 ¿Hasta dónde se puede contar la vida de personas reales? Se estudia el equilibrio entre libertad de expresión, derecho a la información, honra, vida privada e imagen. Ejemplo: una biografía o una novela con personajes reconocibles. Cuesta que las reglas y la jurisprudencia varían, y que la verdad no siempre basta. Se recomienda revisión legal previa en casos sensibles. Se conecta con Periodismo y con Ética, sostenibilidad y responsabilidad editorial.
 
-**Evidencia:** Lista de verificación de riesgo legal para un manuscrito con personas reales · [Abrir la clase →](../classes/0815/README.md)
+**Evidencia:** Lista de verificación de riesgo legal para un manuscrito con personas reales · [Abrir la clase →](../classes/36/20/README.md)
 
 ### 21. Contratos modelo y negociación
 
 ¿Cómo se prepara y se negocia un contrato? Se revisan modelos de contratos de edición, de cesión, de traducción y de ilustración, y se enseña a identificar puntos negociables, a priorizar y a documentar acuerdos. Ejemplo: negociar plazo de reversión y territorio. Cuesta separar lo irrenunciable de lo flexible. Un modelo no reemplaza el asesoramiento de un abogado. Retoma Contrato de edición: cláusulas y Cesión, licencia y reversión de derechos.
 
-**Evidencia:** Contrato modelo comentado con puntos negociables y propuesta alternativa · [Abrir la clase →](../classes/0816/README.md)
+**Evidencia:** Contrato modelo comentado con puntos negociables y propuesta alternativa · [Abrir la clase →](../classes/36/21/README.md)
 
 ### 22. Proyecto: matriz de derechos de un título
 
 Entrega una matriz de derechos de un título real o simulado. Debe listar cada elemento (texto, traducción, portada, ilustraciones, citas, fotos, música, datos personales), su titular, la base jurídica del uso, el permiso o contrato, el territorio, el plazo, las licencias y los riesgos pendientes. Criterio de aceptación: cada fila con fuente o documento de respaldo y un resumen de pasos antes de publicar. Cuesta ser exhaustivo. Usa todo lo visto desde Derecho de autor: principios.
 
-**Evidencia:** Matriz de derechos completa con documentos de respaldo y plan de riesgos · [Abrir la clase →](../classes/0817/README.md)
+**Evidencia:** Matriz de derechos completa con documentos de respaldo y plan de riesgos · [Abrir la clase →](../classes/36/22/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

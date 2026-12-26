@@ -67,22 +67,22 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0864 · Cadena del libro: autor a lector](../classes/0864/README.md) | Diagrama propio de la cadena de un título con actores, flujos de dinero y de libros | 📝 ficha (por desarrollar) |
-| 2 | [0865 · Distribuidores y mayoristas](../classes/0865/README.md) | Comparación de dos ofertas de distribución con condiciones, costos y riesgos señalados | 📝 ficha (por desarrollar) |
-| 3 | [0866 · Librerías: independientes, cadenas y online](../classes/0866/README.md) | Ficha de tres librerías con política de compra, descuento esperado y materiales requeridos | 📝 ficha (por desarrollar) |
-| 4 | [0867 · Consignación, devolución y descuentos](../classes/0867/README.md) | Simulación de ingresos de una tirada con tres escenarios de devolución y descuento | 📝 ficha (por desarrollar) |
-| 5 | [0868 · Logística y almacenaje](../classes/0868/README.md) | Cálculo de costo logístico por ejemplar para dos tipos de pedido | 📝 ficha (por desarrollar) |
-| 6 | [0869 · Ventas directas y suscripciones](../classes/0869/README.md) | Propuesta de oferta directa o suscripción con precios, costos y plan operativo | 📝 ficha (por desarrollar) |
-| 7 | [0870 · Ventas institucionales y compras públicas](../classes/0870/README.md) | Ficha de un proceso de compra pública con requisitos, plazos y documentos | 📝 ficha (por desarrollar) |
-| 8 | [0871 · Ferias del libro y eventos](../classes/0871/README.md) | Presupuesto y plan de participación en una feria con metas de venta y contactos | 📝 ficha (por desarrollar) |
-| 9 | [0872 · Exportación e importación de libros](../classes/0872/README.md) | Simulación del costo de llegada de un envío internacional con documentos requeridos | 📝 ficha (por desarrollar) |
-| 10 | [0873 · Ebooks y distribución digital](../classes/0873/README.md) | Plan de distribución digital de un título con canales, formatos y metadatos | 📝 ficha (por desarrollar) |
-| 11 | [0874 · Comercio electrónico y marketplace](../classes/0874/README.md) | Análisis de dos marketplaces con comisiones, requisitos y riesgos para un título | 📝 ficha (por desarrollar) |
-| 12 | [0875 · Precios fijos y políticas de descuento](../classes/0875/README.md) | Política de precios y descuentos de un título con límites y justificación | 📝 ficha (por desarrollar) |
-| 13 | [0876 · Gestión de stock y reimpresiones](../classes/0876/README.md) | Tabla de control de stock de un título con punto de reimpresión y justificación | 📝 ficha (por desarrollar) |
-| 14 | [0877 · Datos de ventas: fuentes y uso](../classes/0877/README.md) | Reporte unificado de ventas por canal para un título con notas de calidad de datos | 📝 ficha (por desarrollar) |
-| 15 | [0878 · Trazabilidad y sostenibilidad logística](../classes/0878/README.md) | Propuesta de mejoras logísticas con indicadores de impacto y trazabilidad | 📝 ficha (por desarrollar) |
-| 16 | [0879 · Proyecto: plan de distribución de un título](../classes/0879/README.md) | Plan de distribución completo con simulación de ingresos y calendario de lanzamiento | 📝 ficha (por desarrollar) |
+| 1 | [39.01 · Cadena del libro: autor a lector](../classes/39/01/README.md) | Diagrama propio de la cadena de un título con actores, flujos de dinero y de libros | 📝 ficha (por desarrollar) |
+| 2 | [39.02 · Distribuidores y mayoristas](../classes/39/02/README.md) | Comparación de dos ofertas de distribución con condiciones, costos y riesgos señalados | 📝 ficha (por desarrollar) |
+| 3 | [39.03 · Librerías: independientes, cadenas y online](../classes/39/03/README.md) | Ficha de tres librerías con política de compra, descuento esperado y materiales requeridos | 📝 ficha (por desarrollar) |
+| 4 | [39.04 · Consignación, devolución y descuentos](../classes/39/04/README.md) | Simulación de ingresos de una tirada con tres escenarios de devolución y descuento | 📝 ficha (por desarrollar) |
+| 5 | [39.05 · Logística y almacenaje](../classes/39/05/README.md) | Cálculo de costo logístico por ejemplar para dos tipos de pedido | 📝 ficha (por desarrollar) |
+| 6 | [39.06 · Ventas directas y suscripciones](../classes/39/06/README.md) | Propuesta de oferta directa o suscripción con precios, costos y plan operativo | 📝 ficha (por desarrollar) |
+| 7 | [39.07 · Ventas institucionales y compras públicas](../classes/39/07/README.md) | Ficha de un proceso de compra pública con requisitos, plazos y documentos | 📝 ficha (por desarrollar) |
+| 8 | [39.08 · Ferias del libro y eventos](../classes/39/08/README.md) | Presupuesto y plan de participación en una feria con metas de venta y contactos | 📝 ficha (por desarrollar) |
+| 9 | [39.09 · Exportación e importación de libros](../classes/39/09/README.md) | Simulación del costo de llegada de un envío internacional con documentos requeridos | 📝 ficha (por desarrollar) |
+| 10 | [39.10 · Ebooks y distribución digital](../classes/39/10/README.md) | Plan de distribución digital de un título con canales, formatos y metadatos | 📝 ficha (por desarrollar) |
+| 11 | [39.11 · Comercio electrónico y marketplace](../classes/39/11/README.md) | Análisis de dos marketplaces con comisiones, requisitos y riesgos para un título | 📝 ficha (por desarrollar) |
+| 12 | [39.12 · Precios fijos y políticas de descuento](../classes/39/12/README.md) | Política de precios y descuentos de un título con límites y justificación | 📝 ficha (por desarrollar) |
+| 13 | [39.13 · Gestión de stock y reimpresiones](../classes/39/13/README.md) | Tabla de control de stock de un título con punto de reimpresión y justificación | 📝 ficha (por desarrollar) |
+| 14 | [39.14 · Datos de ventas: fuentes y uso](../classes/39/14/README.md) | Reporte unificado de ventas por canal para un título con notas de calidad de datos | 📝 ficha (por desarrollar) |
+| 15 | [39.15 · Trazabilidad y sostenibilidad logística](../classes/39/15/README.md) | Propuesta de mejoras logísticas con indicadores de impacto y trazabilidad | 📝 ficha (por desarrollar) |
+| 16 | [39.16 · Proyecto: plan de distribución de un título](../classes/39/16/README.md) | Plan de distribución completo con simulación de ingresos y calendario de lanzamiento | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -92,97 +92,97 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Por qué camino llega un libro a una persona? La clase dibuja la cadena: autor, agente, editorial, imprenta, distribuidor, librería o plataforma, y lector, con bibliotecas y otros intermediarios. Ejemplo: un título que sale de la imprenta, pasa por un distribuidor y llega a veinte librerías. Cuesta ver que cada eslabón se queda con parte del precio y asume riesgos. Da el mapa que se detalla en Distribuidores y mayoristas y en Librerías: independientes, cadenas y online.
 
-**Evidencia:** Diagrama propio de la cadena de un título con actores, flujos de dinero y de libros · [Abrir la clase →](../classes/0864/README.md)
+**Evidencia:** Diagrama propio de la cadena de un título con actores, flujos de dinero y de libros · [Abrir la clase →](../classes/39/01/README.md)
 
 ### 02. Distribuidores y mayoristas
 
 ¿Qué hace un distribuidor y por qué una editorial pequeña lo necesita? Se estudian funciones: almacenar, vender a librerías, facturar, cobrar, gestionar devoluciones, y los acuerdos de exclusividad por territorio. Ejemplo: comparar un distribuidor que cobra comisión alta con otro que exige mínimos de catálogo. Cuesta evaluar la oferta sin conocer el mercado. Se conecta con Consignación, devolución y descuentos y con Distribución multicanal en Autopublicación y plataformas online.
 
-**Evidencia:** Comparación de dos ofertas de distribución con condiciones, costos y riesgos señalados · [Abrir la clase →](../classes/0865/README.md)
+**Evidencia:** Comparación de dos ofertas de distribución con condiciones, costos y riesgos señalados · [Abrir la clase →](../classes/39/02/README.md)
 
 ### 03. Librerías: independientes, cadenas y online
 
 ¿Cómo compran las librerías y qué esperan de las editoriales? Se comparan librerías independientes, cadenas y tiendas en línea, con sus políticas de selección, de compra, de exhibición y de descuento. Ejemplo: una librería de barrio que compra pocos ejemplares en consignación. Cuesta que cada canal exige materiales, plazos y atención distintos. Se conecta con Consignación, devolución y descuentos y con Comercio electrónico y marketplace.
 
-**Evidencia:** Ficha de tres librerías con política de compra, descuento esperado y materiales requeridos · [Abrir la clase →](../classes/0866/README.md)
+**Evidencia:** Ficha de tres librerías con política de compra, descuento esperado y materiales requeridos · [Abrir la clase →](../classes/39/03/README.md)
 
 ### 04. Consignación, devolución y descuentos
 
 ¿Cómo se acuerda la venta con una librería? En consignación, el libro queda en la tienda y se paga lo vendido; en compra firme, la librería paga el pedido; los descuentos fijan el margen de cada eslabón, y las devoluciones permiten retirar lo no vendido. Ejemplo: una devolución masiva que reduce los ingresos de un trimestre. Cuesta calcular las provisiones. Todas las condiciones deben verificarse según acuerdo vigente. Se conecta con Gestión de stock y reimpresiones.
 
-**Evidencia:** Simulación de ingresos de una tirada con tres escenarios de devolución y descuento · [Abrir la clase →](../classes/0867/README.md)
+**Evidencia:** Simulación de ingresos de una tirada con tres escenarios de devolución y descuento · [Abrir la clase →](../classes/39/04/README.md)
 
 ### 05. Logística y almacenaje
 
 ¿Dónde está el libro y cómo se mueve? Se revisan almacenaje, embalaje, despacho, transporte, costos por pallet o por pedido y plazos de entrega. Ejemplo: un pedido pequeño con costo de envío mayor que su margen. Cuesta estimar costos ocultos, como el seguro o el almacenaje prolongado. Se conecta con Distribuidores y mayoristas y con Trazabilidad y sostenibilidad logística. Para decidir, conviene medir el costo por ejemplar enviado y no solo el costo total del mes.
 
-**Evidencia:** Cálculo de costo logístico por ejemplar para dos tipos de pedido · [Abrir la clase →](../classes/0868/README.md)
+**Evidencia:** Cálculo de costo logístico por ejemplar para dos tipos de pedido · [Abrir la clase →](../classes/39/05/README.md)
 
 ### 06. Ventas directas y suscripciones
 
 ¿Cuándo conviene vender sin intermediarios? Se estudian la tienda propia, la venta en eventos, las preventas, los clubes y las suscripciones, con sus ventajas de margen y de relación con el lector, y sus costos de atención, envío y pago. Ejemplo: una editorial pequeña que financia un libro con preventa. Cuesta asumir tareas de logística y de atención. Se relaciona con Protección de datos de autores y lectores en Propiedad intelectual y derechos.
 
-**Evidencia:** Propuesta de oferta directa o suscripción con precios, costos y plan operativo · [Abrir la clase →](../classes/0869/README.md)
+**Evidencia:** Propuesta de oferta directa o suscripción con precios, costos y plan operativo · [Abrir la clase →](../classes/39/06/README.md)
 
 ### 07. Ventas institucionales y compras públicas
 
 ¿Cómo se vende a bibliotecas, escuelas, universidades y organismos públicos? Se revisan licitaciones, convenios, catálogos aprobados y programas de compra, con requisitos de documentación, precio y plazos de pago. Ejemplo: participar en una compra de libros para bibliotecas escolares. Cuesta la burocracia y los pagos diferidos. Las reglas dependen de cada país. Se conecta con Bibliotecas, escuela y mediación lectora en Psicología del lector.
 
-**Evidencia:** Ficha de un proceso de compra pública con requisitos, plazos y documentos · [Abrir la clase →](../classes/0870/README.md)
+**Evidencia:** Ficha de un proceso de compra pública con requisitos, plazos y documentos · [Abrir la clase →](../classes/39/07/README.md)
 
 ### 08. Ferias del libro y eventos
 
 ¿Qué aportan las ferias a la venta y a la visibilidad? Se tratan ferias locales, nacionales e internacionales, ferias de derechos y eventos de autor, con costos de stand, de traslado y de personal. Ejemplo: evaluar si participar en una feria justifica su costo. Cuesta medir retorno más allá de las ventas del día. Se conecta con Marketing del libro y comunidad y con Derechos subsidiarios: traducción, audio, adaptación.
 
-**Evidencia:** Presupuesto y plan de participación en una feria con metas de venta y contactos · [Abrir la clase →](../classes/0871/README.md)
+**Evidencia:** Presupuesto y plan de participación en una feria con metas de venta y contactos · [Abrir la clase →](../classes/39/08/README.md)
 
 ### 09. Exportación e importación de libros
 
 ¿Qué cambia al enviar libros a otro país? Se estudian aranceles, documentos de aduana, transporte, impuestos, distribuidores locales y derechos territoriales. Ejemplo: enviar un contenedor a un distribuidor en otro país. Cuesta prever tiempos y costos de aduana. Se conecta con Territorios e idiomas en Autopublicación y plataformas online y con Localización, traducción e internacionalización. Un buen punto de partida es pedir a un agente de carga una cotización real y compararla con la de un distribuidor local.
 
-**Evidencia:** Simulación del costo de llegada de un envío internacional con documentos requeridos · [Abrir la clase →](../classes/0872/README.md)
+**Evidencia:** Simulación del costo de llegada de un envío internacional con documentos requeridos · [Abrir la clase →](../classes/39/09/README.md)
 
 ### 10. Ebooks y distribución digital
 
 ¿Cómo se distribuye un libro digital a tiendas, bibliotecas y plataformas? Se revisan agregadores, formatos, metadatos, precios por territorio, DRM y modelos de venta o préstamo. Ejemplo: enviar un catálogo digital con metadatos en un formato estándar. Cuesta mantener los datos coherentes entre canales. Se conecta con Draft2Digital y Smashwords, Streetlib y otros agregadores en Autopublicación y plataformas online. En la práctica, un solo error en el identificador o en el precio puede dejar el libro fuera de una tienda durante días.
 
-**Evidencia:** Plan de distribución digital de un título con canales, formatos y metadatos · [Abrir la clase →](../classes/0873/README.md)
+**Evidencia:** Plan de distribución digital de un título con canales, formatos y metadatos · [Abrir la clase →](../classes/39/10/README.md)
 
 ### 11. Comercio electrónico y marketplace
 
 ¿Cómo se vende en tiendas en línea y marketplaces? Se estudian cuentas de vendedor, comisiones, cumplimiento, devoluciones, reseñas y posicionamiento. Ejemplo: vender en un marketplace con envío propio y gestionar quejas. Cuesta depender de reglas ajenas y competir con muchos vendedores. Verificar vigencia de condiciones. Se conecta con Reseñas, ranking y algoritmos en Autopublicación y plataformas online. Conviene empezar con un solo marketplace, aprender sus reglas y medir resultados antes de abrir otros.
 
-**Evidencia:** Análisis de dos marketplaces con comisiones, requisitos y riesgos para un título · [Abrir la clase →](../classes/0874/README.md)
+**Evidencia:** Análisis de dos marketplaces con comisiones, requisitos y riesgos para un título · [Abrir la clase →](../classes/39/11/README.md)
 
 ### 12. Precios fijos y políticas de descuento
 
 ¿Quién decide el precio al que se vende un libro? Algunos países tienen leyes de precio fijo y otros no. La clase explica precio de tapa, descuentos a canales, ofertas y promociones, y su efecto sobre el margen y sobre la relación con las librerías. Ejemplo: rebajar un libro en línea y enojar a las librerías. Cuesta que la ley varía. Verificar la normativa del país. Se conecta con Precio, impresión y regalías.
 
-**Evidencia:** Política de precios y descuentos de un título con límites y justificación · [Abrir la clase →](../classes/0875/README.md)
+**Evidencia:** Política de precios y descuentos de un título con límites y justificación · [Abrir la clase →](../classes/39/12/README.md)
 
 ### 13. Gestión de stock y reimpresiones
 
 ¿Cuántos ejemplares hay y cuándo imprimir más? Se revisan inventario, rotación, cobertura, punto de pedido, tirada mínima y costos de almacenamiento. Ejemplo: agotar un título sin reimprimir a tiempo y perder ventas. Cuesta predecir la demanda. Se conecta con POD versus tirada en Autopublicación y plataformas online y con Consignación, devolución y descuentos. Una hoja simple con ventas mensuales, existencias y plazo de la imprenta basta para tomar una buena decisión.
 
-**Evidencia:** Tabla de control de stock de un título con punto de reimpresión y justificación · [Abrir la clase →](../classes/0876/README.md)
+**Evidencia:** Tabla de control de stock de un título con punto de reimpresión y justificación · [Abrir la clase →](../classes/39/13/README.md)
 
 ### 14. Datos de ventas: fuentes y uso
 
 ¿De dónde salen los números de ventas y cómo se leen? Se tratan reportes de distribuidores, de plataformas y de librerías, y servicios de seguimiento de mercado. Ejemplo: comparar ventas y devoluciones por canal. Cuesta que los datos llegan tarde y con formatos distintos. Se conecta con Datos, analítica y economía editorial y con Metadatos, identificadores y descubribilidad. Antes de sacar conclusiones, anota qué mide cada fuente, cada cuánto llega y qué periodo cubre.
 
-**Evidencia:** Reporte unificado de ventas por canal para un título con notas de calidad de datos · [Abrir la clase →](../classes/0877/README.md)
+**Evidencia:** Reporte unificado de ventas por canal para un título con notas de calidad de datos · [Abrir la clase →](../classes/39/14/README.md)
 
 ### 15. Trazabilidad y sostenibilidad logística
 
 ¿Se puede saber dónde está cada lote y reducir el impacto de moverlo? Se estudian identificadores de lote, seguimiento de envíos, impacto del transporte, devoluciones, embalajes y política de excedentes. Ejemplo: reducir envíos pequeños y consolidar pedidos. Cuesta medir el impacto con datos reales. Se conecta con Logística y almacenaje y con Ética, sostenibilidad y responsabilidad editorial. Empieza por registrar lotes y envíos, porque sin esos registros no hay nada que mejorar ni medir.
 
-**Evidencia:** Propuesta de mejoras logísticas con indicadores de impacto y trazabilidad · [Abrir la clase →](../classes/0878/README.md)
+**Evidencia:** Propuesta de mejoras logísticas con indicadores de impacto y trazabilidad · [Abrir la clase →](../classes/39/15/README.md)
 
 ### 16. Proyecto: plan de distribución de un título
 
 Entrega un plan de distribución de un título real o simulado. Debe incluir canales elegidos, condiciones comerciales con fecha de consulta, precio y descuentos, simulación de ingresos con devoluciones, logística, plan de stock, datos que se medirán y riesgos. Criterio de aceptación: cada número con su fuente o supuesto marcado, y un calendario de lanzamiento. Cuesta mantener la coherencia entre canales y precios. Reúne todo lo visto desde Cadena del libro: autor a lector.
 
-**Evidencia:** Plan de distribución completo con simulación de ingresos y calendario de lanzamiento · [Abrir la clase →](../classes/0879/README.md)
+**Evidencia:** Plan de distribución completo con simulación de ingresos y calendario de lanzamiento · [Abrir la clase →](../classes/39/16/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

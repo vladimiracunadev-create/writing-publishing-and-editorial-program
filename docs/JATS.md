@@ -28,7 +28,7 @@
 ## 🔧 Cómo se hace
 
 1. **Elige el perfil**: JATS base, variante de publicación y reglas del destino (repositorio, indexador, plataforma).
-2. **Normaliza el manuscrito**: estilos, referencias consistentes, figuras y tablas con pies y numeración (ver [0634 · Preparar un manuscrito para revisión](../classes/0634/README.md)).
+2. **Normaliza el manuscrito**: estilos, referencias consistentes, figuras y tablas con pies y numeración (ver [28.07 · Preparar un manuscrito para revisión](../classes/28/07/README.md)).
 3. **Convierte a XML** con herramienta o proveedor y revisa la salida.
 4. **Marca metadatos de front**: título, autoría con identificadores, afiliaciones, resumen, palabras clave, licencia, fechas editoriales y financiamiento.
 5. **Estructura cuerpo y back**: secciones, figuras, tablas, ecuaciones y referencias como elementos propios.
@@ -76,14 +76,14 @@
 
 Parte de referencia: [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md). Conexiones con [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md).
 
-- [0633 · Estructura de un artículo científico](../classes/0633/README.md)
-- [0637 · Plataformas editoriales: OJS y otras](../classes/0637/README.md)
-- [0638 · JATS XML: fundamentos](../classes/0638/README.md)
-- [0639 · Flujo de producción con XML](../classes/0639/README.md)
-- [0640 · Citas, referencias y gestores bibliográficos](../classes/0640/README.md)
-- [0642 · Figuras, tablas y datos suplementarios](../classes/0642/README.md)
-- [0644 · Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc](../classes/0644/README.md)
-- [0670 · Archivo y preservación de números anteriores](../classes/0670/README.md)
+- [28.06 · Estructura de un artículo científico](../classes/28/06/README.md)
+- [28.10 · Plataformas editoriales: OJS y otras](../classes/28/10/README.md)
+- [28.11 · JATS XML: fundamentos](../classes/28/11/README.md)
+- [28.12 · Flujo de producción con XML](../classes/28/12/README.md)
+- [28.13 · Citas, referencias y gestores bibliográficos](../classes/28/13/README.md)
+- [28.15 · Figuras, tablas y datos suplementarios](../classes/28/15/README.md)
+- [28.17 · Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc](../classes/28/17/README.md)
+- [29.13 · Archivo y preservación de números anteriores](../classes/29/13/README.md)
 
 ## 👥 Roles relacionados
 

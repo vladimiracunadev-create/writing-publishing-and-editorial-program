@@ -140,7 +140,7 @@ def render(p, parts, lessons, data, role_list, fmt, nav):
     hrs = int(p["count"] * 2)
     A = f"../assets/diagramas/partes/{n:02d}"
     hecho = nav["desarrolladas"]
-    completo = all(L["id"] in hecho for L in ls)
+    completo = all(L["code"] in hecho for L in ls)
     insignia = "desarrolladas-2e8b57" if completo else "fichas%20(plantilla)-e67e22"
     o = []
     o.append(f'''<!-- cabecera:inicio -->
@@ -197,11 +197,11 @@ flowchart LR''')
     o.append("| # | Clase | Evidencia que deja | Estado |")
     o.append("|--:|---|---|---|")
     for i, (L, c) in enumerate(zip(ls, data["clases"]), 1):
-        o.append(f"| {i} | [{fmt(L['id'])} · {L['title']}](../classes/{fmt(L['id'])}/README.md) | {c['e']} | {'✅ desarrollada' if L['id'] in hecho else '📝 ficha (por desarrollar)'} |")
+        o.append(f"| {i} | [{L['code']} · {L['title']}](../classes/{fmt(L)}/README.md) | {c['e']} | {'✅ desarrollada' if L['code'] in hecho else '📝 ficha (por desarrollar)'} |")
     o.append("\n## 📖 Clase por clase\n")
     o.append("Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. " + ("Las clases de este bloque están **desarrolladas** (revisión experta pendiente).\n" if completo else "Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).\n"))
     for i, (L, c) in enumerate(zip(ls, data["clases"]), 1):
-        o.append(f"### {i:02d}. {L['title']}\n\n{c['d']}\n\n**Evidencia:** {c['e']} · [Abrir la clase →](../classes/{fmt(L['id'])}/README.md)\n")
+        o.append(f"### {i:02d}. {L['title']}\n\n{c['d']}\n\n**Evidencia:** {c['e']} · [Abrir la clase →](../classes/{fmt(L)}/README.md)\n")
     o.append("## 🔑 Conceptos clave paso a paso\n")
     for c in data["conceptos"]:
         o.append(f"### {c['t']}\n\n{c['d']}\n")

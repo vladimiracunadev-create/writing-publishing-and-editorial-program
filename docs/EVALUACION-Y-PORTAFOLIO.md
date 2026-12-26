@@ -82,13 +82,13 @@ Comprender → aplicar → analizar → corregir → crear → publicar/profesio
 - [Parte 49 · Evaluación, portafolio y simuladores](../partes/49-evaluacion-portafolio-y-simuladores.md).
 - [Parte 50 · Carrera, innovación y proyecto final](../partes/50-carrera-innovacion-y-proyecto-final.md).
 - Clases recomendadas:
-  - [1067 · Evaluación por competencias L0–L10](../classes/1067/README.md)
-  - [1068 · Rúbricas de evidencia](../classes/1068/README.md)
-  - [1069 · Portafolio profesional del editor](../classes/1069/README.md)
-  - [1070 · Portafolio profesional del escritor](../classes/1070/README.md)
-  - [1072 · Registro de errores y mejora continua](../classes/1072/README.md)
-  - [1075 · Simulador: manuscrito problemático](../classes/1075/README.md)
-  - [1078 · Certificación interna de competencias](../classes/1078/README.md)
+  - [49.01 · Evaluación por competencias L0–L10](../classes/49/01/README.md)
+  - [49.02 · Rúbricas de evidencia](../classes/49/02/README.md)
+  - [49.03 · Portafolio profesional del editor](../classes/49/03/README.md)
+  - [49.04 · Portafolio profesional del escritor](../classes/49/04/README.md)
+  - [49.06 · Registro de errores y mejora continua](../classes/49/06/README.md)
+  - [49.09 · Simulador: manuscrito problemático](../classes/49/09/README.md)
+  - [49.12 · Certificación interna de competencias](../classes/49/12/README.md)
 - Documentos asociados: [Rúbrica de evaluación](rubrica-evaluacion.md) · [Examen final por rol](examen-final-por-rol.md) · [Errores y simuladores](ERRORES-Y-SIMULADORES.md).
 
 ## 👥 Roles relacionados

@@ -82,25 +82,25 @@ Variantes: agente independiente, agencia boutique con pocos autores, agencia gra
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 22 · Autor profesional y negocio](../classes/0486/README.md)**
-  - [0486 · El autor como profesional](../classes/0486/README.md)
-  - [0489 · Propuesta de libro y carta a editoriales](../classes/0489/README.md)
-  - [0490 · Agentes: cómo buscarlos y qué ofrecen](../classes/0490/README.md)
-  - [0491 · Contratos: cláusulas clave](../classes/0491/README.md)
-  - [0492 · Derechos y licencias subsidiarias](../classes/0492/README.md)
-  - [0495 · Anticipos y flujo de caja](../classes/0495/README.md)
-- **[Parte 36 · Propiedad intelectual y derechos](../classes/0796/README.md)**
-  - [0797 · Derechos morales y patrimoniales](../classes/0797/README.md)
-  - [0801 · Contrato de edición: cláusulas](../classes/0801/README.md)
-  - [0802 · Cesión, licencia y reversión de derechos](../classes/0802/README.md)
-  - [0803 · Derechos subsidiarios: traducción, audio, adaptación](../classes/0803/README.md)
-  - [0816 · Contratos modelo y negociación](../classes/0816/README.md)
-- **[Parte 21 · Editorial tradicional y cargos](../classes/0458/README.md)**
-  - [0462 · Editor de adquisiciones y comité de lectura](../classes/0462/README.md)
-  - [0467 · Agente literario](../classes/0467/README.md)
-  - [0478 · Recepción de manuscritos y comité](../classes/0478/README.md)
-  - [0479 · Contrato de edición](../classes/0479/README.md)
-  - [0480 · Anticipos, regalías y liquidaciones](../classes/0480/README.md)
+- **[Parte 22 · Autor profesional y negocio](../classes/22/01/README.md)**
+  - [22.01 · El autor como profesional](../classes/22/01/README.md)
+  - [22.04 · Propuesta de libro y carta a editoriales](../classes/22/04/README.md)
+  - [22.05 · Agentes: cómo buscarlos y qué ofrecen](../classes/22/05/README.md)
+  - [22.06 · Contratos: cláusulas clave](../classes/22/06/README.md)
+  - [22.07 · Derechos y licencias subsidiarias](../classes/22/07/README.md)
+  - [22.10 · Anticipos y flujo de caja](../classes/22/10/README.md)
+- **[Parte 36 · Propiedad intelectual y derechos](../classes/36/01/README.md)**
+  - [36.02 · Derechos morales y patrimoniales](../classes/36/02/README.md)
+  - [36.06 · Contrato de edición: cláusulas](../classes/36/06/README.md)
+  - [36.07 · Cesión, licencia y reversión de derechos](../classes/36/07/README.md)
+  - [36.08 · Derechos subsidiarios: traducción, audio, adaptación](../classes/36/08/README.md)
+  - [36.21 · Contratos modelo y negociación](../classes/36/21/README.md)
+- **[Parte 21 · Editorial tradicional y cargos](../classes/21/01/README.md)**
+  - [21.05 · Editor de adquisiciones y comité de lectura](../classes/21/05/README.md)
+  - [21.10 · Agente literario](../classes/21/10/README.md)
+  - [21.21 · Recepción de manuscritos y comité](../classes/21/21/README.md)
+  - [21.22 · Contrato de edición](../classes/21/22/README.md)
+  - [21.23 · Anticipos, regalías y liquidaciones](../classes/21/23/README.md)
 
 ## 📈 Progresión de carrera
 

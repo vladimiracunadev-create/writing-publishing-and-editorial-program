@@ -43,15 +43,15 @@ La práctica varía según el contexto. El/la científico/a-divulgador/a conoce 
 
 ## 📦 Entregables y evidencias
 
-- Propuesta de libro de divulgación con tesis, público y estructura (clase [0267](../classes/0267/README.md)).
-- Artículos de divulgación publicados (clase [0258](../classes/0258/README.md)).
-- Dossier de investigación con fuentes primarias y revisión de estado del arte (clases [0758](../classes/0758/README.md) y [0759](../classes/0759/README.md)).
-- Registro de verificación de cifras, citas y gráficos (clase [0751](../classes/0751/README.md)).
+- Propuesta de libro de divulgación con tesis, público y estructura (clase [12.14](../classes/12/14/README.md)).
+- Artículos de divulgación publicados (clase [12.05](../classes/12/05/README.md)).
+- Dossier de investigación con fuentes primarias y revisión de estado del arte (clases [33.17](../classes/33/17/README.md) y [33.18](../classes/33/18/README.md)).
+- Registro de verificación de cifras, citas y gráficos (clase [33.10](../classes/33/10/README.md)).
 - Guiones de charla, podcast o video con notas de método.
 - Bibliografía anotada y glosario para lectores.
 - Informe de revisión técnica por especialistas.
 - Declaración de conflictos de interés y de uso de IA cuando corresponda.
-- Portafolio de comunicación científica (clase [0656](../classes/0656/README.md)).
+- Portafolio de comunicación científica (clase [28.29](../classes/28/29/README.md)).
 
 ## 🧩 Competencias y herramientas
 
@@ -87,27 +87,27 @@ La práctica varía según el contexto. El/la científico/a-divulgador/a conoce 
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 12 · Artículos, ensayo y no ficción](../classes/0254/README.md)**
-  - [0254 · Qué es un artículo y qué es un ensayo](../classes/0254/README.md)
-  - [0258 · Artículo de divulgación](../classes/0258/README.md)
-  - [0260 · Artículo científico: estructura IMRyD](../classes/0260/README.md)
-  - [0262 · Texto de no ficción narrativa](../classes/0262/README.md)
-  - [0265 · Estilos de citación: APA, Chicago, MLA, Vancouver](../classes/0265/README.md)
-  - [0267 · Escribir una propuesta de libro de no ficción](../classes/0267/README.md)
-  - [0268 · Edición de no ficción: verificación y estructura](../classes/0268/README.md)
-- **[Parte 28 · Publicación científica y editorial académica](../classes/0628/README.md)**
-  - [0628 · Ecosistema de la publicación científica](../classes/0628/README.md)
-  - [0630 · Revisión por pares: modelos y ética](../classes/0630/README.md)
-  - [0631 · Acceso abierto: vías, licencias y políticas](../classes/0631/README.md)
-  - [0646 · Integridad: plagio, fabricación y revistas depredadoras](../classes/0646/README.md)
-  - [0650 · Preprints y ciencia abierta](../classes/0650/README.md)
-  - [0656 · Comunicación científica y divulgación](../classes/0656/README.md)
-- **[Parte 33 · Investigación y documentación](../classes/0742/README.md)**
-  - [0742 · Preguntas de investigación](../classes/0742/README.md)
-  - [0747 · Evaluación de fuentes](../classes/0747/README.md)
-  - [0751 · Verificación de datos y cifras](../classes/0751/README.md)
-  - [0758 · Revisión sistemática y estado del arte](../classes/0758/README.md)
-  - [0759 · Proyecto: dossier de investigación para un libro](../classes/0759/README.md)
+- **[Parte 12 · Artículos, ensayo y no ficción](../classes/12/01/README.md)**
+  - [12.01 · Qué es un artículo y qué es un ensayo](../classes/12/01/README.md)
+  - [12.05 · Artículo de divulgación](../classes/12/05/README.md)
+  - [12.07 · Artículo científico: estructura IMRyD](../classes/12/07/README.md)
+  - [12.09 · Texto de no ficción narrativa](../classes/12/09/README.md)
+  - [12.12 · Estilos de citación: APA, Chicago, MLA, Vancouver](../classes/12/12/README.md)
+  - [12.14 · Escribir una propuesta de libro de no ficción](../classes/12/14/README.md)
+  - [12.15 · Edición de no ficción: verificación y estructura](../classes/12/15/README.md)
+- **[Parte 28 · Publicación científica y editorial académica](../classes/28/01/README.md)**
+  - [28.01 · Ecosistema de la publicación científica](../classes/28/01/README.md)
+  - [28.03 · Revisión por pares: modelos y ética](../classes/28/03/README.md)
+  - [28.04 · Acceso abierto: vías, licencias y políticas](../classes/28/04/README.md)
+  - [28.19 · Integridad: plagio, fabricación y revistas depredadoras](../classes/28/19/README.md)
+  - [28.23 · Preprints y ciencia abierta](../classes/28/23/README.md)
+  - [28.29 · Comunicación científica y divulgación](../classes/28/29/README.md)
+- **[Parte 33 · Investigación y documentación](../classes/33/01/README.md)**
+  - [33.01 · Preguntas de investigación](../classes/33/01/README.md)
+  - [33.06 · Evaluación de fuentes](../classes/33/06/README.md)
+  - [33.10 · Verificación de datos y cifras](../classes/33/10/README.md)
+  - [33.17 · Revisión sistemática y estado del arte](../classes/33/17/README.md)
+  - [33.18 · Proyecto: dossier de investigación para un libro](../classes/33/18/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -122,19 +122,19 @@ La práctica varía según el contexto. El/la científico/a-divulgador/a conoce 
 
 - **Modalidades:** trabajo híbrido entre escritura individual, entrevistas a especialistas y actividades públicas; viajes a congresos y centros de ciencia.
 - **Remuneración:** sueldo en instituciones; regalías y anticipos por libros; honorarios por artículos, charlas y talleres; fondos concursables de divulgación y proyectos de ciencia abierta; consultoría (sin cifras).
-- **Contratación:** contrato de edición para libros, contrato de servicios para colaboraciones; cláusulas de verificación técnica, cesión de imágenes y permisos (ver [0801](../classes/0801/README.md), [0808](../classes/0808/README.md) y [0648](../classes/0648/README.md)).
+- **Contratación:** contrato de edición para libros, contrato de servicios para colaboraciones; cláusulas de verificación técnica, cesión de imágenes y permisos (ver [36.06](../classes/36/06/README.md), [36.13](../classes/36/13/README.md) y [28.21](../classes/28/21/README.md)).
 - **Doble rol:** quienes combinan investigación y divulgación equilibran tiempos y expectativas de evaluación académica.
 - **Independencia:** conviene declarar financiamientos y vínculos con empresas o instituciones.
 
 ## ⚠️ Errores frecuentes, riesgos éticos y legales
 
 - Simplificar hasta distorsionar; presentar hipótesis como hechos o resultados preliminares como concluyentes.
-- Titulares sensacionalistas que contradicen el contenido ([0882](../classes/0882/README.md)).
+- Titulares sensacionalistas que contradicen el contenido ([40.03](../classes/40/03/README.md)).
 - Confiar en una sola fuente o en comunicados de prensa sin leer el estudio original.
-- Reproducir figuras y datos sin permiso o sin respetar licencias ([0648](../classes/0648/README.md) y [0808](../classes/0808/README.md)).
-- Conflictos de interés no declarados con patrocinadores ([1058](../classes/1058/README.md)).
-- Citar revistas depredadoras o preprints sin advertencia ([0646](../classes/0646/README.md) y [0650](../classes/0650/README.md)).
-- Uso de IA sin verificación: referencias inexistentes y errores plausibles ([0724](../classes/0724/README.md)).
+- Reproducir figuras y datos sin permiso o sin respetar licencias ([28.21](../classes/28/21/README.md) y [36.13](../classes/36/13/README.md)).
+- Conflictos de interés no declarados con patrocinadores ([48.06](../classes/48/06/README.md)).
+- Citar revistas depredadoras o preprints sin advertencia ([28.19](../classes/28/19/README.md) y [28.23](../classes/28/23/README.md)).
+- Uso de IA sin verificación: referencias inexistentes y errores plausibles ([32.09](../classes/32/09/README.md)).
 - Consejos de salud sin respaldo ni advertencias adecuadas.
 
 ## ✅ Señales de que estás listo/a

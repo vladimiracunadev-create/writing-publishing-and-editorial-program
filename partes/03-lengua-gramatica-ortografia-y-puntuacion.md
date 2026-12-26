@@ -67,36 +67,36 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0031 · Fonética y fonología para escribir mejor](../classes/0031/README.md) | Tabla propia de sonidos y letras con diez casos de desajuste | ✅ desarrollada |
-| 2 | [0032 · Ortografía: acentuación y tilde diacrítica](../classes/0032/README.md) | Ficha de reglas de tilde con veinte palabras clasificadas y justificadas | ✅ desarrollada |
-| 3 | [0033 · Ortografía: b/v, g/j, h, c/s/z, ll/y](../classes/0033/README.md) | Lista personal de grafías dudosas con regla o fuente para cada una | ✅ desarrollada |
-| 4 | [0034 · Mayúsculas y minúsculas](../classes/0034/README.md) | Tabla de decisiones de mayúscula con ejemplos sacados de un catálogo real | ✅ desarrollada |
-| 5 | [0035 · Abreviaturas, siglas y acrónimos](../classes/0035/README.md) | Lista de siglas y abreviaturas de un texto con la forma elegida y su plural | ✅ desarrollada |
-| 6 | [0036 · Números, cifras y fechas](../classes/0036/README.md) | Hoja de criterios numéricos con diez casos resueltos y justificados | ✅ desarrollada |
-| 7 | [0037 · Signos de puntuación: punto, coma y punto y coma](../classes/0037/README.md) | Párrafo propio puntuado de dos formas distintas con explicación del cambio | ✅ desarrollada |
-| 8 | [0038 · Dos puntos, raya, paréntesis y comillas](../classes/0038/README.md) | Texto con diálogo y citas marcado con una jerarquía de comillas definida | ✅ desarrollada |
-| 9 | [0039 · Signos de interrogación, exclamación y puntos suspensivos](../classes/0039/README.md) | Texto breve revisado con registro de cada signo cambiado y su motivo | ✅ desarrollada |
-| 10 | [0040 · Morfología: sustantivo, adjetivo y artículo](../classes/0040/README.md) | Cuadro de veinte palabras con su clase, género, número y uso del artículo | ✅ desarrollada |
-| 11 | [0041 · Morfología: verbo, tiempos y modos](../classes/0041/README.md) | Conjugación comentada de cinco verbos irregulares en tres modos | ✅ desarrollada |
-| 12 | [0042 · Morfología: adverbio, preposición y conjunción](../classes/0042/README.md) | Lista de diez locuciones frecuentes con su uso correcto y un error común | ✅ desarrollada |
-| 13 | [0043 · Concordancia y régimen preposicional](../classes/0043/README.md) | Diez oraciones con error de concordancia o régimen, corregidas y explicadas | ✅ desarrollada |
-| 14 | [0044 · Sintaxis de la oración simple](../classes/0044/README.md) | Análisis de diez oraciones propias con sujeto, verbo y complementos señalados | ✅ desarrollada |
-| 15 | [0045 · Sintaxis de la oración compuesta](../classes/0045/README.md) | Oración larga real descompuesta en cláusulas y reescrita en dos versiones claras | ✅ desarrollada |
-| 16 | [0046 · Orden de palabras y énfasis](../classes/0046/README.md) | Cinco frases reordenadas de tres maneras con el efecto de cada una comentado | ✅ desarrollada |
-| 17 | [0047 · Oraciones largas, cortas y ritmo](../classes/0047/README.md) | Página propia con mapa de longitudes de oración y versión reequilibrada | ✅ desarrollada |
-| 18 | [0048 · Voz activa, voz pasiva y construcciones impersonales](../classes/0048/README.md) | Texto administrativo reescrito en voz activa con lista de cambios y criterios | ✅ desarrollada |
-| 19 | [0049 · Queísmo, dequeísmo, laísmo, leísmo y loísmo](../classes/0049/README.md) | Diez oraciones diagnosticadas con la prueba aplicada y la forma correcta | ✅ desarrollada |
-| 20 | [0050 · Gerundio, infinitivo y participio: usos y abusos](../classes/0050/README.md) | Texto con gerundios problemáticos corregidos y tabla de formas alternativas | ✅ desarrollada |
-| 21 | [0051 · Barbarismos, extranjerismos y calcos](../classes/0051/README.md) | Glosario de veinte extranjerismos con la opción elegida y su fuente | ✅ desarrollada |
-| 22 | [0052 · Neologismos y préstamos](../classes/0052/README.md) | Informe breve sobre cinco neologismos con evidencia de uso y decisión editorial | ✅ desarrollada |
-| 23 | [0053 · Lenguaje inclusivo y decisiones editoriales](../classes/0053/README.md) | Criterio escrito de la editorial sobre género con ejemplos de aplicación | ✅ desarrollada |
-| 24 | [0054 · Variedades del español: Chile, Latinoamérica, España](../classes/0054/README.md) | Cuadro comparativo de diez términos y usos en tres variedades | ✅ desarrollada |
-| 25 | [0055 · Normas de la RAE y ASALE: cómo consultarlas](../classes/0055/README.md) | Ficha de consulta con cinco dudas resueltas y la obra y edición citadas | ✅ desarrollada |
-| 26 | [0056 · Diccionarios, corpus y manuales de estilo](../classes/0056/README.md) | Mapa de herramientas con una duda real resuelta en cada tipo de fuente | ✅ desarrollada |
-| 27 | [0057 · Errores frecuentes del español escrito](../classes/0057/README.md) | Lista de verificación de errores con frecuencia observada en textos propios | ✅ desarrollada |
-| 28 | [0058 · Ejercicio de normalización de un texto](../classes/0058/README.md) | Texto normalizado, hoja de decisiones y registro de cambios con criterio | ✅ desarrollada |
-| 29 | [0059 · Proyecto: guía de estilo personal](../classes/0059/README.md) | Guía de estilo personal revisada, con fuentes y ejemplos de cada regla | ✅ desarrollada |
-| 30 | [0060 · Evaluación: diagnóstico lingüístico](../classes/0060/README.md) | Informe del diagnóstico con aciertos, fallos y plan de repaso | ✅ desarrollada |
+| 1 | [03.01 · Fonética y fonología para escribir mejor](../classes/03/01/README.md) | Tabla propia de sonidos y letras con diez casos de desajuste | ✅ desarrollada |
+| 2 | [03.02 · Ortografía: acentuación y tilde diacrítica](../classes/03/02/README.md) | Ficha de reglas de tilde con veinte palabras clasificadas y justificadas | ✅ desarrollada |
+| 3 | [03.03 · Ortografía: b/v, g/j, h, c/s/z, ll/y](../classes/03/03/README.md) | Lista personal de grafías dudosas con regla o fuente para cada una | ✅ desarrollada |
+| 4 | [03.04 · Mayúsculas y minúsculas](../classes/03/04/README.md) | Tabla de decisiones de mayúscula con ejemplos sacados de un catálogo real | ✅ desarrollada |
+| 5 | [03.05 · Abreviaturas, siglas y acrónimos](../classes/03/05/README.md) | Lista de siglas y abreviaturas de un texto con la forma elegida y su plural | ✅ desarrollada |
+| 6 | [03.06 · Números, cifras y fechas](../classes/03/06/README.md) | Hoja de criterios numéricos con diez casos resueltos y justificados | ✅ desarrollada |
+| 7 | [03.07 · Signos de puntuación: punto, coma y punto y coma](../classes/03/07/README.md) | Párrafo propio puntuado de dos formas distintas con explicación del cambio | ✅ desarrollada |
+| 8 | [03.08 · Dos puntos, raya, paréntesis y comillas](../classes/03/08/README.md) | Texto con diálogo y citas marcado con una jerarquía de comillas definida | ✅ desarrollada |
+| 9 | [03.09 · Signos de interrogación, exclamación y puntos suspensivos](../classes/03/09/README.md) | Texto breve revisado con registro de cada signo cambiado y su motivo | ✅ desarrollada |
+| 10 | [03.10 · Morfología: sustantivo, adjetivo y artículo](../classes/03/10/README.md) | Cuadro de veinte palabras con su clase, género, número y uso del artículo | ✅ desarrollada |
+| 11 | [03.11 · Morfología: verbo, tiempos y modos](../classes/03/11/README.md) | Conjugación comentada de cinco verbos irregulares en tres modos | ✅ desarrollada |
+| 12 | [03.12 · Morfología: adverbio, preposición y conjunción](../classes/03/12/README.md) | Lista de diez locuciones frecuentes con su uso correcto y un error común | ✅ desarrollada |
+| 13 | [03.13 · Concordancia y régimen preposicional](../classes/03/13/README.md) | Diez oraciones con error de concordancia o régimen, corregidas y explicadas | ✅ desarrollada |
+| 14 | [03.14 · Sintaxis de la oración simple](../classes/03/14/README.md) | Análisis de diez oraciones propias con sujeto, verbo y complementos señalados | ✅ desarrollada |
+| 15 | [03.15 · Sintaxis de la oración compuesta](../classes/03/15/README.md) | Oración larga real descompuesta en cláusulas y reescrita en dos versiones claras | ✅ desarrollada |
+| 16 | [03.16 · Orden de palabras y énfasis](../classes/03/16/README.md) | Cinco frases reordenadas de tres maneras con el efecto de cada una comentado | ✅ desarrollada |
+| 17 | [03.17 · Oraciones largas, cortas y ritmo](../classes/03/17/README.md) | Página propia con mapa de longitudes de oración y versión reequilibrada | ✅ desarrollada |
+| 18 | [03.18 · Voz activa, voz pasiva y construcciones impersonales](../classes/03/18/README.md) | Texto administrativo reescrito en voz activa con lista de cambios y criterios | ✅ desarrollada |
+| 19 | [03.19 · Queísmo, dequeísmo, laísmo, leísmo y loísmo](../classes/03/19/README.md) | Diez oraciones diagnosticadas con la prueba aplicada y la forma correcta | ✅ desarrollada |
+| 20 | [03.20 · Gerundio, infinitivo y participio: usos y abusos](../classes/03/20/README.md) | Texto con gerundios problemáticos corregidos y tabla de formas alternativas | ✅ desarrollada |
+| 21 | [03.21 · Barbarismos, extranjerismos y calcos](../classes/03/21/README.md) | Glosario de veinte extranjerismos con la opción elegida y su fuente | ✅ desarrollada |
+| 22 | [03.22 · Neologismos y préstamos](../classes/03/22/README.md) | Informe breve sobre cinco neologismos con evidencia de uso y decisión editorial | ✅ desarrollada |
+| 23 | [03.23 · Lenguaje inclusivo y decisiones editoriales](../classes/03/23/README.md) | Criterio escrito de la editorial sobre género con ejemplos de aplicación | ✅ desarrollada |
+| 24 | [03.24 · Variedades del español: Chile, Latinoamérica, España](../classes/03/24/README.md) | Cuadro comparativo de diez términos y usos en tres variedades | ✅ desarrollada |
+| 25 | [03.25 · Normas de la RAE y ASALE: cómo consultarlas](../classes/03/25/README.md) | Ficha de consulta con cinco dudas resueltas y la obra y edición citadas | ✅ desarrollada |
+| 26 | [03.26 · Diccionarios, corpus y manuales de estilo](../classes/03/26/README.md) | Mapa de herramientas con una duda real resuelta en cada tipo de fuente | ✅ desarrollada |
+| 27 | [03.27 · Errores frecuentes del español escrito](../classes/03/27/README.md) | Lista de verificación de errores con frecuencia observada en textos propios | ✅ desarrollada |
+| 28 | [03.28 · Ejercicio de normalización de un texto](../classes/03/28/README.md) | Texto normalizado, hoja de decisiones y registro de cambios con criterio | ✅ desarrollada |
+| 29 | [03.29 · Proyecto: guía de estilo personal](../classes/03/29/README.md) | Guía de estilo personal revisada, con fuentes y ejemplos de cada regla | ✅ desarrollada |
+| 30 | [03.30 · Evaluación: diagnóstico lingüístico](../classes/03/30/README.md) | Informe del diagnóstico con aciertos, fallos y plan de repaso | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
@@ -106,181 +106,181 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Por qué se escribe como se escribe? La clase distingue sonido (fonética) de unidad que cambia el significado (fonología) y muestra dónde la escritura del español coincide con la pronunciación y dónde no. Ejemplo: «casa» y «caza» suenan igual en gran parte de América, pero se escriben distinto. Cuesta aceptar que pronunciar bien no garantiza escribir bien. Introduce sílabas, acento de intensidad, diptongos, triptongos e hiatos, base de la tilde. Prepara Ortografía: acentuación y tilde diacrítica y las grafías dudosas de la clase siguiente.
 
-**Evidencia:** Tabla propia de sonidos y letras con diez casos de desajuste · [Abrir la clase →](../classes/0031/README.md)
+**Evidencia:** Tabla propia de sonidos y letras con diez casos de desajuste · [Abrir la clase →](../classes/03/01/README.md)
 
 ### 02. Ortografía: acentuación y tilde diacrítica
 
 ¿Cuándo lleva tilde una palabra? Se parte de la sílaba tónica y se clasifican las palabras en agudas, llanas, esdrújulas y sobresdrújulas para aplicar las reglas generales. Luego se ven diptongos, hiatos y la tilde diacrítica, que distingue «tú» de «tu» o «sí» de «si». Ejemplo: «examen» es llana y no lleva tilde; «exámenes» sí. Cuesta recordar los cambios de la Ortografía de 2010, como «solo» sin tilde en casi todos los casos. Se conecta con Fonética y fonología para escribir mejor.
 
-**Evidencia:** Ficha de reglas de tilde con veinte palabras clasificadas y justificadas · [Abrir la clase →](../classes/0032/README.md)
+**Evidencia:** Ficha de reglas de tilde con veinte palabras clasificadas y justificadas · [Abrir la clase →](../classes/03/02/README.md)
 
 ### 03. Ortografía: b/v, g/j, h, c/s/z, ll/y
 
 ¿Cómo se decide entre letras que suenan igual? La clase organiza las grafías dudosas por familias de palabras y por reglas con excepciones, y enseña a razonar con la etimología y con palabras de la misma familia. Ejemplo: «hervir» y «hierba» llevan h, igual que sus derivados. Lo difícil es que muchas reglas tienen excepciones y la memoria visual falla. Se enseña a consultar el Diccionario de la lengua española antes de dudar dos veces. Apoya Errores frecuentes del español escrito y Ejercicio de normalización de un texto.
 
-**Evidencia:** Lista personal de grafías dudosas con regla o fuente para cada una · [Abrir la clase →](../classes/0033/README.md)
+**Evidencia:** Lista personal de grafías dudosas con regla o fuente para cada una · [Abrir la clase →](../classes/03/03/README.md)
 
 ### 04. Mayúsculas y minúsculas
 
 ¿Cuándo va una inicial mayúscula? Se revisan los usos obligatorios (nombres propios, inicio de oración, tras punto) y los casos que suelen exagerarse, como cargos, meses, días y puntos cardinales. Ejemplo: se escribe «el director de la editorial», pero «Dirección Editorial» solo si es el nombre oficial de un área. Cuesta resistir la mayúscula de respeto o de énfasis. También se ven títulos de obras y de colecciones, útiles para portadas y catálogos. Se conecta con Abreviaturas, siglas y acrónimos y con Diccionarios, corpus y manuales de estilo.
 
-**Evidencia:** Tabla de decisiones de mayúscula con ejemplos sacados de un catálogo real · [Abrir la clase →](../classes/0034/README.md)
+**Evidencia:** Tabla de decisiones de mayúscula con ejemplos sacados de un catálogo real · [Abrir la clase →](../classes/03/04/README.md)
 
 ### 05. Abreviaturas, siglas y acrónimos
 
 ¿Cómo se acorta sin confundir? Se distinguen abreviatura (pág.), sigla (ONU), acrónimo (ovni) y símbolo (kg), y se ve cómo cada uno se escribe, se pluraliza y se lee. Ejemplo: las siglas no llevan -s en plural escrito: «las ONG». Cuesta separar lo que es abreviatura con punto de lo que es símbolo sin punto. En libros importa la coherencia: una lista de abreviaturas ayuda al lector. Se conecta con Mayúsculas y minúsculas y con Números, cifras y fechas, donde también abundan los símbolos.
 
-**Evidencia:** Lista de siglas y abreviaturas de un texto con la forma elegida y su plural · [Abrir la clase →](../classes/0035/README.md)
+**Evidencia:** Lista de siglas y abreviaturas de un texto con la forma elegida y su plural · [Abrir la clase →](../classes/03/05/README.md)
 
 ### 06. Números, cifras y fechas
 
 ¿Cuándo se escribe con letras y cuándo con cifras? La clase propone criterios: letras para cifras pequeñas y cifras para cantidades exactas o técnicas, siempre con coherencia. Se ven separación de miles y decimales, ordinales, números romanos, horas y fechas. Ejemplo: «3 de marzo de 2025» y no «3 de Marzo». Cuesta que las convenciones difieren entre países, sobre todo en el separador decimal. Se enlaza con Abreviaturas, siglas y acrónimos y con la normalización final de Ejercicio de normalización de un texto.
 
-**Evidencia:** Hoja de criterios numéricos con diez casos resueltos y justificados · [Abrir la clase →](../classes/0036/README.md)
+**Evidencia:** Hoja de criterios numéricos con diez casos resueltos y justificados · [Abrir la clase →](../classes/03/06/README.md)
 
 ### 07. Signos de puntuación: punto, coma y punto y coma
 
 ¿Dónde respira el texto y dónde se separa una idea de otra? Se explica el punto y sus tipos, la coma en enumeraciones, incisos, vocativos y conectores, y el punto y coma como pausa intermedia. Ejemplo: «Mi hermano, que vive en Chile, llegó» no dice lo mismo que sin comas. Lo que más cuesta es la coma entre sujeto y verbo, que no debe ir. Anticipa Dos puntos, raya, paréntesis y comillas y la lectura de Oraciones largas, cortas y ritmo.
 
-**Evidencia:** Párrafo propio puntuado de dos formas distintas con explicación del cambio · [Abrir la clase →](../classes/0037/README.md)
+**Evidencia:** Párrafo propio puntuado de dos formas distintas con explicación del cambio · [Abrir la clase →](../classes/03/07/README.md)
 
 ### 08. Dos puntos, raya, paréntesis y comillas
 
 ¿Cómo se introduce, se interrumpe o se cita? La clase compara dos puntos, raya, paréntesis, corchetes y comillas, e indica la norma para cada uno: los dos puntos anuncian, la raya aísla incisos y marca el diálogo, las comillas señalan cita o uso especial. Ejemplo: diálogo con raya en una novela. Se ven las comillas angulares, inglesas y simples, y su jerarquía. Cuesta mezclar convenciones de otros idiomas. Se relaciona con Signos de interrogación, exclamación y puntos suspensivos y con la edición de diálogos.
 
-**Evidencia:** Texto con diálogo y citas marcado con una jerarquía de comillas definida · [Abrir la clase →](../classes/0038/README.md)
+**Evidencia:** Texto con diálogo y citas marcado con una jerarquía de comillas definida · [Abrir la clase →](../classes/03/08/README.md)
 
 ### 09. Signos de interrogación, exclamación y puntos suspensivos
 
 ¿Cómo se marcan la pregunta, la emoción y la pausa? El español usa signos de apertura y de cierre, y eso lo distingue de otras lenguas. Se revisa su combinación, su posición con otros signos y el uso de los puntos suspensivos, que son tres y no más. Ejemplo: «¿Vienes?» frente a «Dime si vienes». Cuesta abusar de la exclamación en narrativa. Cierra la serie de signos y conecta con Orden de palabras y énfasis, donde el énfasis se logra sin signos.
 
-**Evidencia:** Texto breve revisado con registro de cada signo cambiado y su motivo · [Abrir la clase →](../classes/0039/README.md)
+**Evidencia:** Texto breve revisado con registro de cada signo cambiado y su motivo · [Abrir la clase →](../classes/03/09/README.md)
 
 ### 10. Morfología: sustantivo, adjetivo y artículo
 
 ¿Cómo se forman y se combinan estas tres clases de palabras? Se ven género y número, el sustantivo común y propio, el adjetivo y su posición, y el artículo definido e indefinido. Ejemplo: «el agua fría» lleva «el» por razones de pronunciación, aunque «agua» es femenino. Cuesta el género de profesiones y de palabras con doble forma. Esta clase sirve de base para Concordancia y régimen preposicional y para Lenguaje inclusivo y decisiones editoriales.
 
-**Evidencia:** Cuadro de veinte palabras con su clase, género, número y uso del artículo · [Abrir la clase →](../classes/0040/README.md)
+**Evidencia:** Cuadro de veinte palabras con su clase, género, número y uso del artículo · [Abrir la clase →](../classes/03/10/README.md)
 
 ### 11. Morfología: verbo, tiempos y modos
 
 ¿Qué información codifica una forma verbal? Persona, número, tiempo, modo y aspecto. La clase recorre indicativo, subjuntivo e imperativo, los tiempos simples y compuestos y los verbos irregulares más frecuentes. Ejemplo: «si tuviera tiempo, leería» frente a «si tengo tiempo, leeré». Cuesta el subjuntivo y el voseo, tan presente en Chile. Es clave para Gerundio, infinitivo y participio: usos y abusos y para la coherencia de tiempos en narrativa.
 
-**Evidencia:** Conjugación comentada de cinco verbos irregulares en tres modos · [Abrir la clase →](../classes/0041/README.md)
+**Evidencia:** Conjugación comentada de cinco verbos irregulares en tres modos · [Abrir la clase →](../classes/03/11/README.md)
 
 ### 12. Morfología: adverbio, preposición y conjunción
 
 ¿Qué hacen las palabras que no se conjugan ni se declinan? El adverbio modifica, la preposición conecta con un complemento y la conjunción une elementos u oraciones. Ejemplo: «ni siquiera» frente a «ni si quiera». Cuesta que son piezas pequeñas y por eso se descuidan, aunque su mala elección cambia el sentido. Se ven locuciones y errores como «de acuerdo a». Prepara Concordancia y régimen preposicional y Sintaxis de la oración compuesta.
 
-**Evidencia:** Lista de diez locuciones frecuentes con su uso correcto y un error común · [Abrir la clase →](../classes/0042/README.md)
+**Evidencia:** Lista de diez locuciones frecuentes con su uso correcto y un error común · [Abrir la clase →](../classes/03/12/README.md)
 
 ### 13. Concordancia y régimen preposicional
 
 ¿Qué debe coincidir y qué preposición pide cada palabra? La concordancia exige acuerdo de género y número entre sujeto y verbo, sustantivo y adjetivo, y el régimen preposicional fija qué preposición acompaña a ciertos verbos y adjetivos. Ejemplo: «la mayoría de los lectores prefiere» o «prefieren», con matices. Cuesta la concordancia con sujetos colectivos y con coordinaciones largas. Se conecta con Morfología: sustantivo, adjetivo y artículo y con Queísmo, dequeísmo, laísmo, leísmo y loísmo.
 
-**Evidencia:** Diez oraciones con error de concordancia o régimen, corregidas y explicadas · [Abrir la clase →](../classes/0043/README.md)
+**Evidencia:** Diez oraciones con error de concordancia o régimen, corregidas y explicadas · [Abrir la clase →](../classes/03/13/README.md)
 
 ### 14. Sintaxis de la oración simple
 
 ¿Cómo se organiza una oración con un solo verbo? Se identifican sujeto, predicado, complementos directo, indirecto y circunstancial, y atributo. Ejemplo: en «Ana le entregó el manuscrito al editor» se reconocen los tres complementos. Cuesta pasar del análisis escolar a la utilidad editorial: ver el sujeto escondido que hace confusa una frase. Base de Sintaxis de la oración compuesta y de Voz activa, voz pasiva y construcciones impersonales.
 
-**Evidencia:** Análisis de diez oraciones propias con sujeto, verbo y complementos señalados · [Abrir la clase →](../classes/0044/README.md)
+**Evidencia:** Análisis de diez oraciones propias con sujeto, verbo y complementos señalados · [Abrir la clase →](../classes/03/14/README.md)
 
 ### 15. Sintaxis de la oración compuesta
 
 ¿Cómo se combinan varias oraciones en una? Se estudian la coordinación, la subordinación y la yuxtaposición, con subordinadas sustantivas, adjetivas y adverbiales. Ejemplo: «Dijo que vendría cuando terminara» contiene dos subordinadas encadenadas. Cuesta controlar la longitud y no perder el hilo del sujeto. Es la base para detectar oraciones enredadas y se enlaza con Oraciones largas, cortas y ritmo y con Queísmo, dequeísmo, laísmo, leísmo y loísmo.
 
-**Evidencia:** Oración larga real descompuesta en cláusulas y reescrita en dos versiones claras · [Abrir la clase →](../classes/0045/README.md)
+**Evidencia:** Oración larga real descompuesta en cláusulas y reescrita en dos versiones claras · [Abrir la clase →](../classes/03/15/README.md)
 
 ### 16. Orden de palabras y énfasis
 
 ¿Qué cambia cuando se mueven las palabras de lugar? El español admite un orden flexible, pero cada orden pone el foco en algo distinto. Se ven el orden no marcado, la anteposición, la dislocación y los efectos del tema y el rema. Ejemplo: «Llegó tarde Pedro» frente a «Pedro llegó tarde». Cuesta que un orden raro suene a traducción. Se conecta con Sintaxis de la oración simple y con Oraciones largas, cortas y ritmo.
 
-**Evidencia:** Cinco frases reordenadas de tres maneras con el efecto de cada una comentado · [Abrir la clase →](../classes/0046/README.md)
+**Evidencia:** Cinco frases reordenadas de tres maneras con el efecto de cada una comentado · [Abrir la clase →](../classes/03/16/README.md)
 
 ### 17. Oraciones largas, cortas y ritmo
 
 ¿Cómo suena un texto al leerlo? La clase relaciona longitud de oración, puntuación y ritmo, y explica cuándo una frase larga es elegante y cuándo es un obstáculo. Ejemplo: alternar frases breves con una larga para dar tensión narrativa. Cuesta oír el propio texto: se recomienda leer en voz alta, como se practicó en Fundamentos de lectura y escucha. Se apoya en Signos de puntuación: punto, coma y punto y coma y en Sintaxis de la oración compuesta.
 
-**Evidencia:** Página propia con mapa de longitudes de oración y versión reequilibrada · [Abrir la clase →](../classes/0047/README.md)
+**Evidencia:** Página propia con mapa de longitudes de oración y versión reequilibrada · [Abrir la clase →](../classes/03/17/README.md)
 
 ### 18. Voz activa, voz pasiva y construcciones impersonales
 
 ¿Quién hace la acción y cuánto importa decirlo? Se compara la voz activa con la pasiva perifrástica, la pasiva refleja con «se» y las oraciones impersonales. Ejemplo: «Se vendieron mil ejemplares» frente a «Se vende libros», error de concordancia. Cuesta el abuso de pasivas en textos administrativos y la confusión entre pasiva refleja e impersonal. Se apoya en Sintaxis de la oración simple y mejora la claridad trabajada en Fundamentos de escritura.
 
-**Evidencia:** Texto administrativo reescrito en voz activa con lista de cambios y criterios · [Abrir la clase →](../classes/0048/README.md)
+**Evidencia:** Texto administrativo reescrito en voz activa con lista de cambios y criterios · [Abrir la clase →](../classes/03/18/README.md)
 
 ### 19. Queísmo, dequeísmo, laísmo, leísmo y loísmo
 
 ¿Cuándo sobra o falta una preposición, o se usa mal un pronombre? El queísmo omite una preposición necesaria («me alegro que») y el dequeísmo añade una sobrante («pienso de que»). Los pronombres «le», «la» y «lo» se asignan según el complemento: el leísmo de persona se admite en ciertos casos. Cuesta que estos fenómenos son frecuentes en el habla. Ejemplo de prueba: sustituir por «eso». Se conecta con Concordancia y régimen preposicional.
 
-**Evidencia:** Diez oraciones diagnosticadas con la prueba aplicada y la forma correcta · [Abrir la clase →](../classes/0049/README.md)
+**Evidencia:** Diez oraciones diagnosticadas con la prueba aplicada y la forma correcta · [Abrir la clase →](../classes/03/19/README.md)
 
 ### 20. Gerundio, infinitivo y participio: usos y abusos
 
 ¿Qué hacen las formas no personales del verbo y cuándo se usan mal? Se revisan el gerundio de posterioridad («Salió cerrando la puerta» en vez de una acción simultánea), el infinitivo con valor de orden y los participios irregulares. Ejemplo: «un decreto estableciendo» es error, mejor «que establece». Cuesta eliminar los calcos del inglés. Se conecta con Morfología: verbo, tiempos y modos y con Barbarismos, extranjerismos y calcos.
 
-**Evidencia:** Texto con gerundios problemáticos corregidos y tabla de formas alternativas · [Abrir la clase →](../classes/0050/README.md)
+**Evidencia:** Texto con gerundios problemáticos corregidos y tabla de formas alternativas · [Abrir la clase →](../classes/03/20/README.md)
 
 ### 21. Barbarismos, extranjerismos y calcos
 
 ¿Cuándo una palabra o construcción de otro idioma es aceptable? Se distinguen el barbarismo (forma incorrecta), el extranjerismo crudo, el adaptado y el calco semántico o sintáctico. Ejemplo: «no me había realizado de ello», por «no me había dado cuenta», es un calco, mientras que «fútbol» está adaptado. Cuesta decidir cuando el extranjerismo es de uso técnico del oficio, como «copyright». La clase enseña a usar el Diccionario panhispánico de dudas y la Fundéu. Se enlaza con Neologismos y préstamos.
 
-**Evidencia:** Glosario de veinte extranjerismos con la opción elegida y su fuente · [Abrir la clase →](../classes/0051/README.md)
+**Evidencia:** Glosario de veinte extranjerismos con la opción elegida y su fuente · [Abrir la clase →](../classes/03/21/README.md)
 
 ### 22. Neologismos y préstamos
 
 ¿Cómo entra una palabra nueva en la lengua? Se estudian formación (derivación, composición, siglas), préstamo y cambio de sentido. Ejemplo: «bloguear» se forma por derivación a partir de un préstamo. Cuesta decidir cuándo conviene aceptar una palabra o proponer una alternativa. La clase enseña a observar frecuencia y registro en corpus. Complementa Barbarismos, extranjerismos y calcos y prepara Normas de la RAE y ASALE: cómo consultarlas.
 
-**Evidencia:** Informe breve sobre cinco neologismos con evidencia de uso y decisión editorial · [Abrir la clase →](../classes/0052/README.md)
+**Evidencia:** Informe breve sobre cinco neologismos con evidencia de uso y decisión editorial · [Abrir la clase →](../classes/03/22/README.md)
 
 ### 23. Lenguaje inclusivo y decisiones editoriales
 
 ¿Cómo decide una editorial sobre género gramatical y representación? La clase expone recursos (sustantivos colectivos, perífrasis, desdoblamiento) y la postura normativa actual de la RAE, que no recomienda el uso de @, x o e como marcas de género. Ejemplo: «el profesorado» como colectivo. Cuesta separar la discusión social de la técnica editorial. Se enseña a fijar un criterio y a documentarlo en la guía de estilo, sin imponerlo al autor. Se conecta con Morfología: sustantivo, adjetivo y artículo.
 
-**Evidencia:** Criterio escrito de la editorial sobre género con ejemplos de aplicación · [Abrir la clase →](../classes/0053/README.md)
+**Evidencia:** Criterio escrito de la editorial sobre género con ejemplos de aplicación · [Abrir la clase →](../classes/03/23/README.md)
 
 ### 24. Variedades del español: Chile, Latinoamérica, España
 
 ¿Existe un solo español correcto? La clase muestra que la norma culta admite variedades: voseo, seseo, léxico propio y usos verbales diversos. Ejemplo: «computador» en Chile frente a «ordenador» en España. Cuesta no tratar la variedad propia como estándar. Para editar se decide el público y se mantiene coherencia, con atención especial a traducciones y coediciones. Se conecta con Normas de la RAE y ASALE: cómo consultarlas y con la localización en Localización, traducción e internacionalización.
 
-**Evidencia:** Cuadro comparativo de diez términos y usos en tres variedades · [Abrir la clase →](../classes/0054/README.md)
+**Evidencia:** Cuadro comparativo de diez términos y usos en tres variedades · [Abrir la clase →](../classes/03/24/README.md)
 
 ### 25. Normas de la RAE y ASALE: cómo consultarlas
 
 ¿Dónde está la norma y cómo se lee? Se presentan las obras principales: Diccionario de la lengua española, Ortografía de la lengua española, Nueva gramática de la lengua española, Diccionario panhispánico de dudas y el Libro de estilo de la lengua española. Ejemplo: buscar «solo» y su tilde en la Ortografía. Cuesta distinguir norma, recomendación y uso. Se enseña a citar la edición consultada. Alimenta Diccionarios, corpus y manuales de estilo.
 
-**Evidencia:** Ficha de consulta con cinco dudas resueltas y la obra y edición citadas · [Abrir la clase →](../classes/0055/README.md)
+**Evidencia:** Ficha de consulta con cinco dudas resueltas y la obra y edición citadas · [Abrir la clase →](../classes/03/25/README.md)
 
 ### 26. Diccionarios, corpus y manuales de estilo
 
 ¿Qué herramienta resuelve cada duda? Se comparan diccionarios generales, de uso, de dudas y especializados; corpus como CORPES XXI o CREA para comprobar frecuencia real; y manuales de estilo de editoriales y medios. Ejemplo: comprobar con un corpus si «contra más» alterna con «cuanto más». Cuesta confiar en un solo recurso. La clase enseña a contrastar. Prepara Proyecto: guía de estilo personal y se apoya en Normas de la RAE y ASALE: cómo consultarlas.
 
-**Evidencia:** Mapa de herramientas con una duda real resuelta en cada tipo de fuente · [Abrir la clase →](../classes/0056/README.md)
+**Evidencia:** Mapa de herramientas con una duda real resuelta en cada tipo de fuente · [Abrir la clase →](../classes/03/26/README.md)
 
 ### 27. Errores frecuentes del español escrito
 
 ¿Qué fallos se repiten en casi todos los manuscritos? Se agrupan por tipo: ortográficos, de puntuación, de concordancia, de léxico y de sintaxis. Ejemplo: «a nivel de» usado como muletilla. Cuesta aceptar que los errores propios son sistemáticos y no aleatorios. La clase propone una lista de verificación y una lectura por pasadas. Reúne lo visto en el bloque y prepara Ejercicio de normalización de un texto.
 
-**Evidencia:** Lista de verificación de errores con frecuencia observada en textos propios · [Abrir la clase →](../classes/0057/README.md)
+**Evidencia:** Lista de verificación de errores con frecuencia observada en textos propios · [Abrir la clase →](../classes/03/27/README.md)
 
 ### 28. Ejercicio de normalización de un texto
 
 ¿Cómo se lleva un texto heterogéneo a un solo criterio? Se toma un texto con inconsistencias de ortografía, mayúsculas, números, comillas y estilo, y se normaliza con una hoja de decisiones. Ejemplo: unificar «e-book», «ebook» y «libro electrónico». Cuesta distinguir corregir de reescribir: la norma se aplica sin tocar la voz del autor. Se conecta con Errores frecuentes del español escrito y con la futura práctica de Corrección y edición profesional.
 
-**Evidencia:** Texto normalizado, hoja de decisiones y registro de cambios con criterio · [Abrir la clase →](../classes/0058/README.md)
+**Evidencia:** Texto normalizado, hoja de decisiones y registro de cambios con criterio · [Abrir la clase →](../classes/03/28/README.md)
 
 ### 29. Proyecto: guía de estilo personal
 
 Entrega una guía de estilo de entre cinco y diez páginas con tus decisiones sobre ortografía dudosa, mayúsculas, números, puntuación, comillas, extranjerismos, género y variedad del español. Criterio de aceptación: cada decisión cita su fuente normativa o justifica la elección, incluye ejemplos y no se contradice. Ejemplo: regla sobre el uso de la raya en diálogos. Cuesta ser consistente y no copiar un manual ajeno. Usa lo visto desde Diccionarios, corpus y manuales de estilo.
 
-**Evidencia:** Guía de estilo personal revisada, con fuentes y ejemplos de cada regla · [Abrir la clase →](../classes/0059/README.md)
+**Evidencia:** Guía de estilo personal revisada, con fuentes y ejemplos de cada regla · [Abrir la clase →](../classes/03/29/README.md)
 
 ### 30. Evaluación: diagnóstico lingüístico
 
 Prueba de cierre que mide si dominas las normas del bloque. Incluye un texto con errores de ortografía, puntuación, concordancia y sintaxis para corregir, preguntas de criterio y una consulta a una obra normativa. Criterio de aceptación: detectar y corregir la gran mayoría de errores y justificar al menos cinco decisiones con fuente. Cuesta la gestión del tiempo y distinguir error de variante legítima. Los resultados orientan qué repasar antes de Semántica, pragmática y registro y de Corrección y edición profesional.
 
-**Evidencia:** Informe del diagnóstico con aciertos, fallos y plan de repaso · [Abrir la clase →](../classes/0060/README.md)
+**Evidencia:** Informe del diagnóstico con aciertos, fallos y plan de repaso · [Abrir la clase →](../classes/03/30/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

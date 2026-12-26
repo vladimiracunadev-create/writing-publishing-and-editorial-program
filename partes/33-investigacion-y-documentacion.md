@@ -65,24 +65,24 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0742 · Preguntas de investigación](../classes/0742/README.md) | Lista de una pregunta central y cinco subpreguntas, cada una con el tipo de fuente que la respondería. | 📝 ficha (por desarrollar) |
-| 2 | [0743 · Tipos de fuente: primaria, secundaria, terciaria](../classes/0743/README.md) | Tabla de diez fuentes de tu tema clasificadas por tipo, con justificación en una línea. | 📝 ficha (por desarrollar) |
-| 3 | [0744 · Búsqueda en catálogos y bases de datos](../classes/0744/README.md) | Registro de búsquedas con catálogo consultado, términos usados, resultados y fecha de consulta. | 📝 ficha (por desarrollar) |
-| 4 | [0745 · Búsqueda avanzada y operadores](../classes/0745/README.md) | Cuaderno de cinco consultas refinadas, con la cadena exacta usada y cuántos resultados útiles dio cada una. | 📝 ficha (por desarrollar) |
-| 5 | [0746 · Archivos, hemerotecas y fuentes orales](../classes/0746/README.md) | Plan de visita o consulta a un archivo, hemeroteca o testigo, con permisos, plazos y qué buscar. | 📝 ficha (por desarrollar) |
-| 6 | [0747 · Evaluación de fuentes](../classes/0747/README.md) | Ficha de evaluación de cinco fuentes con criterio, puntuación razonada y decisión de uso o descarte. | 📝 ficha (por desarrollar) |
-| 7 | [0748 · Gestión de notas y bibliografía](../classes/0748/README.md) | Archivo de notas de diez fuentes, con ficha, código de fuente, página y distinción cita, paráfrasis y comentario. | 📝 ficha (por desarrollar) |
-| 8 | [0749 · Zotero y gestores de referencias](../classes/0749/README.md) | Biblioteca de referencias con veinte entradas revisadas, etiquetadas y exportada en un estilo de cita elegido. | 📝 ficha (por desarrollar) |
-| 9 | [0750 · Citas, paráfrasis y plagio](../classes/0750/README.md) | Texto de un párrafo ajeno tratado de tres modos: cita, paráfrasis correcta y versión con plagio señalada. | 📝 ficha (por desarrollar) |
-| 10 | [0751 · Verificación de datos y cifras](../classes/0751/README.md) | Hoja de verificación de diez afirmaciones con origen, método, fecha y veredicto de cada una. | 📝 ficha (por desarrollar) |
-| 11 | [0752 · Documentación para novela histórica](../classes/0752/README.md) | Cuaderno de época con cronología, glosario de términos, escenarios y lista de licencias creativas declaradas. | 📝 ficha (por desarrollar) |
-| 12 | [0753 · Investigación para no ficción](../classes/0753/README.md) | Mapa de evidencia de una tesis, con fuentes a favor, en contra y límites reconocidos. | 📝 ficha (por desarrollar) |
-| 13 | [0754 · Entrevistas como fuente](../classes/0754/README.md) | Guion de entrevista, formulario de consentimiento y transcripción anotada de un fragmento con verificaciones. | 📝 ficha (por desarrollar) |
-| 14 | [0755 · Derechos de uso de fuentes y archivos](../classes/0755/README.md) | Tabla de materiales de tu libro con titular, condición de uso, permiso solicitado y estado. | 📝 ficha (por desarrollar) |
-| 15 | [0756 · Dossier de documentación](../classes/0756/README.md) | Dossier de seis a diez páginas con índice, hallazgos y lista de vacíos pendientes. | 📝 ficha (por desarrollar) |
-| 16 | [0757 · Trazabilidad: de la nota al texto final](../classes/0757/README.md) | Tabla de trazabilidad que enlaza veinte afirmaciones del texto con nota, fuente y página. | 📝 ficha (por desarrollar) |
-| 17 | [0758 · Revisión sistemática y estado del arte](../classes/0758/README.md) | Protocolo de revisión con pregunta, criterios, cadenas de búsqueda y tabla de estudios incluidos. | 📝 ficha (por desarrollar) |
-| 18 | [0759 · Proyecto: dossier de investigación para un libro](../classes/0759/README.md) | Dossier de investigación entregable con fuentes evaluadas, trazabilidad, permisos y declaración de uso de IA. | 📝 ficha (por desarrollar) |
+| 1 | [33.01 · Preguntas de investigación](../classes/33/01/README.md) | Lista de una pregunta central y cinco subpreguntas, cada una con el tipo de fuente que la respondería. | 📝 ficha (por desarrollar) |
+| 2 | [33.02 · Tipos de fuente: primaria, secundaria, terciaria](../classes/33/02/README.md) | Tabla de diez fuentes de tu tema clasificadas por tipo, con justificación en una línea. | 📝 ficha (por desarrollar) |
+| 3 | [33.03 · Búsqueda en catálogos y bases de datos](../classes/33/03/README.md) | Registro de búsquedas con catálogo consultado, términos usados, resultados y fecha de consulta. | 📝 ficha (por desarrollar) |
+| 4 | [33.04 · Búsqueda avanzada y operadores](../classes/33/04/README.md) | Cuaderno de cinco consultas refinadas, con la cadena exacta usada y cuántos resultados útiles dio cada una. | 📝 ficha (por desarrollar) |
+| 5 | [33.05 · Archivos, hemerotecas y fuentes orales](../classes/33/05/README.md) | Plan de visita o consulta a un archivo, hemeroteca o testigo, con permisos, plazos y qué buscar. | 📝 ficha (por desarrollar) |
+| 6 | [33.06 · Evaluación de fuentes](../classes/33/06/README.md) | Ficha de evaluación de cinco fuentes con criterio, puntuación razonada y decisión de uso o descarte. | 📝 ficha (por desarrollar) |
+| 7 | [33.07 · Gestión de notas y bibliografía](../classes/33/07/README.md) | Archivo de notas de diez fuentes, con ficha, código de fuente, página y distinción cita, paráfrasis y comentario. | 📝 ficha (por desarrollar) |
+| 8 | [33.08 · Zotero y gestores de referencias](../classes/33/08/README.md) | Biblioteca de referencias con veinte entradas revisadas, etiquetadas y exportada en un estilo de cita elegido. | 📝 ficha (por desarrollar) |
+| 9 | [33.09 · Citas, paráfrasis y plagio](../classes/33/09/README.md) | Texto de un párrafo ajeno tratado de tres modos: cita, paráfrasis correcta y versión con plagio señalada. | 📝 ficha (por desarrollar) |
+| 10 | [33.10 · Verificación de datos y cifras](../classes/33/10/README.md) | Hoja de verificación de diez afirmaciones con origen, método, fecha y veredicto de cada una. | 📝 ficha (por desarrollar) |
+| 11 | [33.11 · Documentación para novela histórica](../classes/33/11/README.md) | Cuaderno de época con cronología, glosario de términos, escenarios y lista de licencias creativas declaradas. | 📝 ficha (por desarrollar) |
+| 12 | [33.12 · Investigación para no ficción](../classes/33/12/README.md) | Mapa de evidencia de una tesis, con fuentes a favor, en contra y límites reconocidos. | 📝 ficha (por desarrollar) |
+| 13 | [33.13 · Entrevistas como fuente](../classes/33/13/README.md) | Guion de entrevista, formulario de consentimiento y transcripción anotada de un fragmento con verificaciones. | 📝 ficha (por desarrollar) |
+| 14 | [33.14 · Derechos de uso de fuentes y archivos](../classes/33/14/README.md) | Tabla de materiales de tu libro con titular, condición de uso, permiso solicitado y estado. | 📝 ficha (por desarrollar) |
+| 15 | [33.15 · Dossier de documentación](../classes/33/15/README.md) | Dossier de seis a diez páginas con índice, hallazgos y lista de vacíos pendientes. | 📝 ficha (por desarrollar) |
+| 16 | [33.16 · Trazabilidad: de la nota al texto final](../classes/33/16/README.md) | Tabla de trazabilidad que enlaza veinte afirmaciones del texto con nota, fuente y página. | 📝 ficha (por desarrollar) |
+| 17 | [33.17 · Revisión sistemática y estado del arte](../classes/33/17/README.md) | Protocolo de revisión con pregunta, criterios, cadenas de búsqueda y tabla de estudios incluidos. | 📝 ficha (por desarrollar) |
+| 18 | [33.18 · Proyecto: dossier de investigación para un libro](../classes/33/18/README.md) | Dossier de investigación entregable con fuentes evaluadas, trazabilidad, permisos y declaración de uso de IA. | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -92,109 +92,109 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 Una pregunta mal planteada produce meses de lectura sin rumbo. Esta clase enseña a convertir un interés vago, como «me interesa la peste», en una pregunta acotada: «cómo se organizó la atención de enfermos en un puerto concreto en un periodo dado». Verás cómo distinguir preguntas descriptivas, explicativas y de decisión, y cómo dividir una grande en subpreguntas que se puedan responder con fuentes. Lo que más cuesta es renunciar a lo atractivo pero inalcanzable. La clase prepara la búsqueda de Tipos de fuente: primaria, secundaria, terciaria y define qué evidencia necesitas para el Dossier de documentación.
 
-**Evidencia:** Lista de una pregunta central y cinco subpreguntas, cada una con el tipo de fuente que la respondería. · [Abrir la clase →](../classes/0742/README.md)
+**Evidencia:** Lista de una pregunta central y cinco subpreguntas, cada una con el tipo de fuente que la respondería. · [Abrir la clase →](../classes/33/01/README.md)
 
 ### 02. Tipos de fuente: primaria, secundaria, terciaria
 
 Una carta de 1850, un estudio sobre esa carta y una enciclopedia que la menciona no valen lo mismo para el mismo fin. Aquí aprendes a clasificar fuentes según su cercanía al hecho: la primaria es testimonio directo, la secundaria analiza o interpreta, la terciaria resume y orienta. La clasificación depende de la pregunta: un artículo de prensa puede ser primaria para estudiar la opinión de una época y secundaria para conocer un hecho. Lo difícil es no tratar una síntesis como si fuera un testigo. Conecta con Preguntas de investigación y prepara Evaluación de fuentes.
 
-**Evidencia:** Tabla de diez fuentes de tu tema clasificadas por tipo, con justificación en una línea. · [Abrir la clase →](../classes/0743/README.md)
+**Evidencia:** Tabla de diez fuentes de tu tema clasificadas por tipo, con justificación en una línea. · [Abrir la clase →](../classes/33/02/README.md)
 
 ### 03. Búsqueda en catálogos y bases de datos
 
 Buscar en internet no es lo mismo que buscar en un catálogo. Esta clase explica cómo funcionan los catálogos de bibliotecas, los repositorios abiertos y las bases de datos de artículos: qué indexan, qué dejan fuera y por qué un libro puede estar en uno y no en otro. Un ejemplo: localizar todas las ediciones de una obra en un catálogo nacional y compararlas. Lo habitual es detenerse en los primeros resultados. Practicarás con campos como autor, materia y fecha. Se enlaza con Búsqueda avanzada y operadores y con Archivos, hemerotecas y fuentes orales.
 
-**Evidencia:** Registro de búsquedas con catálogo consultado, términos usados, resultados y fecha de consulta. · [Abrir la clase →](../classes/0744/README.md)
+**Evidencia:** Registro de búsquedas con catálogo consultado, términos usados, resultados y fecha de consulta. · [Abrir la clase →](../classes/33/03/README.md)
 
 ### 04. Búsqueda avanzada y operadores
 
 Un buscador responde mejor cuando le dices con precisión qué quieres. La clase presenta operadores habituales: frases exactas, exclusión de términos, búsqueda por sitio o tipo de archivo, truncamientos y combinaciones lógicas. Verás cómo la misma pregunta, reformulada con sinónimos y términos de la época, abre fuentes que la primera búsqueda no mostraba. Los operadores varían según el servicio y cambian con el tiempo, así que hay que comprobar su vigencia. Se apoya en Búsqueda en catálogos y bases de datos y alimenta la Gestión de notas y bibliografía.
 
-**Evidencia:** Cuaderno de cinco consultas refinadas, con la cadena exacta usada y cuántos resultados útiles dio cada una. · [Abrir la clase →](../classes/0745/README.md)
+**Evidencia:** Cuaderno de cinco consultas refinadas, con la cadena exacta usada y cuántos resultados útiles dio cada una. · [Abrir la clase →](../classes/33/04/README.md)
 
 ### 05. Archivos, hemerotecas y fuentes orales
 
 Hay saber que no está en libros ni en internet: cartas, registros, periódicos antiguos, grabaciones y recuerdos. La clase explica cómo se consulta un archivo, qué es un inventario o un fondo, cómo se pide una copia y cómo se cita un documento sin edición impresa. Un ejemplo: rastrear en una hemeroteca cómo se informó de un suceso el día siguiente y una semana después. Cuesta aceptar los plazos y las restricciones de acceso. Se conecta con Entrevistas como fuente y con Derechos de uso de fuentes y archivos.
 
-**Evidencia:** Plan de visita o consulta a un archivo, hemeroteca o testigo, con permisos, plazos y qué buscar. · [Abrir la clase →](../classes/0746/README.md)
+**Evidencia:** Plan de visita o consulta a un archivo, hemeroteca o testigo, con permisos, plazos y qué buscar. · [Abrir la clase →](../classes/33/05/README.md)
 
 ### 06. Evaluación de fuentes
 
 No toda fuente merece la misma confianza. Esta clase propone preguntas para juzgarla: quién la produjo, con qué propósito, cuándo, con qué acceso al hecho y cómo se contrasta con otras. El ejemplo típico es una web de aspecto profesional sin autor ni fecha frente a un informe con método explícito. Aprenderás a detectar sesgo, desactualización y circularidad, cuando varias fuentes repiten una sola. No se busca una fuente perfecta, sino confianza proporcional. Usa lo visto en Tipos de fuente: primaria, secundaria, terciaria y habilita Verificación de datos y cifras.
 
-**Evidencia:** Ficha de evaluación de cinco fuentes con criterio, puntuación razonada y decisión de uso o descarte. · [Abrir la clase →](../classes/0747/README.md)
+**Evidencia:** Ficha de evaluación de cinco fuentes con criterio, puntuación razonada y decisión de uso o descarte. · [Abrir la clase →](../classes/33/06/README.md)
 
 ### 07. Gestión de notas y bibliografía
 
 Sin un sistema, las notas se pierden y las citas no se encuentran. La clase propone un método sencillo: una ficha por fuente, notas de lectura que separan cita literal, paráfrasis y comentario propio, y una bibliografía que crece a la vez. Un ejemplo: cada nota lleva el código de la fuente y la página, de modo que se puede volver a ella en un minuto. Lo que suele fallar es mezclar lo copiado con lo pensado. Prepara el trabajo con Zotero y gestores de referencias y con Citas, paráfrasis y plagio.
 
-**Evidencia:** Archivo de notas de diez fuentes, con ficha, código de fuente, página y distinción cita, paráfrasis y comentario. · [Abrir la clase →](../classes/0748/README.md)
+**Evidencia:** Archivo de notas de diez fuentes, con ficha, código de fuente, página y distinción cita, paráfrasis y comentario. · [Abrir la clase →](../classes/33/07/README.md)
 
 ### 08. Zotero y gestores de referencias
 
 Un gestor de referencias guarda datos de la fuente, adjunta archivos y genera citas y bibliografías en distintos estilos. La clase explica qué hace Zotero y programas similares, cómo capturar una referencia desde un catálogo, cómo corregir datos mal importados y cómo cambiar de estilo de cita sin reescribir. Importar sin revisar es el error más común: los metadatos automáticos traen fallos. Funciones y condiciones del programa cambian, hay que verificar vigencia. Se apoya en Gestión de notas y bibliografía y sirve a Trazabilidad: de la nota al texto final.
 
-**Evidencia:** Biblioteca de referencias con veinte entradas revisadas, etiquetadas y exportada en un estilo de cita elegido. · [Abrir la clase →](../classes/0749/README.md)
+**Evidencia:** Biblioteca de referencias con veinte entradas revisadas, etiquetadas y exportada en un estilo de cita elegido. · [Abrir la clase →](../classes/33/08/README.md)
 
 ### 09. Citas, paráfrasis y plagio
 
 Citar es reconocer una deuda; plagiar es ocultarla. La clase distingue la cita literal, la paráfrasis y la mera copia con palabras cambiadas, y explica cuándo se necesita una referencia aunque no haya comillas. Ejemplo: reescribir un párrafo ajeno cambiando solo sinónimos sigue siendo apropiación. Verás cómo parafrasear de verdad, entendiendo y reorganizando la idea. Lo que cuesta es reconocer el plagio involuntario nacido de notas mal hechas. Los límites legales dependen de la ley aplicable y no es asesoría legal. Conecta con Gestión de notas y bibliografía y con Derechos de uso de fuentes y archivos.
 
-**Evidencia:** Texto de un párrafo ajeno tratado de tres modos: cita, paráfrasis correcta y versión con plagio señalada. · [Abrir la clase →](../classes/0750/README.md)
+**Evidencia:** Texto de un párrafo ajeno tratado de tres modos: cita, paráfrasis correcta y versión con plagio señalada. · [Abrir la clase →](../classes/33/09/README.md)
 
 ### 10. Verificación de datos y cifras
 
 Un dato erróneo repetido con seguridad es de los fallos más caros de un libro. La clase enseña a rastrear una cifra hasta su origen: quién la midió, cómo, cuándo y qué significa exactamente. Ejemplo: una frase como «el 80 % de los libros no se vende» exige encontrar la medición, su población y su fecha, o retirarla. Aprenderás a distinguir cifra, estimación y anécdota, y a cotejar al menos dos fuentes independientes. Se apoya en Evaluación de fuentes y será base de Trazabilidad: de la nota al texto final.
 
-**Evidencia:** Hoja de verificación de diez afirmaciones con origen, método, fecha y veredicto de cada una. · [Abrir la clase →](../classes/0751/README.md)
+**Evidencia:** Hoja de verificación de diez afirmaciones con origen, método, fecha y veredicto de cada una. · [Abrir la clase →](../classes/33/10/README.md)
 
 ### 11. Documentación para novela histórica
 
 La novela histórica pide exactitud en el fondo y libertad en la trama. La clase muestra cómo documentar época, lugar, oficios, objetos, lenguaje y mentalidades, y cómo decidir qué inventar y qué no. Ejemplo: saber qué se comía, cómo se viajaba y qué se sabía de medicina en un año preciso, aunque solo aparezcan en dos frases. El riesgo es el anacronismo y también el exceso de erudición que ahoga la historia. Se une con Preguntas de investigación y con lo visto en Narrativa, storytelling y personajes (parte 7).
 
-**Evidencia:** Cuaderno de época con cronología, glosario de términos, escenarios y lista de licencias creativas declaradas. · [Abrir la clase →](../classes/0752/README.md)
+**Evidencia:** Cuaderno de época con cronología, glosario de términos, escenarios y lista de licencias creativas declaradas. · [Abrir la clase →](../classes/33/11/README.md)
 
 ### 12. Investigación para no ficción
 
 En no ficción, lo investigado es el contenido mismo, y el lector confía en que sea cierto. La clase trata cómo construir un argumento sostenido en evidencia, cómo ordenar fuentes por peso, cómo tratar posturas enfrentadas y cómo distinguir hecho, interpretación y opinión en el texto. Ejemplo: un ensayo sobre la lectura en pantallas debe mostrar qué estudios existen, qué miden y qué no pueden decir. Lo difícil es reportar evidencia contraria a tu tesis. Prolonga Evaluación de fuentes y Artículos, ensayo y no ficción (parte 12).
 
-**Evidencia:** Mapa de evidencia de una tesis, con fuentes a favor, en contra y límites reconocidos. · [Abrir la clase →](../classes/0753/README.md)
+**Evidencia:** Mapa de evidencia de una tesis, con fuentes a favor, en contra y límites reconocidos. · [Abrir la clase →](../classes/33/12/README.md)
 
 ### 13. Entrevistas como fuente
 
 Una entrevista es una fuente que se construye en el momento, y por eso se prepara. La clase cubre cómo elegir a quién entrevistar, qué preguntar, cómo escuchar, cómo grabar con consentimiento y cómo transcribir sin deformar. Ejemplo: contrastar el relato de un testigo con documentos para saber qué recuerda bien y qué reconstruye. Lo habitual es dirigir las respuestas con preguntas cerradas. También se tratan el anonimato, la citación y la verificación posterior. Se conecta con Archivos, hemerotecas y fuentes orales y con Oratoria y entrevista (parte 18).
 
-**Evidencia:** Guion de entrevista, formulario de consentimiento y transcripción anotada de un fragmento con verificaciones. · [Abrir la clase →](../classes/0754/README.md)
+**Evidencia:** Guion de entrevista, formulario de consentimiento y transcripción anotada de un fragmento con verificaciones. · [Abrir la clase →](../classes/33/13/README.md)
 
 ### 14. Derechos de uso de fuentes y archivos
 
 Encontrar un documento o una imagen no te da permiso para publicarlo. La clase distingue obra protegida, dominio público y licencias abiertas, y explica cómo pedir autorización a archivos, herederos o autores y cómo dejar constancia. Ejemplo: una fotografía de archivo puede estar en dominio público pero la reproducción del archivo imponer condiciones de uso. Los plazos y reglas dependen de la ley aplicable, y esto no es asesoría legal. Lo que cuesta es llevar registro de cada permiso. Anticipa Propiedad intelectual y derechos (parte 36).
 
-**Evidencia:** Tabla de materiales de tu libro con titular, condición de uso, permiso solicitado y estado. · [Abrir la clase →](../classes/0755/README.md)
+**Evidencia:** Tabla de materiales de tu libro con titular, condición de uso, permiso solicitado y estado. · [Abrir la clase →](../classes/33/14/README.md)
 
 ### 15. Dossier de documentación
 
 El dossier reúne en un solo lugar lo que sabes, de dónde lo sabes y lo que falta. La clase enseña su estructura: pregunta, método, fuentes ordenadas, hallazgos, contradicciones, vacíos y decisiones. Ejemplo: un editor que recibe un libro de no ficción pide el dossier para comprobar los pasajes dudosos sin llamar al autor. Lo que suele costar es seleccionar y sintetizar en vez de volcar todo. Se alimenta de Gestión de notas y bibliografía y de Verificación de datos y cifras, y prepara el Proyecto: dossier de investigación para un libro.
 
-**Evidencia:** Dossier de seis a diez páginas con índice, hallazgos y lista de vacíos pendientes. · [Abrir la clase →](../classes/0756/README.md)
+**Evidencia:** Dossier de seis a diez páginas con índice, hallazgos y lista de vacíos pendientes. · [Abrir la clase →](../classes/33/15/README.md)
 
 ### 16. Trazabilidad: de la nota al texto final
 
 Trazabilidad significa poder seguir un dato desde el texto publicado hasta la fuente de la que salió. La clase propone cómo marcar en el manuscrito los pasajes que dependen de una fuente, cómo mantener la correspondencia tras reescrituras y cómo responder a una duda de un corrector o lector. Ejemplo: tras cambiar un capítulo, saber qué notas ya no se usan y cuáles faltan. Sin este rastro, la verificación final es lenta y frágil. Se apoya en Zotero y gestores de referencias y en Verificación de datos y cifras.
 
-**Evidencia:** Tabla de trazabilidad que enlaza veinte afirmaciones del texto con nota, fuente y página. · [Abrir la clase →](../classes/0757/README.md)
+**Evidencia:** Tabla de trazabilidad que enlaza veinte afirmaciones del texto con nota, fuente y página. · [Abrir la clase →](../classes/33/16/README.md)
 
 ### 17. Revisión sistemática y estado del arte
 
 Antes de afirmar que algo es nuevo o cierto, conviene saber qué se ha dicho ya. Esta clase presenta la revisión del estado del arte y la revisión sistemática: definir la pregunta, fijar criterios de inclusión, buscar de forma reproducible, seleccionar y sintetizar. Ejemplo: revisar lo publicado sobre la lectura digital para escribir un capítulo sin repetir ni ignorar trabajos centrales. Lo más difícil es documentar la búsqueda para que otra persona la repita. Usa Búsqueda avanzada y operadores y conecta con Publicación científica y editorial académica (parte 28).
 
-**Evidencia:** Protocolo de revisión con pregunta, criterios, cadenas de búsqueda y tabla de estudios incluidos. · [Abrir la clase →](../classes/0758/README.md)
+**Evidencia:** Protocolo de revisión con pregunta, criterios, cadenas de búsqueda y tabla de estudios incluidos. · [Abrir la clase →](../classes/33/17/README.md)
 
 ### 18. Proyecto: dossier de investigación para un libro
 
 Es la integración del bloque. Entregas un dossier completo para un libro real o hipotético: pregunta y subpreguntas, plan de búsqueda, al menos quince fuentes evaluadas y clasificadas, notas con trazabilidad, verificación de las cifras clave, tabla de permisos y lista de vacíos. Criterio de aceptación: una persona ajena puede tomar cualquier afirmación importante del plan de libro y llegar a su fuente en menos de dos minutos. Se declaran los usos de IA. Reúne Preguntas de investigación, Evaluación de fuentes, Dossier de documentación y Trazabilidad: de la nota al texto final.
 
-**Evidencia:** Dossier de investigación entregable con fuentes evaluadas, trazabilidad, permisos y declaración de uso de IA. · [Abrir la clase →](../classes/0759/README.md)
+**Evidencia:** Dossier de investigación entregable con fuentes evaluadas, trazabilidad, permisos y declaración de uso de IA. · [Abrir la clase →](../classes/33/18/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

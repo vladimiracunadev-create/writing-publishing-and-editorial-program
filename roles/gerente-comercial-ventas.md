@@ -83,24 +83,24 @@ Su impacto en el negocio es directo: un buen título con mala distribución o co
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 39 · Cadena de suministro, distribución y ventas](../classes/0864/README.md)**
-  - [0864 · Cadena del libro: autor a lector](../classes/0864/README.md)
-  - [0865 · Distribuidores y mayoristas](../classes/0865/README.md)
-  - [0867 · Consignación, devolución y descuentos](../classes/0867/README.md)
-  - [0870 · Ventas institucionales y compras públicas](../classes/0870/README.md)
-  - [0876 · Gestión de stock y reimpresiones](../classes/0876/README.md)
-  - [0879 · Proyecto: plan de distribución de un título](../classes/0879/README.md)
-- **[Parte 37 · La editorial como empresa](../classes/0818/README.md)**
-  - [0822 · Precio de venta y márgenes](../classes/0822/README.md)
-  - [0823 · Punto de equilibrio y tirada](../classes/0823/README.md)
-  - [0827 · Gestión de inventario y devoluciones](../classes/0827/README.md)
-  - [0833 · Indicadores clave de una editorial (KPI)](../classes/0833/README.md)
-- **[Parte 42 · Datos, analítica y economía editorial](../classes/0928/README.md)**
-  - [0929 · Indicadores de ventas y rotación](../classes/0929/README.md)
-  - [0932 · Panel de control editorial](../classes/0932/README.md)
-  - [0938 · Pronóstico de ventas y de tirada](../classes/0938/README.md)
-  - [0939 · Elasticidad de precios](../classes/0939/README.md)
-  - [0945 · Proyecto: informe de analítica de un catálogo](../classes/0945/README.md)
+- **[Parte 39 · Cadena de suministro, distribución y ventas](../classes/39/01/README.md)**
+  - [39.01 · Cadena del libro: autor a lector](../classes/39/01/README.md)
+  - [39.02 · Distribuidores y mayoristas](../classes/39/02/README.md)
+  - [39.04 · Consignación, devolución y descuentos](../classes/39/04/README.md)
+  - [39.07 · Ventas institucionales y compras públicas](../classes/39/07/README.md)
+  - [39.13 · Gestión de stock y reimpresiones](../classes/39/13/README.md)
+  - [39.16 · Proyecto: plan de distribución de un título](../classes/39/16/README.md)
+- **[Parte 37 · La editorial como empresa](../classes/37/01/README.md)**
+  - [37.05 · Precio de venta y márgenes](../classes/37/05/README.md)
+  - [37.06 · Punto de equilibrio y tirada](../classes/37/06/README.md)
+  - [37.10 · Gestión de inventario y devoluciones](../classes/37/10/README.md)
+  - [37.16 · Indicadores clave de una editorial (KPI)](../classes/37/16/README.md)
+- **[Parte 42 · Datos, analítica y economía editorial](../classes/42/01/README.md)**
+  - [42.02 · Indicadores de ventas y rotación](../classes/42/02/README.md)
+  - [42.05 · Panel de control editorial](../classes/42/05/README.md)
+  - [42.11 · Pronóstico de ventas y de tirada](../classes/42/11/README.md)
+  - [42.12 · Elasticidad de precios](../classes/42/12/README.md)
+  - [42.18 · Proyecto: informe de analítica de un catálogo](../classes/42/18/README.md)
 
 ## 📈 Progresión de carrera
 

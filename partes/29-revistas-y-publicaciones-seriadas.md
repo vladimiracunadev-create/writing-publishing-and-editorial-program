@@ -65,20 +65,20 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0658 · Qué es una publicación seriada](../classes/0658/README.md) | Cuadro que compara cuatro publicaciones reales según periodicidad, público, formato y continuidad | 📝 ficha (por desarrollar) |
-| 2 | [0659 · Línea editorial y consejo editorial](../classes/0659/README.md) | Documento de línea editorial con criterios de aceptación y composición propuesta del consejo | 📝 ficha (por desarrollar) |
-| 3 | [0660 · Periodicidad, números y volúmenes](../classes/0660/README.md) | Esquema de periodicidad y numeración para tres años, con fechas y un plan de contingencia | 📝 ficha (por desarrollar) |
-| 4 | [0661 · Convocatorias y calendarios](../classes/0661/README.md) | Texto de convocatoria y calendario inverso desde la fecha de salida, con responsables | 📝 ficha (por desarrollar) |
-| 5 | [0662 · Gestión de colaboraciones y evaluación](../classes/0662/README.md) | Flujo de recepción y evaluación con ficha de lectura y tres plantillas de respuesta | 📝 ficha (por desarrollar) |
-| 6 | [0663 · Producción de un número](../classes/0663/README.md) | Cronograma de producción de un número con tareas, responsables y puntos de control | 📝 ficha (por desarrollar) |
-| 7 | [0664 · Diseño de revista](../classes/0664/README.md) | Hoja de estilo con retícula, tipografías, colores y tres páginas maquetadas de muestra | 📝 ficha (por desarrollar) |
-| 8 | [0665 · Revistas culturales y literarias](../classes/0665/README.md) | Análisis de una revista literaria real: secciones, criterios de selección y público | 📝 ficha (por desarrollar) |
-| 9 | [0666 · Newsletters y boletines](../classes/0666/README.md) | Boletín piloto de tres números con promesa, formato y política de privacidad | 📝 ficha (por desarrollar) |
-| 10 | [0667 · Fanzines y publicación independiente](../classes/0667/README.md) | Maqueta de un fanzine de ocho páginas con plan de impresión, costo y distribución | 📝 ficha (por desarrollar) |
-| 11 | [0668 · Financiamiento, suscripciones y publicidad](../classes/0668/README.md) | Presupuesto de un año con ingresos por fuente, costos fijos y escenario prudente | 📝 ficha (por desarrollar) |
-| 12 | [0669 · Indexación y visibilidad de revistas](../classes/0669/README.md) | Lista de requisitos de dos índices y autoevaluación de una revista frente a ellos | 📝 ficha (por desarrollar) |
-| 13 | [0670 · Archivo y preservación de números anteriores](../classes/0670/README.md) | Política de archivo con formatos, ubicaciones, responsables y calendario de revisión | 📝 ficha (por desarrollar) |
-| 14 | [0671 · Proyecto: plan editorial de una revista](../classes/0671/README.md) | Plan editorial de una revista con presupuesto, calendario, línea editorial y piloto del primer número | 📝 ficha (por desarrollar) |
+| 1 | [29.01 · Qué es una publicación seriada](../classes/29/01/README.md) | Cuadro que compara cuatro publicaciones reales según periodicidad, público, formato y continuidad | 📝 ficha (por desarrollar) |
+| 2 | [29.02 · Línea editorial y consejo editorial](../classes/29/02/README.md) | Documento de línea editorial con criterios de aceptación y composición propuesta del consejo | 📝 ficha (por desarrollar) |
+| 3 | [29.03 · Periodicidad, números y volúmenes](../classes/29/03/README.md) | Esquema de periodicidad y numeración para tres años, con fechas y un plan de contingencia | 📝 ficha (por desarrollar) |
+| 4 | [29.04 · Convocatorias y calendarios](../classes/29/04/README.md) | Texto de convocatoria y calendario inverso desde la fecha de salida, con responsables | 📝 ficha (por desarrollar) |
+| 5 | [29.05 · Gestión de colaboraciones y evaluación](../classes/29/05/README.md) | Flujo de recepción y evaluación con ficha de lectura y tres plantillas de respuesta | 📝 ficha (por desarrollar) |
+| 6 | [29.06 · Producción de un número](../classes/29/06/README.md) | Cronograma de producción de un número con tareas, responsables y puntos de control | 📝 ficha (por desarrollar) |
+| 7 | [29.07 · Diseño de revista](../classes/29/07/README.md) | Hoja de estilo con retícula, tipografías, colores y tres páginas maquetadas de muestra | 📝 ficha (por desarrollar) |
+| 8 | [29.08 · Revistas culturales y literarias](../classes/29/08/README.md) | Análisis de una revista literaria real: secciones, criterios de selección y público | 📝 ficha (por desarrollar) |
+| 9 | [29.09 · Newsletters y boletines](../classes/29/09/README.md) | Boletín piloto de tres números con promesa, formato y política de privacidad | 📝 ficha (por desarrollar) |
+| 10 | [29.10 · Fanzines y publicación independiente](../classes/29/10/README.md) | Maqueta de un fanzine de ocho páginas con plan de impresión, costo y distribución | 📝 ficha (por desarrollar) |
+| 11 | [29.11 · Financiamiento, suscripciones y publicidad](../classes/29/11/README.md) | Presupuesto de un año con ingresos por fuente, costos fijos y escenario prudente | 📝 ficha (por desarrollar) |
+| 12 | [29.12 · Indexación y visibilidad de revistas](../classes/29/12/README.md) | Lista de requisitos de dos índices y autoevaluación de una revista frente a ellos | 📝 ficha (por desarrollar) |
+| 13 | [29.13 · Archivo y preservación de números anteriores](../classes/29/13/README.md) | Política de archivo con formatos, ubicaciones, responsables y calendario de revisión | 📝 ficha (por desarrollar) |
+| 14 | [29.14 · Proyecto: plan editorial de una revista](../classes/29/14/README.md) | Plan editorial de una revista con presupuesto, calendario, línea editorial y piloto del primer número | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -88,85 +88,85 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Qué distingue una publicación seriada de un libro? Es la que se publica en partes sucesivas, con un título común y sin fecha de cierre prevista: revistas, periódicos, boletines, anuarios. Ejemplo: un boletín mensual de una cooperativa y una revista académica trimestral son seriadas aunque sean muy distintas. Cuesta aceptar que el compromiso de continuidad define la tarea. Se conecta con ISSN, DOI, ORCID y otros identificadores en la parte 27 y prepara Línea editorial y consejo editorial.
 
-**Evidencia:** Cuadro que compara cuatro publicaciones reales según periodicidad, público, formato y continuidad · [Abrir la clase →](../classes/0658/README.md)
+**Evidencia:** Cuadro que compara cuatro publicaciones reales según periodicidad, público, formato y continuidad · [Abrir la clase →](../classes/29/01/README.md)
 
 ### 02. Línea editorial y consejo editorial
 
 ¿Qué publicas y quién decide? La línea editorial es el conjunto de criterios sobre temas, enfoque, calidad y público; el consejo editorial reúne a las personas que la guían y la defienden. Ejemplo: una revista de ensayo breve rechaza un buen reportaje porque no encaja en su línea. Cuesta redactar criterios que sirvan para decidir y no solo para adornar. Se conecta con Gestión de colaboraciones y evaluación y con Dirección y gerencia editorial en la parte 38.
 
-**Evidencia:** Documento de línea editorial con criterios de aceptación y composición propuesta del consejo · [Abrir la clase →](../classes/0659/README.md)
+**Evidencia:** Documento de línea editorial con criterios de aceptación y composición propuesta del consejo · [Abrir la clase →](../classes/29/02/README.md)
 
 ### 03. Periodicidad, números y volúmenes
 
 ¿Cada cuánto sale y cómo se numera? La periodicidad es el ritmo de salida; el número es cada entrega; el volumen agrupa varios números, normalmente de un año. Ejemplo: una revista semestral publica dos números por volumen. Cuesta elegir un ritmo que el equipo pueda sostener y numerar de forma coherente para que quien cita encuentre el ejemplar. Se conecta con Convocatorias y calendarios y con Archivo y preservación de números anteriores.
 
-**Evidencia:** Esquema de periodicidad y numeración para tres años, con fechas y un plan de contingencia · [Abrir la clase →](../classes/0660/README.md)
+**Evidencia:** Esquema de periodicidad y numeración para tres años, con fechas y un plan de contingencia · [Abrir la clase →](../classes/29/03/README.md)
 
 ### 04. Convocatorias y calendarios
 
 ¿Cómo consigues textos a tiempo y de calidad? Una convocatoria anuncia tema, requisitos, plazos y condiciones; el calendario ordena recepción, evaluación, edición, cierre e impresión o publicación. Ejemplo: una convocatoria temática con tres meses de plazo y una fecha de respuesta clara. Cuesta cumplir plazos de respuesta a quienes envían. Se conecta con Periodicidad, números y volúmenes y con Gestión de colaboraciones y evaluación.
 
-**Evidencia:** Texto de convocatoria y calendario inverso desde la fecha de salida, con responsables · [Abrir la clase →](../classes/0661/README.md)
+**Evidencia:** Texto de convocatoria y calendario inverso desde la fecha de salida, con responsables · [Abrir la clase →](../classes/29/04/README.md)
 
 ### 05. Gestión de colaboraciones y evaluación
 
 ¿Cómo recibes, decides y devuelves textos con justicia y orden? Se necesita un registro de recepción, criterios, uno o más lectores y respuestas claras: aceptar, pedir cambios o rechazar. Ejemplo: una revista usa una ficha de lectura con cinco criterios. Cuesta responder a tiempo y explicar rechazos con respeto. En revistas académicas se añade la evaluación por pares, vista en Publicación científica y editorial académica (parte 28). Se conecta con Línea editorial y consejo editorial.
 
-**Evidencia:** Flujo de recepción y evaluación con ficha de lectura y tres plantillas de respuesta · [Abrir la clase →](../classes/0662/README.md)
+**Evidencia:** Flujo de recepción y evaluación con ficha de lectura y tres plantillas de respuesta · [Abrir la clase →](../classes/29/05/README.md)
 
 ### 06. Producción de un número
 
 ¿Qué pasos separan el texto aceptado del número publicado? Edición, corrección, maquetación, revisión de pruebas, aprobación, impresión o exportación digital, y distribución. Ejemplo: un número de 64 páginas organizado por pliegos y con una semana de margen para pruebas. Cuesta coordinar a quienes colaboran y respetar el cierre. Se conecta con Corrección y edición profesional (parte 19), con Diseño de revista y con Software y producción editorial (parte 24).
 
-**Evidencia:** Cronograma de producción de un número con tareas, responsables y puntos de control · [Abrir la clase →](../classes/0663/README.md)
+**Evidencia:** Cronograma de producción de un número con tareas, responsables y puntos de control · [Abrir la clase →](../classes/29/06/README.md)
 
 ### 07. Diseño de revista
 
 ¿Qué hace reconocible a una revista página tras página? El diseño combina formato, retícula, tipografía, color, uso de imagen y sistema de secciones, de modo que cada número sea distinto y a la vez inconfundible. Ejemplo: una retícula de tres columnas con una sección de texto largo y otra de imágenes. Cuesta equilibrar identidad y variedad, y presupuesto con ambición. Se conecta con Tipografía, diseño y producción física (parte 25) y con Producción de un número.
 
-**Evidencia:** Hoja de estilo con retícula, tipografías, colores y tres páginas maquetadas de muestra · [Abrir la clase →](../classes/0664/README.md)
+**Evidencia:** Hoja de estilo con retícula, tipografías, colores y tres páginas maquetadas de muestra · [Abrir la clase →](../classes/29/07/README.md)
 
 ### 08. Revistas culturales y literarias
 
 ¿Qué papel cumple una revista cultural entre la prensa y el libro? Publica poesía, ensayo, crítica y narrativa breve, descubre voces y crea comunidad. Ejemplo: una revista literaria que presenta autores nuevos junto a textos de firmas conocidas. Cuesta mantener criterio frente a las amistades y a las modas. Se conecta con Poesía y antipoesía (parte 9), con Crítica y teoría literaria (parte 43) y con Línea editorial y consejo editorial.
 
-**Evidencia:** Análisis de una revista literaria real: secciones, criterios de selección y público · [Abrir la clase →](../classes/0665/README.md)
+**Evidencia:** Análisis de una revista literaria real: secciones, criterios de selección y público · [Abrir la clase →](../classes/29/08/README.md)
 
 ### 09. Newsletters y boletines
 
 ¿Cómo se sostiene una publicación periódica por correo o web? Un boletín tiene una promesa clara, un ritmo constante, un formato ligero y una lista de suscripción que se cuida. Ejemplo: un boletín quincenal con tres recomendaciones comentadas y una nota breve de la editora. Cuesta mantener la regularidad y respetar la privacidad de las personas suscriptoras. Se conecta con Marketing del libro y comunidad (parte 40) y con Financiamiento, suscripciones y publicidad.
 
-**Evidencia:** Boletín piloto de tres números con promesa, formato y política de privacidad · [Abrir la clase →](../classes/0666/README.md)
+**Evidencia:** Boletín piloto de tres números con promesa, formato y política de privacidad · [Abrir la clase →](../classes/29/09/README.md)
 
 ### 10. Fanzines y publicación independiente
 
 ¿Qué enseña el fanzine sobre editar con pocos recursos? Es una publicación autogestionada, de bajo costo y tirada pequeña, con fuerte identidad de comunidad. Ejemplo: un fanzine fotocopiado, plegado a mano e intercambiado en ferias. Cuesta decidir qué se gana y qué se pierde al renunciar a canales formales, y recordar que sin cuidado también hay que citar y respetar derechos. Se conecta con Autopublicación y plataformas online (parte 23) y con Diseño de revista.
 
-**Evidencia:** Maqueta de un fanzine de ocho páginas con plan de impresión, costo y distribución · [Abrir la clase →](../classes/0667/README.md)
+**Evidencia:** Maqueta de un fanzine de ocho páginas con plan de impresión, costo y distribución · [Abrir la clase →](../classes/29/10/README.md)
 
 ### 11. Financiamiento, suscripciones y publicidad
 
 ¿Con qué dinero vive una revista? Las fuentes habituales son la venta de ejemplares, las suscripciones, la publicidad, las ayudas públicas o privadas y las donaciones. Ejemplo: una revista combina suscripción anual y un número de aniversario con anunciantes. Cuesta no depender de una sola fuente y proteger la independencia editorial. Las condiciones de ayudas y plataformas cambian: verificar vigencia. Se conecta con La editorial como empresa (parte 37) y con Newsletters y boletines.
 
-**Evidencia:** Presupuesto de un año con ingresos por fuente, costos fijos y escenario prudente · [Abrir la clase →](../classes/0668/README.md)
+**Evidencia:** Presupuesto de un año con ingresos por fuente, costos fijos y escenario prudente · [Abrir la clase →](../classes/29/11/README.md)
 
 ### 12. Indexación y visibilidad de revistas
 
 ¿Cómo se hace que una revista sea encontrada y citada? La indexación incluye la revista en bases de datos, directorios y catálogos, y exige regularidad, calidad editorial y metadatos correctos. Ejemplo: una revista académica registra DOI para cada artículo y publica su política de evaluación. Cuesta entender que cada índice impone sus criterios y que no todos garantizan prestigio. Se conecta con ISSN, DOI, ORCID y otros identificadores y con Publicación científica y editorial académica (parte 28).
 
-**Evidencia:** Lista de requisitos de dos índices y autoevaluación de una revista frente a ellos · [Abrir la clase →](../classes/0669/README.md)
+**Evidencia:** Lista de requisitos de dos índices y autoevaluación de una revista frente a ellos · [Abrir la clase →](../classes/29/12/README.md)
 
 ### 13. Archivo y preservación de números anteriores
 
 ¿Qué pasa con los números antiguos cuando pasan los años? Se archivan ejemplares físicos y archivos de trabajo, se deposita según la ley y se mantiene una colección digital accesible. Ejemplo: una revista conserva los archivos abiertos de cada número y una copia en un repositorio. Cuesta decidir qué guardar, dónde y durante cuánto tiempo. Se conecta con Depósito legal y bibliotecas nacionales y con Preservación digital: formatos, migración y OAIS, ambas en la parte 30.
 
-**Evidencia:** Política de archivo con formatos, ubicaciones, responsables y calendario de revisión · [Abrir la clase →](../classes/0670/README.md)
+**Evidencia:** Política de archivo con formatos, ubicaciones, responsables y calendario de revisión · [Abrir la clase →](../classes/29/13/README.md)
 
 ### 14. Proyecto: plan editorial de una revista
 
 Se entrega un plan completo para una revista o boletín: público, línea editorial, consejo, periodicidad, convocatoria del primer número, flujo de evaluación, cronograma de producción, diseño básico, presupuesto y plan de archivo. Criterio de aceptación: una persona ajena puede ejecutar el primer número leyendo el plan, y las cifras y fechas son consistentes entre sí. Cuesta cerrar un presupuesto realista. Integra todas las clases anteriores, desde Línea editorial y consejo editorial hasta Archivo y preservación de números anteriores.
 
-**Evidencia:** Plan editorial de una revista con presupuesto, calendario, línea editorial y piloto del primer número · [Abrir la clase →](../classes/0671/README.md)
+**Evidencia:** Plan editorial de una revista con presupuesto, calendario, línea editorial y piloto del primer número · [Abrir la clase →](../classes/29/14/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

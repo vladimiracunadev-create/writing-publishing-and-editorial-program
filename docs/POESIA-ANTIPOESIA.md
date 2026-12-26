@@ -81,14 +81,14 @@
 
 Clases recomendadas:
 
-- [0198 · Qué es poesía: definiciones y debates](../classes/0198/README.md)
-- [0200 · Métrica española: medida y acentuación](../classes/0200/README.md)
-- [0202 · Verso libre y prosa poética](../classes/0202/README.md)
-- [0206 · Poesía visual y concreta](../classes/0206/README.md)
-- [0208 · Antipoesía: Nicanor Parra y su legado](../classes/0208/README.md)
-- [0209 · Poesía chilena: Mistral, Neruda, Huidobro, De Rokha](../classes/0209/README.md)
-- [0211 · Poesía oral, performance y slam](../classes/0211/README.md)
-- [0214 · Editar un poemario: orden, ciclos y ritmo](../classes/0214/README.md)
+- [09.01 · Qué es poesía: definiciones y debates](../classes/09/01/README.md)
+- [09.03 · Métrica española: medida y acentuación](../classes/09/03/README.md)
+- [09.05 · Verso libre y prosa poética](../classes/09/05/README.md)
+- [09.09 · Poesía visual y concreta](../classes/09/09/README.md)
+- [09.11 · Antipoesía: Nicanor Parra y su legado](../classes/09/11/README.md)
+- [09.12 · Poesía chilena: Mistral, Neruda, Huidobro, De Rokha](../classes/09/12/README.md)
+- [09.14 · Poesía oral, performance y slam](../classes/09/14/README.md)
+- [09.17 · Editar un poemario: orden, ciclos y ritmo](../classes/09/17/README.md)
 
 ## 👥 Roles relacionados
 

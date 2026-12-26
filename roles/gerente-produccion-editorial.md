@@ -82,30 +82,30 @@ Su valor es doble: cuida el costo unitario (papel, formato, encuadernación, tir
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 20 · Construcción integral de un libro](../classes/0435/README.md)**
-  - [0435 · Anatomía del libro: partes y paratextos](../classes/0435/README.md)
-  - [0444 · Tamaño, formato y papel](../classes/0444/README.md)
-  - [0451 · Originales para imprenta: PDF/X](../classes/0451/README.md)
-  - [0455 · Dossier de producción](../classes/0455/README.md)
-  - [0456 · Lista de verificación final antes de publicar](../classes/0456/README.md)
-  - [0457 · Proyecto: maqueta completa de un libro](../classes/0457/README.md)
-- **[Parte 25 · Tipografía, diseño y producción física](../classes/0560/README.md)**
-  - [0570 · Papel: tipos, gramaje y volumen](../classes/0570/README.md)
-  - [0572 · Encuadernación: rústica, tapa dura, cosido, hot-melt](../classes/0572/README.md)
-  - [0576 · Preprensa: sangrado, trazado y troquel](../classes/0576/README.md)
-  - [0578 · Cálculo de costos de producción](../classes/0578/README.md)
-  - [0579 · Cotización y trato con imprentas](../classes/0579/README.md)
-  - [0583 · Proyecto: especificación técnica para imprenta](../classes/0583/README.md)
-- **[Parte 26 · Digital publishing, EPUB y accesibilidad](../classes/0584/README.md)**
-  - [0585 · EPUB: estructura y paquete](../classes/0585/README.md)
-  - [0590 · Validación con EPUBCheck](../classes/0590/README.md)
-  - [0593 · Accesibilidad: principios WCAG y EPUB Accessibility](../classes/0593/README.md)
-  - [0604 · Proyecto: EPUB3 accesible validado](../classes/0604/README.md)
-- **[Parte 24 · Software y producción editorial](../classes/0531/README.md)**
-  - [0531 · Elegir herramientas: criterios y flujo de trabajo](../classes/0531/README.md)
-  - [0554 · Sistemas de gestión editorial y DAM](../classes/0554/README.md)
-  - [0555 · Gestión de proyectos editoriales: Notion, Trello, Airtable](../classes/0555/README.md)
-  - [0557 · QA digital](../classes/0557/README.md)
+- **[Parte 20 · Construcción integral de un libro](../classes/20/01/README.md)**
+  - [20.01 · Anatomía del libro: partes y paratextos](../classes/20/01/README.md)
+  - [20.10 · Tamaño, formato y papel](../classes/20/10/README.md)
+  - [20.17 · Originales para imprenta: PDF/X](../classes/20/17/README.md)
+  - [20.21 · Dossier de producción](../classes/20/21/README.md)
+  - [20.22 · Lista de verificación final antes de publicar](../classes/20/22/README.md)
+  - [20.23 · Proyecto: maqueta completa de un libro](../classes/20/23/README.md)
+- **[Parte 25 · Tipografía, diseño y producción física](../classes/25/01/README.md)**
+  - [25.11 · Papel: tipos, gramaje y volumen](../classes/25/11/README.md)
+  - [25.13 · Encuadernación: rústica, tapa dura, cosido, hot-melt](../classes/25/13/README.md)
+  - [25.17 · Preprensa: sangrado, trazado y troquel](../classes/25/17/README.md)
+  - [25.19 · Cálculo de costos de producción](../classes/25/19/README.md)
+  - [25.20 · Cotización y trato con imprentas](../classes/25/20/README.md)
+  - [25.24 · Proyecto: especificación técnica para imprenta](../classes/25/24/README.md)
+- **[Parte 26 · Digital publishing, EPUB y accesibilidad](../classes/26/01/README.md)**
+  - [26.02 · EPUB: estructura y paquete](../classes/26/02/README.md)
+  - [26.07 · Validación con EPUBCheck](../classes/26/07/README.md)
+  - [26.10 · Accesibilidad: principios WCAG y EPUB Accessibility](../classes/26/10/README.md)
+  - [26.21 · Proyecto: EPUB3 accesible validado](../classes/26/21/README.md)
+- **[Parte 24 · Software y producción editorial](../classes/24/01/README.md)**
+  - [24.01 · Elegir herramientas: criterios y flujo de trabajo](../classes/24/01/README.md)
+  - [24.24 · Sistemas de gestión editorial y DAM](../classes/24/24/README.md)
+  - [24.25 · Gestión de proyectos editoriales: Notion, Trello, Airtable](../classes/24/25/README.md)
+  - [24.27 · QA digital](../classes/24/27/README.md)
 
 ## 📈 Progresión de carrera
 

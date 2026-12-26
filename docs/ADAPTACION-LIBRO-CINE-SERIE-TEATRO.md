@@ -82,14 +82,14 @@
 
 Clases recomendadas:
 
-- [0964 · Adaptar no es copiar: fidelidad, transformación y medio](../classes/0964/README.md)
-- [0965 · Del libro al cine: lenguaje audiovisual y núcleo dramático](../classes/0965/README.md)
-- [0967 · Libro a serie: biblia, piloto, episodios y temporadas](../classes/0967/README.md)
-- [0968 · Libro a teatro: dramaturgia, actos, escena y espacio](../classes/0968/README.md)
-- [0973 · Novelización: cine, serie, juego o podcast hacia libro](../classes/0973/README.md)
-- [0975 · Derechos audiovisuales, opción, adaptación y derivados](../classes/0975/README.md)
-- [0982 · Simulador: adaptar una misma obra a tres medios](../classes/0982/README.md)
-- [1035 · Proyecto: carpeta de producción de una adaptación](../classes/1035/README.md)
+- [44.01 · Adaptar no es copiar: fidelidad, transformación y medio](../classes/44/01/README.md)
+- [44.02 · Del libro al cine: lenguaje audiovisual y núcleo dramático](../classes/44/02/README.md)
+- [44.04 · Libro a serie: biblia, piloto, episodios y temporadas](../classes/44/04/README.md)
+- [44.05 · Libro a teatro: dramaturgia, actos, escena y espacio](../classes/44/05/README.md)
+- [44.10 · Novelización: cine, serie, juego o podcast hacia libro](../classes/44/10/README.md)
+- [44.12 · Derechos audiovisuales, opción, adaptación y derivados](../classes/44/12/README.md)
+- [44.19 · Simulador: adaptar una misma obra a tres medios](../classes/44/19/README.md)
+- [46.28 · Proyecto: carpeta de producción de una adaptación](../classes/46/28/README.md)
 
 ## 👥 Roles relacionados
 

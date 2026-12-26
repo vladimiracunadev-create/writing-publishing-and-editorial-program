@@ -63,29 +63,29 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0435 · Anatomía del libro: partes y paratextos](../classes/0435/README.md) | Esquema anotado de un libro real con cada parte y su función. | ✅ desarrollada |
-| 2 | [0436 · De la idea al manuscrito final](../classes/0436/README.md) | Manuscrito congelado con registro de versiones y fecha de cierre. | ✅ desarrollada |
-| 3 | [0437 · Estructura de un libro de ficción](../classes/0437/README.md) | Plano estructural de una obra de ficción con partes, capítulos y justificación. | ✅ desarrollada |
-| 4 | [0438 · Estructura de un libro de no ficción](../classes/0438/README.md) | Esquema de capítulos de un libro de no ficción con el itinerario del lector. | ✅ desarrollada |
-| 5 | [0439 · Portada, contraportada y solapas](../classes/0439/README.md) | Textos de portada, contraportada y solapas redactados y revisados. | ✅ desarrollada |
-| 6 | [0440 · Páginas preliminares: portada, legales, dedicatoria](../classes/0440/README.md) | Bloque de preliminares completo con página de derechos y créditos. | ✅ desarrollada |
-| 7 | [0441 · Índice, tabla de contenido y paginación](../classes/0441/README.md) | Tabla de contenido con paginación y muestra de índice analítico. | ✅ desarrollada |
-| 8 | [0442 · Prólogo, introducción, epílogo y notas](../classes/0442/README.md) | Textos de marco y sistema de notas elegido y justificado. | ✅ desarrollada |
-| 9 | [0443 · Bibliografía, glosario y apéndices](../classes/0443/README.md) | Bibliografía normalizada, glosario y al menos un apéndice integrados al libro. | ✅ desarrollada |
-| 10 | [0444 · Tamaño, formato y papel](../classes/0444/README.md) | Ficha técnica con formato, papel, encuadernación y razones de cada elección. | ✅ desarrollada |
-| 11 | [0445 · Maquetación: mancha, márgenes y retícula](../classes/0445/README.md) | Maqueta de dos páginas enfrentadas con medidas de mancha y márgenes. | ✅ desarrollada |
-| 12 | [0446 · Jerarquía tipográfica interior](../classes/0446/README.md) | Hoja de estilos tipográficos aplicada a un capítulo de muestra. | ✅ desarrollada |
-| 13 | [0447 · Ilustraciones, figuras y permisos](../classes/0447/README.md) | Tabla de ilustraciones con fuente, licencia, resolución y crédito. | ✅ desarrollada |
-| 14 | [0448 · Diseño de cubierta](../classes/0448/README.md) | Boceto de cubierta con medidas, lomo y justificación de decisiones. | ✅ desarrollada |
-| 15 | [0449 · Cubierta: briefing con el diseñador](../classes/0449/README.md) | Briefing escrito de cubierta con referentes, textos, plazos y condiciones. | ✅ desarrollada |
-| 16 | [0450 · Pruebas de color y ploteado](../classes/0450/README.md) | Informe de prueba de color con diferencias detectadas y decisión tomada. | ✅ desarrollada |
-| 17 | [0451 · Originales para imprenta: PDF/X](../classes/0451/README.md) | PDF/X de interior y cubierta con informe de verificación previa. | ✅ desarrollada |
-| 18 | [0452 · Archivos digitales: EPUB y PDF](../classes/0452/README.md) | EPUB y PDF del mismo capítulo con notas de diferencias y problemas. | ✅ desarrollada |
-| 19 | [0453 · Ficha del libro y metadatos](../classes/0453/README.md) | Ficha completa del libro con sinopsis, categorías y palabras clave. | ✅ desarrollada |
-| 20 | [0454 · ISBN y depósito legal](../classes/0454/README.md) | Registro de identificadores y trámites con fechas, responsables y país aplicable. | ✅ desarrollada |
-| 21 | [0455 · Dossier de producción](../classes/0455/README.md) | Dossier de producción completo con especificaciones, archivos y calendario. | ✅ desarrollada |
-| 22 | [0456 · Lista de verificación final antes de publicar](../classes/0456/README.md) | Lista de verificación firmada con fecha, versión y responsable de cada control. | ✅ desarrollada |
-| 23 | [0457 · Proyecto: maqueta completa de un libro](../classes/0457/README.md) | Maqueta completa con PDF, cubierta, ficha, dossier, lista de verificación y declaración de IA. | ✅ desarrollada |
+| 1 | [20.01 · Anatomía del libro: partes y paratextos](../classes/20/01/README.md) | Esquema anotado de un libro real con cada parte y su función. | ✅ desarrollada |
+| 2 | [20.02 · De la idea al manuscrito final](../classes/20/02/README.md) | Manuscrito congelado con registro de versiones y fecha de cierre. | ✅ desarrollada |
+| 3 | [20.03 · Estructura de un libro de ficción](../classes/20/03/README.md) | Plano estructural de una obra de ficción con partes, capítulos y justificación. | ✅ desarrollada |
+| 4 | [20.04 · Estructura de un libro de no ficción](../classes/20/04/README.md) | Esquema de capítulos de un libro de no ficción con el itinerario del lector. | ✅ desarrollada |
+| 5 | [20.05 · Portada, contraportada y solapas](../classes/20/05/README.md) | Textos de portada, contraportada y solapas redactados y revisados. | ✅ desarrollada |
+| 6 | [20.06 · Páginas preliminares: portada, legales, dedicatoria](../classes/20/06/README.md) | Bloque de preliminares completo con página de derechos y créditos. | ✅ desarrollada |
+| 7 | [20.07 · Índice, tabla de contenido y paginación](../classes/20/07/README.md) | Tabla de contenido con paginación y muestra de índice analítico. | ✅ desarrollada |
+| 8 | [20.08 · Prólogo, introducción, epílogo y notas](../classes/20/08/README.md) | Textos de marco y sistema de notas elegido y justificado. | ✅ desarrollada |
+| 9 | [20.09 · Bibliografía, glosario y apéndices](../classes/20/09/README.md) | Bibliografía normalizada, glosario y al menos un apéndice integrados al libro. | ✅ desarrollada |
+| 10 | [20.10 · Tamaño, formato y papel](../classes/20/10/README.md) | Ficha técnica con formato, papel, encuadernación y razones de cada elección. | ✅ desarrollada |
+| 11 | [20.11 · Maquetación: mancha, márgenes y retícula](../classes/20/11/README.md) | Maqueta de dos páginas enfrentadas con medidas de mancha y márgenes. | ✅ desarrollada |
+| 12 | [20.12 · Jerarquía tipográfica interior](../classes/20/12/README.md) | Hoja de estilos tipográficos aplicada a un capítulo de muestra. | ✅ desarrollada |
+| 13 | [20.13 · Ilustraciones, figuras y permisos](../classes/20/13/README.md) | Tabla de ilustraciones con fuente, licencia, resolución y crédito. | ✅ desarrollada |
+| 14 | [20.14 · Diseño de cubierta](../classes/20/14/README.md) | Boceto de cubierta con medidas, lomo y justificación de decisiones. | ✅ desarrollada |
+| 15 | [20.15 · Cubierta: briefing con el diseñador](../classes/20/15/README.md) | Briefing escrito de cubierta con referentes, textos, plazos y condiciones. | ✅ desarrollada |
+| 16 | [20.16 · Pruebas de color y ploteado](../classes/20/16/README.md) | Informe de prueba de color con diferencias detectadas y decisión tomada. | ✅ desarrollada |
+| 17 | [20.17 · Originales para imprenta: PDF/X](../classes/20/17/README.md) | PDF/X de interior y cubierta con informe de verificación previa. | ✅ desarrollada |
+| 18 | [20.18 · Archivos digitales: EPUB y PDF](../classes/20/18/README.md) | EPUB y PDF del mismo capítulo con notas de diferencias y problemas. | ✅ desarrollada |
+| 19 | [20.19 · Ficha del libro y metadatos](../classes/20/19/README.md) | Ficha completa del libro con sinopsis, categorías y palabras clave. | ✅ desarrollada |
+| 20 | [20.20 · ISBN y depósito legal](../classes/20/20/README.md) | Registro de identificadores y trámites con fechas, responsables y país aplicable. | ✅ desarrollada |
+| 21 | [20.21 · Dossier de producción](../classes/20/21/README.md) | Dossier de producción completo con especificaciones, archivos y calendario. | ✅ desarrollada |
+| 22 | [20.22 · Lista de verificación final antes de publicar](../classes/20/22/README.md) | Lista de verificación firmada con fecha, versión y responsable de cada control. | ✅ desarrollada |
+| 23 | [20.23 · Proyecto: maqueta completa de un libro](../classes/20/23/README.md) | Maqueta completa con PDF, cubierta, ficha, dossier, lista de verificación y declaración de IA. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
@@ -95,139 +95,139 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿De qué piezas se compone un libro y qué hace cada una? La clase distingue el texto principal de los paratextos: cubierta, guardas, preliminares, cuerpo y finales. Un ejemplo: abrir una novela y marcar en qué página aparece cada elemento, desde la portadilla hasta el colofón. Lo que suele costar es ver que lo que parece decoración tiene función, como orientar o dar datos legales. Se conecta con Páginas preliminares: portada, legales, dedicatoria y con Estructura de un libro de no ficción, que detallan después cada zona del libro.
 
-**Evidencia:** Esquema anotado de un libro real con cada parte y su función. · [Abrir la clase →](../classes/0435/README.md)
+**Evidencia:** Esquema anotado de un libro real con cada parte y su función. · [Abrir la clase →](../classes/20/01/README.md)
 
 ### 02. De la idea al manuscrito final
 
 ¿Cómo se pasa de una idea suelta a un manuscrito que otros puedan leer y producir? La clase propone etapas: concepto, esquema, borradores, revisión y cierre del texto, con un criterio para decidir cuándo el manuscrito está final y se congela. Un ejemplo: un autor que entrega el archivo con capítulos mezclados en tres versiones y pierde semanas aclarándolo. Cuesta aceptar que cerrar el texto antes de maquetar ahorra trabajo. Se apoya en Corrección y edición profesional y prepara Estructura de un libro de ficción y el resto del bloque.
 
-**Evidencia:** Manuscrito congelado con registro de versiones y fecha de cierre. · [Abrir la clase →](../classes/0436/README.md)
+**Evidencia:** Manuscrito congelado con registro de versiones y fecha de cierre. · [Abrir la clase →](../classes/20/02/README.md)
 
 ### 03. Estructura de un libro de ficción
 
 ¿Cómo se organiza por dentro una novela o un libro de cuentos? La clase estudia el reparto en partes, capítulos y escenas, el ritmo de apertura y cierre y las decisiones sobre títulos de capítulo, epígrafes y saltos de tiempo. Un ejemplo: una colección de relatos que se reordena para alternar tonos y no agrupar los tres más duros al principio. Cuesta separar la estructura narrativa de la estructura física del libro. Se relaciona con la parte 7, Narrativa, storytelling y personajes, y con Anatomía del libro: partes y paratextos.
 
-**Evidencia:** Plano estructural de una obra de ficción con partes, capítulos y justificación. · [Abrir la clase →](../classes/0437/README.md)
+**Evidencia:** Plano estructural de una obra de ficción con partes, capítulos y justificación. · [Abrir la clase →](../classes/20/03/README.md)
 
 ### 04. Estructura de un libro de no ficción
 
 ¿Cómo se ordena un libro que informa, explica o argumenta? La clase compara estructuras: por tema, cronológica, por problema y solución, o por casos, y explica cómo guían al lector los títulos, los resúmenes y las llamadas. Un ejemplo: una guía práctica que pasa de cinco capítulos temáticos a un recorrido por etapas porque el lector la consulta con una tarea en mente. Cuesta equilibrar profundidad y navegabilidad. Se conecta con la parte 12, Artículos, ensayo y no ficción, y con Índice, tabla de contenido y paginación.
 
-**Evidencia:** Esquema de capítulos de un libro de no ficción con el itinerario del lector. · [Abrir la clase →](../classes/0438/README.md)
+**Evidencia:** Esquema de capítulos de un libro de no ficción con el itinerario del lector. · [Abrir la clase →](../classes/20/04/README.md)
 
 ### 05. Portada, contraportada y solapas
 
 ¿Qué debe decir cada cara externa del libro y qué conviene dejar fuera? La clase analiza el título, el subtítulo, el nombre del autor, el texto de contraportada, la biografía de solapa y los elementos comerciales como código de barras o recomendaciones. Un ejemplo: reducir una contraportada de doscientas palabras a un gancho, un resumen breve y una frase de reseña verificable. Cuesta resumir sin destripar ni exagerar. Se conecta con Diseño de cubierta y con la parte 40, Marketing del libro y comunidad.
 
-**Evidencia:** Textos de portada, contraportada y solapas redactados y revisados. · [Abrir la clase →](../classes/0439/README.md)
+**Evidencia:** Textos de portada, contraportada y solapas redactados y revisados. · [Abrir la clase →](../classes/20/05/README.md)
 
 ### 06. Páginas preliminares: portada, legales, dedicatoria
 
 ¿Qué va antes del primer capítulo y en qué orden? La clase describe la anteportada, la portadilla, la página de derechos con créditos, ISBN y depósito legal, la dedicatoria y el epígrafe, y explica por qué la página de derechos es información útil y no un trámite. Un ejemplo: armar los preliminares de un libro de cuentos con créditos de ilustración y traducción. Cuesta decidir qué datos son obligatorios según el país; depende de la normativa aplicable. Se conecta con ISBN y depósito legal y con la parte 36, Propiedad intelectual y derechos.
 
-**Evidencia:** Bloque de preliminares completo con página de derechos y créditos. · [Abrir la clase →](../classes/0440/README.md)
+**Evidencia:** Bloque de preliminares completo con página de derechos y créditos. · [Abrir la clase →](../classes/20/06/README.md)
 
 ### 07. Índice, tabla de contenido y paginación
 
 ¿Cómo encuentra el lector lo que busca en el libro? La clase distingue la tabla de contenido, que sigue el orden del libro, del índice analítico, que ordena temas alfabéticamente, y explica la paginación: romana para preliminares, arábiga para el cuerpo, y el manejo de páginas en blanco. Un ejemplo: un manual con índice de términos que remite a páginas tras fijar la maqueta. Cuesta que el índice se hace al final y cambia si el texto se mueve. Se relaciona con Bibliografía, glosario y apéndices y con Maquetación: mancha, márgenes y retícula.
 
-**Evidencia:** Tabla de contenido con paginación y muestra de índice analítico. · [Abrir la clase →](../classes/0441/README.md)
+**Evidencia:** Tabla de contenido con paginación y muestra de índice analítico. · [Abrir la clase →](../classes/20/07/README.md)
 
 ### 08. Prólogo, introducción, epílogo y notas
 
 ¿Qué función cumplen los textos que enmarcan el libro y cuándo conviene cada uno? La clase diferencia el prólogo, escrito a menudo por otra persona, de la introducción del autor, y del epílogo y la nota final, y trata las notas al pie, al final del capítulo y al final del libro. Un ejemplo: pasar notas al pie a notas finales en un ensayo para aligerar la página. Cuesta no repetir en la introducción lo que ya dice el primer capítulo. Se conecta con Bibliografía, glosario y apéndices y con Jerarquía tipográfica interior.
 
-**Evidencia:** Textos de marco y sistema de notas elegido y justificado. · [Abrir la clase →](../classes/0442/README.md)
+**Evidencia:** Textos de marco y sistema de notas elegido y justificado. · [Abrir la clase →](../classes/20/08/README.md)
 
 ### 09. Bibliografía, glosario y apéndices
 
 ¿Qué material de apoyo debe ir al final y cómo se presenta? La clase explica la bibliografía con un estilo de citación coherente, el glosario con definiciones propias y no circulares, y los apéndices para datos, cuestionarios o documentos que interrumpirían el texto. Un ejemplo: mover una tabla larga al apéndice y dejar en el texto solo la conclusión y la remisión. Cuesta mantener un solo estilo de cita y comprobar que cada referencia exista de verdad. Se relaciona con la parte 33, Investigación y documentación, y con Índice, tabla de contenido y paginación.
 
-**Evidencia:** Bibliografía normalizada, glosario y al menos un apéndice integrados al libro. · [Abrir la clase →](../classes/0443/README.md)
+**Evidencia:** Bibliografía normalizada, glosario y al menos un apéndice integrados al libro. · [Abrir la clase →](../classes/20/09/README.md)
 
 ### 10. Tamaño, formato y papel
 
 ¿Qué tamaño y qué papel convienen a este libro y por qué? La clase relaciona el formato con el género, el número de páginas y el coste: tamaños de bolsillo o estándar, gramaje, papel crema o blanco, tapa blanda o dura, y su efecto en el lomo y el peso. Un ejemplo: elegir formato para una novela de 300 páginas que el lector lee en el transporte. Cuesta reconocer que cada elección cambia el precio y la maqueta. Se conecta con Maquetación: mancha, márgenes y retícula y con la parte 25, Tipografía, diseño y producción física.
 
-**Evidencia:** Ficha técnica con formato, papel, encuadernación y razones de cada elección. · [Abrir la clase →](../classes/0444/README.md)
+**Evidencia:** Ficha técnica con formato, papel, encuadernación y razones de cada elección. · [Abrir la clase →](../classes/20/10/README.md)
 
 ### 11. Maquetación: mancha, márgenes y retícula
 
 ¿Cómo se distribuye el texto en la página para que se lea con comodidad? La clase define la mancha, o área impresa, los márgenes, el medianil, la retícula y las páginas maestras, y explica cómo el formato determina cuántos caracteres caben por línea. Un ejemplo: ajustar márgenes para que una línea de unas sesenta o setenta letras no canse al lector. Cuesta resistir el impulso de reducir márgenes para ahorrar páginas. Se apoya en Tamaño, formato y papel y se completa con Jerarquía tipográfica interior.
 
-**Evidencia:** Maqueta de dos páginas enfrentadas con medidas de mancha y márgenes. · [Abrir la clase →](../classes/0445/README.md)
+**Evidencia:** Maqueta de dos páginas enfrentadas con medidas de mancha y márgenes. · [Abrir la clase →](../classes/20/11/README.md)
 
 ### 12. Jerarquía tipográfica interior
 
 ¿Cómo se muestra al lector qué es título, subtítulo, texto o cita? La clase enseña a definir niveles con estilos: familia tipográfica, cuerpo, interlineado, sangría, versalitas y cursivas, de modo que el orden visual refleje el orden lógico. Un ejemplo: crear estilos de capítulo, apartado, cita larga y nota que se apliquen a todo el libro. Cuesta limitarse a pocas variaciones coherentes. Se conecta con Maquetación: mancha, márgenes y retícula y con Word y estilos en la parte 24, Software y producción editorial.
 
-**Evidencia:** Hoja de estilos tipográficos aplicada a un capítulo de muestra. · [Abrir la clase →](../classes/0446/README.md)
+**Evidencia:** Hoja de estilos tipográficos aplicada a un capítulo de muestra. · [Abrir la clase →](../classes/20/12/README.md)
 
 ### 13. Ilustraciones, figuras y permisos
 
 ¿Cómo se incorporan imágenes sin problemas técnicos ni legales? La clase trata resolución, formato y modo de color de las imágenes, la numeración y los pies de figura, y la gestión de permisos y créditos, incluidas licencias abiertas y obras con derechos. Un ejemplo: una guía con diez fotos cuyo permiso de uso se registra en una tabla con fuente y condiciones. Cuesta asumir que encontrar una imagen en línea no equivale a poder usarla; depende de la licencia y de la ley aplicable, y no es asesoría legal. Se conecta con la parte 36, Propiedad intelectual y derechos.
 
-**Evidencia:** Tabla de ilustraciones con fuente, licencia, resolución y crédito. · [Abrir la clase →](../classes/0447/README.md)
+**Evidencia:** Tabla de ilustraciones con fuente, licencia, resolución y crédito. · [Abrir la clase →](../classes/20/13/README.md)
 
 ### 14. Diseño de cubierta
 
 ¿Qué hace que una cubierta funcione? La clase analiza el género, la lectura en miniatura, la jerarquía entre título y autor, el color, la imagen y la coherencia con el contenido, además de las medidas con lomo y sangrado. Un ejemplo: comparar cubiertas de novela negra para ver las convenciones del género y decidir cuáles seguir o romper. Cuesta separar el gusto personal de lo que ayuda al lector a reconocer el libro. Se relaciona con Portada, contraportada y solapas y prepara Cubierta: briefing con el diseñador.
 
-**Evidencia:** Boceto de cubierta con medidas, lomo y justificación de decisiones. · [Abrir la clase →](../classes/0448/README.md)
+**Evidencia:** Boceto de cubierta con medidas, lomo y justificación de decisiones. · [Abrir la clase →](../classes/20/14/README.md)
 
 ### 15. Cubierta: briefing con el diseñador
 
 ¿Cómo se encarga una cubierta para recibir lo que se necesita? La clase enseña a redactar un briefing: resumen del libro, público, referentes, textos, formatos, plazos, número de rondas de cambios y derechos sobre el resultado. Un ejemplo: un briefing de una página que evita tres rondas de correcciones por malentendidos. Cuesta describir lo que se quiere sin imponer una solución. Se conecta con Diseño de cubierta y con Diseñador/a editorial y maquetador/a, de la parte 21, Editorial tradicional y cargos.
 
-**Evidencia:** Briefing escrito de cubierta con referentes, textos, plazos y condiciones. · [Abrir la clase →](../classes/0449/README.md)
+**Evidencia:** Briefing escrito de cubierta con referentes, textos, plazos y condiciones. · [Abrir la clase →](../classes/20/15/README.md)
 
 ### 16. Pruebas de color y ploteado
 
 ¿Cómo se comprueba que el color impreso se parecerá al que se ve en pantalla? La clase explica CMYK frente a RGB, perfiles, pruebas de color o ploteados de la cubierta, y la diferencia entre una prueba de pantalla y una prueba física. Un ejemplo: una cubierta con un azul intenso que en imprenta sale apagado, detectado a tiempo con una prueba. Cuesta aceptar que la pantalla emite luz y el papel la refleja. Se relaciona con Originales para imprenta: PDF/X y con la parte 25, Tipografía, diseño y producción física.
 
-**Evidencia:** Informe de prueba de color con diferencias detectadas y decisión tomada. · [Abrir la clase →](../classes/0450/README.md)
+**Evidencia:** Informe de prueba de color con diferencias detectadas y decisión tomada. · [Abrir la clase →](../classes/20/16/README.md)
 
 ### 17. Originales para imprenta: PDF/X
 
 ¿Qué archivo exacto necesita la imprenta? La clase presenta el PDF/X como familia de formatos pensada para intercambio gráfico, con fuentes incrustadas, perfiles de color definidos y sangrado, y explica cómo preparar y verificar el archivo antes de enviarlo. Un ejemplo: exportar el interior y la cubierta, abrir el preflight y corregir imágenes de baja resolución. Cuesta que cada imprenta pide especificaciones propias, que hay que consultar con ella. Se conecta con Pruebas de color y ploteado y con Dossier de producción.
 
-**Evidencia:** PDF/X de interior y cubierta con informe de verificación previa. · [Abrir la clase →](../classes/0451/README.md)
+**Evidencia:** PDF/X de interior y cubierta con informe de verificación previa. · [Abrir la clase →](../classes/20/17/README.md)
 
 ### 18. Archivos digitales: EPUB y PDF
 
 ¿Qué cambia cuando el libro se entrega como archivo digital? La clase compara el EPUB, que se adapta a la pantalla del lector, con el PDF, que conserva la página fija, y señala qué contenidos se ajustan mal en cada uno. Un ejemplo: un libro con tablas anchas que se lee bien en PDF pero se rompe en EPUB. Cuesta pensar el libro como estructura y no como página. Se conecta con Archivos digitales y con la parte 26, Digital publishing, EPUB y accesibilidad, y con Software y producción editorial en la parte 24.
 
-**Evidencia:** EPUB y PDF del mismo capítulo con notas de diferencias y problemas. · [Abrir la clase →](../classes/0452/README.md)
+**Evidencia:** EPUB y PDF del mismo capítulo con notas de diferencias y problemas. · [Abrir la clase →](../classes/20/18/README.md)
 
 ### 19. Ficha del libro y metadatos
 
 ¿Qué datos describen el libro para librerías, bibliotecas y buscadores? La clase reúne título, subtítulo, autoría, sinopsis, palabras clave, categorías, idioma, formato, precio y fecha, y explica cómo la ficha alimenta catálogos y tiendas. Un ejemplo: una sinopsis que usa los términos que un lector buscaría y no solo el tono del libro. Cuesta mantener los datos idénticos en todos los canales. Se conecta con ISBN y depósito legal y con la parte 27, Metadatos, identificadores y descubribilidad.
 
-**Evidencia:** Ficha completa del libro con sinopsis, categorías y palabras clave. · [Abrir la clase →](../classes/0453/README.md)
+**Evidencia:** Ficha completa del libro con sinopsis, categorías y palabras clave. · [Abrir la clase →](../classes/20/19/README.md)
 
 ### 20. ISBN y depósito legal
 
 ¿Qué identifica a un libro y qué obligaciones administrativas lo acompañan? La clase explica el ISBN como identificador por edición y formato, y el depósito legal como trámite de algunos países que exige entregar ejemplares. Un ejemplo: el mismo título en tapa blanda y en EPUB lleva identificadores distintos. Cuesta recordar que las reglas varían por país y por sistema; hay que consultar a la agencia nacional del ISBN y a la autoridad de depósito correspondientes. Se conecta con Páginas preliminares: portada, legales, dedicatoria y con la parte 27, Metadatos, identificadores y descubribilidad.
 
-**Evidencia:** Registro de identificadores y trámites con fechas, responsables y país aplicable. · [Abrir la clase →](../classes/0454/README.md)
+**Evidencia:** Registro de identificadores y trámites con fechas, responsables y país aplicable. · [Abrir la clase →](../classes/20/20/README.md)
 
 ### 21. Dossier de producción
 
 ¿Cómo se reúne en un solo documento todo lo necesario para producir el libro? La clase organiza especificaciones, archivos finales, contactos, calendario, costes y responsables, de forma que otra persona pueda continuar sin preguntarte nada. Un ejemplo: un dossier que permite reimprimir tres años después con el mismo papel y las mismas fuentes. Cuesta documentar mientras se trabaja y no al final. Se conecta con Originales para imprenta: PDF/X, con Calendario de producción de la parte 21 y con la plantilla de dossier del repositorio.
 
-**Evidencia:** Dossier de producción completo con especificaciones, archivos y calendario. · [Abrir la clase →](../classes/0455/README.md)
+**Evidencia:** Dossier de producción completo con especificaciones, archivos y calendario. · [Abrir la clase →](../classes/20/21/README.md)
 
 ### 22. Lista de verificación final antes de publicar
 
 ¿Qué se comprueba antes de dar el libro por terminado? La clase construye una lista con controles de texto, maqueta, imágenes, archivos, metadatos, legales y entrega, y establece quién firma cada punto. Un ejemplo: detectar que la página de derechos conserva un ISBN de una edición anterior. Cuesta tolerar la repetición de revisar lo que ya parece correcto. Se conecta con Dossier de producción, con ISBN y depósito legal y con la parte 19, Corrección y edición profesional, para la revisión final del texto.
 
-**Evidencia:** Lista de verificación firmada con fecha, versión y responsable de cada control. · [Abrir la clase →](../classes/0456/README.md)
+**Evidencia:** Lista de verificación firmada con fecha, versión y responsable de cada control. · [Abrir la clase →](../classes/20/22/README.md)
 
 ### 23. Proyecto: maqueta completa de un libro
 
 Esta clase integra todo el bloque. Se entrega una maqueta completa de un libro breve, de unas treinta o cuarenta páginas: preliminares, cuerpo con jerarquía tipográfica, notas, bibliografía, cubierta con lomo, PDF de interior, ficha de metadatos, dossier y lista de verificación. Criterio de aceptación: todos los elementos presentes y coherentes entre sí, medidas correctas, archivos que abren sin errores y decisiones justificadas por escrito. Lo que suele costar es la coherencia entre piezas. Reúne los contenidos de Anatomía del libro: partes y paratextos hasta Lista de verificación final antes de publicar.
 
-**Evidencia:** Maqueta completa con PDF, cubierta, ficha, dossier, lista de verificación y declaración de IA. · [Abrir la clase →](../classes/0457/README.md)
+**Evidencia:** Maqueta completa con PDF, cubierta, ficha, dossier, lista de verificación y declaración de IA. · [Abrir la clase →](../classes/20/23/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

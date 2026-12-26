@@ -65,24 +65,24 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0381 · Fundamentos de la oratoria](../classes/0381/README.md) | Un discurso de tres minutos grabado y una autoevaluación con tres fortalezas y tres mejoras. | ✅ desarrollada |
-| 2 | [0382 · Voz, respiración y dicción](../classes/0382/README.md) | Grabación de un texto de un minuto con ejercicio de respiración y registro de pausas marcadas. | ✅ desarrollada |
-| 3 | [0383 · Estructura de un discurso](../classes/0383/README.md) | Guion de discurso con apertura, tres puntos, cierre y tiempo estimado por sección. | ✅ desarrollada |
-| 4 | [0384 · Retórica clásica: inventio, dispositio, elocutio](../classes/0384/README.md) | Plan de un discurso dividido en inventio, dispositio y elocutio, con una nota por cada etapa. | ✅ desarrollada |
-| 5 | [0385 · Argumentación oral y refutación](../classes/0385/README.md) | Esquema de un argumento oral con una objeción prevista y su respuesta, ensayado ante otra persona. | ✅ desarrollada |
-| 6 | [0386 · Presentación de libros y lecturas públicas](../classes/0386/README.md) | Guion de una presentación de 20 minutos con fragmento elegido y plan de preguntas del público. | ✅ desarrollada |
-| 7 | [0387 · Hablar ante cámara y micrófono](../classes/0387/README.md) | Un video de un minuto y una grabación de audio del mismo texto, con comparación de ambos. | ✅ desarrollada |
-| 8 | [0388 · Gestión del nervio escénico](../classes/0388/README.md) | Protocolo personal de preparación de cinco pasos y registro de dos exposiciones aplicándolo. | ✅ desarrollada |
-| 9 | [0389 · Debate y moderación](../classes/0389/README.md) | Guía de moderación con reglas, tiempos, preguntas de arranque y plan para un invitado que acapara. | ✅ desarrollada |
-| 10 | [0390 · Storytelling oral](../classes/0390/README.md) | Relato oral de cinco minutos con esquema de escenas y grabación comentada. | ✅ desarrollada |
-| 11 | [0391 · Preparar una entrevista](../classes/0391/README.md) | Dossier previo con objetivo, ficha biográfica, guía de temas y plan técnico. | ✅ desarrollada |
-| 12 | [0392 · Tipos de pregunta y escucha en entrevista](../classes/0392/README.md) | Lote de 20 preguntas clasificadas por tipo y una grabación de práctica con repreguntas marcadas. | ✅ desarrollada |
-| 13 | [0393 · Entrevistar a autores](../classes/0393/README.md) | Guía de entrevista a un autor real con preguntas basadas en pasajes concretos de su obra. | ✅ desarrollada |
-| 14 | [0394 · Ser entrevistado: mensajes y límites](../classes/0394/README.md) | Hoja de mensajes clave con tres ejemplos y respuestas ensayadas a cinco preguntas difíciles. | ✅ desarrollada |
-| 15 | [0395 · Entrevista radial, podcast y televisiva](../classes/0395/README.md) | Tres guiones de la misma entrevista adaptados a radio, podcast y televisión, con tiempos. | ✅ desarrollada |
-| 16 | [0396 · Transcribir y editar una entrevista](../classes/0396/README.md) | Transcripción completa, versión editada y registro de cambios con minutos del audio. | ✅ desarrollada |
-| 17 | [0397 · Ética de la entrevista: consentimiento y citas](../classes/0397/README.md) | Formulario de consentimiento adaptado y lista de acuerdos con el entrevistado antes de publicar. | ✅ desarrollada |
-| 18 | [0398 · Proyecto: entrevista publicada con dossier](../classes/0398/README.md) | Entrevista publicada y dossier completo con consentimiento, transcripción, edición y declaración de procedencia. | ✅ desarrollada |
+| 1 | [18.01 · Fundamentos de la oratoria](../classes/18/01/README.md) | Un discurso de tres minutos grabado y una autoevaluación con tres fortalezas y tres mejoras. | ✅ desarrollada |
+| 2 | [18.02 · Voz, respiración y dicción](../classes/18/02/README.md) | Grabación de un texto de un minuto con ejercicio de respiración y registro de pausas marcadas. | ✅ desarrollada |
+| 3 | [18.03 · Estructura de un discurso](../classes/18/03/README.md) | Guion de discurso con apertura, tres puntos, cierre y tiempo estimado por sección. | ✅ desarrollada |
+| 4 | [18.04 · Retórica clásica: inventio, dispositio, elocutio](../classes/18/04/README.md) | Plan de un discurso dividido en inventio, dispositio y elocutio, con una nota por cada etapa. | ✅ desarrollada |
+| 5 | [18.05 · Argumentación oral y refutación](../classes/18/05/README.md) | Esquema de un argumento oral con una objeción prevista y su respuesta, ensayado ante otra persona. | ✅ desarrollada |
+| 6 | [18.06 · Presentación de libros y lecturas públicas](../classes/18/06/README.md) | Guion de una presentación de 20 minutos con fragmento elegido y plan de preguntas del público. | ✅ desarrollada |
+| 7 | [18.07 · Hablar ante cámara y micrófono](../classes/18/07/README.md) | Un video de un minuto y una grabación de audio del mismo texto, con comparación de ambos. | ✅ desarrollada |
+| 8 | [18.08 · Gestión del nervio escénico](../classes/18/08/README.md) | Protocolo personal de preparación de cinco pasos y registro de dos exposiciones aplicándolo. | ✅ desarrollada |
+| 9 | [18.09 · Debate y moderación](../classes/18/09/README.md) | Guía de moderación con reglas, tiempos, preguntas de arranque y plan para un invitado que acapara. | ✅ desarrollada |
+| 10 | [18.10 · Storytelling oral](../classes/18/10/README.md) | Relato oral de cinco minutos con esquema de escenas y grabación comentada. | ✅ desarrollada |
+| 11 | [18.11 · Preparar una entrevista](../classes/18/11/README.md) | Dossier previo con objetivo, ficha biográfica, guía de temas y plan técnico. | ✅ desarrollada |
+| 12 | [18.12 · Tipos de pregunta y escucha en entrevista](../classes/18/12/README.md) | Lote de 20 preguntas clasificadas por tipo y una grabación de práctica con repreguntas marcadas. | ✅ desarrollada |
+| 13 | [18.13 · Entrevistar a autores](../classes/18/13/README.md) | Guía de entrevista a un autor real con preguntas basadas en pasajes concretos de su obra. | ✅ desarrollada |
+| 14 | [18.14 · Ser entrevistado: mensajes y límites](../classes/18/14/README.md) | Hoja de mensajes clave con tres ejemplos y respuestas ensayadas a cinco preguntas difíciles. | ✅ desarrollada |
+| 15 | [18.15 · Entrevista radial, podcast y televisiva](../classes/18/15/README.md) | Tres guiones de la misma entrevista adaptados a radio, podcast y televisión, con tiempos. | ✅ desarrollada |
+| 16 | [18.16 · Transcribir y editar una entrevista](../classes/18/16/README.md) | Transcripción completa, versión editada y registro de cambios con minutos del audio. | ✅ desarrollada |
+| 17 | [18.17 · Ética de la entrevista: consentimiento y citas](../classes/18/17/README.md) | Formulario de consentimiento adaptado y lista de acuerdos con el entrevistado antes de publicar. | ✅ desarrollada |
+| 18 | [18.18 · Proyecto: entrevista publicada con dossier](../classes/18/18/README.md) | Entrevista publicada y dossier completo con consentimiento, transcripción, edición y declaración de procedencia. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
@@ -92,109 +92,109 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 Responde a qué es hablar bien en público y qué lo distingue de hablar en una conversación. La oratoria combina contenido, organización, voz y presencia para lograr que un auditorio entienda y recuerde. Ejemplo: presentar en tres minutos un libro a un público que no lo conoce. Lo que suele costar es aceptar que se trata de una destreza entrenable, no de un talento innato. Esta clase prepara todo el bloque y se conecta con Fundamentos de escritura, porque el discurso nace de ideas bien ordenadas.
 
-**Evidencia:** Un discurso de tres minutos grabado y una autoevaluación con tres fortalezas y tres mejoras. · [Abrir la clase →](../classes/0381/README.md)
+**Evidencia:** Un discurso de tres minutos grabado y una autoevaluación con tres fortalezas y tres mejoras. · [Abrir la clase →](../classes/18/01/README.md)
 
 ### 02. Voz, respiración y dicción
 
 Responde a cómo usar el cuerpo para que la voz se oiga, se entienda y no se canse. Se trabaja la respiración abdominal, el volumen, el ritmo, las pausas y la articulación. Ejemplo: leer un párrafo variando velocidad y pausas para ver cómo cambia su sentido. Cuesta el hábito de hablar muy rápido o con la voz tensa. Se vincula con Gestión del nervio escénico, porque respirar es la primera herramienta para calmarse, y con Audiolibro y oralidad.
 
-**Evidencia:** Grabación de un texto de un minuto con ejercicio de respiración y registro de pausas marcadas. · [Abrir la clase →](../classes/0382/README.md)
+**Evidencia:** Grabación de un texto de un minuto con ejercicio de respiración y registro de pausas marcadas. · [Abrir la clase →](../classes/18/02/README.md)
 
 ### 03. Estructura de un discurso
 
 Responde a cómo ordenar lo que se dice para que el público no se pierda. Un discurso suele tener apertura que capta, desarrollo con pocos puntos claros y cierre que deja una idea memorable. Ejemplo: abrir con una pregunta, desarrollar tres razones y cerrar con una imagen. Cuesta decir menos: cada punto extra compite con los demás. Se apoya en Tesis, argumento y estructura de Artículos, ensayo y no ficción y prepara Retórica clásica: inventio, dispositio, elocutio.
 
-**Evidencia:** Guion de discurso con apertura, tres puntos, cierre y tiempo estimado por sección. · [Abrir la clase →](../classes/0383/README.md)
+**Evidencia:** Guion de discurso con apertura, tres puntos, cierre y tiempo estimado por sección. · [Abrir la clase →](../classes/18/03/README.md)
 
 ### 04. Retórica clásica: inventio, dispositio, elocutio
 
 Responde a qué herramientas dejó la tradición antigua para preparar un discurso. Inventio es hallar qué decir; dispositio, ordenarlo; elocutio, expresarlo con el estilo adecuado. A ellas se suman la memoria y la acción, es decir, retener y pronunciar. Ejemplo: planificar un brindis recorriendo las tres primeras. Cuesta aplicarlo sin que suene artificial. Se conecta con Estructura de un discurso y con Argumentación oral y refutación, y con Crítica y teoría literaria.
 
-**Evidencia:** Plan de un discurso dividido en inventio, dispositio y elocutio, con una nota por cada etapa. · [Abrir la clase →](../classes/0384/README.md)
+**Evidencia:** Plan de un discurso dividido en inventio, dispositio y elocutio, con una nota por cada etapa. · [Abrir la clase →](../classes/18/04/README.md)
 
 ### 05. Argumentación oral y refutación
 
 Responde a cómo defender una idea en directo y cómo responder a quien la discute. Oralmente el argumento debe ser más simple y repetirse con claridad; la refutación atiende la objeción sin atacar a la persona. Ejemplo: defender que los libros digitales complementan a los impresos y responder a la objeción sobre la atención. Cuesta escuchar la objeción completa antes de responder. Se apoya en Tesis, argumento y estructura y prepara Debate y moderación.
 
-**Evidencia:** Esquema de un argumento oral con una objeción prevista y su respuesta, ensayado ante otra persona. · [Abrir la clase →](../classes/0385/README.md)
+**Evidencia:** Esquema de un argumento oral con una objeción prevista y su respuesta, ensayado ante otra persona. · [Abrir la clase →](../classes/18/05/README.md)
 
 ### 06. Presentación de libros y lecturas públicas
 
 Responde a cómo presentar una obra y leer fragmentos ante un público. Una presentación equilibra contexto, lectura breve y conversación. Ejemplo: abrir con la historia del libro, leer dos minutos y dejar tiempo para preguntas. Cuesta elegir el fragmento: debe funcionar oído, sin la página delante. Se conecta con Marketing del libro y comunidad y con Lectura dramatizada y recital de Escena, pantalla y producción de obras. Se cuida el tiempo y la logística de la sala.
 
-**Evidencia:** Guion de una presentación de 20 minutos con fragmento elegido y plan de preguntas del público. · [Abrir la clase →](../classes/0386/README.md)
+**Evidencia:** Guion de una presentación de 20 minutos con fragmento elegido y plan de preguntas del público. · [Abrir la clase →](../classes/18/06/README.md)
 
 ### 07. Hablar ante cámara y micrófono
 
 Responde a cómo cambia el habla cuando no hay público presente sino un aparato. Ante el micrófono la voz es lo único que llega, así que se cuida la cercanía y el ritmo; ante la cámara, además, cuentan la mirada, el encuadre y el gesto. Ejemplo: grabar un anuncio de libro de 60 segundos mirando al lente. Cuesta hablar con naturalidad a un objeto. Se relaciona con Entrevista radial, podcast y televisiva y con Actuación para cámara de Escena, pantalla y producción de obras.
 
-**Evidencia:** Un video de un minuto y una grabación de audio del mismo texto, con comparación de ambos. · [Abrir la clase →](../classes/0387/README.md)
+**Evidencia:** Un video de un minuto y una grabación de audio del mismo texto, con comparación de ambos. · [Abrir la clase →](../classes/18/07/README.md)
 
 ### 08. Gestión del nervio escénico
 
 Responde a cómo convivir con el miedo a hablar en público. El nervio es una reacción normal que se puede encauzar: preparación sólida, respiración, calentamiento corporal y una apertura memorizada. Ejemplo: practicar los primeros treinta segundos hasta que salgan solos. Lo difícil es creer que el público percibe todo lo que tú sientes, cuando suele notar mucho menos. No sustituye la atención profesional si la ansiedad es intensa. Se une a Voz, respiración y dicción.
 
-**Evidencia:** Protocolo personal de preparación de cinco pasos y registro de dos exposiciones aplicándolo. · [Abrir la clase →](../classes/0388/README.md)
+**Evidencia:** Protocolo personal de preparación de cinco pasos y registro de dos exposiciones aplicándolo. · [Abrir la clase →](../classes/18/08/README.md)
 
 ### 09. Debate y moderación
 
 Responde a cómo participar en una discusión organizada y cómo conducirla. El debate exige tiempos, turnos y respeto a las reglas; el moderador cuida el ritmo, equilibra las intervenciones y devuelve el foco. Ejemplo: moderar un panel sobre autopublicación con tres invitados y preguntas del público. Cuesta intervenir sin imponer opinión. Se apoya en Argumentación oral y refutación y se conecta con Artículo de opinión y con Entrevistar a autores.
 
-**Evidencia:** Guía de moderación con reglas, tiempos, preguntas de arranque y plan para un invitado que acapara. · [Abrir la clase →](../classes/0389/README.md)
+**Evidencia:** Guía de moderación con reglas, tiempos, preguntas de arranque y plan para un invitado que acapara. · [Abrir la clase →](../classes/18/09/README.md)
 
 ### 10. Storytelling oral
 
 Responde a cómo contar una historia para que se escuche y se recuerde. La narración oral necesita imágenes concretas, un conflicto claro, repeticiones útiles y un ritmo que respete la respiración del público. Ejemplo: contar en cinco minutos cómo un libro llegó a una persona. Cuesta usar el cuerpo y las pausas sin recitar de memoria. Se vincula con Narrativa, storytelling y personajes y con Audiolibro y oralidad.
 
-**Evidencia:** Relato oral de cinco minutos con esquema de escenas y grabación comentada. · [Abrir la clase →](../classes/0390/README.md)
+**Evidencia:** Relato oral de cinco minutos con esquema de escenas y grabación comentada. · [Abrir la clase →](../classes/18/10/README.md)
 
 ### 11. Preparar una entrevista
 
 Responde a cómo llegar a una conversación sabiendo qué buscas. Se define el propósito, se investiga a la persona y su obra, se redacta una guía de temas y se organizan lo técnico y lo logístico. Ejemplo: preparar una entrevista a una traductora leyendo sus libros y artículos previos. Cuesta investigar lo justo y no convertir la guía en un guion rígido. Se apoya en Investigación y documentación y prepara Tipos de pregunta y escucha en entrevista.
 
-**Evidencia:** Dossier previo con objetivo, ficha biográfica, guía de temas y plan técnico. · [Abrir la clase →](../classes/0391/README.md)
+**Evidencia:** Dossier previo con objetivo, ficha biográfica, guía de temas y plan técnico. · [Abrir la clase →](../classes/18/11/README.md)
 
 ### 12. Tipos de pregunta y escucha en entrevista
 
 Responde a qué preguntar y cómo oír lo que contestan. Las preguntas abiertas generan relato, las cerradas confirman datos, las de seguimiento profundizan. Escuchar es notar lo que se dice, lo que se evita y lo que merece repreguntarse. Ejemplo: tras «fue difícil», preguntar «¿qué fue lo más difícil?». Cuesta soltar la guía para seguir lo que aparece. Se conecta con Fundamentos de lectura y escucha y con Entrevistar a autores.
 
-**Evidencia:** Lote de 20 preguntas clasificadas por tipo y una grabación de práctica con repreguntas marcadas. · [Abrir la clase →](../classes/0392/README.md)
+**Evidencia:** Lote de 20 preguntas clasificadas por tipo y una grabación de práctica con repreguntas marcadas. · [Abrir la clase →](../classes/18/12/README.md)
 
 ### 13. Entrevistar a autores
 
 Responde a cómo conversar sobre una obra con quien la escribió. Se necesita haber leído el libro, evitar preguntas obvias y buscar el proceso, las decisiones y los dilemas. Ejemplo: preguntar por qué una novela elige un narrador en segunda persona. Cuesta no hablar más que el entrevistado ni caer en el elogio automático. Se vincula con Reseña de libro, Presentación de libros y lecturas públicas y Autor profesional y negocio.
 
-**Evidencia:** Guía de entrevista a un autor real con preguntas basadas en pasajes concretos de su obra. · [Abrir la clase →](../classes/0393/README.md)
+**Evidencia:** Guía de entrevista a un autor real con preguntas basadas en pasajes concretos de su obra. · [Abrir la clase →](../classes/18/13/README.md)
 
 ### 14. Ser entrevistado: mensajes y límites
 
 Responde a cómo hablar de uno mismo y de su obra con claridad y sin perder el control. Se preparan dos o tres mensajes clave, ejemplos concretos y formas de responder lo que no se quiere contestar. Ejemplo: redirigir con honestidad una pregunta sobre otra persona. Cuesta distinguir entre dirigir la conversación y evadirla. Se relaciona con Marketing del libro y comunidad y con Ética de la entrevista: consentimiento y citas, donde se aclara qué se puede pactar.
 
-**Evidencia:** Hoja de mensajes clave con tres ejemplos y respuestas ensayadas a cinco preguntas difíciles. · [Abrir la clase →](../classes/0394/README.md)
+**Evidencia:** Hoja de mensajes clave con tres ejemplos y respuestas ensayadas a cinco preguntas difíciles. · [Abrir la clase →](../classes/18/14/README.md)
 
 ### 15. Entrevista radial, podcast y televisiva
 
 Responde a cómo se adapta la entrevista a cada medio. En radio y podcast el oído lo es todo y las respuestas deben ser claras y breves; en televisión además se cuida la imagen y el tiempo. Ejemplo: preparar tres versiones de la misma pregunta para formatos de duración distinta. Cuesta ajustar el ritmo al tiempo disponible. Se conecta con Hablar ante cámara y micrófono, con Producción de podcast y audiodrama de Escena, pantalla y producción de obras y con Audiolibro y oralidad.
 
-**Evidencia:** Tres guiones de la misma entrevista adaptados a radio, podcast y televisión, con tiempos. · [Abrir la clase →](../classes/0395/README.md)
+**Evidencia:** Tres guiones de la misma entrevista adaptados a radio, podcast y televisión, con tiempos. · [Abrir la clase →](../classes/18/15/README.md)
 
 ### 16. Transcribir y editar una entrevista
 
 Responde a cómo convertir una conversación hablada en un texto legible y fiel. Se transcribe con exactitud, se decide el nivel de limpieza, se reordena sin cambiar el sentido y se verifica contra el audio. Ejemplo: eliminar muletillas y repeticiones pero conservar una duda significativa. Cuesta editar sin manipular. Se conecta con Corrección y edición profesional, con Edición de no ficción: verificación y estructura y con Ética de la entrevista: consentimiento y citas. Declara el uso de IA en la transcripción.
 
-**Evidencia:** Transcripción completa, versión editada y registro de cambios con minutos del audio. · [Abrir la clase →](../classes/0396/README.md)
+**Evidencia:** Transcripción completa, versión editada y registro de cambios con minutos del audio. · [Abrir la clase →](../classes/18/16/README.md)
 
 ### 17. Ética de la entrevista: consentimiento y citas
 
 Responde a qué se debe a la persona entrevistada. Se informa el propósito y el uso, se obtiene consentimiento, se respetan los acuerdos sobre lo que se publica y se citan sus palabras con fidelidad. Ejemplo: enviar al entrevistado las citas textuales para su verificación factual cuando se haya acordado. Cuesta equilibrar independencia y cortesía. Las reglas legales varían por país y por medio; consúltalas, esto no es asesoría legal. Se vincula con Propiedad intelectual y derechos y con Ética, sostenibilidad y responsabilidad editorial.
 
-**Evidencia:** Formulario de consentimiento adaptado y lista de acuerdos con el entrevistado antes de publicar. · [Abrir la clase →](../classes/0397/README.md)
+**Evidencia:** Formulario de consentimiento adaptado y lista de acuerdos con el entrevistado antes de publicar. · [Abrir la clase →](../classes/18/17/README.md)
 
 ### 18. Proyecto: entrevista publicada con dossier
 
 Es la clase que reúne el bloque. Entregas una entrevista a una persona real, publicada en un medio o formato propio, con su dossier: objetivo, investigación previa, guía de preguntas, consentimiento firmado, grabación, transcripción, versión editada y registro de cambios. Criterio de aceptación: cada cita publicada debe coincidir con el audio y el entrevistado debe haber conocido el uso previsto. Se declara cualquier uso de IA. Retoma todo el bloque, desde preparar hasta publicar con ética.
 
-**Evidencia:** Entrevista publicada y dossier completo con consentimiento, transcripción, edición y declaración de procedencia. · [Abrir la clase →](../classes/0398/README.md)
+**Evidencia:** Entrevista publicada y dossier completo con consentimiento, transcripción, edición y declaración de procedencia. · [Abrir la clase →](../classes/18/18/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

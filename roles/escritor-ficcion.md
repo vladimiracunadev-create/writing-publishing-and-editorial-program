@@ -44,13 +44,13 @@ Existen variantes con exigencias distintas. En el circuito de editoriales grande
 ## 📦 Entregables y evidencias
 
 - Premisa y propuesta de una página, con logline y público objetivo.
-- Sinopsis y escaleta de la obra (ver clase [0158](../classes/0158/README.md)).
+- Sinopsis y escaleta de la obra (ver clase [07.34](../classes/07/34/README.md)).
 - Biblia de la obra: personajes, cronología, geografía, reglas del mundo, glosario de nombres.
 - Manuscrito completo con control de versiones y carpeta de revisión.
 - Muestra de 30 páginas o primeros capítulos, con carta de presentación y sinopsis para agentes o editoriales.
 - Cuentos o relatos publicados en revistas, antologías o plataformas.
 - Registro de rechazos, respuestas y aprendizajes asociados.
-- Portafolio profesional del escritor (ver clase [1070](../classes/1070/README.md)).
+- Portafolio profesional del escritor (ver clase [49.04](../classes/49/04/README.md)).
 - Documentación de fuentes cuando la novela requiere investigación.
 
 ## 🧩 Competencias y herramientas
@@ -87,33 +87,33 @@ Existen variantes con exigencias distintas. En el circuito de editoriales grande
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 06 · Oficio de escribir](../classes/0099/README.md)**
-  - [0099 · Idea, premisa y propuesta](../classes/0099/README.md)
-  - [0104 · Diálogo: función, ritmo y subtexto](../classes/0104/README.md)
-  - [0106 · Punto de vista y distancia narrativa](../classes/0106/README.md)
-  - [0117 · Revisión por capas: estructura, escena, frase](../classes/0117/README.md)
-  - [0123 · Proyecto: capítulo pulido](../classes/0123/README.md)
-- **[Parte 07 · Narrativa, storytelling y personajes](../classes/0125/README.md)**
-  - [0126 · Estructura en tres actos](../classes/0126/README.md)
-  - [0133 · Personaje: deseo, necesidad y miedo](../classes/0133/README.md)
-  - [0145 · Narrador fiable y no fiable](../classes/0145/README.md)
-  - [0149 · Final: cierre, final abierto y resonancia](../classes/0149/README.md)
-  - [0158 · Proyecto: sinopsis y escaleta de una novela](../classes/0158/README.md)
-- **[Parte 08 · Géneros y tipos de libros](../classes/0159/README.md)**
-  - [0159 · Qué es un género y cómo se negocia](../classes/0159/README.md)
-  - [0160 · Novela realista y literaria](../classes/0160/README.md)
-  - [0166 · Fantasía](../classes/0166/README.md)
-  - [0176 · Cuento y antología](../classes/0176/README.md)
-- **[Parte 13 · Autores, obras y escuelas](../classes/0270/README.md)**
-  - [0270 · Cómo estudiar a un autor sin copiarlo](../classes/0270/README.md)
-  - [0271 · Canon, canonicidad y debates sobre el canon](../classes/0271/README.md)
-  - [0302 · Proyecto: ficha de autor con lectura guiada](../classes/0302/README.md)
-- **[Parte 17 · Escritura avanzada y voz propia](../classes/0363/README.md)**
-  - [0363 · Qué es la voz y cómo se encuentra](../classes/0363/README.md)
-  - [0367 · Escribir un libro de principio a fin](../classes/0367/README.md)
-  - [0374 · Revisión profunda del manuscrito](../classes/0374/README.md)
-  - [0377 · Cómo leer y usar una devolución editorial](../classes/0377/README.md)
-  - [0380 · Proyecto: manuscrito de 30 páginas con carpeta de revisión](../classes/0380/README.md)
+- **[Parte 06 · Oficio de escribir](../classes/06/01/README.md)**
+  - [06.01 · Idea, premisa y propuesta](../classes/06/01/README.md)
+  - [06.06 · Diálogo: función, ritmo y subtexto](../classes/06/06/README.md)
+  - [06.08 · Punto de vista y distancia narrativa](../classes/06/08/README.md)
+  - [06.19 · Revisión por capas: estructura, escena, frase](../classes/06/19/README.md)
+  - [06.25 · Proyecto: capítulo pulido](../classes/06/25/README.md)
+- **[Parte 07 · Narrativa, storytelling y personajes](../classes/07/01/README.md)**
+  - [07.02 · Estructura en tres actos](../classes/07/02/README.md)
+  - [07.09 · Personaje: deseo, necesidad y miedo](../classes/07/09/README.md)
+  - [07.21 · Narrador fiable y no fiable](../classes/07/21/README.md)
+  - [07.25 · Final: cierre, final abierto y resonancia](../classes/07/25/README.md)
+  - [07.34 · Proyecto: sinopsis y escaleta de una novela](../classes/07/34/README.md)
+- **[Parte 08 · Géneros y tipos de libros](../classes/08/01/README.md)**
+  - [08.01 · Qué es un género y cómo se negocia](../classes/08/01/README.md)
+  - [08.02 · Novela realista y literaria](../classes/08/02/README.md)
+  - [08.08 · Fantasía](../classes/08/08/README.md)
+  - [08.18 · Cuento y antología](../classes/08/18/README.md)
+- **[Parte 13 · Autores, obras y escuelas](../classes/13/01/README.md)**
+  - [13.01 · Cómo estudiar a un autor sin copiarlo](../classes/13/01/README.md)
+  - [13.02 · Canon, canonicidad y debates sobre el canon](../classes/13/02/README.md)
+  - [13.33 · Proyecto: ficha de autor con lectura guiada](../classes/13/33/README.md)
+- **[Parte 17 · Escritura avanzada y voz propia](../classes/17/01/README.md)**
+  - [17.01 · Qué es la voz y cómo se encuentra](../classes/17/01/README.md)
+  - [17.05 · Escribir un libro de principio a fin](../classes/17/05/README.md)
+  - [17.12 · Revisión profunda del manuscrito](../classes/17/12/README.md)
+  - [17.15 · Cómo leer y usar una devolución editorial](../classes/17/15/README.md)
+  - [17.18 · Proyecto: manuscrito de 30 páginas con carpeta de revisión](../classes/17/18/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -128,20 +128,20 @@ Existen variantes con exigencias distintas. En el circuito de editoriales grande
 
 - **Modalidades:** trabajo autónomo, a menudo remoto y por proyecto; ritmo definido por contratos de entrega y por la propia disciplina.
 - **Remuneración:** regalías sobre ventas (porcentaje del precio de venta o del ingreso neto), anticipos a cuenta de regalías, premios, becas y fondos concursables, pagos por talleres y charlas, derechos subsidiarios (traducción, audio, adaptación).
-- **Contratación:** contrato de edición con cláusulas de cesión, plazo, territorio, reversión y liquidación; revisión de cada cláusula antes de firmar (ver clases [0491](../classes/0491/README.md) y [0801](../classes/0801/README.md)).
+- **Contratación:** contrato de edición con cláusulas de cesión, plazo, territorio, reversión y liquidación; revisión de cada cláusula antes de firmar (ver clases [22.06](../classes/22/06/README.md) y [36.06](../classes/36/06/README.md)).
 - **Fiscalidad:** la forma de emitir boletas u honorarios depende del país; conviene asesoría contable.
 - **No hay garantía de ingreso:** la mayoría de las obras no sostiene por sí sola una vida profesional.
 
 ## ⚠️ Errores frecuentes, riesgos éticos y legales
 
 - Enviar manuscritos sin terminar o sin revisar; no respetar las bases de la convocatoria.
-- Confundir influencia con plagio: ver [0809 · Plagio, apropiación e inspiración](../classes/0809/README.md) y [0029 · Ética básica: autoría, citas y plagio](../classes/0029/README.md).
-- Retratar a personas reales reconocibles sin cautela; riesgo de difamación o de afectar la privacidad ([0815](../classes/0815/README.md)).
-- Representar culturas, identidades o comunidades sin documentación ni lectura sensible ([1056](../classes/1056/README.md)).
+- Confundir influencia con plagio: ver [36.14 · Plagio, apropiación e inspiración](../classes/36/14/README.md) y [02.15 · Ética básica: autoría, citas y plagio](../classes/02/15/README.md).
+- Retratar a personas reales reconocibles sin cautela; riesgo de difamación o de afectar la privacidad ([36.20](../classes/36/20/README.md)).
+- Representar culturas, identidades o comunidades sin documentación ni lectura sensible ([48.04](../classes/48/04/README.md)).
 - Firmar contratos sin entender cesión de derechos, exclusividad ni opciones sobre obras futuras.
-- Uso de IA sin transparencia o con material de procedencia dudosa ([1060](../classes/1060/README.md)).
+- Uso de IA sin transparencia o con material de procedencia dudosa ([48.08](../classes/48/08/README.md)).
 - Pagar a servicios que prometen "publicación garantizada" sin evaluar su modelo.
-- Descuidar la salud y la sostenibilidad del trabajo creativo ([0504](../classes/0504/README.md)).
+- Descuidar la salud y la sostenibilidad del trabajo creativo ([22.19](../classes/22/19/README.md)).
 
 ## ✅ Señales de que estás listo/a
 

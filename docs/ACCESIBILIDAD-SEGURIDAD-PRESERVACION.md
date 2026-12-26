@@ -75,13 +75,13 @@
 
 Partes: [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md), [Parte 30 · Bibliotecología, catalogación y preservación](../partes/30-bibliotecologia-catalogacion-y-preservacion.md) y [Parte 32 · IA aplicada al ecosistema editorial](../partes/32-ia-aplicada-al-ecosistema-editorial.md).
 
-- [0558 · Copias de seguridad y gestión de archivos](../classes/0558/README.md)
-- [0595 · Estructura semántica y orden de lectura](../classes/0595/README.md)
-- [0598 · Metadatos de accesibilidad](../classes/0598/README.md)
-- [0688 · Preservación digital: formatos, migración y OAIS](../classes/0688/README.md)
-- [0727 · Voz sintética](../classes/0727/README.md)
-- [0731 · Copyright, procedencia y privacidad](../classes/0731/README.md)
-- [0739 · Seguridad y confidencialidad de manuscritos](../classes/0739/README.md)
+- [24.28 · Copias de seguridad y gestión de archivos](../classes/24/28/README.md)
+- [26.12 · Estructura semántica y orden de lectura](../classes/26/12/README.md)
+- [26.15 · Metadatos de accesibilidad](../classes/26/15/README.md)
+- [30.17 · Preservación digital: formatos, migración y OAIS](../classes/30/17/README.md)
+- [32.12 · Voz sintética](../classes/32/12/README.md)
+- [32.16 · Copyright, procedencia y privacidad](../classes/32/16/README.md)
+- [32.24 · Seguridad y confidencialidad de manuscritos](../classes/32/24/README.md)
 
 ## 👥 Roles relacionados
 

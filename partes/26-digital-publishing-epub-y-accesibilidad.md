@@ -62,28 +62,28 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0584 · Del libro físico al libro digital](../classes/0584/README.md) | Cuadro comparativo de un mismo capítulo en papel, PDF y EPUB con ventajas y límites. | 📝 ficha (por desarrollar) |
-| 2 | [0585 · EPUB: estructura y paquete](../classes/0585/README.md) | Diagrama anotado de un EPUB real con contenedor, manifiesto, spine y navegación. | 📝 ficha (por desarrollar) |
-| 3 | [0586 · EPUB reflowable y fixed layout](../classes/0586/README.md) | Criterio de decisión por tipo de libro con ejemplo de cada formato probado. | 📝 ficha (por desarrollar) |
-| 4 | [0587 · CSS para ebooks y compatibilidad en lectores](../classes/0587/README.md) | Hoja de estilo para ebook probada en tres lectores con tabla de diferencias. | 📝 ficha (por desarrollar) |
-| 5 | [0588 · Navegación, tabla de contenido y landmarks](../classes/0588/README.md) | Documento de navegación con tabla de contenido, landmarks y prueba de enlaces. | 📝 ficha (por desarrollar) |
-| 6 | [0589 · Imágenes, fuentes y multimedia en EPUB](../classes/0589/README.md) | EPUB con imágenes optimizadas, fuente incrustada con licencia y ficha de pesos. | 📝 ficha (por desarrollar) |
-| 7 | [0590 · Validación con EPUBCheck](../classes/0590/README.md) | Informe de EPUBCheck con errores clasificados, correcciones aplicadas y segunda validación. | 📝 ficha (por desarrollar) |
-| 8 | [0591 · Ebooks en Kindle y conversión](../classes/0591/README.md) | Registro de una conversión a Kindle con vista previa, diferencias y correcciones. | 📝 ficha (por desarrollar) |
-| 9 | [0592 · PDF accesible](../classes/0592/README.md) | PDF etiquetado con informe de comprobación de accesibilidad y correcciones registradas. | 📝 ficha (por desarrollar) |
-| 10 | [0593 · Accesibilidad: principios WCAG y EPUB Accessibility](../classes/0593/README.md) | Lista de comprobación de accesibilidad de un EPUB con criterios y evidencia de cada uno. | 📝 ficha (por desarrollar) |
-| 11 | [0594 · Texto alternativo y descripciones de imágenes](../classes/0594/README.md) | Conjunto de descripciones de diez imágenes de distinto tipo con criterio de cada una. | 📝 ficha (por desarrollar) |
-| 12 | [0595 · Estructura semántica y orden de lectura](../classes/0595/README.md) | Capítulo con semántica verificada y mapa de encabezados y orden de lectura. | 📝 ficha (por desarrollar) |
-| 13 | [0596 · Lectores de pantalla y pruebas con usuarios](../classes/0596/README.md) | Protocolo y resultados de una sesión de prueba con tareas, hallazgos y correcciones. | 📝 ficha (por desarrollar) |
-| 14 | [0597 · Dislexia, baja visión y otras necesidades](../classes/0597/README.md) | Guía de decisiones de diseño con necesidades, efecto y ajuste aplicado a un EPUB. | 📝 ficha (por desarrollar) |
-| 15 | [0598 · Metadatos de accesibilidad](../classes/0598/README.md) | Bloque de metadatos de accesibilidad completo y respaldado por pruebas. | 📝 ficha (por desarrollar) |
-| 16 | [0599 · Normativa de accesibilidad: European Accessibility Act y otras](../classes/0599/README.md) | Resumen de normas aplicables a un caso con fecha de consulta y fuente oficial. | 📝 ficha (por desarrollar) |
-| 17 | [0600 · Audiolibros accesibles y sincronización](../classes/0600/README.md) | Plan de un audiolibro accesible con formato, estructura, sincronización y pruebas. | 📝 ficha (por desarrollar) |
-| 18 | [0601 · Libros interactivos y enriquecidos](../classes/0601/README.md) | Prototipo de un elemento interactivo con alternativa accesible y pruebas en dos lectores. | 📝 ficha (por desarrollar) |
-| 19 | [0602 · DRM, marca de agua y protección](../classes/0602/README.md) | Análisis de pros y contras de tres modelos de protección para un título concreto. | 📝 ficha (por desarrollar) |
-| 20 | [0603 · Apps de lectura y plataformas de préstamo digital](../classes/0603/README.md) | Matriz de apps y plataformas con formatos admitidos, condiciones y pruebas realizadas. | 📝 ficha (por desarrollar) |
-| 21 | [0604 · Proyecto: EPUB3 accesible validado](../classes/0604/README.md) | EPUB3 validado con informe de pruebas, metadatos de accesibilidad y declaración de IA. | 📝 ficha (por desarrollar) |
-| 22 | [0605 · Auditoría de accesibilidad de un libro existente](../classes/0605/README.md) | Informe de auditoría con alcance, método, hallazgos con evidencia y plan priorizado. | 📝 ficha (por desarrollar) |
+| 1 | [26.01 · Del libro físico al libro digital](../classes/26/01/README.md) | Cuadro comparativo de un mismo capítulo en papel, PDF y EPUB con ventajas y límites. | 📝 ficha (por desarrollar) |
+| 2 | [26.02 · EPUB: estructura y paquete](../classes/26/02/README.md) | Diagrama anotado de un EPUB real con contenedor, manifiesto, spine y navegación. | 📝 ficha (por desarrollar) |
+| 3 | [26.03 · EPUB reflowable y fixed layout](../classes/26/03/README.md) | Criterio de decisión por tipo de libro con ejemplo de cada formato probado. | 📝 ficha (por desarrollar) |
+| 4 | [26.04 · CSS para ebooks y compatibilidad en lectores](../classes/26/04/README.md) | Hoja de estilo para ebook probada en tres lectores con tabla de diferencias. | 📝 ficha (por desarrollar) |
+| 5 | [26.05 · Navegación, tabla de contenido y landmarks](../classes/26/05/README.md) | Documento de navegación con tabla de contenido, landmarks y prueba de enlaces. | 📝 ficha (por desarrollar) |
+| 6 | [26.06 · Imágenes, fuentes y multimedia en EPUB](../classes/26/06/README.md) | EPUB con imágenes optimizadas, fuente incrustada con licencia y ficha de pesos. | 📝 ficha (por desarrollar) |
+| 7 | [26.07 · Validación con EPUBCheck](../classes/26/07/README.md) | Informe de EPUBCheck con errores clasificados, correcciones aplicadas y segunda validación. | 📝 ficha (por desarrollar) |
+| 8 | [26.08 · Ebooks en Kindle y conversión](../classes/26/08/README.md) | Registro de una conversión a Kindle con vista previa, diferencias y correcciones. | 📝 ficha (por desarrollar) |
+| 9 | [26.09 · PDF accesible](../classes/26/09/README.md) | PDF etiquetado con informe de comprobación de accesibilidad y correcciones registradas. | 📝 ficha (por desarrollar) |
+| 10 | [26.10 · Accesibilidad: principios WCAG y EPUB Accessibility](../classes/26/10/README.md) | Lista de comprobación de accesibilidad de un EPUB con criterios y evidencia de cada uno. | 📝 ficha (por desarrollar) |
+| 11 | [26.11 · Texto alternativo y descripciones de imágenes](../classes/26/11/README.md) | Conjunto de descripciones de diez imágenes de distinto tipo con criterio de cada una. | 📝 ficha (por desarrollar) |
+| 12 | [26.12 · Estructura semántica y orden de lectura](../classes/26/12/README.md) | Capítulo con semántica verificada y mapa de encabezados y orden de lectura. | 📝 ficha (por desarrollar) |
+| 13 | [26.13 · Lectores de pantalla y pruebas con usuarios](../classes/26/13/README.md) | Protocolo y resultados de una sesión de prueba con tareas, hallazgos y correcciones. | 📝 ficha (por desarrollar) |
+| 14 | [26.14 · Dislexia, baja visión y otras necesidades](../classes/26/14/README.md) | Guía de decisiones de diseño con necesidades, efecto y ajuste aplicado a un EPUB. | 📝 ficha (por desarrollar) |
+| 15 | [26.15 · Metadatos de accesibilidad](../classes/26/15/README.md) | Bloque de metadatos de accesibilidad completo y respaldado por pruebas. | 📝 ficha (por desarrollar) |
+| 16 | [26.16 · Normativa de accesibilidad: European Accessibility Act y otras](../classes/26/16/README.md) | Resumen de normas aplicables a un caso con fecha de consulta y fuente oficial. | 📝 ficha (por desarrollar) |
+| 17 | [26.17 · Audiolibros accesibles y sincronización](../classes/26/17/README.md) | Plan de un audiolibro accesible con formato, estructura, sincronización y pruebas. | 📝 ficha (por desarrollar) |
+| 18 | [26.18 · Libros interactivos y enriquecidos](../classes/26/18/README.md) | Prototipo de un elemento interactivo con alternativa accesible y pruebas en dos lectores. | 📝 ficha (por desarrollar) |
+| 19 | [26.19 · DRM, marca de agua y protección](../classes/26/19/README.md) | Análisis de pros y contras de tres modelos de protección para un título concreto. | 📝 ficha (por desarrollar) |
+| 20 | [26.20 · Apps de lectura y plataformas de préstamo digital](../classes/26/20/README.md) | Matriz de apps y plataformas con formatos admitidos, condiciones y pruebas realizadas. | 📝 ficha (por desarrollar) |
+| 21 | [26.21 · Proyecto: EPUB3 accesible validado](../classes/26/21/README.md) | EPUB3 validado con informe de pruebas, metadatos de accesibilidad y declaración de IA. | 📝 ficha (por desarrollar) |
+| 22 | [26.22 · Auditoría de accesibilidad de un libro existente](../classes/26/22/README.md) | Informe de auditoría con alcance, método, hallazgos con evidencia y plan priorizado. | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -93,133 +93,133 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Qué cambia cuando un libro deja de ser una página fija? La clase compara papel, PDF y EPUB: paginación frente a flujo, control del autor frente a control del lector, tipografía ajustable, búsqueda y enlaces. Un ejemplo: una novela cuyo diseño depende de números de página que no existen en un lector que cambia el tamaño de letra. Cuesta aceptar que el autor deja de controlar el aspecto exacto. Se conecta con Archivos digitales: EPUB y PDF, de la parte 20, con EPUB: estructura y paquete y con Accesibilidad: principios WCAG y EPUB Accessibility.
 
-**Evidencia:** Cuadro comparativo de un mismo capítulo en papel, PDF y EPUB con ventajas y límites. · [Abrir la clase →](../classes/0584/README.md)
+**Evidencia:** Cuadro comparativo de un mismo capítulo en papel, PDF y EPUB con ventajas y límites. · [Abrir la clase →](../classes/26/01/README.md)
 
 ### 02. EPUB: estructura y paquete
 
 ¿Qué hay dentro de un archivo EPUB? La clase abre un EPUB como archivo comprimido y recorre el contenedor, el documento del paquete, el manifiesto, el orden de lectura o spine, los documentos de contenido en XHTML, las hojas de estilo y el documento de navegación. Un ejemplo: encontrar por qué un capítulo no aparece, porque falta en el spine. Cuesta leer la estructura sin miedo al código. Se conecta con Sigil, de la parte 24, con Navegación, tabla de contenido y landmarks y con Validación con EPUBCheck.
 
-**Evidencia:** Diagrama anotado de un EPUB real con contenedor, manifiesto, spine y navegación. · [Abrir la clase →](../classes/0585/README.md)
+**Evidencia:** Diagrama anotado de un EPUB real con contenedor, manifiesto, spine y navegación. · [Abrir la clase →](../classes/26/02/README.md)
 
 ### 03. EPUB reflowable y fixed layout
 
 ¿Cuándo el texto debe fluir y cuándo la página debe fijarse? La clase distingue el EPUB reflowable, que se adapta al dispositivo, del de diseño fijo, que conserva la maqueta, y explica sus usos: novela y ensayo en el primero, libro ilustrado o cómic en el segundo. Un ejemplo: un álbum infantil que necesita fixed layout y por ello pierde adaptabilidad. Cuesta ver que fixed layout complica la accesibilidad y la compatibilidad. Se conecta con CSS para ebooks y compatibilidad en lectores, con Libros interactivos y enriquecidos y con la parte 8, Géneros y tipos de libros.
 
-**Evidencia:** Criterio de decisión por tipo de libro con ejemplo de cada formato probado. · [Abrir la clase →](../classes/0586/README.md)
+**Evidencia:** Criterio de decisión por tipo de libro con ejemplo de cada formato probado. · [Abrir la clase →](../classes/26/03/README.md)
 
 ### 04. CSS para ebooks y compatibilidad en lectores
 
 ¿Cómo se da estilo a un libro que cada lector interpreta a su manera? La clase presenta un CSS mínimo robusto: unidades relativas, sangrías, saltos de página, control de viudas y huérfanas y respeto a las preferencias del lector. Un ejemplo: reemplazar tamaños en píxeles por unidades relativas para que la letra se pueda ampliar. Cuesta que lo que funciona en un lector falla en otro; hay que probar. Se conecta con HTML/CSS para EPUB, de la parte 24, con EPUB reflowable y fixed layout y con Dislexia, baja visión y otras necesidades.
 
-**Evidencia:** Hoja de estilo para ebook probada en tres lectores con tabla de diferencias. · [Abrir la clase →](../classes/0587/README.md)
+**Evidencia:** Hoja de estilo para ebook probada en tres lectores con tabla de diferencias. · [Abrir la clase →](../classes/26/04/README.md)
 
 ### 05. Navegación, tabla de contenido y landmarks
 
 ¿Cómo se mueve el lector dentro del libro? La clase explica el documento de navegación, la tabla de contenido, la lista de páginas, los landmarks que indican portada, inicio de lectura o índice, y los enlaces internos y de notas. Un ejemplo: una tabla de contenido que lista solo capítulos y omite apartados necesarios para consulta. Cuesta mantener los enlaces correctos tras editar. Se conecta con Índice, tabla de contenido y paginación, de la parte 20, con EPUB: estructura y paquete y con Estructura semántica y orden de lectura.
 
-**Evidencia:** Documento de navegación con tabla de contenido, landmarks y prueba de enlaces. · [Abrir la clase →](../classes/0588/README.md)
+**Evidencia:** Documento de navegación con tabla de contenido, landmarks y prueba de enlaces. · [Abrir la clase →](../classes/26/05/README.md)
 
 ### 06. Imágenes, fuentes y multimedia en EPUB
 
 ¿Qué se debe vigilar al incluir imágenes, tipografías, audio o vídeo? La clase trata formatos de imagen, peso y resolución, SVG, incrustación de fuentes con sus licencias, y multimedia con alternativas. Un ejemplo: una imagen de varios megabytes que ralentiza la carga y se sustituye por una versión optimizada. Cuesta equilibrar calidad y tamaño. Se conecta con Photoshop, GIMP y tratamiento de imagen y con Illustrator, Inkscape y vectores, de la parte 24, con Texto alternativo y descripciones de imágenes y con la parte 36.
 
-**Evidencia:** EPUB con imágenes optimizadas, fuente incrustada con licencia y ficha de pesos. · [Abrir la clase →](../classes/0589/README.md)
+**Evidencia:** EPUB con imágenes optimizadas, fuente incrustada con licencia y ficha de pesos. · [Abrir la clase →](../classes/26/06/README.md)
 
 ### 07. Validación con EPUBCheck
 
 ¿Cómo se sabe si un EPUB cumple la especificación? La clase enseña a ejecutar EPUBCheck, a leer sus mensajes de error y advertencia, y a distinguir problemas que impiden publicar de avisos menores. Un ejemplo: un identificador duplicado que invalida el archivo y se corrige. Cuesta interpretar mensajes técnicos. Validar no basta: hay que abrir el archivo en lectores. Se conecta con QA digital, de la parte 24, con EPUB: estructura y paquete y con Proyecto: EPUB3 accesible validado.
 
-**Evidencia:** Informe de EPUBCheck con errores clasificados, correcciones aplicadas y segunda validación. · [Abrir la clase →](../classes/0590/README.md)
+**Evidencia:** Informe de EPUBCheck con errores clasificados, correcciones aplicadas y segunda validación. · [Abrir la clase →](../classes/26/07/README.md)
 
 ### 08. Ebooks en Kindle y conversión
 
 ¿Cómo llega un libro a los dispositivos y aplicaciones de Kindle? La clase explica cómo se procesan y convierten los archivos, qué formatos admite la plataforma y qué problemas son frecuentes, como estilos ignorados o imágenes mal ajustadas. Un ejemplo: subir un EPUB y comparar la vista previa con el original. Cuesta que las especificaciones cambian; verificar la documentación oficial vigente. Se conecta con Kindle Create y Calibre, de la parte 24, con la parte 23, Autopublicación y plataformas online, y con Apps de lectura y plataformas de préstamo digital.
 
-**Evidencia:** Registro de una conversión a Kindle con vista previa, diferencias y correcciones. · [Abrir la clase →](../classes/0591/README.md)
+**Evidencia:** Registro de una conversión a Kindle con vista previa, diferencias y correcciones. · [Abrir la clase →](../classes/26/08/README.md)
 
 ### 09. PDF accesible
 
 ¿Qué hace que un PDF se pueda leer con tecnología de apoyo? La clase trata el PDF etiquetado, el orden de lectura, los encabezados, el texto alternativo, el idioma, las tablas y los formularios, y las comprobaciones de accesibilidad. Un ejemplo: un PDF escaneado como imagen que no se puede leer en voz alta y se rehace con texto real. Cuesta que lo accesible empieza en el archivo de origen. Se conecta con Adobe InDesign, de la parte 24, con Estructura semántica y orden de lectura y con la parte 28, Publicación científica y editorial académica.
 
-**Evidencia:** PDF etiquetado con informe de comprobación de accesibilidad y correcciones registradas. · [Abrir la clase →](../classes/0592/README.md)
+**Evidencia:** PDF etiquetado con informe de comprobación de accesibilidad y correcciones registradas. · [Abrir la clase →](../classes/26/09/README.md)
 
 ### 10. Accesibilidad: principios WCAG y EPUB Accessibility
 
 ¿Cuáles son los principios que organizan la accesibilidad digital? La clase presenta los cuatro principios de WCAG, perceptible, operable, comprensible y robusto, y el estándar EPUB Accessibility, que los adapta al libro, con niveles de conformidad. Un ejemplo: aplicar contraste suficiente y navegación por teclado a un libro interactivo. Cuesta traducir los principios a decisiones concretas. Verificar versión vigente de las pautas. Se conecta con Texto alternativo y descripciones de imágenes, con Metadatos de accesibilidad y con Normativa de accesibilidad: European Accessibility Act y otras.
 
-**Evidencia:** Lista de comprobación de accesibilidad de un EPUB con criterios y evidencia de cada uno. · [Abrir la clase →](../classes/0593/README.md)
+**Evidencia:** Lista de comprobación de accesibilidad de un EPUB con criterios y evidencia de cada uno. · [Abrir la clase →](../classes/26/10/README.md)
 
 ### 11. Texto alternativo y descripciones de imágenes
 
 ¿Cómo se describe una imagen para quien no la ve? La clase distingue imágenes decorativas, informativas y complejas como gráficos, y enseña a escribir descripciones breves, útiles y adaptadas al contexto, con descripciones largas cuando haga falta. Un ejemplo: describir un gráfico de barras con su tendencia y no con cada color. Cuesta decidir cuánto decir y no repetir la leyenda. Se conecta con Imágenes, fuentes y multimedia en EPUB, con Ilustraciones, figuras y permisos, de la parte 20, y con la parte 32, IA aplicada al ecosistema editorial.
 
-**Evidencia:** Conjunto de descripciones de diez imágenes de distinto tipo con criterio de cada una. · [Abrir la clase →](../classes/0594/README.md)
+**Evidencia:** Conjunto de descripciones de diez imágenes de distinto tipo con criterio de cada una. · [Abrir la clase →](../classes/26/11/README.md)
 
 ### 12. Estructura semántica y orden de lectura
 
 ¿Por qué importa que el libro esté marcado según su significado? La clase explica encabezados jerárquicos, listas, tablas con cabeceras, notas, citas, roles de navegación y un orden de lectura lógico, de modo que un lector de pantalla recorra el libro con sentido. Un ejemplo: títulos hechos con negrita y tamaño que el lector de pantalla no reconoce como títulos. Cuesta resistir el formato visual sin estructura. Se conecta con Word y estilos y HTML/CSS para EPUB, de la parte 24, con Navegación, tabla de contenido y landmarks y con PDF accesible.
 
-**Evidencia:** Capítulo con semántica verificada y mapa de encabezados y orden de lectura. · [Abrir la clase →](../classes/0595/README.md)
+**Evidencia:** Capítulo con semántica verificada y mapa de encabezados y orden de lectura. · [Abrir la clase →](../classes/26/12/README.md)
 
 ### 13. Lectores de pantalla y pruebas con usuarios
 
 ¿Cómo se comprueba que el libro funciona de verdad? La clase enseña a probar con un lector de pantalla, con teclado y con ampliación, y a organizar pruebas con personas que usan tecnologías de apoyo, con consentimiento, tareas claras y compensación justa. Un ejemplo: pedir a una persona usuaria que encuentre un capítulo y una nota y observar dónde se atasca. Cuesta escuchar sin defender el trabajo propio. Se conecta con QA digital, de la parte 24, con la parte 34, Psicología del lector, y con Auditoría de accesibilidad de un libro existente.
 
-**Evidencia:** Protocolo y resultados de una sesión de prueba con tareas, hallazgos y correcciones. · [Abrir la clase →](../classes/0596/README.md)
+**Evidencia:** Protocolo y resultados de una sesión de prueba con tareas, hallazgos y correcciones. · [Abrir la clase →](../classes/26/13/README.md)
 
 ### 14. Dislexia, baja visión y otras necesidades
 
 ¿Qué necesitan distintos lectores para leer con comodidad? La clase repasa dislexia, baja visión, daltonismo, discapacidad motriz y cognitiva, y fatiga visual, y propone decisiones: texto ajustable, contraste, espaciado, ancho de línea y no depender solo del color. Un ejemplo: permitir que el lector cambie fuente y tamaño sin que el libro lo anule. Cuesta evitar recetas únicas, pues las necesidades varían de persona a persona. Se conecta con CSS para ebooks y compatibilidad en lectores, con Tipografía de la parte 25 y con la parte 34, Psicología del lector.
 
-**Evidencia:** Guía de decisiones de diseño con necesidades, efecto y ajuste aplicado a un EPUB. · [Abrir la clase →](../classes/0597/README.md)
+**Evidencia:** Guía de decisiones de diseño con necesidades, efecto y ajuste aplicado a un EPUB. · [Abrir la clase →](../classes/26/14/README.md)
 
 ### 15. Metadatos de accesibilidad
 
 ¿Cómo se informa al lector y a las tiendas de qué accesibilidad ofrece un libro? La clase explica los metadatos de accesibilidad del EPUB: modos de acceso, características, peligros, resumen y conformidad, y por qué deben ser veraces y no una etiqueta publicitaria. Un ejemplo: declarar que las imágenes tienen alternativa solo si las tienen todas. Cuesta no sobredeclarar. Se conecta con Ficha del libro y metadatos, de la parte 20, con la parte 27, Metadatos, identificadores y descubribilidad, y con Accesibilidad: principios WCAG y EPUB Accessibility.
 
-**Evidencia:** Bloque de metadatos de accesibilidad completo y respaldado por pruebas. · [Abrir la clase →](../classes/0598/README.md)
+**Evidencia:** Bloque de metadatos de accesibilidad completo y respaldado por pruebas. · [Abrir la clase →](../classes/26/15/README.md)
 
 ### 16. Normativa de accesibilidad: European Accessibility Act y otras
 
 ¿Qué obligaciones legales afectan a los libros digitales? La clase presenta, a modo de panorama, el European Accessibility Act y otras normas nacionales o internacionales sobre accesibilidad de productos y servicios, y qué suelen implicar para editores y plataformas, sin sustituir la lectura del texto legal. Un ejemplo: un sello que revisa si su catálogo digital entra en el ámbito de la norma. Cuesta la variación por país y los plazos. Depende de la ley aplicable; no es asesoría legal. Se conecta con la parte 36 y la parte 48.
 
-**Evidencia:** Resumen de normas aplicables a un caso con fecha de consulta y fuente oficial. · [Abrir la clase →](../classes/0599/README.md)
+**Evidencia:** Resumen de normas aplicables a un caso con fecha de consulta y fuente oficial. · [Abrir la clase →](../classes/26/16/README.md)
 
 ### 17. Audiolibros accesibles y sincronización
 
 ¿Cómo se combinan el sonido y el texto? La clase trata los audiolibros, las narraciones sincronizadas con el texto, los formatos y metadatos relacionados, y cómo un audiolibro bien construido ayuda a personas con discapacidad visual o dislexia. Un ejemplo: un EPUB con narración sincronizada que resalta cada frase. Cuesta producir y probar la sincronía. Verificar la compatibilidad de lectores y plataformas. Se conecta con la parte 35, Audiolibro y oralidad, con Libros interactivos y enriquecidos y con Metadatos de accesibilidad.
 
-**Evidencia:** Plan de un audiolibro accesible con formato, estructura, sincronización y pruebas. · [Abrir la clase →](../classes/0600/README.md)
+**Evidencia:** Plan de un audiolibro accesible con formato, estructura, sincronización y pruebas. · [Abrir la clase →](../classes/26/17/README.md)
 
 ### 18. Libros interactivos y enriquecidos
 
 ¿Cuándo aporta valor añadir interacción a un libro? La clase evalúa audio, vídeo, animación, cuestionarios y scripts dentro de EPUB, y sus riesgos de accesibilidad y compatibilidad. Un ejemplo: un libro de texto con ejercicios interactivos que necesita alternativas operables con teclado. Cuesta justificar la interacción por el aprendizaje y no por el efecto. Se conecta con EPUB reflowable y fixed layout, con la parte 44, Adaptación, transmedia y narrativa multiformato, y con la parte 47, Edición educativa, técnica y especializada.
 
-**Evidencia:** Prototipo de un elemento interactivo con alternativa accesible y pruebas en dos lectores. · [Abrir la clase →](../classes/0601/README.md)
+**Evidencia:** Prototipo de un elemento interactivo con alternativa accesible y pruebas en dos lectores. · [Abrir la clase →](../classes/26/18/README.md)
 
 ### 19. DRM, marca de agua y protección
 
 ¿Cómo se protege un libro digital y a qué precio? La clase compara el DRM, que restringe el uso con cifrado y licencias, y la marca de agua social, que identifica sin restringir, y expone sus efectos sobre accesibilidad, préstamo y experiencia del lector. Un ejemplo: un DRM que impide el uso de un lector de pantalla preferido. Cuesta decidir entre protección y libertad de uso. Depende de la plataforma y la ley aplicable. Se conecta con la parte 36, Propiedad intelectual y derechos, con Apps de lectura y plataformas de préstamo digital y con Normativa de accesibilidad.
 
-**Evidencia:** Análisis de pros y contras de tres modelos de protección para un título concreto. · [Abrir la clase →](../classes/0602/README.md)
+**Evidencia:** Análisis de pros y contras de tres modelos de protección para un título concreto. · [Abrir la clase →](../classes/26/19/README.md)
 
 ### 20. Apps de lectura y plataformas de préstamo digital
 
 ¿Dónde y cómo leen los lectores los libros digitales? La clase repasa aplicaciones de lectura, tiendas, suscripciones y plataformas de préstamo bibliotecario, con sus formatos, condiciones y diferencias de soporte. Un ejemplo: un EPUB que funciona en una app pero pierde estilos en otra. Cuesta que las condiciones comerciales cambian; verificar vigencia. Se conecta con la parte 30, Bibliotecología, catalogación y preservación, con la parte 39, Cadena de suministro, distribución y ventas, y con Ebooks en Kindle y conversión.
 
-**Evidencia:** Matriz de apps y plataformas con formatos admitidos, condiciones y pruebas realizadas. · [Abrir la clase →](../classes/0603/README.md)
+**Evidencia:** Matriz de apps y plataformas con formatos admitidos, condiciones y pruebas realizadas. · [Abrir la clase →](../classes/26/20/README.md)
 
 ### 21. Proyecto: EPUB3 accesible validado
 
 Esta clase integra la técnica y la accesibilidad. Se entrega un EPUB3 de un libro breve con estructura semántica, navegación, hoja de estilo, imágenes con texto alternativo, metadatos de accesibilidad y metadatos generales. Criterio de aceptación: pasa EPUBCheck sin errores, se lee con un lector de pantalla en un recorrido de tareas, funciona en al menos tres lectores, los metadatos son veraces y se adjunta un informe y la declaración de IA. Cuesta cerrar todos los detalles. Reúne EPUB: estructura y paquete, Validación con EPUBCheck, Texto alternativo y descripciones de imágenes y Metadatos de accesibilidad.
 
-**Evidencia:** EPUB3 validado con informe de pruebas, metadatos de accesibilidad y declaración de IA. · [Abrir la clase →](../classes/0604/README.md)
+**Evidencia:** EPUB3 validado con informe de pruebas, metadatos de accesibilidad y declaración de IA. · [Abrir la clase →](../classes/26/21/README.md)
 
 ### 22. Auditoría de accesibilidad de un libro existente
 
 Esta clase aplica lo aprendido a un libro ya publicado, con permiso o de licencia abierta. Se entrega un informe de auditoría: alcance, método, herramientas, pruebas con lector de pantalla, hallazgos por criterio, gravedad, recomendaciones priorizadas y un plan de corrección. Criterio de aceptación: cada hallazgo tiene evidencia reproducible, está vinculado a un principio y a una acción concreta, y las conclusiones distinguen lo comprobado de lo supuesto. Cuesta ser riguroso sin exagerar. Reúne Estructura semántica y orden de lectura, Lectores de pantalla y pruebas con usuarios y Normativa de accesibilidad: European Accessibility Act y otras.
 
-**Evidencia:** Informe de auditoría con alcance, método, hallazgos con evidencia y plan priorizado. · [Abrir la clase →](../classes/0605/README.md)
+**Evidencia:** Informe de auditoría con alcance, método, hallazgos con evidencia y plan priorizado. · [Abrir la clase →](../classes/26/22/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

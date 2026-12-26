@@ -12,11 +12,11 @@ narración, dirección, grabación, edición, guion de audio, derechos, distribu
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 35 · Audiolibro y oralidad](../partes/35-audiolibro-y-oralidad.md) · clases 0778–0795
-- [Parte 18 · Oratoria y entrevista](../partes/18-oratoria-y-entrevista.md) · clases 0381–0398
-- [Parte 46 · Escena, pantalla y producción de obras](../partes/46-escena-pantalla-y-produccion-de-obras.md) · clases 1008–1035
-- [Parte 45 · Guion, dramaturgia y escritura audiovisual](../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · clases 0984–1007
-- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · clases 0796–0817
+- [Parte 35 · Audiolibro y oralidad](../partes/35-audiolibro-y-oralidad.md) · clases 35.01–35.18
+- [Parte 18 · Oratoria y entrevista](../partes/18-oratoria-y-entrevista.md) · clases 18.01–18.18
+- [Parte 46 · Escena, pantalla y producción de obras](../partes/46-escena-pantalla-y-produccion-de-obras.md) · clases 46.01–46.28
+- [Parte 45 · Guion, dramaturgia y escritura audiovisual](../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · clases 45.01–45.24
+- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · clases 36.01–36.22
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -44,79 +44,79 @@ Seis etapas: mercado y adaptación, voz y oralidad, narración y dirección, pro
 
 ### Etapa 1 — Mercado y adaptación al oído
 **Partes:** [Parte 35 · Audiolibro y oralidad](../partes/35-audiolibro-y-oralidad.md) — 8 clases del itinerario (≈ 16 h).
-- [0778 · Historia del audiolibro](../classes/0778/README.md)
-- [0779 · Mercado y plataformas de audiolibros](../classes/0779/README.md)
-- [0780 · Adaptar un texto para el oído](../classes/0780/README.md)
-- [0783 · Guion de grabación y preparación del texto](../classes/0783/README.md)
-- [0784 · Estudio, equipo y acústica](../classes/0784/README.md)
-- [0792 · Costos y modelos de negocio](../classes/0792/README.md)
-- [0793 · Accesibilidad en audio](../classes/0793/README.md)
-- [0794 · Marketing de audiolibros](../classes/0794/README.md)
+- [35.01 · Historia del audiolibro](../classes/35/01/README.md)
+- [35.02 · Mercado y plataformas de audiolibros](../classes/35/02/README.md)
+- [35.03 · Adaptar un texto para el oído](../classes/35/03/README.md)
+- [35.06 · Guion de grabación y preparación del texto](../classes/35/06/README.md)
+- [35.07 · Estudio, equipo y acústica](../classes/35/07/README.md)
+- [35.15 · Costos y modelos de negocio](../classes/35/15/README.md)
+- [35.16 · Accesibilidad en audio](../classes/35/16/README.md)
+- [35.17 · Marketing de audiolibros](../classes/35/17/README.md)
 
 **Evidencia al cerrar la etapa:** Plan de adaptación de un capítulo con decisiones de lectura y presupuesto.
 
 ### Etapa 2 — Voz y oralidad
 **Partes:** [Parte 18 · Oratoria y entrevista](../partes/18-oratoria-y-entrevista.md) — 8 clases del itinerario (≈ 16 h).
-- [0381 · Fundamentos de la oratoria](../classes/0381/README.md)
-- [0382 · Voz, respiración y dicción](../classes/0382/README.md)
-- [0383 · Estructura de un discurso](../classes/0383/README.md)
-- [0386 · Presentación de libros y lecturas públicas](../classes/0386/README.md)
-- [0387 · Hablar ante cámara y micrófono](../classes/0387/README.md)
-- [0388 · Gestión del nervio escénico](../classes/0388/README.md)
-- [0390 · Storytelling oral](../classes/0390/README.md)
-- [0395 · Entrevista radial, podcast y televisiva](../classes/0395/README.md)
+- [18.01 · Fundamentos de la oratoria](../classes/18/01/README.md)
+- [18.02 · Voz, respiración y dicción](../classes/18/02/README.md)
+- [18.03 · Estructura de un discurso](../classes/18/03/README.md)
+- [18.06 · Presentación de libros y lecturas públicas](../classes/18/06/README.md)
+- [18.07 · Hablar ante cámara y micrófono](../classes/18/07/README.md)
+- [18.08 · Gestión del nervio escénico](../classes/18/08/README.md)
+- [18.10 · Storytelling oral](../classes/18/10/README.md)
+- [18.15 · Entrevista radial, podcast y televisiva](../classes/18/15/README.md)
 
 **Evidencia al cerrar la etapa:** Grabaciones de práctica comentadas en dicción, respiración y pausa.
 
 ### Etapa 3 — Narración y dirección
 **Partes:** [Parte 35 · Audiolibro y oralidad](../partes/35-audiolibro-y-oralidad.md) · [Parte 46 · Escena, pantalla y producción de obras](../partes/46-escena-pantalla-y-produccion-de-obras.md) — 8 clases del itinerario (≈ 16 h).
-- [0781 · Narración: voz, interpretación y ritmo](../classes/0781/README.md)
-- [0782 · Dirigir una narración](../classes/0782/README.md)
-- [1010 · Dirección de actores](../classes/1010/README.md)
-- [1011 · Actuación para teatro: voz, cuerpo y texto](../classes/1011/README.md)
-- [1013 · Actuación de voz y doblaje](../classes/1013/README.md)
-- [1014 · Lectura dramatizada y recital](../classes/1014/README.md)
-- [1015 · Casting y audiciones](../classes/1015/README.md)
-- [1029 · Producción de audiolibro dirigida](../classes/1029/README.md)
+- [35.04 · Narración: voz, interpretación y ritmo](../classes/35/04/README.md)
+- [35.05 · Dirigir una narración](../classes/35/05/README.md)
+- [46.03 · Dirección de actores](../classes/46/03/README.md)
+- [46.04 · Actuación para teatro: voz, cuerpo y texto](../classes/46/04/README.md)
+- [46.06 · Actuación de voz y doblaje](../classes/46/06/README.md)
+- [46.07 · Lectura dramatizada y recital](../classes/46/07/README.md)
+- [46.08 · Casting y audiciones](../classes/46/08/README.md)
+- [46.22 · Producción de audiolibro dirigida](../classes/46/22/README.md)
 
 **Evidencia al cerrar la etapa:** Sesión dirigida con notas de dirección y plan de casting de voces.
 
 ### Etapa 4 — Producción técnica
 **Partes:** [Parte 35 · Audiolibro y oralidad](../partes/35-audiolibro-y-oralidad.md) — 8 clases del itinerario (≈ 16 h).
-- [0784 · Estudio, equipo y acústica](../classes/0784/README.md)
-- [0785 · Grabación, edición y masterización](../classes/0785/README.md)
-- [0786 · Estándares técnicos de entrega (ACX y otros)](../classes/0786/README.md)
-- [0787 · Metadatos y archivos de audio](../classes/0787/README.md)
-- [0788 · Podcast narrativo y ficción sonora](../classes/0788/README.md)
-- [0789 · Radioteatro y dramatización](../classes/0789/README.md)
-- [0790 · Voces sintéticas: ventajas, riesgos y ética](../classes/0790/README.md)
-- [0795 · Proyecto: capítulo de audiolibro producido](../classes/0795/README.md)
+- [35.07 · Estudio, equipo y acústica](../classes/35/07/README.md)
+- [35.08 · Grabación, edición y masterización](../classes/35/08/README.md)
+- [35.09 · Estándares técnicos de entrega (ACX y otros)](../classes/35/09/README.md)
+- [35.10 · Metadatos y archivos de audio](../classes/35/10/README.md)
+- [35.11 · Podcast narrativo y ficción sonora](../classes/35/11/README.md)
+- [35.12 · Radioteatro y dramatización](../classes/35/12/README.md)
+- [35.13 · Voces sintéticas: ventajas, riesgos y ética](../classes/35/13/README.md)
+- [35.18 · Proyecto: capítulo de audiolibro producido](../classes/35/18/README.md)
 
-**Evidencia al cerrar la etapa:** Capítulo de audiolibro producido (0795) con archivos entregables y metadatos de audio.
+**Evidencia al cerrar la etapa:** Capítulo de audiolibro producido (35.18) con archivos entregables y metadatos de audio.
 
 ### Etapa 5 — Guion sonoro y ficción
 **Partes:** [Parte 45 · Guion, dramaturgia y escritura audiovisual](../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [Parte 46 · Escena, pantalla y producción de obras](../partes/46-escena-pantalla-y-produccion-de-obras.md) — 8 clases del itinerario (≈ 16 h).
-- [0984 · Lenguaje audiovisual para escritores](../classes/0984/README.md)
-- [0988 · Diálogo cinematográfico y subtexto](../classes/0988/README.md)
-- [0999 · Guion radiofónico y audiodrama](../classes/0999/README.md)
-- [1000 · Guion de podcast narrativo](../classes/1000/README.md)
-- [1004 · Reescrituras, notas de producción y desarrollo](../classes/1004/README.md)
-- [1028 · Producción de podcast y audiodrama](../classes/1028/README.md)
-- [1033 · Accesibilidad en escena y pantalla: subtítulos y audiodescripción](../classes/1033/README.md)
-- [1034 · Ética en el set y la sala de ensayo](../classes/1034/README.md)
+- [45.01 · Lenguaje audiovisual para escritores](../classes/45/01/README.md)
+- [45.05 · Diálogo cinematográfico y subtexto](../classes/45/05/README.md)
+- [45.16 · Guion radiofónico y audiodrama](../classes/45/16/README.md)
+- [45.17 · Guion de podcast narrativo](../classes/45/17/README.md)
+- [45.21 · Reescrituras, notas de producción y desarrollo](../classes/45/21/README.md)
+- [46.21 · Producción de podcast y audiodrama](../classes/46/21/README.md)
+- [46.26 · Accesibilidad en escena y pantalla: subtítulos y audiodescripción](../classes/46/26/README.md)
+- [46.27 · Ética en el set y la sala de ensayo](../classes/46/27/README.md)
 
 **Evidencia al cerrar la etapa:** Guion de audiodrama o episodio de podcast narrativo con plan de producción y accesibilidad.
 
 ### Etapa 6 — Derechos, contratos y música
 **Partes:** [Parte 35 · Audiolibro y oralidad](../partes/35-audiolibro-y-oralidad.md) · [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · [Parte 46 · Escena, pantalla y producción de obras](../partes/46-escena-pantalla-y-produccion-de-obras.md) — 8 clases del itinerario (≈ 16 h).
-- [0791 · Derechos de audio y contratos con narradores](../classes/0791/README.md)
-- [0796 · Derecho de autor: principios](../classes/0796/README.md)
-- [0797 · Derechos morales y patrimoniales](../classes/0797/README.md)
-- [0801 · Contrato de edición: cláusulas](../classes/0801/README.md)
-- [0803 · Derechos subsidiarios: traducción, audio, adaptación](../classes/0803/README.md)
-- [0808 · Permisos de imágenes, textos y música](../classes/0808/README.md)
-- [0813 · Derechos e inteligencia artificial](../classes/0813/README.md)
-- [1025 · Derechos musicales y de imagen en producción](../classes/1025/README.md)
+- [35.14 · Derechos de audio y contratos con narradores](../classes/35/14/README.md)
+- [36.01 · Derecho de autor: principios](../classes/36/01/README.md)
+- [36.02 · Derechos morales y patrimoniales](../classes/36/02/README.md)
+- [36.06 · Contrato de edición: cláusulas](../classes/36/06/README.md)
+- [36.08 · Derechos subsidiarios: traducción, audio, adaptación](../classes/36/08/README.md)
+- [36.13 · Permisos de imágenes, textos y música](../classes/36/13/README.md)
+- [36.18 · Derechos e inteligencia artificial](../classes/36/18/README.md)
+- [46.18 · Derechos musicales y de imagen en producción](../classes/46/18/README.md)
 
 **Evidencia al cerrar la etapa:** Contrato modelo de narración y matriz de derechos de audio, música y voz.
 

@@ -12,11 +12,11 @@ traducir, revisar, cotejar, derechos, memorias, ética del traductor
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 31 · Localización, traducción e internacionalización](../partes/31-localizacion-traduccion-e-internacionalizacion.md) · clases 0696–0715
-- [Parte 03 · Lengua: gramática, ortografía y puntuación](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md) · clases 0031–0060
-- [Parte 04 · Semántica, pragmática y registro](../partes/04-semantica-pragmatica-y-registro.md) · clases 0061–0076
-- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · clases 0796–0817
-- [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md) · clases 0399–0434
+- [Parte 31 · Localización, traducción e internacionalización](../partes/31-localizacion-traduccion-e-internacionalizacion.md) · clases 31.01–31.20
+- [Parte 03 · Lengua: gramática, ortografía y puntuación](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md) · clases 03.01–03.30
+- [Parte 04 · Semántica, pragmática y registro](../partes/04-semantica-pragmatica-y-registro.md) · clases 04.01–04.16
+- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · clases 36.01–36.22
+- [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md) · clases 19.01–19.36
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -44,68 +44,68 @@ Cinco etapas: lengua propia, significado, oficio de traducción, revisión y der
 
 ### Etapa 1 — Lengua de llegada
 **Partes:** [Parte 03 · Lengua: gramática, ortografía y puntuación](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md) — 8 clases del itinerario (≈ 16 h).
-- [0043 · Concordancia y régimen preposicional](../classes/0043/README.md)
-- [0049 · Queísmo, dequeísmo, laísmo, leísmo y loísmo](../classes/0049/README.md)
-- [0050 · Gerundio, infinitivo y participio: usos y abusos](../classes/0050/README.md)
-- [0051 · Barbarismos, extranjerismos y calcos](../classes/0051/README.md)
-- [0052 · Neologismos y préstamos](../classes/0052/README.md)
-- [0054 · Variedades del español: Chile, Latinoamérica, España](../classes/0054/README.md)
-- [0055 · Normas de la RAE y ASALE: cómo consultarlas](../classes/0055/README.md)
-- [0056 · Diccionarios, corpus y manuales de estilo](../classes/0056/README.md)
+- [03.13 · Concordancia y régimen preposicional](../classes/03/13/README.md)
+- [03.19 · Queísmo, dequeísmo, laísmo, leísmo y loísmo](../classes/03/19/README.md)
+- [03.20 · Gerundio, infinitivo y participio: usos y abusos](../classes/03/20/README.md)
+- [03.21 · Barbarismos, extranjerismos y calcos](../classes/03/21/README.md)
+- [03.22 · Neologismos y préstamos](../classes/03/22/README.md)
+- [03.24 · Variedades del español: Chile, Latinoamérica, España](../classes/03/24/README.md)
+- [03.25 · Normas de la RAE y ASALE: cómo consultarlas](../classes/03/25/README.md)
+- [03.26 · Diccionarios, corpus y manuales de estilo](../classes/03/26/README.md)
 
 **Evidencia al cerrar la etapa:** Glosario de dudas de norma y variedades con fuente de cada decisión.
 
 ### Etapa 2 — Significado, registro y matiz
 **Partes:** [Parte 04 · Semántica, pragmática y registro](../partes/04-semantica-pragmatica-y-registro.md) — 8 clases del itinerario (≈ 16 h).
-- [0061 · Significado, sentido y referencia](../classes/0061/README.md)
-- [0063 · Polisemia y ambigüedad](../classes/0063/README.md)
-- [0064 · Denotación y connotación](../classes/0064/README.md)
-- [0066 · Metáfora y metonimia](../classes/0066/README.md)
-- [0067 · Implicaturas e intención del hablante](../classes/0067/README.md)
-- [0069 · Cortesía y registro formal e informal](../classes/0069/README.md)
-- [0074 · Ironía, sarcasmo y humor verbal](../classes/0074/README.md)
-- [0075 · Léxico especializado y terminología](../classes/0075/README.md)
+- [04.01 · Significado, sentido y referencia](../classes/04/01/README.md)
+- [04.03 · Polisemia y ambigüedad](../classes/04/03/README.md)
+- [04.04 · Denotación y connotación](../classes/04/04/README.md)
+- [04.06 · Metáfora y metonimia](../classes/04/06/README.md)
+- [04.07 · Implicaturas e intención del hablante](../classes/04/07/README.md)
+- [04.09 · Cortesía y registro formal e informal](../classes/04/09/README.md)
+- [04.14 · Ironía, sarcasmo y humor verbal](../classes/04/14/README.md)
+- [04.15 · Léxico especializado y terminología](../classes/04/15/README.md)
 
 **Evidencia al cerrar la etapa:** Análisis comparado de un fragmento: connotación, ironía y registro del original y su traducción.
 
 ### Etapa 3 — Oficio de traducción
 **Partes:** [Parte 31 · Localización, traducción e internacionalización](../partes/31-localizacion-traduccion-e-internacionalizacion.md) — 8 clases del itinerario (≈ 16 h).
-- [0696 · Traducción literaria: panorama y oficio](../classes/0696/README.md)
-- [0697 · Traducir ficción](../classes/0697/README.md)
-- [0698 · Traducir no ficción y textos técnicos](../classes/0698/README.md)
-- [0699 · Revisión de traducción y cotejo](../classes/0699/README.md)
-- [0709 · Subtitulado y adaptación cultural](../classes/0709/README.md)
-- [0710 · Traducción asistida (TAO) y memorias de traducción](../classes/0710/README.md)
-- [0711 · Traducción con IA: límites y revisión humana](../classes/0711/README.md)
-- [0712 · Ética de la traducción: fidelidad y visibilidad del traductor](../classes/0712/README.md)
+- [31.01 · Traducción literaria: panorama y oficio](../classes/31/01/README.md)
+- [31.02 · Traducir ficción](../classes/31/02/README.md)
+- [31.03 · Traducir no ficción y textos técnicos](../classes/31/03/README.md)
+- [31.04 · Revisión de traducción y cotejo](../classes/31/04/README.md)
+- [31.14 · Subtitulado y adaptación cultural](../classes/31/14/README.md)
+- [31.15 · Traducción asistida (TAO) y memorias de traducción](../classes/31/15/README.md)
+- [31.16 · Traducción con IA: límites y revisión humana](../classes/31/16/README.md)
+- [31.17 · Ética de la traducción: fidelidad y visibilidad del traductor](../classes/31/17/README.md)
 
 **Evidencia al cerrar la etapa:** Traducción de 1.500 palabras con notas del traductor y un informe de decisiones.
 
 ### Etapa 4 — Revisión y edición de traducciones
 **Partes:** [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md) — 8 clases del itinerario (≈ 16 h).
-- [0399 · Qué es editar: tipos de edición](../classes/0399/README.md)
-- [0403 · Corrección de estilo](../classes/0403/README.md)
-- [0406 · Cotejo y lectura de confrontación](../classes/0406/README.md)
-- [0424 · Corrección de traducciones](../classes/0424/README.md)
-- [0425 · Corrección en lengua inclusiva y sensible](../classes/0425/README.md)
-- [0426 · Cómo negociar cambios con el autor](../classes/0426/README.md)
-- [0413 · Consistencia: nombres, cronología, datos](../classes/0413/README.md)
-- [0432 · Errores graves: riesgos legales y de integridad](../classes/0432/README.md)
+- [19.01 · Qué es editar: tipos de edición](../classes/19/01/README.md)
+- [19.05 · Corrección de estilo](../classes/19/05/README.md)
+- [19.08 · Cotejo y lectura de confrontación](../classes/19/08/README.md)
+- [19.26 · Corrección de traducciones](../classes/19/26/README.md)
+- [19.27 · Corrección en lengua inclusiva y sensible](../classes/19/27/README.md)
+- [19.31 · Cómo negociar cambios con el autor](../classes/19/31/README.md)
+- [19.15 · Consistencia: nombres, cronología, datos](../classes/19/15/README.md)
+- [19.34 · Errores graves: riesgos legales y de integridad](../classes/19/34/README.md)
 
 **Evidencia al cerrar la etapa:** Cotejo y revisión de una traducción ajena con informe a editor y traductor.
 
 ### Etapa 5 — Derechos y localización
 **Partes:** [Parte 31 · Localización, traducción e internacionalización](../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) — 8 clases del itinerario (≈ 16 h).
-- [0700 · Traducción y derechos: licencias y contratos](../classes/0700/README.md)
-- [0701 · Cómo vender derechos de traducción](../classes/0701/README.md)
-- [0703 · Localización de libros: más allá de traducir](../classes/0703/README.md)
-- [0704 · Tipografía multilingüe y codificación Unicode](../classes/0704/README.md)
-- [0708 · Metadatos y precios internacionales](../classes/0708/README.md)
-- [0797 · Derechos morales y patrimoniales](../classes/0797/README.md)
-- [0803 · Derechos subsidiarios: traducción, audio, adaptación](../classes/0803/README.md)
-- [0714 · Proyecto: dossier de localización](../classes/0714/README.md)
+- [31.05 · Traducción y derechos: licencias y contratos](../classes/31/05/README.md)
+- [31.06 · Cómo vender derechos de traducción](../classes/31/06/README.md)
+- [31.08 · Localización de libros: más allá de traducir](../classes/31/08/README.md)
+- [31.09 · Tipografía multilingüe y codificación Unicode](../classes/31/09/README.md)
+- [31.13 · Metadatos y precios internacionales](../classes/31/13/README.md)
+- [36.02 · Derechos morales y patrimoniales](../classes/36/02/README.md)
+- [36.08 · Derechos subsidiarios: traducción, audio, adaptación](../classes/36/08/README.md)
+- [31.19 · Proyecto: dossier de localización](../classes/31/19/README.md)
 
-**Evidencia al cerrar la etapa:** Dossier de localización (0714) con decisiones de título, precio, tipografía y metadatos.
+**Evidencia al cerrar la etapa:** Dossier de localización (31.19) con decisiones de título, precio, tipografía y metadatos.
 
 ## 🧪 Proyectos y evidencia
 

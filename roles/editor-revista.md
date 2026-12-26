@@ -85,23 +85,23 @@ La entidad editora o el consejo editorial define la política general y el presu
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 29 · Revistas y publicaciones seriadas](../classes/0658/README.md)**
-  - [0658 · Qué es una publicación seriada](../classes/0658/README.md)
-  - [0659 · Línea editorial y consejo editorial](../classes/0659/README.md)
-  - [0661 · Convocatorias y calendarios](../classes/0661/README.md)
-  - [0663 · Producción de un número](../classes/0663/README.md)
-  - [0668 · Financiamiento, suscripciones y publicidad](../classes/0668/README.md)
-  - [0671 · Proyecto: plan editorial de una revista](../classes/0671/README.md)
-- **[Parte 21 · Editorial tradicional y cargos](../classes/0458/README.md)**
-  - [0460 · Organigrama editorial](../classes/0460/README.md)
-  - [0463 · Editor de producción y gestor de proyectos](../classes/0463/README.md)
-  - [0476 · Líneas y colecciones editoriales](../classes/0476/README.md)
-  - [0481 · Calendario de producción](../classes/0481/README.md)
-- **[Parte 19 · Corrección y edición profesional](../classes/0399/README.md)**
-  - [0399 · Qué es editar: tipos de edición](../classes/0399/README.md)
-  - [0402 · Edición de línea](../classes/0402/README.md)
-  - [0415 · Uso de la hoja de estilo editorial](../classes/0415/README.md)
-  - [0426 · Cómo negociar cambios con el autor](../classes/0426/README.md)
+- **[Parte 29 · Revistas y publicaciones seriadas](../classes/29/01/README.md)**
+  - [29.01 · Qué es una publicación seriada](../classes/29/01/README.md)
+  - [29.02 · Línea editorial y consejo editorial](../classes/29/02/README.md)
+  - [29.04 · Convocatorias y calendarios](../classes/29/04/README.md)
+  - [29.06 · Producción de un número](../classes/29/06/README.md)
+  - [29.11 · Financiamiento, suscripciones y publicidad](../classes/29/11/README.md)
+  - [29.14 · Proyecto: plan editorial de una revista](../classes/29/14/README.md)
+- **[Parte 21 · Editorial tradicional y cargos](../classes/21/01/README.md)**
+  - [21.03 · Organigrama editorial](../classes/21/03/README.md)
+  - [21.06 · Editor de producción y gestor de proyectos](../classes/21/06/README.md)
+  - [21.19 · Líneas y colecciones editoriales](../classes/21/19/README.md)
+  - [21.24 · Calendario de producción](../classes/21/24/README.md)
+- **[Parte 19 · Corrección y edición profesional](../classes/19/01/README.md)**
+  - [19.01 · Qué es editar: tipos de edición](../classes/19/01/README.md)
+  - [19.04 · Edición de línea](../classes/19/04/README.md)
+  - [19.17 · Uso de la hoja de estilo editorial](../classes/19/17/README.md)
+  - [19.31 · Cómo negociar cambios con el autor](../classes/19/31/README.md)
 
 ## 📈 Progresión de carrera
 

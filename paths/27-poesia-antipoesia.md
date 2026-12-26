@@ -40,11 +40,11 @@ Más perfiles en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 03 · Lengua: gramática, ortografía y puntuación](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md) y [Parte 04](../partes/04-semantica-pragmatica-y-registro.md)
 
-- [0064 · Denotación y connotación](../classes/0064/README.md)
-- [0065 · Figuras retóricas y su función](../classes/0065/README.md)
-- [0066 · Metáfora y metonimia](../classes/0066/README.md)
-- [0114 · Metáforas propias y clichés](../classes/0114/README.md)
-- [0115 · Precisión léxica](../classes/0115/README.md)
+- [04.04 · Denotación y connotación](../classes/04/04/README.md)
+- [04.05 · Figuras retóricas y su función](../classes/04/05/README.md)
+- [04.06 · Metáfora y metonimia](../classes/04/06/README.md)
+- [06.16 · Metáforas propias y clichés](../classes/06/16/README.md)
+- [06.17 · Precisión léxica](../classes/06/17/README.md)
 
 **Evidencia al cerrar la etapa:** glosario personal de figuras con un verso propio por figura.
 
@@ -52,13 +52,13 @@ Más perfiles en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 09 · Poesía y antipoesía](../partes/09-poesia-y-antipoesia.md)
 
-- [0198 · Qué es poesía: definiciones y debates](../classes/0198/README.md)
-- [0199 · Verso, estrofa y ritmo](../classes/0199/README.md)
-- [0200 · Métrica española: medida y acentuación](../classes/0200/README.md)
-- [0201 · Rima, asonancia y consonancia](../classes/0201/README.md)
-- [0202 · Verso libre y prosa poética](../classes/0202/README.md)
-- [0204 · Formas clásicas: soneto, décima, romance](../classes/0204/README.md)
-- [0205 · Haiku, tanka y formas breves](../classes/0205/README.md)
+- [09.01 · Qué es poesía: definiciones y debates](../classes/09/01/README.md)
+- [09.02 · Verso, estrofa y ritmo](../classes/09/02/README.md)
+- [09.03 · Métrica española: medida y acentuación](../classes/09/03/README.md)
+- [09.04 · Rima, asonancia y consonancia](../classes/09/04/README.md)
+- [09.05 · Verso libre y prosa poética](../classes/09/05/README.md)
+- [09.07 · Formas clásicas: soneto, décima, romance](../classes/09/07/README.md)
+- [09.08 · Haiku, tanka y formas breves](../classes/09/08/README.md)
 
 **Evidencia al cerrar la etapa:** cinco poemas en formas distintas (soneto, décima, romance, haiku y verso libre) con escansión.
 
@@ -66,13 +66,13 @@ Más perfiles en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 09](../partes/09-poesia-y-antipoesia.md)
 
-- [0203 · Imagen y metáfora poética](../classes/0203/README.md)
-- [0206 · Poesía visual y concreta](../classes/0206/README.md)
-- [0207 · Vanguardias: creacionismo, surrealismo, ultraísmo](../classes/0207/README.md)
-- [0208 · Antipoesía: Nicanor Parra y su legado](../classes/0208/README.md)
-- [0209 · Poesía chilena: Mistral, Neruda, Huidobro, De Rokha](../classes/0209/README.md)
-- [0210 · Poesía latinoamericana contemporánea](../classes/0210/README.md)
-- [0212 · Poesía y música: canción y letra](../classes/0212/README.md)
+- [09.06 · Imagen y metáfora poética](../classes/09/06/README.md)
+- [09.09 · Poesía visual y concreta](../classes/09/09/README.md)
+- [09.10 · Vanguardias: creacionismo, surrealismo, ultraísmo](../classes/09/10/README.md)
+- [09.11 · Antipoesía: Nicanor Parra y su legado](../classes/09/11/README.md)
+- [09.12 · Poesía chilena: Mistral, Neruda, Huidobro, De Rokha](../classes/09/12/README.md)
+- [09.13 · Poesía latinoamericana contemporánea](../classes/09/13/README.md)
+- [09.15 · Poesía y música: canción y letra](../classes/09/15/README.md)
 
 **Evidencia al cerrar la etapa:** ensayo breve comparando a un autor de vanguardia con la antipoesía de Parra, con versos citados verificados.
 
@@ -80,10 +80,10 @@ Más perfiles en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 13 · Autores, obras y escuelas](../partes/13-autores-obras-y-escuelas.md) y [Parte 14 · Literatura mundial y tradiciones](../partes/14-literatura-mundial-y-tradiciones.md)
 
-- [0365 · Influencias y diálogo con la tradición](../classes/0365/README.md)
-- [0373 · Intertextualidad, cita y apropiación](../classes/0373/README.md)
-- [0213 · Traducir poesía](../classes/0213/README.md)
-- [0958 · Intertextualidad y teoría del canon](../classes/0958/README.md)
+- [17.03 · Influencias y diálogo con la tradición](../classes/17/03/README.md)
+- [17.11 · Intertextualidad, cita y apropiación](../classes/17/11/README.md)
+- [09.16 · Traducir poesía](../classes/09/16/README.md)
+- [43.13 · Intertextualidad y teoría del canon](../classes/43/13/README.md)
 
 **Evidencia al cerrar la etapa:** tres fichas de autor con [ficha de atlas](../templates/ficha-atlas.md) y un poema de diálogo intertextual.
 
@@ -91,12 +91,12 @@ Más perfiles en el [índice de roles](../roles/README.md).
 
 **Partes:** [Parte 17 · Escritura avanzada y voz propia](../partes/17-escritura-avanzada-y-voz-propia.md) y [Parte 09](../partes/09-poesia-y-antipoesia.md)
 
-- [0363 · Qué es la voz y cómo se encuentra](../classes/0363/README.md)
-- [0211 · Poesía oral, performance y slam](../classes/0211/README.md)
-- [0214 · Editar un poemario: orden, ciclos y ritmo](../classes/0214/README.md)
-- [0215 · Lectura pública y recitación](../classes/0215/README.md)
-- [0216 · Mercado de la poesía: editoriales, premios y circulación](../classes/0216/README.md)
-- [0217 · Proyecto: poemario breve con criterio editorial](../classes/0217/README.md)
+- [17.01 · Qué es la voz y cómo se encuentra](../classes/17/01/README.md)
+- [09.14 · Poesía oral, performance y slam](../classes/09/14/README.md)
+- [09.17 · Editar un poemario: orden, ciclos y ritmo](../classes/09/17/README.md)
+- [09.18 · Lectura pública y recitación](../classes/09/18/README.md)
+- [09.19 · Mercado de la poesía: editoriales, premios y circulación](../classes/09/19/README.md)
+- [09.20 · Proyecto: poemario breve con criterio editorial](../classes/09/20/README.md)
 
 **Evidencia al cerrar la etapa:** poemario breve ordenado, con lectura pública registrada y plan de envío a convocatorias.
 
@@ -146,11 +146,11 @@ Más perfiles en el [índice de roles](../roles/README.md).
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 09 · Poesía y antipoesía](../partes/09-poesia-y-antipoesia.md) · clases 0198–0217
-- [Parte 03 · Lengua: gramática, ortografía y puntuación](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md) · clases 0031–0060
-- [Parte 13 · Autores, obras y escuelas](../partes/13-autores-obras-y-escuelas.md) · clases 0270–0302
-- [Parte 14 · Literatura mundial y tradiciones](../partes/14-literatura-mundial-y-tradiciones.md) · clases 0303–0334
-- [Parte 17 · Escritura avanzada y voz propia](../partes/17-escritura-avanzada-y-voz-propia.md) · clases 0363–0380
+- [Parte 09 · Poesía y antipoesía](../partes/09-poesia-y-antipoesia.md) · clases 09.01–09.20
+- [Parte 03 · Lengua: gramática, ortografía y puntuación](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md) · clases 03.01–03.30
+- [Parte 13 · Autores, obras y escuelas](../partes/13-autores-obras-y-escuelas.md) · clases 13.01–13.33
+- [Parte 14 · Literatura mundial y tradiciones](../partes/14-literatura-mundial-y-tradiciones.md) · clases 14.01–14.32
+- [Parte 17 · Escritura avanzada y voz propia](../partes/17-escritura-avanzada-y-voz-propia.md) · clases 17.01–17.18
 <!-- partes:fin -->
 
 ---

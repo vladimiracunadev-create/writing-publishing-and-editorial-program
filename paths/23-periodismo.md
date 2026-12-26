@@ -39,12 +39,12 @@ Más detalle de cada perfil en el [índice de roles](../roles/README.md). Esta r
 
 **Partes:** [Parte 11 · Periodismo](../partes/11-periodismo.md) y [Parte 05 · Lectura crítica y comprensión](../partes/05-lectura-critica-y-comprension.md)
 
-- [0232 · Qué es el periodismo y para qué sirve](../classes/0232/README.md)
-- [0233 · Noticia: valor noticioso y pirámide invertida](../classes/0233/README.md)
-- [0244 · Titulares, bajadas y copetes](../classes/0244/README.md)
-- [0245 · Estilo periodístico y manual de estilo](../classes/0245/README.md)
-- [0085 · Evaluar fuentes y su fiabilidad](../classes/0085/README.md)
-- [0086 · Desinformación, noticias falsas y verificación](../classes/0086/README.md)
+- [11.01 · Qué es el periodismo y para qué sirve](../classes/11/01/README.md)
+- [11.02 · Noticia: valor noticioso y pirámide invertida](../classes/11/02/README.md)
+- [11.13 · Titulares, bajadas y copetes](../classes/11/13/README.md)
+- [11.14 · Estilo periodístico y manual de estilo](../classes/11/14/README.md)
+- [05.09 · Evaluar fuentes y su fiabilidad](../classes/05/09/README.md)
+- [05.10 · Desinformación, noticias falsas y verificación](../classes/05/10/README.md)
 
 **Evidencia al cerrar la etapa:** tres notas breves con titular, bajada y ficha de fuentes, cada una con su criterio de valor noticioso justificado.
 
@@ -52,13 +52,13 @@ Más detalle de cada perfil en el [índice de roles](../roles/README.md). Esta r
 
 **Partes:** [Parte 11](../partes/11-periodismo.md), [Parte 18 · Oratoria y entrevista](../partes/18-oratoria-y-entrevista.md) y [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md)
 
-- [0234 · Fuentes: tipos, verificación y protección](../classes/0234/README.md)
-- [0235 · Entrevista periodística](../classes/0235/README.md)
-- [0391 · Preparar una entrevista](../classes/0391/README.md)
-- [0392 · Tipos de pregunta y escucha en entrevista](../classes/0392/README.md)
-- [0243 · Verificación de hechos (fact-checking)](../classes/0243/README.md)
-- [0751 · Verificación de datos y cifras](../classes/0751/README.md)
-- [0754 · Entrevistas como fuente](../classes/0754/README.md)
+- [11.03 · Fuentes: tipos, verificación y protección](../classes/11/03/README.md)
+- [11.04 · Entrevista periodística](../classes/11/04/README.md)
+- [18.11 · Preparar una entrevista](../classes/18/11/README.md)
+- [18.12 · Tipos de pregunta y escucha en entrevista](../classes/18/12/README.md)
+- [11.12 · Verificación de hechos (fact-checking)](../classes/11/12/README.md)
+- [33.10 · Verificación de datos y cifras](../classes/33/10/README.md)
+- [33.13 · Entrevistas como fuente](../classes/33/13/README.md)
 
 **Evidencia al cerrar la etapa:** cuaderno de verificación con al menos diez afirmaciones contrastadas con dos fuentes independientes y una entrevista transcrita.
 
@@ -66,13 +66,13 @@ Más detalle de cada perfil en el [índice de roles](../roles/README.md). Esta r
 
 **Partes:** [Parte 11](../partes/11-periodismo.md) y [Parte 12 · Artículos, ensayo y no ficción](../partes/12-articulos-ensayo-y-no-ficcion.md)
 
-- [0236 · Crónica](../classes/0236/README.md)
-- [0237 · Reportaje](../classes/0237/README.md)
-- [0238 · Perfil](../classes/0238/README.md)
-- [0239 · Opinión y columna](../classes/0239/README.md)
-- [0240 · Editorial y línea editorial](../classes/0240/README.md)
-- [0248 · Periodismo narrativo y no ficción creativa](../classes/0248/README.md)
-- [0252 · Periodismo cultural y reseña](../classes/0252/README.md)
+- [11.05 · Crónica](../classes/11/05/README.md)
+- [11.06 · Reportaje](../classes/11/06/README.md)
+- [11.07 · Perfil](../classes/11/07/README.md)
+- [11.08 · Opinión y columna](../classes/11/08/README.md)
+- [11.09 · Editorial y línea editorial](../classes/11/09/README.md)
+- [11.17 · Periodismo narrativo y no ficción creativa](../classes/11/17/README.md)
+- [11.21 · Periodismo cultural y reseña](../classes/11/21/README.md)
 
 **Evidencia al cerrar la etapa:** una crónica y un perfil publicables, más una columna que distinga hecho de opinión.
 
@@ -80,12 +80,12 @@ Más detalle de cada perfil en el [índice de roles](../roles/README.md). Esta r
 
 **Partes:** [Parte 11](../partes/11-periodismo.md) y [Parte 33](../partes/33-investigacion-y-documentacion.md)
 
-- [0241 · Periodismo de investigación](../classes/0241/README.md)
-- [0242 · Periodismo de datos](../classes/0242/README.md)
-- [0246 · Fotografía y fotoperiodismo](../classes/0246/README.md)
-- [0247 · Periodismo digital y SEO](../classes/0247/README.md)
-- [0746 · Archivos, hemerotecas y fuentes orales](../classes/0746/README.md)
-- [0757 · Trazabilidad: de la nota al texto final](../classes/0757/README.md)
+- [11.10 · Periodismo de investigación](../classes/11/10/README.md)
+- [11.11 · Periodismo de datos](../classes/11/11/README.md)
+- [11.15 · Fotografía y fotoperiodismo](../classes/11/15/README.md)
+- [11.16 · Periodismo digital y SEO](../classes/11/16/README.md)
+- [33.05 · Archivos, hemerotecas y fuentes orales](../classes/33/05/README.md)
+- [33.16 · Trazabilidad: de la nota al texto final](../classes/33/16/README.md)
 
 **Evidencia al cerrar la etapa:** minidossier con hipótesis, fuentes primarias, tabla de datos y cadena de trazabilidad del dato al texto.
 
@@ -93,13 +93,13 @@ Más detalle de cada perfil en el [índice de roles](../roles/README.md). Esta r
 
 **Partes:** [Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) y [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md)
 
-- [0249 · Ética, errores y rectificaciones](../classes/0249/README.md)
-- [0250 · Derecho a la información y límites legales](../classes/0250/README.md)
-- [0815 · Derecho a la información, difamación y privacidad](../classes/0815/README.md)
-- [0813 · Derechos e inteligencia artificial](../classes/0813/README.md)
-- [1060 · Transparencia en el uso de IA](../classes/1060/README.md)
-- [1065 · Gestión de errores y rectificación pública](../classes/1065/README.md)
-- [0253 · Proyecto: reportaje con dossier de fuentes](../classes/0253/README.md)
+- [11.18 · Ética, errores y rectificaciones](../classes/11/18/README.md)
+- [11.19 · Derecho a la información y límites legales](../classes/11/19/README.md)
+- [36.20 · Derecho a la información, difamación y privacidad](../classes/36/20/README.md)
+- [36.18 · Derechos e inteligencia artificial](../classes/36/18/README.md)
+- [48.08 · Transparencia en el uso de IA](../classes/48/08/README.md)
+- [48.13 · Gestión de errores y rectificación pública](../classes/48/13/README.md)
+- [11.22 · Proyecto: reportaje con dossier de fuentes](../classes/11/22/README.md)
 
 **Evidencia al cerrar la etapa:** reportaje con dossier de fuentes, protocolo de rectificación y declaración de uso de IA.
 
@@ -150,12 +150,12 @@ Más detalle de cada perfil en el [índice de roles](../roles/README.md). Esta r
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 11 · Periodismo](../partes/11-periodismo.md) · clases 0232–0253
-- [Parte 12 · Artículos, ensayo y no ficción](../partes/12-articulos-ensayo-y-no-ficcion.md) · clases 0254–0269
-- [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md) · clases 0742–0759
-- [Parte 18 · Oratoria y entrevista](../partes/18-oratoria-y-entrevista.md) · clases 0381–0398
-- [Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · clases 1053–1066
-- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · clases 0796–0817
+- [Parte 11 · Periodismo](../partes/11-periodismo.md) · clases 11.01–11.22
+- [Parte 12 · Artículos, ensayo y no ficción](../partes/12-articulos-ensayo-y-no-ficcion.md) · clases 12.01–12.16
+- [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md) · clases 33.01–33.18
+- [Parte 18 · Oratoria y entrevista](../partes/18-oratoria-y-entrevista.md) · clases 18.01–18.18
+- [Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · clases 48.01–48.14
+- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · clases 36.01–36.22
 <!-- partes:fin -->
 
 ---

@@ -64,36 +64,36 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0628 · Ecosistema de la publicación científica](../classes/0628/README.md) | Diagrama del ecosistema con actores, funciones y flujos de un artículo concreto. | 📝 ficha (por desarrollar) |
-| 2 | [0629 · Tipos de revistas, libros y actas](../classes/0629/README.md) | Cuadro de tipos de publicación con función, público y criterios de evaluación. | 📝 ficha (por desarrollar) |
-| 3 | [0630 · Revisión por pares: modelos y ética](../classes/0630/README.md) | Informe de revisión simulado de un artículo con criterios, juicio y declaración de conflictos. | 📝 ficha (por desarrollar) |
-| 4 | [0631 · Acceso abierto: vías, licencias y políticas](../classes/0631/README.md) | Análisis de la política de acceso abierto de una revista con vías, licencia y costos por verificar. | 📝 ficha (por desarrollar) |
-| 5 | [0632 · Editorial universitaria y de investigación](../classes/0632/README.md) | Ficha de una editorial universitaria con misión, comité, flujo de evaluación y financiación. | 📝 ficha (por desarrollar) |
-| 6 | [0633 · Estructura de un artículo científico](../classes/0633/README.md) | Esquema de un artículo real con la función de cada sección y su resumen reescrito. | 📝 ficha (por desarrollar) |
-| 7 | [0634 · Preparar un manuscrito para revisión](../classes/0634/README.md) | Paquete de envío con manuscrito, carta de presentación y lista de verificación completa. | 📝 ficha (por desarrollar) |
-| 8 | [0635 · Cartas de respuesta a revisores](../classes/0635/README.md) | Carta de respuesta punto por punto con cambios señalados a tres comentarios simulados. | 📝 ficha (por desarrollar) |
-| 9 | [0636 · Gestión de revisiones y decisiones editoriales](../classes/0636/README.md) | Registro de decisión editorial con informes resumidos, decisión motivada y comunicación al autor. | 📝 ficha (por desarrollar) |
-| 10 | [0637 · Plataformas editoriales: OJS y otras](../classes/0637/README.md) | Instalación o demo configurada con una revista, secciones, roles y un envío de prueba. | 📝 ficha (por desarrollar) |
-| 11 | [0638 · JATS XML: fundamentos](../classes/0638/README.md) | Un artículo breve marcado en JATS XML y validado con una herramienta. | 📝 ficha (por desarrollar) |
-| 12 | [0639 · Flujo de producción con XML](../classes/0639/README.md) | Diagrama de un flujo XML con entradas, validaciones y salidas y un caso probado. | 📝 ficha (por desarrollar) |
-| 13 | [0640 · Citas, referencias y gestores bibliográficos](../classes/0640/README.md) | Biblioteca de veinte referencias en un gestor y un documento con citas generadas. | 📝 ficha (por desarrollar) |
-| 14 | [0641 · Estilos de referencia y normalización](../classes/0641/README.md) | La misma lista de diez referencias normalizada en dos estilos con una tabla de diferencias. | 📝 ficha (por desarrollar) |
-| 15 | [0642 · Figuras, tablas y datos suplementarios](../classes/0642/README.md) | Tres figuras y dos tablas con títulos y notas autosuficientes y un permiso de uso. | 📝 ficha (por desarrollar) |
-| 16 | [0643 · Datos abiertos y reproducibilidad](../classes/0643/README.md) | Plan de gestión de datos de una página con formato, repositorio, licencia y restricciones. | 📝 ficha (por desarrollar) |
-| 17 | [0644 · Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc](../classes/0644/README.md) | Tabla de cinco indexadores con criterios, alcance y vigencia por verificar. | 📝 ficha (por desarrollar) |
-| 18 | [0645 · Indicadores bibliométricos y su crítica](../classes/0645/README.md) | Análisis de tres indicadores de una revista con sus límites y una nota crítica. | 📝 ficha (por desarrollar) |
-| 19 | [0646 · Integridad: plagio, fabricación y revistas depredadoras](../classes/0646/README.md) | Lista de verificación para evaluar una revista y un caso de integridad analizado. | 📝 ficha (por desarrollar) |
-| 20 | [0647 · Retractaciones y correcciones](../classes/0647/README.md) | Aviso de corrección y de retractación redactados para dos casos simulados. | 📝 ficha (por desarrollar) |
-| 21 | [0648 · Derechos de autor y licencias Creative Commons en ciencia](../classes/0648/README.md) | Cuadro de licencias CC con condiciones y un acuerdo de publicación analizado. | 📝 ficha (por desarrollar) |
-| 22 | [0649 · Repositorios institucionales](../classes/0649/README.md) | Un depósito simulado con metadatos completos y política de acceso. | 📝 ficha (por desarrollar) |
-| 23 | [0650 · Preprints y ciencia abierta](../classes/0650/README.md) | Nota comparativa de ciclo con y sin preprint y las políticas de dos revistas. | 📝 ficha (por desarrollar) |
-| 24 | [0651 · Libros académicos: propuesta, evaluación y producción](../classes/0651/README.md) | Propuesta editorial de un libro académico con público, aporte, estructura y plan de evaluación. | 📝 ficha (por desarrollar) |
-| 25 | [0652 · Edición de actas y volúmenes colectivos](../classes/0652/README.md) | Manual de estilo del volumen y calendario de edición de un libro colectivo. | 📝 ficha (por desarrollar) |
-| 26 | [0653 · Edición crítica y aparato filológico](../classes/0653/README.md) | Fragmento editado con aparato de variantes y criterios de edición explicitados. | 📝 ficha (por desarrollar) |
-| 27 | [0654 · Humanidades digitales y edición digital académica](../classes/0654/README.md) | Ficha de un proyecto de edición digital con estándares, publicación y plan de preservación. | 📝 ficha (por desarrollar) |
-| 28 | [0655 · Traducción científica](../classes/0655/README.md) | Glosario de un proyecto de traducción con diez términos y una muestra traducida y revisada. | 📝 ficha (por desarrollar) |
-| 29 | [0656 · Comunicación científica y divulgación](../classes/0656/README.md) | Texto de divulgación de 600 palabras a partir de un artículo, con verificación de afirmaciones. | 📝 ficha (por desarrollar) |
-| 30 | [0657 · Proyecto: dossier editorial de un artículo hasta su publicación](../classes/0657/README.md) | Dossier completo del recorrido de un artículo con documentos, decisiones y metadatos. | 📝 ficha (por desarrollar) |
+| 1 | [28.01 · Ecosistema de la publicación científica](../classes/28/01/README.md) | Diagrama del ecosistema con actores, funciones y flujos de un artículo concreto. | 📝 ficha (por desarrollar) |
+| 2 | [28.02 · Tipos de revistas, libros y actas](../classes/28/02/README.md) | Cuadro de tipos de publicación con función, público y criterios de evaluación. | 📝 ficha (por desarrollar) |
+| 3 | [28.03 · Revisión por pares: modelos y ética](../classes/28/03/README.md) | Informe de revisión simulado de un artículo con criterios, juicio y declaración de conflictos. | 📝 ficha (por desarrollar) |
+| 4 | [28.04 · Acceso abierto: vías, licencias y políticas](../classes/28/04/README.md) | Análisis de la política de acceso abierto de una revista con vías, licencia y costos por verificar. | 📝 ficha (por desarrollar) |
+| 5 | [28.05 · Editorial universitaria y de investigación](../classes/28/05/README.md) | Ficha de una editorial universitaria con misión, comité, flujo de evaluación y financiación. | 📝 ficha (por desarrollar) |
+| 6 | [28.06 · Estructura de un artículo científico](../classes/28/06/README.md) | Esquema de un artículo real con la función de cada sección y su resumen reescrito. | 📝 ficha (por desarrollar) |
+| 7 | [28.07 · Preparar un manuscrito para revisión](../classes/28/07/README.md) | Paquete de envío con manuscrito, carta de presentación y lista de verificación completa. | 📝 ficha (por desarrollar) |
+| 8 | [28.08 · Cartas de respuesta a revisores](../classes/28/08/README.md) | Carta de respuesta punto por punto con cambios señalados a tres comentarios simulados. | 📝 ficha (por desarrollar) |
+| 9 | [28.09 · Gestión de revisiones y decisiones editoriales](../classes/28/09/README.md) | Registro de decisión editorial con informes resumidos, decisión motivada y comunicación al autor. | 📝 ficha (por desarrollar) |
+| 10 | [28.10 · Plataformas editoriales: OJS y otras](../classes/28/10/README.md) | Instalación o demo configurada con una revista, secciones, roles y un envío de prueba. | 📝 ficha (por desarrollar) |
+| 11 | [28.11 · JATS XML: fundamentos](../classes/28/11/README.md) | Un artículo breve marcado en JATS XML y validado con una herramienta. | 📝 ficha (por desarrollar) |
+| 12 | [28.12 · Flujo de producción con XML](../classes/28/12/README.md) | Diagrama de un flujo XML con entradas, validaciones y salidas y un caso probado. | 📝 ficha (por desarrollar) |
+| 13 | [28.13 · Citas, referencias y gestores bibliográficos](../classes/28/13/README.md) | Biblioteca de veinte referencias en un gestor y un documento con citas generadas. | 📝 ficha (por desarrollar) |
+| 14 | [28.14 · Estilos de referencia y normalización](../classes/28/14/README.md) | La misma lista de diez referencias normalizada en dos estilos con una tabla de diferencias. | 📝 ficha (por desarrollar) |
+| 15 | [28.15 · Figuras, tablas y datos suplementarios](../classes/28/15/README.md) | Tres figuras y dos tablas con títulos y notas autosuficientes y un permiso de uso. | 📝 ficha (por desarrollar) |
+| 16 | [28.16 · Datos abiertos y reproducibilidad](../classes/28/16/README.md) | Plan de gestión de datos de una página con formato, repositorio, licencia y restricciones. | 📝 ficha (por desarrollar) |
+| 17 | [28.17 · Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc](../classes/28/17/README.md) | Tabla de cinco indexadores con criterios, alcance y vigencia por verificar. | 📝 ficha (por desarrollar) |
+| 18 | [28.18 · Indicadores bibliométricos y su crítica](../classes/28/18/README.md) | Análisis de tres indicadores de una revista con sus límites y una nota crítica. | 📝 ficha (por desarrollar) |
+| 19 | [28.19 · Integridad: plagio, fabricación y revistas depredadoras](../classes/28/19/README.md) | Lista de verificación para evaluar una revista y un caso de integridad analizado. | 📝 ficha (por desarrollar) |
+| 20 | [28.20 · Retractaciones y correcciones](../classes/28/20/README.md) | Aviso de corrección y de retractación redactados para dos casos simulados. | 📝 ficha (por desarrollar) |
+| 21 | [28.21 · Derechos de autor y licencias Creative Commons en ciencia](../classes/28/21/README.md) | Cuadro de licencias CC con condiciones y un acuerdo de publicación analizado. | 📝 ficha (por desarrollar) |
+| 22 | [28.22 · Repositorios institucionales](../classes/28/22/README.md) | Un depósito simulado con metadatos completos y política de acceso. | 📝 ficha (por desarrollar) |
+| 23 | [28.23 · Preprints y ciencia abierta](../classes/28/23/README.md) | Nota comparativa de ciclo con y sin preprint y las políticas de dos revistas. | 📝 ficha (por desarrollar) |
+| 24 | [28.24 · Libros académicos: propuesta, evaluación y producción](../classes/28/24/README.md) | Propuesta editorial de un libro académico con público, aporte, estructura y plan de evaluación. | 📝 ficha (por desarrollar) |
+| 25 | [28.25 · Edición de actas y volúmenes colectivos](../classes/28/25/README.md) | Manual de estilo del volumen y calendario de edición de un libro colectivo. | 📝 ficha (por desarrollar) |
+| 26 | [28.26 · Edición crítica y aparato filológico](../classes/28/26/README.md) | Fragmento editado con aparato de variantes y criterios de edición explicitados. | 📝 ficha (por desarrollar) |
+| 27 | [28.27 · Humanidades digitales y edición digital académica](../classes/28/27/README.md) | Ficha de un proyecto de edición digital con estándares, publicación y plan de preservación. | 📝 ficha (por desarrollar) |
+| 28 | [28.28 · Traducción científica](../classes/28/28/README.md) | Glosario de un proyecto de traducción con diez términos y una muestra traducida y revisada. | 📝 ficha (por desarrollar) |
+| 29 | [28.29 · Comunicación científica y divulgación](../classes/28/29/README.md) | Texto de divulgación de 600 palabras a partir de un artículo, con verificación de afirmaciones. | 📝 ficha (por desarrollar) |
+| 30 | [28.30 · Proyecto: dossier editorial de un artículo hasta su publicación](../classes/28/30/README.md) | Dossier completo del recorrido de un artículo con documentos, decisiones y metadatos. | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -103,181 +103,181 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Quiénes intervienen para que un resultado de investigación llegue a ser una publicación? La clase presenta autores, revisores, editores, editoriales, sociedades científicas, bibliotecas, indexadores y financiadores, y cómo se relacionan. Un ejemplo: el recorrido de un artículo desde la idea hasta su cita en otro trabajo. Cuesta ver el sistema completo y sus incentivos. Es el mapa para todas las clases y se conecta con la parte 21, Editorial tradicional y cargos, y la parte 29, Revistas y publicaciones seriadas.
 
-**Evidencia:** Diagrama del ecosistema con actores, funciones y flujos de un artículo concreto. · [Abrir la clase →](../classes/0628/README.md)
+**Evidencia:** Diagrama del ecosistema con actores, funciones y flujos de un artículo concreto. · [Abrir la clase →](../classes/28/01/README.md)
 
 ### 02. Tipos de revistas, libros y actas
 
 No toda publicación académica es igual. La clase distingue revistas científicas, de divulgación y profesionales, monografías, libros colectivos, manuales y actas de congresos, con su peso y su público. Un ejemplo: en algunas áreas se valoran los libros y en otras los artículos. Cuesta que cada comunidad académica pondera distinto. Se conecta con Libros académicos: propuesta, evaluación y producción, Edición de actas y volúmenes colectivos y Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc.
 
-**Evidencia:** Cuadro de tipos de publicación con función, público y criterios de evaluación. · [Abrir la clase →](../classes/0629/README.md)
+**Evidencia:** Cuadro de tipos de publicación con función, público y criterios de evaluación. · [Abrir la clase →](../classes/28/02/README.md)
 
 ### 03. Revisión por pares: modelos y ética
 
 ¿Cómo se decide si un trabajo merece publicarse? La clase explica la revisión por pares y sus modelos: simple ciego, doble ciego, abierta y posterior a la publicación, con sus ventajas y sesgos. Un ejemplo: un revisor con conflicto de intereses debe declararlo y retirarse. Cuesta equilibrar rigor, rapidez y confidencialidad. Se conecta con Gestión de revisiones y decisiones editoriales, Cartas de respuesta a revisores e Integridad: plagio, fabricación y revistas depredadoras.
 
-**Evidencia:** Informe de revisión simulado de un artículo con criterios, juicio y declaración de conflictos. · [Abrir la clase →](../classes/0630/README.md)
+**Evidencia:** Informe de revisión simulado de un artículo con criterios, juicio y declaración de conflictos. · [Abrir la clase →](../classes/28/03/README.md)
 
 ### 04. Acceso abierto: vías, licencias y políticas
 
 El acceso abierto permite leer sin pago. La clase distingue vía dorada, verde y diamante, el pago por procesamiento de artículos (APC), las licencias y las políticas de financiadores. Un ejemplo: depositar la versión aceptada en un repositorio tras un periodo de embargo, si la política lo permite. Cuesta separar acceso abierto de calidad o gratuidad real. Se conecta con Derechos de autor y licencias Creative Commons en ciencia, Repositorios institucionales y Preprints y ciencia abierta.
 
-**Evidencia:** Análisis de la política de acceso abierto de una revista con vías, licencia y costos por verificar. · [Abrir la clase →](../classes/0631/README.md)
+**Evidencia:** Análisis de la política de acceso abierto de una revista con vías, licencia y costos por verificar. · [Abrir la clase →](../classes/28/04/README.md)
 
 ### 05. Editorial universitaria y de investigación
 
 Las editoriales universitarias publican conocimiento con criterios académicos y no solo comerciales. La clase explica su misión, financiación, comités editoriales, evaluación de originales y distribución, y cómo difieren de una editorial comercial. Un ejemplo: un comité evalúa un manuscrito por su aporte, no por su venta esperada. Cuesta sostenerse con presupuestos limitados. Se conecta con la parte 21, Editorial tradicional y cargos, y la parte 37, La editorial como empresa.
 
-**Evidencia:** Ficha de una editorial universitaria con misión, comité, flujo de evaluación y financiación. · [Abrir la clase →](../classes/0632/README.md)
+**Evidencia:** Ficha de una editorial universitaria con misión, comité, flujo de evaluación y financiación. · [Abrir la clase →](../classes/28/05/README.md)
 
 ### 06. Estructura de un artículo científico
 
 Un artículo sigue una estructura reconocible. La clase explica el modelo IMRyD (introducción, métodos, resultados y discusión), el resumen, las palabras clave y el título, y las variantes según el área. Un ejemplo: un resumen que permite entender el trabajo sin leer el cuerpo. Cuesta mantener cada sección en su función. Se conecta con Preparar un manuscrito para revisión, Figuras, tablas y datos suplementarios y la parte 12, Artículos, ensayo y no ficción.
 
-**Evidencia:** Esquema de un artículo real con la función de cada sección y su resumen reescrito. · [Abrir la clase →](../classes/0633/README.md)
+**Evidencia:** Esquema de un artículo real con la función de cada sección y su resumen reescrito. · [Abrir la clase →](../classes/28/06/README.md)
 
 ### 07. Preparar un manuscrito para revisión
 
 Antes de enviar, el manuscrito debe cumplir lo que pide la revista. La clase revisa guía de autores, formato, anonimización, declaraciones (conflictos, financiación, ética, uso de IA), carta de presentación y lista de verificación. Un ejemplo: un envío rechazado por no seguir el formato aunque la ciencia sea buena. Cuesta tomar las reglas en serio. Se conecta con Estructura de un artículo científico y Plataformas editoriales: OJS y otras.
 
-**Evidencia:** Paquete de envío con manuscrito, carta de presentación y lista de verificación completa. · [Abrir la clase →](../classes/0634/README.md)
+**Evidencia:** Paquete de envío con manuscrito, carta de presentación y lista de verificación completa. · [Abrir la clase →](../classes/28/07/README.md)
 
 ### 08. Cartas de respuesta a revisores
 
 Responder bien a los revisores decide el resultado. La clase enseña a estructurar la carta: agradecer, responder punto por punto, indicar el cambio con su ubicación y justificar con respeto lo que no se acepta. Un ejemplo: ante una crítica injusta, explicar con datos sin descalificar. Cuesta controlar la reacción emocional. Se conecta con Revisión por pares: modelos y ética y Gestión de revisiones y decisiones editoriales.
 
-**Evidencia:** Carta de respuesta punto por punto con cambios señalados a tres comentarios simulados. · [Abrir la clase →](../classes/0635/README.md)
+**Evidencia:** Carta de respuesta punto por punto con cambios señalados a tres comentarios simulados. · [Abrir la clase →](../classes/28/08/README.md)
 
 ### 09. Gestión de revisiones y decisiones editoriales
 
 Desde el punto de vista del editor, ¿cómo se decide? La clase trata la preselección, la elección de revisores, los plazos, la integración de informes contradictorios y las decisiones posibles: aceptar, revisar menor o mayor, rechazar. Un ejemplo: dos revisores discrepan y se pide un tercero o se decide con argumentos. Cuesta mantener la imparcialidad. Se conecta con Revisión por pares: modelos y ética y Plataformas editoriales: OJS y otras.
 
-**Evidencia:** Registro de decisión editorial con informes resumidos, decisión motivada y comunicación al autor. · [Abrir la clase →](../classes/0636/README.md)
+**Evidencia:** Registro de decisión editorial con informes resumidos, decisión motivada y comunicación al autor. · [Abrir la clase →](../classes/28/09/README.md)
 
 ### 10. Plataformas editoriales: OJS y otras
 
 Una plataforma gestiona envíos, revisiones y publicación. La clase presenta Open Journal Systems (OJS) y otros sistemas, sus roles (autor, editor, revisor, corrector), flujos, metadatos y publicación. Un ejemplo: configurar una sección y un flujo de revisión en una instalación de prueba. Cuesta configurar roles y notificaciones. Se conecta con Flujo de producción con XML, la parte 24, Software y producción editorial, y la parte 27, Metadatos, identificadores y descubribilidad.
 
-**Evidencia:** Instalación o demo configurada con una revista, secciones, roles y un envío de prueba. · [Abrir la clase →](../classes/0637/README.md)
+**Evidencia:** Instalación o demo configurada con una revista, secciones, roles y un envío de prueba. · [Abrir la clase →](../classes/28/10/README.md)
 
 ### 11. JATS XML: fundamentos
 
 JATS (Journal Article Tag Suite) es un formato XML para describir artículos de revista. La clase explica su lógica: separar contenido y presentación, marcar título, autores, afiliaciones, resumen, secciones, referencias y figuras. Un ejemplo: marcar una referencia para que se extraiga automáticamente a bases de datos. Cuesta pensar en estructura y no en apariencia. Se conecta con Flujo de producción con XML y con la parte 26, Digital publishing, EPUB y accesibilidad.
 
-**Evidencia:** Un artículo breve marcado en JATS XML y validado con una herramienta. · [Abrir la clase →](../classes/0638/README.md)
+**Evidencia:** Un artículo breve marcado en JATS XML y validado con una herramienta. · [Abrir la clase →](../classes/28/11/README.md)
 
 ### 12. Flujo de producción con XML
 
 El flujo con XML hace que de un único archivo salgan varios productos. La clase muestra el recorrido: manuscrito, marcado, validación, generación de PDF, HTML y EPUB, depósito en indexadores. Un ejemplo: corregir un error en el XML y regenerar todos los formatos. Cuesta la inversión inicial. Se conecta con JATS XML: fundamentos, Plataformas editoriales: OJS y otras e Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc.
 
-**Evidencia:** Diagrama de un flujo XML con entradas, validaciones y salidas y un caso probado. · [Abrir la clase →](../classes/0639/README.md)
+**Evidencia:** Diagrama de un flujo XML con entradas, validaciones y salidas y un caso probado. · [Abrir la clase →](../classes/28/12/README.md)
 
 ### 13. Citas, referencias y gestores bibliográficos
 
 Citar da crédito y permite comprobar. La clase explica la diferencia entre cita y referencia, cuándo citar, cómo evitar la cita descuidada y cómo usar gestores bibliográficos (Zotero y similares) para guardar, anotar y generar referencias. Un ejemplo: un cambio de estilo aplicado a cien referencias en un clic. Cuesta mantener la biblioteca limpia. Se conecta con Estilos de referencia y normalización y la parte 33, Investigación y documentación.
 
-**Evidencia:** Biblioteca de veinte referencias en un gestor y un documento con citas generadas. · [Abrir la clase →](../classes/0640/README.md)
+**Evidencia:** Biblioteca de veinte referencias en un gestor y un documento con citas generadas. · [Abrir la clase →](../classes/28/13/README.md)
 
 ### 14. Estilos de referencia y normalización
 
 Cada disciplina y revista usa su estilo: APA, Chicago, Vancouver, ISO 690, MLA y otros. La clase explica sus lógicas (autor-fecha o numérico), cómo normalizar una lista y cómo detectar inconsistencias. Un ejemplo: pasar una bibliografía de APA a Vancouver. Cuesta aceptar el estilo de la revista y no el propio. Se conecta con Citas, referencias y gestores bibliográficos y con la parte 19, Corrección y edición profesional.
 
-**Evidencia:** La misma lista de diez referencias normalizada en dos estilos con una tabla de diferencias. · [Abrir la clase →](../classes/0641/README.md)
+**Evidencia:** La misma lista de diez referencias normalizada en dos estilos con una tabla de diferencias. · [Abrir la clase →](../classes/28/14/README.md)
 
 ### 15. Figuras, tablas y datos suplementarios
 
 Las figuras y tablas comunican resultados. La clase trata cómo diseñarlas, numerarlas, titularlas y citarlas, qué calidad necesitan, qué derechos hay que gestionar y qué pasa con el material suplementario. Un ejemplo: una figura sin unidades en los ejes que no se entiende por sí sola. Cuesta la autonomía de cada figura. Se conecta con Estructura de un artículo científico, Resolución, formatos de imagen y PDF/X (parte 25) y Datos abiertos y reproducibilidad.
 
-**Evidencia:** Tres figuras y dos tablas con títulos y notas autosuficientes y un permiso de uso. · [Abrir la clase →](../classes/0642/README.md)
+**Evidencia:** Tres figuras y dos tablas con títulos y notas autosuficientes y un permiso de uso. · [Abrir la clase →](../classes/28/15/README.md)
 
 ### 16. Datos abiertos y reproducibilidad
 
 Un resultado debería poder comprobarse. La clase explica datos abiertos, principios FAIR (localizables, accesibles, interoperables y reutilizables), repositorios de datos, código compartido y la reproducibilidad. Un ejemplo: publicar los datos y el código junto con el artículo con una licencia clara. Cuesta anonimizar datos sensibles y documentarlos. Se conecta con Repositorios institucionales, Preprints y ciencia abierta y la parte 33, Investigación y documentación.
 
-**Evidencia:** Plan de gestión de datos de una página con formato, repositorio, licencia y restricciones. · [Abrir la clase →](../classes/0643/README.md)
+**Evidencia:** Plan de gestión de datos de una página con formato, repositorio, licencia y restricciones. · [Abrir la clase →](../classes/28/16/README.md)
 
 ### 17. Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc
 
 La indexación hace visible una revista. La clase compara bases como Scopus y Web of Science (selectivas y comerciales), DOAJ (directorio de acceso abierto), SciELO y Redalyc (regionales), y sus criterios de ingreso. Un ejemplo: una revista regional prepara su postulación revisando requisitos de periodicidad y calidad. Los criterios cambian: verifica en cada fuente oficial. Se conecta con Indicadores bibliométricos y su crítica y la parte 27.
 
-**Evidencia:** Tabla de cinco indexadores con criterios, alcance y vigencia por verificar. · [Abrir la clase →](../classes/0644/README.md)
+**Evidencia:** Tabla de cinco indexadores con criterios, alcance y vigencia por verificar. · [Abrir la clase →](../classes/28/17/README.md)
 
 ### 18. Indicadores bibliométricos y su crítica
 
 Los indicadores miden citas, pero no calidad. La clase explica el factor de impacto, el índice h, las métricas por artículo y las alternativas, y sus críticas: sesgos por disciplina, manipulación y uso indebido para evaluar personas. Un ejemplo: comparar áreas con distinta cultura de citación es engañoso. Cuesta usar los números sin idolatrarlos. Se conecta con Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc y la parte 42, Datos, analítica y economía editorial.
 
-**Evidencia:** Análisis de tres indicadores de una revista con sus límites y una nota crítica. · [Abrir la clase →](../classes/0645/README.md)
+**Evidencia:** Análisis de tres indicadores de una revista con sus límites y una nota crítica. · [Abrir la clase →](../classes/28/18/README.md)
 
 ### 19. Integridad: plagio, fabricación y revistas depredadoras
 
 La confianza científica se protege. La clase trata plagio, autoplagio, fabricación y falsificación de datos, manipulación de imágenes, autoría ficticia, compra de autorías y revistas depredadoras, y cómo detectarlos y actuar. Un ejemplo: revisar señales de una revista depredadora antes de enviar un artículo. Cuesta ser prudente sin acusar sin prueba. Se conecta con Retractaciones y correcciones y con la parte 48, Ética, sostenibilidad y responsabilidad editorial.
 
-**Evidencia:** Lista de verificación para evaluar una revista y un caso de integridad analizado. · [Abrir la clase →](../classes/0646/README.md)
+**Evidencia:** Lista de verificación para evaluar una revista y un caso de integridad analizado. · [Abrir la clase →](../classes/28/19/README.md)
 
 ### 20. Retractaciones y correcciones
 
 Cuando un artículo publicado tiene un problema, hay que actuar. La clase distingue fe de erratas, corrección, expresión de preocupación y retractación, y sigue las pautas generales de organismos como COPE. Un ejemplo: retractar un artículo con datos fabricados dejando visible el aviso y el motivo. Cuesta la presión de proteger la reputación. Se conecta con Integridad: plagio, fabricación y revistas depredadoras y con la parte 11, Ética, errores y rectificaciones.
 
-**Evidencia:** Aviso de corrección y de retractación redactados para dos casos simulados. · [Abrir la clase →](../classes/0647/README.md)
+**Evidencia:** Aviso de corrección y de retractación redactados para dos casos simulados. · [Abrir la clase →](../classes/28/20/README.md)
 
 ### 21. Derechos de autor y licencias Creative Commons en ciencia
 
 ¿Quién puede reutilizar un artículo? La clase explica cesión y licencia, derechos del autor y de la editorial, las licencias Creative Commons y sus condiciones, y cómo elegir según la política de acceso abierto. Un ejemplo: elegir CC BY permite reutilizar citando la autoría. Depende de la ley aplicable; no es asesoría legal. Se conecta con Acceso abierto: vías, licencias y políticas y con la parte 36, Propiedad intelectual y derechos.
 
-**Evidencia:** Cuadro de licencias CC con condiciones y un acuerdo de publicación analizado. · [Abrir la clase →](../classes/0648/README.md)
+**Evidencia:** Cuadro de licencias CC con condiciones y un acuerdo de publicación analizado. · [Abrir la clase →](../classes/28/21/README.md)
 
 ### 22. Repositorios institucionales
 
 Un repositorio preserva y difunde la producción de una institución. La clase explica su función, el depósito, los metadatos, las políticas de embargo y los identificadores persistentes. Un ejemplo: depositar la versión aceptada de un artículo y obtener un enlace estable. Cuesta lograr que se depositen los trabajos. Se conecta con la parte 30, Bibliotecología, catalogación y preservación, Acceso abierto: vías, licencias y políticas y Datos abiertos y reproducibilidad.
 
-**Evidencia:** Un depósito simulado con metadatos completos y política de acceso. · [Abrir la clase →](../classes/0649/README.md)
+**Evidencia:** Un depósito simulado con metadatos completos y política de acceso. · [Abrir la clase →](../classes/28/22/README.md)
 
 ### 23. Preprints y ciencia abierta
 
 Un preprint es una versión pública previa a la revisión formal. La clase explica sus ventajas (rapidez, prioridad) y riesgos (versiones sin revisar), la relación con las revistas y el movimiento más amplio de ciencia abierta. Un ejemplo: publicar un preprint y citarlo marcado como no revisado. Cuesta comunicar su estatus. Se conecta con Acceso abierto: vías, licencias y políticas, Datos abiertos y reproducibilidad y Comunicación científica y divulgación.
 
-**Evidencia:** Nota comparativa de ciclo con y sin preprint y las políticas de dos revistas. · [Abrir la clase →](../classes/0650/README.md)
+**Evidencia:** Nota comparativa de ciclo con y sin preprint y las políticas de dos revistas. · [Abrir la clase →](../classes/28/23/README.md)
 
 ### 24. Libros académicos: propuesta, evaluación y producción
 
 El libro académico sigue un camino distinto al del artículo. La clase trata la propuesta editorial, la evaluación por especialistas, los contratos, el trabajo con el autor, la producción y la difusión. Un ejemplo: una tesis doctoral se reescribe para convertirse en monografía. Cuesta ajustar la escritura a un lector más amplio. Se conecta con la parte 20, Construcción integral de un libro, la parte 22, Autor profesional y negocio, y Editorial universitaria y de investigación.
 
-**Evidencia:** Propuesta editorial de un libro académico con público, aporte, estructura y plan de evaluación. · [Abrir la clase →](../classes/0651/README.md)
+**Evidencia:** Propuesta editorial de un libro académico con público, aporte, estructura y plan de evaluación. · [Abrir la clase →](../classes/28/24/README.md)
 
 ### 25. Edición de actas y volúmenes colectivos
 
 Reunir textos de muchas manos exige coordinación. La clase explica la edición de actas de congreso y de libros colectivos: convocatoria, evaluación, criterios comunes, unificación de estilo, tiempos y responsabilidad de coordinadores. Un ejemplo: unificar referencias de veinte capítulos con estilos distintos. Cuesta lograr coherencia y plazos. Se conecta con Estilos de referencia y normalización, Tipos de revistas, libros y actas y la parte 19, Corrección y edición profesional.
 
-**Evidencia:** Manual de estilo del volumen y calendario de edición de un libro colectivo. · [Abrir la clase →](../classes/0652/README.md)
+**Evidencia:** Manual de estilo del volumen y calendario de edición de un libro colectivo. · [Abrir la clase →](../classes/28/25/README.md)
 
 ### 26. Edición crítica y aparato filológico
 
 Una edición crítica establece un texto fiable a partir de testimonios. La clase explica el cotejo de testimonios, las variantes, los criterios de edición, el aparato crítico y las notas. Un ejemplo: elegir entre dos lecturas de un manuscrito y justificar la decisión. Cuesta la minuciosidad y la transparencia. Se conecta con la parte 41, Historia del libro y de la edición, la parte 43, Crítica y teoría literaria y la parte 15, La Biblia y los textos sagrados como objeto histórico-literario.
 
-**Evidencia:** Fragmento editado con aparato de variantes y criterios de edición explicitados. · [Abrir la clase →](../classes/0653/README.md)
+**Evidencia:** Fragmento editado con aparato de variantes y criterios de edición explicitados. · [Abrir la clase →](../classes/28/26/README.md)
 
 ### 27. Humanidades digitales y edición digital académica
 
 Las humanidades digitales aplican herramientas informáticas a textos y fuentes. La clase presenta ediciones digitales, codificación con TEI, corpus, bases de datos y publicaciones en línea, y cómo se evalúan y preservan. Un ejemplo: una edición digital con facsímil, transcripción y notas enlazadas. Cuesta la sostenibilidad técnica a largo plazo. Se conecta con la parte 26, Digital publishing, EPUB y accesibilidad, JATS XML: fundamentos y la parte 30, Bibliotecología, catalogación y preservación.
 
-**Evidencia:** Ficha de un proyecto de edición digital con estándares, publicación y plan de preservación. · [Abrir la clase →](../classes/0654/README.md)
+**Evidencia:** Ficha de un proyecto de edición digital con estándares, publicación y plan de preservación. · [Abrir la clase →](../classes/28/27/README.md)
 
 ### 28. Traducción científica
 
 Traducir ciencia exige exactitud y estilo de campo. La clase trata terminología, convenciones de cada disciplina, traducción de artículos y libros, revisión por especialistas y el papel del inglés como lengua franca. Un ejemplo: unificar un término técnico con un glosario del proyecto. Cuesta mantener coherencia terminológica. Se conecta con la parte 31, Localización, traducción e internacionalización, y con Estilos de referencia y normalización.
 
-**Evidencia:** Glosario de un proyecto de traducción con diez términos y una muestra traducida y revisada. · [Abrir la clase →](../classes/0655/README.md)
+**Evidencia:** Glosario de un proyecto de traducción con diez términos y una muestra traducida y revisada. · [Abrir la clase →](../classes/28/28/README.md)
 
 ### 29. Comunicación científica y divulgación
 
 Contar la ciencia a públicos no expertos es parte del trabajo. La clase explica cómo traducir resultados en textos de divulgación sin exagerar, cómo trabajar con comunicados, entrevistas y redes, y cómo evitar el sensacionalismo. Un ejemplo: reescribir un resumen técnico con un titular fiel a las conclusiones. Cuesta mantener la precisión. Se conecta con la parte 11, Periodismo, en especial Periodismo cultural y reseña, y con Preprints y ciencia abierta.
 
-**Evidencia:** Texto de divulgación de 600 palabras a partir de un artículo, con verificación de afirmaciones. · [Abrir la clase →](../classes/0656/README.md)
+**Evidencia:** Texto de divulgación de 600 palabras a partir de un artículo, con verificación de afirmaciones. · [Abrir la clase →](../classes/28/29/README.md)
 
 ### 30. Proyecto: dossier editorial de un artículo hasta su publicación
 
 Proyecto de cierre. Se sigue un artículo real o simulado desde la recepción hasta la publicación y se entrega un dossier: lista de verificación de envío, informes de revisión, carta de respuesta, decisión editorial, marcado XML o plantilla, referencias normalizadas, licencias y metadatos, declaración de uso de IA y plan de depósito. Criterio de aceptación: cada decisión tiene su documento y un tercero puede reconstruir la historia editorial del artículo. Reúne todo el bloque.
 
-**Evidencia:** Dossier completo del recorrido de un artículo con documentos, decisiones y metadatos. · [Abrir la clase →](../classes/0657/README.md)
+**Evidencia:** Dossier completo del recorrido de un artículo con documentos, decisiones y metadatos. · [Abrir la clase →](../classes/28/30/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

@@ -79,14 +79,14 @@
 
 Clases recomendadas:
 
-- [0335 · Cómo estudiar un texto sagrado como objeto histórico](../classes/0335/README.md)
-- [0336 · Formación del canon bíblico](../classes/0336/README.md)
-- [0337 · Manuscritos antiguos y crítica textual](../classes/0337/README.md)
-- [0338 · Septuaginta, Vulgata y versiones antiguas](../classes/0338/README.md)
-- [0339 · Traducciones modernas de la Biblia al español](../classes/0339/README.md)
-- [0342 · Biblia de Gutenberg y la imprenta](../classes/0342/README.md)
-- [0344 · Otros textos fundacionales: Corán, Vedas, Tripiṭaka](../classes/0344/README.md)
-- [0346 · Proyecto: ficha comparada de dos ediciones](../classes/0346/README.md)
+- [15.01 · Cómo estudiar un texto sagrado como objeto histórico](../classes/15/01/README.md)
+- [15.02 · Formación del canon bíblico](../classes/15/02/README.md)
+- [15.03 · Manuscritos antiguos y crítica textual](../classes/15/03/README.md)
+- [15.04 · Septuaginta, Vulgata y versiones antiguas](../classes/15/04/README.md)
+- [15.05 · Traducciones modernas de la Biblia al español](../classes/15/05/README.md)
+- [15.08 · Biblia de Gutenberg y la imprenta](../classes/15/08/README.md)
+- [15.10 · Otros textos fundacionales: Corán, Vedas, Tripiṭaka](../classes/15/10/README.md)
+- [15.12 · Proyecto: ficha comparada de dos ediciones](../classes/15/12/README.md)
 
 ## 👥 Roles relacionados
 

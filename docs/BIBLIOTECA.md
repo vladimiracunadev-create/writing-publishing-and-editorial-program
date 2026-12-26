@@ -20,7 +20,7 @@
 | Lectura guiada | Lectura con preguntas y foco técnico | Leer solo por trama |
 | Técnica transferible | Procedimiento observado que se puede aplicar en el propio trabajo | Imitar el estilo en lugar de comprender el mecanismo |
 | Contexto | Época, región, mercado y condiciones de edición | Ignorar la edición concreta leída |
-| Canon | Conjunto de obras legitimadas por instituciones y tiempo | Asumirlo como neutral (ver [0271 · Canon, canonicidad y debates sobre el canon](../classes/0271/README.md)) |
+| Canon | Conjunto de obras legitimadas por instituciones y tiempo | Asumirlo como neutral (ver [13.02 · Canon, canonicidad y debates sobre el canon](../classes/13/02/README.md)) |
 | Edición y traducción | La versión leída condiciona la lectura | No registrar traductor ni año |
 | Dominio público | Obras sin protección patrimonial vigente según cada país | Suponer que lo es en todos los países |
 | Mediación lectora | Acompañamiento que acerca textos al lector | Reducirla al fomento escolar |
@@ -33,8 +33,8 @@
 4. **Gradúa**: combina lecturas accesibles, intermedias y exigentes; relee las difíciles.
 5. **Registra la edición** (editorial, año, traductor, prólogo) en la [bitácora de lectura](../templates/bitacora-de-lectura.md).
 6. **Lee con ficha**: dificultad, época, región, género, competencia, contexto, qué observar, preguntas, técnica transferible y ejercicio.
-7. **Escribe un ejercicio breve** que aplique la técnica sin imitar la voz (ver [0270 · Cómo estudiar a un autor sin copiarlo](../classes/0270/README.md)).
-8. **Contrasta**: lectura comparada de dos obras o de dos ediciones (ver [0090 · Lectura comparada de dos obras](../classes/0090/README.md)).
+7. **Escribe un ejercicio breve** que aplique la técnica sin imitar la voz (ver [13.01 · Cómo estudiar a un autor sin copiarlo](../classes/13/01/README.md)).
+8. **Contrasta**: lectura comparada de dos obras o de dos ediciones (ver [05.14 · Lectura comparada de dos obras](../classes/05/14/README.md)).
 9. **Conversa**: club de lectura o devolución con un par.
 10. **Revisa el plan** cada trimestre: qué faltó, qué sobró, qué sesgos aparecen.
 
@@ -75,13 +75,13 @@
 
 Partes: [Parte 05 · Lectura crítica y comprensión](../partes/05-lectura-critica-y-comprension.md), [Parte 13 · Autores, obras y escuelas](../partes/13-autores-obras-y-escuelas.md) y [Parte 14 · Literatura mundial y tradiciones](../partes/14-literatura-mundial-y-tradiciones.md).
 
-- [0090 · Lectura comparada de dos obras](../classes/0090/README.md)
-- [0092 · Ficha de lectura profesional](../classes/0092/README.md)
-- [0270 · Cómo estudiar a un autor sin copiarlo](../classes/0270/README.md)
-- [0295 · Literatura de pueblos originarios](../classes/0295/README.md)
-- [0298 · Literatura africana, asiática y árabe contemporánea](../classes/0298/README.md)
-- [0300 · Atlas: cómo construir una ficha de obra](../classes/0300/README.md)
-- [0302 · Proyecto: ficha de autor con lectura guiada](../classes/0302/README.md)
+- [05.14 · Lectura comparada de dos obras](../classes/05/14/README.md)
+- [05.16 · Ficha de lectura profesional](../classes/05/16/README.md)
+- [13.01 · Cómo estudiar a un autor sin copiarlo](../classes/13/01/README.md)
+- [13.26 · Literatura de pueblos originarios](../classes/13/26/README.md)
+- [13.29 · Literatura africana, asiática y árabe contemporánea](../classes/13/29/README.md)
+- [13.31 · Atlas: cómo construir una ficha de obra](../classes/13/31/README.md)
+- [13.33 · Proyecto: ficha de autor con lectura guiada](../classes/13/33/README.md)
 
 ## 👥 Roles relacionados
 

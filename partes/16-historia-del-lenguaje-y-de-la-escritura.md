@@ -67,22 +67,22 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0347 · Origen del lenguaje](../classes/0347/README.md) | Cuadro de tres hipótesis sobre el origen del lenguaje con evidencia y límites | ✅ desarrollada |
-| 2 | [0348 · Familias lingüísticas](../classes/0348/README.md) | Árbol de familias con diez lenguas ubicadas y criterio de parentesco explicado | ✅ desarrollada |
-| 3 | [0349 · Del latín al español](../classes/0349/README.md) | Ficha de diez palabras del latín al español con cambios de sonido explicados | ✅ desarrollada |
-| 4 | [0350 · Historia del español en América](../classes/0350/README.md) | Cuadro de cinco rasgos del español americano con ejemplos y región donde se usan | ✅ desarrollada |
-| 5 | [0351 · Lenguas originarias de Chile y América](../classes/0351/README.md) | Ficha de una lengua originaria con hablantes, familia, escritura y estado de vitalidad | ✅ desarrollada |
-| 6 | [0352 · Pictogramas e ideogramas](../classes/0352/README.md) | Tabla de diez signos con tipo, significado y límites de lo que pueden expresar | ✅ desarrollada |
-| 7 | [0353 · Cuneiforme y jeroglíficos](../classes/0353/README.md) | Ficha de un sistema con principios que combina, soporte y episodio de desciframiento | ✅ desarrollada |
-| 8 | [0354 · Alfabetos: fenicio, griego, latino](../classes/0354/README.md) | Cuadro de evolución de cinco letras entre fenicio, griego y latino | ✅ desarrollada |
-| 9 | [0355 · Escrituras asiáticas](../classes/0355/README.md) | Cuadro comparativo de cuatro escrituras: principio, dirección, número de signos y ejemplo | ✅ desarrollada |
-| 10 | [0356 · Soportes de la escritura: arcilla, papiro, pergamino, papel](../classes/0356/README.md) | Tabla de cuatro soportes con material, ventajas, límites y época de auge | ✅ desarrollada |
-| 11 | [0357 · Del rollo al códice](../classes/0357/README.md) | Esquema comparativo rollo-códice y cinco ventajas con ejemplo de uso | ✅ desarrollada |
-| 12 | [0358 · Escribas, copistas y scriptoria](../classes/0358/README.md) | Ficha de un scriptorium o taller con función, producción y tipos de errores de copia | ✅ desarrollada |
-| 13 | [0359 · Ortografía y estandarización](../classes/0359/README.md) | Cronología de tres reformas ortográficas con propósito y resultado | ✅ desarrollada |
-| 14 | [0360 · Imprenta y lengua estándar](../classes/0360/README.md) | Ficha de tres efectos de la imprenta en lengua, mercado y control del texto | ✅ desarrollada |
-| 15 | [0361 · Escritura digital y nuevas formas](../classes/0361/README.md) | Análisis de cinco rasgos de la escritura digital con ejemplos reales y su registro | ✅ desarrollada |
-| 16 | [0362 · Proyecto: línea de tiempo comentada](../classes/0362/README.md) | Línea de tiempo de 25 hitos con comentarios, fuentes y marcas de incertidumbre | ✅ desarrollada |
+| 1 | [16.01 · Origen del lenguaje](../classes/16/01/README.md) | Cuadro de tres hipótesis sobre el origen del lenguaje con evidencia y límites | ✅ desarrollada |
+| 2 | [16.02 · Familias lingüísticas](../classes/16/02/README.md) | Árbol de familias con diez lenguas ubicadas y criterio de parentesco explicado | ✅ desarrollada |
+| 3 | [16.03 · Del latín al español](../classes/16/03/README.md) | Ficha de diez palabras del latín al español con cambios de sonido explicados | ✅ desarrollada |
+| 4 | [16.04 · Historia del español en América](../classes/16/04/README.md) | Cuadro de cinco rasgos del español americano con ejemplos y región donde se usan | ✅ desarrollada |
+| 5 | [16.05 · Lenguas originarias de Chile y América](../classes/16/05/README.md) | Ficha de una lengua originaria con hablantes, familia, escritura y estado de vitalidad | ✅ desarrollada |
+| 6 | [16.06 · Pictogramas e ideogramas](../classes/16/06/README.md) | Tabla de diez signos con tipo, significado y límites de lo que pueden expresar | ✅ desarrollada |
+| 7 | [16.07 · Cuneiforme y jeroglíficos](../classes/16/07/README.md) | Ficha de un sistema con principios que combina, soporte y episodio de desciframiento | ✅ desarrollada |
+| 8 | [16.08 · Alfabetos: fenicio, griego, latino](../classes/16/08/README.md) | Cuadro de evolución de cinco letras entre fenicio, griego y latino | ✅ desarrollada |
+| 9 | [16.09 · Escrituras asiáticas](../classes/16/09/README.md) | Cuadro comparativo de cuatro escrituras: principio, dirección, número de signos y ejemplo | ✅ desarrollada |
+| 10 | [16.10 · Soportes de la escritura: arcilla, papiro, pergamino, papel](../classes/16/10/README.md) | Tabla de cuatro soportes con material, ventajas, límites y época de auge | ✅ desarrollada |
+| 11 | [16.11 · Del rollo al códice](../classes/16/11/README.md) | Esquema comparativo rollo-códice y cinco ventajas con ejemplo de uso | ✅ desarrollada |
+| 12 | [16.12 · Escribas, copistas y scriptoria](../classes/16/12/README.md) | Ficha de un scriptorium o taller con función, producción y tipos de errores de copia | ✅ desarrollada |
+| 13 | [16.13 · Ortografía y estandarización](../classes/16/13/README.md) | Cronología de tres reformas ortográficas con propósito y resultado | ✅ desarrollada |
+| 14 | [16.14 · Imprenta y lengua estándar](../classes/16/14/README.md) | Ficha de tres efectos de la imprenta en lengua, mercado y control del texto | ✅ desarrollada |
+| 15 | [16.15 · Escritura digital y nuevas formas](../classes/16/15/README.md) | Análisis de cinco rasgos de la escritura digital con ejemplos reales y su registro | ✅ desarrollada |
+| 16 | [16.16 · Proyecto: línea de tiempo comentada](../classes/16/16/README.md) | Línea de tiempo de 25 hitos con comentarios, fuentes y marcas de incertidumbre | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
@@ -92,97 +92,97 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Cuándo y cómo surgió el lenguaje humano? No hay registros directos: se infiere desde la anatomía, la arqueología, la comparación con otros primates y el desarrollo infantil. Existen hipótesis como el gesto, la imitación de sonidos o la cooperación social, ninguna aceptada por todos. Ejemplo: por qué se discute si el lenguaje apareció gradualmente o de golpe. Cuesta distinguir hipótesis de hecho. Se conecta con Familias lingüísticas y con Pictogramas e ideogramas, donde ya hay registro escrito.
 
-**Evidencia:** Cuadro de tres hipótesis sobre el origen del lenguaje con evidencia y límites · [Abrir la clase →](../classes/0347/README.md)
+**Evidencia:** Cuadro de tres hipótesis sobre el origen del lenguaje con evidencia y límites · [Abrir la clase →](../classes/16/01/README.md)
 
 ### 02. Familias lingüísticas
 
 ¿Cómo se agrupan las lenguas? Una familia reúne lenguas que descienden de un antecesor común, lo que se demuestra con correspondencias regulares de sonidos y vocabulario, no por simple parecido. Ejemplo: el español pertenece a la familia indoeuropea, rama romance. Hay lenguas aisladas, como el vasco. Cuesta no confundir parentesco con préstamo. Se conecta con Del latín al español y con Lenguas originarias de Chile y América, que pertenecen a otras familias.
 
-**Evidencia:** Árbol de familias con diez lenguas ubicadas y criterio de parentesco explicado · [Abrir la clase →](../classes/0348/README.md)
+**Evidencia:** Árbol de familias con diez lenguas ubicadas y criterio de parentesco explicado · [Abrir la clase →](../classes/16/02/README.md)
 
 ### 03. Del latín al español
 
 ¿Cómo se transformó el latín en español? Del latín hablado, no del clásico, surgieron las lenguas romances por cambios graduales de sonido, gramática y vocabulario, con influencias del sustrato prerromano, del germánico y del árabe. Ejemplo: de FILIUM a hijo, pasando por cambios regulares. Las Glosas Emilianenses se consideran de las primeras anotaciones en romance peninsular. Cuesta aceptar que no hay un día de nacimiento. Se conecta con Literatura latina y con Edad Media europea.
 
-**Evidencia:** Ficha de diez palabras del latín al español con cambios de sonido explicados · [Abrir la clase →](../classes/0349/README.md)
+**Evidencia:** Ficha de diez palabras del latín al español con cambios de sonido explicados · [Abrir la clase →](../classes/16/03/README.md)
 
 ### 04. Historia del español en América
 
 ¿Cómo llegó y se transformó el español en América? Desde 1492, convivió con lenguas indígenas y recibió préstamos, como canoa o tomate; se diversificó por regiones, con rasgos como el voseo. Ejemplo: variaciones de pronunciación y vocabulario entre países. La norma no es única: la Academia Chilena y otras academias trabajan junto a la RAE. Cuesta evitar valorar unas variedades sobre otras. Se conecta con Registro y variación en Semántica, pragmática y registro y con Lenguas originarias de Chile y América.
 
-**Evidencia:** Cuadro de cinco rasgos del español americano con ejemplos y región donde se usan · [Abrir la clase →](../classes/0350/README.md)
+**Evidencia:** Cuadro de cinco rasgos del español americano con ejemplos y región donde se usan · [Abrir la clase →](../classes/16/04/README.md)
 
 ### 05. Lenguas originarias de Chile y América
 
 ¿Qué lenguas se hablan o se hablaron en este territorio? En Chile, entre otras, el mapudungun, el quechua, el aimara, el rapanui, el kawésqar y el yagán, algunas en situación de riesgo. En América hay cientos de lenguas de muchas familias. Ejemplo: topónimos chilenos de origen mapuche. Se estudian sus hablantes, escritura y revitalización. Cuesta evitar visiones folclóricas. Se conecta con Literatura de pueblos originarios en Autores, obras y escuelas y con Familias lingüísticas.
 
-**Evidencia:** Ficha de una lengua originaria con hablantes, familia, escritura y estado de vitalidad · [Abrir la clase →](../classes/0351/README.md)
+**Evidencia:** Ficha de una lengua originaria con hablantes, familia, escritura y estado de vitalidad · [Abrir la clase →](../classes/16/05/README.md)
 
 ### 06. Pictogramas e ideogramas
 
 ¿Cómo empezó a representarse gráficamente el pensamiento? Un pictograma dibuja el objeto; un ideograma representa una idea. Ejemplo: señales modernas de baño o peligro, que se entienden sin leer. Estos signos tienen límites: no siempre expresan tiempos, verbos o relaciones. Cuesta entender que dibujar no es lo mismo que escribir una lengua. Se conecta con Cuneiforme y jeroglíficos, donde los signos pasan a representar sonidos, y con Escrituras asiáticas.
 
-**Evidencia:** Tabla de diez signos con tipo, significado y límites de lo que pueden expresar · [Abrir la clase →](../classes/0352/README.md)
+**Evidencia:** Tabla de diez signos con tipo, significado y límites de lo que pueden expresar · [Abrir la clase →](../classes/16/06/README.md)
 
 ### 07. Cuneiforme y jeroglíficos
 
 ¿Cómo se pasó de dibujar objetos a escribir lenguas? El cuneiforme mesopotámico, impreso en arcilla con cañas, y los jeroglíficos egipcios combinan signos que representan cosas, sílabas y sonidos. Ejemplo: la Piedra de Rosetta, descubierta en 1799, permitió descifrar los jeroglíficos, trabajo asociado a Champollion hacia 1822. Cuesta entender que un mismo sistema mezcla principios. Se conecta con Literatura mesopotámica y egipcia y con Soportes de la escritura.
 
-**Evidencia:** Ficha de un sistema con principios que combina, soporte y episodio de desciframiento · [Abrir la clase →](../classes/0353/README.md)
+**Evidencia:** Ficha de un sistema con principios que combina, soporte y episodio de desciframiento · [Abrir la clase →](../classes/16/07/README.md)
 
 ### 08. Alfabetos: fenicio, griego, latino
 
 ¿Qué cambió con el alfabeto? Un alfabeto usa pocos signos para representar sonidos. Se atribuye a escrituras del Mediterráneo oriental en el segundo milenio a. C. el origen de la tradición que pasó por el fenicio, el griego, que añadió vocales, y el latino, base del que usamos. Ejemplo: la A viene de un signo que representaba una cabeza de buey. Cuesta separar mito y evidencia. Se conecta con Literatura griega y con Ortografía y estandarización.
 
-**Evidencia:** Cuadro de evolución de cinco letras entre fenicio, griego y latino · [Abrir la clase →](../classes/0354/README.md)
+**Evidencia:** Cuadro de evolución de cinco letras entre fenicio, griego y latino · [Abrir la clase →](../classes/16/08/README.md)
 
 ### 09. Escrituras asiáticas
 
 ¿Cómo escriben las lenguas de Asia? El chino usa caracteres que combinan elementos de significado y de sonido; el japonés mezcla caracteres adoptados con dos silabarios; el coreano usa el hangul, un alfabeto diseñado en el siglo XV bajo el rey Sejong; el árabe y el hebreo se escriben de derecha a izquierda; las escrituras de la India derivan de la brahmi. Ejemplo: un mismo carácter en lenguas distintas. Cuesta no hablar de «el asiático». Se conecta con Literatura china clásica y Literatura japonesa.
 
-**Evidencia:** Cuadro comparativo de cuatro escrituras: principio, dirección, número de signos y ejemplo · [Abrir la clase →](../classes/0355/README.md)
+**Evidencia:** Cuadro comparativo de cuatro escrituras: principio, dirección, número de signos y ejemplo · [Abrir la clase →](../classes/16/09/README.md)
 
 ### 10. Soportes de la escritura: arcilla, papiro, pergamino, papel
 
 ¿Sobre qué se ha escrito y por qué importa? La arcilla era barata y duradera; el papiro, ligero pero frágil; el pergamino, de piel animal, resistente; el papel, de origen chino, llegó a Europa por el mundo árabe. Ejemplo: cómo cambia lo que se puede escribir según el soporte. Cuesta no pensar que un soporte reemplaza a otro del todo. Se conecta con Del rollo al códice y con Tipografía, diseño y producción física.
 
-**Evidencia:** Tabla de cuatro soportes con material, ventajas, límites y época de auge · [Abrir la clase →](../classes/0356/README.md)
+**Evidencia:** Tabla de cuatro soportes con material, ventajas, límites y época de auge · [Abrir la clase →](../classes/16/10/README.md)
 
 ### 11. Del rollo al códice
 
 ¿Cómo se pasó de enrollar el texto a encuadernarlo? El rollo se leía desenrollándolo y era incómodo para buscar pasajes; el códice, de hojas cosidas, permitía acceso rápido, escribir por ambas caras y más contenido en menos espacio. Se generalizó en los primeros siglos de nuestra era, con adopción temprana en textos cristianos. Ejemplo: encontrar un capítulo directamente. Cuesta imaginar un libro sin páginas. Se conecta con Escribas, copistas y scriptoria y con Soportes de la escritura.
 
-**Evidencia:** Esquema comparativo rollo-códice y cinco ventajas con ejemplo de uso · [Abrir la clase →](../classes/0357/README.md)
+**Evidencia:** Esquema comparativo rollo-códice y cinco ventajas con ejemplo de uso · [Abrir la clase →](../classes/16/11/README.md)
 
 ### 12. Escribas, copistas y scriptoria
 
 ¿Quién copiaba los libros antes de la imprenta? Escribas en las civilizaciones antiguas y copistas en monasterios y talleres, en salas llamadas scriptoria. Copiar a mano generaba errores y variantes, que luego los filólogos comparan para reconstruir un texto. Ejemplo: el scriptorium de Alfonso X en Toledo, con traducciones y obras históricas. Cuesta valorar el trabajo anónimo. Se conecta con Edad Media europea, con Literatura hebrea y bíblica y con Corrección y edición profesional.
 
-**Evidencia:** Ficha de un scriptorium o taller con función, producción y tipos de errores de copia · [Abrir la clase →](../classes/0358/README.md)
+**Evidencia:** Ficha de un scriptorium o taller con función, producción y tipos de errores de copia · [Abrir la clase →](../classes/16/12/README.md)
 
 ### 13. Ortografía y estandarización
 
 ¿Cómo se fijó la forma de escribir las palabras? La ortografía no es natural: se decide, se enseña y cambia. En español, Nebrija publicó en 1492 su Gramática, la Real Academia Española se fundó en 1713 y aprobó normas a lo largo de los siglos; en América, Andrés Bello propuso reformas que se adoptaron en Chile durante algún tiempo. Ejemplo: palabras con grafías vacilantes antes de normarse. Cuesta separar norma de uso. Se conecta con Lengua: gramática, ortografía y puntuación.
 
-**Evidencia:** Cronología de tres reformas ortográficas con propósito y resultado · [Abrir la clase →](../classes/0359/README.md)
+**Evidencia:** Cronología de tres reformas ortográficas con propósito y resultado · [Abrir la clase →](../classes/16/13/README.md)
 
 ### 14. Imprenta y lengua estándar
 
 ¿Qué cambió con la imprenta de tipos móviles? Hacia mediados del siglo XV, Gutenberg desarrolló en Europa un sistema que abarató libros y favoreció la uniformidad de grafías, la difusión de normas y la consolidación de lenguas escritas estándar. Ejemplo: cómo la Biblia en lengua vulgar fortaleció idiomas nacionales. También hubo censura y control. Cuesta pensar el cambio como inmediato. Se conecta con Renacimiento y humanismo y con Tipografía, diseño y producción física.
 
-**Evidencia:** Ficha de tres efectos de la imprenta en lengua, mercado y control del texto · [Abrir la clase →](../classes/0360/README.md)
+**Evidencia:** Ficha de tres efectos de la imprenta en lengua, mercado y control del texto · [Abrir la clase →](../classes/16/14/README.md)
 
 ### 15. Escritura digital y nuevas formas
 
 ¿Cómo cambia la escritura con pantallas y redes? Aparecen la mensajería, los emojis, el hipertexto, el texto editable, el uso de código y nuevas normas de registro. Unicode permite representar escrituras de todo el mundo en un mismo sistema. Ejemplo: abreviaturas en mensajes frente al lenguaje formal. Cuesta evaluar sin prejuicio los cambios. También hay riesgo de pérdida de archivos. Se conecta con Literatura digital y electrónica y con Digital publishing, ePub y accesibilidad.
 
-**Evidencia:** Análisis de cinco rasgos de la escritura digital con ejemplos reales y su registro · [Abrir la clase →](../classes/0361/README.md)
+**Evidencia:** Análisis de cinco rasgos de la escritura digital con ejemplos reales y su registro · [Abrir la clase →](../classes/16/15/README.md)
 
 ### 16. Proyecto: línea de tiempo comentada
 
 ¿Puedes contar en una sola línea la historia de lenguas y escritura? Se construye una línea de tiempo con al menos 25 hitos, que combine lenguas, sistemas de escritura, soportes, normas y tecnologías, con una frase de comentario y una fuente para cada uno. Criterios de aceptación: fechas aproximadas marcadas como tales, distinción entre hecho y teoría, al menos tres hitos de América y declaración de IA. Reúne todo el bloque.
 
-**Evidencia:** Línea de tiempo de 25 hitos con comentarios, fuentes y marcas de incertidumbre · [Abrir la clase →](../classes/0362/README.md)
+**Evidencia:** Línea de tiempo de 25 hitos con comentarios, fuentes y marcas de incertidumbre · [Abrir la clase →](../classes/16/16/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

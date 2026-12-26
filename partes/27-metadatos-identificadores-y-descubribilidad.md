@@ -65,28 +65,28 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0606 · Qué son los metadatos y por qué importan](../classes/0606/README.md) | Inventario de metadatos de un libro real, clasificado en descriptivos, administrativos y técnicos | 📝 ficha (por desarrollar) |
-| 2 | [0607 · ISBN: estructura, asignación y errores](../classes/0607/README.md) | Hoja con ISBN de cada formato de un título y verificación del dígito de control | 📝 ficha (por desarrollar) |
-| 3 | [0608 · ISSN, DOI, ORCID y otros identificadores](../classes/0608/README.md) | Tabla que asigna el identificador adecuado a cinco objetos editoriales, con justificación | 📝 ficha (por desarrollar) |
-| 4 | [0609 · ISNI, GTIN y códigos de barras](../classes/0609/README.md) | Código de barras generado y comprobado para un ISBN, más nota sobre su zona de silencio | 📝 ficha (por desarrollar) |
-| 5 | [0610 · Clasificaciones temáticas: BISAC, Thema, CDU, Dewey](../classes/0610/README.md) | Un mismo libro clasificado en BISAC, Thema y CDU, con una nota sobre diferencias | 📝 ficha (por desarrollar) |
-| 6 | [0611 · ONIX para libros](../classes/0611/README.md) | Registro ONIX de un título leído y anotado, con cada bloque identificado | 📝 ficha (por desarrollar) |
-| 7 | [0612 · Registros MARC](../classes/0612/README.md) | Registro MARC básico de un libro con campos, indicadores y subcampos explicados | 📝 ficha (por desarrollar) |
-| 8 | [0613 · BIBFRAME y datos enlazados](../classes/0613/README.md) | Esquema que representa un libro como obra, instancia y ejemplar, con sus enlaces | 📝 ficha (por desarrollar) |
-| 9 | [0614 · Dublin Core y esquemas simples](../classes/0614/README.md) | Tabla de correspondencia entre campos Dublin Core y campos de una ficha ONIX | 📝 ficha (por desarrollar) |
-| 10 | [0615 · Palabras clave y categorías en tiendas](../classes/0615/README.md) | Lista justificada de siete palabras clave y dos categorías para un título, con fecha de consulta | 📝 ficha (por desarrollar) |
-| 11 | [0616 · Sinopsis, texto de ventas y SEO](../classes/0616/README.md) | Sinopsis larga y corta de un título, con una lista de términos buscables incorporados | 📝 ficha (por desarrollar) |
-| 12 | [0617 · Metadatos para plataformas de autopublicación](../classes/0617/README.md) | Ficha maestra y tabla de equivalencias campo a campo para dos plataformas | 📝 ficha (por desarrollar) |
-| 13 | [0618 · Metadatos para librerías y distribuidores](../classes/0618/README.md) | Ficha de producto lista para enviar a un distribuidor, con dimensiones, peso, precio y fecha | 📝 ficha (por desarrollar) |
-| 14 | [0619 · Metadatos para bibliotecas](../classes/0619/README.md) | Página de créditos revisada con los datos que una biblioteca necesita para catalogar | 📝 ficha (por desarrollar) |
-| 15 | [0620 · Calidad de metadatos y auditoría](../classes/0620/README.md) | Informe de auditoría con muestra, criterios, errores hallados y acciones correctivas | 📝 ficha (por desarrollar) |
-| 16 | [0621 · Metadatos de accesibilidad y de derechos](../classes/0621/README.md) | Declaración de accesibilidad y de derechos de un título, con la evidencia de cada afirmación | 📝 ficha (por desarrollar) |
-| 17 | [0622 · Metadatos en EPUB y PDF](../classes/0622/README.md) | Archivo EPUB y PDF con metadatos internos corregidos y comprobados con un visor | 📝 ficha (por desarrollar) |
-| 18 | [0623 · Datos de autoridad y control de nombres](../classes/0623/README.md) | Tabla de autoridad con forma preferida, variantes e identificadores de tres autorías | 📝 ficha (por desarrollar) |
-| 19 | [0624 · Descubribilidad en buscadores y catálogos](../classes/0624/README.md) | Prueba de búsqueda con diez consultas, resultados anotados y mejoras propuestas | 📝 ficha (por desarrollar) |
-| 20 | [0625 · Gestión de metadatos a escala](../classes/0625/README.md) | Diseño de flujo de metadatos con fuente maestra, validación, responsables y frecuencia | 📝 ficha (por desarrollar) |
-| 21 | [0626 · Proyecto: ficha de metadatos completa multicanal](../classes/0626/README.md) | Ficha maestra más cuatro versiones por canal, con lista de verificación firmada | 📝 ficha (por desarrollar) |
-| 22 | [0627 · Simulador: corregir un feed ONIX defectuoso](../classes/0627/README.md) | Feed ONIX corregido más informe con cada error, su causa y su corrección | 📝 ficha (por desarrollar) |
+| 1 | [27.01 · Qué son los metadatos y por qué importan](../classes/27/01/README.md) | Inventario de metadatos de un libro real, clasificado en descriptivos, administrativos y técnicos | 📝 ficha (por desarrollar) |
+| 2 | [27.02 · ISBN: estructura, asignación y errores](../classes/27/02/README.md) | Hoja con ISBN de cada formato de un título y verificación del dígito de control | 📝 ficha (por desarrollar) |
+| 3 | [27.03 · ISSN, DOI, ORCID y otros identificadores](../classes/27/03/README.md) | Tabla que asigna el identificador adecuado a cinco objetos editoriales, con justificación | 📝 ficha (por desarrollar) |
+| 4 | [27.04 · ISNI, GTIN y códigos de barras](../classes/27/04/README.md) | Código de barras generado y comprobado para un ISBN, más nota sobre su zona de silencio | 📝 ficha (por desarrollar) |
+| 5 | [27.05 · Clasificaciones temáticas: BISAC, Thema, CDU, Dewey](../classes/27/05/README.md) | Un mismo libro clasificado en BISAC, Thema y CDU, con una nota sobre diferencias | 📝 ficha (por desarrollar) |
+| 6 | [27.06 · ONIX para libros](../classes/27/06/README.md) | Registro ONIX de un título leído y anotado, con cada bloque identificado | 📝 ficha (por desarrollar) |
+| 7 | [27.07 · Registros MARC](../classes/27/07/README.md) | Registro MARC básico de un libro con campos, indicadores y subcampos explicados | 📝 ficha (por desarrollar) |
+| 8 | [27.08 · BIBFRAME y datos enlazados](../classes/27/08/README.md) | Esquema que representa un libro como obra, instancia y ejemplar, con sus enlaces | 📝 ficha (por desarrollar) |
+| 9 | [27.09 · Dublin Core y esquemas simples](../classes/27/09/README.md) | Tabla de correspondencia entre campos Dublin Core y campos de una ficha ONIX | 📝 ficha (por desarrollar) |
+| 10 | [27.10 · Palabras clave y categorías en tiendas](../classes/27/10/README.md) | Lista justificada de siete palabras clave y dos categorías para un título, con fecha de consulta | 📝 ficha (por desarrollar) |
+| 11 | [27.11 · Sinopsis, texto de ventas y SEO](../classes/27/11/README.md) | Sinopsis larga y corta de un título, con una lista de términos buscables incorporados | 📝 ficha (por desarrollar) |
+| 12 | [27.12 · Metadatos para plataformas de autopublicación](../classes/27/12/README.md) | Ficha maestra y tabla de equivalencias campo a campo para dos plataformas | 📝 ficha (por desarrollar) |
+| 13 | [27.13 · Metadatos para librerías y distribuidores](../classes/27/13/README.md) | Ficha de producto lista para enviar a un distribuidor, con dimensiones, peso, precio y fecha | 📝 ficha (por desarrollar) |
+| 14 | [27.14 · Metadatos para bibliotecas](../classes/27/14/README.md) | Página de créditos revisada con los datos que una biblioteca necesita para catalogar | 📝 ficha (por desarrollar) |
+| 15 | [27.15 · Calidad de metadatos y auditoría](../classes/27/15/README.md) | Informe de auditoría con muestra, criterios, errores hallados y acciones correctivas | 📝 ficha (por desarrollar) |
+| 16 | [27.16 · Metadatos de accesibilidad y de derechos](../classes/27/16/README.md) | Declaración de accesibilidad y de derechos de un título, con la evidencia de cada afirmación | 📝 ficha (por desarrollar) |
+| 17 | [27.17 · Metadatos en EPUB y PDF](../classes/27/17/README.md) | Archivo EPUB y PDF con metadatos internos corregidos y comprobados con un visor | 📝 ficha (por desarrollar) |
+| 18 | [27.18 · Datos de autoridad y control de nombres](../classes/27/18/README.md) | Tabla de autoridad con forma preferida, variantes e identificadores de tres autorías | 📝 ficha (por desarrollar) |
+| 19 | [27.19 · Descubribilidad en buscadores y catálogos](../classes/27/19/README.md) | Prueba de búsqueda con diez consultas, resultados anotados y mejoras propuestas | 📝 ficha (por desarrollar) |
+| 20 | [27.20 · Gestión de metadatos a escala](../classes/27/20/README.md) | Diseño de flujo de metadatos con fuente maestra, validación, responsables y frecuencia | 📝 ficha (por desarrollar) |
+| 21 | [27.21 · Proyecto: ficha de metadatos completa multicanal](../classes/27/21/README.md) | Ficha maestra más cuatro versiones por canal, con lista de verificación firmada | 📝 ficha (por desarrollar) |
+| 22 | [27.22 · Simulador: corregir un feed ONIX defectuoso](../classes/27/22/README.md) | Feed ONIX corregido más informe con cada error, su causa y su corrección | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -96,133 +96,133 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Qué es exactamente un metadato y quién lo usa? La idea central es que son datos sobre el libro, no el libro, y que cada sistema (tienda, biblioteca, buscador) decide qué mostrar según ellos. Ejemplo: una novela con subtítulo mal cargado aparece truncada en una web de ventas y no coincide con el registro de la biblioteca. Suele costar distinguir los metadatos descriptivos, administrativos y técnicos. Se conecta con ISBN: estructura, asignación y errores, que es el identificador más conocido, y con Calidad de metadatos y auditoría, donde se mide cuánto se cumple lo aprendido aquí.
 
-**Evidencia:** Inventario de metadatos de un libro real, clasificado en descriptivos, administrativos y técnicos · [Abrir la clase →](../classes/0606/README.md)
+**Evidencia:** Inventario de metadatos de un libro real, clasificado en descriptivos, administrativos y técnicos · [Abrir la clase →](../classes/27/01/README.md)
 
 ### 02. ISBN: estructura, asignación y errores
 
 ¿Cómo se identifica de forma única una edición? El ISBN es un número de 13 dígitos dividido en elementos (prefijo, grupo, editor, título y dígito de control) que identifica una edición y formato concretos, no la obra. Ejemplo: el mismo libro en tapa blanda y en EPUB lleva dos ISBN distintos. Lo difícil es saber cuándo una revisión exige un ISBN nuevo y cuándo no, y verificar el dígito de control. Las reglas de asignación dependen de la agencia nacional. Enlaza con ISNI, GTIN y códigos de barras y con Metadatos para librerías y distribuidores.
 
-**Evidencia:** Hoja con ISBN de cada formato de un título y verificación del dígito de control · [Abrir la clase →](../classes/0607/README.md)
+**Evidencia:** Hoja con ISBN de cada formato de un título y verificación del dígito de control · [Abrir la clase →](../classes/27/02/README.md)
 
 ### 03. ISSN, DOI, ORCID y otros identificadores
 
 ¿Qué identificador sirve para una revista, un artículo o una persona investigadora? El ISSN identifica publicaciones seriadas, el DOI identifica un objeto digital de forma persistente y el ORCID identifica a una persona autora. Ejemplo: un artículo se cita con su DOI aunque la revista cambie de web. Cuesta entender que identificar no es lo mismo que localizar. Prepara el terreno para Persistencia de enlaces y URN en la parte 30 y para Indexación y visibilidad de revistas en la parte 29, y se contrasta con ISBN: estructura, asignación y errores.
 
-**Evidencia:** Tabla que asigna el identificador adecuado a cinco objetos editoriales, con justificación · [Abrir la clase →](../classes/0608/README.md)
+**Evidencia:** Tabla que asigna el identificador adecuado a cinco objetos editoriales, con justificación · [Abrir la clase →](../classes/27/03/README.md)
 
 ### 04. ISNI, GTIN y códigos de barras
 
 ¿Cómo se identifica a una entidad creadora y cómo lee un producto la caja registradora? El ISNI identifica a personas y organizaciones públicas del mundo creativo; el GTIN es el número comercial de producto, y en libros el ISBN se codifica como código de barras EAN. Ejemplo: un libro con el código ilegible pasa lento por caja o se rechaza. Cuesta distinguir identificación de producto, de obra y de persona. Se relaciona con ISBN: estructura, asignación y errores y con Datos de autoridad y control de nombres.
 
-**Evidencia:** Código de barras generado y comprobado para un ISBN, más nota sobre su zona de silencio · [Abrir la clase →](../classes/0609/README.md)
+**Evidencia:** Código de barras generado y comprobado para un ISBN, más nota sobre su zona de silencio · [Abrir la clase →](../classes/27/04/README.md)
 
 ### 05. Clasificaciones temáticas: BISAC, Thema, CDU, Dewey
 
 ¿Cómo se dice de qué trata un libro en un idioma que entiendan todos los sistemas? BISAC se usa sobre todo en el comercio norteamericano, Thema es un esquema internacional pensado para el comercio, y CDU y Dewey ordenan colecciones de bibliotecas. Ejemplo: una guía de cocina vegana puede llevar un código BISAC de cocina y otro Thema equivalente. Cuesta elegir el nivel adecuado de detalle. Conecta con Palabras clave y categorías en tiendas y con Sistemas de clasificación: Dewey y CDU en la parte 30.
 
-**Evidencia:** Un mismo libro clasificado en BISAC, Thema y CDU, con una nota sobre diferencias · [Abrir la clase →](../classes/0610/README.md)
+**Evidencia:** Un mismo libro clasificado en BISAC, Thema y CDU, con una nota sobre diferencias · [Abrir la clase →](../classes/27/05/README.md)
 
 ### 06. ONIX para libros
 
 ¿Cómo se envía la ficha de un libro a muchos clientes sin reescribirla? ONIX es un estándar XML para describir productos del comercio del libro: cada título es un producto con bloques de descripción, colecciones, derechos, suministro y precio. Ejemplo: una editorial envía un feed ONIX semanal a su distribuidor. Lo que suele costar es leer la estructura anidada y las listas de códigos, que se actualizan por versión. Se conecta con Metadatos para librerías y distribuidores y es la base del Simulador: corregir un feed ONIX defectuoso.
 
-**Evidencia:** Registro ONIX de un título leído y anotado, con cada bloque identificado · [Abrir la clase →](../classes/0611/README.md)
+**Evidencia:** Registro ONIX de un título leído y anotado, con cada bloque identificado · [Abrir la clase →](../classes/27/06/README.md)
 
 ### 07. Registros MARC
 
 ¿Cómo describen los libros las bibliotecas? MARC es un formato de registro con campos numerados, indicadores y subcampos, por ejemplo un campo de título, otro de autoría y otro de materia. Ejemplo: el mismo libro tiene un registro MARC en la biblioteca nacional que otras bibliotecas copian. Cuesta leer los códigos sin tabla a la vista. Prepara Registros MARC en la práctica en la parte 30 y se compara con ONIX para libros, pensado para vender, mientras MARC está pensado para catalogar.
 
-**Evidencia:** Registro MARC básico de un libro con campos, indicadores y subcampos explicados · [Abrir la clase →](../classes/0612/README.md)
+**Evidencia:** Registro MARC básico de un libro con campos, indicadores y subcampos explicados · [Abrir la clase →](../classes/27/07/README.md)
 
 ### 08. BIBFRAME y datos enlazados
 
 ¿Qué cambia si los registros dejan de ser fichas aisladas y pasan a enlazarse? BIBFRAME es un modelo pensado para sustituir progresivamente a MARC mediante datos enlazados: obra, instancia y ejemplar, con relaciones entre entidades. Ejemplo: una obra traducida se enlaza con su original y con otras ediciones. Cuesta aceptar que una transición así es gradual y que MARC sigue vivo. Se relaciona con Registros MARC y con Dublin Core y esquemas simples, y retoma ideas de Control de autoridades en la parte 30.
 
-**Evidencia:** Esquema que representa un libro como obra, instancia y ejemplar, con sus enlaces · [Abrir la clase →](../classes/0613/README.md)
+**Evidencia:** Esquema que representa un libro como obra, instancia y ejemplar, con sus enlaces · [Abrir la clase →](../classes/27/08/README.md)
 
 ### 09. Dublin Core y esquemas simples
 
 ¿Cuándo basta un conjunto pequeño de campos? Dublin Core define elementos básicos (título, creador, fecha, tema, formato, derechos) usados en repositorios y archivos digitales. Ejemplo: un archivo de folletos históricos describe cada pieza con quince elementos. Cuesta decidir qué se pierde al simplificar y cómo se mapea a esquemas ricos. Se une con BIBFRAME y datos enlazados y con Metadatos en EPUB y PDF, donde estos campos simples aparecen dentro de los archivos.
 
-**Evidencia:** Tabla de correspondencia entre campos Dublin Core y campos de una ficha ONIX · [Abrir la clase →](../classes/0614/README.md)
+**Evidencia:** Tabla de correspondencia entre campos Dublin Core y campos de una ficha ONIX · [Abrir la clase →](../classes/27/09/README.md)
 
 ### 10. Palabras clave y categorías en tiendas
 
 ¿Cómo ayudas a que la tienda muestre tu libro a quien lo busca? Las palabras clave son términos que describen tema, público y situación de lectura, y las categorías son los lugares del catálogo donde se muestra. Ejemplo: una novela histórica gana alcance al nombrar época y lugar. Cuesta no repetir el título ni prometer lo que el libro no ofrece. Las reglas de cada tienda cambian: verificar vigencia. Se conecta con Clasificaciones temáticas: BISAC, Thema, CDU, Dewey y con Sinopsis, texto de ventas y SEO.
 
-**Evidencia:** Lista justificada de siete palabras clave y dos categorías para un título, con fecha de consulta · [Abrir la clase →](../classes/0615/README.md)
+**Evidencia:** Lista justificada de siete palabras clave y dos categorías para un título, con fecha de consulta · [Abrir la clase →](../classes/27/10/README.md)
 
 ### 11. Sinopsis, texto de ventas y SEO
 
 ¿Qué texto sirve a la vez a una persona lectora y a un buscador? La sinopsis cuenta de qué trata el libro; el texto de ventas ayuda a decidir; el SEO consiste en que la redacción use términos que la gente realmente busca. Ejemplo: una descripción que abre con el problema del público lector rinde más que una que abre con elogios. Cuesta evitar frases publicitarias y spoilers. Se conecta con Palabras clave y categorías en tiendas y con Descubribilidad en buscadores y catálogos.
 
-**Evidencia:** Sinopsis larga y corta de un título, con una lista de términos buscables incorporados · [Abrir la clase →](../classes/0616/README.md)
+**Evidencia:** Sinopsis larga y corta de un título, con una lista de términos buscables incorporados · [Abrir la clase →](../classes/27/11/README.md)
 
 ### 12. Metadatos para plataformas de autopublicación
 
 ¿Qué pide cada plataforma y qué se debe preparar antes? Las plataformas de autopublicación piden título, subtítulo, serie, autoría, descripción, categorías, palabras clave, derechos, precios por territorio y datos del archivo. Ejemplo: un subtítulo con palabras de relleno puede ser rechazado por incumplir normas. Cuesta mantener coherencia entre plataformas con campos distintos. Las condiciones cambian, así que hay que verificar vigencia. Se relaciona con Autopublicación y plataformas online (parte 23) y con Metadatos para librerías y distribuidores.
 
-**Evidencia:** Ficha maestra y tabla de equivalencias campo a campo para dos plataformas · [Abrir la clase →](../classes/0617/README.md)
+**Evidencia:** Ficha maestra y tabla de equivalencias campo a campo para dos plataformas · [Abrir la clase →](../classes/27/12/README.md)
 
 ### 13. Metadatos para librerías y distribuidores
 
 ¿Qué necesitan quienes compran y reciben el libro físico? Librerías y distribuidores trabajan con ISBN, formato, dimensiones, peso, disponibilidad, precio, descuento, fecha de publicación y estado del producto. Ejemplo: un peso mal indicado altera el cálculo de envío. Cuesta anticipar la fecha de publicación y comunicar cambios de precio a tiempo. Se conecta con ONIX para libros, con ISBN: estructura, asignación y errores y con Cadena de suministro, distribución y ventas en la parte 39.
 
-**Evidencia:** Ficha de producto lista para enviar a un distribuidor, con dimensiones, peso, precio y fecha · [Abrir la clase →](../classes/0618/README.md)
+**Evidencia:** Ficha de producto lista para enviar a un distribuidor, con dimensiones, peso, precio y fecha · [Abrir la clase →](../classes/27/13/README.md)
 
 ### 14. Metadatos para bibliotecas
 
 ¿Qué datos hacen que una biblioteca pueda adquirir y catalogar tu libro? Las bibliotecas esperan datos claros de título, autoría, edición, páginas, materia y, en muchos países, el depósito legal. Ejemplo: una página de créditos ordenada acelera la catalogación. Cuesta entender que la biblioteca puede describir el libro de otra forma que la tienda. Se conecta con Registros MARC, con Depósito legal y bibliotecas nacionales en la parte 30 y con Clasificaciones temáticas: BISAC, Thema, CDU, Dewey.
 
-**Evidencia:** Página de créditos revisada con los datos que una biblioteca necesita para catalogar · [Abrir la clase →](../classes/0619/README.md)
+**Evidencia:** Página de créditos revisada con los datos que una biblioteca necesita para catalogar · [Abrir la clase →](../classes/27/14/README.md)
 
 ### 15. Calidad de metadatos y auditoría
 
 ¿Cómo sabes que tus datos están bien y no solo que existen? La calidad se mide con criterios: completitud, exactitud, coherencia entre canales, actualidad y formato válido. Ejemplo: auditar cien títulos y descubrir que quince tienen fechas de publicación contradictorias. Cuesta definir qué cuenta como error y qué como decisión. Se apoya en Qué son los metadatos y por qué importan y prepara Gestión de metadatos a escala y el Simulador: corregir un feed ONIX defectuoso.
 
-**Evidencia:** Informe de auditoría con muestra, criterios, errores hallados y acciones correctivas · [Abrir la clase →](../classes/0620/README.md)
+**Evidencia:** Informe de auditoría con muestra, criterios, errores hallados y acciones correctivas · [Abrir la clase →](../classes/27/15/README.md)
 
 ### 16. Metadatos de accesibilidad y de derechos
 
 ¿Cómo declaras qué puede hacer cada persona lectora con tu libro y qué puede hacerse legalmente con él? Los metadatos de accesibilidad indican si hay descripciones de imágenes, navegación estructurada o formato adaptado; los de derechos indican licencia, territorios y restricciones. Ejemplo: un EPUB con textos alternativos declarados facilita su compra por centros educativos. Cuesta no declarar más de lo que el archivo cumple. Se relaciona con Digital publishing, EPUB y accesibilidad (parte 26) y con Propiedad intelectual y derechos (parte 36).
 
-**Evidencia:** Declaración de accesibilidad y de derechos de un título, con la evidencia de cada afirmación · [Abrir la clase →](../classes/0621/README.md)
+**Evidencia:** Declaración de accesibilidad y de derechos de un título, con la evidencia de cada afirmación · [Abrir la clase →](../classes/27/16/README.md)
 
 ### 17. Metadatos en EPUB y PDF
 
 ¿Qué datos lleva el archivo por dentro y cuáles puede ver el sistema que lo recibe? Un EPUB contiene un paquete con título, idioma, identificador y fecha; un PDF tiene propiedades de documento. Ejemplo: un PDF que conserva como título el nombre de un archivo temporal aparece mal en los buscadores. Cuesta recordar que el dato interno puede contradecir al externo. Se conecta con Metadatos de accesibilidad y de derechos y con Dublin Core y esquemas simples, que inspira buena parte de esos campos.
 
-**Evidencia:** Archivo EPUB y PDF con metadatos internos corregidos y comprobados con un visor · [Abrir la clase →](../classes/0622/README.md)
+**Evidencia:** Archivo EPUB y PDF con metadatos internos corregidos y comprobados con un visor · [Abrir la clase →](../classes/27/17/README.md)
 
 ### 18. Datos de autoridad y control de nombres
 
 ¿Cómo evitas que la misma persona aparezca de cinco formas distintas? El control de nombres fija una forma preferida de nombre y registra variantes y identificadores. Ejemplo: un autor con apellidos compuestos figura bajo apellidos diferentes en cada tienda. Cuesta decidir la forma preferida cuando hay seudónimos o transliteraciones. Se relaciona con ISNI, GTIN y códigos de barras, con ISSN, DOI, ORCID y otros identificadores y con Control de autoridades en la parte 30.
 
-**Evidencia:** Tabla de autoridad con forma preferida, variantes e identificadores de tres autorías · [Abrir la clase →](../classes/0623/README.md)
+**Evidencia:** Tabla de autoridad con forma preferida, variantes e identificadores de tres autorías · [Abrir la clase →](../classes/27/18/README.md)
 
 ### 19. Descubribilidad en buscadores y catálogos
 
 ¿Por qué una persona encuentra un libro y no otro con la misma búsqueda? La descubribilidad depende de que el dato exista, sea correcto, esté estructurado y se publique donde se busca: tiendas, catálogos, buscadores. Ejemplo: una página de libro con datos estructurados facilita que el buscador entienda título, autoría y formato. Cuesta medir resultados sin prometer posiciones. Se conecta con Sinopsis, texto de ventas y SEO y con Catálogos en línea (OPAC) y descubrimiento en la parte 30.
 
-**Evidencia:** Prueba de búsqueda con diez consultas, resultados anotados y mejoras propuestas · [Abrir la clase →](../classes/0624/README.md)
+**Evidencia:** Prueba de búsqueda con diez consultas, resultados anotados y mejoras propuestas · [Abrir la clase →](../classes/27/19/README.md)
 
 ### 20. Gestión de metadatos a escala
 
 ¿Qué cambia cuando pasas de diez títulos a mil? A escala hace falta un sistema: una base maestra, validaciones automáticas, control de versiones, roles y un calendario de actualización. Ejemplo: cambiar el precio de una colección entera sin tocar ficha por ficha. Cuesta resistir la tentación de arreglar a mano en cada canal. Se apoya en Calidad de metadatos y auditoría y en ONIX para libros, y prepara Datos, analítica y economía editorial (parte 42).
 
-**Evidencia:** Diseño de flujo de metadatos con fuente maestra, validación, responsables y frecuencia · [Abrir la clase →](../classes/0625/README.md)
+**Evidencia:** Diseño de flujo de metadatos con fuente maestra, validación, responsables y frecuencia · [Abrir la clase →](../classes/27/20/README.md)
 
 ### 21. Proyecto: ficha de metadatos completa multicanal
 
 Se entrega una ficha maestra de un título real o ficticio que sirve para cuatro destinos: tienda, distribuidor, biblioteca y archivo digital. Debe incluir identificadores, clasificaciones, descripción, palabras clave, derechos, accesibilidad y datos de producto, con el mapeo a cada canal. Criterio de aceptación: ningún campo contradice a otro, el ISBN y su código de barras son válidos y cada afirmación tiene respaldo. Cuesta mantener coherencia al adaptar textos. Integra lo visto desde ISBN: estructura, asignación y errores hasta Metadatos de accesibilidad y de derechos.
 
-**Evidencia:** Ficha maestra más cuatro versiones por canal, con lista de verificación firmada · [Abrir la clase →](../classes/0626/README.md)
+**Evidencia:** Ficha maestra más cuatro versiones por canal, con lista de verificación firmada · [Abrir la clase →](../classes/27/21/README.md)
 
 ### 22. Simulador: corregir un feed ONIX defectuoso
 
 Recibes un feed ONIX con errores sembrados: un ISBN con dígito erróneo, un precio sin moneda, una fecha imposible, una clasificación inexistente y una afirmación de accesibilidad sin sustento. Tu tarea es localizar cada fallo, explicar su efecto en un canal y corregirlo. Criterio de aceptación: el archivo vuelve a validar y el informe justifica cada cambio. Cuesta no arreglar lo que no entiendes. Aplica ONIX para libros, Calidad de metadatos y auditoría y Metadatos para librerías y distribuidores.
 
-**Evidencia:** Feed ONIX corregido más informe con cada error, su causa y su corrección · [Abrir la clase →](../classes/0627/README.md)
+**Evidencia:** Feed ONIX corregido más informe con cada error, su causa y su corrección · [Abrir la clase →](../classes/27/22/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

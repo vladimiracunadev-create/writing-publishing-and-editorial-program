@@ -67,30 +67,30 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0984 · Lenguaje audiovisual para escritores](../classes/0984/README.md) | Lista de diez pensamientos de una novela traducidos a acciones filmables | 📝 ficha (por desarrollar) |
-| 2 | [0985 · Formato de guion cinematográfico](../classes/0985/README.md) | Primeras diez páginas de un guion con formato correcto en software de guion | 📝 ficha (por desarrollar) |
-| 3 | [0986 · Estructura del largometraje](../classes/0986/README.md) | Escaleta de largometraje de una página con giros y minutos aproximados | 📝 ficha (por desarrollar) |
-| 4 | [0987 · Escena, secuencia y transiciones visuales](../classes/0987/README.md) | Tabla de diez escenas con objetivo, obstáculo y cambio de cada una | 📝 ficha (por desarrollar) |
-| 5 | [0988 · Diálogo cinematográfico y subtexto](../classes/0988/README.md) | Escena de dos páginas con subtexto y anotación de lo que no se dice | 📝 ficha (por desarrollar) |
-| 6 | [0989 · Personaje y casting en el guion](../classes/0989/README.md) | Fichas de tres personajes con deseo, contradicción y primera aparición escrita | 📝 ficha (por desarrollar) |
-| 7 | [0990 · Guion de cortometraje](../classes/0990/README.md) | Guion de corto de hasta diez páginas con lista de locaciones y personajes | 📝 ficha (por desarrollar) |
-| 8 | [0991 · Guion de series: biblia y arco de temporada](../classes/0991/README.md) | Biblia de serie de cuatro páginas con premisa, personajes y arco de temporada | 📝 ficha (por desarrollar) |
-| 9 | [0992 · Sala de guionistas y trabajo colaborativo](../classes/0992/README.md) | Acta de una sesión de sala con decisiones, responsables y escaleta resultante | 📝 ficha (por desarrollar) |
-| 10 | [0993 · Showrunner: rol y responsabilidades](../classes/0993/README.md) | Organigrama de una serie ficticia con decisiones de cada rol y límites de cada uno | 📝 ficha (por desarrollar) |
-| 11 | [0994 · Guion de animación](../classes/0994/README.md) | Guion de tres páginas con storyboard esquemático de la secuencia principal | 📝 ficha (por desarrollar) |
-| 12 | [0995 · Guion documental](../classes/0995/README.md) | Tratamiento documental con pregunta central, personajes reales, fuentes y plan de acceso | 📝 ficha (por desarrollar) |
-| 13 | [0996 · Guion publicitario y de contenido corporativo](../classes/0996/README.md) | Guion de spot de 30 segundos con briefing, mensaje único y versión de 15 | 📝 ficha (por desarrollar) |
-| 14 | [0997 · Dramaturgia teatral: estructura y espacio](../classes/0997/README.md) | Primer acto de una obra breve con acotaciones y plano del espacio escénico | 📝 ficha (por desarrollar) |
-| 15 | [0998 · Dramaturgia para el hecho escénico contemporáneo](../classes/0998/README.md) | Partitura dramatúrgica de una pieza con materiales, orden y rol del texto | 📝 ficha (por desarrollar) |
-| 16 | [0999 · Guion radiofónico y audiodrama](../classes/0999/README.md) | Guion de audiodrama de cinco minutos con indicaciones de sonido y música | 📝 ficha (por desarrollar) |
-| 17 | [1000 · Guion de podcast narrativo](../classes/1000/README.md) | Guion de episodio piloto con estructura, fuentes y señales sonoras | 📝 ficha (por desarrollar) |
-| 18 | [1001 · Guion de cómic y novela gráfica](../classes/1001/README.md) | Guion de cuatro páginas de cómic con descripción de viñetas y textos | 📝 ficha (por desarrollar) |
-| 19 | [1002 · Diseño narrativo de videojuegos](../classes/1002/README.md) | Documento de diseño narrativo de dos páginas con misión, personajes y mecánica | 📝 ficha (por desarrollar) |
-| 20 | [1003 · Narrativa interactiva: ramificación, estados y agencia](../classes/1003/README.md) | Diagrama de ramificación con tres decisiones, estados y finales posibles | 📝 ficha (por desarrollar) |
-| 21 | [1004 · Reescrituras, notas de producción y desarrollo](../classes/1004/README.md) | Registro de diez notas con diagnóstico, decisión tomada y versión resultante | 📝 ficha (por desarrollar) |
-| 22 | [1005 · Registro y protección del guion](../classes/1005/README.md) | Ficha de registro de un guion con versión, fecha, titulares y vía elegida | 📝 ficha (por desarrollar) |
-| 23 | [1006 · Pitch, logline y dossier de guion](../classes/1006/README.md) | Dossier de guion con logline, sinopsis, personajes y nota de intención | 📝 ficha (por desarrollar) |
-| 24 | [1007 · Proyecto: guion de un cortometraje con carpeta de desarrollo](../classes/1007/README.md) | Guion de corto más carpeta de desarrollo y respuesta a notas de lectura | 📝 ficha (por desarrollar) |
+| 1 | [45.01 · Lenguaje audiovisual para escritores](../classes/45/01/README.md) | Lista de diez pensamientos de una novela traducidos a acciones filmables | 📝 ficha (por desarrollar) |
+| 2 | [45.02 · Formato de guion cinematográfico](../classes/45/02/README.md) | Primeras diez páginas de un guion con formato correcto en software de guion | 📝 ficha (por desarrollar) |
+| 3 | [45.03 · Estructura del largometraje](../classes/45/03/README.md) | Escaleta de largometraje de una página con giros y minutos aproximados | 📝 ficha (por desarrollar) |
+| 4 | [45.04 · Escena, secuencia y transiciones visuales](../classes/45/04/README.md) | Tabla de diez escenas con objetivo, obstáculo y cambio de cada una | 📝 ficha (por desarrollar) |
+| 5 | [45.05 · Diálogo cinematográfico y subtexto](../classes/45/05/README.md) | Escena de dos páginas con subtexto y anotación de lo que no se dice | 📝 ficha (por desarrollar) |
+| 6 | [45.06 · Personaje y casting en el guion](../classes/45/06/README.md) | Fichas de tres personajes con deseo, contradicción y primera aparición escrita | 📝 ficha (por desarrollar) |
+| 7 | [45.07 · Guion de cortometraje](../classes/45/07/README.md) | Guion de corto de hasta diez páginas con lista de locaciones y personajes | 📝 ficha (por desarrollar) |
+| 8 | [45.08 · Guion de series: biblia y arco de temporada](../classes/45/08/README.md) | Biblia de serie de cuatro páginas con premisa, personajes y arco de temporada | 📝 ficha (por desarrollar) |
+| 9 | [45.09 · Sala de guionistas y trabajo colaborativo](../classes/45/09/README.md) | Acta de una sesión de sala con decisiones, responsables y escaleta resultante | 📝 ficha (por desarrollar) |
+| 10 | [45.10 · Showrunner: rol y responsabilidades](../classes/45/10/README.md) | Organigrama de una serie ficticia con decisiones de cada rol y límites de cada uno | 📝 ficha (por desarrollar) |
+| 11 | [45.11 · Guion de animación](../classes/45/11/README.md) | Guion de tres páginas con storyboard esquemático de la secuencia principal | 📝 ficha (por desarrollar) |
+| 12 | [45.12 · Guion documental](../classes/45/12/README.md) | Tratamiento documental con pregunta central, personajes reales, fuentes y plan de acceso | 📝 ficha (por desarrollar) |
+| 13 | [45.13 · Guion publicitario y de contenido corporativo](../classes/45/13/README.md) | Guion de spot de 30 segundos con briefing, mensaje único y versión de 15 | 📝 ficha (por desarrollar) |
+| 14 | [45.14 · Dramaturgia teatral: estructura y espacio](../classes/45/14/README.md) | Primer acto de una obra breve con acotaciones y plano del espacio escénico | 📝 ficha (por desarrollar) |
+| 15 | [45.15 · Dramaturgia para el hecho escénico contemporáneo](../classes/45/15/README.md) | Partitura dramatúrgica de una pieza con materiales, orden y rol del texto | 📝 ficha (por desarrollar) |
+| 16 | [45.16 · Guion radiofónico y audiodrama](../classes/45/16/README.md) | Guion de audiodrama de cinco minutos con indicaciones de sonido y música | 📝 ficha (por desarrollar) |
+| 17 | [45.17 · Guion de podcast narrativo](../classes/45/17/README.md) | Guion de episodio piloto con estructura, fuentes y señales sonoras | 📝 ficha (por desarrollar) |
+| 18 | [45.18 · Guion de cómic y novela gráfica](../classes/45/18/README.md) | Guion de cuatro páginas de cómic con descripción de viñetas y textos | 📝 ficha (por desarrollar) |
+| 19 | [45.19 · Diseño narrativo de videojuegos](../classes/45/19/README.md) | Documento de diseño narrativo de dos páginas con misión, personajes y mecánica | 📝 ficha (por desarrollar) |
+| 20 | [45.20 · Narrativa interactiva: ramificación, estados y agencia](../classes/45/20/README.md) | Diagrama de ramificación con tres decisiones, estados y finales posibles | 📝 ficha (por desarrollar) |
+| 21 | [45.21 · Reescrituras, notas de producción y desarrollo](../classes/45/21/README.md) | Registro de diez notas con diagnóstico, decisión tomada y versión resultante | 📝 ficha (por desarrollar) |
+| 22 | [45.22 · Registro y protección del guion](../classes/45/22/README.md) | Ficha de registro de un guion con versión, fecha, titulares y vía elegida | 📝 ficha (por desarrollar) |
+| 23 | [45.23 · Pitch, logline y dossier de guion](../classes/45/23/README.md) | Dossier de guion con logline, sinopsis, personajes y nota de intención | 📝 ficha (por desarrollar) |
+| 24 | [45.24 · Proyecto: guion de un cortometraje con carpeta de desarrollo](../classes/45/24/README.md) | Guion de corto más carpeta de desarrollo y respuesta a notas de lectura | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -100,145 +100,145 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Cómo se cuenta cuando solo existen imagen y sonido? La clase enseña que el guion describe lo que se ve y se oye, no lo que un personaje piensa. Plano, encuadre, movimiento, luz y sonido son decisiones narrativas, aunque el guionista no las dirija. Ejemplo: «Marta teme perder la casa» no se puede filmar; Marta mirando el aviso de embargo y guardando la llave en un cajón sí. Cuesta abandonar la interioridad de la novela. Se conecta con Escribir escenas y bloques de la parte de oficio y prepara Formato de guion cinematográfico y Escena, secuencia y transiciones visuales.
 
-**Evidencia:** Lista de diez pensamientos de una novela traducidos a acciones filmables · [Abrir la clase →](../classes/0984/README.md)
+**Evidencia:** Lista de diez pensamientos de una novela traducidos a acciones filmables · [Abrir la clase →](../classes/45/01/README.md)
 
 ### 02. Formato de guion cinematográfico
 
 ¿Por qué un guion tiene una forma tan rígida? Porque cada elemento (encabezado de escena, acción, personaje, diálogo, acotación) permite a producción desglosar, presupuestar y calcular duración. La clase explica cada elemento, la regla práctica de una página por minuto aproximado y la diferencia entre guion de lectura y guion de rodaje. Ejemplo: un encabezado «INT. COCINA – NOCHE» ya informa de lugar y luz. Suele costar el exceso de acotaciones y de descripciones literarias. Se apoya en Lenguaje audiovisual para escritores y se aplica en Estructura del largometraje y en el Proyecto: guion de un cortometraje con carpeta de desarrollo.
 
-**Evidencia:** Primeras diez páginas de un guion con formato correcto en software de guion · [Abrir la clase →](../classes/0985/README.md)
+**Evidencia:** Primeras diez páginas de un guion con formato correcto en software de guion · [Abrir la clase →](../classes/45/02/README.md)
 
 ### 03. Estructura del largometraje
 
 ¿Cómo se sostiene una historia durante unas dos horas de pantalla? La clase compara modelos como los tres actos, la secuencia y los puntos de giro, y los trata como herramientas de diagnóstico, no como recetas obligatorias. Ejemplo: se analiza una película conocida y se marcan incidente, primer giro, punto medio y clímax con sus minutos. Lo difícil es el segundo acto, donde la historia se diluye si el conflicto no escala. Retoma Estructura en tres actos de la parte de narrativa y alimenta Escena, secuencia y transiciones visuales y Reescrituras, notas de producción y desarrollo.
 
-**Evidencia:** Escaleta de largometraje de una página con giros y minutos aproximados · [Abrir la clase →](../classes/0986/README.md)
+**Evidencia:** Escaleta de largometraje de una página con giros y minutos aproximados · [Abrir la clase →](../classes/45/03/README.md)
 
 ### 04. Escena, secuencia y transiciones visuales
 
 ¿Qué hace que una escena merezca existir? Cada escena necesita un objetivo, un obstáculo y un cambio; la secuencia agrupa escenas con una misma intención dramática. La clase estudia entrada tardía, salida temprana, elipsis y transiciones (corte, fundido, montaje) como decisiones de ritmo. Ejemplo: cortar de una discusión a la mesa vacía del día siguiente cuenta el desenlace sin explicarlo. El error típico es la escena informativa sin conflicto. Se conecta con Estructura del largometraje, Diálogo cinematográfico y subtexto y, más adelante, con Montaje y postproducción en la parte de producción.
 
-**Evidencia:** Tabla de diez escenas con objetivo, obstáculo y cambio de cada una · [Abrir la clase →](../classes/0987/README.md)
+**Evidencia:** Tabla de diez escenas con objetivo, obstáculo y cambio de cada una · [Abrir la clase →](../classes/45/04/README.md)
 
 ### 05. Diálogo cinematográfico y subtexto
 
 ¿Qué dicen los personajes cuando no dicen lo que sienten? En cine el diálogo es breve, funcional y cargado de intención; lo importante suele quedar debajo, en el subtexto. La clase enseña a escribir réplicas que esquivan, interrumpen o mienten, y a dejar que la imagen haga parte del trabajo. Ejemplo: una pareja habla de quién lavará los platos mientras discute si se separan. Cuesta evitar el diálogo explicativo («como sabes, hermano…»). Se relaciona con Personaje y casting en el guion y con Dirección de actores, donde el subtexto se vuelve interpretación.
 
-**Evidencia:** Escena de dos páginas con subtexto y anotación de lo que no se dice · [Abrir la clase →](../classes/0988/README.md)
+**Evidencia:** Escena de dos páginas con subtexto y anotación de lo que no se dice · [Abrir la clase →](../classes/45/05/README.md)
 
 ### 06. Personaje y casting en el guion
 
 ¿Cómo se diseña un personaje que un actor pueda interpretar? La clase une deseo, necesidad, contradicción y arco con la forma de presentarlo en pantalla: primera aparición, acción reveladora y rasgos observables. También explica cómo la descripción de un personaje orienta el casting sin encasillarlo. Ejemplo: describir a una jueza por lo que hace con su café y sus papeles. Los fallos habituales son estereotipos y descripciones físicas innecesarias. Retoma la parte de narrativa y personajes y se enlaza con Casting y audiciones y con Dirección de actores.
 
-**Evidencia:** Fichas de tres personajes con deseo, contradicción y primera aparición escrita · [Abrir la clase →](../classes/0989/README.md)
+**Evidencia:** Fichas de tres personajes con deseo, contradicción y primera aparición escrita · [Abrir la clase →](../classes/45/06/README.md)
 
 ### 07. Guion de cortometraje
 
 ¿Qué cambia cuando la historia dura entre cinco y veinte minutos? Que hay que contar una sola idea, con pocos personajes y un cambio claro, y que el presupuesto condiciona cada decisión. La clase muestra cómo reducir locaciones, comprimir el arco y elegir un final que resuene. Ejemplo: un corto de un solo espacio, una llamada y una decisión. Cuesta renunciar a subtramas atractivas. Es el ensayo general del Proyecto: guion de un cortometraje con carpeta de desarrollo y usa Formato de guion cinematográfico y Escena, secuencia y transiciones visuales.
 
-**Evidencia:** Guion de corto de hasta diez páginas con lista de locaciones y personajes · [Abrir la clase →](../classes/0990/README.md)
+**Evidencia:** Guion de corto de hasta diez páginas con lista de locaciones y personajes · [Abrir la clase →](../classes/45/07/README.md)
 
 ### 08. Guion de series: biblia y arco de temporada
 
 ¿Cómo se escribe algo que debe sostenerse durante muchos episodios? Una serie necesita premisa repetible, personajes con conflicto renovable y una biblia que fije tono, mundo, reglas y arcos. La clase distingue episodio autoconclusivo, serializado y mixto, y enseña a repartir giros en una temporada. Ejemplo: biblia de seis episodios con una pregunta central por episodio. Lo difícil es que la premisa no se agote. Se vincula con Estructura del largometraje, con Sala de guionistas y trabajo colaborativo y con Plataformas de streaming y ventas de formato.
 
-**Evidencia:** Biblia de serie de cuatro páginas con premisa, personajes y arco de temporada · [Abrir la clase →](../classes/0991/README.md)
+**Evidencia:** Biblia de serie de cuatro páginas con premisa, personajes y arco de temporada · [Abrir la clase →](../classes/45/08/README.md)
 
 ### 09. Sala de guionistas y trabajo colaborativo
 
 ¿Cómo escriben varias personas una misma obra sin perder la voz común? La clase describe la sala como método: discusión de arcos, reparto de episodios, lectura de borradores y decisiones registradas. Explica roles típicos (jefatura de guion, guionistas, asistentes) y reglas para dar y recibir notas. Ejemplo: una sesión de dos horas para fijar la escaleta de un episodio. Cuesta separar la idea de quien la propone. Depende de Guion de series: biblia y arco de temporada y se completa con Showrunner: rol y responsabilidades y Ética en el set y la sala de ensayo.
 
-**Evidencia:** Acta de una sesión de sala con decisiones, responsables y escaleta resultante · [Abrir la clase →](../classes/0992/README.md)
+**Evidencia:** Acta de una sesión de sala con decisiones, responsables y escaleta resultante · [Abrir la clase →](../classes/45/09/README.md)
 
 ### 10. Showrunner: rol y responsabilidades
 
 ¿Quién responde por una serie de principio a fin? El showrunner combina visión creativa, gestión del equipo de guion y trato con producción y plataforma. La clase explica qué decide, qué delega y qué riesgos asume, sin idealizar el puesto: las atribuciones cambian según país, contrato y plataforma. Ejemplo: renunciar a una escena cara para salvar un episodio clave. Cuesta equilibrar arte y presupuesto. Conecta con Sala de guionistas y trabajo colaborativo, con Producción ejecutiva y financiamiento y con Contratos de actores, directores y equipo técnico.
 
-**Evidencia:** Organigrama de una serie ficticia con decisiones de cada rol y límites de cada uno · [Abrir la clase →](../classes/0993/README.md)
+**Evidencia:** Organigrama de una serie ficticia con decisiones de cada rol y límites de cada uno · [Abrir la clase →](../classes/45/10/README.md)
 
 ### 11. Guion de animación
 
 ¿Qué puede la animación que la imagen real no puede? Mundos imposibles, personajes expresivos y una narración muy visual, pero con un coste por segundo alto que obliga a planear antes de dibujar. La clase cubre guion, storyboard y diálogo pensado para la voz y la actuación del animador. Ejemplo: una escena muda de un robot que busca su enchufe. Lo difícil es escribir pocas palabras y mucha acción legible. Se relaciona con Lenguaje audiovisual para escritores y con Actuación de voz y doblaje en la parte de escena y producción.
 
-**Evidencia:** Guion de tres páginas con storyboard esquemático de la secuencia principal · [Abrir la clase →](../classes/0994/README.md)
+**Evidencia:** Guion de tres páginas con storyboard esquemático de la secuencia principal · [Abrir la clase →](../classes/45/11/README.md)
 
 ### 12. Guion documental
 
 ¿Cómo se escribe una película sobre hechos reales? El guion documental es una hipótesis que el rodaje corrige: se parte de una pregunta, se planifican acceso, entrevistas y material de archivo, y se estructura en montaje. La clase trata de ética del retrato, consentimiento y diferencia entre reconstruir e inventar. Ejemplo: documental de barrio con cinco entrevistas y una línea temporal. Cuesta aceptar que la realidad no obedece al guion. Se conecta con Ética en el set y la sala de ensayo y con Montaje y postproducción.
 
-**Evidencia:** Tratamiento documental con pregunta central, personajes reales, fuentes y plan de acceso · [Abrir la clase →](../classes/0995/README.md)
+**Evidencia:** Tratamiento documental con pregunta central, personajes reales, fuentes y plan de acceso · [Abrir la clase →](../classes/45/12/README.md)
 
 ### 13. Guion publicitario y de contenido corporativo
 
 ¿Cómo se escribe para vender o informar en pocos segundos? La clase analiza spot, video institucional y contenido de marca: un mensaje, un público, un gancho y una acción final. Explica el briefing, la revisión por el cliente y los límites de lo permitido en publicidad, que dependen de la normativa de cada país. Ejemplo: guion de 30 segundos para una librería de barrio. Cuesta contar con claridad sin exagerar. Se enlaza con Marketing del libro y comunidad y con Edición institucional y corporativa.
 
-**Evidencia:** Guion de spot de 30 segundos con briefing, mensaje único y versión de 15 · [Abrir la clase →](../classes/0996/README.md)
+**Evidencia:** Guion de spot de 30 segundos con briefing, mensaje único y versión de 15 · [Abrir la clase →](../classes/45/13/README.md)
 
 ### 14. Dramaturgia teatral: estructura y espacio
 
 ¿Qué es un texto escrito para ser dicho en un escenario? El teatro concentra la acción en el cuerpo del actor y el espacio compartido con el público. La clase estudia estructura dramática, unidades de tiempo y lugar, entradas y salidas, acotaciones y la economía de personajes. Ejemplo: una obra de dos personajes en una sala de espera. Cuesta pensar sin cambios de plano ni montaje. Se apoya en Diálogo cinematográfico y subtexto como contraste y prepara Dramaturgia para el hecho escénico contemporáneo y Dirección teatral: concepto, ensayo y montaje.
 
-**Evidencia:** Primer acto de una obra breve con acotaciones y plano del espacio escénico · [Abrir la clase →](../classes/0997/README.md)
+**Evidencia:** Primer acto de una obra breve con acotaciones y plano del espacio escénico · [Abrir la clase →](../classes/45/14/README.md)
 
 ### 15. Dramaturgia para el hecho escénico contemporáneo
 
 ¿Qué pasa cuando el texto deja de ser el centro? En el teatro contemporáneo conviven obras fragmentarias, documentales, de creación colectiva, con danza, objetos o participación del público. La clase explica la dramaturgia como organización de materiales, no solo de diálogos. Ejemplo: una pieza armada con entrevistas, cartas y movimiento. Cuesta evaluar una obra sin estructura clásica y fijar derechos cuando varias personas crean. Contrasta con Dramaturgia teatral: estructura y espacio y se aplica en Producción de teatro: sala, gira y público.
 
-**Evidencia:** Partitura dramatúrgica de una pieza con materiales, orden y rol del texto · [Abrir la clase →](../classes/0998/README.md)
+**Evidencia:** Partitura dramatúrgica de una pieza con materiales, orden y rol del texto · [Abrir la clase →](../classes/45/15/README.md)
 
 ### 16. Guion radiofónico y audiodrama
 
 ¿Cómo se cuenta sin imagen? El oyente construye el espacio con voz, sonido, música y silencio, y el guion debe indicar todo eso con claridad. La clase enseña a presentar personajes por la voz, usar el sonido como escenario y evitar la narración que explica lo que ya se oye. Ejemplo: una puerta, pasos y una respiración que anuncian una amenaza. Cuesta que los personajes no se confundan. Conecta con Audiolibro y oralidad, con Guion de podcast narrativo y con Producción de podcast y audiodrama.
 
-**Evidencia:** Guion de audiodrama de cinco minutos con indicaciones de sonido y música · [Abrir la clase →](../classes/0999/README.md)
+**Evidencia:** Guion de audiodrama de cinco minutos con indicaciones de sonido y música · [Abrir la clase →](../classes/45/16/README.md)
 
 ### 17. Guion de podcast narrativo
 
 ¿Qué distingue un podcast narrativo de una charla grabada? Tiene una historia, un arco y un diseño sonoro que guía la escucha, ya sea de ficción o de no ficción. La clase cubre formato de episodio, voz del narrador, uso de entrevistas y archivo, y cierres que invitan a seguir. Ejemplo: una serie de tres episodios sobre una librería que cierra. Cuesta mantener ritmo sin imagen y respetar el consentimiento de las voces grabadas. Se relaciona con Guion radiofónico y audiodrama y con Producción de podcast y audiodrama.
 
-**Evidencia:** Guion de episodio piloto con estructura, fuentes y señales sonoras · [Abrir la clase →](../classes/1000/README.md)
+**Evidencia:** Guion de episodio piloto con estructura, fuentes y señales sonoras · [Abrir la clase →](../classes/45/17/README.md)
 
 ### 18. Guion de cómic y novela gráfica
 
 ¿Cómo se escribe para una página que otra persona dibuja? El guionista decide viñetas, ritmo de lectura y texto, y se comunica con el dibujante mediante descripciones claras. La clase compara el guion completo con el guion de trama, trata el paso de página como recurso de suspenso y la relación texto-imagen. Ejemplo: una página de seis viñetas que termina en revelación. Cuesta no sobrecargar de texto ni de indicaciones. Enlaza con Edición de libros ilustrados y álbumes y con Lenguaje audiovisual para escritores.
 
-**Evidencia:** Guion de cuatro páginas de cómic con descripción de viñetas y textos · [Abrir la clase →](../classes/1001/README.md)
+**Evidencia:** Guion de cuatro páginas de cómic con descripción de viñetas y textos · [Abrir la clase →](../classes/45/18/README.md)
 
 ### 19. Diseño narrativo de videojuegos
 
 ¿Cómo se cuenta una historia cuando la persona juega? El diseño narrativo integra argumento, mundo, personajes y mecánicas: lo que se hace en el juego también narra. La clase presenta documento de diseño, narrativa ambiental, misiones y diálogos y la coherencia entre historia y jugabilidad. Ejemplo: un objeto que se recoge y cambia lo que dicen los demás personajes. Cuesta renunciar a escenas largas que interrumpen el juego. Prepara Narrativa interactiva: ramificación, estados y agencia y se apoya en Estructura del largometraje.
 
-**Evidencia:** Documento de diseño narrativo de dos páginas con misión, personajes y mecánica · [Abrir la clase →](../classes/1002/README.md)
+**Evidencia:** Documento de diseño narrativo de dos páginas con misión, personajes y mecánica · [Abrir la clase →](../classes/45/19/README.md)
 
 ### 20. Narrativa interactiva: ramificación, estados y agencia
 
 ¿Cómo se escribe una historia que cambia según lo que elige la persona? Hay que decidir qué elecciones importan, cómo se recuerdan (estados o variables) y cuánta agencia real tiene quien lee o juega. La clase muestra estructuras lineal, de botella, ramificada y modular, y el coste de multiplicar ramas. Ejemplo: una escena que varía según se confió o no en un personaje. Cuesta que las elecciones tengan consecuencias sin explosión de contenido. Continúa Diseño narrativo de videojuegos y se vincula con Producción transmedia: coordinación de medios.
 
-**Evidencia:** Diagrama de ramificación con tres decisiones, estados y finales posibles · [Abrir la clase →](../classes/1003/README.md)
+**Evidencia:** Diagrama de ramificación con tres decisiones, estados y finales posibles · [Abrir la clase →](../classes/45/20/README.md)
 
 ### 21. Reescrituras, notas de producción y desarrollo
 
 ¿Cómo se mejora un guion con la mirada de otras personas? La reescritura es parte del oficio: se reciben notas de productores, dirección y lectura, se distingue el problema real de la solución propuesta y se decide qué aplicar. La clase organiza borradores, control de versiones y trato de las notas contradictorias. Ejemplo: una nota pide «más ritmo» y se traduce en cortar dos escenas. Cuesta separar el orgullo del texto. Retoma Edición de desarrollo de la parte de corrección y prepara Pitch, logline y dossier de guion.
 
-**Evidencia:** Registro de diez notas con diagnóstico, decisión tomada y versión resultante · [Abrir la clase →](../classes/1004/README.md)
+**Evidencia:** Registro de diez notas con diagnóstico, decisión tomada y versión resultante · [Abrir la clase →](../classes/45/21/README.md)
 
 ### 22. Registro y protección del guion
 
 ¿Cómo se deja constancia de que un guion es tuyo? La clase explica la diferencia entre la protección que nace con la obra y el registro, que sirve como prueba, y repasa opciones habituales de depósito y fechado, que varían según el país. También trata contratos de opción y cesión y la gestión de ideas compartidas. Ejemplo: registrar una versión antes de enviarla a una productora. Depende de la ley aplicable; no es asesoría legal. Se apoya en Propiedad intelectual y derechos y en Derechos morales y patrimoniales, y conecta con Contratos de actores, directores y equipo técnico.
 
-**Evidencia:** Ficha de registro de un guion con versión, fecha, titulares y vía elegida · [Abrir la clase →](../classes/1005/README.md)
+**Evidencia:** Ficha de registro de un guion con versión, fecha, titulares y vía elegida · [Abrir la clase →](../classes/45/22/README.md)
 
 ### 23. Pitch, logline y dossier de guion
 
 ¿Cómo se presenta un guion a quien decide? La logline resume en una o dos frases protagonista, objetivo y obstáculo; el pitch lo cuenta en voz alta; el dossier reúne sinopsis, tratamiento, personajes, nota de intención y datos de contacto. La clase enseña a adaptar el material a festivales, productoras o plataformas. Ejemplo: tres versiones de la misma logline, de vaga a precisa. Cuesta resumir sin traicionar la historia. Se conecta con Reescrituras, notas de producción y desarrollo, con Festivales, mercados y distribución audiovisual y con Pitch de la parte de adaptación.
 
-**Evidencia:** Dossier de guion con logline, sinopsis, personajes y nota de intención · [Abrir la clase →](../classes/1006/README.md)
+**Evidencia:** Dossier de guion con logline, sinopsis, personajes y nota de intención · [Abrir la clase →](../classes/45/23/README.md)
 
 ### 24. Proyecto: guion de un cortometraje con carpeta de desarrollo
 
 ¿Puedes llevar un guion de la idea a un paquete listo para presentar? Se entrega un cortometraje de hasta quince páginas con formato correcto, más carpeta: logline, sinopsis, tratamiento, desglose de personajes y locaciones, nota de intención y registro. Criterio de aceptación: el guion es filmable, cabe en el presupuesto declarado, tiene cambio claro y las notas de una lectura externa están respondidas. Reúne Formato de guion cinematográfico, Guion de cortometraje, Registro y protección del guion y Pitch, logline y dossier de guion.
 
-**Evidencia:** Guion de corto más carpeta de desarrollo y respuesta a notas de lectura · [Abrir la clase →](../classes/1007/README.md)
+**Evidencia:** Guion de corto más carpeta de desarrollo y respuesta a notas de lectura · [Abrir la clase →](../classes/45/24/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

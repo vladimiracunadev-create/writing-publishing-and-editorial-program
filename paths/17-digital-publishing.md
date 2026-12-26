@@ -9,11 +9,11 @@
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 24 · Software y producción editorial](../partes/24-software-y-produccion-editorial.md) · clases 0531–0559
-- [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md) · clases 0584–0605
-- [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md) · clases 0606–0627
-- [Parte 23 · Autopublicación y plataformas online](../partes/23-autopublicacion-y-plataformas-online.md) · clases 0506–0530
-- [Parte 32 · IA aplicada al ecosistema editorial](../partes/32-ia-aplicada-al-ecosistema-editorial.md) · clases 0716–0741
+- [Parte 24 · Software y producción editorial](../partes/24-software-y-produccion-editorial.md) · clases 24.01–24.29
+- [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md) · clases 26.01–26.22
+- [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md) · clases 27.01–27.22
+- [Parte 23 · Autopublicación y plataformas online](../partes/23-autopublicacion-y-plataformas-online.md) · clases 23.01–23.25
+- [Parte 32 · IA aplicada al ecosistema editorial](../partes/32-ia-aplicada-al-ecosistema-editorial.md) · clases 32.01–32.26
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -40,12 +40,12 @@ Seis etapas, desde el flujo de trabajo hasta la entrega automatizada y auditable
 
 **Partes:** [Parte 24 · Software y producción editorial](../partes/24-software-y-produccion-editorial.md)
 
-- [0531 · Elegir herramientas: criterios y flujo de trabajo](../classes/0531/README.md)
-- [0537 · Markdown](../classes/0537/README.md)
-- [0538 · Pandoc y conversión de formatos](../classes/0538/README.md)
-- [0540 · Control de versiones con Git para textos](../classes/0540/README.md)
-- [0552 · HTML/CSS para EPUB](../classes/0552/README.md)
-- [0553 · Automatización editorial: macros, scripts y plantillas](../classes/0553/README.md)
+- [24.01 · Elegir herramientas: criterios y flujo de trabajo](../classes/24/01/README.md)
+- [24.07 · Markdown](../classes/24/07/README.md)
+- [24.08 · Pandoc y conversión de formatos](../classes/24/08/README.md)
+- [24.10 · Control de versiones con Git para textos](../classes/24/10/README.md)
+- [24.22 · HTML/CSS para EPUB](../classes/24/22/README.md)
+- [24.23 · Automatización editorial: macros, scripts y plantillas](../classes/24/23/README.md)
 
 **Evidencia al cerrar la etapa:** repositorio con fuente en Markdown, plantilla de conversión y registro de versiones de un capítulo de prueba.
 
@@ -53,13 +53,13 @@ Seis etapas, desde el flujo de trabajo hasta la entrega automatizada y auditable
 
 **Partes:** [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md)
 
-- [0584 · Del libro físico al libro digital](../classes/0584/README.md)
-- [0585 · EPUB: estructura y paquete](../classes/0585/README.md)
-- [0586 · EPUB reflowable y fixed layout](../classes/0586/README.md)
-- [0587 · CSS para ebooks y compatibilidad en lectores](../classes/0587/README.md)
-- [0588 · Navegación, tabla de contenido y landmarks](../classes/0588/README.md)
-- [0589 · Imágenes, fuentes y multimedia en EPUB](../classes/0589/README.md)
-- [0590 · Validación con EPUBCheck](../classes/0590/README.md)
+- [26.01 · Del libro físico al libro digital](../classes/26/01/README.md)
+- [26.02 · EPUB: estructura y paquete](../classes/26/02/README.md)
+- [26.03 · EPUB reflowable y fixed layout](../classes/26/03/README.md)
+- [26.04 · CSS para ebooks y compatibilidad en lectores](../classes/26/04/README.md)
+- [26.05 · Navegación, tabla de contenido y landmarks](../classes/26/05/README.md)
+- [26.06 · Imágenes, fuentes y multimedia en EPUB](../classes/26/06/README.md)
+- [26.07 · Validación con EPUBCheck](../classes/26/07/README.md)
 
 **Evidencia al cerrar la etapa:** EPUB reflowable mínimo con navegación, imágenes y fuentes incrustadas, validado con EPUBCheck.
 
@@ -67,12 +67,12 @@ Seis etapas, desde el flujo de trabajo hasta la entrega automatizada y auditable
 
 **Partes:** [Parte 24 · Software y producción editorial](../partes/24-software-y-produccion-editorial.md)
 
-- [0549 · Kindle Create](../classes/0549/README.md)
-- [0550 · Sigil](../classes/0550/README.md)
-- [0551 · Calibre](../classes/0551/README.md)
-- [0591 · Ebooks en Kindle y conversión](../classes/0591/README.md)
-- [0557 · QA digital](../classes/0557/README.md)
-- [0558 · Copias de seguridad y gestión de archivos](../classes/0558/README.md)
+- [24.19 · Kindle Create](../classes/24/19/README.md)
+- [24.20 · Sigil](../classes/24/20/README.md)
+- [24.21 · Calibre](../classes/24/21/README.md)
+- [26.08 · Ebooks en Kindle y conversión](../classes/26/08/README.md)
+- [24.27 · QA digital](../classes/24/27/README.md)
+- [24.28 · Copias de seguridad y gestión de archivos](../classes/24/28/README.md)
 
 **Evidencia al cerrar la etapa:** informe de pruebas en al menos tres lectores o aplicaciones, con defectos registrados y resueltos.
 
@@ -80,12 +80,12 @@ Seis etapas, desde el flujo de trabajo hasta la entrega automatizada y auditable
 
 **Partes:** [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md)
 
-- [0592 · PDF accesible](../classes/0592/README.md)
-- [0593 · Accesibilidad: principios WCAG y EPUB Accessibility](../classes/0593/README.md)
-- [0594 · Texto alternativo y descripciones de imágenes](../classes/0594/README.md)
-- [0595 · Estructura semántica y orden de lectura](../classes/0595/README.md)
-- [0596 · Lectores de pantalla y pruebas con usuarios](../classes/0596/README.md)
-- [0598 · Metadatos de accesibilidad](../classes/0598/README.md)
+- [26.09 · PDF accesible](../classes/26/09/README.md)
+- [26.10 · Accesibilidad: principios WCAG y EPUB Accessibility](../classes/26/10/README.md)
+- [26.11 · Texto alternativo y descripciones de imágenes](../classes/26/11/README.md)
+- [26.12 · Estructura semántica y orden de lectura](../classes/26/12/README.md)
+- [26.13 · Lectores de pantalla y pruebas con usuarios](../classes/26/13/README.md)
+- [26.15 · Metadatos de accesibilidad](../classes/26/15/README.md)
 
 **Evidencia al cerrar la etapa:** versión accesible con texto alternativo, orden de lectura y metadatos de accesibilidad declarados.
 
@@ -93,13 +93,13 @@ Seis etapas, desde el flujo de trabajo hasta la entrega automatizada y auditable
 
 **Partes:** [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md) y [Parte 23 · Autopublicación y plataformas online](../partes/23-autopublicacion-y-plataformas-online.md)
 
-- [0606 · Qué son los metadatos y por qué importan](../classes/0606/README.md)
-- [0611 · ONIX para libros](../classes/0611/README.md)
-- [0622 · Metadatos en EPUB y PDF](../classes/0622/README.md)
-- [0508 · Kindle y ebook](../classes/0508/README.md)
-- [0512 · EPUB, PDF y archivos](../classes/0512/README.md)
-- [0518 · Apple Books, Kobo y Google Play Books](../classes/0518/README.md)
-- [0526 · Distribución multicanal](../classes/0526/README.md)
+- [27.01 · Qué son los metadatos y por qué importan](../classes/27/01/README.md)
+- [27.06 · ONIX para libros](../classes/27/06/README.md)
+- [27.17 · Metadatos en EPUB y PDF](../classes/27/17/README.md)
+- [23.03 · Kindle y ebook](../classes/23/03/README.md)
+- [23.07 · EPUB, PDF y archivos](../classes/23/07/README.md)
+- [23.13 · Apple Books, Kobo y Google Play Books](../classes/23/13/README.md)
+- [23.21 · Distribución multicanal](../classes/23/21/README.md)
 
 **Evidencia al cerrar la etapa:** paquete de entrega: archivo, metadatos incrustados y ficha para dos plataformas.
 
@@ -107,11 +107,11 @@ Seis etapas, desde el flujo de trabajo hasta la entrega automatizada y auditable
 
 **Partes:** [Parte 32 · IA aplicada al ecosistema editorial](../partes/32-ia-aplicada-al-ecosistema-editorial.md) y [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md)
 
-- [0730 · Pipeline multiagente + humano](../classes/0730/README.md)
-- [0739 · Seguridad y confidencialidad de manuscritos](../classes/0739/README.md)
-- [0602 · DRM, marca de agua y protección](../classes/0602/README.md)
-- [0604 · Proyecto: EPUB3 accesible validado](../classes/0604/README.md)
-- [0559 · Proyecto EPUB + PDF](../classes/0559/README.md)
+- [32.15 · Pipeline multiagente + humano](../classes/32/15/README.md)
+- [32.24 · Seguridad y confidencialidad de manuscritos](../classes/32/24/README.md)
+- [26.19 · DRM, marca de agua y protección](../classes/26/19/README.md)
+- [26.21 · Proyecto: EPUB3 accesible validado](../classes/26/21/README.md)
+- [24.29 · Proyecto EPUB + PDF](../classes/24/29/README.md)
 
 **Evidencia al cerrar la etapa:** EPUB3 accesible validado, PDF derivado y script o plantilla de automatización documentada.
 

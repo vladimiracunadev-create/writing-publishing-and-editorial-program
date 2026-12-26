@@ -12,10 +12,10 @@ asistencia, verificación, procedencia, políticas de plataformas, ética, audit
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 32 · IA aplicada al ecosistema editorial](../partes/32-ia-aplicada-al-ecosistema-editorial.md) · clases 0716–0741
-- [Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · clases 1053–1066
-- [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md) · clases 0606–0627
-- [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md) · clases 0742–0759
+- [Parte 32 · IA aplicada al ecosistema editorial](../partes/32-ia-aplicada-al-ecosistema-editorial.md) · clases 32.01–32.26
+- [Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · clases 48.01–48.14
+- [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md) · clases 27.01–27.22
+- [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md) · clases 33.01–33.18
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -43,66 +43,66 @@ Cinco etapas. La regla de la ruta: la IA propone, la persona decide y deja const
 
 ### Etapa 1 — Panorama y vocabulario
 **Partes:** [Parte 32 · IA aplicada al ecosistema editorial](../partes/32-ia-aplicada-al-ecosistema-editorial.md) — 8 clases del itinerario (≈ 16 h).
-- [0716 · IA y edición: panorama y vocabulario](../classes/0716/README.md)
-- [0717 · IA asistida vs generada](../classes/0717/README.md)
-- [0718 · Ideación con IA](../classes/0718/README.md)
-- [0719 · Investigación con IA](../classes/0719/README.md)
-- [0720 · Consistencia con IA](../classes/0720/README.md)
-- [0721 · Análisis semántico con IA](../classes/0721/README.md)
-- [0722 · Corrección asistida](../classes/0722/README.md)
-- [0723 · Edición asistida](../classes/0723/README.md)
+- [32.01 · IA y edición: panorama y vocabulario](../classes/32/01/README.md)
+- [32.02 · IA asistida vs generada](../classes/32/02/README.md)
+- [32.03 · Ideación con IA](../classes/32/03/README.md)
+- [32.04 · Investigación con IA](../classes/32/04/README.md)
+- [32.05 · Consistencia con IA](../classes/32/05/README.md)
+- [32.06 · Análisis semántico con IA](../classes/32/06/README.md)
+- [32.07 · Corrección asistida](../classes/32/07/README.md)
+- [32.08 · Edición asistida](../classes/32/08/README.md)
 
 **Evidencia al cerrar la etapa:** Mapa de tareas editoriales con nivel de delegación permitido (nunca, con revisión, con registro).
 
 ### Etapa 2 — Riesgos y calidad
 **Partes:** [Parte 32 · IA aplicada al ecosistema editorial](../partes/32-ia-aplicada-al-ecosistema-editorial.md) — 8 clases del itinerario (≈ 16 h).
-- [0724 · Alucinaciones y fact-checking](../classes/0724/README.md)
-- [0725 · Traducción + revisión humana](../classes/0725/README.md)
-- [0726 · Imagen y portada con IA](../classes/0726/README.md)
-- [0727 · Voz sintética](../classes/0727/README.md)
-- [0729 · Agentes editoriales](../classes/0729/README.md)
-- [0730 · Pipeline multiagente + humano](../classes/0730/README.md)
-- [0735 · Sesgos y representación en modelos](../classes/0735/README.md)
-- [0737 · Detección de texto generado: límites](../classes/0737/README.md)
+- [32.09 · Alucinaciones y fact-checking](../classes/32/09/README.md)
+- [32.10 · Traducción + revisión humana](../classes/32/10/README.md)
+- [32.11 · Imagen y portada con IA](../classes/32/11/README.md)
+- [32.12 · Voz sintética](../classes/32/12/README.md)
+- [32.14 · Agentes editoriales](../classes/32/14/README.md)
+- [32.15 · Pipeline multiagente + humano](../classes/32/15/README.md)
+- [32.20 · Sesgos y representación en modelos](../classes/32/20/README.md)
+- [32.22 · Detección de texto generado: límites](../classes/32/22/README.md)
 
 **Evidencia al cerrar la etapa:** Informe de pruebas de alucinación y sesgo sobre un mismo prompt en dos modelos, con verificación de cada afirmación.
 
 ### Etapa 3 — Derechos, plataformas y ética
 **Partes:** [Parte 32 · IA aplicada al ecosistema editorial](../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) — 8 clases del itinerario (≈ 16 h).
-- [0731 · Copyright, procedencia y privacidad](../classes/0731/README.md)
-- [0732 · Políticas de plataformas sobre IA](../classes/0732/README.md)
-- [0733 · Humano vs IA vs humano+IA](../classes/0733/README.md)
-- [0736 · Datos de entrenamiento y licencias](../classes/0736/README.md)
-- [0739 · Seguridad y confidencialidad de manuscritos](../classes/0739/README.md)
-- [1053 · Ética editorial: principios](../classes/1053/README.md)
-- [1058 · Conflictos de interés](../classes/1058/README.md)
-- [1060 · Transparencia en el uso de IA](../classes/1060/README.md)
+- [32.16 · Copyright, procedencia y privacidad](../classes/32/16/README.md)
+- [32.17 · Políticas de plataformas sobre IA](../classes/32/17/README.md)
+- [32.18 · Humano vs IA vs humano+IA](../classes/32/18/README.md)
+- [32.21 · Datos de entrenamiento y licencias](../classes/32/21/README.md)
+- [32.24 · Seguridad y confidencialidad de manuscritos](../classes/32/24/README.md)
+- [48.01 · Ética editorial: principios](../classes/48/01/README.md)
+- [48.06 · Conflictos de interés](../classes/48/06/README.md)
+- [48.08 · Transparencia en el uso de IA](../classes/48/08/README.md)
 
 **Evidencia al cerrar la etapa:** Política de uso de IA de una editorial ficticia y declaración de uso para un título.
 
 ### Etapa 4 — Investigación, verificación y metadatos
 **Partes:** [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md) · [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md) — 8 clases del itinerario (≈ 16 h).
-- [0747 · Evaluación de fuentes](../classes/0747/README.md)
-- [0750 · Citas, paráfrasis y plagio](../classes/0750/README.md)
-- [0751 · Verificación de datos y cifras](../classes/0751/README.md)
-- [0757 · Trazabilidad: de la nota al texto final](../classes/0757/README.md)
-- [0606 · Qué son los metadatos y por qué importan](../classes/0606/README.md)
-- [0620 · Calidad de metadatos y auditoría](../classes/0620/README.md)
-- [0623 · Datos de autoridad y control de nombres](../classes/0623/README.md)
-- [0625 · Gestión de metadatos a escala](../classes/0625/README.md)
+- [33.06 · Evaluación de fuentes](../classes/33/06/README.md)
+- [33.09 · Citas, paráfrasis y plagio](../classes/33/09/README.md)
+- [33.10 · Verificación de datos y cifras](../classes/33/10/README.md)
+- [33.16 · Trazabilidad: de la nota al texto final](../classes/33/16/README.md)
+- [27.01 · Qué son los metadatos y por qué importan](../classes/27/01/README.md)
+- [27.15 · Calidad de metadatos y auditoría](../classes/27/15/README.md)
+- [27.18 · Datos de autoridad y control de nombres](../classes/27/18/README.md)
+- [27.20 · Gestión de metadatos a escala](../classes/27/20/README.md)
 
 **Evidencia al cerrar la etapa:** Cadena de verificación de datos con fuente primaria y metadatos corregidos tras un caso con IA.
 
 ### Etapa 5 — Auditoría y gobierno
 **Partes:** [Parte 32 · IA aplicada al ecosistema editorial](../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) — 6 clases del itinerario (≈ 12 h).
-- [0734 · Auditoría de obra asistida](../classes/0734/README.md)
-- [0738 · Evaluación y métricas de calidad editorial con IA](../classes/0738/README.md)
-- [0740 · Registro de procedencia de intervenciones](../classes/0740/README.md)
-- [0741 · Proyecto humano+IA auditable](../classes/0741/README.md)
-- [1065 · Gestión de errores y rectificación pública](../classes/1065/README.md)
-- [1066 · Política institucional de ética editorial](../classes/1066/README.md)
+- [32.19 · Auditoría de obra asistida](../classes/32/19/README.md)
+- [32.23 · Evaluación y métricas de calidad editorial con IA](../classes/32/23/README.md)
+- [32.25 · Registro de procedencia de intervenciones](../classes/32/25/README.md)
+- [32.26 · Proyecto humano+IA auditable](../classes/32/26/README.md)
+- [48.13 · Gestión de errores y rectificación pública](../classes/48/13/README.md)
+- [48.14 · Política institucional de ética editorial](../classes/48/14/README.md)
 
-**Evidencia al cerrar la etapa:** Proyecto humano+IA auditable (0741) con registro de procedencia y plan de rectificación pública.
+**Evidencia al cerrar la etapa:** Proyecto humano+IA auditable (32.26) con registro de procedencia y plan de rectificación pública.
 
 ## 🧪 Proyectos y evidencia
 

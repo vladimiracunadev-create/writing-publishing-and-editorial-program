@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Auditoría estructural del programa (solo biblioteca estándar).
 
-Comprueba que el currículo es coherente: clases consecutivas, partes de
+Comprueba que el currículo es coherente: clases numeradas desde 01 en cada bloque, partes de
 tamaño variable, CSV, JSON y manifiesto alineados, y que todos los enlaces relativos de los Markdown
 apuntan a archivos existentes.  Uso: python scripts/audit.py
 """
@@ -18,8 +18,12 @@ errors: list[str] = []
 data = json.loads((ROOT / "data/curriculum.json").read_text(encoding="utf-8"))
 manifest = json.loads((ROOT / "data/manifest.json").read_text(encoding="utf-8"))
 total = len(data)
-if [x["id"] for x in data] != list(range(1, total + 1)):
-    errors.append("los IDs no son consecutivos desde 1")
+for x in data:
+    if x.get("code") != f"{x['part']:02d}.{x['lesson']:02d}" or "id" in x:
+        errors.append(f"código de clase incorrecto: {x.get('code')}")
+for p_ in {x["part"] for x in data}:
+    if [x["lesson"] for x in data if x["part"] == p_] != list(range(1, sum(x["part"] == p_ for x in data) + 1)):
+        errors.append(f"bloque {p_:02d}: las clases no van desde 01 sin huecos")
 parts = sorted({x["part"] for x in data})
 if parts != list(range(1, len(parts) + 1)):
     errors.append("las partes no son consecutivas desde 1")
@@ -31,18 +35,24 @@ if manifest["version"] != (ROOT / "VERSION").read_text().strip():
 if len(set(sizes)) < 2:
     errors.append("todas las partes miden igual: el currículo debe ser de tamaño variable")
 
-# 2. Una carpeta por clase y CSV alineado
-width = 4
+# 2. Una carpeta por clase (bloque/clase) y CSV alineado
 for x in data:
-    if not (ROOT / "classes" / f"{x['id']:0{width}d}" / "README.md").is_file():
-        errors.append(f"falta la clase {x['id']:0{width}d}")
-extra = [d.name for d in (ROOT / "classes").iterdir() if d.is_dir()]
-if len(extra) != total:
-    errors.append(f"classes/ tiene {len(extra)} carpetas y el currículo {total}")
+    if not (ROOT / "classes" / f"{x['part']:02d}" / f"{x['lesson']:02d}" / "README.md").is_file():
+        errors.append(f"falta la clase {x['code']}")
+if len(list((ROOT / "classes").glob("*/*/README.md"))) != total:
+    errors.append("classes/ no tiene exactamente las clases del currículo")
 with open(ROOT / "data/curriculum.csv", encoding="utf-8-sig", newline="") as f:
     rows = list(csv.DictReader(f))
-if len(rows) != total or any(int(r["id"]) != x["id"] or r["title"] != x["title"] for r, x in zip(rows, data)):
+if len(rows) != total or any(r["code"] != x["code"] or r["title"] != x["title"] for r, x in zip(rows, data)):
     errors.append("CSV y JSON difieren")
+
+# 2a. Sin restos de la numeración acumulada (salvo la tabla de equivalencias)
+for f in list(ROOT.rglob("*.md")) + list((ROOT / "data/partes").glob("*.json")):
+    if ".git" in f.parts or f.name == "EQUIVALENCIAS-NUMERACION.md":
+        continue
+    s = f.read_text(encoding="utf-8")
+    if re.search(r"classes/\d{4}|\[(?:0\d{3}|10\d\d)[\] ]|[Cc]lases? (?:0\d{3}|10\d\d)\b(?! (?:clases|palabras))", s):
+        errors.append(f"{f.relative_to(ROOT)}: queda una referencia con la numeración antigua")
 
 
 # 2b. Roles: catálogo, fichas completas y secciones obligatorias
@@ -115,14 +125,19 @@ for n_ in parts:
             errors.append(f"data/partes/{n_:02d}.json: {e_}")
 
 # 2g. Clases desarrolladas
-from clases import validar as _validar_clase, repetidos as _repetidos, DIR as _DIRC  # noqa: E402
-_nc = 0
-for f_ in sorted(_DIRC.glob("*.md")) if _DIRC.is_dir() else []:
-    _nc += 1
-    for e_ in _validar_clase(int(f_.stem)):
-        errors.append(f"data/clases/{f_.name}: {e_}")
-for a_, b_, ini_ in _repetidos([int(f_.stem) for f_ in sorted(_DIRC.glob("*.md"))] if _DIRC.is_dir() else []):
-    errors.append(f"párrafo repetido entre las clases {a_:04d} y {b_:04d}: {ini_}…")
+from clases import validar as _validar_clase, repetidos as _repetidos, existentes as _existentes, DIR as _DIRC  # noqa: E402
+_codigos = _existentes()
+_nc = len(_codigos)
+_validos = {x["code"] for x in data}
+for c_ in _codigos:
+    if c_ not in _validos:
+        errors.append(f"data/clases: {c_} no está en el currículo")
+    for e_ in _validar_clase(c_):
+        errors.append(f"data/clases {c_}: {e_}")
+if list(_DIRC.glob("*.md")):
+    errors.append("data/clases: hay archivos fuera de la carpeta de su bloque")
+for a_, b_, ini_ in _repetidos(_codigos):
+    errors.append(f"párrafo repetido entre las clases {a_} y {b_}: {ini_}…")
 
 # 3. Enlaces relativos
 link = re.compile(r"\[[^\]]*\]\(([^)#\s]+)(?:#[^)]*)?\)")

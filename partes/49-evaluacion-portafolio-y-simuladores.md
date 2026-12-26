@@ -66,18 +66,18 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [1067 · Evaluación por competencias L0–L10](../classes/1067/README.md) | Tabla de tus competencias con nivel estimado y evidencia que lo respalda | 📝 ficha (por desarrollar) |
-| 2 | [1068 · Rúbricas de evidencia](../classes/1068/README.md) | Rúbrica propia de cinco criterios y tres niveles aplicada a un trabajo | 📝 ficha (por desarrollar) |
-| 3 | [1069 · Portafolio profesional del editor](../classes/1069/README.md) | Portafolio de editor con cinco evidencias, reflexión y criterio de selección | 📝 ficha (por desarrollar) |
-| 4 | [1070 · Portafolio profesional del escritor](../classes/1070/README.md) | Portafolio de escritor con piezas, versiones y nota de presentación | 📝 ficha (por desarrollar) |
-| 5 | [1071 · Autoevaluación y coevaluación](../classes/1071/README.md) | Autoevaluación con rúbrica y una coevaluación con sus comentarios registrados | 📝 ficha (por desarrollar) |
-| 6 | [1072 · Registro de errores y mejora continua](../classes/1072/README.md) | Registro de diez errores con causa, corrección y cambio de proceso | 📝 ficha (por desarrollar) |
-| 7 | [1073 · Simulador: dirigir una editorial por un año](../classes/1073/README.md) | Plan anual, registro de decisiones y balance final de la editorial simulada | 📝 ficha (por desarrollar) |
-| 8 | [1074 · Simulador: crisis editorial](../classes/1074/README.md) | Plan de respuesta, comunicados y informe posterior de una crisis simulada | 📝 ficha (por desarrollar) |
-| 9 | [1075 · Simulador: manuscrito problemático](../classes/1075/README.md) | Informe de diagnóstico, recomendación y carta al autor sobre un original simulado | 📝 ficha (por desarrollar) |
-| 10 | [1076 · Simulador: lanzamiento de un libro](../classes/1076/README.md) | Cronograma de lanzamiento, ficha de metadatos y plan de comunicación | 📝 ficha (por desarrollar) |
-| 11 | [1077 · Auditoría de proyecto editorial](../classes/1077/README.md) | Informe de auditoría con hallazgos, riesgos y acciones priorizadas | 📝 ficha (por desarrollar) |
-| 12 | [1078 · Certificación interna de competencias](../classes/1078/README.md) | Informe de certificación con nivel por competencia y evidencia enlazada | 📝 ficha (por desarrollar) |
+| 1 | [49.01 · Evaluación por competencias L0–L10](../classes/49/01/README.md) | Tabla de tus competencias con nivel estimado y evidencia que lo respalda | 📝 ficha (por desarrollar) |
+| 2 | [49.02 · Rúbricas de evidencia](../classes/49/02/README.md) | Rúbrica propia de cinco criterios y tres niveles aplicada a un trabajo | 📝 ficha (por desarrollar) |
+| 3 | [49.03 · Portafolio profesional del editor](../classes/49/03/README.md) | Portafolio de editor con cinco evidencias, reflexión y criterio de selección | 📝 ficha (por desarrollar) |
+| 4 | [49.04 · Portafolio profesional del escritor](../classes/49/04/README.md) | Portafolio de escritor con piezas, versiones y nota de presentación | 📝 ficha (por desarrollar) |
+| 5 | [49.05 · Autoevaluación y coevaluación](../classes/49/05/README.md) | Autoevaluación con rúbrica y una coevaluación con sus comentarios registrados | 📝 ficha (por desarrollar) |
+| 6 | [49.06 · Registro de errores y mejora continua](../classes/49/06/README.md) | Registro de diez errores con causa, corrección y cambio de proceso | 📝 ficha (por desarrollar) |
+| 7 | [49.07 · Simulador: dirigir una editorial por un año](../classes/49/07/README.md) | Plan anual, registro de decisiones y balance final de la editorial simulada | 📝 ficha (por desarrollar) |
+| 8 | [49.08 · Simulador: crisis editorial](../classes/49/08/README.md) | Plan de respuesta, comunicados y informe posterior de una crisis simulada | 📝 ficha (por desarrollar) |
+| 9 | [49.09 · Simulador: manuscrito problemático](../classes/49/09/README.md) | Informe de diagnóstico, recomendación y carta al autor sobre un original simulado | 📝 ficha (por desarrollar) |
+| 10 | [49.10 · Simulador: lanzamiento de un libro](../classes/49/10/README.md) | Cronograma de lanzamiento, ficha de metadatos y plan de comunicación | 📝 ficha (por desarrollar) |
+| 11 | [49.11 · Auditoría de proyecto editorial](../classes/49/11/README.md) | Informe de auditoría con hallazgos, riesgos y acciones priorizadas | 📝 ficha (por desarrollar) |
+| 12 | [49.12 · Certificación interna de competencias](../classes/49/12/README.md) | Informe de certificación con nivel por competencia y evidencia enlazada | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -87,73 +87,73 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 Explica cómo el programa describe lo que sabes hacer en una escala de niveles, de L0 a L10. Un nivel no mide cuánto has estudiado sino qué puedes hacer, con qué autonomía y con qué calidad. Ejemplo: en edición, un nivel bajo corrige erratas con guía y uno alto dirige una línea editorial. Cuesta evaluarse con honestidad, sin inflar ni subestimar. Es la base de todo el bloque y se conecta con Rúbricas de evidencia y Autoevaluación y coevaluación.
 
-**Evidencia:** Tabla de tus competencias con nivel estimado y evidencia que lo respalda · [Abrir la clase →](../classes/1067/README.md)
+**Evidencia:** Tabla de tus competencias con nivel estimado y evidencia que lo respalda · [Abrir la clase →](../classes/49/01/README.md)
 
 ### 02. Rúbricas de evidencia
 
 Enseña a escribir y usar rúbricas: tablas con criterios y descriptores por nivel que dicen qué evidencia se espera. Una buena rúbrica es observable, no ambigua y aplicable por distintas personas con resultados parecidos. Ejemplo: criterios de un informe de lectura, como claridad del resumen, calidad del análisis y utilidad de la recomendación. Cuesta evitar términos vagos como «bueno». Se aplica al Proyecto: dossier de lectura crítica de la parte 5 y a Portafolio profesional del editor.
 
-**Evidencia:** Rúbrica propia de cinco criterios y tres niveles aplicada a un trabajo · [Abrir la clase →](../classes/1068/README.md)
+**Evidencia:** Rúbrica propia de cinco criterios y tres niveles aplicada a un trabajo · [Abrir la clase →](../classes/49/02/README.md)
 
 ### 03. Portafolio profesional del editor
 
 Muestra cómo reunir evidencias del oficio editorial: informes de lectura, correcciones, dictámenes, planes de producción, presupuestos, metadatos y cronogramas. Se acompaña de reflexión sobre decisiones y resultados, y de una selección con criterio. Ejemplo: un caso donde se explica por qué se rechazó un manuscrito y qué se propuso al autor. Cuesta mostrar sin vulnerar la confidencialidad de autores y clientes. Se conecta con Corrección y edición profesional (parte 19) y Editorial tradicional y cargos (parte 21).
 
-**Evidencia:** Portafolio de editor con cinco evidencias, reflexión y criterio de selección · [Abrir la clase →](../classes/1069/README.md)
+**Evidencia:** Portafolio de editor con cinco evidencias, reflexión y criterio de selección · [Abrir la clase →](../classes/49/03/README.md)
 
 ### 04. Portafolio profesional del escritor
 
 Enseña a armar un portafolio de escritura: piezas seleccionadas de distintos géneros, versiones que muestran el proceso, reseñas o devoluciones recibidas y una presentación de tu voz. Ejemplo: un texto con su borrador y su versión final, y una nota sobre lo que cambió. Cuesta decidir qué mostrar y adaptarlo al lector del portafolio, sea una editorial, un concurso o un cliente. Se apoya en Portafolio inicial de escritura de la parte 2 y en Escritura avanzada y voz propia (parte 17).
 
-**Evidencia:** Portafolio de escritor con piezas, versiones y nota de presentación · [Abrir la clase →](../classes/1070/README.md)
+**Evidencia:** Portafolio de escritor con piezas, versiones y nota de presentación · [Abrir la clase →](../classes/49/04/README.md)
 
 ### 05. Autoevaluación y coevaluación
 
 Trata de evaluar el propio trabajo y el de pares con criterios compartidos. La autoevaluación compara tu trabajo con la rúbrica; la coevaluación suma una mirada ajena y exige dar y recibir comentarios con respeto. Ejemplo: intercambiar dos informes con otra persona y puntuarlos con la misma rúbrica. Cuesta separar el juicio del trabajo del juicio de la persona. Se conecta con Feedback: pedirlo, recibirlo y usarlo de la parte 2.
 
-**Evidencia:** Autoevaluación con rúbrica y una coevaluación con sus comentarios registrados · [Abrir la clase →](../classes/1071/README.md)
+**Evidencia:** Autoevaluación con rúbrica y una coevaluación con sus comentarios registrados · [Abrir la clase →](../classes/49/05/README.md)
 
 ### 06. Registro de errores y mejora continua
 
 Enseña a convertir los errores en información. Se lleva un registro con qué falló, por qué, cómo se detectó y qué se cambió para que no se repita. Ejemplo: una errata en una tirada que lleva a añadir una pasada de revisión de pruebas. Un buen registro evita la culpa y busca causas del proceso. Cuesta anotar con honestidad. Se conecta con Errores frecuentes del español escrito de la parte 3 y con Auditoría de proyecto editorial.
 
-**Evidencia:** Registro de diez errores con causa, corrección y cambio de proceso · [Abrir la clase →](../classes/1072/README.md)
+**Evidencia:** Registro de diez errores con causa, corrección y cambio de proceso · [Abrir la clase →](../classes/49/06/README.md)
 
 ### 07. Simulador: dirigir una editorial por un año
 
 Ejercicio de gestión: diriges una editorial ficticia durante doce meses con un catálogo, un presupuesto y un equipo definidos. Tomas decisiones de títulos, calendario, producción, ventas y finanzas, y justificas cada una. Criterio de aceptación: un plan anual coherente, un registro de decisiones y un cierre con lecciones. Los datos son ficticios y no sirven como proyección real. Integra La editorial como empresa (parte 37) y Dirección y gerencia editorial (parte 38).
 
-**Evidencia:** Plan anual, registro de decisiones y balance final de la editorial simulada · [Abrir la clase →](../classes/1073/README.md)
+**Evidencia:** Plan anual, registro de decisiones y balance final de la editorial simulada · [Abrir la clase →](../classes/49/07/README.md)
 
 ### 08. Simulador: crisis editorial
 
 Ejercicio de respuesta ante un incidente simulado: un error grave en una tirada, una polémica pública o un retraso de imprenta. Debes evaluar el problema, decidir con información incompleta, comunicar y registrar lo aprendido. Criterio de aceptación: un plan de respuesta por fases, mensajes claros para los públicos afectados y un informe posterior. Se apoya en Ética, sostenibilidad y responsabilidad editorial (parte 48) y Cadena de suministro, distribución y ventas (parte 39).
 
-**Evidencia:** Plan de respuesta, comunicados y informe posterior de una crisis simulada · [Abrir la clase →](../classes/1074/README.md)
+**Evidencia:** Plan de respuesta, comunicados y informe posterior de una crisis simulada · [Abrir la clase →](../classes/49/08/README.md)
 
 ### 09. Simulador: manuscrito problemático
 
 Recibes un original con problemas variados: estructura floja, voz irregular, posibles fuentes sin citar, tema delicado o autor difícil. Debes leerlo, diagnosticar, decidir y comunicar al autor. Criterio de aceptación: un informe con diagnóstico priorizado, una recomendación argumentada y una carta al autor respetuosa y clara. Retoma Lectura de manuscritos ajenos de la parte 5 y Corrección y edición profesional (parte 19).
 
-**Evidencia:** Informe de diagnóstico, recomendación y carta al autor sobre un original simulado · [Abrir la clase →](../classes/1075/README.md)
+**Evidencia:** Informe de diagnóstico, recomendación y carta al autor sobre un original simulado · [Abrir la clase →](../classes/49/09/README.md)
 
 ### 10. Simulador: lanzamiento de un libro
 
 Planificas el lanzamiento de un libro ficticio: fecha, metadatos, producción, distribución, comunicación y evento. Debes coordinar plazos y responsables, y prever riesgos. Criterio de aceptación: un cronograma con hitos y dependencias, una ficha de metadatos y un plan de comunicación con mensajes por canal. Integra Metadatos, identificadores y descubribilidad (parte 27) y Marketing del libro y comunidad (parte 40). Se evalúa también que los mensajes sean veraces, que las fechas de distribución sean realistas y que exista un plan alternativo si algo se retrasa.
 
-**Evidencia:** Cronograma de lanzamiento, ficha de metadatos y plan de comunicación · [Abrir la clase →](../classes/1076/README.md)
+**Evidencia:** Cronograma de lanzamiento, ficha de metadatos y plan de comunicación · [Abrir la clase →](../classes/49/10/README.md)
 
 ### 11. Auditoría de proyecto editorial
 
 Enseña a revisar un proyecto, propio o ajeno, con criterios explícitos. Se mira calidad del texto, proceso, plazos, costos, metadatos, derechos, accesibilidad y cumplimiento de acuerdos. Ejemplo: auditar un libro ya publicado y listar hallazgos, riesgos y mejoras priorizadas. Cuesta ser riguroso y constructivo. Utiliza rúbricas y el registro de errores, y alimenta Certificación interna de competencias. Cada hallazgo se redacta con evidencia, impacto y recomendación, y se separan los problemas urgentes de las mejoras deseables.
 
-**Evidencia:** Informe de auditoría con hallazgos, riesgos y acciones priorizadas · [Abrir la clase →](../classes/1077/README.md)
+**Evidencia:** Informe de auditoría con hallazgos, riesgos y acciones priorizadas · [Abrir la clase →](../classes/49/11/README.md)
 
 ### 12. Certificación interna de competencias
 
 Cierra el bloque con una revisión integral de tus evidencias frente a las competencias del programa. Reúnes portafolio, rúbricas aplicadas, simuladores y auditoría, y obtienes un informe de nivel por competencia. Criterio de aceptación: cada nivel declarado tiene evidencia revisable. Es una certificación interna del programa, sin valor de título oficial ni de acreditación externa. Prepara Carrera, innovación y proyecto final (parte 50).
 
-**Evidencia:** Informe de certificación con nivel por competencia y evidencia enlazada · [Abrir la clase →](../classes/1078/README.md)
+**Evidencia:** Informe de certificación con nivel por competencia y evidencia enlazada · [Abrir la clase →](../classes/49/12/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

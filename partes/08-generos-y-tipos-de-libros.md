@@ -67,45 +67,45 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0159 · Qué es un género y cómo se negocia](../classes/0159/README.md) | Mapa de tres géneros con sus promesas, convenciones y ejemplos reales | ✅ desarrollada |
-| 2 | [0160 · Novela realista y literaria](../classes/0160/README.md) | Ficha de una novela realista con voz, tema, estructura y público | ✅ desarrollada |
-| 3 | [0161 · Novela histórica](../classes/0161/README.md) | Plan de documentación para una escena histórica con fuentes y licencias | ✅ desarrollada |
-| 4 | [0162 · Novela policial y negra](../classes/0162/README.md) | Esquema de caso con pistas, falsas pistas y resolución justificada | ✅ desarrollada |
-| 5 | [0163 · Thriller y suspenso](../classes/0163/README.md) | Gráfico de tensión de una historia breve con los giros marcados | ✅ desarrollada |
-| 6 | [0164 · Misterio clásico](../classes/0164/README.md) | Tabla de sospechosos, coartadas y pistas para un misterio de enigma | ✅ desarrollada |
-| 7 | [0165 · Terror y gótico](../classes/0165/README.md) | Descripción de una escena de tensión con recursos de ambiente identificados | ✅ desarrollada |
-| 8 | [0166 · Fantasía](../classes/0166/README.md) | Ficha de un mundo con reglas, límites y conflictos que generan | ✅ desarrollada |
-| 9 | [0167 · Ciencia ficción](../classes/0167/README.md) | Premisa especulativa con consecuencias sociales desarrolladas en una página | ✅ desarrollada |
-| 10 | [0168 · Realismo mágico y literatura fantástica](../classes/0168/README.md) | Comparación de dos pasajes de lo extraordinario, uno mágico y otro fantástico | ✅ desarrollada |
-| 11 | [0169 · Romance y novela sentimental](../classes/0169/README.md) | Mapa de arco de relación con obstáculos y momentos de giro | ✅ desarrollada |
-| 12 | [0170 · Aventuras](../classes/0170/README.md) | Esquema de tres episodios con obstáculo creciente y objetivo común | ✅ desarrollada |
-| 13 | [0171 · Distopía y utopía](../classes/0171/README.md) | Descripción de una sociedad con reglas, beneficiados y costos humanos | ✅ desarrollada |
-| 14 | [0172 · Novela juvenil (Young Adult)](../classes/0172/README.md) | Perfil de lector joven con temas, voz y límites de contenido razonados | ✅ desarrollada |
-| 15 | [0173 · Literatura infantil y álbum ilustrado](../classes/0173/README.md) | Maqueta de un álbum de 12 páginas con relación texto-imagen explicada | ✅ desarrollada |
-| 16 | [0174 · Libros de imágenes y primeros lectores](../classes/0174/README.md) | Ficha de un libro para primera infancia con formato, materiales y uso | ✅ desarrollada |
-| 17 | [0175 · Cómic, manga y novela gráfica](../classes/0175/README.md) | Guion de una página de cómic de seis viñetas con intención narrativa | ✅ desarrollada |
-| 18 | [0176 · Cuento y antología](../classes/0176/README.md) | Índice razonado de una antología con criterio de orden y de selección | ✅ desarrollada |
-| 19 | [0177 · Teatro y dramaturgia publicada](../classes/0177/README.md) | Ficha de una obra publicada con estructura, acotaciones y público lector | ✅ desarrollada |
-| 20 | [0178 · Memoria, autobiografía y biografía](../classes/0178/README.md) | Plan de una memoria breve con alcance, fuentes y personas implicadas | ✅ desarrollada |
-| 21 | [0179 · Crónica y reportaje largo](../classes/0179/README.md) | Esquema de crónica con escenas, fuentes y cita de verificación | ✅ desarrollada |
-| 22 | [0180 · Ensayo](../classes/0180/README.md) | Ficha de un ensayo con tesis, recursos y relación entre voz y argumento | ✅ desarrollada |
-| 23 | [0181 · Divulgación científica](../classes/0181/README.md) | Explicación de un concepto científico en 500 palabras con límites señalados | ✅ desarrollada |
-| 24 | [0182 · Libros de divulgación histórica](../classes/0182/README.md) | Esquema de un libro de divulgación con fuentes y tratamiento narrativo | ✅ desarrollada |
-| 25 | [0183 · Autoayuda y desarrollo personal](../classes/0183/README.md) | Análisis de un libro con promesas, evidencia ofrecida y límites declarados | ✅ desarrollada |
-| 26 | [0184 · Negocios y liderazgo](../classes/0184/README.md) | Esquema de un libro de negocios con marco central, casos y herramientas | ✅ desarrollada |
-| 27 | [0185 · Libros prácticos y de cocina](../classes/0185/README.md) | Tres fichas de receta o procedimiento con prueba de replicabilidad | ✅ desarrollada |
-| 28 | [0186 · Libros de viajes](../classes/0186/README.md) | Ficha de un libro de viajes con tipo, vigencia de datos y público | ✅ desarrollada |
-| 29 | [0187 · Libros de arte y fotografía](../classes/0187/README.md) | Presupuesto básico y lista de permisos de imágenes para un libro ilustrado | ✅ desarrollada |
-| 30 | [0188 · Libros de texto y educativos](../classes/0188/README.md) | Unidad didáctica de ejemplo con objetivo, contenido, práctica y evaluación | ✅ desarrollada |
-| 31 | [0189 · Libros técnicos y manuales](../classes/0189/README.md) | Estructura de un manual con versión indicada y ejercicios reproducibles | ✅ desarrollada |
-| 32 | [0190 · Libros académicos y monografías](../classes/0190/README.md) | Ficha de una monografía con aparato crítico y proceso de evaluación | ✅ desarrollada |
-| 33 | [0191 · Libros religiosos y espirituales](../classes/0191/README.md) | Ficha de un libro con tradición, público y enfoque devocional o histórico | ✅ desarrollada |
-| 34 | [0192 · Libros de poesía](../classes/0192/README.md) | Índice de poemario con sección, orden y justificación del recorrido | ✅ desarrollada |
-| 35 | [0193 · Libros de humor](../classes/0193/README.md) | Ficha de un libro de humor con mecanismo, público y vigencia | ✅ desarrollada |
-| 36 | [0194 · Libros por encargo e institucionales](../classes/0194/README.md) | Brief y presupuesto de un libro institucional con aprobaciones y plazos | ✅ desarrollada |
-| 37 | [0195 · Libros de regalo y beautiful books](../classes/0195/README.md) | Ficha de producto con formato, materiales, costo y temporada de venta | ✅ desarrollada |
-| 38 | [0196 · Fan fiction y literatura derivada](../classes/0196/README.md) | Análisis de una obra derivada con relación al original y límites de derechos | ✅ desarrollada |
-| 39 | [0197 · Libros híbridos y experimentales](../classes/0197/README.md) | Propuesta de clasificación y de venta para un libro que no encaja en un género | ✅ desarrollada |
+| 1 | [08.01 · Qué es un género y cómo se negocia](../classes/08/01/README.md) | Mapa de tres géneros con sus promesas, convenciones y ejemplos reales | ✅ desarrollada |
+| 2 | [08.02 · Novela realista y literaria](../classes/08/02/README.md) | Ficha de una novela realista con voz, tema, estructura y público | ✅ desarrollada |
+| 3 | [08.03 · Novela histórica](../classes/08/03/README.md) | Plan de documentación para una escena histórica con fuentes y licencias | ✅ desarrollada |
+| 4 | [08.04 · Novela policial y negra](../classes/08/04/README.md) | Esquema de caso con pistas, falsas pistas y resolución justificada | ✅ desarrollada |
+| 5 | [08.05 · Thriller y suspenso](../classes/08/05/README.md) | Gráfico de tensión de una historia breve con los giros marcados | ✅ desarrollada |
+| 6 | [08.06 · Misterio clásico](../classes/08/06/README.md) | Tabla de sospechosos, coartadas y pistas para un misterio de enigma | ✅ desarrollada |
+| 7 | [08.07 · Terror y gótico](../classes/08/07/README.md) | Descripción de una escena de tensión con recursos de ambiente identificados | ✅ desarrollada |
+| 8 | [08.08 · Fantasía](../classes/08/08/README.md) | Ficha de un mundo con reglas, límites y conflictos que generan | ✅ desarrollada |
+| 9 | [08.09 · Ciencia ficción](../classes/08/09/README.md) | Premisa especulativa con consecuencias sociales desarrolladas en una página | ✅ desarrollada |
+| 10 | [08.10 · Realismo mágico y literatura fantástica](../classes/08/10/README.md) | Comparación de dos pasajes de lo extraordinario, uno mágico y otro fantástico | ✅ desarrollada |
+| 11 | [08.11 · Romance y novela sentimental](../classes/08/11/README.md) | Mapa de arco de relación con obstáculos y momentos de giro | ✅ desarrollada |
+| 12 | [08.12 · Aventuras](../classes/08/12/README.md) | Esquema de tres episodios con obstáculo creciente y objetivo común | ✅ desarrollada |
+| 13 | [08.13 · Distopía y utopía](../classes/08/13/README.md) | Descripción de una sociedad con reglas, beneficiados y costos humanos | ✅ desarrollada |
+| 14 | [08.14 · Novela juvenil (Young Adult)](../classes/08/14/README.md) | Perfil de lector joven con temas, voz y límites de contenido razonados | ✅ desarrollada |
+| 15 | [08.15 · Literatura infantil y álbum ilustrado](../classes/08/15/README.md) | Maqueta de un álbum de 12 páginas con relación texto-imagen explicada | ✅ desarrollada |
+| 16 | [08.16 · Libros de imágenes y primeros lectores](../classes/08/16/README.md) | Ficha de un libro para primera infancia con formato, materiales y uso | ✅ desarrollada |
+| 17 | [08.17 · Cómic, manga y novela gráfica](../classes/08/17/README.md) | Guion de una página de cómic de seis viñetas con intención narrativa | ✅ desarrollada |
+| 18 | [08.18 · Cuento y antología](../classes/08/18/README.md) | Índice razonado de una antología con criterio de orden y de selección | ✅ desarrollada |
+| 19 | [08.19 · Teatro y dramaturgia publicada](../classes/08/19/README.md) | Ficha de una obra publicada con estructura, acotaciones y público lector | ✅ desarrollada |
+| 20 | [08.20 · Memoria, autobiografía y biografía](../classes/08/20/README.md) | Plan de una memoria breve con alcance, fuentes y personas implicadas | ✅ desarrollada |
+| 21 | [08.21 · Crónica y reportaje largo](../classes/08/21/README.md) | Esquema de crónica con escenas, fuentes y cita de verificación | ✅ desarrollada |
+| 22 | [08.22 · Ensayo](../classes/08/22/README.md) | Ficha de un ensayo con tesis, recursos y relación entre voz y argumento | ✅ desarrollada |
+| 23 | [08.23 · Divulgación científica](../classes/08/23/README.md) | Explicación de un concepto científico en 500 palabras con límites señalados | ✅ desarrollada |
+| 24 | [08.24 · Libros de divulgación histórica](../classes/08/24/README.md) | Esquema de un libro de divulgación con fuentes y tratamiento narrativo | ✅ desarrollada |
+| 25 | [08.25 · Autoayuda y desarrollo personal](../classes/08/25/README.md) | Análisis de un libro con promesas, evidencia ofrecida y límites declarados | ✅ desarrollada |
+| 26 | [08.26 · Negocios y liderazgo](../classes/08/26/README.md) | Esquema de un libro de negocios con marco central, casos y herramientas | ✅ desarrollada |
+| 27 | [08.27 · Libros prácticos y de cocina](../classes/08/27/README.md) | Tres fichas de receta o procedimiento con prueba de replicabilidad | ✅ desarrollada |
+| 28 | [08.28 · Libros de viajes](../classes/08/28/README.md) | Ficha de un libro de viajes con tipo, vigencia de datos y público | ✅ desarrollada |
+| 29 | [08.29 · Libros de arte y fotografía](../classes/08/29/README.md) | Presupuesto básico y lista de permisos de imágenes para un libro ilustrado | ✅ desarrollada |
+| 30 | [08.30 · Libros de texto y educativos](../classes/08/30/README.md) | Unidad didáctica de ejemplo con objetivo, contenido, práctica y evaluación | ✅ desarrollada |
+| 31 | [08.31 · Libros técnicos y manuales](../classes/08/31/README.md) | Estructura de un manual con versión indicada y ejercicios reproducibles | ✅ desarrollada |
+| 32 | [08.32 · Libros académicos y monografías](../classes/08/32/README.md) | Ficha de una monografía con aparato crítico y proceso de evaluación | ✅ desarrollada |
+| 33 | [08.33 · Libros religiosos y espirituales](../classes/08/33/README.md) | Ficha de un libro con tradición, público y enfoque devocional o histórico | ✅ desarrollada |
+| 34 | [08.34 · Libros de poesía](../classes/08/34/README.md) | Índice de poemario con sección, orden y justificación del recorrido | ✅ desarrollada |
+| 35 | [08.35 · Libros de humor](../classes/08/35/README.md) | Ficha de un libro de humor con mecanismo, público y vigencia | ✅ desarrollada |
+| 36 | [08.36 · Libros por encargo e institucionales](../classes/08/36/README.md) | Brief y presupuesto de un libro institucional con aprobaciones y plazos | ✅ desarrollada |
+| 37 | [08.37 · Libros de regalo y beautiful books](../classes/08/37/README.md) | Ficha de producto con formato, materiales, costo y temporada de venta | ✅ desarrollada |
+| 38 | [08.38 · Fan fiction y literatura derivada](../classes/08/38/README.md) | Análisis de una obra derivada con relación al original y límites de derechos | ✅ desarrollada |
+| 39 | [08.39 · Libros híbridos y experimentales](../classes/08/39/README.md) | Propuesta de clasificación y de venta para un libro que no encaja en un género | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
@@ -115,235 +115,235 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 Define el género como un pacto de expectativas entre autor, editor y lector, más que como una caja cerrada. Un lector de policial espera un enigma y una resolución; si no llegan, se siente engañado. Se ven los géneros, subgéneros y etiquetas de librería, y cómo las fronteras cambian con épocas y mercados. Lo que cuesta es distinguir convención útil de fórmula vacía. Es la base de todo el bloque y se conecta con Metadatos, identificadores y descubribilidad (parte 27).
 
-**Evidencia:** Mapa de tres géneros con sus promesas, convenciones y ejemplos reales · [Abrir la clase →](../classes/0159/README.md)
+**Evidencia:** Mapa de tres géneros con sus promesas, convenciones y ejemplos reales · [Abrir la clase →](../classes/08/01/README.md)
 
 ### 02. Novela realista y literaria
 
 Trata de la novela que busca verosimilitud y profundidad, con atención al lenguaje, a los personajes y a la mirada. La llamada novela literaria prioriza la forma y la voz sobre la trama. Ejemplo: una novela familiar donde lo que importa es cómo se cuenta lo cotidiano. Lo difícil es no confundir lentitud con calidad. Se conecta con Narrativa, storytelling y personajes (parte 7) y con Autores, obras y escuelas (parte 13).
 
-**Evidencia:** Ficha de una novela realista con voz, tema, estructura y público · [Abrir la clase →](../classes/0160/README.md)
+**Evidencia:** Ficha de una novela realista con voz, tema, estructura y público · [Abrir la clase →](../classes/08/02/README.md)
 
 ### 03. Novela histórica
 
 Explica cómo se ambienta una ficción en un pasado documentado. Exige investigar época, lenguaje y costumbres, y decidir qué se inventa y qué se respeta. Ejemplo: una novela sobre una imprenta del siglo XV que mezcla personajes inventados con hechos reales. Lo difícil es el anacronismo y el exceso de datos que frena el relato. Se apoya en Investigación y documentación (parte 33) y en Historia del libro y de la edición (parte 41).
 
-**Evidencia:** Plan de documentación para una escena histórica con fuentes y licencias · [Abrir la clase →](../classes/0161/README.md)
+**Evidencia:** Plan de documentación para una escena histórica con fuentes y licencias · [Abrir la clase →](../classes/08/03/README.md)
 
 ### 04. Novela policial y negra
 
 Distingue dos tradiciones cercanas. El policial plantea un crimen y una investigación con resolución; la novela negra pone el foco en el mundo social que lo rodea, con corrupción y ambigüedad moral. Ejemplo: un caso resuelto por un detective frente a otro donde el culpable queda impune pero el sistema queda expuesto. Cuesta dosificar pistas sin hacer trampa. Se conecta con Misterio clásico y Thriller y suspenso.
 
-**Evidencia:** Esquema de caso con pistas, falsas pistas y resolución justificada · [Abrir la clase →](../classes/0162/README.md)
+**Evidencia:** Esquema de caso con pistas, falsas pistas y resolución justificada · [Abrir la clase →](../classes/08/04/README.md)
 
 ### 05. Thriller y suspenso
 
 Aborda el género que se construye sobre la tensión y la amenaza. El lector sabe o intuye que algo malo puede ocurrir, y el ritmo se organiza para mantener esa expectativa. Ejemplo: un capítulo que termina antes de que el protagonista abra la puerta. Cuesta sostener el suspenso sin abusar de giros inverosímiles. Se relaciona con Novela policial y negra y con Guion, dramaturgia y escritura audiovisual (parte 45), donde el suspenso es herramienta central.
 
-**Evidencia:** Gráfico de tensión de una historia breve con los giros marcados · [Abrir la clase →](../classes/0163/README.md)
+**Evidencia:** Gráfico de tensión de una historia breve con los giros marcados · [Abrir la clase →](../classes/08/05/README.md)
 
 ### 06. Misterio clásico
 
 Presenta el misterio de enigma, donde la gracia es resolver un puzle con pistas justas, en un círculo cerrado de sospechosos. Ejemplo: una casa aislada, seis invitados y una sola respuesta lógica. Se explica la regla del juego limpio con el lector. Lo difícil es lograr una solución sorprendente y a la vez inevitable. Es la base lógica del policial y se compara con Novela policial y negra, que privilegia el entorno social.
 
-**Evidencia:** Tabla de sospechosos, coartadas y pistas para un misterio de enigma · [Abrir la clase →](../classes/0164/README.md)
+**Evidencia:** Tabla de sospechosos, coartadas y pistas para un misterio de enigma · [Abrir la clase →](../classes/08/06/README.md)
 
 ### 07. Terror y gótico
 
 Trata del género que busca provocar miedo o inquietud. El gótico aporta ambientes opresivos, secretos y pasado que persiste; el terror moderno trabaja lo cotidiano que se vuelve amenaza. Ejemplo: una casa heredada que guarda un secreto familiar. Cuesta que el miedo no dependa solo de sustos. Se distingue de Thriller y suspenso por su foco en lo sobrenatural o lo perturbador, y dialoga con Realismo mágico y literatura fantástica.
 
-**Evidencia:** Descripción de una escena de tensión con recursos de ambiente identificados · [Abrir la clase →](../classes/0165/README.md)
+**Evidencia:** Descripción de una escena de tensión con recursos de ambiente identificados · [Abrir la clase →](../classes/08/07/README.md)
 
 ### 08. Fantasía
 
 Explica el género que construye mundos con elementos imposibles según la realidad. Se revisan subgéneros como alta fantasía, urbana o épica y la importancia de reglas internas coherentes. Ejemplo: un sistema de magia con coste claro que limita las soluciones fáciles. Lo difícil es no volcar la construcción del mundo sobre el lector. Se conecta con Ciencia ficción, con Narrativa, storytelling y personajes (parte 7) y con los universos de Adaptación, transmedia y narrativa multiformato (parte 44).
 
-**Evidencia:** Ficha de un mundo con reglas, límites y conflictos que generan · [Abrir la clase →](../classes/0166/README.md)
+**Evidencia:** Ficha de un mundo con reglas, límites y conflictos que generan · [Abrir la clase →](../classes/08/08/README.md)
 
 ### 09. Ciencia ficción
 
 Trata del género que imagina futuros, tecnologías o mundos alternativos desde una premisa «y si…». Distingue ciencia ficción dura, social y especulativa. Ejemplo: una ciudad donde la memoria se compra y se vende, y lo que eso dice del presente. Cuesta mantener el rigor sin convertir el texto en conferencia. Se acerca a Distopía y utopía y se separa de Fantasía en que busca justificar lo imposible por la ciencia o la razón.
 
-**Evidencia:** Premisa especulativa con consecuencias sociales desarrolladas en una página · [Abrir la clase →](../classes/0167/README.md)
+**Evidencia:** Premisa especulativa con consecuencias sociales desarrolladas en una página · [Abrir la clase →](../classes/08/09/README.md)
 
 ### 10. Realismo mágico y literatura fantástica
 
 Distingue dos formas de introducir lo extraordinario. El realismo mágico lo presenta como natural dentro de un mundo cotidiano; lo fantástico lo vive como irrupción que desconcierta. Ejemplo: personajes que aceptan sin sorpresa un hecho imposible. Es un terreno de tradición latinoamericana con ejemplos muy citados. Lo difícil es no usarlo como decoración. Se conecta con Literatura mundial y tradiciones (parte 14) y con Fantasía.
 
-**Evidencia:** Comparación de dos pasajes de lo extraordinario, uno mágico y otro fantástico · [Abrir la clase →](../classes/0168/README.md)
+**Evidencia:** Comparación de dos pasajes de lo extraordinario, uno mágico y otro fantástico · [Abrir la clase →](../classes/08/10/README.md)
 
 ### 11. Romance y novela sentimental
 
 Presenta uno de los géneros más leídos y con comunidad más activa. Su promesa central es una relación que se desarrolla y, en gran parte de sus subgéneros, un final satisfactorio. Ejemplo: dos personajes con objetivos opuestos que se ven obligados a colaborar. Cuesta evitar clichés sin romper la promesa del género. Se conecta con Psicología del lector (parte 34) y con la comunidad de Marketing del libro y comunidad (parte 40).
 
-**Evidencia:** Mapa de arco de relación con obstáculos y momentos de giro · [Abrir la clase →](../classes/0169/README.md)
+**Evidencia:** Mapa de arco de relación con obstáculos y momentos de giro · [Abrir la clase →](../classes/08/11/README.md)
 
 ### 12. Aventuras
 
 Trata de relatos de viaje, riesgo y acción donde el movimiento y los obstáculos impulsan la historia. Ejemplo: una expedición con un objetivo claro, un mapa y un rival. Se revisan el ritmo, la economía de la acción y la variedad de escenarios. Cuesta que los episodios no se vuelvan repetitivos. Se relaciona con Libros de viajes y con Novela juvenil (Young Adult) y Literatura infantil y álbum ilustrado, donde es muy frecuente.
 
-**Evidencia:** Esquema de tres episodios con obstáculo creciente y objetivo común · [Abrir la clase →](../classes/0170/README.md)
+**Evidencia:** Esquema de tres episodios con obstáculo creciente y objetivo común · [Abrir la clase →](../classes/08/12/README.md)
 
 ### 13. Distopía y utopía
 
 Explica dos géneros que usan una sociedad imaginada para pensar la actual. La utopía muestra un orden deseable; la distopía, uno que amenaza. Ejemplo: un mundo donde todo está vigilado y se llama seguridad. Cuesta que el mensaje no sustituya a la historia y a los personajes. Se conecta con Ciencia ficción y con Ensayo, por su carga argumentativa, y con Crítica y teoría literaria (parte 43).
 
-**Evidencia:** Descripción de una sociedad con reglas, beneficiados y costos humanos · [Abrir la clase →](../classes/0171/README.md)
+**Evidencia:** Descripción de una sociedad con reglas, beneficiados y costos humanos · [Abrir la clase →](../classes/08/13/README.md)
 
 ### 14. Novela juvenil (Young Adult)
 
 Trata de libros dirigidos a lectores adolescentes, que abordan identidad, pertenencia y primeras decisiones. Ejemplo: una historia de cambio de colegio contada con voz cercana. No es un género literario sino una categoría de público que alberga muchos géneros. Cuesta no caer en paternalismo ni en moralina. Se relaciona con Literatura infantil y álbum ilustrado y con Psicología del lector (parte 34), donde se estudia la lectura según edad.
 
-**Evidencia:** Perfil de lector joven con temas, voz y límites de contenido razonados · [Abrir la clase →](../classes/0172/README.md)
+**Evidencia:** Perfil de lector joven con temas, voz y límites de contenido razonados · [Abrir la clase →](../classes/08/14/README.md)
 
 ### 15. Literatura infantil y álbum ilustrado
 
 Aborda libros para niños, en los que texto e ilustración trabajan juntos. En el álbum, la imagen cuenta lo que el texto calla. Ejemplo: un libro donde la ilustración revela que el personaje miente. Se considera la mediación de adultos que compran y leen en voz alta. Cuesta escribir sencillo sin ser simple. Se conecta con Libros de imágenes y primeros lectores y con Lectura en voz alta y prosodia de la parte 1.
 
-**Evidencia:** Maqueta de un álbum de 12 páginas con relación texto-imagen explicada · [Abrir la clase →](../classes/0173/README.md)
+**Evidencia:** Maqueta de un álbum de 12 páginas con relación texto-imagen explicada · [Abrir la clase →](../classes/08/15/README.md)
 
 ### 16. Libros de imágenes y primeros lectores
 
 Trata de libros para quienes aún no leen o dan sus primeros pasos: cartonés, libros sin palabras, abecedarios y lectores iniciales. El diseño, el formato y la seguridad del objeto importan tanto como el texto. Ejemplo: un libro de formas con solapas. Cuesta pensar en el niño y en el adulto que media. Se apoya en Literatura infantil y álbum ilustrado y en Tipografía, diseño y producción física (parte 25).
 
-**Evidencia:** Ficha de un libro para primera infancia con formato, materiales y uso · [Abrir la clase →](../classes/0174/README.md)
+**Evidencia:** Ficha de un libro para primera infancia con formato, materiales y uso · [Abrir la clase →](../classes/08/16/README.md)
 
 ### 17. Cómic, manga y novela gráfica
 
 Explica el lenguaje de la narrativa secuencial: viñeta, cuadro, globo, elipsis y ritmo de página. Distingue cómic occidental, manga con sus convenciones de lectura y novela gráfica de formato largo. Ejemplo: cómo una elipsis entre dos viñetas oculta una escena. Cuesta trabajar guion y dibujo como un solo relato. Se conecta con Libro a cómic y novela gráfica de la parte 44 y con Storyboard y lenguaje visual.
 
-**Evidencia:** Guion de una página de cómic de seis viñetas con intención narrativa · [Abrir la clase →](../classes/0175/README.md)
+**Evidencia:** Guion de una página de cómic de seis viñetas con intención narrativa · [Abrir la clase →](../classes/08/17/README.md)
 
 ### 18. Cuento y antología
 
 Trata de la forma breve de ficción y de cómo se reúne en volumen. El cuento se rige por la economía: poca extensión, mucho efecto. Una antología o libro de cuentos necesita un criterio de orden y selección. Ejemplo: ordenar diez cuentos por tono para que el lector avance sin cansarse. Cuesta que el conjunto tenga unidad. Se conecta con Libros de poesía por la selección y con Revistas y publicaciones seriadas (parte 29).
 
-**Evidencia:** Índice razonado de una antología con criterio de orden y de selección · [Abrir la clase →](../classes/0176/README.md)
+**Evidencia:** Índice razonado de una antología con criterio de orden y de selección · [Abrir la clase →](../classes/08/18/README.md)
 
 ### 19. Teatro y dramaturgia publicada
 
 Explica cómo se publica el teatro, una forma pensada para ser representada que también se lee. El texto incluye acotaciones, diálogos y estructura de actos. Ejemplo: una obra publicada con notas de puesta en escena. Cuesta que la lectura no pierda lo que daba la representación. Se conecta con Libro a teatro: dramaturgia, actos, escena y espacio de la parte 44 y con Escena, pantalla y producción de obras (parte 46).
 
-**Evidencia:** Ficha de una obra publicada con estructura, acotaciones y público lector · [Abrir la clase →](../classes/0177/README.md)
+**Evidencia:** Ficha de una obra publicada con estructura, acotaciones y público lector · [Abrir la clase →](../classes/08/19/README.md)
 
 ### 20. Memoria, autobiografía y biografía
 
 Distingue tres formas de contar una vida. La autobiografía la cuenta quien la vivió; la memoria recorta un periodo o tema; la biografía la escribe otra persona con documentación. Ejemplo: una memoria sobre un año de enfermedad frente a una biografía de un escritor. Cuesta equilibrar verdad, memoria y privacidad de terceros. Se relaciona con Ética, sostenibilidad y responsabilidad editorial (parte 48) y con Propiedad intelectual y derechos (parte 36). No es asesoría legal.
 
-**Evidencia:** Plan de una memoria breve con alcance, fuentes y personas implicadas · [Abrir la clase →](../classes/0178/README.md)
+**Evidencia:** Plan de una memoria breve con alcance, fuentes y personas implicadas · [Abrir la clase →](../classes/08/20/README.md)
 
 ### 21. Crónica y reportaje largo
 
 Trata de la no ficción narrativa que cuenta hechos reales con técnicas de relato. Se apoya en reporteo, escenas y voz del autor. Ejemplo: un reportaje sobre una comunidad que pierde su biblioteca, escrito con escenas y datos. Cuesta no inventar para mejorar la historia. Se conecta con Periodismo (parte 11) y con Artículos, ensayo y no ficción (parte 12), donde se desarrollan sus técnicas.
 
-**Evidencia:** Esquema de crónica con escenas, fuentes y cita de verificación · [Abrir la clase →](../classes/0179/README.md)
+**Evidencia:** Esquema de crónica con escenas, fuentes y cita de verificación · [Abrir la clase →](../classes/08/21/README.md)
 
 ### 22. Ensayo
 
 Explica el género de la reflexión personal argumentada. El ensayo no demuestra como un tratado: piensa en voz alta, con tesis, digresión y estilo. Ejemplo: un ensayo sobre la lentitud de leer que parte de una anécdota. Cuesta equilibrar voz propia y argumento. Se profundiza en Artículos, ensayo y no ficción (parte 12) y se conecta con Lectura de textos argumentativos de la parte 5.
 
-**Evidencia:** Ficha de un ensayo con tesis, recursos y relación entre voz y argumento · [Abrir la clase →](../classes/0180/README.md)
+**Evidencia:** Ficha de un ensayo con tesis, recursos y relación entre voz y argumento · [Abrir la clase →](../classes/08/22/README.md)
 
 ### 23. Divulgación científica
 
 Trata de libros que explican ciencia a público no especialista. Exige precisión rigurosa con lenguaje claro y ejemplos. Ejemplo: explicar un descubrimiento con una analogía y señalar dónde la analogía falla. Cuesta simplificar sin falsear. Se apoya en Evaluar fuentes y su fiabilidad de la parte 5 y se conecta con Publicación científica y editorial académica (parte 28) y con Libros de divulgación histórica.
 
-**Evidencia:** Explicación de un concepto científico en 500 palabras con límites señalados · [Abrir la clase →](../classes/0181/README.md)
+**Evidencia:** Explicación de un concepto científico en 500 palabras con límites señalados · [Abrir la clase →](../classes/08/23/README.md)
 
 ### 24. Libros de divulgación histórica
 
 Aborda libros que cuentan el pasado a lectores generales. Mezclan narración, contexto y fuentes, y pueden ser más narrativos o más analíticos. Ejemplo: un libro sobre la historia de las bibliotecas con relatos y notas. Cuesta distinguir divulgación de simplificación o de mito. Se relaciona con Novela histórica en su método de documentación y con Historia del libro y de la edición (parte 41).
 
-**Evidencia:** Esquema de un libro de divulgación con fuentes y tratamiento narrativo · [Abrir la clase →](../classes/0182/README.md)
+**Evidencia:** Esquema de un libro de divulgación con fuentes y tratamiento narrativo · [Abrir la clase →](../classes/08/24/README.md)
 
 ### 25. Autoayuda y desarrollo personal
 
 Trata de libros que prometen una mejora práctica de la vida. Se analizan su estructura habitual, el uso de casos y ejercicios, y la responsabilidad ante afirmaciones sobre salud o resultados. Ejemplo: separar lo que es experiencia personal de lo que está respaldado por evidencia. Cuesta evitar promesas excesivas. Se conecta con Ética, sostenibilidad y responsabilidad editorial (parte 48) y con Marketing del libro y comunidad (parte 40).
 
-**Evidencia:** Análisis de un libro con promesas, evidencia ofrecida y límites declarados · [Abrir la clase →](../classes/0183/README.md)
+**Evidencia:** Análisis de un libro con promesas, evidencia ofrecida y límites declarados · [Abrir la clase →](../classes/08/25/README.md)
 
 ### 26. Negocios y liderazgo
 
 Aborda libros de gestión, emprendimiento y liderazgo. Suelen combinar un marco central, casos y herramientas. Ejemplo: un modelo en cuatro pasos ilustrado con ejemplos de empresas. Cuesta distinguir un buen marco de una lista de consejos obvios y evitar el sesgo de elegir solo casos exitosos. Se conecta con Autor profesional y negocio (parte 22) y con La editorial como empresa (parte 37).
 
-**Evidencia:** Esquema de un libro de negocios con marco central, casos y herramientas · [Abrir la clase →](../classes/0184/README.md)
+**Evidencia:** Esquema de un libro de negocios con marco central, casos y herramientas · [Abrir la clase →](../classes/08/26/README.md)
 
 ### 27. Libros prácticos y de cocina
 
 Trata de libros de uso: recetas, manualidades, jardinería, bienestar. Lo esencial es que el lector pueda hacer lo que el libro dice, así que importan la claridad de los pasos y la probada replicabilidad. Ejemplo: una receta con cantidades, tiempos y fotografía útil. Cuesta probar todo y mantener coherencia de formato. Se conecta con Tipografía, diseño y producción física (parte 25) y con Libros de arte y fotografía.
 
-**Evidencia:** Tres fichas de receta o procedimiento con prueba de replicabilidad · [Abrir la clase →](../classes/0185/README.md)
+**Evidencia:** Tres fichas de receta o procedimiento con prueba de replicabilidad · [Abrir la clase →](../classes/08/27/README.md)
 
 ### 28. Libros de viajes
 
 Explica el género que cuenta lugares, ya sea como relato, guía práctica o mezcla. Una guía exige datos actualizados; un relato de viaje, voz y mirada. Ejemplo: una guía que declara la fecha de revisión de cada dato. Cuesta mantener la información vigente. Se conecta con Aventuras y con Crónica y reportaje largo, y con Metadatos, identificadores y descubribilidad (parte 27) por su clasificación.
 
-**Evidencia:** Ficha de un libro de viajes con tipo, vigencia de datos y público · [Abrir la clase →](../classes/0186/README.md)
+**Evidencia:** Ficha de un libro de viajes con tipo, vigencia de datos y público · [Abrir la clase →](../classes/08/28/README.md)
 
 ### 29. Libros de arte y fotografía
 
 Trata de libros donde la imagen es protagonista. Importan la calidad de reproducción, el papel, la secuencia y los derechos de las obras reproducidas. Ejemplo: un catálogo de exposición con textos críticos y créditos de cada imagen. Cuesta el costo de producción y el trámite de permisos. Se apoya en Tipografía, diseño y producción física (parte 25) y en Propiedad intelectual y derechos (parte 36). No es asesoría legal.
 
-**Evidencia:** Presupuesto básico y lista de permisos de imágenes para un libro ilustrado · [Abrir la clase →](../classes/0187/README.md)
+**Evidencia:** Presupuesto básico y lista de permisos de imágenes para un libro ilustrado · [Abrir la clase →](../classes/08/29/README.md)
 
 ### 30. Libros de texto y educativos
 
 Aborda libros diseñados para enseñar. Se organizan por objetivos, secuencia, ejercicios y evaluación, y suelen estar ligados a currículos oficiales. Ejemplo: una unidad con objetivo, explicación, práctica y comprobación. Cuesta equilibrar rigor pedagógico y claridad. Se conecta con Edición educativa, técnica y especializada (parte 47) y con Psicología del lector (parte 34). Un error frecuente es llenar de contenido sin pensar en cómo se practica y se comprueba lo aprendido. Se vincula además con la accesibilidad y con la validación de contenidos por docentes.
 
-**Evidencia:** Unidad didáctica de ejemplo con objetivo, contenido, práctica y evaluación · [Abrir la clase →](../classes/0188/README.md)
+**Evidencia:** Unidad didáctica de ejemplo con objetivo, contenido, práctica y evaluación · [Abrir la clase →](../classes/08/30/README.md)
 
 ### 31. Libros técnicos y manuales
 
 Trata de libros que enseñan a usar una herramienta o a resolver un problema técnico. Valoran exactitud, orden y actualización. Ejemplo: un manual con versión del software indicada y ejercicios reproducibles. Cuesta que el contenido envejece rápido. Se relaciona con Libros prácticos y de cocina por su carácter de uso y con Edición educativa, técnica y especializada (parte 47). Conviene indicar la versión de la herramienta, probar cada paso en un entorno limpio y planificar actualizaciones. Un manual desactualizado es peor que ninguno, porque el lector confía en él.
 
-**Evidencia:** Estructura de un manual con versión indicada y ejercicios reproducibles · [Abrir la clase →](../classes/0189/README.md)
+**Evidencia:** Estructura de un manual con versión indicada y ejercicios reproducibles · [Abrir la clase →](../classes/08/31/README.md)
 
 ### 32. Libros académicos y monografías
 
 Explica libros dirigidos a un público especializado: tesis, monografías, volúmenes colectivos. Se apoyan en un aparato crítico de citas y bibliografía y pasan por revisión de pares en muchos casos. Ejemplo: una monografía con índice analítico. Cuesta llegar también a lectores no expertos. Se conecta con Publicación científica y editorial académica (parte 28). Importan el rigor de las citas, la claridad de la tesis central y un índice que permita consultar el libro por temas. Los plazos de evaluación son largos y las tiradas suelen ser pequeñas.
 
-**Evidencia:** Ficha de una monografía con aparato crítico y proceso de evaluación · [Abrir la clase →](../classes/0190/README.md)
+**Evidencia:** Ficha de una monografía con aparato crítico y proceso de evaluación · [Abrir la clase →](../classes/08/32/README.md)
 
 ### 33. Libros religiosos y espirituales
 
 Trata de libros que abordan lo sagrado, la fe y la vida interior, con públicos y tradiciones diversos. Se considera el respeto a las comunidades de lectores y la distinción entre texto devocional y estudio histórico. Ejemplo: una edición comentada de un texto sagrado para lectores creyentes. Cuesta tratar el tema con rigor y sin proselitismo ni desdén. Se conecta con La Biblia y los textos sagrados como objeto histórico-literario (parte 15).
 
-**Evidencia:** Ficha de un libro con tradición, público y enfoque devocional o histórico · [Abrir la clase →](../classes/0191/README.md)
+**Evidencia:** Ficha de un libro con tradición, público y enfoque devocional o histórico · [Abrir la clase →](../classes/08/33/README.md)
 
 ### 34. Libros de poesía
 
 Presenta cómo se concibe y se publica un poemario: selección, orden, silencios y diseño de página. Ejemplo: un libro con secciones que marcan un recorrido emocional. La poesía tiene un mercado pequeño pero activo, con editoriales especializadas y premios. Cuesta que el conjunto sea más que una suma de poemas. Se profundiza en Poesía y antipoesía (parte 9). Conviene pensar el título, la secuencia y el espacio en blanco como parte del sentido, y decidir cuánto texto cabe por página. Las tiradas suelen ser breves y la circulación depende de lecturas, premios y librerías especializadas.
 
-**Evidencia:** Índice de poemario con sección, orden y justificación del recorrido · [Abrir la clase →](../classes/0192/README.md)
+**Evidencia:** Índice de poemario con sección, orden y justificación del recorrido · [Abrir la clase →](../classes/08/34/README.md)
 
 ### 35. Libros de humor
 
 Trata de libros cuya promesa es hacer reír: sátira, parodia, humor gráfico o ensayo humorístico. El humor depende de contexto, época y público, y envejece de forma desigual. Ejemplo: una colección de viñetas con un hilo temático. Cuesta sostener el efecto en un libro entero. Se conecta con Humor y comedia (parte 10) y con Ironía, sarcasmo y humor verbal de la parte 4.
 
-**Evidencia:** Ficha de un libro de humor con mecanismo, público y vigencia · [Abrir la clase →](../classes/0193/README.md)
+**Evidencia:** Ficha de un libro de humor con mecanismo, público y vigencia · [Abrir la clase →](../classes/08/35/README.md)
 
 ### 36. Libros por encargo e institucionales
 
 Aborda libros que no nacen de una idea del autor, sino de una necesidad de una institución: libros corporativos, conmemorativos, informes ilustrados. Ejemplo: un libro por los cien años de una empresa. Hay brief, plazos, aprobaciones y un cliente. Cuesta equilibrar independencia editorial y expectativas del cliente. Se conecta con La editorial como empresa (parte 37) y con Dirección y gerencia editorial (parte 38).
 
-**Evidencia:** Brief y presupuesto de un libro institucional con aprobaciones y plazos · [Abrir la clase →](../classes/0194/README.md)
+**Evidencia:** Brief y presupuesto de un libro institucional con aprobaciones y plazos · [Abrir la clase →](../classes/08/36/README.md)
 
 ### 37. Libros de regalo y beautiful books
 
 Trata de libros cuyo valor incluye el objeto: formato cuidado, papel, encuadernación y estacionalidad. Se venden por impulso en temporadas. Ejemplo: un libro de aforismos en tapa dura con ilustraciones. Cuesta que el contenido no quede sacrificado a la apariencia. Se conecta con Tipografía, diseño y producción física (parte 25) y con Cadena de suministro, distribución y ventas (parte 39).
 
-**Evidencia:** Ficha de producto con formato, materiales, costo y temporada de venta · [Abrir la clase →](../classes/0195/README.md)
+**Evidencia:** Ficha de producto con formato, materiales, costo y temporada de venta · [Abrir la clase →](../classes/08/37/README.md)
 
 ### 38. Fan fiction y literatura derivada
 
 Explica obras que se basan en universos o personajes ajenos, escritas por comunidades de aficionados o publicadas profesionalmente. Plantea la pregunta de la originalidad y de los derechos del universo original. Ejemplo: historias que continúan una saga con nuevos personajes. Cuesta distinguir homenaje, parodia y apropiación. Es un tema legal y ético; depende de la ley aplicable y no es asesoría legal. Se conecta con Adaptar un clásico: dominio público y reescrituras de la parte 44 y con Propiedad intelectual y derechos (parte 36).
 
-**Evidencia:** Análisis de una obra derivada con relación al original y límites de derechos · [Abrir la clase →](../classes/0196/README.md)
+**Evidencia:** Análisis de una obra derivada con relación al original y límites de derechos · [Abrir la clase →](../classes/08/38/README.md)
 
 ### 39. Libros híbridos y experimentales
 
 Cierra el bloque con libros que mezclan géneros o rompen su forma: ensayo narrativo, novela en fragmentos, libro-objeto, texto con código o imágenes. Ejemplo: un libro de memoria que usa recetas como estructura. Cuesta decidir cómo se clasifica, se describe y se vende algo que no cabe en ninguna categoría. Se conecta con Qué es un género y cómo se negocia, con Metadatos, identificadores y descubribilidad (parte 27) y con Digital publishing, EPUB y accesibilidad (parte 26).
 
-**Evidencia:** Propuesta de clasificación y de venta para un libro que no encaja en un género · [Abrir la clase →](../classes/0197/README.md)
+**Evidencia:** Propuesta de clasificación y de venta para un libro que no encaja en un género · [Abrir la clase →](../classes/08/39/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

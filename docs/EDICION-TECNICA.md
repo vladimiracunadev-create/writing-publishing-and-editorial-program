@@ -75,13 +75,13 @@ En un texto técnico un error de signo, una unidad mal escrita o un fragmento de
 - [Parte 47 · Edición educativa, técnica y especializada](../partes/47-edicion-educativa-tecnica-y-especializada.md).
 - [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md).
 - Clases recomendadas:
-  - [1040 · Edición técnica: manuales y documentación](../classes/1040/README.md)
-  - [1041 · Documentación de software y APIs](../classes/1041/README.md)
-  - [0423 · Corrección de textos técnicos](../classes/0423/README.md)
-  - [0539 · LaTeX](../classes/0539/README.md)
-  - [0642 · Figuras, tablas y datos suplementarios](../classes/0642/README.md)
-  - [0643 · Datos abiertos y reproducibilidad](../classes/0643/README.md)
-  - [1052 · Proyecto: manual técnico o texto educativo completo](../classes/1052/README.md)
+  - [47.05 · Edición técnica: manuales y documentación](../classes/47/05/README.md)
+  - [47.06 · Documentación de software y APIs](../classes/47/06/README.md)
+  - [19.25 · Corrección de textos técnicos](../classes/19/25/README.md)
+  - [24.09 · LaTeX](../classes/24/09/README.md)
+  - [28.15 · Figuras, tablas y datos suplementarios](../classes/28/15/README.md)
+  - [28.16 · Datos abiertos y reproducibilidad](../classes/28/16/README.md)
+  - [47.17 · Proyecto: manual técnico o texto educativo completo](../classes/47/17/README.md)
 
 ## 👥 Roles relacionados
 

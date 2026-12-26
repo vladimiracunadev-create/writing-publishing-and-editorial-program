@@ -9,13 +9,13 @@
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md) · clases 0628–0657
-- [Parte 12 · Artículos, ensayo y no ficción](../partes/12-articulos-ensayo-y-no-ficcion.md) · clases 0254–0269
-- [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md) · clases 0742–0759
-- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · clases 0796–0817
-- [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md) · clases 0606–0627
-- [Parte 32 · IA aplicada al ecosistema editorial](../partes/32-ia-aplicada-al-ecosistema-editorial.md) · clases 0716–0741
-- [Parte 42 · Datos, analítica y economía editorial](../partes/42-datos-analitica-y-economia-editorial.md) · clases 0928–0945
+- [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md) · clases 28.01–28.30
+- [Parte 12 · Artículos, ensayo y no ficción](../partes/12-articulos-ensayo-y-no-ficcion.md) · clases 12.01–12.16
+- [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md) · clases 33.01–33.18
+- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · clases 36.01–36.22
+- [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md) · clases 27.01–27.22
+- [Parte 32 · IA aplicada al ecosistema editorial](../partes/32-ia-aplicada-al-ecosistema-editorial.md) · clases 32.01–32.26
+- [Parte 42 · Datos, analítica y economía editorial](../partes/42-datos-analitica-y-economia-editorial.md) · clases 42.01–42.18
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -44,14 +44,14 @@ Seis etapas secuenciales; cada una cierra con una evidencia revisable. Las clase
 
 **Partes:** [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md) y [Parte 12 · Artículos, ensayo y no ficción](../partes/12-articulos-ensayo-y-no-ficcion.md)
 
-- [0628 · Ecosistema de la publicación científica](../classes/0628/README.md)
-- [0629 · Tipos de revistas, libros y actas](../classes/0629/README.md)
-- [0630 · Revisión por pares: modelos y ética](../classes/0630/README.md)
-- [0631 · Acceso abierto: vías, licencias y políticas](../classes/0631/README.md)
-- [0632 · Editorial universitaria y de investigación](../classes/0632/README.md)
-- [0633 · Estructura de un artículo científico](../classes/0633/README.md)
-- [0260 · Artículo científico: estructura IMRyD](../classes/0260/README.md)
-- [0264 · Citas, referencias y bibliografía](../classes/0264/README.md)
+- [28.01 · Ecosistema de la publicación científica](../classes/28/01/README.md)
+- [28.02 · Tipos de revistas, libros y actas](../classes/28/02/README.md)
+- [28.03 · Revisión por pares: modelos y ética](../classes/28/03/README.md)
+- [28.04 · Acceso abierto: vías, licencias y políticas](../classes/28/04/README.md)
+- [28.05 · Editorial universitaria y de investigación](../classes/28/05/README.md)
+- [28.06 · Estructura de un artículo científico](../classes/28/06/README.md)
+- [12.07 · Artículo científico: estructura IMRyD](../classes/12/07/README.md)
+- [12.11 · Citas, referencias y bibliografía](../classes/12/11/README.md)
 
 **Evidencia al cerrar la etapa:** mapa comentado del ecosistema de una disciplina concreta (tipos de revista, modelos de revisión, políticas de acceso) y esquema IMRyD de un artículo real.
 
@@ -59,12 +59,12 @@ Seis etapas secuenciales; cada una cierra con una evidencia revisable. Las clase
 
 **Partes:** [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md)
 
-- [0634 · Preparar un manuscrito para revisión](../classes/0634/README.md)
-- [0635 · Cartas de respuesta a revisores](../classes/0635/README.md)
-- [0636 · Gestión de revisiones y decisiones editoriales](../classes/0636/README.md)
-- [0637 · Plataformas editoriales: OJS y otras](../classes/0637/README.md)
-- [0642 · Figuras, tablas y datos suplementarios](../classes/0642/README.md)
-- [0653 · Edición crítica y aparato filológico](../classes/0653/README.md)
+- [28.07 · Preparar un manuscrito para revisión](../classes/28/07/README.md)
+- [28.08 · Cartas de respuesta a revisores](../classes/28/08/README.md)
+- [28.09 · Gestión de revisiones y decisiones editoriales](../classes/28/09/README.md)
+- [28.10 · Plataformas editoriales: OJS y otras](../classes/28/10/README.md)
+- [28.15 · Figuras, tablas y datos suplementarios](../classes/28/15/README.md)
+- [28.26 · Edición crítica y aparato filológico](../classes/28/26/README.md)
 
 **Evidencia al cerrar la etapa:** expediente simulado de un envío: manuscrito preparado, carta de respuesta a revisores y decisión motivada del editor.
 
@@ -72,14 +72,14 @@ Seis etapas secuenciales; cada una cierra con una evidencia revisable. Las clase
 
 **Partes:** [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md), [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md) y [Parte 12 · Artículos, ensayo y no ficción](../partes/12-articulos-ensayo-y-no-ficcion.md)
 
-- [0638 · JATS XML: fundamentos](../classes/0638/README.md)
-- [0639 · Flujo de producción con XML](../classes/0639/README.md)
-- [0640 · Citas, referencias y gestores bibliográficos](../classes/0640/README.md)
-- [0641 · Estilos de referencia y normalización](../classes/0641/README.md)
-- [0265 · Estilos de citación: APA, Chicago, MLA, Vancouver](../classes/0265/README.md)
-- [0749 · Zotero y gestores de referencias](../classes/0749/README.md)
-- [0747 · Evaluación de fuentes](../classes/0747/README.md)
-- [0751 · Verificación de datos y cifras](../classes/0751/README.md)
+- [28.11 · JATS XML: fundamentos](../classes/28/11/README.md)
+- [28.12 · Flujo de producción con XML](../classes/28/12/README.md)
+- [28.13 · Citas, referencias y gestores bibliográficos](../classes/28/13/README.md)
+- [28.14 · Estilos de referencia y normalización](../classes/28/14/README.md)
+- [12.12 · Estilos de citación: APA, Chicago, MLA, Vancouver](../classes/12/12/README.md)
+- [33.08 · Zotero y gestores de referencias](../classes/33/08/README.md)
+- [33.06 · Evaluación de fuentes](../classes/33/06/README.md)
+- [33.10 · Verificación de datos y cifras](../classes/33/10/README.md)
 
 **Evidencia al cerrar la etapa:** artículo con referencias normalizadas en un gestor bibliográfico y fragmento codificado en JATS XML.
 
@@ -87,13 +87,13 @@ Seis etapas secuenciales; cada una cierra con una evidencia revisable. Las clase
 
 **Partes:** [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md) y [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md)
 
-- [0608 · ISSN, DOI, ORCID y otros identificadores](../classes/0608/README.md)
-- [0614 · Dublin Core y esquemas simples](../classes/0614/README.md)
-- [0622 · Metadatos en EPUB y PDF](../classes/0622/README.md)
-- [0623 · Datos de autoridad y control de nombres](../classes/0623/README.md)
-- [0648 · Derechos de autor y licencias Creative Commons en ciencia](../classes/0648/README.md)
-- [0805 · Copyright, copyleft y Creative Commons](../classes/0805/README.md)
-- [0808 · Permisos de imágenes, textos y música](../classes/0808/README.md)
+- [27.03 · ISSN, DOI, ORCID y otros identificadores](../classes/27/03/README.md)
+- [27.09 · Dublin Core y esquemas simples](../classes/27/09/README.md)
+- [27.17 · Metadatos en EPUB y PDF](../classes/27/17/README.md)
+- [27.18 · Datos de autoridad y control de nombres](../classes/27/18/README.md)
+- [28.21 · Derechos de autor y licencias Creative Commons en ciencia](../classes/28/21/README.md)
+- [36.10 · Copyright, copyleft y Creative Commons](../classes/36/10/README.md)
+- [36.13 · Permisos de imágenes, textos y música](../classes/36/13/README.md)
 
 **Evidencia al cerrar la etapa:** ficha de metadatos del artículo (DOI, ORCID, licencia, resumen, palabras clave) y registro de permisos de figuras y datos.
 
@@ -101,14 +101,14 @@ Seis etapas secuenciales; cada una cierra con una evidencia revisable. Las clase
 
 **Partes:** [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md) y [Parte 42 · Datos, analítica y economía editorial](../partes/42-datos-analitica-y-economia-editorial.md)
 
-- [0643 · Datos abiertos y reproducibilidad](../classes/0643/README.md)
-- [0644 · Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc](../classes/0644/README.md)
-- [0645 · Indicadores bibliométricos y su crítica](../classes/0645/README.md)
-- [0646 · Integridad: plagio, fabricación y revistas depredadoras](../classes/0646/README.md)
-- [0647 · Retractaciones y correcciones](../classes/0647/README.md)
-- [0649 · Repositorios institucionales](../classes/0649/README.md)
-- [0650 · Preprints y ciencia abierta](../classes/0650/README.md)
-- [0936 · Visualización de datos editoriales](../classes/0936/README.md)
+- [28.16 · Datos abiertos y reproducibilidad](../classes/28/16/README.md)
+- [28.17 · Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc](../classes/28/17/README.md)
+- [28.18 · Indicadores bibliométricos y su crítica](../classes/28/18/README.md)
+- [28.19 · Integridad: plagio, fabricación y revistas depredadoras](../classes/28/19/README.md)
+- [28.20 · Retractaciones y correcciones](../classes/28/20/README.md)
+- [28.22 · Repositorios institucionales](../classes/28/22/README.md)
+- [28.23 · Preprints y ciencia abierta](../classes/28/23/README.md)
+- [42.09 · Visualización de datos editoriales](../classes/42/09/README.md)
 
 **Evidencia al cerrar la etapa:** informe breve sobre una revista candidata: políticas de integridad, indexación declarada, indicadores y límites de su interpretación.
 
@@ -116,12 +116,12 @@ Seis etapas secuenciales; cada una cierra con una evidencia revisable. Las clase
 
 **Partes:** [Parte 32 · IA aplicada al ecosistema editorial](../partes/32-ia-aplicada-al-ecosistema-editorial.md) y [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md)
 
-- [0719 · Investigación con IA](../classes/0719/README.md)
-- [0724 · Alucinaciones y fact-checking](../classes/0724/README.md)
-- [0731 · Copyright, procedencia y privacidad](../classes/0731/README.md)
-- [0739 · Seguridad y confidencialidad de manuscritos](../classes/0739/README.md)
-- [0740 · Registro de procedencia de intervenciones](../classes/0740/README.md)
-- [0657 · Proyecto: dossier editorial de un artículo hasta su publicación](../classes/0657/README.md)
+- [32.04 · Investigación con IA](../classes/32/04/README.md)
+- [32.09 · Alucinaciones y fact-checking](../classes/32/09/README.md)
+- [32.16 · Copyright, procedencia y privacidad](../classes/32/16/README.md)
+- [32.24 · Seguridad y confidencialidad de manuscritos](../classes/32/24/README.md)
+- [32.25 · Registro de procedencia de intervenciones](../classes/32/25/README.md)
+- [28.30 · Proyecto: dossier editorial de un artículo hasta su publicación](../classes/28/30/README.md)
 
 **Evidencia al cerrar la etapa:** dossier editorial final con registro de procedencia de toda intervención asistida por IA.
 

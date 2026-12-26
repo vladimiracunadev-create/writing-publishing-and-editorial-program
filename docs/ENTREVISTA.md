@@ -82,14 +82,14 @@
 
 Clases recomendadas:
 
-- [0391 · Preparar una entrevista](../classes/0391/README.md)
-- [0392 · Tipos de pregunta y escucha en entrevista](../classes/0392/README.md)
-- [0393 · Entrevistar a autores](../classes/0393/README.md)
-- [0394 · Ser entrevistado: mensajes y límites](../classes/0394/README.md)
-- [0395 · Entrevista radial, podcast y televisiva](../classes/0395/README.md)
-- [0396 · Transcribir y editar una entrevista](../classes/0396/README.md)
-- [0397 · Ética de la entrevista: consentimiento y citas](../classes/0397/README.md)
-- [0398 · Proyecto: entrevista publicada con dossier](../classes/0398/README.md)
+- [18.11 · Preparar una entrevista](../classes/18/11/README.md)
+- [18.12 · Tipos de pregunta y escucha en entrevista](../classes/18/12/README.md)
+- [18.13 · Entrevistar a autores](../classes/18/13/README.md)
+- [18.14 · Ser entrevistado: mensajes y límites](../classes/18/14/README.md)
+- [18.15 · Entrevista radial, podcast y televisiva](../classes/18/15/README.md)
+- [18.16 · Transcribir y editar una entrevista](../classes/18/16/README.md)
+- [18.17 · Ética de la entrevista: consentimiento y citas](../classes/18/17/README.md)
+- [18.18 · Proyecto: entrevista publicada con dossier](../classes/18/18/README.md)
 
 ## 👥 Roles relacionados
 

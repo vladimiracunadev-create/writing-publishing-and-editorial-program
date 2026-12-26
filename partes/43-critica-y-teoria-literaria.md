@@ -67,24 +67,24 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0946 · Qué es la crítica literaria](../classes/0946/README.md) | Análisis de una página sobre un texto breve con descripción, interpretación y valoración separadas. | 📝 ficha (por desarrollar) |
-| 2 | [0947 · Teoría literaria: panorama](../classes/0947/README.md) | Mapa conceptual con seis enfoques, su pregunta guía, un ejemplo de aplicación y un límite de cada uno. | 📝 ficha (por desarrollar) |
-| 3 | [0948 · Formalismo y estructuralismo](../classes/0948/README.md) | Análisis formal de un cuento breve con procedimientos identificados y su efecto en el lector. | 📝 ficha (por desarrollar) |
-| 4 | [0949 · Narratología](../classes/0949/README.md) | Ficha narratológica de un capítulo con narrador, focalización, orden temporal y efectos. | 📝 ficha (por desarrollar) |
-| 5 | [0950 · Estilística y estilometría](../classes/0950/README.md) | Comparación de dos fragmentos con cinco rasgos estilísticos medidos y una conclusión con sus límites. | 📝 ficha (por desarrollar) |
-| 6 | [0951 · Hermenéutica y recepción](../classes/0951/README.md) | Comparación de dos lecturas de una misma obra, de épocas distintas, con las expectativas que explican cada una. | 📝 ficha (por desarrollar) |
-| 7 | [0952 · Psicoanálisis y literatura](../classes/0952/README.md) | Lectura psicoanalítica de un personaje en una página, con evidencia textual y una reserva sobre sus límites. | 📝 ficha (por desarrollar) |
-| 8 | [0953 · Crítica marxista y sociología de la literatura](../classes/0953/README.md) | Análisis de una obra con tres relaciones entre texto y condiciones sociales, con evidencia textual y fuentes. | 📝 ficha (por desarrollar) |
-| 9 | [0954 · Feminismo y estudios de género](../classes/0954/README.md) | Lectura de un texto con atención al género: representación, voz, silencios y una pregunta abierta. | 📝 ficha (por desarrollar) |
-| 10 | [0955 · Estudios poscoloniales](../classes/0955/README.md) | Análisis de un texto con la voz narrativa, la representación del otro y el contexto de producción y circulación. | 📝 ficha (por desarrollar) |
-| 11 | [0956 · Ecocrítica](../classes/0956/README.md) | Lectura ecocrítica de un texto con la representación del entorno y una nota sobre la forma literaria. | 📝 ficha (por desarrollar) |
-| 12 | [0957 · Literatura comparada](../classes/0957/README.md) | Ensayo comparativo breve de dos obras con criterio de comparación, hallazgos y límites. | 📝 ficha (por desarrollar) |
-| 13 | [0958 · Intertextualidad y teoría del canon](../classes/0958/README.md) | Informe sobre la presencia de una obra en antologías, programas o catálogos con los criterios que se infieren. | 📝 ficha (por desarrollar) |
-| 14 | [0959 · Lingüística de corpus](../classes/0959/README.md) | Mini estudio con un corpus pequeño, preguntas, método y hallazgos con sus límites. | 📝 ficha (por desarrollar) |
-| 15 | [0960 · Retórica, argumentación y falacias](../classes/0960/README.md) | Análisis de un texto argumentativo con tesis, premisas, evidencias y dos falacias identificadas y corregidas. | 📝 ficha (por desarrollar) |
-| 16 | [0961 · Escribir una reseña](../classes/0961/README.md) | Reseña de unas quinientas palabras con datos, análisis, citas breves y valoración argumentada. | 📝 ficha (por desarrollar) |
-| 17 | [0962 · Escribir un ensayo crítico](../classes/0962/README.md) | Ensayo de unas mil quinientas palabras con tesis, citas, bibliografía y lista de verificación de argumentos. | 📝 ficha (por desarrollar) |
-| 18 | [0963 · Proyecto: lectura crítica de una obra con marco teórico](../classes/0963/README.md) | Ensayo crítico de dos mil a tres mil palabras con marco teórico, citas verificadas, bibliografía y declaración de IA. | 📝 ficha (por desarrollar) |
+| 1 | [43.01 · Qué es la crítica literaria](../classes/43/01/README.md) | Análisis de una página sobre un texto breve con descripción, interpretación y valoración separadas. | 📝 ficha (por desarrollar) |
+| 2 | [43.02 · Teoría literaria: panorama](../classes/43/02/README.md) | Mapa conceptual con seis enfoques, su pregunta guía, un ejemplo de aplicación y un límite de cada uno. | 📝 ficha (por desarrollar) |
+| 3 | [43.03 · Formalismo y estructuralismo](../classes/43/03/README.md) | Análisis formal de un cuento breve con procedimientos identificados y su efecto en el lector. | 📝 ficha (por desarrollar) |
+| 4 | [43.04 · Narratología](../classes/43/04/README.md) | Ficha narratológica de un capítulo con narrador, focalización, orden temporal y efectos. | 📝 ficha (por desarrollar) |
+| 5 | [43.05 · Estilística y estilometría](../classes/43/05/README.md) | Comparación de dos fragmentos con cinco rasgos estilísticos medidos y una conclusión con sus límites. | 📝 ficha (por desarrollar) |
+| 6 | [43.06 · Hermenéutica y recepción](../classes/43/06/README.md) | Comparación de dos lecturas de una misma obra, de épocas distintas, con las expectativas que explican cada una. | 📝 ficha (por desarrollar) |
+| 7 | [43.07 · Psicoanálisis y literatura](../classes/43/07/README.md) | Lectura psicoanalítica de un personaje en una página, con evidencia textual y una reserva sobre sus límites. | 📝 ficha (por desarrollar) |
+| 8 | [43.08 · Crítica marxista y sociología de la literatura](../classes/43/08/README.md) | Análisis de una obra con tres relaciones entre texto y condiciones sociales, con evidencia textual y fuentes. | 📝 ficha (por desarrollar) |
+| 9 | [43.09 · Feminismo y estudios de género](../classes/43/09/README.md) | Lectura de un texto con atención al género: representación, voz, silencios y una pregunta abierta. | 📝 ficha (por desarrollar) |
+| 10 | [43.10 · Estudios poscoloniales](../classes/43/10/README.md) | Análisis de un texto con la voz narrativa, la representación del otro y el contexto de producción y circulación. | 📝 ficha (por desarrollar) |
+| 11 | [43.11 · Ecocrítica](../classes/43/11/README.md) | Lectura ecocrítica de un texto con la representación del entorno y una nota sobre la forma literaria. | 📝 ficha (por desarrollar) |
+| 12 | [43.12 · Literatura comparada](../classes/43/12/README.md) | Ensayo comparativo breve de dos obras con criterio de comparación, hallazgos y límites. | 📝 ficha (por desarrollar) |
+| 13 | [43.13 · Intertextualidad y teoría del canon](../classes/43/13/README.md) | Informe sobre la presencia de una obra en antologías, programas o catálogos con los criterios que se infieren. | 📝 ficha (por desarrollar) |
+| 14 | [43.14 · Lingüística de corpus](../classes/43/14/README.md) | Mini estudio con un corpus pequeño, preguntas, método y hallazgos con sus límites. | 📝 ficha (por desarrollar) |
+| 15 | [43.15 · Retórica, argumentación y falacias](../classes/43/15/README.md) | Análisis de un texto argumentativo con tesis, premisas, evidencias y dos falacias identificadas y corregidas. | 📝 ficha (por desarrollar) |
+| 16 | [43.16 · Escribir una reseña](../classes/43/16/README.md) | Reseña de unas quinientas palabras con datos, análisis, citas breves y valoración argumentada. | 📝 ficha (por desarrollar) |
+| 17 | [43.17 · Escribir un ensayo crítico](../classes/43/17/README.md) | Ensayo de unas mil quinientas palabras con tesis, citas, bibliografía y lista de verificación de argumentos. | 📝 ficha (por desarrollar) |
+| 18 | [43.18 · Proyecto: lectura crítica de una obra con marco teórico](../classes/43/18/README.md) | Ensayo crítico de dos mil a tres mil palabras con marco teórico, citas verificadas, bibliografía y declaración de IA. | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -94,109 +94,109 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 Responde a qué hace un crítico y en qué se distingue de un lector aficionado, un reseñista o un académico. La idea central es que la crítica describe, interpreta y valora un texto con razones verificables. Un ejemplo: decir que una novela es aburrida es una impresión; mostrar con ejemplos que su estructura repite escenas sin avance es crítica. Cuesta separar gusto de juicio fundado y aceptar que dos críticos sensatos pueden discrepar. Se conecta con Lectura crítica y comprensión, con Teoría literaria: panorama y con Escribir una reseña, donde la crítica se hace pública.
 
-**Evidencia:** Análisis de una página sobre un texto breve con descripción, interpretación y valoración separadas. · [Abrir la clase →](../classes/0946/README.md)
+**Evidencia:** Análisis de una página sobre un texto breve con descripción, interpretación y valoración separadas. · [Abrir la clase →](../classes/43/01/README.md)
 
 ### 02. Teoría literaria: panorama
 
 Responde a cómo se organizan las grandes familias de teoría y qué preguntas plantea cada una. Se ofrece un mapa: teorías centradas en el autor, en el texto, en el lector y en el contexto, con su evolución en el siglo XX. Un ejemplo: ante un mismo poema, un enfoque pregunta por la biografía, otro por el lenguaje y otro por sus lectores. Cuesta evitar la lista de nombres y entender las escuelas como respuestas a problemas. Se une a Qué es la crítica literaria y prepara todo el resto del bloque, desde Formalismo y estructuralismo hasta Ecocrítica.
 
-**Evidencia:** Mapa conceptual con seis enfoques, su pregunta guía, un ejemplo de aplicación y un límite de cada uno. · [Abrir la clase →](../classes/0947/README.md)
+**Evidencia:** Mapa conceptual con seis enfoques, su pregunta guía, un ejemplo de aplicación y un límite de cada uno. · [Abrir la clase →](../classes/43/02/README.md)
 
 ### 03. Formalismo y estructuralismo
 
 Responde a qué ocurre cuando se analiza el texto como un sistema de elementos y relaciones. El formalismo se fija en los procedimientos que producen efecto literario, como la desautomatización del lenguaje; el estructuralismo busca estructuras y oposiciones subyacentes. Un ejemplo: describir un cuento por sus funciones narrativas, sin hablar de su autor. Cuesta que el análisis puede volverse mecánico y olvidar el sentido o la historia. Se relaciona con Narratología, con Estilística y estilometría y con Intertextualidad y teoría del canon, que cuestionan o amplían sus límites.
 
-**Evidencia:** Análisis formal de un cuento breve con procedimientos identificados y su efecto en el lector. · [Abrir la clase →](../classes/0948/README.md)
+**Evidencia:** Análisis formal de un cuento breve con procedimientos identificados y su efecto en el lector. · [Abrir la clase →](../classes/43/03/README.md)
 
 ### 04. Narratología
 
 Responde a cómo se estudia el relato como forma. Se trabajan conceptos como narrador, focalización, tiempo (orden, duración, frecuencia), relato y historia, y niveles narrativos. Un ejemplo: una novela cuenta con saltos al pasado, y el análisis muestra qué se retrasa y por qué. Cuesta mantener las categorías claras y no usarlas como simple vocabulario. Se apoya en Narrativa, storytelling y personajes y en Formalismo y estructuralismo, y se vincula con Adaptación, transmedia y narrativa multiformato, donde cambia el modo de narrar al cambiar de medio.
 
-**Evidencia:** Ficha narratológica de un capítulo con narrador, focalización, orden temporal y efectos. · [Abrir la clase →](../classes/0949/README.md)
+**Evidencia:** Ficha narratológica de un capítulo con narrador, focalización, orden temporal y efectos. · [Abrir la clase →](../classes/43/04/README.md)
 
 ### 05. Estilística y estilometría
 
 Responde a cómo se estudian los rasgos de lengua de un autor, un género o una época. La estilística describe recursos de léxico, sintaxis y figuras; la estilometría usa recuentos y métodos estadísticos para comparar textos, por ejemplo en problemas de atribución. Un ejemplo: contar la frecuencia de ciertas palabras funcionales en dos novelas. Cuesta no sobreinterpretar cifras y reconocer que los métodos tienen márgenes de error. Se une a Estilo: sintaxis, léxico y música de la prosa, a Lingüística de corpus y a Estadística básica para decisiones editoriales.
 
-**Evidencia:** Comparación de dos fragmentos con cinco rasgos estilísticos medidos y una conclusión con sus límites. · [Abrir la clase →](../classes/0950/README.md)
+**Evidencia:** Comparación de dos fragmentos con cinco rasgos estilísticos medidos y una conclusión con sus límites. · [Abrir la clase →](../classes/43/05/README.md)
 
 ### 06. Hermenéutica y recepción
 
 Responde a cómo se interpreta un texto y cómo cambia su sentido con los lectores y las épocas. La hermenéutica estudia el acto de comprender; la estética de la recepción pregunta por las expectativas del público y su horizonte histórico. Un ejemplo: una novela escandalosa en su época se lee hoy con otros ojos. Cuesta evitar dos extremos: que el texto significa lo que el autor quiso o que significa cualquier cosa. Se relaciona con Psicología del lector, con Historia del libro y de la edición y con Intertextualidad y teoría del canon.
 
-**Evidencia:** Comparación de dos lecturas de una misma obra, de épocas distintas, con las expectativas que explican cada una. · [Abrir la clase →](../classes/0951/README.md)
+**Evidencia:** Comparación de dos lecturas de una misma obra, de épocas distintas, con las expectativas que explican cada una. · [Abrir la clase →](../classes/43/06/README.md)
 
 ### 07. Psicoanálisis y literatura
 
 Responde a qué puede aportar la teoría psicoanalítica a la lectura de una obra. Se ven ideas como el deseo, lo reprimido, el símbolo y la lectura de lo no dicho, aplicadas a personajes, narradores y a la relación con el lector. Un ejemplo: un personaje que repite una escena traumática puede leerse como un retorno de lo reprimido. Cuesta evitar el diagnóstico del autor y no tratar una hipótesis como prueba. Se une a Hermenéutica y recepción, a Psicología del lector y a Narrativa, storytelling y personajes; se presenta como una lectura posible entre varias.
 
-**Evidencia:** Lectura psicoanalítica de un personaje en una página, con evidencia textual y una reserva sobre sus límites. · [Abrir la clase →](../classes/0952/README.md)
+**Evidencia:** Lectura psicoanalítica de un personaje en una página, con evidencia textual y una reserva sobre sus límites. · [Abrir la clase →](../classes/43/07/README.md)
 
 ### 08. Crítica marxista y sociología de la literatura
 
 Responde a cómo se relacionan literatura, clases sociales, economía e ideología. Se estudia cómo una obra refleja, disimula o discute condiciones materiales, y cómo el mercado del libro condiciona lo que se escribe y se lee. Un ejemplo: una novela por entregas se vincula con el público y el precio del periódico. Cuesta no reducir la obra a su contexto ni convertirla en simple síntoma. Se conecta con Historia del libro y de la edición, con Economía de la industria del libro y con Crítica marxista aplicada a los casos del bloque; se presenta como una perspectiva teórica debatida.
 
-**Evidencia:** Análisis de una obra con tres relaciones entre texto y condiciones sociales, con evidencia textual y fuentes. · [Abrir la clase →](../classes/0953/README.md)
+**Evidencia:** Análisis de una obra con tres relaciones entre texto y condiciones sociales, con evidencia textual y fuentes. · [Abrir la clase →](../classes/43/08/README.md)
 
 ### 09. Feminismo y estudios de género
 
 Responde a cómo se lee la literatura atendiendo a las relaciones de género. Se revisan la representación de mujeres y de identidades diversas, la autoría femenina y su acceso a la publicación, el canon y la lectura crítica de estereotipos. Un ejemplo: comparar cómo una novela retrata a un personaje femenino con cómo lo hace una autora contemporánea. Cuesta evitar anacronismos y generalizaciones, y reconocer la variedad interna de estos enfoques. Se une a Intertextualidad y teoría del canon, a Estudios poscoloniales y a Ética, sostenibilidad y responsabilidad editorial.
 
-**Evidencia:** Lectura de un texto con atención al género: representación, voz, silencios y una pregunta abierta. · [Abrir la clase →](../classes/0954/README.md)
+**Evidencia:** Lectura de un texto con atención al género: representación, voz, silencios y una pregunta abierta. · [Abrir la clase →](../classes/43/09/README.md)
 
 ### 10. Estudios poscoloniales
 
 Responde a cómo se lee la literatura desde las relaciones de poder entre colonias e imperios y sus huellas. Se atiende a quién narra, quién es representado, qué lenguas se usan y cómo circula la obra. Un ejemplo: comparar la mirada de un relato de viajes europeo con la de un autor del lugar descrito. Cuesta evitar simplificar a las culturas y reconocer que los contextos regionales difieren. Se relaciona con Literatura mundial y tradiciones, con Imprenta en América y con Literatura comparada, y plantea preguntas sobre traducción y edición en Localización, traducción e internacionalización.
 
-**Evidencia:** Análisis de un texto con la voz narrativa, la representación del otro y el contexto de producción y circulación. · [Abrir la clase →](../classes/0955/README.md)
+**Evidencia:** Análisis de un texto con la voz narrativa, la representación del otro y el contexto de producción y circulación. · [Abrir la clase →](../classes/43/10/README.md)
 
 ### 11. Ecocrítica
 
 Responde a cómo la literatura representa la naturaleza, el paisaje y la relación entre humanos y entorno. Se examinan la descripción del paisaje, la idea de naturaleza como fondo o como agente, y las obras sobre crisis ambiental. Un ejemplo: comparar un poema pastoral con una novela sobre un territorio contaminado. Cuesta no caer en lecturas moralizantes y mantener la atención a la forma. Se vincula con Poesía y antipoesía, con Narrativa, storytelling y personajes y con Ética, sostenibilidad y responsabilidad editorial, que también mira la huella material del libro.
 
-**Evidencia:** Lectura ecocrítica de un texto con la representación del entorno y una nota sobre la forma literaria. · [Abrir la clase →](../classes/0956/README.md)
+**Evidencia:** Lectura ecocrítica de un texto con la representación del entorno y una nota sobre la forma literaria. · [Abrir la clase →](../classes/43/11/README.md)
 
 ### 12. Literatura comparada
 
 Responde a cómo se comparan obras, autores o tradiciones sin forzar semejanzas. Se enseñan criterios de comparación (tema, forma, influencia, contexto), la traducción como mediación y los riesgos de comparar sin conocer los contextos. Un ejemplo: comparar dos novelas de países distintos que tratan el exilio, definiendo qué se compara y por qué. Cuesta justificar la comparación y no reducir una obra a modelo de otra. Se conecta con Literatura mundial y tradiciones, con Estudios poscoloniales y con Intertextualidad y teoría del canon.
 
-**Evidencia:** Ensayo comparativo breve de dos obras con criterio de comparación, hallazgos y límites. · [Abrir la clase →](../classes/0957/README.md)
+**Evidencia:** Ensayo comparativo breve de dos obras con criterio de comparación, hallazgos y límites. · [Abrir la clase →](../classes/43/12/README.md)
 
 ### 13. Intertextualidad y teoría del canon
 
 Responde a cómo los textos dialogan entre sí y quién decide cuáles se consideran centrales. Se estudian alusión, cita, parodia y reescritura, y los debates sobre el canon: criterios de valor, instituciones, escuela, mercado y exclusiones. Un ejemplo: una obra olvidada se recupera tras una reedición crítica. Cuesta evitar las posturas extremas de defender el canon sin crítica o rechazar toda valoración. Se une a Intertextualidad, cita y apropiación, a Edición en el siglo XX: grandes casas y a Feminismo y estudios de género.
 
-**Evidencia:** Informe sobre la presencia de una obra en antologías, programas o catálogos con los criterios que se infieren. · [Abrir la clase →](../classes/0958/README.md)
+**Evidencia:** Informe sobre la presencia de una obra en antologías, programas o catálogos con los criterios que se infieren. · [Abrir la clase →](../classes/43/13/README.md)
 
 ### 14. Lingüística de corpus
 
 Responde a cómo se estudian grandes colecciones de textos con ayuda informática. Se explican qué es un corpus, cómo se representa, cómo se buscan palabras y concordancias y qué dicen las frecuencias. Un ejemplo: comparar con qué palabras aparece un término en novelas de dos épocas. Cuesta valorar la representatividad del corpus y no confundir frecuencia con importancia. Se relaciona con Estilística y estilometría, con Semántica, pragmática y registro y con Fuentes de datos editoriales, por el manejo de datos; se verifica siempre la composición y licencia del corpus.
 
-**Evidencia:** Mini estudio con un corpus pequeño, preguntas, método y hallazgos con sus límites. · [Abrir la clase →](../classes/0959/README.md)
+**Evidencia:** Mini estudio con un corpus pequeño, preguntas, método y hallazgos con sus límites. · [Abrir la clase →](../classes/43/14/README.md)
 
 ### 15. Retórica, argumentación y falacias
 
 Responde a cómo se construye un argumento sólido y cómo se reconocen los débiles. Se estudian tesis, premisas, evidencias, refutaciones, recursos retóricos y falacias comunes, como el ataque a la persona o la generalización apresurada. Un ejemplo: una reseña afirma que una novela es mala porque la escribió una autora joven, y se reconoce la falacia. Cuesta evitar usar las falacias como armas y aplicar el análisis a los propios textos. Se apoya en Lectura crítica y comprensión y prepara Escribir un ensayo crítico.
 
-**Evidencia:** Análisis de un texto argumentativo con tesis, premisas, evidencias y dos falacias identificadas y corregidas. · [Abrir la clase →](../classes/0960/README.md)
+**Evidencia:** Análisis de un texto argumentativo con tesis, premisas, evidencias y dos falacias identificadas y corregidas. · [Abrir la clase →](../classes/43/15/README.md)
 
 ### 16. Escribir una reseña
 
 Responde a cómo se informa y se valora una obra para un público lector. Se trabaja la estructura de una reseña (datos de la obra, resumen sin destripar, análisis, valoración razonada), el tono, la extensión y el respeto por el lector. Un ejemplo: una reseña de quinientas palabras describe el libro, destaca un acierto y una debilidad con citas breves, y concluye a quién se lo recomendaría. Cuesta no resumir de más y no pasar del elogio a la descalificación. Se une a Qué es la crítica literaria y a Periodismo, y prepara Escribir un ensayo crítico.
 
-**Evidencia:** Reseña de unas quinientas palabras con datos, análisis, citas breves y valoración argumentada. · [Abrir la clase →](../classes/0961/README.md)
+**Evidencia:** Reseña de unas quinientas palabras con datos, análisis, citas breves y valoración argumentada. · [Abrir la clase →](../classes/43/16/README.md)
 
 ### 17. Escribir un ensayo crítico
 
 Responde a cómo se sostiene una tesis sobre una obra con evidencia. Se enseñan la formulación de la tesis, el plan de argumentación, la integración de citas, el uso de bibliografía y la revisión del texto. Un ejemplo: un ensayo propone que una novela usa la fragmentación para mostrar la memoria rota, y respalda la idea con pasajes y un marco teórico. Cuesta mantener la tesis a lo largo de todo el texto y no resumir la obra. Se vincula con Artículos, ensayo y no ficción, con Retórica, argumentación y falacias y con Teoría literaria: panorama.
 
-**Evidencia:** Ensayo de unas mil quinientas palabras con tesis, citas, bibliografía y lista de verificación de argumentos. · [Abrir la clase →](../classes/0962/README.md)
+**Evidencia:** Ensayo de unas mil quinientas palabras con tesis, citas, bibliografía y lista de verificación de argumentos. · [Abrir la clase →](../classes/43/17/README.md)
 
 ### 18. Proyecto: lectura crítica de una obra con marco teórico
 
 Es la entrega final del bloque. Consiste en un ensayo crítico sobre una obra elegida, con un marco teórico justificado, una pregunta de lectura, análisis con citas textuales verificadas, discusión de al menos una lectura alternativa, bibliografía y declaración de uso de IA. Criterio de aceptación: la tesis es clara, la teoría se usa como instrumento y no como adorno, cada afirmación importante se apoya en el texto, y se señalan los límites de la lectura. Integra todas las clases anteriores.
 
-**Evidencia:** Ensayo crítico de dos mil a tres mil palabras con marco teórico, citas verificadas, bibliografía y declaración de IA. · [Abrir la clase →](../classes/0963/README.md)
+**Evidencia:** Ensayo crítico de dos mil a tres mil palabras con marco teórico, citas verificadas, bibliografía y declaración de IA. · [Abrir la clase →](../classes/43/18/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

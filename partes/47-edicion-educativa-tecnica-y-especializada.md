@@ -67,23 +67,23 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [1036 · Edición educativa: currículo, aula y evaluación](../classes/1036/README.md) | Matriz que alinea objetivos curriculares, contenidos, actividades y evaluación de una unidad | 📝 ficha (por desarrollar) |
-| 2 | [1037 · Libros de texto: estructura y didáctica](../classes/1037/README.md) | Unidad modelo de libro de texto con estructura, actividades y cierre | 📝 ficha (por desarrollar) |
-| 3 | [1038 · Material para docentes y recursos digitales](../classes/1038/README.md) | Guía docente de una unidad con planificación, soluciones y recursos digitales | 📝 ficha (por desarrollar) |
-| 4 | [1039 · Edición para lectura inicial y alfabetización](../classes/1039/README.md) | Ficha de diseño de un libro de lectura inicial con criterios tipográficos y de vocabulario | 📝 ficha (por desarrollar) |
-| 5 | [1040 · Edición técnica: manuales y documentación](../classes/1040/README.md) | Procedimiento técnico de ocho pasos probado con una persona usuaria | 📝 ficha (por desarrollar) |
-| 6 | [1041 · Documentación de software y APIs](../classes/1041/README.md) | Página de documentación de un endpoint con ejemplo, errores y versión | 📝 ficha (por desarrollar) |
-| 7 | [1042 · Edición jurídica y legislativa](../classes/1042/README.md) | Plantilla de ficha de norma con fuente oficial, versión y fecha de consulta | 📝 ficha (por desarrollar) |
-| 8 | [1043 · Edición médica y sanitaria](../classes/1043/README.md) | Lista de verificación de datos críticos con fuente, revisor y fecha | 📝 ficha (por desarrollar) |
-| 9 | [1044 · Edición de libros de cocina y estilo de vida](../classes/1044/README.md) | Receta estandarizada con medidas, tiempos, alérgenos y registro de prueba | 📝 ficha (por desarrollar) |
-| 10 | [1045 · Edición de arte, catálogos y exposiciones](../classes/1045/README.md) | Ficha técnica de obra con créditos, derechos de imagen y especificaciones de impresión | 📝 ficha (por desarrollar) |
-| 11 | [1046 · Edición de libros de música y partituras](../classes/1046/README.md) | Comparación de dos ediciones de una pieza con decisiones editoriales anotadas | 📝 ficha (por desarrollar) |
-| 12 | [1047 · Edición de mapas, atlas y cartografía](../classes/1047/README.md) | Mapa con leyenda, fuentes, escala y nota sobre criterios de toponimia | 📝 ficha (por desarrollar) |
-| 13 | [1048 · Edición de diccionarios y obras de referencia](../classes/1048/README.md) | Cinco entradas de un diccionario con esquema uniforme y guía de estilo | 📝 ficha (por desarrollar) |
-| 14 | [1049 · Edición de libros ilustrados y álbumes](../classes/1049/README.md) | Maqueta de álbum con paginación, texto por página y notas para ilustración | 📝 ficha (por desarrollar) |
-| 15 | [1050 · Edición de libros para personas con discapacidad](../classes/1050/README.md) | Informe de accesibilidad de un libro con formatos previstos y pruebas realizadas | 📝 ficha (por desarrollar) |
-| 16 | [1051 · Edición institucional y corporativa](../classes/1051/README.md) | Brief de encargo institucional con alcance, revisión, plazos y criterios de veracidad | 📝 ficha (por desarrollar) |
-| 17 | [1052 · Proyecto: manual técnico o texto educativo completo](../classes/1052/README.md) | Pieza completa con prueba de uso, ficha de verificación y glosario | 📝 ficha (por desarrollar) |
+| 1 | [47.01 · Edición educativa: currículo, aula y evaluación](../classes/47/01/README.md) | Matriz que alinea objetivos curriculares, contenidos, actividades y evaluación de una unidad | 📝 ficha (por desarrollar) |
+| 2 | [47.02 · Libros de texto: estructura y didáctica](../classes/47/02/README.md) | Unidad modelo de libro de texto con estructura, actividades y cierre | 📝 ficha (por desarrollar) |
+| 3 | [47.03 · Material para docentes y recursos digitales](../classes/47/03/README.md) | Guía docente de una unidad con planificación, soluciones y recursos digitales | 📝 ficha (por desarrollar) |
+| 4 | [47.04 · Edición para lectura inicial y alfabetización](../classes/47/04/README.md) | Ficha de diseño de un libro de lectura inicial con criterios tipográficos y de vocabulario | 📝 ficha (por desarrollar) |
+| 5 | [47.05 · Edición técnica: manuales y documentación](../classes/47/05/README.md) | Procedimiento técnico de ocho pasos probado con una persona usuaria | 📝 ficha (por desarrollar) |
+| 6 | [47.06 · Documentación de software y APIs](../classes/47/06/README.md) | Página de documentación de un endpoint con ejemplo, errores y versión | 📝 ficha (por desarrollar) |
+| 7 | [47.07 · Edición jurídica y legislativa](../classes/47/07/README.md) | Plantilla de ficha de norma con fuente oficial, versión y fecha de consulta | 📝 ficha (por desarrollar) |
+| 8 | [47.08 · Edición médica y sanitaria](../classes/47/08/README.md) | Lista de verificación de datos críticos con fuente, revisor y fecha | 📝 ficha (por desarrollar) |
+| 9 | [47.09 · Edición de libros de cocina y estilo de vida](../classes/47/09/README.md) | Receta estandarizada con medidas, tiempos, alérgenos y registro de prueba | 📝 ficha (por desarrollar) |
+| 10 | [47.10 · Edición de arte, catálogos y exposiciones](../classes/47/10/README.md) | Ficha técnica de obra con créditos, derechos de imagen y especificaciones de impresión | 📝 ficha (por desarrollar) |
+| 11 | [47.11 · Edición de libros de música y partituras](../classes/47/11/README.md) | Comparación de dos ediciones de una pieza con decisiones editoriales anotadas | 📝 ficha (por desarrollar) |
+| 12 | [47.12 · Edición de mapas, atlas y cartografía](../classes/47/12/README.md) | Mapa con leyenda, fuentes, escala y nota sobre criterios de toponimia | 📝 ficha (por desarrollar) |
+| 13 | [47.13 · Edición de diccionarios y obras de referencia](../classes/47/13/README.md) | Cinco entradas de un diccionario con esquema uniforme y guía de estilo | 📝 ficha (por desarrollar) |
+| 14 | [47.14 · Edición de libros ilustrados y álbumes](../classes/47/14/README.md) | Maqueta de álbum con paginación, texto por página y notas para ilustración | 📝 ficha (por desarrollar) |
+| 15 | [47.15 · Edición de libros para personas con discapacidad](../classes/47/15/README.md) | Informe de accesibilidad de un libro con formatos previstos y pruebas realizadas | 📝 ficha (por desarrollar) |
+| 16 | [47.16 · Edición institucional y corporativa](../classes/47/16/README.md) | Brief de encargo institucional con alcance, revisión, plazos y criterios de veracidad | 📝 ficha (por desarrollar) |
+| 17 | [47.17 · Proyecto: manual técnico o texto educativo completo](../classes/47/17/README.md) | Pieza completa con prueba de uso, ficha de verificación y glosario | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -93,103 +93,103 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Para quién y para qué se hace un libro educativo? Su base es el currículo, el conjunto de objetivos y contenidos que una institución define para cada nivel. La clase enseña a leer un currículo, traducirlo en unidades y alinear contenidos, actividades y evaluación. Ejemplo: de un objetivo de lectura crítica sale una unidad con texto, actividad y rúbrica. Cuesta equilibrar normativa, realidad del aula y autonomía docente. Los requisitos de aprobación de materiales varían por país y deben verificarse. Abre Libros de texto: estructura y didáctica y Material para docentes y recursos digitales.
 
-**Evidencia:** Matriz que alinea objetivos curriculares, contenidos, actividades y evaluación de una unidad · [Abrir la clase →](../classes/1036/README.md)
+**Evidencia:** Matriz que alinea objetivos curriculares, contenidos, actividades y evaluación de una unidad · [Abrir la clase →](../classes/47/01/README.md)
 
 ### 02. Libros de texto: estructura y didáctica
 
 ¿Cómo se organiza un libro que debe enseñar? Un texto escolar combina contenido, ejemplos, actividades, síntesis y evaluación, con una progresión pensada para quien aprende. La clase estudia la estructura de una unidad, el equilibrio entre explicación y práctica y la gestión de recursos gráficos. Ejemplo: una unidad de seis páginas con inicio, desarrollo, práctica y cierre. Cuesta evitar la saturación y los datos que envejecen. Se apoya en Edición educativa: currículo, aula y evaluación y se complementa con Material para docentes y recursos digitales y Edición para lectura inicial y alfabetización.
 
-**Evidencia:** Unidad modelo de libro de texto con estructura, actividades y cierre · [Abrir la clase →](../classes/1037/README.md)
+**Evidencia:** Unidad modelo de libro de texto con estructura, actividades y cierre · [Abrir la clase →](../classes/47/02/README.md)
 
 ### 03. Material para docentes y recursos digitales
 
 ¿Qué necesita quien enseña con el libro? Guías docentes, soluciones, planificaciones, evaluaciones y recursos digitales amplían el texto, pero deben ser realmente útiles y mantenibles. La clase enseña a diseñar una guía con propósito, tiempo y alternativas, y a decidir qué va en papel y qué en línea. Ejemplo: una guía que sugiere dos rutas de trabajo para grupos con distinto nivel. Cuesta mantener enlaces y plataformas. Se une a Libros de texto: estructura y didáctica y se apoya en Digital publishing, EPUB y accesibilidad.
 
-**Evidencia:** Guía docente de una unidad con planificación, soluciones y recursos digitales · [Abrir la clase →](../classes/1038/README.md)
+**Evidencia:** Guía docente de una unidad con planificación, soluciones y recursos digitales · [Abrir la clase →](../classes/47/03/README.md)
 
 ### 04. Edición para lectura inicial y alfabetización
 
 ¿Cómo se hace un libro para quien empieza a leer? La edición de lectura inicial cuida vocabulario, tipografía, longitud de frase, relación entre texto e imagen y progresión de dificultad. La clase compara libros de aprendizaje de lectura y libros para lectores nuevos, incluidos adultos. Ejemplo: elegir una familia tipográfica y un interlineado legibles y justificar la elección. Cuesta no infantilizar a lectores adultos. Se vincula con Lectura infantil y juvenil de Psicología del lector, con Tipografía, diseño y producción física y con Edición de libros ilustrados y álbumes.
 
-**Evidencia:** Ficha de diseño de un libro de lectura inicial con criterios tipográficos y de vocabulario · [Abrir la clase →](../classes/1039/README.md)
+**Evidencia:** Ficha de diseño de un libro de lectura inicial con criterios tipográficos y de vocabulario · [Abrir la clase →](../classes/47/04/README.md)
 
 ### 05. Edición técnica: manuales y documentación
 
 ¿Cómo se escribe para que alguien haga algo correctamente? Un manual debe ser exacto, ordenado y verificable: pasos numerados, advertencias claras, términos consistentes y figuras útiles. La clase enseña a analizar a quien usa el manual, estructurar tareas y probar con una persona real. Ejemplo: un procedimiento de ocho pasos que se corrige tras una prueba con alguien ajeno. Cuesta mantener consistencia terminológica. Se une a Documentación de software y APIs y se apoya en Corrección y edición profesional.
 
-**Evidencia:** Procedimiento técnico de ocho pasos probado con una persona usuaria · [Abrir la clase →](../classes/1040/README.md)
+**Evidencia:** Procedimiento técnico de ocho pasos probado con una persona usuaria · [Abrir la clase →](../classes/47/05/README.md)
 
 ### 06. Documentación de software y APIs
 
 ¿Cómo se documenta algo que cambia cada semana? La documentación de software incluye guías de inicio, tutoriales, referencia y notas de versión. La clase enseña la diferencia entre explicar y referir, el uso de ejemplos ejecutables, el control de versiones y la edición de docs en texto plano con Markdown. Ejemplo: documentar un punto de acceso con petición, respuesta y errores. Cuesta mantener la documentación al día. Se vincula con Markdown y Pandoc y conversión de la parte de software editorial y con Edición técnica: manuales y documentación.
 
-**Evidencia:** Página de documentación de un endpoint con ejemplo, errores y versión · [Abrir la clase →](../classes/1041/README.md)
+**Evidencia:** Página de documentación de un endpoint con ejemplo, errores y versión · [Abrir la clase →](../classes/47/06/README.md)
 
 ### 07. Edición jurídica y legislativa
 
 ¿Qué hace especial a un libro de derecho? La exactitud de la cita, la actualización y la trazabilidad de la norma. La clase trata la edición de códigos, compilaciones, doctrina y jurisprudencia, con sistemas de citación, concordancias, versiones consolidadas y fechas de vigencia. Ejemplo: indicar la fecha de actualización de una edición anotada. Cuesta distinguir el texto oficial de la compilación comentada. Un libro editado no es asesoría legal. Se une a Edición médica y sanitaria por la exigencia de actualización y a Citas y referencias de la parte de investigación.
 
-**Evidencia:** Plantilla de ficha de norma con fuente oficial, versión y fecha de consulta · [Abrir la clase →](../classes/1042/README.md)
+**Evidencia:** Plantilla de ficha de norma con fuente oficial, versión y fecha de consulta · [Abrir la clase →](../classes/47/07/README.md)
 
 ### 08. Edición médica y sanitaria
 
 ¿Por qué un error editorial puede ser peligroso aquí? Porque una dosis, un nombre o una contraindicación mal impresos pueden causar daño. La clase explica verificación con fuentes clínicas, revisión por especialistas, fechas de actualización, claridad en cuadros y avisos de uso. Ejemplo: comprobar cada dosis contra la fuente y registrar quién la validó. Cuesta mantener vigencia. El libro informa, no sustituye atención profesional. Se une a Edición técnica: manuales y documentación, a Revisión por pares de la parte científica y a Ética editorial: principios.
 
-**Evidencia:** Lista de verificación de datos críticos con fuente, revisor y fecha · [Abrir la clase →](../classes/1043/README.md)
+**Evidencia:** Lista de verificación de datos críticos con fuente, revisor y fecha · [Abrir la clase →](../classes/47/08/README.md)
 
 ### 09. Edición de libros de cocina y estilo de vida
 
 ¿Cómo se edita una receta para que funcione en otra cocina? Además de buen texto, requiere medidas coherentes, pruebas, orden de pasos, indicación de alérgenos y fotografía fiel. La clase enseña a estandarizar recetas, probar con terceras personas y diseñar una página legible con las manos ocupadas. Ejemplo: pasar «una pizca» a una medida o aclarar su margen. Cuesta mantener la fotografía honesta. Se vincula con Edición de libros ilustrados y álbumes, con Tipografía, diseño y producción física y con Ética editorial: principios.
 
-**Evidencia:** Receta estandarizada con medidas, tiempos, alérgenos y registro de prueba · [Abrir la clase →](../classes/1044/README.md)
+**Evidencia:** Receta estandarizada con medidas, tiempos, alérgenos y registro de prueba · [Abrir la clase →](../classes/47/09/README.md)
 
 ### 10. Edición de arte, catálogos y exposiciones
 
 ¿Cómo se edita un libro cuya materia es la imagen? Un catálogo documenta obras y comisaría un recorrido; su edición cuida la reproducción fiel, las fichas técnicas, los créditos y los derechos de imagen. La clase aborda la relación entre texto e imagen, la gestión de permisos y la calidad de impresión. Ejemplo: una ficha con título, técnica, medidas, fecha y crédito. Cuesta la gestión de permisos. Se une a Tipografía, diseño y producción física y a Derecho de autor: principios en la parte de propiedad intelectual.
 
-**Evidencia:** Ficha técnica de obra con créditos, derechos de imagen y especificaciones de impresión · [Abrir la clase →](../classes/1045/README.md)
+**Evidencia:** Ficha técnica de obra con créditos, derechos de imagen y especificaciones de impresión · [Abrir la clase →](../classes/47/10/README.md)
 
 ### 11. Edición de libros de música y partituras
 
 ¿Cómo se edita música escrita? Una partitura es un texto con notación, y su edición exige fidelidad a la fuente, claridad de lectura y buen reparto de páginas. La clase compara edición crítica, práctica y facsímil, y trata cuidados como las vueltas de página, la maquetación con software de notación y los derechos de obras y arreglos. Ejemplo: comparar dos ediciones de una misma pieza y anotar diferencias. Cuesta decidir qué corregir y qué respetar. Se une a Derechos musicales y de imagen en producción y a Tipografía.
 
-**Evidencia:** Comparación de dos ediciones de una pieza con decisiones editoriales anotadas · [Abrir la clase →](../classes/1046/README.md)
+**Evidencia:** Comparación de dos ediciones de una pieza con decisiones editoriales anotadas · [Abrir la clase →](../classes/47/11/README.md)
 
 ### 12. Edición de mapas, atlas y cartografía
 
 ¿Cómo se edita un mapa para que sea fiel y legible? Un mapa selecciona y simplifica: requiere escala, proyección, fuentes de datos, leyenda, toponimia y fecha. La clase trata la decisión sobre nombres y fronteras, que puede ser delicada y depender de contextos políticos, y la coherencia de símbolos. Ejemplo: justificar el nombre elegido para un lugar disputado. Cuesta mantener la actualidad. Se vincula con Edición de diccionarios y obras de referencia y con Ética editorial: principios, así como con Lenguas minoritarias y pueblos originarios en edición.
 
-**Evidencia:** Mapa con leyenda, fuentes, escala y nota sobre criterios de toponimia · [Abrir la clase →](../classes/1047/README.md)
+**Evidencia:** Mapa con leyenda, fuentes, escala y nota sobre criterios de toponimia · [Abrir la clase →](../classes/47/12/README.md)
 
 ### 13. Edición de diccionarios y obras de referencia
 
 ¿Cómo se construye una obra para consultar? Los diccionarios, enciclopedias y repertorios exigen criterios de selección, estructura de entrada, definiciones sin circularidad y un sistema de remisiones. La clase enseña a diseñar una microestructura y una macroestructura y a revisar la coherencia. Ejemplo: escribir cinco entradas con el mismo esquema. Cuesta decidir qué incluir y cómo actualizar. Se apoya en Semántica, pragmática y registro, en Historia del lenguaje y de la escritura y en Metadatos, identificadores y descubribilidad.
 
-**Evidencia:** Cinco entradas de un diccionario con esquema uniforme y guía de estilo · [Abrir la clase →](../classes/1048/README.md)
+**Evidencia:** Cinco entradas de un diccionario con esquema uniforme y guía de estilo · [Abrir la clase →](../classes/47/13/README.md)
 
 ### 14. Edición de libros ilustrados y álbumes
 
 ¿Qué pasa cuando la imagen cuenta tanto como el texto? En un álbum ilustrado se coordinan texto, imagen, paginación y ritmo de lectura. La clase enseña el maquetado de 32 páginas como unidad habitual, la relación con ilustradores y la gestión de originales y derechos. Ejemplo: planificar un libro con una maqueta a lápiz. Cuesta dar cabida a la visión del ilustrador sin perder coherencia. Se une a Guion de cómic y novela gráfica, a Edición para lectura inicial y alfabetización y a Tipografía, diseño y producción física.
 
-**Evidencia:** Maqueta de álbum con paginación, texto por página y notas para ilustración · [Abrir la clase →](../classes/1049/README.md)
+**Evidencia:** Maqueta de álbum con paginación, texto por página y notas para ilustración · [Abrir la clase →](../classes/47/14/README.md)
 
 ### 15. Edición de libros para personas con discapacidad
 
 ¿Cómo se edita un libro para que todas las personas lo puedan leer? Se trabajan formatos accesibles: letra grande, lectura fácil, braille, audio y EPUB accesible, con estructura semántica y descripción de imágenes. La clase explica principios de diseño universal, la participación de personas usuarias y la importancia de probar. Ejemplo: describir una imagen para quien no la ve. Cuesta presupuestar. Se une a Digital publishing, EPUB y accesibilidad y a Accesibilidad en escena y pantalla: subtítulos y audiodescripción.
 
-**Evidencia:** Informe de accesibilidad de un libro con formatos previstos y pruebas realizadas · [Abrir la clase →](../classes/1050/README.md)
+**Evidencia:** Informe de accesibilidad de un libro con formatos previstos y pruebas realizadas · [Abrir la clase →](../classes/47/15/README.md)
 
 ### 16. Edición institucional y corporativa
 
 ¿Cómo se edita para una organización? Memorias, informes, manuales de marca y libros conmemorativos tienen una finalidad, una voz institucional y un cliente. La clase enseña a negociar el encargo, la revisión interna, el control de calidad y los límites éticos, incluida la transparencia ante contenido promocional. Ejemplo: separar el relato institucional de las cifras verificadas. Cuesta resistir presiones del cliente. Se vincula con Guion publicitario y de contenido corporativo, con Conflictos de interés y con Transparencia y trato con autores.
 
-**Evidencia:** Brief de encargo institucional con alcance, revisión, plazos y criterios de veracidad · [Abrir la clase →](../classes/1051/README.md)
+**Evidencia:** Brief de encargo institucional con alcance, revisión, plazos y criterios de veracidad · [Abrir la clase →](../classes/47/16/README.md)
 
 ### 17. Proyecto: manual técnico o texto educativo completo
 
 ¿Puedes editar de principio a fin una pieza especializada? Se entrega un manual técnico o una unidad educativa completa: análisis de público, estructura, texto revisado, apoyos gráficos, glosario, evaluación o pruebas de uso y ficha de verificación de datos. Criterio de aceptación: una persona del público objetivo logra realizar la tarea o responder la evaluación sin ayuda, y cada dato crítico tiene fuente. Integra Edición educativa: currículo, aula y evaluación, Edición técnica: manuales y documentación y Edición de libros para personas con discapacidad.
 
-**Evidencia:** Pieza completa con prueba de uso, ficha de verificación y glosario · [Abrir la clase →](../classes/1052/README.md)
+**Evidencia:** Pieza completa con prueba de uso, ficha de verificación y glosario · [Abrir la clase →](../classes/47/17/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

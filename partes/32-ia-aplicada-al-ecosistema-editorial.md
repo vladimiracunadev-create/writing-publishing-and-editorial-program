@@ -65,32 +65,32 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0716 · IA y edición: panorama y vocabulario](../classes/0716/README.md) | Glosario propio de quince términos con una definición simple y un ejemplo editorial de cada uno | 📝 ficha (por desarrollar) |
-| 2 | [0717 · IA asistida vs generada](../classes/0717/README.md) | Tabla que clasifica diez usos reales como asistencia o generación, con justificación | 📝 ficha (por desarrollar) |
-| 3 | [0718 · Ideación con IA](../classes/0718/README.md) | Sesión de ideación registrada con instrucciones, resultados, selección razonada y descartes | 📝 ficha (por desarrollar) |
-| 4 | [0719 · Investigación con IA](../classes/0719/README.md) | Informe que contrasta diez afirmaciones de una IA con fuentes primarias y señala las inexistentes | 📝 ficha (por desarrollar) |
-| 5 | [0720 · Consistencia con IA](../classes/0720/README.md) | Informe de consistencia de un texto largo con hallazgos confirmados y falsos positivos | 📝 ficha (por desarrollar) |
-| 6 | [0721 · Análisis semántico con IA](../classes/0721/README.md) | Mapa temático de un texto generado con IA y contrastado con una lectura humana | 📝 ficha (por desarrollar) |
-| 7 | [0722 · Corrección asistida](../classes/0722/README.md) | Corrección de una página con registro de cada sugerencia aceptada, rechazada y su motivo | 📝 ficha (por desarrollar) |
-| 8 | [0723 · Edición asistida](../classes/0723/README.md) | Informe de edición de un capítulo con sugerencias de IA evaluadas y decisión final justificada | 📝 ficha (por desarrollar) |
-| 9 | [0724 · Alucinaciones y fact-checking](../classes/0724/README.md) | Hoja de verificación de veinte datos generados con IA, con fuente y veredicto | 📝 ficha (por desarrollar) |
-| 10 | [0725 · Traducción + revisión humana](../classes/0725/README.md) | Flujo documentado de un capítulo traducido con borrador, cotejo, correcciones y declaración | 📝 ficha (por desarrollar) |
-| 11 | [0726 · Imagen y portada con IA](../classes/0726/README.md) | Brief de portada, tres opciones con y sin IA y comparación con criterios de derechos y calidad | 📝 ficha (por desarrollar) |
-| 12 | [0727 · Voz sintética](../classes/0727/README.md) | Prueba de un minuto de audio sintético evaluado con criterios y nota sobre consentimiento y declaración | 📝 ficha (por desarrollar) |
-| 13 | [0728 · Marketing con IA](../classes/0728/README.md) | Campaña breve con textos generados, revisados, corregidos y con registro de cambios | 📝 ficha (por desarrollar) |
-| 14 | [0729 · Agentes editoriales](../classes/0729/README.md) | Especificación de un agente con tarea, herramientas, permisos, límites y puntos de aprobación | 📝 ficha (por desarrollar) |
-| 15 | [0730 · Pipeline multiagente + humano](../classes/0730/README.md) | Diagrama de un pipeline con etapas, responsables, controles humanos y registro de cada paso | 📝 ficha (por desarrollar) |
-| 16 | [0731 · Copyright, procedencia y privacidad](../classes/0731/README.md) | Lista de verificación legal y de privacidad para un uso de IA con puntos que requieren asesoría | 📝 ficha (por desarrollar) |
-| 17 | [0732 · Políticas de plataformas sobre IA](../classes/0732/README.md) | Cuadro de políticas de tres plataformas con fecha de consulta, requisitos y acciones necesarias | 📝 ficha (por desarrollar) |
-| 18 | [0733 · Humano vs IA vs humano+IA](../classes/0733/README.md) | Experimento de tres variantes de una misma tarea con criterios, resultados y conclusión | 📝 ficha (por desarrollar) |
-| 19 | [0734 · Auditoría de obra asistida](../classes/0734/README.md) | Informe de auditoría de una obra asistida con hallazgos, riesgos y acciones correctivas | 📝 ficha (por desarrollar) |
-| 20 | [0735 · Sesgos y representación en modelos](../classes/0735/README.md) | Prueba con diez instrucciones comparables, resultados analizados y medidas de corrección editorial | 📝 ficha (por desarrollar) |
-| 21 | [0736 · Datos de entrenamiento y licencias](../classes/0736/README.md) | Cláusula modelo sobre IA para contratos de autoría, con notas para revisión legal | 📝 ficha (por desarrollar) |
-| 22 | [0737 · Detección de texto generado: límites](../classes/0737/README.md) | Prueba de un detector con textos humanos, generados y mixtos, con tasas de error y conclusión | 📝 ficha (por desarrollar) |
-| 23 | [0738 · Evaluación y métricas de calidad editorial con IA](../classes/0738/README.md) | Rúbrica con cinco criterios, muestra evaluada y resultados con límites de la medición | 📝 ficha (por desarrollar) |
-| 24 | [0739 · Seguridad y confidencialidad de manuscritos](../classes/0739/README.md) | Política de seguridad para manuscritos con niveles de sensibilidad, herramientas permitidas y responsables | 📝 ficha (por desarrollar) |
-| 25 | [0740 · Registro de procedencia de intervenciones](../classes/0740/README.md) | Hoja de registro de procedencia completada para un capítulo, con enlaces a las versiones guardadas | 📝 ficha (por desarrollar) |
-| 26 | [0741 · Proyecto humano+IA auditable](../classes/0741/README.md) | Obra breve con registro de procedencia, declaración de uso de IA, verificación de datos y auditoría | 📝 ficha (por desarrollar) |
+| 1 | [32.01 · IA y edición: panorama y vocabulario](../classes/32/01/README.md) | Glosario propio de quince términos con una definición simple y un ejemplo editorial de cada uno | 📝 ficha (por desarrollar) |
+| 2 | [32.02 · IA asistida vs generada](../classes/32/02/README.md) | Tabla que clasifica diez usos reales como asistencia o generación, con justificación | 📝 ficha (por desarrollar) |
+| 3 | [32.03 · Ideación con IA](../classes/32/03/README.md) | Sesión de ideación registrada con instrucciones, resultados, selección razonada y descartes | 📝 ficha (por desarrollar) |
+| 4 | [32.04 · Investigación con IA](../classes/32/04/README.md) | Informe que contrasta diez afirmaciones de una IA con fuentes primarias y señala las inexistentes | 📝 ficha (por desarrollar) |
+| 5 | [32.05 · Consistencia con IA](../classes/32/05/README.md) | Informe de consistencia de un texto largo con hallazgos confirmados y falsos positivos | 📝 ficha (por desarrollar) |
+| 6 | [32.06 · Análisis semántico con IA](../classes/32/06/README.md) | Mapa temático de un texto generado con IA y contrastado con una lectura humana | 📝 ficha (por desarrollar) |
+| 7 | [32.07 · Corrección asistida](../classes/32/07/README.md) | Corrección de una página con registro de cada sugerencia aceptada, rechazada y su motivo | 📝 ficha (por desarrollar) |
+| 8 | [32.08 · Edición asistida](../classes/32/08/README.md) | Informe de edición de un capítulo con sugerencias de IA evaluadas y decisión final justificada | 📝 ficha (por desarrollar) |
+| 9 | [32.09 · Alucinaciones y fact-checking](../classes/32/09/README.md) | Hoja de verificación de veinte datos generados con IA, con fuente y veredicto | 📝 ficha (por desarrollar) |
+| 10 | [32.10 · Traducción + revisión humana](../classes/32/10/README.md) | Flujo documentado de un capítulo traducido con borrador, cotejo, correcciones y declaración | 📝 ficha (por desarrollar) |
+| 11 | [32.11 · Imagen y portada con IA](../classes/32/11/README.md) | Brief de portada, tres opciones con y sin IA y comparación con criterios de derechos y calidad | 📝 ficha (por desarrollar) |
+| 12 | [32.12 · Voz sintética](../classes/32/12/README.md) | Prueba de un minuto de audio sintético evaluado con criterios y nota sobre consentimiento y declaración | 📝 ficha (por desarrollar) |
+| 13 | [32.13 · Marketing con IA](../classes/32/13/README.md) | Campaña breve con textos generados, revisados, corregidos y con registro de cambios | 📝 ficha (por desarrollar) |
+| 14 | [32.14 · Agentes editoriales](../classes/32/14/README.md) | Especificación de un agente con tarea, herramientas, permisos, límites y puntos de aprobación | 📝 ficha (por desarrollar) |
+| 15 | [32.15 · Pipeline multiagente + humano](../classes/32/15/README.md) | Diagrama de un pipeline con etapas, responsables, controles humanos y registro de cada paso | 📝 ficha (por desarrollar) |
+| 16 | [32.16 · Copyright, procedencia y privacidad](../classes/32/16/README.md) | Lista de verificación legal y de privacidad para un uso de IA con puntos que requieren asesoría | 📝 ficha (por desarrollar) |
+| 17 | [32.17 · Políticas de plataformas sobre IA](../classes/32/17/README.md) | Cuadro de políticas de tres plataformas con fecha de consulta, requisitos y acciones necesarias | 📝 ficha (por desarrollar) |
+| 18 | [32.18 · Humano vs IA vs humano+IA](../classes/32/18/README.md) | Experimento de tres variantes de una misma tarea con criterios, resultados y conclusión | 📝 ficha (por desarrollar) |
+| 19 | [32.19 · Auditoría de obra asistida](../classes/32/19/README.md) | Informe de auditoría de una obra asistida con hallazgos, riesgos y acciones correctivas | 📝 ficha (por desarrollar) |
+| 20 | [32.20 · Sesgos y representación en modelos](../classes/32/20/README.md) | Prueba con diez instrucciones comparables, resultados analizados y medidas de corrección editorial | 📝 ficha (por desarrollar) |
+| 21 | [32.21 · Datos de entrenamiento y licencias](../classes/32/21/README.md) | Cláusula modelo sobre IA para contratos de autoría, con notas para revisión legal | 📝 ficha (por desarrollar) |
+| 22 | [32.22 · Detección de texto generado: límites](../classes/32/22/README.md) | Prueba de un detector con textos humanos, generados y mixtos, con tasas de error y conclusión | 📝 ficha (por desarrollar) |
+| 23 | [32.23 · Evaluación y métricas de calidad editorial con IA](../classes/32/23/README.md) | Rúbrica con cinco criterios, muestra evaluada y resultados con límites de la medición | 📝 ficha (por desarrollar) |
+| 24 | [32.24 · Seguridad y confidencialidad de manuscritos](../classes/32/24/README.md) | Política de seguridad para manuscritos con niveles de sensibilidad, herramientas permitidas y responsables | 📝 ficha (por desarrollar) |
+| 25 | [32.25 · Registro de procedencia de intervenciones](../classes/32/25/README.md) | Hoja de registro de procedencia completada para un capítulo, con enlaces a las versiones guardadas | 📝 ficha (por desarrollar) |
+| 26 | [32.26 · Proyecto humano+IA auditable](../classes/32/26/README.md) | Obra breve con registro de procedencia, declaración de uso de IA, verificación de datos y auditoría | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -100,157 +100,157 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿De qué se habla cuando se habla de IA en edición? Se distinguen modelos de lenguaje, modelos de imagen, voz sintética y sistemas que combinan herramientas, y se definen términos como instrucción, modelo, alucinación y entrenamiento. Ejemplo: un modelo de lenguaje predice texto verosímil, no consulta una verdad. Cuesta separar lo que hace de lo que parece hacer. Se conecta con IA asistida vs generada y con Alucinaciones y fact-checking, y sirve de base al resto del bloque.
 
-**Evidencia:** Glosario propio de quince términos con una definición simple y un ejemplo editorial de cada uno · [Abrir la clase →](../classes/0716/README.md)
+**Evidencia:** Glosario propio de quince términos con una definición simple y un ejemplo editorial de cada uno · [Abrir la clase →](../classes/32/01/README.md)
 
 ### 02. IA asistida vs generada
 
 ¿Cuándo la IA ayuda y cuándo produce el texto? Asistir es corregir, sugerir o resumir sobre un texto humano; generar es producir contenido nuevo a partir de una instrucción. Ejemplo: pedir una lista de erratas es asistencia; pedir un capítulo es generación. Cuesta marcar el límite en los casos intermedios, como reescribir un párrafo. La distinción afecta a la autoría, a las políticas de plataformas y a la declaración. Se conecta con Copyright, procedencia y privacidad y con Políticas de plataformas sobre IA.
 
-**Evidencia:** Tabla que clasifica diez usos reales como asistencia o generación, con justificación · [Abrir la clase →](../classes/0717/README.md)
+**Evidencia:** Tabla que clasifica diez usos reales como asistencia o generación, con justificación · [Abrir la clase →](../classes/32/02/README.md)
 
 ### 03. Ideación con IA
 
 ¿Puede la IA ayudar a pensar una idea de libro? Sirve como interlocutor para explorar enfoques, públicos y estructuras, aunque tiende a proponer lo más habitual. Ejemplo: se pide una lista de ángulos para un ensayo sobre bibliotecas y se descartan los más comunes. Cuesta no confundir cantidad con originalidad ni adoptar ideas sin comprobar si ya existen. Se conecta con Oficio de escribir (parte 6), con Escritura avanzada y voz propia (parte 17) y con Registro de procedencia de intervenciones.
 
-**Evidencia:** Sesión de ideación registrada con instrucciones, resultados, selección razonada y descartes · [Abrir la clase →](../classes/0718/README.md)
+**Evidencia:** Sesión de ideación registrada con instrucciones, resultados, selección razonada y descartes · [Abrir la clase →](../classes/32/03/README.md)
 
 ### 04. Investigación con IA
 
 ¿Puede la IA ser una herramienta de investigación? Puede orientar, resumir y sugerir términos de búsqueda, pero no es fuente primaria y puede inventar referencias. Ejemplo: se le pide una bibliografía y varias obras no existen. Cuesta resistir la tentación de aceptar lo que suena plausible. Toda afirmación debe contrastarse con una fuente verificable. Se conecta con Investigación y documentación (parte 33), con Alucinaciones y fact-checking y con Bibliotecología, catalogación y preservación (parte 30).
 
-**Evidencia:** Informe que contrasta diez afirmaciones de una IA con fuentes primarias y señala las inexistentes · [Abrir la clase →](../classes/0719/README.md)
+**Evidencia:** Informe que contrasta diez afirmaciones de una IA con fuentes primarias y señala las inexistentes · [Abrir la clase →](../classes/32/04/README.md)
 
 ### 05. Consistencia con IA
 
 ¿Cómo ayuda la IA a mantener coherencia en un texto largo? Puede detectar variaciones de nombres, fechas, cronologías, ortografía de términos o saltos de tono. Ejemplo: señala que un personaje cambia de color de ojos en el capítulo doce. Cuesta que no detecte todo y que marque falsas alarmas. Se conecta con Corrección y edición profesional (parte 19), con Construcción integral de un libro (parte 20) y con Corrección asistida.
 
-**Evidencia:** Informe de consistencia de un texto largo con hallazgos confirmados y falsos positivos · [Abrir la clase →](../classes/0720/README.md)
+**Evidencia:** Informe de consistencia de un texto largo con hallazgos confirmados y falsos positivos · [Abrir la clase →](../classes/32/05/README.md)
 
 ### 06. Análisis semántico con IA
 
 ¿Qué se puede analizar del sentido de un texto con IA? Se pueden extraer temas, entidades, tono, estructura de argumentos o agrupar pasajes similares. Ejemplo: se agrupan los capítulos de un ensayo por temas y se detecta una repetición. Cuesta no tomar la agrupación como verdad, pues depende del modelo y la instrucción. Se conecta con Lectura crítica y comprensión (parte 5) y con Evaluación y métricas de calidad editorial con IA.
 
-**Evidencia:** Mapa temático de un texto generado con IA y contrastado con una lectura humana · [Abrir la clase →](../classes/0721/README.md)
+**Evidencia:** Mapa temático de un texto generado con IA y contrastado con una lectura humana · [Abrir la clase →](../classes/32/06/README.md)
 
 ### 07. Corrección asistida
 
 ¿Hasta dónde llega una corrección con IA? Detecta erratas, concordancias y puntuación, pero también puede cambiar el sentido, normalizar de más o dar por válida una norma que no es. Ejemplo: cambia una forma regional correcta por otra estándar. Cuesta decidir qué sugerencias aceptar. Se compara siempre con una norma consultada. Se conecta con Lengua: gramática, ortografía y puntuación (parte 3), con Corrección y edición profesional (parte 19) y con Consistencia con IA.
 
-**Evidencia:** Corrección de una página con registro de cada sugerencia aceptada, rechazada y su motivo · [Abrir la clase →](../classes/0722/README.md)
+**Evidencia:** Corrección de una página con registro de cada sugerencia aceptada, rechazada y su motivo · [Abrir la clase →](../classes/32/07/README.md)
 
 ### 08. Edición asistida
 
 ¿Qué papel tiene la IA en la edición de fondo? Puede resumir, señalar problemas de estructura o proponer reordenaciones, pero la decisión editorial sigue siendo humana. Ejemplo: sugiere mover un capítulo y la persona editora evalúa el efecto en el ritmo. Cuesta no ceder criterio ni homogeneizar la voz. Se conecta con Corrección y edición profesional (parte 19), con Construcción integral de un libro (parte 20) y con Edición asistida frente a Humano vs IA vs humano+IA.
 
-**Evidencia:** Informe de edición de un capítulo con sugerencias de IA evaluadas y decisión final justificada · [Abrir la clase →](../classes/0723/README.md)
+**Evidencia:** Informe de edición de un capítulo con sugerencias de IA evaluadas y decisión final justificada · [Abrir la clase →](../classes/32/08/README.md)
 
 ### 09. Alucinaciones y fact-checking
 
 ¿Por qué una IA afirma cosas falsas con seguridad? Porque genera texto verosímil y no comprueba hechos; puede inventar citas, datos y referencias. Ejemplo: atribuye una frase famosa a otra persona. Cuesta detectar errores en temas que no conoces. El fact-checking contrasta cada dato con fuentes primarias y deja registro. Se conecta con Periodismo (parte 11), con Investigación con IA y con Edición con verificación de datos en Artículos, ensayo y no ficción (parte 12).
 
-**Evidencia:** Hoja de verificación de veinte datos generados con IA, con fuente y veredicto · [Abrir la clase →](../classes/0724/README.md)
+**Evidencia:** Hoja de verificación de veinte datos generados con IA, con fuente y veredicto · [Abrir la clase →](../classes/32/09/README.md)
 
 ### 10. Traducción + revisión humana
 
 ¿Cómo se combina la traducción automática con una persona revisora? Se genera un borrador, se coteja con el original, se corrige y se aprueba. Ejemplo: un borrador omite una negación y el cotejo lo detecta. Cuesta mantener atención en textos que suenan bien. El flujo se documenta y se declara. Se conecta con Traducción con IA: límites y revisión humana y con Revisión de traducción y cotejo en la parte 31, y con Registro de procedencia de intervenciones.
 
-**Evidencia:** Flujo documentado de un capítulo traducido con borrador, cotejo, correcciones y declaración · [Abrir la clase →](../classes/0725/README.md)
+**Evidencia:** Flujo documentado de un capítulo traducido con borrador, cotejo, correcciones y declaración · [Abrir la clase →](../classes/32/10/README.md)
 
 ### 11. Imagen y portada con IA
 
 ¿Qué se debe considerar al usar imágenes generadas para una portada? Calidad, coherencia con el género, derechos, política de la plataforma y reacción del público. Ejemplo: una portada generada contiene detalles anatómicos erróneos que obligan a rehacerla. Cuesta saber qué derechos se obtienen y cómo afecta a ilustradoras e ilustradores. Se conecta con Tipografía, diseño y producción física (parte 25), con Copyright, procedencia y privacidad y con Políticas de plataformas sobre IA.
 
-**Evidencia:** Brief de portada, tres opciones con y sin IA y comparación con criterios de derechos y calidad · [Abrir la clase →](../classes/0726/README.md)
+**Evidencia:** Brief de portada, tres opciones con y sin IA y comparación con criterios de derechos y calidad · [Abrir la clase →](../classes/32/11/README.md)
 
 ### 12. Voz sintética
 
 ¿Cuándo es adecuado usar una voz generada para un audiolibro? Reduce costos y plazos, pero plantea cuestiones de calidad, interpretación, consentimiento de la voz original y condiciones de las plataformas. Ejemplo: una guía práctica funciona con voz sintética; una novela con muchos personajes pierde matices. Cuesta evaluar la interpretación. Se conecta con Audiolibro y oralidad (parte 35) y con Políticas de plataformas sobre IA.
 
-**Evidencia:** Prueba de un minuto de audio sintético evaluado con criterios y nota sobre consentimiento y declaración · [Abrir la clase →](../classes/0727/README.md)
+**Evidencia:** Prueba de un minuto de audio sintético evaluado con criterios y nota sobre consentimiento y declaración · [Abrir la clase →](../classes/32/12/README.md)
 
 ### 13. Marketing con IA
 
 ¿Qué ayuda ofrece la IA en la promoción de un libro? Puede redactar borradores de textos de ventas, publicaciones y correos, o segmentar mensajes. Ejemplo: genera diez titulares para un boletín y se elige uno tras revisarlo. Cuesta evitar el tono genérico, las promesas falsas y el uso de datos personales sin base. Se conecta con Marketing del libro y comunidad (parte 40) y con Sinopsis, texto de ventas y SEO en la parte 27.
 
-**Evidencia:** Campaña breve con textos generados, revisados, corregidos y con registro de cambios · [Abrir la clase →](../classes/0728/README.md)
+**Evidencia:** Campaña breve con textos generados, revisados, corregidos y con registro de cambios · [Abrir la clase →](../classes/32/13/README.md)
 
 ### 14. Agentes editoriales
 
 ¿Qué es un agente de IA y qué tareas editoriales podría asumir? Es un sistema que encadena pasos con herramientas, por ejemplo buscar datos, revisar un archivo y producir un informe, con distinto grado de autonomía. Ejemplo: un agente comprueba que cada ISBN de una lista sea válido y avisa de errores. Cuesta definir qué se le permite hacer sin supervisión. Se conecta con Pipeline multiagente + humano y con Seguridad y confidencialidad de manuscritos.
 
-**Evidencia:** Especificación de un agente con tarea, herramientas, permisos, límites y puntos de aprobación · [Abrir la clase →](../classes/0729/README.md)
+**Evidencia:** Especificación de un agente con tarea, herramientas, permisos, límites y puntos de aprobación · [Abrir la clase →](../classes/32/14/README.md)
 
 ### 15. Pipeline multiagente + humano
 
 ¿Cómo se organizan varias herramientas y personas en un flujo? Se define cada etapa, quién la hace, qué entra y sale, y dónde interviene una persona con poder de rechazo. Ejemplo: borrador, verificación, corrección y revisión final, con registro en cada paso. Cuesta evitar la dilución de responsabilidad. Debe haber una persona que firma el resultado. Se conecta con Agentes editoriales, con Auditoría de obra asistida y con Registro de procedencia de intervenciones.
 
-**Evidencia:** Diagrama de un pipeline con etapas, responsables, controles humanos y registro de cada paso · [Abrir la clase →](../classes/0730/README.md)
+**Evidencia:** Diagrama de un pipeline con etapas, responsables, controles humanos y registro de cada paso · [Abrir la clase →](../classes/32/15/README.md)
 
 ### 16. Copyright, procedencia y privacidad
 
 ¿Qué riesgos legales trae el uso de IA? Intervienen derechos sobre el material de partida, la protección de lo generado, el origen de los datos de entrenamiento y los datos personales en las instrucciones. Ejemplo: subir un manuscrito ajeno a un servicio sin permiso puede violar un contrato. Cuesta que el marco legal difiere por país y cambia; no es asesoría legal. Se conecta con Propiedad intelectual y derechos (parte 36) y con Datos de entrenamiento y licencias.
 
-**Evidencia:** Lista de verificación legal y de privacidad para un uso de IA con puntos que requieren asesoría · [Abrir la clase →](../classes/0731/README.md)
+**Evidencia:** Lista de verificación legal y de privacidad para un uso de IA con puntos que requieren asesoría · [Abrir la clase →](../classes/32/16/README.md)
 
 ### 17. Políticas de plataformas sobre IA
 
 ¿Qué piden las plataformas de venta y publicación respecto a la IA? Muchas exigen declarar contenido generado, limitan ciertos usos y cambian sus reglas con frecuencia. Ejemplo: una plataforma pide indicar si el texto o las imágenes fueron generados y distingue de la asistencia. Cuesta mantenerse actualizado. Hay que verificar la política vigente antes de cada publicación. Se conecta con IA asistida vs generada y con Metadatos para plataformas de autopublicación en la parte 27.
 
-**Evidencia:** Cuadro de políticas de tres plataformas con fecha de consulta, requisitos y acciones necesarias · [Abrir la clase →](../classes/0732/README.md)
+**Evidencia:** Cuadro de políticas de tres plataformas con fecha de consulta, requisitos y acciones necesarias · [Abrir la clase →](../classes/32/17/README.md)
 
 ### 18. Humano vs IA vs humano+IA
 
 ¿Cómo saber si una tarea rinde más con una persona, con IA o con ambas? Se compara calidad, tiempo, costo y riesgo con un criterio definido de antemano. Ejemplo: la corrección de erratas mejora con ayuda de IA, pero el juicio sobre la voz del autor se mantiene humano. Cuesta medir con justicia sin dar ventaja a una opción. Se conecta con Evaluación y métricas de calidad editorial con IA y con Auditoría de obra asistida.
 
-**Evidencia:** Experimento de tres variantes de una misma tarea con criterios, resultados y conclusión · [Abrir la clase →](../classes/0733/README.md)
+**Evidencia:** Experimento de tres variantes de una misma tarea con criterios, resultados y conclusión · [Abrir la clase →](../classes/32/18/README.md)
 
 ### 19. Auditoría de obra asistida
 
 ¿Cómo se revisa una obra en cuyo proceso intervino la IA? Se reconstruye qué parte se hizo con ayuda, se contrastan datos y citas, se evalúan sesgos y derechos y se verifica la declaración. Ejemplo: se compara el registro de instrucciones con el texto final y se halla un párrafo sin revisar. Cuesta auditar sin un registro previo. Se conecta con Registro de procedencia de intervenciones y con Alucinaciones y fact-checking.
 
-**Evidencia:** Informe de auditoría de una obra asistida con hallazgos, riesgos y acciones correctivas · [Abrir la clase →](../classes/0734/README.md)
+**Evidencia:** Informe de auditoría de una obra asistida con hallazgos, riesgos y acciones correctivas · [Abrir la clase →](../classes/32/19/README.md)
 
 ### 20. Sesgos y representación en modelos
 
 ¿Por qué los modelos reproducen estereotipos? Aprenden de datos que reflejan desequilibrios de época, idioma y región, y los reproducen al generar. Ejemplo: un modelo asigna profesiones según el género en un cuento. Cuesta detectar sesgos sutiles y corregirlos sin caer en otra simplificación. Se conecta con Ética, sostenibilidad y responsabilidad editorial (parte 48) y con Datos de entrenamiento y licencias.
 
-**Evidencia:** Prueba con diez instrucciones comparables, resultados analizados y medidas de corrección editorial · [Abrir la clase →](../classes/0735/README.md)
+**Evidencia:** Prueba con diez instrucciones comparables, resultados analizados y medidas de corrección editorial · [Abrir la clase →](../classes/32/20/README.md)
 
 ### 21. Datos de entrenamiento y licencias
 
 ¿Con qué se entrenan los modelos y qué relación tiene con los derechos de autoría? Se entrenan con grandes colecciones de textos e imágenes; la legalidad y las compensaciones están en discusión y varían por país. Ejemplo: una editorial decide si permite o prohíbe en sus contratos el uso de sus libros para entrenar. Cuesta seguir un panorama que cambia. Se conecta con Propiedad intelectual y derechos (parte 36) y con Copyright, procedencia y privacidad.
 
-**Evidencia:** Cláusula modelo sobre IA para contratos de autoría, con notas para revisión legal · [Abrir la clase →](../classes/0736/README.md)
+**Evidencia:** Cláusula modelo sobre IA para contratos de autoría, con notas para revisión legal · [Abrir la clase →](../classes/32/21/README.md)
 
 ### 22. Detección de texto generado: límites
 
 ¿Se puede saber con certeza si un texto fue generado por IA? Los detectores dan probabilidades, fallan con falsos positivos y negativos y pueden perjudicar a quien escribe en un segundo idioma. Ejemplo: un texto humano marcado como generado. Cuesta no usar un detector como prueba. La mejor evidencia es un registro de proceso. Se conecta con Registro de procedencia de intervenciones y con Ética, sostenibilidad y responsabilidad editorial (parte 48).
 
-**Evidencia:** Prueba de un detector con textos humanos, generados y mixtos, con tasas de error y conclusión · [Abrir la clase →](../classes/0737/README.md)
+**Evidencia:** Prueba de un detector con textos humanos, generados y mixtos, con tasas de error y conclusión · [Abrir la clase →](../classes/32/22/README.md)
 
 ### 23. Evaluación y métricas de calidad editorial con IA
 
 ¿Cómo se mide si el resultado asistido por IA es bueno? Se definen criterios (exactitud, claridad, coherencia, estilo, costo, tiempo) y se aplican con una muestra y revisión humana. Ejemplo: se mide el porcentaje de erratas detectadas y el de falsos avisos. Cuesta evitar métricas que parecen precisas pero no miden lo importante. Se conecta con Humano vs IA vs humano+IA y con Calidad de metadatos y auditoría en la parte 27.
 
-**Evidencia:** Rúbrica con cinco criterios, muestra evaluada y resultados con límites de la medición · [Abrir la clase →](../classes/0738/README.md)
+**Evidencia:** Rúbrica con cinco criterios, muestra evaluada y resultados con límites de la medición · [Abrir la clase →](../classes/32/23/README.md)
 
 ### 24. Seguridad y confidencialidad de manuscritos
 
 ¿Qué riesgo corre un manuscrito inédito al pasar por una herramienta externa? Puede almacenarse, usarse para mejorar el servicio o filtrarse. Ejemplo: una editorial prohíbe subir originales a servicios públicos y usa un entorno con condiciones contractuales. Cuesta equilibrar comodidad y protección. Se conecta con Copyright, procedencia y privacidad, con Agentes editoriales y con La editorial como empresa (parte 37).
 
-**Evidencia:** Política de seguridad para manuscritos con niveles de sensibilidad, herramientas permitidas y responsables · [Abrir la clase →](../classes/0739/README.md)
+**Evidencia:** Política de seguridad para manuscritos con niveles de sensibilidad, herramientas permitidas y responsables · [Abrir la clase →](../classes/32/24/README.md)
 
 ### 25. Registro de procedencia de intervenciones
 
 ¿Cómo se deja constancia de qué hizo la IA y qué hizo una persona? Se anota fecha, herramienta y versión, instrucción, resultado, revisión humana y decisión final. Ejemplo: una hoja de registro vinculada a cada capítulo. Cuesta mantener el hábito durante todo el proceso. Es la base de la auditoría y de la declaración, y se apoya en la plantilla de declaración de uso de IA del repositorio. Se conecta con Auditoría de obra asistida y con Pipeline multiagente + humano.
 
-**Evidencia:** Hoja de registro de procedencia completada para un capítulo, con enlaces a las versiones guardadas · [Abrir la clase →](../classes/0740/README.md)
+**Evidencia:** Hoja de registro de procedencia completada para un capítulo, con enlaces a las versiones guardadas · [Abrir la clase →](../classes/32/25/README.md)
 
 ### 26. Proyecto humano+IA auditable
 
 Se entrega una obra breve o una sección de un libro producida con un flujo humano más IA: plan de uso, registro de procedencia, verificación de datos, declaración de uso, evaluación de calidad y auditoría final. Criterio de aceptación: una persona externa puede reconstruir qué hizo cada parte, los datos están verificados y los riesgos legales y de confidencialidad quedaron tratados. Cuesta mantener el registro. Integra desde IA asistida vs generada hasta Seguridad y confidencialidad de manuscritos.
 
-**Evidencia:** Obra breve con registro de procedencia, declaración de uso de IA, verificación de datos y auditoría · [Abrir la clase →](../classes/0741/README.md)
+**Evidencia:** Obra breve con registro de procedencia, declaración de uso de IA, verificación de datos y auditoría · [Abrir la clase →](../classes/32/26/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

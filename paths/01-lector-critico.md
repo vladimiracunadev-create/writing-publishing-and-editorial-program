@@ -12,11 +12,11 @@ lectura, escucha, comprensión, inferencia, crítica, canon, reseña, club de le
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 01 · Fundamentos de lectura y escucha](../partes/01-fundamentos-de-lectura-y-escucha.md) · clases 0001–0014
-- [Parte 05 · Lectura crítica y comprensión](../partes/05-lectura-critica-y-comprension.md) · clases 0077–0098
-- [Parte 13 · Autores, obras y escuelas](../partes/13-autores-obras-y-escuelas.md) · clases 0270–0302
-- [Parte 14 · Literatura mundial y tradiciones](../partes/14-literatura-mundial-y-tradiciones.md) · clases 0303–0334
-- [Parte 43 · Crítica y teoría literaria](../partes/43-critica-y-teoria-literaria.md) · clases 0946–0963
+- [Parte 01 · Fundamentos de lectura y escucha](../partes/01-fundamentos-de-lectura-y-escucha.md) · clases 01.01–01.14
+- [Parte 05 · Lectura crítica y comprensión](../partes/05-lectura-critica-y-comprension.md) · clases 05.01–05.22
+- [Parte 13 · Autores, obras y escuelas](../partes/13-autores-obras-y-escuelas.md) · clases 13.01–13.33
+- [Parte 14 · Literatura mundial y tradiciones](../partes/14-literatura-mundial-y-tradiciones.md) · clases 14.01–14.32
+- [Parte 43 · Crítica y teoría literaria](../partes/43-critica-y-teoria-literaria.md) · clases 43.01–43.18
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -44,68 +44,68 @@ Cinco etapas secuenciales: cada una cierra con una evidencia que alimenta el pro
 
 ### Etapa 1 — Lectura como práctica
 **Partes:** [Parte 01 · Fundamentos de lectura y escucha](../partes/01-fundamentos-de-lectura-y-escucha.md) — 8 clases del itinerario (≈ 16 h).
-- [0001 · Qué es leer: decodificar, comprender, interpretar](../classes/0001/README.md)
-- [0003 · Lectura lenta, lectura rápida y relectura](../classes/0003/README.md)
-- [0004 · Tipos de lector: curioso, estudiante, crítico, profesional](../classes/0004/README.md)
-- [0007 · Anotar, subrayar y registrar lo leído](../classes/0007/README.md)
-- [0009 · Lectura en pantalla, papel y audio](../classes/0009/README.md)
-- [0012 · Bitácora de lectura y ficha de obra](../classes/0012/README.md)
-- [0013 · Desmontar un texto: estructura, voz y propósito](../classes/0013/README.md)
-- [0014 · Proyecto: diagnóstico personal de lector](../classes/0014/README.md)
+- [01.01 · Qué es leer: decodificar, comprender, interpretar](../classes/01/01/README.md)
+- [01.03 · Lectura lenta, lectura rápida y relectura](../classes/01/03/README.md)
+- [01.04 · Tipos de lector: curioso, estudiante, crítico, profesional](../classes/01/04/README.md)
+- [01.07 · Anotar, subrayar y registrar lo leído](../classes/01/07/README.md)
+- [01.09 · Lectura en pantalla, papel y audio](../classes/01/09/README.md)
+- [01.12 · Bitácora de lectura y ficha de obra](../classes/01/12/README.md)
+- [01.13 · Desmontar un texto: estructura, voz y propósito](../classes/01/13/README.md)
+- [01.14 · Proyecto: diagnóstico personal de lector](../classes/01/14/README.md)
 
-**Evidencia al cerrar la etapa:** Bitácora de lectura con al menos cuatro textos de géneros distintos y diagnóstico personal de lector (clase 0014).
+**Evidencia al cerrar la etapa:** Bitácora de lectura con al menos cuatro textos de géneros distintos y diagnóstico personal de lector (clase 01.14).
 
 ### Etapa 2 — Comprensión y lectura crítica
 **Partes:** [Parte 05 · Lectura crítica y comprensión](../partes/05-lectura-critica-y-comprension.md) — 8 clases del itinerario (≈ 16 h).
-- [0077 · Niveles de comprensión: literal, inferencial, crítico](../classes/0077/README.md)
-- [0078 · Idea principal, tesis y argumentos](../classes/0078/README.md)
-- [0079 · Inferencias y supuestos implícitos](../classes/0079/README.md)
-- [0083 · Detectar sesgos y posicionamiento del autor](../classes/0083/README.md)
-- [0084 · Falacias y razonamiento defectuoso](../classes/0084/README.md)
-- [0085 · Evaluar fuentes y su fiabilidad](../classes/0085/README.md)
-- [0086 · Desinformación, noticias falsas y verificación](../classes/0086/README.md)
-- [0089 · Lectura de paratextos: prólogos, notas y epígrafes](../classes/0089/README.md)
+- [05.01 · Niveles de comprensión: literal, inferencial, crítico](../classes/05/01/README.md)
+- [05.02 · Idea principal, tesis y argumentos](../classes/05/02/README.md)
+- [05.03 · Inferencias y supuestos implícitos](../classes/05/03/README.md)
+- [05.07 · Detectar sesgos y posicionamiento del autor](../classes/05/07/README.md)
+- [05.08 · Falacias y razonamiento defectuoso](../classes/05/08/README.md)
+- [05.09 · Evaluar fuentes y su fiabilidad](../classes/05/09/README.md)
+- [05.10 · Desinformación, noticias falsas y verificación](../classes/05/10/README.md)
+- [05.13 · Lectura de paratextos: prólogos, notas y epígrafes](../classes/05/13/README.md)
 
 **Evidencia al cerrar la etapa:** Análisis argumentativo de un texto de opinión: tesis, supuestos, falacias y evaluación de fuentes, con paratextos leídos.
 
 ### Etapa 3 — Lectura profesional y mediación
 **Partes:** [Parte 05 · Lectura crítica y comprensión](../partes/05-lectura-critica-y-comprension.md) — 8 clases del itinerario (≈ 16 h).
-- [0090 · Lectura comparada de dos obras](../classes/0090/README.md)
-- [0091 · Resumen, síntesis y reseña breve](../classes/0091/README.md)
-- [0092 · Ficha de lectura profesional](../classes/0092/README.md)
-- [0093 · Club de lectura y discusión guiada](../classes/0093/README.md)
-- [0094 · Lectura de manuscritos ajenos](../classes/0094/README.md)
-- [0096 · Lectura de informes de lectura editorial](../classes/0096/README.md)
-- [0097 · Proyecto: dossier de lectura crítica](../classes/0097/README.md)
-- [0098 · Evaluación: comprensión crítica](../classes/0098/README.md)
+- [05.14 · Lectura comparada de dos obras](../classes/05/14/README.md)
+- [05.15 · Resumen, síntesis y reseña breve](../classes/05/15/README.md)
+- [05.16 · Ficha de lectura profesional](../classes/05/16/README.md)
+- [05.17 · Club de lectura y discusión guiada](../classes/05/17/README.md)
+- [05.18 · Lectura de manuscritos ajenos](../classes/05/18/README.md)
+- [05.20 · Lectura de informes de lectura editorial](../classes/05/20/README.md)
+- [05.21 · Proyecto: dossier de lectura crítica](../classes/05/21/README.md)
+- [05.22 · Evaluación: comprensión crítica](../classes/05/22/README.md)
 
 **Evidencia al cerrar la etapa:** Dossier de lectura crítica: ficha profesional, lectura comparada, informe de lectura sobre un manuscrito de práctica y guion de club de lectura.
 
 ### Etapa 4 — Canon, autores y tradiciones
 **Partes:** [Parte 13 · Autores, obras y escuelas](../partes/13-autores-obras-y-escuelas.md) · [Parte 14 · Literatura mundial y tradiciones](../partes/14-literatura-mundial-y-tradiciones.md) — 8 clases del itinerario (≈ 16 h).
-- [0270 · Cómo estudiar a un autor sin copiarlo](../classes/0270/README.md)
-- [0271 · Canon, canonicidad y debates sobre el canon](../classes/0271/README.md)
-- [0277 · Boom latinoamericano](../classes/0277/README.md)
-- [0284 · Gabriela Mistral](../classes/0284/README.md)
-- [0294 · Narrativa chilena actual](../classes/0294/README.md)
-- [0295 · Literatura de pueblos originarios](../classes/0295/README.md)
-- [0321 · Literatura poscolonial](../classes/0321/README.md)
-- [0331 · Traducción y circulación de la literatura mundial](../classes/0331/README.md)
+- [13.01 · Cómo estudiar a un autor sin copiarlo](../classes/13/01/README.md)
+- [13.02 · Canon, canonicidad y debates sobre el canon](../classes/13/02/README.md)
+- [13.08 · Boom latinoamericano](../classes/13/08/README.md)
+- [13.15 · Gabriela Mistral](../classes/13/15/README.md)
+- [13.25 · Narrativa chilena actual](../classes/13/25/README.md)
+- [13.26 · Literatura de pueblos originarios](../classes/13/26/README.md)
+- [14.19 · Literatura poscolonial](../classes/14/19/README.md)
+- [14.29 · Traducción y circulación de la literatura mundial](../classes/14/29/README.md)
 
 **Evidencia al cerrar la etapa:** Ficha de autor y ficha de obra según el [atlas](../atlas/AUTORES.md), más un mapa breve de dos tradiciones.
 
 ### Etapa 5 — Crítica y teoría literaria
 **Partes:** [Parte 43 · Crítica y teoría literaria](../partes/43-critica-y-teoria-literaria.md) — 8 clases del itinerario (≈ 16 h).
-- [0946 · Qué es la crítica literaria](../classes/0946/README.md)
-- [0947 · Teoría literaria: panorama](../classes/0947/README.md)
-- [0949 · Narratología](../classes/0949/README.md)
-- [0951 · Hermenéutica y recepción](../classes/0951/README.md)
-- [0954 · Feminismo y estudios de género](../classes/0954/README.md)
-- [0957 · Literatura comparada](../classes/0957/README.md)
-- [0961 · Escribir una reseña](../classes/0961/README.md)
-- [0963 · Proyecto: lectura crítica de una obra con marco teórico](../classes/0963/README.md)
+- [43.01 · Qué es la crítica literaria](../classes/43/01/README.md)
+- [43.02 · Teoría literaria: panorama](../classes/43/02/README.md)
+- [43.04 · Narratología](../classes/43/04/README.md)
+- [43.06 · Hermenéutica y recepción](../classes/43/06/README.md)
+- [43.09 · Feminismo y estudios de género](../classes/43/09/README.md)
+- [43.12 · Literatura comparada](../classes/43/12/README.md)
+- [43.16 · Escribir una reseña](../classes/43/16/README.md)
+- [43.18 · Proyecto: lectura crítica de una obra con marco teórico](../classes/43/18/README.md)
 
-**Evidencia al cerrar la etapa:** Reseña publicable y lectura crítica de una obra con marco teórico explícito (proyecto 0963).
+**Evidencia al cerrar la etapa:** Reseña publicable y lectura crítica de una obra con marco teórico explícito (proyecto 43.18).
 
 ## 🧪 Proyectos y evidencia
 

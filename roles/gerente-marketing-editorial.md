@@ -82,24 +82,24 @@ En editoriales grandes dirige un equipo con prensa, redes, contenidos y alianzas
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 40 · Marketing del libro y comunidad](../classes/0880/README.md)**
-  - [0880 · Marketing editorial: principios](../classes/0880/README.md)
-  - [0881 · Público objetivo y posicionamiento](../classes/0881/README.md)
-  - [0884 · Dossier de prensa y nota de prensa](../classes/0884/README.md)
-  - [0886 · Lanzamiento: calendario y plan](../classes/0886/README.md)
-  - [0903 · Ética del marketing: reseñas falsas y manipulación](../classes/0903/README.md)
-  - [0905 · Proyecto: plan de marketing de lanzamiento](../classes/0905/README.md)
-- **[Parte 34 · Psicología del lector](../classes/0760/README.md)**
-  - [0768 · Decisión de compra: portada, título y sinopsis](../classes/0768/README.md)
-  - [0769 · Gustos, identidad y comunidad lectora](../classes/0769/README.md)
-  - [0775 · Perfil de lector: personas objetivo](../classes/0775/README.md)
-  - [0776 · Pruebas con lectores y grupos de enfoque](../classes/0776/README.md)
-  - [0777 · Proyecto: estudio de lector para un título](../classes/0777/README.md)
-- **[Parte 42 · Datos, analítica y economía editorial](../classes/0928/README.md)**
-  - [0934 · Analítica web y de campañas](../classes/0934/README.md)
-  - [0936 · Visualización de datos editoriales](../classes/0936/README.md)
-  - [0944 · Ética y privacidad de datos](../classes/0944/README.md)
-  - [0945 · Proyecto: informe de analítica de un catálogo](../classes/0945/README.md)
+- **[Parte 40 · Marketing del libro y comunidad](../classes/40/01/README.md)**
+  - [40.01 · Marketing editorial: principios](../classes/40/01/README.md)
+  - [40.02 · Público objetivo y posicionamiento](../classes/40/02/README.md)
+  - [40.05 · Dossier de prensa y nota de prensa](../classes/40/05/README.md)
+  - [40.07 · Lanzamiento: calendario y plan](../classes/40/07/README.md)
+  - [40.24 · Ética del marketing: reseñas falsas y manipulación](../classes/40/24/README.md)
+  - [40.26 · Proyecto: plan de marketing de lanzamiento](../classes/40/26/README.md)
+- **[Parte 34 · Psicología del lector](../classes/34/01/README.md)**
+  - [34.09 · Decisión de compra: portada, título y sinopsis](../classes/34/09/README.md)
+  - [34.10 · Gustos, identidad y comunidad lectora](../classes/34/10/README.md)
+  - [34.16 · Perfil de lector: personas objetivo](../classes/34/16/README.md)
+  - [34.17 · Pruebas con lectores y grupos de enfoque](../classes/34/17/README.md)
+  - [34.18 · Proyecto: estudio de lector para un título](../classes/34/18/README.md)
+- **[Parte 42 · Datos, analítica y economía editorial](../classes/42/01/README.md)**
+  - [42.07 · Analítica web y de campañas](../classes/42/07/README.md)
+  - [42.09 · Visualización de datos editoriales](../classes/42/09/README.md)
+  - [42.17 · Ética y privacidad de datos](../classes/42/17/README.md)
+  - [42.18 · Proyecto: informe de analítica de un catálogo](../classes/42/18/README.md)
 
 ## 📈 Progresión de carrera
 

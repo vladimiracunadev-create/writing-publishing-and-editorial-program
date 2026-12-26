@@ -12,12 +12,12 @@ adquisiciones, desarrollo, línea, colección, contrato, producción, catálogo
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md) · clases 0399–0434
-- [Parte 20 · Construcción integral de un libro](../partes/20-construccion-integral-de-un-libro.md) · clases 0435–0457
-- [Parte 21 · Editorial tradicional y cargos](../partes/21-editorial-tradicional-y-cargos.md) · clases 0458–0485
-- [Parte 37 · La editorial como empresa](../partes/37-la-editorial-como-empresa.md) · clases 0818–0841
-- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · clases 0796–0817
-- [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md) · clases 0606–0627
+- [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md) · clases 19.01–19.36
+- [Parte 20 · Construcción integral de un libro](../partes/20-construccion-integral-de-un-libro.md) · clases 20.01–20.23
+- [Parte 21 · Editorial tradicional y cargos](../partes/21-editorial-tradicional-y-cargos.md) · clases 21.01–21.28
+- [Parte 37 · La editorial como empresa](../partes/37-la-editorial-como-empresa.md) · clases 37.01–37.24
+- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · clases 36.01–36.22
+- [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md) · clases 27.01–27.22
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -45,79 +45,79 @@ Seis etapas que replican el ciclo del editor: leer, editar, construir el objeto,
 
 ### Etapa 1 — Qué es editar
 **Partes:** [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md) — 8 clases del itinerario (≈ 16 h).
-- [0399 · Qué es editar: tipos de edición](../classes/0399/README.md)
-- [0400 · Edición de desarrollo](../classes/0400/README.md)
-- [0401 · Edición de estructura](../classes/0401/README.md)
-- [0402 · Edición de línea](../classes/0402/README.md)
-- [0403 · Corrección de estilo](../classes/0403/README.md)
-- [0407 · Lectura beta y lectura de dictamen](../classes/0407/README.md)
-- [0408 · Informe de lectura editorial](../classes/0408/README.md)
-- [0409 · Informe de edición para el autor](../classes/0409/README.md)
+- [19.01 · Qué es editar: tipos de edición](../classes/19/01/README.md)
+- [19.02 · Edición de desarrollo](../classes/19/02/README.md)
+- [19.03 · Edición de estructura](../classes/19/03/README.md)
+- [19.04 · Edición de línea](../classes/19/04/README.md)
+- [19.05 · Corrección de estilo](../classes/19/05/README.md)
+- [19.09 · Lectura beta y lectura de dictamen](../classes/19/09/README.md)
+- [19.10 · Informe de lectura editorial](../classes/19/10/README.md)
+- [19.11 · Informe de edición para el autor](../classes/19/11/README.md)
 
 **Evidencia al cerrar la etapa:** Dictamen de un manuscrito de práctica y un informe de edición para el autor de ese texto.
 
 ### Etapa 2 — Edición del manuscrito
 **Partes:** [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md) — 8 clases del itinerario (≈ 16 h).
-- [0413 · Consistencia: nombres, cronología, datos](../classes/0413/README.md)
-- [0414 · Verificación de datos y citas](../classes/0414/README.md)
-- [0415 · Uso de la hoja de estilo editorial](../classes/0415/README.md)
-- [0425 · Corrección en lengua inclusiva y sensible](../classes/0425/README.md)
-- [0426 · Cómo negociar cambios con el autor](../classes/0426/README.md)
-- [0432 · Errores graves: riesgos legales y de integridad](../classes/0432/README.md)
-- [0433 · Simulador: corregir un manuscrito con errores sembrados](../classes/0433/README.md)
-- [0434 · Proyecto: informe de edición completo](../classes/0434/README.md)
+- [19.15 · Consistencia: nombres, cronología, datos](../classes/19/15/README.md)
+- [19.16 · Verificación de datos y citas](../classes/19/16/README.md)
+- [19.17 · Uso de la hoja de estilo editorial](../classes/19/17/README.md)
+- [19.27 · Corrección en lengua inclusiva y sensible](../classes/19/27/README.md)
+- [19.31 · Cómo negociar cambios con el autor](../classes/19/31/README.md)
+- [19.34 · Errores graves: riesgos legales y de integridad](../classes/19/34/README.md)
+- [19.35 · Simulador: corregir un manuscrito con errores sembrados](../classes/19/35/README.md)
+- [19.36 · Proyecto: informe de edición completo](../classes/19/36/README.md)
 
-**Evidencia al cerrar la etapa:** Simulador de manuscrito con errores (0433) e informe de edición completo (0434).
+**Evidencia al cerrar la etapa:** Simulador de manuscrito con errores (19.35) e informe de edición completo (19.36).
 
 ### Etapa 3 — El libro como objeto
 **Partes:** [Parte 20 · Construcción integral de un libro](../partes/20-construccion-integral-de-un-libro.md) — 8 clases del itinerario (≈ 16 h).
-- [0435 · Anatomía del libro: partes y paratextos](../classes/0435/README.md)
-- [0437 · Estructura de un libro de ficción](../classes/0437/README.md)
-- [0438 · Estructura de un libro de no ficción](../classes/0438/README.md)
-- [0439 · Portada, contraportada y solapas](../classes/0439/README.md)
-- [0449 · Cubierta: briefing con el diseñador](../classes/0449/README.md)
-- [0453 · Ficha del libro y metadatos](../classes/0453/README.md)
-- [0456 · Lista de verificación final antes de publicar](../classes/0456/README.md)
-- [0457 · Proyecto: maqueta completa de un libro](../classes/0457/README.md)
+- [20.01 · Anatomía del libro: partes y paratextos](../classes/20/01/README.md)
+- [20.03 · Estructura de un libro de ficción](../classes/20/03/README.md)
+- [20.04 · Estructura de un libro de no ficción](../classes/20/04/README.md)
+- [20.05 · Portada, contraportada y solapas](../classes/20/05/README.md)
+- [20.15 · Cubierta: briefing con el diseñador](../classes/20/15/README.md)
+- [20.19 · Ficha del libro y metadatos](../classes/20/19/README.md)
+- [20.22 · Lista de verificación final antes de publicar](../classes/20/22/README.md)
+- [20.23 · Proyecto: maqueta completa de un libro](../classes/20/23/README.md)
 
 **Evidencia al cerrar la etapa:** Dossier de producción y lista de verificación final de un libro de práctica.
 
 ### Etapa 4 — La editorial y sus cargos
 **Partes:** [Parte 21 · Editorial tradicional y cargos](../partes/21-editorial-tradicional-y-cargos.md) — 8 clases del itinerario (≈ 16 h).
-- [0458 · Panorama de la industria editorial](../classes/0458/README.md)
-- [0460 · Organigrama editorial](../classes/0460/README.md)
-- [0461 · Editor/a y director/a editorial](../classes/0461/README.md)
-- [0462 · Editor de adquisiciones y comité de lectura](../classes/0462/README.md)
-- [0476 · Líneas y colecciones editoriales](../classes/0476/README.md)
-- [0477 · Catálogo: planificación y rotación](../classes/0477/README.md)
-- [0478 · Recepción de manuscritos y comité](../classes/0478/README.md)
-- [0485 · Proyecto: plan de colección editorial](../classes/0485/README.md)
+- [21.01 · Panorama de la industria editorial](../classes/21/01/README.md)
+- [21.03 · Organigrama editorial](../classes/21/03/README.md)
+- [21.04 · Editor/a y director/a editorial](../classes/21/04/README.md)
+- [21.05 · Editor de adquisiciones y comité de lectura](../classes/21/05/README.md)
+- [21.19 · Líneas y colecciones editoriales](../classes/21/19/README.md)
+- [21.20 · Catálogo: planificación y rotación](../classes/21/20/README.md)
+- [21.21 · Recepción de manuscritos y comité](../classes/21/21/README.md)
+- [21.28 · Proyecto: plan de colección editorial](../classes/21/28/README.md)
 
-**Evidencia al cerrar la etapa:** Plan de colección editorial (proyecto 0485) con líneas, criterios de selección y calendario.
+**Evidencia al cerrar la etapa:** Plan de colección editorial (proyecto 21.28) con líneas, criterios de selección y calendario.
 
 ### Etapa 5 — Contratos, derechos y regalías
 **Partes:** [Parte 21 · Editorial tradicional y cargos](../partes/21-editorial-tradicional-y-cargos.md) · [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) — 8 clases del itinerario (≈ 16 h).
-- [0479 · Contrato de edición](../classes/0479/README.md)
-- [0480 · Anticipos, regalías y liquidaciones](../classes/0480/README.md)
-- [0482 · Edición de colecciones y series](../classes/0482/README.md)
-- [0483 · Edición de coediciones](../classes/0483/README.md)
-- [0796 · Derecho de autor: principios](../classes/0796/README.md)
-- [0797 · Derechos morales y patrimoniales](../classes/0797/README.md)
-- [0801 · Contrato de edición: cláusulas](../classes/0801/README.md)
-- [0802 · Cesión, licencia y reversión de derechos](../classes/0802/README.md)
+- [21.22 · Contrato de edición](../classes/21/22/README.md)
+- [21.23 · Anticipos, regalías y liquidaciones](../classes/21/23/README.md)
+- [21.25 · Edición de colecciones y series](../classes/21/25/README.md)
+- [21.26 · Edición de coediciones](../classes/21/26/README.md)
+- [36.01 · Derecho de autor: principios](../classes/36/01/README.md)
+- [36.02 · Derechos morales y patrimoniales](../classes/36/02/README.md)
+- [36.06 · Contrato de edición: cláusulas](../classes/36/06/README.md)
+- [36.07 · Cesión, licencia y reversión de derechos](../classes/36/07/README.md)
 
 **Evidencia al cerrar la etapa:** Matriz de derechos de un título y resumen comentado de un contrato de edición modelo.
 
 ### Etapa 6 — Economía y metadatos del título
 **Partes:** [Parte 37 · La editorial como empresa](../partes/37-la-editorial-como-empresa.md) · [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md) — 8 clases del itinerario (≈ 16 h).
-- [0820 · Selección de títulos y análisis de viabilidad](../classes/0820/README.md)
-- [0821 · Costos de producción de un libro](../classes/0821/README.md)
-- [0822 · Precio de venta y márgenes](../classes/0822/README.md)
-- [0823 · Punto de equilibrio y tirada](../classes/0823/README.md)
-- [0606 · Qué son los metadatos y por qué importan](../classes/0606/README.md)
-- [0607 · ISBN: estructura, asignación y errores](../classes/0607/README.md)
-- [0611 · ONIX para libros](../classes/0611/README.md)
-- [0620 · Calidad de metadatos y auditoría](../classes/0620/README.md)
+- [37.03 · Selección de títulos y análisis de viabilidad](../classes/37/03/README.md)
+- [37.04 · Costos de producción de un libro](../classes/37/04/README.md)
+- [37.05 · Precio de venta y márgenes](../classes/37/05/README.md)
+- [37.06 · Punto de equilibrio y tirada](../classes/37/06/README.md)
+- [27.01 · Qué son los metadatos y por qué importan](../classes/27/01/README.md)
+- [27.02 · ISBN: estructura, asignación y errores](../classes/27/02/README.md)
+- [27.06 · ONIX para libros](../classes/27/06/README.md)
+- [27.15 · Calidad de metadatos y auditoría](../classes/27/15/README.md)
 
 **Evidencia al cerrar la etapa:** Análisis de viabilidad de un título (costos, precio, punto de equilibrio) y ficha de metadatos auditada.
 

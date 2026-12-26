@@ -67,31 +67,31 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0506 · Autopublicación: panorama y decisiones](../classes/0506/README.md) | Matriz de decisión con tres vías de publicación para un título propio | ✅ desarrollada |
-| 2 | [0507 · Amazon KDP: flujo, políticas, ventajas y desventajas](../classes/0507/README.md) | Ficha de plataforma KDP con políticas relevantes, fecha de consulta y riesgos anotados | ✅ desarrollada |
-| 3 | [0508 · Kindle y ebook](../classes/0508/README.md) | Ebook de prueba revisado en tres aplicaciones o dispositivos de lectura distintos | ✅ desarrollada |
-| 4 | [0509 · Paperback y POD](../classes/0509/README.md) | Archivo interior y cubierta de un paperback con medidas calculadas y comprobadas | ✅ desarrollada |
-| 5 | [0510 · Hardcover y POD](../classes/0510/README.md) | Comparativa de costos y precio mínimo para paperback y hardcover del mismo título | ✅ desarrollada |
-| 6 | [0511 · ISBN, ASIN, sello y ediciones](../classes/0511/README.md) | Tabla de identificadores por formato con sello y agencia ISBN elegidos | ✅ desarrollada |
-| 7 | [0512 · EPUB, PDF y archivos](../classes/0512/README.md) | Paquete de archivos finales validados con informe de verificación | ✅ desarrollada |
-| 8 | [0513 · Metadatos y descubribilidad](../classes/0513/README.md) | Ficha de metadatos completa con descripción, categorías y palabras clave justificadas | ✅ desarrollada |
-| 9 | [0514 · Precio, impresión y regalías](../classes/0514/README.md) | Hoja de cálculo de costos y regalías con tres escenarios de precio | ✅ desarrollada |
-| 10 | [0515 · KDP Select y exclusividad](../classes/0515/README.md) | Análisis de pros y contras con decisión justificada para un título propio | ✅ desarrollada |
-| 11 | [0516 · IngramSpark](../classes/0516/README.md) | Ficha técnica de IngramSpark con descuento, devoluciones y costos para un título | ✅ desarrollada |
-| 12 | [0517 · Draft2Digital](../classes/0517/README.md) | Informe de prueba de conversión con revisión del EPUB generado | ✅ desarrollada |
-| 13 | [0518 · Apple Books, Kobo y Google Play Books](../classes/0518/README.md) | Tabla de requisitos y cobertura de las tres tiendas con decisión directa o agregador | ✅ desarrollada |
-| 14 | [0519 · Smashwords, Streetlib y otros agregadores](../classes/0519/README.md) | Cuadro comparativo de agregadores con cobertura, comisión y fecha de verificación | ✅ desarrollada |
-| 15 | [0520 · Plataformas de lectura por suscripción](../classes/0520/README.md) | Simulación de ingreso por suscripción frente a venta directa con supuestos explícitos | ✅ desarrollada |
-| 16 | [0521 · Wattpad, Substack y publicación por entregas](../classes/0521/README.md) | Plan editorial de una serie por entregas con calendario y criterios de salida a libro | ✅ desarrollada |
-| 17 | [0522 · POD versus tirada](../classes/0522/README.md) | Análisis de punto de equilibrio entre POD y tirada para un título | ✅ desarrollada |
-| 18 | [0523 · Pruebas físicas y QA](../classes/0523/README.md) | Informe de prueba física con fotos, defectos detectados y correcciones aplicadas | ✅ desarrollada |
-| 19 | [0524 · Territorios e idiomas](../classes/0524/README.md) | Mapa de territorios e idiomas con derechos disponibles y precios por región | ✅ desarrollada |
-| 20 | [0525 · Comparativa de plataformas](../classes/0525/README.md) | Matriz comparativa de plataformas con criterios ponderados y fecha de cada dato | ✅ desarrollada |
-| 21 | [0526 · Distribución multicanal](../classes/0526/README.md) | Esquema de distribución por formato y canal con reglas de precios y metadatos | ✅ desarrollada |
-| 22 | [0527 · Impuestos y retenciones en plataformas](../classes/0527/README.md) | Hoja de ruta fiscal con preguntas para un contador y documentos de cada plataforma | ✅ desarrollada |
-| 23 | [0528 · Reseñas, ranking y algoritmos](../classes/0528/README.md) | Plan ético de reseñas con lista de lectores de avance y normas de cada tienda | ✅ desarrollada |
-| 24 | [0529 · Auditoría prepublicación](../classes/0529/README.md) | Lista de verificación prepublicación completada y firmada con hallazgos resueltos | ✅ desarrollada |
-| 25 | [0530 · Proyecto de autopublicación](../classes/0530/README.md) | Dossier de autopublicación con plan, archivos, auditoría y calendario de lanzamiento | ✅ desarrollada |
+| 1 | [23.01 · Autopublicación: panorama y decisiones](../classes/23/01/README.md) | Matriz de decisión con tres vías de publicación para un título propio | ✅ desarrollada |
+| 2 | [23.02 · Amazon KDP: flujo, políticas, ventajas y desventajas](../classes/23/02/README.md) | Ficha de plataforma KDP con políticas relevantes, fecha de consulta y riesgos anotados | ✅ desarrollada |
+| 3 | [23.03 · Kindle y ebook](../classes/23/03/README.md) | Ebook de prueba revisado en tres aplicaciones o dispositivos de lectura distintos | ✅ desarrollada |
+| 4 | [23.04 · Paperback y POD](../classes/23/04/README.md) | Archivo interior y cubierta de un paperback con medidas calculadas y comprobadas | ✅ desarrollada |
+| 5 | [23.05 · Hardcover y POD](../classes/23/05/README.md) | Comparativa de costos y precio mínimo para paperback y hardcover del mismo título | ✅ desarrollada |
+| 6 | [23.06 · ISBN, ASIN, sello y ediciones](../classes/23/06/README.md) | Tabla de identificadores por formato con sello y agencia ISBN elegidos | ✅ desarrollada |
+| 7 | [23.07 · EPUB, PDF y archivos](../classes/23/07/README.md) | Paquete de archivos finales validados con informe de verificación | ✅ desarrollada |
+| 8 | [23.08 · Metadatos y descubribilidad](../classes/23/08/README.md) | Ficha de metadatos completa con descripción, categorías y palabras clave justificadas | ✅ desarrollada |
+| 9 | [23.09 · Precio, impresión y regalías](../classes/23/09/README.md) | Hoja de cálculo de costos y regalías con tres escenarios de precio | ✅ desarrollada |
+| 10 | [23.10 · KDP Select y exclusividad](../classes/23/10/README.md) | Análisis de pros y contras con decisión justificada para un título propio | ✅ desarrollada |
+| 11 | [23.11 · IngramSpark](../classes/23/11/README.md) | Ficha técnica de IngramSpark con descuento, devoluciones y costos para un título | ✅ desarrollada |
+| 12 | [23.12 · Draft2Digital](../classes/23/12/README.md) | Informe de prueba de conversión con revisión del EPUB generado | ✅ desarrollada |
+| 13 | [23.13 · Apple Books, Kobo y Google Play Books](../classes/23/13/README.md) | Tabla de requisitos y cobertura de las tres tiendas con decisión directa o agregador | ✅ desarrollada |
+| 14 | [23.14 · Smashwords, Streetlib y otros agregadores](../classes/23/14/README.md) | Cuadro comparativo de agregadores con cobertura, comisión y fecha de verificación | ✅ desarrollada |
+| 15 | [23.15 · Plataformas de lectura por suscripción](../classes/23/15/README.md) | Simulación de ingreso por suscripción frente a venta directa con supuestos explícitos | ✅ desarrollada |
+| 16 | [23.16 · Wattpad, Substack y publicación por entregas](../classes/23/16/README.md) | Plan editorial de una serie por entregas con calendario y criterios de salida a libro | ✅ desarrollada |
+| 17 | [23.17 · POD versus tirada](../classes/23/17/README.md) | Análisis de punto de equilibrio entre POD y tirada para un título | ✅ desarrollada |
+| 18 | [23.18 · Pruebas físicas y QA](../classes/23/18/README.md) | Informe de prueba física con fotos, defectos detectados y correcciones aplicadas | ✅ desarrollada |
+| 19 | [23.19 · Territorios e idiomas](../classes/23/19/README.md) | Mapa de territorios e idiomas con derechos disponibles y precios por región | ✅ desarrollada |
+| 20 | [23.20 · Comparativa de plataformas](../classes/23/20/README.md) | Matriz comparativa de plataformas con criterios ponderados y fecha de cada dato | ✅ desarrollada |
+| 21 | [23.21 · Distribución multicanal](../classes/23/21/README.md) | Esquema de distribución por formato y canal con reglas de precios y metadatos | ✅ desarrollada |
+| 22 | [23.22 · Impuestos y retenciones en plataformas](../classes/23/22/README.md) | Hoja de ruta fiscal con preguntas para un contador y documentos de cada plataforma | ✅ desarrollada |
+| 23 | [23.23 · Reseñas, ranking y algoritmos](../classes/23/23/README.md) | Plan ético de reseñas con lista de lectores de avance y normas de cada tienda | ✅ desarrollada |
+| 24 | [23.24 · Auditoría prepublicación](../classes/23/24/README.md) | Lista de verificación prepublicación completada y firmada con hallazgos resueltos | ✅ desarrollada |
+| 25 | [23.25 · Proyecto de autopublicación](../classes/23/25/README.md) | Dossier de autopublicación con plan, archivos, auditoría y calendario de lanzamiento | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
@@ -101,151 +101,151 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Qué significa publicar por cuenta propia y cuándo conviene? La clase compara autopublicación, edición tradicional y edición híbrida o de servicios, y muestra qué asume el autor: edición, diseño, precio, distribución, promoción y obligaciones legales. Ejemplo: un autor que decide no esperar respuestas de editoriales y lanza su novela con un equipo contratado. Cuesta evaluar con honestidad el tiempo y el capital que exige. Se conecta con Autor profesional y negocio y con la revisión de servicios en Amazon KDP: flujo, políticas, ventajas y desventajas.
 
-**Evidencia:** Matriz de decisión con tres vías de publicación para un título propio · [Abrir la clase →](../classes/0506/README.md)
+**Evidencia:** Matriz de decisión con tres vías de publicación para un título propio · [Abrir la clase →](../classes/23/01/README.md)
 
 ### 02. Amazon KDP: flujo, políticas, ventajas y desventajas
 
 ¿Cómo se publica en Kindle Direct Publishing y qué reglas hay que respetar? Se recorre el flujo: cuenta, datos del libro, archivos, derechos, precio, revisión y publicación. Se leen las políticas de contenido, de calidad y de uso de IA, y se pesan ventajas (alcance, rapidez) frente a desventajas (dependencia de una sola plataforma, cambios de política). Ejemplo: un libro rechazado por contenido de baja calidad. Cuesta que las reglas cambian; hay que verificar vigencia. Se enlaza con Kindle y ebook.
 
-**Evidencia:** Ficha de plataforma KDP con políticas relevantes, fecha de consulta y riesgos anotados · [Abrir la clase →](../classes/0507/README.md)
+**Evidencia:** Ficha de plataforma KDP con políticas relevantes, fecha de consulta y riesgos anotados · [Abrir la clase →](../classes/23/02/README.md)
 
 ### 03. Kindle y ebook
 
 ¿Cómo se prepara un libro digital para lectores de pantalla y aplicaciones? La clase explica el ebook como archivo reflowable, sus ventajas (costo bajo, entrega inmediata) y sus límites (maquetación, libros muy ilustrados). Ejemplo: una novela con capítulos y enlaces internos que funciona en cualquier tamaño de pantalla. Cuesta aceptar que no se controla el diseño de página como en papel. Se prepara Metadatos y descubribilidad y se retoma en EPUB, PDF y archivos y en Digital publishing, EPUB y accesibilidad.
 
-**Evidencia:** Ebook de prueba revisado en tres aplicaciones o dispositivos de lectura distintos · [Abrir la clase →](../classes/0508/README.md)
+**Evidencia:** Ebook de prueba revisado en tres aplicaciones o dispositivos de lectura distintos · [Abrir la clase →](../classes/23/03/README.md)
 
 ### 04. Paperback y POD
 
 ¿Cómo se publica un libro de tapa blanda sin imprimir una tirada? La impresión bajo demanda (POD) fabrica cada ejemplar cuando alguien lo compra. Se ven formatos de corte, papel, márgenes, sangrado, lomo y plantillas de portada. Ejemplo: calcular el ancho de lomo según páginas y papel. Cuesta que los errores de márgenes o de resolución se descubren tarde. Se conecta con Hardcover y POD y con Pruebas físicas y QA, donde se verifica el resultado real.
 
-**Evidencia:** Archivo interior y cubierta de un paperback con medidas calculadas y comprobadas · [Abrir la clase →](../classes/0509/README.md)
+**Evidencia:** Archivo interior y cubierta de un paperback con medidas calculadas y comprobadas · [Abrir la clase →](../classes/23/04/README.md)
 
 ### 05. Hardcover y POD
 
 ¿Qué cambia al publicar en tapa dura bajo demanda? Se estudian los formatos disponibles, las diferencias de cubierta (tela, sobrecubierta, tapa laminada), los requisitos de márgenes y los costos más altos. Ejemplo: un libro de regalo o ilustrado cuyo público valora la tapa dura. Cuesta decidir si el costo extra se justifica y fijar un precio que lo cubra. Se compara con Paperback y POD y se revisa en Precio, impresión y regalías y en Comparativa de plataformas.
 
-**Evidencia:** Comparativa de costos y precio mínimo para paperback y hardcover del mismo título · [Abrir la clase →](../classes/0510/README.md)
+**Evidencia:** Comparativa de costos y precio mínimo para paperback y hardcover del mismo título · [Abrir la clase →](../classes/23/05/README.md)
 
 ### 06. ISBN, ASIN, sello y ediciones
 
 ¿Qué identificadores necesita cada edición y quién figura como editor? El ISBN identifica una edición y un formato; el ASIN es el identificador interno de Amazon. Se ve la diferencia entre ISBN propio y gratuito de plataforma, qué implica cada uno para el sello editorial y por qué cada formato requiere el suyo. Ejemplo: un ebook y un paperback del mismo título con ISBN distintos. Cuesta entender quién queda como editor. Se profundiza en Metadatos, identificadores y descubribilidad.
 
-**Evidencia:** Tabla de identificadores por formato con sello y agencia ISBN elegidos · [Abrir la clase →](../classes/0511/README.md)
+**Evidencia:** Tabla de identificadores por formato con sello y agencia ISBN elegidos · [Abrir la clase →](../classes/23/06/README.md)
 
 ### 07. EPUB, PDF y archivos
 
 ¿Qué archivo se sube a cada plataforma? Se comparan EPUB para ebook, PDF para interior de impresión y los archivos de cubierta, con sus requisitos técnicos. Ejemplo: un PDF con fuentes incrustadas y sin errores de sangrado. Cuesta que una plataforma acepte el archivo y aun así muestre defectos al lector. Se enseña a validar con herramientas y a revisar en vista previa. Se enlaza con Kindle y ebook y con Digital publishing, EPUB y accesibilidad.
 
-**Evidencia:** Paquete de archivos finales validados con informe de verificación · [Abrir la clase →](../classes/0512/README.md)
+**Evidencia:** Paquete de archivos finales validados con informe de verificación · [Abrir la clase →](../classes/23/07/README.md)
 
 ### 08. Metadatos y descubribilidad
 
 ¿Cómo encuentra el lector un libro entre millones? La clase trabaja título, subtítulo, descripción, categorías, palabras clave y datos de serie, y muestra cómo cada plataforma los usa. Ejemplo: reescribir una descripción para que diga a quién sirve el libro desde la primera línea. Cuesta no engañar al lector con palabras clave ajenas al contenido, algo que las plataformas sancionan. Se conecta con Metadatos, identificadores y descubribilidad y con Reseñas, ranking y algoritmos.
 
-**Evidencia:** Ficha de metadatos completa con descripción, categorías y palabras clave justificadas · [Abrir la clase →](../classes/0513/README.md)
+**Evidencia:** Ficha de metadatos completa con descripción, categorías y palabras clave justificadas · [Abrir la clase →](../classes/23/08/README.md)
 
 ### 09. Precio, impresión y regalías
 
 ¿Cuánto cobra el autor por cada venta? Se calcula el costo de impresión, la comisión de la plataforma y la regalía neta, y se discute la fijación de precio según formato, mercado y competencia. Ejemplo: simular tres precios para un paperback y comparar el ingreso por ejemplar. Cuesta que las condiciones y los porcentajes cambian y deben verificarse en la fuente oficial. Se conecta con Paperback y POD, KDP Select y exclusividad y Comparativa de plataformas.
 
-**Evidencia:** Hoja de cálculo de costos y regalías con tres escenarios de precio · [Abrir la clase →](../classes/0514/README.md)
+**Evidencia:** Hoja de cálculo de costos y regalías con tres escenarios de precio · [Abrir la clase →](../classes/23/09/README.md)
 
 ### 10. KDP Select y exclusividad
 
 ¿Qué se gana y qué se pierde al dar exclusividad digital a una plataforma? Se explican los programas de exclusividad, los beneficios de promoción y de lectura por suscripción, y la obligación de no vender el ebook en otros canales durante el periodo. Ejemplo: un autor que lanza en exclusiva y luego pasa a distribución amplia. Cuesta decidir cuándo conviene. Hay que verificar vigencia de condiciones. Se contrasta con Distribución multicanal y con Plataformas de lectura por suscripción.
 
-**Evidencia:** Análisis de pros y contras con decisión justificada para un título propio · [Abrir la clase →](../classes/0515/README.md)
+**Evidencia:** Análisis de pros y contras con decisión justificada para un título propio · [Abrir la clase →](../classes/23/10/README.md)
 
 ### 11. IngramSpark
 
 ¿Cómo se llega a librerías y bibliotecas con impresión bajo demanda? La clase presenta IngramSpark como plataforma de impresión y distribución que conecta con redes de librerías y bibliotecas. Se ven requisitos de archivos, ISBN propio, descuentos y política de devoluciones. Ejemplo: elegir descuento para librerías sin perder regalía. Cuesta entender que alcanzar librerías implica costos y reglas comerciales. Se conecta con Distribuidores y mayoristas en Cadena de suministro, distribución y ventas.
 
-**Evidencia:** Ficha técnica de IngramSpark con descuento, devoluciones y costos para un título · [Abrir la clase →](../classes/0516/README.md)
+**Evidencia:** Ficha técnica de IngramSpark con descuento, devoluciones y costos para un título · [Abrir la clase →](../classes/23/11/README.md)
 
 ### 12. Draft2Digital
 
 ¿Cómo se distribuye un ebook a muchas tiendas con un solo proceso? La clase estudia Draft2Digital como distribuidor que convierte y envía el archivo a varias tiendas y bibliotecas, y que cobra una comisión por venta. Ejemplo: subir un manuscrito en Word y obtener un EPUB listo. Cuesta controlar la calidad de la conversión automática. Se compara con otros agregadores y se conecta con Smashwords, Streetlib y otros agregadores y Distribución multicanal.
 
-**Evidencia:** Informe de prueba de conversión con revisión del EPUB generado · [Abrir la clase →](../classes/0517/README.md)
+**Evidencia:** Informe de prueba de conversión con revisión del EPUB generado · [Abrir la clase →](../classes/23/12/README.md)
 
 ### 13. Apple Books, Kobo y Google Play Books
 
 ¿Conviene publicar directamente en estas tiendas? Se revisan los programas para editores y autores de cada una, sus requisitos de archivos y de metadatos, y su alcance geográfico. Ejemplo: un libro con buena acogida en Kobo en ciertos países. Cuesta mantener varias cuentas, pagos y reportes. La clase ayuda a decidir entre publicar directo o por agregador. Se conecta con Territorios e idiomas y con Comparativa de plataformas.
 
-**Evidencia:** Tabla de requisitos y cobertura de las tres tiendas con decisión directa o agregador · [Abrir la clase →](../classes/0518/README.md)
+**Evidencia:** Tabla de requisitos y cobertura de las tres tiendas con decisión directa o agregador · [Abrir la clase →](../classes/23/13/README.md)
 
 ### 14. Smashwords, Streetlib y otros agregadores
 
 ¿Qué ofrecen los agregadores y qué riesgos tienen? Un agregador distribuye tu libro a varias tiendas y bibliotecas a cambio de una comisión. Se comparan servicios, formatos aceptados, pagos y reportes. Ejemplo: elegir un agregador por su cobertura en bibliotecas. Cuesta que el estado de los servicios cambia por fusiones o cierres, por lo que hay que verificar la vigencia. Se relaciona con Draft2Digital y con Ebooks y distribución digital en Cadena de suministro, distribución y ventas.
 
-**Evidencia:** Cuadro comparativo de agregadores con cobertura, comisión y fecha de verificación · [Abrir la clase →](../classes/0519/README.md)
+**Evidencia:** Cuadro comparativo de agregadores con cobertura, comisión y fecha de verificación · [Abrir la clase →](../classes/23/14/README.md)
 
 ### 15. Plataformas de lectura por suscripción
 
 ¿Cómo se gana dinero cuando el lector paga una cuota y no por libro? La clase explica modelos por suscripción y por páginas leídas, su impacto en el ingreso por lectura y en la visibilidad. Ejemplo: comparar ingreso por venta frente a ingreso por páginas. Cuesta predecir el ingreso y que los modelos de pago cambian. Se conecta con KDP Select y exclusividad y con Reseñas, ranking y algoritmos.
 
-**Evidencia:** Simulación de ingreso por suscripción frente a venta directa con supuestos explícitos · [Abrir la clase →](../classes/0520/README.md)
+**Evidencia:** Simulación de ingreso por suscripción frente a venta directa con supuestos explícitos · [Abrir la clase →](../classes/23/15/README.md)
 
 ### 16. Wattpad, Substack y publicación por entregas
 
 ¿Se puede construir público publicando capítulo a capítulo? Se estudian plataformas de lectura social y de newsletters, el ritmo de entregas y las posibilidades de monetizar. Ejemplo: publicar una novela por entregas semanales y luego reunirla en libro. Cuesta sostener el ritmo y definir derechos al migrar el texto. Se conecta con Lectura social: reseñas y recomendaciones en Psicología del lector y con Marketing del libro y comunidad.
 
-**Evidencia:** Plan editorial de una serie por entregas con calendario y criterios de salida a libro · [Abrir la clase →](../classes/0521/README.md)
+**Evidencia:** Plan editorial de una serie por entregas con calendario y criterios de salida a libro · [Abrir la clase →](../classes/23/16/README.md)
 
 ### 17. POD versus tirada
 
 ¿Cuándo imprimir bajo demanda y cuándo hacer una tirada? Se compara el costo unitario, el riesgo de inventario, la calidad, los plazos y el acceso a librerías. Ejemplo: una tirada pequeña para presentación frente a POD para venta continua. Cuesta calcular el punto de equilibrio con datos reales. Se conecta con Precio, impresión y regalías y con Gestión de stock y reimpresiones en Cadena de suministro, distribución y ventas.
 
-**Evidencia:** Análisis de punto de equilibrio entre POD y tirada para un título · [Abrir la clase →](../classes/0522/README.md)
+**Evidencia:** Análisis de punto de equilibrio entre POD y tirada para un título · [Abrir la clase →](../classes/23/17/README.md)
 
 ### 18. Pruebas físicas y QA
 
 ¿Cómo se comprueba que el libro impreso se ve como se diseñó? Se piden pruebas, se revisan márgenes, sangrado, lomo, color, corte, legibilidad y encuadernación, y se documentan defectos. Ejemplo: descubrir que el texto queda muy cerca del lomo. Cuesta pagar y esperar por una prueba, pero evita errores caros. Se conecta con Paperback y POD y con Auditoría prepublicación.
 
-**Evidencia:** Informe de prueba física con fotos, defectos detectados y correcciones aplicadas · [Abrir la clase →](../classes/0523/README.md)
+**Evidencia:** Informe de prueba física con fotos, defectos detectados y correcciones aplicadas · [Abrir la clase →](../classes/23/18/README.md)
 
 ### 19. Territorios e idiomas
 
 ¿Dónde y en qué idioma se vende el libro? Se revisan derechos territoriales, tiendas por país, moneda, precios regionales y publicación de varias versiones lingüísticas. Ejemplo: vender en español para Latinoamérica y España con precios distintos. Cuesta respetar acuerdos de derechos previos y las diferencias de variedad del español. Se conecta con Variedades del español: Chile, Latinoamérica, España y con Localización, traducción e internacionalización.
 
-**Evidencia:** Mapa de territorios e idiomas con derechos disponibles y precios por región · [Abrir la clase →](../classes/0524/README.md)
+**Evidencia:** Mapa de territorios e idiomas con derechos disponibles y precios por región · [Abrir la clase →](../classes/23/19/README.md)
 
 ### 20. Comparativa de plataformas
 
 ¿Cómo se elige con criterios y no por moda? Se construye una matriz con criterios como alcance, formatos, costos, regalías, control, exclusividad, soporte y riesgo de dependencia. Ejemplo: comparar KDP, IngramSpark y un agregador para un libro de no ficción. Cuesta mantener los datos al día, por lo que se anota fecha de consulta. Resume las clases anteriores y apoya Distribución multicanal.
 
-**Evidencia:** Matriz comparativa de plataformas con criterios ponderados y fecha de cada dato · [Abrir la clase →](../classes/0525/README.md)
+**Evidencia:** Matriz comparativa de plataformas con criterios ponderados y fecha de cada dato · [Abrir la clase →](../classes/23/20/README.md)
 
 ### 21. Distribución multicanal
 
 ¿Cómo se vende en varios canales sin perder el control? La clase organiza un esquema de distribución: qué canal para ebook, cuál para impresión y cuál para librerías, cuidando precios, identificadores y metadatos coherentes. Ejemplo: usar KDP para ebook y paperback y IngramSpark para librerías. Cuesta evitar conflictos de ISBN y de precios entre canales. Se conecta con Distribuidores y mayoristas en Cadena de suministro, distribución y ventas.
 
-**Evidencia:** Esquema de distribución por formato y canal con reglas de precios y metadatos · [Abrir la clase →](../classes/0526/README.md)
+**Evidencia:** Esquema de distribución por formato y canal con reglas de precios y metadatos · [Abrir la clase →](../classes/23/21/README.md)
 
 ### 22. Impuestos y retenciones en plataformas
 
 ¿Cómo se declaran los ingresos de plataformas extranjeras? Se explican formularios fiscales de plataformas, retenciones en origen, convenios para evitar la doble tributación y obligaciones locales como boleta o factura. Ejemplo: un autor chileno que recibe pagos de una plataforma de Estados Unidos. Depende de la ley aplicable; no es asesoría legal ni tributaria, y se recomienda consultar a un contador. Se conecta con Autor profesional y negocio.
 
-**Evidencia:** Hoja de ruta fiscal con preguntas para un contador y documentos de cada plataforma · [Abrir la clase →](../classes/0527/README.md)
+**Evidencia:** Hoja de ruta fiscal con preguntas para un contador y documentos de cada plataforma · [Abrir la clase →](../classes/23/22/README.md)
 
 ### 23. Reseñas, ranking y algoritmos
 
 ¿Cómo influyen reseñas y ventas en la visibilidad? Se explica de forma general cómo las tiendas ordenan resultados con señales de ventas, reseñas y relevancia, y qué prácticas están prohibidas, como reseñas compradas. Ejemplo: pedir reseñas honestas a lectores de avance. Cuesta no caer en tácticas que ponen en riesgo la cuenta. Se conecta con Lectura social: reseñas y recomendaciones y con Marketing del libro y comunidad.
 
-**Evidencia:** Plan ético de reseñas con lista de lectores de avance y normas de cada tienda · [Abrir la clase →](../classes/0528/README.md)
+**Evidencia:** Plan ético de reseñas con lista de lectores de avance y normas de cada tienda · [Abrir la clase →](../classes/23/23/README.md)
 
 ### 24. Auditoría prepublicación
 
 ¿Está el libro listo para salir? Se recorre una lista de verificación que cubre texto, corrección, archivos, portada, metadatos, identificadores, derechos de imágenes, precios, políticas de plataforma y pruebas físicas. Ejemplo: descubrir en la auditoría que falta el permiso de una imagen. Cuesta dedicar tiempo a revisar cuando uno quiere publicar. Integra Pruebas físicas y QA y Propiedad intelectual y derechos.
 
-**Evidencia:** Lista de verificación prepublicación completada y firmada con hallazgos resueltos · [Abrir la clase →](../classes/0529/README.md)
+**Evidencia:** Lista de verificación prepublicación completada y firmada con hallazgos resueltos · [Abrir la clase →](../classes/23/24/README.md)
 
 ### 25. Proyecto de autopublicación
 
 Entrega un plan completo de autopublicación para un título real o simulado. Debe incluir decisión de formatos, identificadores, archivos finales, metadatos, precios y regalías, canales, territorios, tratamiento fiscal, plan de reseñas y calendario. Criterio de aceptación: cada decisión justificada con la política oficial consultada y fecha, auditoría prepublicación aprobada y prueba física documentada. Cuesta no omitir los costos ocultos. Usa todo lo visto desde Autopublicación: panorama y decisiones.
 
-**Evidencia:** Dossier de autopublicación con plan, archivos, auditoría y calendario de lanzamiento · [Abrir la clase →](../classes/0530/README.md)
+**Evidencia:** Dossier de autopublicación con plan, archivos, auditoría y calendario de lanzamiento · [Abrir la clase →](../classes/23/25/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

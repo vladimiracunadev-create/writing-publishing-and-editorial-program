@@ -76,14 +76,14 @@
 
 Parte de referencia: [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md). Ver también [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md).
 
-- [0592 · PDF accesible](../classes/0592/README.md)
-- [0593 · Accesibilidad: principios WCAG y EPUB Accessibility](../classes/0593/README.md)
-- [0594 · Texto alternativo y descripciones de imágenes](../classes/0594/README.md)
-- [0595 · Estructura semántica y orden de lectura](../classes/0595/README.md)
-- [0596 · Lectores de pantalla y pruebas con usuarios](../classes/0596/README.md)
-- [0597 · Dislexia, baja visión y otras necesidades](../classes/0597/README.md)
-- [0598 · Metadatos de accesibilidad](../classes/0598/README.md)
-- [0605 · Auditoría de accesibilidad de un libro existente](../classes/0605/README.md)
+- [26.09 · PDF accesible](../classes/26/09/README.md)
+- [26.10 · Accesibilidad: principios WCAG y EPUB Accessibility](../classes/26/10/README.md)
+- [26.11 · Texto alternativo y descripciones de imágenes](../classes/26/11/README.md)
+- [26.12 · Estructura semántica y orden de lectura](../classes/26/12/README.md)
+- [26.13 · Lectores de pantalla y pruebas con usuarios](../classes/26/13/README.md)
+- [26.14 · Dislexia, baja visión y otras necesidades](../classes/26/14/README.md)
+- [26.15 · Metadatos de accesibilidad](../classes/26/15/README.md)
+- [26.22 · Auditoría de accesibilidad de un libro existente](../classes/26/22/README.md)
 
 ## 👥 Roles relacionados
 

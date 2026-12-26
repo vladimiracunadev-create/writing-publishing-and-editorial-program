@@ -64,25 +64,25 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [1079 · Mapa de carreras del sector del libro](../classes/1079/README.md) | Mapa de al menos diez funciones del sector con tareas, habilidades y entornos de trabajo. | 📝 ficha (por desarrollar) |
-| 2 | [1080 · Elegir una ruta de especialización](../classes/1080/README.md) | Documento de decisión con tres rutas comparadas, evidencia propia y un plan de prueba. | 📝 ficha (por desarrollar) |
-| 3 | [1081 · Currículum, portafolio y presencia profesional](../classes/1081/README.md) | Currículum de una página y portafolio con cinco muestras anotadas y permisos de uso. | 📝 ficha (por desarrollar) |
-| 4 | [1082 · Búsqueda de trabajo y freelance en edición](../classes/1082/README.md) | Propuesta de servicio modelo con alcance, rondas, plazos y condiciones, sin tarifas inventadas. | 📝 ficha (por desarrollar) |
-| 5 | [1083 · Redes profesionales y comunidades](../classes/1083/README.md) | Lista de diez comunidades o asociaciones relevantes con una acción concreta para cada una. | 📝 ficha (por desarrollar) |
-| 6 | [1084 · Formación continua y certificaciones](../classes/1084/README.md) | Plan de formación a doce meses con objetivos, recursos evaluados y criterio de éxito. | 📝 ficha (por desarrollar) |
-| 7 | [1085 · Tendencias: lectura, tecnología y mercados](../classes/1085/README.md) | Informe de tendencias de tres páginas con fuentes, hipótesis y límites del análisis. | 📝 ficha (por desarrollar) |
-| 8 | [1086 · Nuevos formatos: suscripción, serialización, audio, interactivo](../classes/1086/README.md) | Ficha de dos formatos nuevos aplicados a un título con costos, derechos y riesgos. | 📝 ficha (por desarrollar) |
-| 9 | [1087 · Innovación editorial y experimentación](../classes/1087/README.md) | Diseño de un experimento con hipótesis, medida, plazo, criterio de decisión y resultados. | 📝 ficha (por desarrollar) |
-| 10 | [1088 · Emprendimiento editorial](../classes/1088/README.md) | Plan de negocio de una página con propuesta de valor, costos, ingresos y supuestos de riesgo. | 📝 ficha (por desarrollar) |
-| 11 | [1089 · Liderazgo y gestión de equipos](../classes/1089/README.md) | Plan de coordinación de un equipo ficticio con roles, reuniones y reglas de retroalimentación. | 📝 ficha (por desarrollar) |
-| 12 | [1090 · Capstone: planificación del proyecto](../classes/1090/README.md) | Plan de proyecto con alcance, cronograma, riesgos, presupuesto inicial y criterios de aceptación. | 📝 ficha (por desarrollar) |
-| 13 | [1091 · Capstone: manuscrito, versiones y fuentes](../classes/1091/README.md) | Manuscrito completo, historial de versiones y tabla de fuentes y permisos. | 📝 ficha (por desarrollar) |
-| 14 | [1092 · Capstone: informe editorial y corrección](../classes/1092/README.md) | Informe editorial priorizado, manual de estilo del proyecto y texto corregido con cambios. | 📝 ficha (por desarrollar) |
-| 15 | [1093 · Capstone: cubierta, interior, EPUB y PDF de impresión](../classes/1093/README.md) | Cubierta, interior, EPUB validado y PDF de impresión con listas de revisión completas. | 📝 ficha (por desarrollar) |
-| 16 | [1094 · Capstone: metadatos, ISBN modelado y costos](../classes/1094/README.md) | Ficha de metadatos, ISBN modelado rotulado como ejemplo y hoja de costos con tres escenarios. | 📝 ficha (por desarrollar) |
-| 17 | [1095 · Capstone: contrato modelo, plan multicanal y marketing](../classes/1095/README.md) | Contrato modelo anotado, plan de distribución por canales y plan de marketing con indicadores. | 📝 ficha (por desarrollar) |
-| 18 | [1096 · Capstone: accesibilidad, declaración de IA y derechos](../classes/1096/README.md) | Informe de accesibilidad, declaración de uso de IA e inventario de derechos y permisos. | 📝 ficha (por desarrollar) |
-| 19 | [1097 · Capstone: analítica, preservación y presentación final](../classes/1097/README.md) | Plan de analítica, plan de preservación y presentación final con el expediente completo. | 📝 ficha (por desarrollar) |
+| 1 | [50.01 · Mapa de carreras del sector del libro](../classes/50/01/README.md) | Mapa de al menos diez funciones del sector con tareas, habilidades y entornos de trabajo. | 📝 ficha (por desarrollar) |
+| 2 | [50.02 · Elegir una ruta de especialización](../classes/50/02/README.md) | Documento de decisión con tres rutas comparadas, evidencia propia y un plan de prueba. | 📝 ficha (por desarrollar) |
+| 3 | [50.03 · Currículum, portafolio y presencia profesional](../classes/50/03/README.md) | Currículum de una página y portafolio con cinco muestras anotadas y permisos de uso. | 📝 ficha (por desarrollar) |
+| 4 | [50.04 · Búsqueda de trabajo y freelance en edición](../classes/50/04/README.md) | Propuesta de servicio modelo con alcance, rondas, plazos y condiciones, sin tarifas inventadas. | 📝 ficha (por desarrollar) |
+| 5 | [50.05 · Redes profesionales y comunidades](../classes/50/05/README.md) | Lista de diez comunidades o asociaciones relevantes con una acción concreta para cada una. | 📝 ficha (por desarrollar) |
+| 6 | [50.06 · Formación continua y certificaciones](../classes/50/06/README.md) | Plan de formación a doce meses con objetivos, recursos evaluados y criterio de éxito. | 📝 ficha (por desarrollar) |
+| 7 | [50.07 · Tendencias: lectura, tecnología y mercados](../classes/50/07/README.md) | Informe de tendencias de tres páginas con fuentes, hipótesis y límites del análisis. | 📝 ficha (por desarrollar) |
+| 8 | [50.08 · Nuevos formatos: suscripción, serialización, audio, interactivo](../classes/50/08/README.md) | Ficha de dos formatos nuevos aplicados a un título con costos, derechos y riesgos. | 📝 ficha (por desarrollar) |
+| 9 | [50.09 · Innovación editorial y experimentación](../classes/50/09/README.md) | Diseño de un experimento con hipótesis, medida, plazo, criterio de decisión y resultados. | 📝 ficha (por desarrollar) |
+| 10 | [50.10 · Emprendimiento editorial](../classes/50/10/README.md) | Plan de negocio de una página con propuesta de valor, costos, ingresos y supuestos de riesgo. | 📝 ficha (por desarrollar) |
+| 11 | [50.11 · Liderazgo y gestión de equipos](../classes/50/11/README.md) | Plan de coordinación de un equipo ficticio con roles, reuniones y reglas de retroalimentación. | 📝 ficha (por desarrollar) |
+| 12 | [50.12 · Capstone: planificación del proyecto](../classes/50/12/README.md) | Plan de proyecto con alcance, cronograma, riesgos, presupuesto inicial y criterios de aceptación. | 📝 ficha (por desarrollar) |
+| 13 | [50.13 · Capstone: manuscrito, versiones y fuentes](../classes/50/13/README.md) | Manuscrito completo, historial de versiones y tabla de fuentes y permisos. | 📝 ficha (por desarrollar) |
+| 14 | [50.14 · Capstone: informe editorial y corrección](../classes/50/14/README.md) | Informe editorial priorizado, manual de estilo del proyecto y texto corregido con cambios. | 📝 ficha (por desarrollar) |
+| 15 | [50.15 · Capstone: cubierta, interior, EPUB y PDF de impresión](../classes/50/15/README.md) | Cubierta, interior, EPUB validado y PDF de impresión con listas de revisión completas. | 📝 ficha (por desarrollar) |
+| 16 | [50.16 · Capstone: metadatos, ISBN modelado y costos](../classes/50/16/README.md) | Ficha de metadatos, ISBN modelado rotulado como ejemplo y hoja de costos con tres escenarios. | 📝 ficha (por desarrollar) |
+| 17 | [50.17 · Capstone: contrato modelo, plan multicanal y marketing](../classes/50/17/README.md) | Contrato modelo anotado, plan de distribución por canales y plan de marketing con indicadores. | 📝 ficha (por desarrollar) |
+| 18 | [50.18 · Capstone: accesibilidad, declaración de IA y derechos](../classes/50/18/README.md) | Informe de accesibilidad, declaración de uso de IA e inventario de derechos y permisos. | 📝 ficha (por desarrollar) |
+| 19 | [50.19 · Capstone: analítica, preservación y presentación final](../classes/50/19/README.md) | Plan de analítica, plan de preservación y presentación final con el expediente completo. | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -92,115 +92,115 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Qué trabajos existen alrededor de un libro? La clase presenta funciones como autoría, edición, corrección, traducción, diseño, producción, derechos, ventas, marketing, bibliotecas, librerías y gestión editorial, y cómo cambian entre editoriales grandes, pequeñas e independientes. Un ejemplo: la persona que corrige y la que gestiona derechos trabajan en lugares y ritmos distintos. Cuesta ver más allá de la edición literaria. Se conecta con la parte 21, Editorial tradicional y cargos, y con Elegir una ruta de especialización.
 
-**Evidencia:** Mapa de al menos diez funciones del sector con tareas, habilidades y entornos de trabajo. · [Abrir la clase →](../classes/1079/README.md)
+**Evidencia:** Mapa de al menos diez funciones del sector con tareas, habilidades y entornos de trabajo. · [Abrir la clase →](../classes/50/01/README.md)
 
 ### 02. Elegir una ruta de especialización
 
 No hace falta saberlo todo, pero sí decidir dónde profundizar. La clase propone un método para elegir: inventario de intereses y fortalezas, revisión de tu evidencia en el programa, exploración de al menos tres rutas y una prueba pequeña de cada una. Un ejemplo: dedicar un mes a probar corrección y otro a producción antes de decidir. Cuesta aceptar que elegir también es renunciar. Se conecta con Mapa de carreras del sector del libro y con la parte 49, Evaluación, portafolio y simuladores.
 
-**Evidencia:** Documento de decisión con tres rutas comparadas, evidencia propia y un plan de prueba. · [Abrir la clase →](../classes/1080/README.md)
+**Evidencia:** Documento de decisión con tres rutas comparadas, evidencia propia y un plan de prueba. · [Abrir la clase →](../classes/50/02/README.md)
 
 ### 03. Currículum, portafolio y presencia profesional
 
 Tu trabajo debe poder verse. La clase enseña a escribir un currículum claro, a armar un portafolio con muestras reales y explicadas (antes y después, decisiones, rol) y a cuidar tu presencia en línea. Un ejemplo: una muestra de corrección con el texto original, el corregido y la razón de cada cambio. Cuesta decidir qué mostrar y respetar la confidencialidad de clientes. Se conecta con la parte 49 y con Búsqueda de trabajo y freelance en edición.
 
-**Evidencia:** Currículum de una página y portafolio con cinco muestras anotadas y permisos de uso. · [Abrir la clase →](../classes/1081/README.md)
+**Evidencia:** Currículum de una página y portafolio con cinco muestras anotadas y permisos de uso. · [Abrir la clase →](../classes/50/03/README.md)
 
 ### 04. Búsqueda de trabajo y freelance en edición
 
 Hay dos caminos frecuentes: empleo y trabajo independiente. La clase compara ambos, explica cómo buscar oportunidades, preparar una propuesta, definir un alcance y condiciones, y cuidar la relación con el cliente. Un ejemplo: una propuesta de corrección que indica qué incluye, cuántas rondas y qué plazo. No se dan cifras de tarifas, que varían por país y mercado. Se conecta con la parte 22, Autor profesional y negocio, y con Currículum, portafolio y presencia profesional.
 
-**Evidencia:** Propuesta de servicio modelo con alcance, rondas, plazos y condiciones, sin tarifas inventadas. · [Abrir la clase →](../classes/1082/README.md)
+**Evidencia:** Propuesta de servicio modelo con alcance, rondas, plazos y condiciones, sin tarifas inventadas. · [Abrir la clase →](../classes/50/04/README.md)
 
 ### 05. Redes profesionales y comunidades
 
 El sector se mueve por relaciones. La clase trata asociaciones, ferias, encuentros, comunidades en línea y mentorías, y cómo participar de forma útil y honesta. Un ejemplo: aportar a una comunidad de correctores respondiendo con fuentes, no solo pidiendo ayuda. Cuesta mantener contactos sin transformarlos en simple promoción. Se conecta con Formación continua y certificaciones, con la parte 40, Marketing del libro y comunidad, y con Currículum, portafolio y presencia profesional.
 
-**Evidencia:** Lista de diez comunidades o asociaciones relevantes con una acción concreta para cada una. · [Abrir la clase →](../classes/1083/README.md)
+**Evidencia:** Lista de diez comunidades o asociaciones relevantes con una acción concreta para cada una. · [Abrir la clase →](../classes/50/05/README.md)
 
 ### 06. Formación continua y certificaciones
 
 El sector cambia y conviene seguir aprendiendo. La clase explica cómo evaluar cursos, diplomados, certificaciones y comunidades de práctica, qué valor tienen en cada contexto y cómo distinguir una credencial útil de una vacía. Un ejemplo: elegir un curso por lo que te permitirá producir, no por el nombre. Cuesta el costo de tiempo y dinero; los precios deben verificarse. Se conecta con Elegir una ruta de especialización y con la parte 49.
 
-**Evidencia:** Plan de formación a doce meses con objetivos, recursos evaluados y criterio de éxito. · [Abrir la clase →](../classes/1084/README.md)
+**Evidencia:** Plan de formación a doce meses con objetivos, recursos evaluados y criterio de éxito. · [Abrir la clase →](../classes/50/06/README.md)
 
 ### 07. Tendencias: lectura, tecnología y mercados
 
 ¿Hacia dónde va el sector? La clase enseña a observar tendencias con método: distinguir moda de cambio sostenido, usar fuentes comparables y formular hipótesis en lugar de predicciones. Un ejemplo: analizar cómo cambian los hábitos de lectura con informes de organismos y encuestas de lectura. Cuesta no extrapolar de un dato aislado. Se conecta con la parte 34, Psicología del lector, la parte 42, Datos, analítica y economía editorial, y Nuevos formatos: suscripción, serialización, audio, interactivo.
 
-**Evidencia:** Informe de tendencias de tres páginas con fuentes, hipótesis y límites del análisis. · [Abrir la clase →](../classes/1085/README.md)
+**Evidencia:** Informe de tendencias de tres páginas con fuentes, hipótesis y límites del análisis. · [Abrir la clase →](../classes/50/07/README.md)
 
 ### 08. Nuevos formatos: suscripción, serialización, audio, interactivo
 
 Un libro puede ser otras cosas. La clase compara suscripción, serialización por entregas, audio, libros interactivos y modelos híbridos, y cuándo tiene sentido cada uno según contenido y público. Un ejemplo: una novela por entregas semanales con comunidad de lectores. Cuesta evaluar costos de producción y derechos adicionales. Las condiciones de plataformas deben verificarse. Se conecta con la parte 35, Audiolibro y oralidad, la parte 44, Adaptación, transmedia y narrativa multiformato, y Innovación editorial y experimentación.
 
-**Evidencia:** Ficha de dos formatos nuevos aplicados a un título con costos, derechos y riesgos. · [Abrir la clase →](../classes/1086/README.md)
+**Evidencia:** Ficha de dos formatos nuevos aplicados a un título con costos, derechos y riesgos. · [Abrir la clase →](../classes/50/08/README.md)
 
 ### 09. Innovación editorial y experimentación
 
 Innovar no es adoptar lo último, sino resolver mejor un problema real. La clase propone un método de experimentos pequeños: definir una hipótesis, probarla con pocos recursos, medir y decidir si se sigue. Un ejemplo: probar una tirada corta con una cubierta alternativa para ver cuál recibe más consultas. Cuesta aceptar el fracaso como dato. Se conecta con Tendencias: lectura, tecnología y mercados, Emprendimiento editorial y la parte 32, IA aplicada al ecosistema editorial.
 
-**Evidencia:** Diseño de un experimento con hipótesis, medida, plazo, criterio de decisión y resultados. · [Abrir la clase →](../classes/1087/README.md)
+**Evidencia:** Diseño de un experimento con hipótesis, medida, plazo, criterio de decisión y resultados. · [Abrir la clase →](../classes/50/09/README.md)
 
 ### 10. Emprendimiento editorial
 
 Montar una editorial o un servicio editorial exige modelo, capital y constancia. La clase presenta cómo definir propuesta de valor, público, catálogo, canales, costos y puntos de equilibrio, y los riesgos. Un ejemplo: un sello de poesía que parte de tiradas cortas y ventas directas. Cuesta calcular con realismo. Los aspectos legales y tributarios dependen del país y requieren asesoría. Se conecta con la parte 37, La editorial como empresa, y la parte 23, Autopublicación y plataformas online.
 
-**Evidencia:** Plan de negocio de una página con propuesta de valor, costos, ingresos y supuestos de riesgo. · [Abrir la clase →](../classes/1088/README.md)
+**Evidencia:** Plan de negocio de una página con propuesta de valor, costos, ingresos y supuestos de riesgo. · [Abrir la clase →](../classes/50/10/README.md)
 
 ### 11. Liderazgo y gestión de equipos
 
 Liderar un proyecto editorial es coordinar personas con ritmos distintos. La clase trata comunicación clara, delegación, retroalimentación, gestión de plazos y conflictos, y cuidado del equipo. Un ejemplo: una reunión de cierre de edición con responsables, plazos y criterios de aceptación escritos. Cuesta dar retroalimentación directa y respetuosa. Se conecta con la parte 38, Dirección y gerencia editorial, y con la parte 21, Editorial tradicional y cargos.
 
-**Evidencia:** Plan de coordinación de un equipo ficticio con roles, reuniones y reglas de retroalimentación. · [Abrir la clase →](../classes/1089/README.md)
+**Evidencia:** Plan de coordinación de un equipo ficticio con roles, reuniones y reglas de retroalimentación. · [Abrir la clase →](../classes/50/11/README.md)
 
 ### 12. Capstone: planificación del proyecto
 
 Se entrega un plan de proyecto editorial: propuesta del libro, público, alcance, cronograma, hitos, equipo, presupuesto inicial, riesgos y criterios de aceptación de cada entregable. Un ejemplo: un libro corto de crónicas con seis hitos y fechas realistas. Criterio de aceptación: otra persona puede entender qué se hará, cuándo y cómo se sabrá que está bien. Se apoya en la parte 20, Construcción integral de un libro, y abre las demás clases del capstone.
 
-**Evidencia:** Plan de proyecto con alcance, cronograma, riesgos, presupuesto inicial y criterios de aceptación. · [Abrir la clase →](../classes/1090/README.md)
+**Evidencia:** Plan de proyecto con alcance, cronograma, riesgos, presupuesto inicial y criterios de aceptación. · [Abrir la clase →](../classes/50/12/README.md)
 
 ### 13. Capstone: manuscrito, versiones y fuentes
 
 Se entrega el manuscrito del libro con control de versiones y registro de fuentes. Incluye el texto completo, un historial de versiones con fechas y cambios, la lista de fuentes y permisos de uso, y el registro de lo generado con ayuda de IA si corresponde. Criterio de aceptación: cada cita, dato e imagen tiene su origen y su permiso, y se puede volver a una versión anterior. Se apoya en la parte 33, Investigación y documentación, y en la parte 17, Escritura avanzada y voz propia.
 
-**Evidencia:** Manuscrito completo, historial de versiones y tabla de fuentes y permisos. · [Abrir la clase →](../classes/1091/README.md)
+**Evidencia:** Manuscrito completo, historial de versiones y tabla de fuentes y permisos. · [Abrir la clase →](../classes/50/13/README.md)
 
 ### 14. Capstone: informe editorial y corrección
 
 Se entrega un informe editorial del manuscrito (estructura, voz, ritmo, fortalezas, problemas y recomendaciones) y la corrección del texto con registro de cambios. Criterio de aceptación: el informe prioriza los problemas, justifica cada recomendación con ejemplos del texto, y la corrección respeta un manual de estilo declarado, con consultas al autor donde hay duda. Se apoya en la parte 19, Corrección y edición profesional, y en la parte 5, Lectura crítica y comprensión.
 
-**Evidencia:** Informe editorial priorizado, manual de estilo del proyecto y texto corregido con cambios. · [Abrir la clase →](../classes/1092/README.md)
+**Evidencia:** Informe editorial priorizado, manual de estilo del proyecto y texto corregido con cambios. · [Abrir la clase →](../classes/50/14/README.md)
 
 ### 15. Capstone: cubierta, interior, EPUB y PDF de impresión
 
 Se entregan los archivos finales: cubierta, interior maquetado, EPUB y PDF de impresión. Incluyen guía de estilos, formato, márgenes y tipografías documentados, EPUB validado y PDF preparado para imprenta con sangrado. Criterio de aceptación: el EPUB pasa una validación de formato, la accesibilidad básica está verificada y el PDF cumple la lista de revisión de preprensa. Se apoya en la parte 25, Tipografía, diseño y producción física, y la parte 26, Digital publishing, EPUB y accesibilidad.
 
-**Evidencia:** Cubierta, interior, EPUB validado y PDF de impresión con listas de revisión completas. · [Abrir la clase →](../classes/1093/README.md)
+**Evidencia:** Cubierta, interior, EPUB validado y PDF de impresión con listas de revisión completas. · [Abrir la clase →](../classes/50/15/README.md)
 
 ### 16. Capstone: metadatos, ISBN modelado y costos
 
 Se entrega la ficha de metadatos del libro, un ISBN modelado (con estructura correcta y marcado como ejemplo, no asignado) y la hoja de costos de producción y precio. Criterio de aceptación: los metadatos son coherentes entre formatos, el ISBN modelado no se presenta como real, y los costos tienen supuestos declarados y tres escenarios de tirada. Se apoya en la parte 27, Metadatos, identificadores y descubribilidad, y en la parte 42, Datos, analítica y economía editorial.
 
-**Evidencia:** Ficha de metadatos, ISBN modelado rotulado como ejemplo y hoja de costos con tres escenarios. · [Abrir la clase →](../classes/1094/README.md)
+**Evidencia:** Ficha de metadatos, ISBN modelado rotulado como ejemplo y hoja de costos con tres escenarios. · [Abrir la clase →](../classes/50/16/README.md)
 
 ### 17. Capstone: contrato modelo, plan multicanal y marketing
 
 Se entregan un contrato modelo de edición (como ejercicio, no asesoría legal), un plan de distribución multicanal y un plan de marketing. Criterio de aceptación: el contrato tiene cláusulas de cesión, plazo, territorio, retribución y rescisión claramente redactadas y marcadas para revisión profesional; el plan define canales, calendario y medidas de resultado. Se apoya en la parte 36, Propiedad intelectual y derechos, la parte 39, Cadena de suministro, distribución y ventas, y la parte 40, Marketing del libro y comunidad.
 
-**Evidencia:** Contrato modelo anotado, plan de distribución por canales y plan de marketing con indicadores. · [Abrir la clase →](../classes/1095/README.md)
+**Evidencia:** Contrato modelo anotado, plan de distribución por canales y plan de marketing con indicadores. · [Abrir la clase →](../classes/50/17/README.md)
 
 ### 18. Capstone: accesibilidad, declaración de IA y derechos
 
 Se entrega una auditoría de accesibilidad del libro, una declaración del uso de IA a lo largo del proyecto y un inventario de derechos. Criterio de aceptación: la auditoría revisa estructura, texto alternativo, contraste y navegación; la declaración indica herramienta, tarea, datos y verificación humana; el inventario muestra la licencia o permiso de cada elemento de terceros. Se apoya en la parte 26, Digital publishing, EPUB y accesibilidad, la parte 32, IA aplicada al ecosistema editorial, y la parte 36, Propiedad intelectual y derechos.
 
-**Evidencia:** Informe de accesibilidad, declaración de uso de IA e inventario de derechos y permisos. · [Abrir la clase →](../classes/1096/README.md)
+**Evidencia:** Informe de accesibilidad, declaración de uso de IA e inventario de derechos y permisos. · [Abrir la clase →](../classes/50/18/README.md)
 
 ### 19. Capstone: analítica, preservación y presentación final
 
 Se entrega un plan de analítica con las medidas que seguirías tras el lanzamiento, un plan de preservación de los archivos y la presentación final del proyecto. Criterio de aceptación: las métricas responden preguntas concretas, la preservación indica formatos, copias y ubicación, y la presentación expone decisiones, resultados, aprendizajes y límites con evidencia. Se apoya en la parte 42, Datos, analítica y economía editorial, y la parte 30, Bibliotecología, catalogación y preservación.
 
-**Evidencia:** Plan de analítica, plan de preservación y presentación final con el expediente completo. · [Abrir la clase →](../classes/1097/README.md)
+**Evidencia:** Plan de analítica, plan de preservación y presentación final con el expediente completo. · [Abrir la clase →](../classes/50/19/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

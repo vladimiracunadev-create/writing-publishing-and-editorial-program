@@ -43,15 +43,15 @@ Las variantes son claras. En el modelo de editorial de cómic, el/la guionista y
 
 ## 📦 Entregables y evidencias
 
-- Pitch de una página: premisa, personajes, público y formato (ver clase [1006](../classes/1006/README.md) como modelo de pitch).
+- Pitch de una página: premisa, personajes, público y formato (ver clase [45.23](../classes/45/23/README.md) como modelo de pitch).
 - Biblia de serie o de tomo, con personajes, mundo y arcos.
-- Guion completo por páginas y viñetas (clase [1001](../classes/1001/README.md)).
+- Guion completo por páginas y viñetas (clase [45.18](../classes/45/18/README.md)).
 - Hoja de personajes y referencias visuales para el dibujante.
 - Páginas piloto o historieta corta producida con un/a dibujante.
 - Dossier de presentación a editoriales o concursos de cómic.
 - Contrato de coautoría con reparto de derechos y créditos.
-- Registro de versiones y notas de reescritura (clase [1004](../classes/1004/README.md)).
-- Portafolio profesional del escritor (clase [1070](../classes/1070/README.md)).
+- Registro de versiones y notas de reescritura (clase [45.21](../classes/45/21/README.md)).
+- Portafolio profesional del escritor (clase [49.04](../classes/49/04/README.md)).
 
 ## 🧩 Competencias y herramientas
 
@@ -87,20 +87,20 @@ Las variantes son claras. En el modelo de editorial de cómic, el/la guionista y
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 45 · Guion, dramaturgia y escritura audiovisual](../classes/0984/README.md)**
-  - [0984 · Lenguaje audiovisual para escritores](../classes/0984/README.md)
-  - [0987 · Escena, secuencia y transiciones visuales](../classes/0987/README.md)
-  - [0988 · Diálogo cinematográfico y subtexto](../classes/0988/README.md)
-  - [1001 · Guion de cómic y novela gráfica](../classes/1001/README.md)
-  - [1004 · Reescrituras, notas de producción y desarrollo](../classes/1004/README.md)
-  - [1006 · Pitch, logline y dossier de guion](../classes/1006/README.md)
-- **[Parte 08 · Géneros y tipos de libros](../classes/0159/README.md)**
-  - [0159 · Qué es un género y cómo se negocia](../classes/0159/README.md)
-  - [0173 · Literatura infantil y álbum ilustrado](../classes/0173/README.md)
-  - [0175 · Cómic, manga y novela gráfica](../classes/0175/README.md)
-  - [0178 · Memoria, autobiografía y biografía](../classes/0178/README.md)
-  - [0193 · Libros de humor](../classes/0193/README.md)
-  - [0197 · Libros híbridos y experimentales](../classes/0197/README.md)
+- **[Parte 45 · Guion, dramaturgia y escritura audiovisual](../classes/45/01/README.md)**
+  - [45.01 · Lenguaje audiovisual para escritores](../classes/45/01/README.md)
+  - [45.04 · Escena, secuencia y transiciones visuales](../classes/45/04/README.md)
+  - [45.05 · Diálogo cinematográfico y subtexto](../classes/45/05/README.md)
+  - [45.18 · Guion de cómic y novela gráfica](../classes/45/18/README.md)
+  - [45.21 · Reescrituras, notas de producción y desarrollo](../classes/45/21/README.md)
+  - [45.23 · Pitch, logline y dossier de guion](../classes/45/23/README.md)
+- **[Parte 08 · Géneros y tipos de libros](../classes/08/01/README.md)**
+  - [08.01 · Qué es un género y cómo se negocia](../classes/08/01/README.md)
+  - [08.15 · Literatura infantil y álbum ilustrado](../classes/08/15/README.md)
+  - [08.17 · Cómic, manga y novela gráfica](../classes/08/17/README.md)
+  - [08.20 · Memoria, autobiografía y biografía](../classes/08/20/README.md)
+  - [08.35 · Libros de humor](../classes/08/35/README.md)
+  - [08.39 · Libros híbridos y experimentales](../classes/08/39/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -115,7 +115,7 @@ Las variantes son claras. En el modelo de editorial de cómic, el/la guionista y
 
 - **Modalidades:** trabajo remoto y colaborativo; ritmo marcado por la velocidad del dibujante y los plazos de imprenta.
 - **Remuneración:** anticipo contra regalías (compartido con el dibujante según acuerdo), regalías de ventas, pago por página o por guion, fondos y premios, venta de derechos subsidiarios, ingresos por plataformas y mecenazgo.
-- **Contratación:** contrato de coautoría con reparto de regalías, créditos, titularidad de personajes y derechos de adaptación; contrato de edición con la editorial (ver clases [0798](../classes/0798/README.md), [0802](../classes/0802/README.md) y [0803](../classes/0803/README.md)).
+- **Contratación:** contrato de coautoría con reparto de regalías, créditos, titularidad de personajes y derechos de adaptación; contrato de edición con la editorial (ver clases [36.03](../classes/36/03/README.md), [36.07](../classes/36/07/README.md) y [36.08](../classes/36/08/README.md)).
 - **Titularidad de personajes:** definir quién posee la creación conjunta evita conflictos posteriores.
 - **Sin ingresos garantizados:** la producción de una obra larga puede extenderse años; conviene negociar hitos.
 
@@ -124,10 +124,10 @@ Las variantes son claras. En el modelo de editorial de cómic, el/la guionista y
 - Guiones tan detallados que anulan el aporte del dibujante, o tan vagos que no comunican.
 - Exceso de texto en globos y recuadros que compite con la imagen.
 - Trabajar sin contrato de coautoría ni pacto sobre personajes y derechos.
-- Usar imágenes, marcas o personajes ajenos sin licencia ([0808](../classes/0808/README.md) y [0810](../classes/0810/README.md)).
-- Retratar a personas reales o hechos sensibles sin verificación en no ficción gráfica ([0815](../classes/0815/README.md)).
-- Estereotipos y representaciones dañinas ([1055](../classes/1055/README.md)).
-- Uso de imágenes generadas por IA sin transparencia ni claridad de derechos ([0726](../classes/0726/README.md) y [1060](../classes/1060/README.md)).
+- Usar imágenes, marcas o personajes ajenos sin licencia ([36.13](../classes/36/13/README.md) y [36.15](../classes/36/15/README.md)).
+- Retratar a personas reales o hechos sensibles sin verificación en no ficción gráfica ([36.20](../classes/36/20/README.md)).
+- Estereotipos y representaciones dañinas ([48.03](../classes/48/03/README.md)).
+- Uso de imágenes generadas por IA sin transparencia ni claridad de derechos ([32.11](../classes/32/11/README.md) y [48.08](../classes/48/08/README.md)).
 - Trabajo no remunerado a cambio de "exposición" sin límites claros.
 
 ## ✅ Señales de que estás listo/a

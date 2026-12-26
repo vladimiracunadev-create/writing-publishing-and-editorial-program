@@ -468,12 +468,12 @@ Corrección de literatura infantil
 Corrección de textos técnicos
 Corrección de traducciones
 Corrección en lengua inclusiva y sensible
-Cómo negociar cambios con el autor
-Tarifas, plazos y presupuesto del corrector
-Contratos y condiciones de trabajo freelance
 Corrección de pruebas de imprenta
 Corrección de ebooks y archivos digitales
 Corrección asistida por herramientas
+Cómo negociar cambios con el autor
+Tarifas, plazos y presupuesto del corrector
+Contratos y condiciones de trabajo freelance
 Errores graves: riesgos legales y de integridad
 Simulador: corregir un manuscrito con errores sembrados
 Proyecto: informe de edición completo
@@ -1069,11 +1069,11 @@ Novelización: cine, serie, juego o podcast hacia libro
 Transmedia: un universo, múltiples medios
 Derechos audiovisuales, opción, adaptación y derivados
 Industria y cargos de cine, TV, teatro y transmedia
-Pitch de adaptación, dossier, tratamiento y paquete
 Guion: formato, escena y diálogo
 Storyboard y lenguaje visual
 Adaptación y lengua: subtítulos y doblaje
 Adaptar un clásico: dominio público y reescrituras
+Pitch de adaptación, dossier, tratamiento y paquete
 Simulador: adaptar una misma obra a tres medios
 Proyecto: biblia transmedia de un universo
 """),

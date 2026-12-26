@@ -65,30 +65,30 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0818 · Modelo de negocio editorial](../classes/0818/README.md) | Descripción de una página del modelo de negocio con clientes, ingresos, riesgos y recursos clave. | 📝 ficha (por desarrollar) |
-| 2 | [0819 · Plan editorial y de catálogo](../classes/0819/README.md) | Plan editorial de doce meses con líneas, títulos, fechas y justificación de cada colección. | 📝 ficha (por desarrollar) |
-| 3 | [0820 · Selección de títulos y análisis de viabilidad](../classes/0820/README.md) | Ficha de viabilidad completa de tres títulos con decisión y supuestos de ventas justificados. | 📝 ficha (por desarrollar) |
-| 4 | [0821 · Costos de producción de un libro](../classes/0821/README.md) | Tabla de costos de un título con fijos, variables y costo por ejemplar en tres tiradas. | 📝 ficha (por desarrollar) |
-| 5 | [0822 · Precio de venta y márgenes](../classes/0822/README.md) | Cálculo del reparto del precio de tapa entre cuatro actores para un título y un canal. | 📝 ficha (por desarrollar) |
-| 6 | [0823 · Punto de equilibrio y tirada](../classes/0823/README.md) | Hoja de cálculo con punto de equilibrio de un título para tres tiradas y su análisis. | 📝 ficha (por desarrollar) |
-| 7 | [0824 · Flujo de caja editorial](../classes/0824/README.md) | Proyección de caja de doce meses con meses críticos marcados y opciones para cubrirlos. | 📝 ficha (por desarrollar) |
-| 8 | [0825 · Anticipos y regalías: impacto financiero](../classes/0825/README.md) | Modelo de liquidación de regalías con anticipo, ventas, devoluciones y saldo para un autor. | 📝 ficha (por desarrollar) |
-| 9 | [0826 · Presupuesto anual](../classes/0826/README.md) | Presupuesto anual por título y por mes con supuestos escritos y reserva de contingencia. | 📝 ficha (por desarrollar) |
-| 10 | [0827 · Gestión de inventario y devoluciones](../classes/0827/README.md) | Informe de inventario con rotación, ejemplares inmovilizados, provisión de devoluciones y decisión por título. | 📝 ficha (por desarrollar) |
-| 11 | [0828 · Impuestos y obligaciones legales](../classes/0828/README.md) | Calendario de obligaciones de tu país con responsable, fecha y documento, validado por un profesional. | 📝 ficha (por desarrollar) |
-| 12 | [0829 · Financiamiento y fondos concursables](../classes/0829/README.md) | Postulación borrador a un fondo con presupuesto, cronograma, indicadores y plan de rendición de cuentas. | 📝 ficha (por desarrollar) |
-| 13 | [0830 · Alianzas, coediciones y distribución](../classes/0830/README.md) | Borrador de acuerdo de coedición con costos, territorios, derechos, plazos y responsables. | 📝 ficha (por desarrollar) |
-| 14 | [0831 · Contratación de freelancers y proveedores](../classes/0831/README.md) | Plantilla de encargo y hoja comparativa de tres presupuestos con criterio de selección. | 📝 ficha (por desarrollar) |
-| 15 | [0832 · Gestión de proyectos y equipos](../classes/0832/README.md) | Cronograma de un título con hitos, responsables, dependencias y ruta crítica marcada. | 📝 ficha (por desarrollar) |
-| 16 | [0833 · Indicadores clave de una editorial (KPI)](../classes/0833/README.md) | Tablero de cinco indicadores con definición, fórmula, fuente del dato y umbral de alerta. | 📝 ficha (por desarrollar) |
-| 17 | [0834 · Gobernanza y toma de decisiones](../classes/0834/README.md) | Documento de reglas de decisión con roles, montos de aprobación y registro de decisiones. | 📝 ficha (por desarrollar) |
-| 18 | [0835 · Riesgo editorial y reputación](../classes/0835/README.md) | Matriz de riesgos con probabilidad, impacto, responsable y medida para cada uno. | 📝 ficha (por desarrollar) |
-| 19 | [0836 · Crisis: errores, retiradas y fe de erratas](../classes/0836/README.md) | Protocolo de crisis de una página con niveles de gravedad, responsables, comunicado modelo y registro. | 📝 ficha (por desarrollar) |
-| 20 | [0837 · Editorial independiente: casos y modelos](../classes/0837/README.md) | Análisis comparativo de tres editoriales independientes con modelo, fuentes de ingreso y riesgos, con fuentes citadas. | 📝 ficha (por desarrollar) |
-| 21 | [0838 · Emprender una microeditorial](../classes/0838/README.md) | Plan de lanzamiento de una microeditorial con tres títulos, inversión máxima y criterio de pausa. | 📝 ficha (por desarrollar) |
-| 22 | [0839 · Formación de equipos y cultura editorial](../classes/0839/README.md) | Documento de cultura y estilo de la casa con criterios editoriales y reglas de trabajo. | 📝 ficha (por desarrollar) |
-| 23 | [0840 · Plan de negocio editorial](../classes/0840/README.md) | Plan de negocio con resumen, mercado, operación, finanzas en tres escenarios y riesgos. | 📝 ficha (por desarrollar) |
-| 24 | [0841 · Proyecto: plan de negocio de una editorial](../classes/0841/README.md) | Plan de negocio con hoja de cálculo vinculada, tres escenarios, matriz de riesgos y declaración de IA. | 📝 ficha (por desarrollar) |
+| 1 | [37.01 · Modelo de negocio editorial](../classes/37/01/README.md) | Descripción de una página del modelo de negocio con clientes, ingresos, riesgos y recursos clave. | 📝 ficha (por desarrollar) |
+| 2 | [37.02 · Plan editorial y de catálogo](../classes/37/02/README.md) | Plan editorial de doce meses con líneas, títulos, fechas y justificación de cada colección. | 📝 ficha (por desarrollar) |
+| 3 | [37.03 · Selección de títulos y análisis de viabilidad](../classes/37/03/README.md) | Ficha de viabilidad completa de tres títulos con decisión y supuestos de ventas justificados. | 📝 ficha (por desarrollar) |
+| 4 | [37.04 · Costos de producción de un libro](../classes/37/04/README.md) | Tabla de costos de un título con fijos, variables y costo por ejemplar en tres tiradas. | 📝 ficha (por desarrollar) |
+| 5 | [37.05 · Precio de venta y márgenes](../classes/37/05/README.md) | Cálculo del reparto del precio de tapa entre cuatro actores para un título y un canal. | 📝 ficha (por desarrollar) |
+| 6 | [37.06 · Punto de equilibrio y tirada](../classes/37/06/README.md) | Hoja de cálculo con punto de equilibrio de un título para tres tiradas y su análisis. | 📝 ficha (por desarrollar) |
+| 7 | [37.07 · Flujo de caja editorial](../classes/37/07/README.md) | Proyección de caja de doce meses con meses críticos marcados y opciones para cubrirlos. | 📝 ficha (por desarrollar) |
+| 8 | [37.08 · Anticipos y regalías: impacto financiero](../classes/37/08/README.md) | Modelo de liquidación de regalías con anticipo, ventas, devoluciones y saldo para un autor. | 📝 ficha (por desarrollar) |
+| 9 | [37.09 · Presupuesto anual](../classes/37/09/README.md) | Presupuesto anual por título y por mes con supuestos escritos y reserva de contingencia. | 📝 ficha (por desarrollar) |
+| 10 | [37.10 · Gestión de inventario y devoluciones](../classes/37/10/README.md) | Informe de inventario con rotación, ejemplares inmovilizados, provisión de devoluciones y decisión por título. | 📝 ficha (por desarrollar) |
+| 11 | [37.11 · Impuestos y obligaciones legales](../classes/37/11/README.md) | Calendario de obligaciones de tu país con responsable, fecha y documento, validado por un profesional. | 📝 ficha (por desarrollar) |
+| 12 | [37.12 · Financiamiento y fondos concursables](../classes/37/12/README.md) | Postulación borrador a un fondo con presupuesto, cronograma, indicadores y plan de rendición de cuentas. | 📝 ficha (por desarrollar) |
+| 13 | [37.13 · Alianzas, coediciones y distribución](../classes/37/13/README.md) | Borrador de acuerdo de coedición con costos, territorios, derechos, plazos y responsables. | 📝 ficha (por desarrollar) |
+| 14 | [37.14 · Contratación de freelancers y proveedores](../classes/37/14/README.md) | Plantilla de encargo y hoja comparativa de tres presupuestos con criterio de selección. | 📝 ficha (por desarrollar) |
+| 15 | [37.15 · Gestión de proyectos y equipos](../classes/37/15/README.md) | Cronograma de un título con hitos, responsables, dependencias y ruta crítica marcada. | 📝 ficha (por desarrollar) |
+| 16 | [37.16 · Indicadores clave de una editorial (KPI)](../classes/37/16/README.md) | Tablero de cinco indicadores con definición, fórmula, fuente del dato y umbral de alerta. | 📝 ficha (por desarrollar) |
+| 17 | [37.17 · Gobernanza y toma de decisiones](../classes/37/17/README.md) | Documento de reglas de decisión con roles, montos de aprobación y registro de decisiones. | 📝 ficha (por desarrollar) |
+| 18 | [37.18 · Riesgo editorial y reputación](../classes/37/18/README.md) | Matriz de riesgos con probabilidad, impacto, responsable y medida para cada uno. | 📝 ficha (por desarrollar) |
+| 19 | [37.19 · Crisis: errores, retiradas y fe de erratas](../classes/37/19/README.md) | Protocolo de crisis de una página con niveles de gravedad, responsables, comunicado modelo y registro. | 📝 ficha (por desarrollar) |
+| 20 | [37.20 · Editorial independiente: casos y modelos](../classes/37/20/README.md) | Análisis comparativo de tres editoriales independientes con modelo, fuentes de ingreso y riesgos, con fuentes citadas. | 📝 ficha (por desarrollar) |
+| 21 | [37.21 · Emprender una microeditorial](../classes/37/21/README.md) | Plan de lanzamiento de una microeditorial con tres títulos, inversión máxima y criterio de pausa. | 📝 ficha (por desarrollar) |
+| 22 | [37.22 · Formación de equipos y cultura editorial](../classes/37/22/README.md) | Documento de cultura y estilo de la casa con criterios editoriales y reglas de trabajo. | 📝 ficha (por desarrollar) |
+| 23 | [37.23 · Plan de negocio editorial](../classes/37/23/README.md) | Plan de negocio con resumen, mercado, operación, finanzas en tres escenarios y riesgos. | 📝 ficha (por desarrollar) |
+| 24 | [37.24 · Proyecto: plan de negocio de una editorial](../classes/37/24/README.md) | Plan de negocio con hoja de cálculo vinculada, tres escenarios, matriz de riesgos y declaración de IA. | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -98,145 +98,145 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Cómo gana dinero una editorial y con quién? La clase describe los modelos principales: edición tradicional que asume el riesgo, servicios a autores, edición por encargo, venta directa, suscripción y derechos subsidiarios. Cada uno define de dónde viene el ingreso, quién asume el riesgo y qué recursos necesita. Ejemplo: una editorial que vive de encargos institucionales tiene ingresos más predecibles que una que depende de novedades. Lo que cuesta es describir el modelo con precisión en vez de con eslóganes. Prepara Plan editorial y de catálogo y Plan de negocio editorial.
 
-**Evidencia:** Descripción de una página del modelo de negocio con clientes, ingresos, riesgos y recursos clave. · [Abrir la clase →](../classes/0818/README.md)
+**Evidencia:** Descripción de una página del modelo de negocio con clientes, ingresos, riesgos y recursos clave. · [Abrir la clase →](../classes/37/01/README.md)
 
 ### 02. Plan editorial y de catálogo
 
 El plan editorial responde qué se publicará, cuándo y por qué. La clase enseña a construir un catálogo con líneas, colecciones y calendario, equilibrando títulos que sostienen el flujo de caja con apuestas de mayor riesgo. Ejemplo: una colección de narrativa corta y otra de ensayo local, con tres novedades por trimestre. Lo difícil es decir que no a un buen libro que no encaja. Se relaciona con Selección de títulos y análisis de viabilidad y con Presupuesto anual.
 
-**Evidencia:** Plan editorial de doce meses con líneas, títulos, fechas y justificación de cada colección. · [Abrir la clase →](../classes/0819/README.md)
+**Evidencia:** Plan editorial de doce meses con líneas, títulos, fechas y justificación de cada colección. · [Abrir la clase →](../classes/37/02/README.md)
 
 ### 03. Selección de títulos y análisis de viabilidad
 
 Decidir qué libro publicar combina criterio literario, mercado y cuentas. La clase presenta una ficha de viabilidad: valor del texto, público, competencia, costo, precio estimado, ventas razonables y riesgos. Ejemplo: un ensayo excelente para un público muy pequeño puede publicarse con tirada corta y coedición, o no publicarse. Lo habitual es sobreestimar las ventas. La ficha obliga a escribir los supuestos. Usa Plan editorial y de catálogo y prepara Costos de producción de un libro.
 
-**Evidencia:** Ficha de viabilidad completa de tres títulos con decisión y supuestos de ventas justificados. · [Abrir la clase →](../classes/0820/README.md)
+**Evidencia:** Ficha de viabilidad completa de tres títulos con decisión y supuestos de ventas justificados. · [Abrir la clase →](../classes/37/03/README.md)
 
 ### 04. Costos de producción de un libro
 
 Un libro tiene costos fijos de título, como edición, corrección, diseño y maquetación, y costos variables por ejemplar, como papel, impresión y encuadernación. La clase enseña a separarlos y a calcular el costo total y por ejemplar para distintas tiradas. Ejemplo: al duplicar la tirada, el costo por ejemplar baja porque los fijos se reparten. Lo difícil es no olvidar costos como almacenamiento y envíos. Enlaza con Precio de venta y márgenes y con Punto de equilibrio y tirada.
 
-**Evidencia:** Tabla de costos de un título con fijos, variables y costo por ejemplar en tres tiradas. · [Abrir la clase →](../classes/0821/README.md)
+**Evidencia:** Tabla de costos de un título con fijos, variables y costo por ejemplar en tres tiradas. · [Abrir la clase →](../classes/37/04/README.md)
 
 ### 05. Precio de venta y márgenes
 
 El precio sale de lo que cuesta, de lo que el mercado acepta y de lo que se reparte con la cadena. La clase explica cómo el precio de tapa se divide entre librería, distribuidor, autor y editorial, y cómo se calcula el margen real. Ejemplo: con descuentos de canal altos, un precio aparentemente rentable deja poco. Los porcentajes dependen de cada acuerdo. Cuesta distinguir margen de ganancia. Se une con Costos de producción de un libro y con Cadena de suministro, distribución y ventas (parte 39).
 
-**Evidencia:** Cálculo del reparto del precio de tapa entre cuatro actores para un título y un canal. · [Abrir la clase →](../classes/0822/README.md)
+**Evidencia:** Cálculo del reparto del precio de tapa entre cuatro actores para un título y un canal. · [Abrir la clase →](../classes/37/05/README.md)
 
 ### 06. Punto de equilibrio y tirada
 
 ¿Cuántos ejemplares hay que vender para no perder? La clase define el punto de equilibrio como el nivel de venta donde los ingresos igualan los costos, y muestra cómo se calcula con costos fijos, costo variable y precio neto. Ejemplo: con unos costos fijos y un margen por ejemplar dados, se obtiene cuántos libros se deben vender antes de ganar. Sirve para elegir tirada, no solo para predecir. Lo difícil es aceptar que vender todo no siempre significa ganar. Prepara Flujo de caja editorial.
 
-**Evidencia:** Hoja de cálculo con punto de equilibrio de un título para tres tiradas y su análisis. · [Abrir la clase →](../classes/0823/README.md)
+**Evidencia:** Hoja de cálculo con punto de equilibrio de un título para tres tiradas y su análisis. · [Abrir la clase →](../classes/37/06/README.md)
 
 ### 07. Flujo de caja editorial
 
 Una editorial rentable en papel puede quedarse sin dinero porque paga antes de cobrar. La clase enseña a proyectar entradas y salidas mes a mes: imprenta, honorarios, ventas con pago diferido y devoluciones. Ejemplo: un libro impreso en marzo se paga en abril, pero la distribuidora liquida meses después. Verás cómo detectar los meses de tensión. Lo habitual es confundir ganancia con dinero disponible. Se relaciona con Punto de equilibrio y tirada y con Anticipos y regalías: impacto financiero.
 
-**Evidencia:** Proyección de caja de doce meses con meses críticos marcados y opciones para cubrirlos. · [Abrir la clase →](../classes/0824/README.md)
+**Evidencia:** Proyección de caja de doce meses con meses críticos marcados y opciones para cubrirlos. · [Abrir la clase →](../classes/37/07/README.md)
 
 ### 08. Anticipos y regalías: impacto financiero
 
 Los anticipos adelantan dinero al autor y las regalías son el porcentaje que le corresponde por ventas. La clase muestra cómo se registran, cuándo se recuperan y cómo afectan la caja. Ejemplo: un anticipo mayor que las regalías generadas deja un saldo a favor de la editorial que quizá no se recupere. Los porcentajes y condiciones se pactan por contrato y varían. Cuesta explicar al autor un estado de cuenta. Se vincula con Autor profesional y negocio (parte 22) y con Flujo de caja editorial.
 
-**Evidencia:** Modelo de liquidación de regalías con anticipo, ventas, devoluciones y saldo para un autor. · [Abrir la clase →](../classes/0825/README.md)
+**Evidencia:** Modelo de liquidación de regalías con anticipo, ventas, devoluciones y saldo para un autor. · [Abrir la clase →](../classes/37/08/README.md)
 
 ### 09. Presupuesto anual
 
 El presupuesto traduce el plan editorial a cifras: ingresos esperados, costos por título y gastos generales. La clase enseña a construirlo desde los títulos hacia arriba, a incluir reservas y a revisarlo cada trimestre. Ejemplo: si una novedad vende menos de lo previsto, se recalcula cuánto hay para la siguiente. Lo difícil es resistir la tentación de ajustar los números a la meta. Se alimenta de Plan editorial y de catálogo y de Costos de producción de un libro. Informa Indicadores clave de una editorial (KPI).
 
-**Evidencia:** Presupuesto anual por título y por mes con supuestos escritos y reserva de contingencia. · [Abrir la clase →](../classes/0826/README.md)
+**Evidencia:** Presupuesto anual por título y por mes con supuestos escritos y reserva de contingencia. · [Abrir la clase →](../classes/37/09/README.md)
 
 ### 10. Gestión de inventario y devoluciones
 
 Los libros guardados cuestan espacio y capital, y los que vuelven de librerías cambian las cuentas. La clase explica cómo medir existencias y rotación, qué hacer con ejemplares de baja venta, cómo funciona la consignación y cómo se provisionan las devoluciones. Ejemplo: contar como ingreso definitivo una venta en consignación sobrestima el resultado. Los términos dependen de cada acuerdo. Cuesta decidir cuándo liquidar. Se relaciona con Cadena de suministro, distribución y ventas (parte 39).
 
-**Evidencia:** Informe de inventario con rotación, ejemplares inmovilizados, provisión de devoluciones y decisión por título. · [Abrir la clase →](../classes/0827/README.md)
+**Evidencia:** Informe de inventario con rotación, ejemplares inmovilizados, provisión de devoluciones y decisión por título. · [Abrir la clase →](../classes/37/10/README.md)
 
 ### 11. Impuestos y obligaciones legales
 
 Una editorial tiene obligaciones fiscales, laborales y de registro que dependen del país y de su forma jurídica. La clase da el mapa general: tipo de sociedad o actividad, impuestos sobre ventas y rentas, retenciones a autores y colaboradores, depósitos legales y registros. Ejemplo: saber qué retención aplicar al pagar regalías. Esto no es asesoría legal ni contable; se necesita un profesional local. Lo que cuesta es llevar los registros al día. Se conecta con Anticipos y regalías: impacto financiero.
 
-**Evidencia:** Calendario de obligaciones de tu país con responsable, fecha y documento, validado por un profesional. · [Abrir la clase →](../classes/0828/README.md)
+**Evidencia:** Calendario de obligaciones de tu país con responsable, fecha y documento, validado por un profesional. · [Abrir la clase →](../classes/37/11/README.md)
 
 ### 12. Financiamiento y fondos concursables
 
 Una editorial puede financiarse con capital propio, crédito, preventas, mecenazgo y fondos públicos o privados. La clase explica cómo se evalúa cada fuente por costo, plazo y condiciones, y cómo se prepara una postulación: objetivos, presupuesto, cronograma y resultados medibles. Ejemplo: un fondo para traducción cubre parte del costo, pero exige rendición de cuentas. Las convocatorias cambian cada año. Lo difícil es depender de un solo fondo. Prepara Plan de negocio editorial.
 
-**Evidencia:** Postulación borrador a un fondo con presupuesto, cronograma, indicadores y plan de rendición de cuentas. · [Abrir la clase →](../classes/0829/README.md)
+**Evidencia:** Postulación borrador a un fondo con presupuesto, cronograma, indicadores y plan de rendición de cuentas. · [Abrir la clase →](../classes/37/12/README.md)
 
 ### 13. Alianzas, coediciones y distribución
 
 Ninguna editorial hace todo sola. La clase trata la coedición, el reparto de costos y derechos con otra casa, los acuerdos con distribuidores y las alianzas con instituciones. Ejemplo: dos editoriales de países distintos comparten el costo de una traducción y cada una vende en su territorio. Se pacta quién maneja derechos, plazos y liquidaciones. Lo que cuesta es poner por escrito el reparto de decisiones. Se vincula con Localización, traducción e internacionalización (parte 31).
 
-**Evidencia:** Borrador de acuerdo de coedición con costos, territorios, derechos, plazos y responsables. · [Abrir la clase →](../classes/0830/README.md)
+**Evidencia:** Borrador de acuerdo de coedición con costos, territorios, derechos, plazos y responsables. · [Abrir la clase →](../classes/37/13/README.md)
 
 ### 14. Contratación de freelancers y proveedores
 
 Gran parte del trabajo editorial se subcontrata: corrección, traducción, diseño, ilustración, maquetación. La clase enseña a pedir presupuestos comparables, a redactar un encargo claro con alcance, plazos y forma de pago, y a evaluar proveedores. Ejemplo: un encargo sin límite de revisiones suele terminar en desacuerdo. Las condiciones laborales dependen de la ley aplicable y esto no es asesoría legal. Lo habitual es no pactar los derechos del trabajo realizado. Se relaciona con Software y producción editorial (parte 24).
 
-**Evidencia:** Plantilla de encargo y hoja comparativa de tres presupuestos con criterio de selección. · [Abrir la clase →](../classes/0831/README.md)
+**Evidencia:** Plantilla de encargo y hoja comparativa de tres presupuestos con criterio de selección. · [Abrir la clase →](../classes/37/14/README.md)
 
 ### 15. Gestión de proyectos y equipos
 
 Cada libro es un proyecto con fechas, personas y dependencias. La clase presenta cronograma, hitos, responsables, control de cambios y reuniones cortas de seguimiento. Ejemplo: un retraso de la corrección mueve la maquetación y la imprenta, y se ve antes en un cronograma con dependencias. Lo difícil es sostener el seguimiento sin burocracia. Se aplican herramientas simples. Se une con Presupuesto anual y con Formación de equipos y cultura editorial.
 
-**Evidencia:** Cronograma de un título con hitos, responsables, dependencias y ruta crítica marcada. · [Abrir la clase →](../classes/0832/README.md)
+**Evidencia:** Cronograma de un título con hitos, responsables, dependencias y ruta crítica marcada. · [Abrir la clase →](../classes/37/15/README.md)
 
 ### 16. Indicadores clave de una editorial (KPI)
 
 Los indicadores resumen la marcha del negocio en pocos números. La clase propone medir ventas por título, rotación de inventario, margen, tiempo de producción, devoluciones y cumplimiento de fechas, y explica cuándo un indicador engaña. Ejemplo: tirar de ventas totales sin mirar devoluciones oculta el problema. Cada indicador se define por escrito. Lo que cuesta es elegir pocos. Usa Presupuesto anual y se continúa en Datos, analítica y economía editorial (parte 42).
 
-**Evidencia:** Tablero de cinco indicadores con definición, fórmula, fuente del dato y umbral de alerta. · [Abrir la clase →](../classes/0833/README.md)
+**Evidencia:** Tablero de cinco indicadores con definición, fórmula, fuente del dato y umbral de alerta. · [Abrir la clase →](../classes/37/16/README.md)
 
 ### 17. Gobernanza y toma de decisiones
 
 ¿Quién decide qué publicar, cuánto invertir y cuándo parar? La clase trata roles, comités, reglas de decisión, registro de decisiones y manejo de conflictos de interés. Ejemplo: una editorial pequeña acuerda que cualquier título sobre cierto costo requiere dos aprobaciones. Lo difícil es separar el gusto del fundador de la decisión de negocio. Se vincula con Selección de títulos y análisis de viabilidad y prepara Dirección y gerencia editorial (parte 38).
 
-**Evidencia:** Documento de reglas de decisión con roles, montos de aprobación y registro de decisiones. · [Abrir la clase →](../classes/0834/README.md)
+**Evidencia:** Documento de reglas de decisión con roles, montos de aprobación y registro de decisiones. · [Abrir la clase →](../classes/37/17/README.md)
 
 ### 18. Riesgo editorial y reputación
 
 Los riesgos de una editorial son financieros, legales, de calidad y de imagen. La clase enseña a listarlos, estimar su probabilidad e impacto y definir qué hacer: evitar, reducir, trasladar o aceptar. Ejemplo: publicar una biografía sin verificar hechos expone a reclamaciones y daña la confianza. La reputación se construye con coherencia y se pierde con rapidez. Lo habitual es no revisar el mapa de riesgos. Se conecta con Crisis: errores, retiradas y fe de erratas.
 
-**Evidencia:** Matriz de riesgos con probabilidad, impacto, responsable y medida para cada uno. · [Abrir la clase →](../classes/0835/README.md)
+**Evidencia:** Matriz de riesgos con probabilidad, impacto, responsable y medida para cada uno. · [Abrir la clase →](../classes/37/18/README.md)
 
 ### 19. Crisis: errores, retiradas y fe de erratas
 
 Un error serio puede aparecer cuando el libro ya está en venta: una cita falsa, un dato peligroso, una imagen sin permiso. La clase explica cómo evaluar la gravedad, decidir entre fe de erratas, corrección en nueva edición o retirada, comunicar con transparencia y registrar lo aprendido. Ejemplo: una errata de fecha se corrige con nota; una imagen sin derechos puede exigir retirada. Lo que cuesta es actuar rápido sin improvisar. Los efectos legales dependen de la ley aplicable. Usa Riesgo editorial y reputación.
 
-**Evidencia:** Protocolo de crisis de una página con niveles de gravedad, responsables, comunicado modelo y registro. · [Abrir la clase →](../classes/0836/README.md)
+**Evidencia:** Protocolo de crisis de una página con niveles de gravedad, responsables, comunicado modelo y registro. · [Abrir la clase →](../classes/37/19/README.md)
 
 ### 20. Editorial independiente: casos y modelos
 
 Las editoriales independientes eligen caminos muy distintos: catálogos de autor, de nicho, cooperativos, de traducción o de proximidad. La clase analiza modelos desde su estructura, sin tratarlos como recetas, y pregunta qué los sostiene: público fiel, financiamiento, bajo costo fijo o alianzas. Ejemplo: una casa pequeña que vive de traducciones con ayudas y venta directa. Lo difícil es separar el caso del relato épico. Se compara con Modelo de negocio editorial.
 
-**Evidencia:** Análisis comparativo de tres editoriales independientes con modelo, fuentes de ingreso y riesgos, con fuentes citadas. · [Abrir la clase →](../classes/0837/README.md)
+**Evidencia:** Análisis comparativo de tres editoriales independientes con modelo, fuentes de ingreso y riesgos, con fuentes citadas. · [Abrir la clase →](../classes/37/20/README.md)
 
 ### 21. Emprender una microeditorial
 
 Una microeditorial arranca con pocos recursos y mucho trabajo personal. La clase explica cómo definir una propuesta clara, empezar con pocos títulos, controlar la inversión, elegir impresión bajo demanda o tiradas cortas y poner límite al riesgo. Ejemplo: lanzar tres títulos con una tirada pequeña y una preventa. Lo habitual es subestimar el tiempo de gestión y venta. No hay garantía de éxito. Se apoya en Punto de equilibrio y tirada y en Flujo de caja editorial.
 
-**Evidencia:** Plan de lanzamiento de una microeditorial con tres títulos, inversión máxima y criterio de pausa. · [Abrir la clase →](../classes/0838/README.md)
+**Evidencia:** Plan de lanzamiento de una microeditorial con tres títulos, inversión máxima y criterio de pausa. · [Abrir la clase →](../classes/37/21/README.md)
 
 ### 22. Formación de equipos y cultura editorial
 
 La cultura editorial es el conjunto de criterios que un equipo comparte sobre qué publicar y cómo trabajar. La clase trata cómo definir roles, cómo repartir tareas, cómo dar retroalimentación sobre textos y trabajo, y cómo documentar el estilo de la casa. Ejemplo: un manual de estilo interno evita discusiones repetidas. Lo difícil es sostener la cultura al crecer. Se relaciona con Gestión de proyectos y equipos y con Dirección y gerencia editorial (parte 38).
 
-**Evidencia:** Documento de cultura y estilo de la casa con criterios editoriales y reglas de trabajo. · [Abrir la clase →](../classes/0839/README.md)
+**Evidencia:** Documento de cultura y estilo de la casa con criterios editoriales y reglas de trabajo. · [Abrir la clase →](../classes/37/22/README.md)
 
 ### 23. Plan de negocio editorial
 
 El plan de negocio reúne en un documento claro quién eres, qué publicas, para quién, cómo lo produces y vendes, cuánto cuesta y cómo se financia. La clase enseña su estructura, cómo ordenar los supuestos y cómo escribir escenarios prudente, probable y optimista. Ejemplo: proyectar tres años con ventas distintas y ver cuándo se agota el capital. Lo que cuesta es redactar con honestidad. Integra Modelo de negocio editorial, Presupuesto anual y Flujo de caja editorial.
 
-**Evidencia:** Plan de negocio con resumen, mercado, operación, finanzas en tres escenarios y riesgos. · [Abrir la clase →](../classes/0840/README.md)
+**Evidencia:** Plan de negocio con resumen, mercado, operación, finanzas en tres escenarios y riesgos. · [Abrir la clase →](../classes/37/23/README.md)
 
 ### 24. Proyecto: plan de negocio de una editorial
 
 Es la integración del bloque. Entregas el plan de negocio completo de una editorial real o imaginaria: modelo, plan de catálogo de doce meses, fichas de viabilidad de tres títulos, costos y precios, punto de equilibrio, flujo de caja en tres escenarios, presupuesto anual, matriz de riesgos y calendario de obligaciones. Criterio de aceptación: cada cifra remite a un supuesto escrito y la hoja de cálculo recalcula al cambiar uno. Se declara el uso de IA. Reúne Costos de producción de un libro, Flujo de caja editorial y Riesgo editorial y reputación.
 
-**Evidencia:** Plan de negocio con hoja de cálculo vinculada, tres escenarios, matriz de riesgos y declaración de IA. · [Abrir la clase →](../classes/0841/README.md)
+**Evidencia:** Plan de negocio con hoja de cálculo vinculada, tres escenarios, matriz de riesgos y declaración de IA. · [Abrir la clase →](../classes/37/24/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

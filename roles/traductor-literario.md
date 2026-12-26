@@ -85,23 +85,23 @@ La editorial decide sobre título final, portada, notas y presentación del nomb
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 31 · Localización, traducción e internacionalización](../classes/0696/README.md)**
-  - [0696 · Traducción literaria: panorama y oficio](../classes/0696/README.md)
-  - [0697 · Traducir ficción](../classes/0697/README.md)
-  - [0698 · Traducir no ficción y textos técnicos](../classes/0698/README.md)
-  - [0699 · Revisión de traducción y cotejo](../classes/0699/README.md)
-  - [0710 · Traducción asistida (TAO) y memorias de traducción](../classes/0710/README.md)
-  - [0712 · Ética de la traducción: fidelidad y visibilidad del traductor](../classes/0712/README.md)
-- **[Parte 36 · Propiedad intelectual y derechos](../classes/0796/README.md)**
-  - [0797 · Derechos morales y patrimoniales](../classes/0797/README.md)
-  - [0801 · Contrato de edición: cláusulas](../classes/0801/README.md)
-  - [0803 · Derechos subsidiarios: traducción, audio, adaptación](../classes/0803/README.md)
-  - [0813 · Derechos e inteligencia artificial](../classes/0813/README.md)
-- **[Parte 03 · Lengua: gramática, ortografía y puntuación](../classes/0031/README.md)**
-  - [0051 · Barbarismos, extranjerismos y calcos](../classes/0051/README.md)
-  - [0054 · Variedades del español: Chile, Latinoamérica, España](../classes/0054/README.md)
-  - [0055 · Normas de la RAE y ASALE: cómo consultarlas](../classes/0055/README.md)
-  - [0056 · Diccionarios, corpus y manuales de estilo](../classes/0056/README.md)
+- **[Parte 31 · Localización, traducción e internacionalización](../classes/31/01/README.md)**
+  - [31.01 · Traducción literaria: panorama y oficio](../classes/31/01/README.md)
+  - [31.02 · Traducir ficción](../classes/31/02/README.md)
+  - [31.03 · Traducir no ficción y textos técnicos](../classes/31/03/README.md)
+  - [31.04 · Revisión de traducción y cotejo](../classes/31/04/README.md)
+  - [31.15 · Traducción asistida (TAO) y memorias de traducción](../classes/31/15/README.md)
+  - [31.17 · Ética de la traducción: fidelidad y visibilidad del traductor](../classes/31/17/README.md)
+- **[Parte 36 · Propiedad intelectual y derechos](../classes/36/01/README.md)**
+  - [36.02 · Derechos morales y patrimoniales](../classes/36/02/README.md)
+  - [36.06 · Contrato de edición: cláusulas](../classes/36/06/README.md)
+  - [36.08 · Derechos subsidiarios: traducción, audio, adaptación](../classes/36/08/README.md)
+  - [36.18 · Derechos e inteligencia artificial](../classes/36/18/README.md)
+- **[Parte 03 · Lengua: gramática, ortografía y puntuación](../classes/03/01/README.md)**
+  - [03.21 · Barbarismos, extranjerismos y calcos](../classes/03/21/README.md)
+  - [03.24 · Variedades del español: Chile, Latinoamérica, España](../classes/03/24/README.md)
+  - [03.25 · Normas de la RAE y ASALE: cómo consultarlas](../classes/03/25/README.md)
+  - [03.26 · Diccionarios, corpus y manuales de estilo](../classes/03/26/README.md)
 
 ## 📈 Progresión de carrera
 

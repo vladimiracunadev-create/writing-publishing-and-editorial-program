@@ -65,30 +65,30 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0672 · Qué es una biblioteca y qué hace](../classes/0672/README.md) | Esquema de las funciones de una biblioteca con un ejemplo real de cada una | 📝 ficha (por desarrollar) |
-| 2 | [0673 · Tipos de bibliotecas y repositorios](../classes/0673/README.md) | Cuadro comparativo de cinco tipos de bibliotecas según misión, público y colección | 📝 ficha (por desarrollar) |
-| 3 | [0674 · Sistemas de clasificación: Dewey y CDU](../classes/0674/README.md) | Tres libros clasificados con un número Dewey o CDU y su justificación | 📝 ficha (por desarrollar) |
-| 4 | [0675 · Encabezamientos de materia y tesauros](../classes/0675/README.md) | Lista de encabezamientos para cinco libros, con términos amplios y específicos relacionados | 📝 ficha (por desarrollar) |
-| 5 | [0676 · Catalogación descriptiva: RDA e ISBD](../classes/0676/README.md) | Descripción completa de un libro con fuente de cada dato y decisiones anotadas | 📝 ficha (por desarrollar) |
-| 6 | [0677 · Registros MARC en la práctica](../classes/0677/README.md) | Tres registros MARC completos y validados de libros de tu colección de práctica | 📝 ficha (por desarrollar) |
-| 7 | [0678 · Control de autoridades](../classes/0678/README.md) | Tres registros de autoridad con forma preferida, variantes y fuentes consultadas | 📝 ficha (por desarrollar) |
-| 8 | [0679 · Catálogos en línea (OPAC) y descubrimiento](../classes/0679/README.md) | Informe de uso de un OPAC real con diez búsquedas, resultados y problemas encontrados | 📝 ficha (por desarrollar) |
-| 9 | [0680 · Colecciones: selección, desarrollo y expurgo](../classes/0680/README.md) | Política de desarrollo de colecciones con criterios de selección y de expurgo | 📝 ficha (por desarrollar) |
-| 10 | [0681 · Préstamo, circulación y derechos de acceso](../classes/0681/README.md) | Política de préstamo con tipos de usuario, plazos y condiciones para material físico y digital | 📝 ficha (por desarrollar) |
-| 11 | [0682 · Bibliotecas digitales y repositorios](../classes/0682/README.md) | Ficha de política de un repositorio con metadatos, formatos aceptados y condiciones de acceso | 📝 ficha (por desarrollar) |
-| 12 | [0683 · Depósito legal y bibliotecas nacionales](../classes/0683/README.md) | Lista de comprobación de depósito legal para tu país, con fuentes oficiales y plazos | 📝 ficha (por desarrollar) |
-| 13 | [0684 · Indexación de libros: índices analíticos](../classes/0684/README.md) | Índice analítico de un capítulo con al menos treinta entradas y referencias cruzadas | 📝 ficha (por desarrollar) |
-| 14 | [0685 · Indexación automática y asistida](../classes/0685/README.md) | Comparación entre un índice automático y uno manual del mismo texto, con diferencias analizadas | 📝 ficha (por desarrollar) |
-| 15 | [0686 · Archivística básica para editoriales](../classes/0686/README.md) | Cuadro de clasificación y tabla de plazos de conservación para el archivo de una editorial | 📝 ficha (por desarrollar) |
-| 16 | [0687 · Preservación física: conservación y restauración](../classes/0687/README.md) | Plan de conservación preventiva de una colección pequeña con riesgos y medidas | 📝 ficha (por desarrollar) |
-| 17 | [0688 · Preservación digital: formatos, migración y OAIS](../classes/0688/README.md) | Plan de preservación digital con formatos, copias, verificación y calendario de migración | 📝 ficha (por desarrollar) |
-| 18 | [0689 · Persistencia de enlaces y URN](../classes/0689/README.md) | Auditoría de veinte enlaces de un documento, con estado, causa del fallo y alternativa persistente | 📝 ficha (por desarrollar) |
-| 19 | [0690 · Gestión de fondos editoriales históricos](../classes/0690/README.md) | Inventario de un fondo con criterios de valoración, estado de conservación y plan de acción | 📝 ficha (por desarrollar) |
-| 20 | [0691 · Bibliotecas escolares y fomento lector](../classes/0691/README.md) | Plan anual de una biblioteca escolar con colección, actividades y medición de uso | 📝 ficha (por desarrollar) |
-| 21 | [0692 · Bibliotecas y editoriales: compras y licencias](../classes/0692/README.md) | Dossier de oferta de una editorial para bibliotecas con catálogo, metadatos, precios y licencias | 📝 ficha (por desarrollar) |
-| 22 | [0693 · Ética bibliotecaria: censura y libre acceso](../classes/0693/README.md) | Protocolo de respuesta a una solicitud de retirada de un libro, con criterios y pasos | 📝 ficha (por desarrollar) |
-| 23 | [0694 · Proyecto: catalogar una colección pequeña](../classes/0694/README.md) | Catálogo en MARC de una colección pequeña, con autoridades y manual de decisiones | 📝 ficha (por desarrollar) |
-| 24 | [0695 · Simulador: auditoría de un catálogo](../classes/0695/README.md) | Informe de auditoría con muestra, errores por tipo, causas y plan de correcciones priorizado | 📝 ficha (por desarrollar) |
+| 1 | [30.01 · Qué es una biblioteca y qué hace](../classes/30/01/README.md) | Esquema de las funciones de una biblioteca con un ejemplo real de cada una | 📝 ficha (por desarrollar) |
+| 2 | [30.02 · Tipos de bibliotecas y repositorios](../classes/30/02/README.md) | Cuadro comparativo de cinco tipos de bibliotecas según misión, público y colección | 📝 ficha (por desarrollar) |
+| 3 | [30.03 · Sistemas de clasificación: Dewey y CDU](../classes/30/03/README.md) | Tres libros clasificados con un número Dewey o CDU y su justificación | 📝 ficha (por desarrollar) |
+| 4 | [30.04 · Encabezamientos de materia y tesauros](../classes/30/04/README.md) | Lista de encabezamientos para cinco libros, con términos amplios y específicos relacionados | 📝 ficha (por desarrollar) |
+| 5 | [30.05 · Catalogación descriptiva: RDA e ISBD](../classes/30/05/README.md) | Descripción completa de un libro con fuente de cada dato y decisiones anotadas | 📝 ficha (por desarrollar) |
+| 6 | [30.06 · Registros MARC en la práctica](../classes/30/06/README.md) | Tres registros MARC completos y validados de libros de tu colección de práctica | 📝 ficha (por desarrollar) |
+| 7 | [30.07 · Control de autoridades](../classes/30/07/README.md) | Tres registros de autoridad con forma preferida, variantes y fuentes consultadas | 📝 ficha (por desarrollar) |
+| 8 | [30.08 · Catálogos en línea (OPAC) y descubrimiento](../classes/30/08/README.md) | Informe de uso de un OPAC real con diez búsquedas, resultados y problemas encontrados | 📝 ficha (por desarrollar) |
+| 9 | [30.09 · Colecciones: selección, desarrollo y expurgo](../classes/30/09/README.md) | Política de desarrollo de colecciones con criterios de selección y de expurgo | 📝 ficha (por desarrollar) |
+| 10 | [30.10 · Préstamo, circulación y derechos de acceso](../classes/30/10/README.md) | Política de préstamo con tipos de usuario, plazos y condiciones para material físico y digital | 📝 ficha (por desarrollar) |
+| 11 | [30.11 · Bibliotecas digitales y repositorios](../classes/30/11/README.md) | Ficha de política de un repositorio con metadatos, formatos aceptados y condiciones de acceso | 📝 ficha (por desarrollar) |
+| 12 | [30.12 · Depósito legal y bibliotecas nacionales](../classes/30/12/README.md) | Lista de comprobación de depósito legal para tu país, con fuentes oficiales y plazos | 📝 ficha (por desarrollar) |
+| 13 | [30.13 · Indexación de libros: índices analíticos](../classes/30/13/README.md) | Índice analítico de un capítulo con al menos treinta entradas y referencias cruzadas | 📝 ficha (por desarrollar) |
+| 14 | [30.14 · Indexación automática y asistida](../classes/30/14/README.md) | Comparación entre un índice automático y uno manual del mismo texto, con diferencias analizadas | 📝 ficha (por desarrollar) |
+| 15 | [30.15 · Archivística básica para editoriales](../classes/30/15/README.md) | Cuadro de clasificación y tabla de plazos de conservación para el archivo de una editorial | 📝 ficha (por desarrollar) |
+| 16 | [30.16 · Preservación física: conservación y restauración](../classes/30/16/README.md) | Plan de conservación preventiva de una colección pequeña con riesgos y medidas | 📝 ficha (por desarrollar) |
+| 17 | [30.17 · Preservación digital: formatos, migración y OAIS](../classes/30/17/README.md) | Plan de preservación digital con formatos, copias, verificación y calendario de migración | 📝 ficha (por desarrollar) |
+| 18 | [30.18 · Persistencia de enlaces y URN](../classes/30/18/README.md) | Auditoría de veinte enlaces de un documento, con estado, causa del fallo y alternativa persistente | 📝 ficha (por desarrollar) |
+| 19 | [30.19 · Gestión de fondos editoriales históricos](../classes/30/19/README.md) | Inventario de un fondo con criterios de valoración, estado de conservación y plan de acción | 📝 ficha (por desarrollar) |
+| 20 | [30.20 · Bibliotecas escolares y fomento lector](../classes/30/20/README.md) | Plan anual de una biblioteca escolar con colección, actividades y medición de uso | 📝 ficha (por desarrollar) |
+| 21 | [30.21 · Bibliotecas y editoriales: compras y licencias](../classes/30/21/README.md) | Dossier de oferta de una editorial para bibliotecas con catálogo, metadatos, precios y licencias | 📝 ficha (por desarrollar) |
+| 22 | [30.22 · Ética bibliotecaria: censura y libre acceso](../classes/30/22/README.md) | Protocolo de respuesta a una solicitud de retirada de un libro, con criterios y pasos | 📝 ficha (por desarrollar) |
+| 23 | [30.23 · Proyecto: catalogar una colección pequeña](../classes/30/23/README.md) | Catálogo en MARC de una colección pequeña, con autoridades y manual de decisiones | 📝 ficha (por desarrollar) |
+| 24 | [30.24 · Simulador: auditoría de un catálogo](../classes/30/24/README.md) | Informe de auditoría con muestra, errores por tipo, causas y plan de correcciones priorizado | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -98,145 +98,145 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Para qué existe una biblioteca más allá de guardar libros? Reúne, organiza, conserva y pone a disposición recursos de información para una comunidad. Ejemplo: una biblioteca universitaria selecciona, cataloga, presta y orienta a quienes investigan. Cuesta ver que lo central es el servicio y no el edificio. Se conecta con Tipos de bibliotecas y repositorios y con Catálogos en línea (OPAC) y descubrimiento, y da contexto a Metadatos para bibliotecas, vista en la parte 27.
 
-**Evidencia:** Esquema de las funciones de una biblioteca con un ejemplo real de cada una · [Abrir la clase →](../classes/0672/README.md)
+**Evidencia:** Esquema de las funciones de una biblioteca con un ejemplo real de cada una · [Abrir la clase →](../classes/30/01/README.md)
 
 ### 02. Tipos de bibliotecas y repositorios
 
 ¿Todas las bibliotecas hacen lo mismo? No: las nacionales conservan y reciben depósito, las públicas atienden a la comunidad, las universitarias apoyan estudio e investigación, las escolares fomentan la lectura, las especializadas cubren un área. Los repositorios guardan producción digital. Ejemplo: un libro editado por una universidad puede acabar en su repositorio y en la biblioteca nacional. Cuesta entender que cada tipo tiene reglas de compra distintas. Se conecta con Bibliotecas escolares y fomento lector.
 
-**Evidencia:** Cuadro comparativo de cinco tipos de bibliotecas según misión, público y colección · [Abrir la clase →](../classes/0673/README.md)
+**Evidencia:** Cuadro comparativo de cinco tipos de bibliotecas según misión, público y colección · [Abrir la clase →](../classes/30/02/README.md)
 
 ### 03. Sistemas de clasificación: Dewey y CDU
 
 ¿Cómo se decide en qué estante va un libro? Dewey y la Clasificación Decimal Universal organizan el conocimiento en clases numéricas que se subdividen. Ejemplo: un libro de historia del libro se ubica en un número que lo acerca a otros del mismo tema. Cuesta aceptar que una clasificación impone una visión del saber y que hay que elegir un número principal. Se conecta con Clasificaciones temáticas: BISAC, Thema, CDU, Dewey en la parte 27 y con Encabezamientos de materia y tesauros.
 
-**Evidencia:** Tres libros clasificados con un número Dewey o CDU y su justificación · [Abrir la clase →](../classes/0674/README.md)
+**Evidencia:** Tres libros clasificados con un número Dewey o CDU y su justificación · [Abrir la clase →](../classes/30/03/README.md)
 
 ### 04. Encabezamientos de materia y tesauros
 
 ¿Cómo se nombra de qué trata un libro de forma consistente? Los encabezamientos de materia son términos normalizados; el tesauro añade relaciones entre términos (más amplio, más específico, relacionado). Ejemplo: se escoge «Edición de libros» como forma única aunque la gente busque con otras palabras. Cuesta no confundirlos con palabras clave libres. Se conecta con Control de autoridades y con Palabras clave y categorías en tiendas en la parte 27.
 
-**Evidencia:** Lista de encabezamientos para cinco libros, con términos amplios y específicos relacionados · [Abrir la clase →](../classes/0675/README.md)
+**Evidencia:** Lista de encabezamientos para cinco libros, con términos amplios y específicos relacionados · [Abrir la clase →](../classes/30/04/README.md)
 
 ### 05. Catalogación descriptiva: RDA e ISBD
 
 ¿Qué datos se transcriben del libro y cómo? ISBD fija un orden y una puntuación para la descripción; RDA ofrece instrucciones basadas en elementos y relaciones entre obras, expresiones y manifestaciones. Ejemplo: se toma el título de la portada y la fecha de la página de créditos. Cuesta decidir cuál es la fuente principal y qué hacer con datos contradictorios. Se conecta con Registros MARC en la práctica y con BIBFRAME y datos enlazados en la parte 27.
 
-**Evidencia:** Descripción completa de un libro con fuente de cada dato y decisiones anotadas · [Abrir la clase →](../classes/0676/README.md)
+**Evidencia:** Descripción completa de un libro con fuente de cada dato y decisiones anotadas · [Abrir la clase →](../classes/30/05/README.md)
 
 ### 06. Registros MARC en la práctica
 
 ¿Cómo se pasa de la descripción a un registro que otros sistemas entienden? Se colocan los datos en campos, indicadores y subcampos de MARC. Ejemplo: el título va en un campo propio, con un indicador que dice cuántos caracteres omitir al ordenar. Cuesta recordar la tabla de campos y no equivocar los indicadores. Se apoya en Registros MARC de la parte 27, en Catalogación descriptiva: RDA e ISBD y alimenta Catálogos en línea (OPAC) y descubrimiento.
 
-**Evidencia:** Tres registros MARC completos y validados de libros de tu colección de práctica · [Abrir la clase →](../classes/0677/README.md)
+**Evidencia:** Tres registros MARC completos y validados de libros de tu colección de práctica · [Abrir la clase →](../classes/30/06/README.md)
 
 ### 07. Control de autoridades
 
 ¿Cómo se evita que una persona o una entidad aparezca con varias formas de nombre? Se crea un registro de autoridad con la forma preferida, las variantes y las relaciones. Ejemplo: una autora con seudónimo y nombre civil se enlaza en un solo registro. Cuesta decidir la forma preferida con fuentes contradictorias. Se conecta con Datos de autoridad y control de nombres en la parte 27, con ISNI, GTIN y códigos de barras y con Encabezamientos de materia y tesauros.
 
-**Evidencia:** Tres registros de autoridad con forma preferida, variantes y fuentes consultadas · [Abrir la clase →](../classes/0678/README.md)
+**Evidencia:** Tres registros de autoridad con forma preferida, variantes y fuentes consultadas · [Abrir la clase →](../classes/30/07/README.md)
 
 ### 08. Catálogos en línea (OPAC) y descubrimiento
 
 ¿Cómo encuentra una persona usuaria lo que busca en una biblioteca? El OPAC es el catálogo público en línea; los sistemas de descubrimiento permiten buscar a la vez en catálogos, bases y repositorios. Ejemplo: una búsqueda por tema que sugiere resultados relacionados mediante encabezamientos. Cuesta lograr que la interfaz sea comprensible y que los datos estén limpios. Se conecta con Descubribilidad en buscadores y catálogos en la parte 27 y con Registros MARC en la práctica.
 
-**Evidencia:** Informe de uso de un OPAC real con diez búsquedas, resultados y problemas encontrados · [Abrir la clase →](../classes/0679/README.md)
+**Evidencia:** Informe de uso de un OPAC real con diez búsquedas, resultados y problemas encontrados · [Abrir la clase →](../classes/30/08/README.md)
 
 ### 09. Colecciones: selección, desarrollo y expurgo
 
 ¿Qué libros entran, cuáles se mantienen y cuáles salen? La selección elige según misión y presupuesto; el desarrollo equilibra la colección; el expurgo retira materiales obsoletos, dañados o duplicados con criterios escritos. Ejemplo: una biblioteca escolar retira manuales con datos desactualizados. Cuesta tomar decisiones sin sesgos personales y explicar el expurgo. Se conecta con Bibliotecas y editoriales: compras y licencias y con Ética bibliotecaria: censura y libre acceso.
 
-**Evidencia:** Política de desarrollo de colecciones con criterios de selección y de expurgo · [Abrir la clase →](../classes/0680/README.md)
+**Evidencia:** Política de desarrollo de colecciones con criterios de selección y de expurgo · [Abrir la clase →](../classes/30/09/README.md)
 
 ### 10. Préstamo, circulación y derechos de acceso
 
 ¿Bajo qué condiciones se presta un documento? La circulación registra préstamos, devoluciones y reservas; los derechos de acceso regulan qué puede hacerse con cada material, según licencia o ley. Ejemplo: una biblioteca presta un libro físico por 14 días y un libro digital con límite de copias simultáneas. Cuesta distinguir el préstamo físico del digital, con reglas distintas que dependen de la ley aplicable. Se conecta con Propiedad intelectual y derechos (parte 36).
 
-**Evidencia:** Política de préstamo con tipos de usuario, plazos y condiciones para material físico y digital · [Abrir la clase →](../classes/0681/README.md)
+**Evidencia:** Política de préstamo con tipos de usuario, plazos y condiciones para material físico y digital · [Abrir la clase →](../classes/30/10/README.md)
 
 ### 11. Bibliotecas digitales y repositorios
 
 ¿Cómo se organizan colecciones que nacen o se convierten en digitales? Se definen formatos, metadatos, políticas de acceso y plan de preservación. Ejemplo: un repositorio universitario recibe tesis con un conjunto de metadatos acordado. Cuesta decidir derechos y versiones de cada documento. Se conecta con Dublin Core y esquemas simples en la parte 27, con ISSN, DOI, ORCID y otros identificadores y con Preservación digital: formatos, migración y OAIS.
 
-**Evidencia:** Ficha de política de un repositorio con metadatos, formatos aceptados y condiciones de acceso · [Abrir la clase →](../classes/0682/README.md)
+**Evidencia:** Ficha de política de un repositorio con metadatos, formatos aceptados y condiciones de acceso · [Abrir la clase →](../classes/30/11/README.md)
 
 ### 12. Depósito legal y bibliotecas nacionales
 
 ¿Por qué una editorial debe entregar ejemplares a una institución? En muchos países, la ley obliga a depositar copias de lo publicado para que la biblioteca nacional constituya la memoria bibliográfica del país. Ejemplo: se entregan cuatro ejemplares y se obtiene un número de registro. Las reglas, los plazos y los materiales cubiertos dependen de cada país; no es asesoría legal. Se conecta con Metadatos para bibliotecas en la parte 27 y con Revistas y publicaciones seriadas.
 
-**Evidencia:** Lista de comprobación de depósito legal para tu país, con fuentes oficiales y plazos · [Abrir la clase →](../classes/0683/README.md)
+**Evidencia:** Lista de comprobación de depósito legal para tu país, con fuentes oficiales y plazos · [Abrir la clase →](../classes/30/12/README.md)
 
 ### 13. Indexación de libros: índices analíticos
 
 ¿Cómo ayuda un índice al final del libro a encontrar un tema? Un índice analítico lista nombres, conceptos y lugares con referencias a páginas, ordenados alfabéticamente. Ejemplo: en un libro de historia, la entrada «censura» remite a los capítulos relevantes y a términos relacionados. Cuesta decidir qué entradas merecen estar y cómo agrupar variantes. Se conecta con Indexación automática y asistida y con Construcción integral de un libro (parte 20).
 
-**Evidencia:** Índice analítico de un capítulo con al menos treinta entradas y referencias cruzadas · [Abrir la clase →](../classes/0684/README.md)
+**Evidencia:** Índice analítico de un capítulo con al menos treinta entradas y referencias cruzadas · [Abrir la clase →](../classes/30/13/README.md)
 
 ### 14. Indexación automática y asistida
 
 ¿Qué pueden hacer los programas por un índice? Extraen términos candidatos, detectan nombres y proponen entradas, pero no entienden el sentido como una persona indexadora. Ejemplo: un programa propone «Madrid» veinte veces cuando solo en tres pasajes el lugar es relevante. Cuesta evaluar qué se acepta y qué se descarta. Se conecta con Indexación de libros: índices analíticos y con IA aplicada al ecosistema editorial (parte 32); cualquier uso de IA debe declararse y verificarse.
 
-**Evidencia:** Comparación entre un índice automático y uno manual del mismo texto, con diferencias analizadas · [Abrir la clase →](../classes/0685/README.md)
+**Evidencia:** Comparación entre un índice automático y uno manual del mismo texto, con diferencias analizadas · [Abrir la clase →](../classes/30/14/README.md)
 
 ### 15. Archivística básica para editoriales
 
 ¿Qué documentos de una editorial conviene conservar como archivo? Contratos, originales, pruebas, correspondencia, permisos y cuentas. La archivística distingue el archivo de la biblioteca: guarda documentos generados por una actividad, con su contexto. Ejemplo: un fondo organizado por título conserva contrato, correcciones y archivo final. Cuesta decidir plazos y qué eliminar. Se conecta con Gestión de fondos editoriales históricos y con La editorial como empresa (parte 37).
 
-**Evidencia:** Cuadro de clasificación y tabla de plazos de conservación para el archivo de una editorial · [Abrir la clase →](../classes/0686/README.md)
+**Evidencia:** Cuadro de clasificación y tabla de plazos de conservación para el archivo de una editorial · [Abrir la clase →](../classes/30/15/README.md)
 
 ### 16. Preservación física: conservación y restauración
 
 ¿Cómo se alarga la vida de un objeto de papel? La conservación previene el daño controlando humedad, temperatura, luz, plagas y manipulación; la restauración interviene sobre el daño ya producido. Ejemplo: guardar libros en cajas libres de ácido y evitar el sol directo. Cuesta aceptar que no toda intervención es reversible y que hay casos que requieren profesionales. Se conecta con Tipografía, diseño y producción física (parte 25) y con Gestión de fondos editoriales históricos.
 
-**Evidencia:** Plan de conservación preventiva de una colección pequeña con riesgos y medidas · [Abrir la clase →](../classes/0687/README.md)
+**Evidencia:** Plan de conservación preventiva de una colección pequeña con riesgos y medidas · [Abrir la clase →](../classes/30/16/README.md)
 
 ### 17. Preservación digital: formatos, migración y OAIS
 
 ¿Cómo se evita que un archivo digital se vuelva ilegible? Se eligen formatos abiertos y documentados, se hacen copias en lugares distintos, se verifican con sumas de control y se migran cuando cambian las tecnologías. OAIS es un modelo de referencia para archivos digitales. Ejemplo: se conserva un libro en EPUB y PDF/A con sus metadatos. Cuesta mantener el esfuerzo en el tiempo. Se conecta con Digital publishing, EPUB y accesibilidad (parte 26) y con Persistencia de enlaces y URN.
 
-**Evidencia:** Plan de preservación digital con formatos, copias, verificación y calendario de migración · [Abrir la clase →](../classes/0688/README.md)
+**Evidencia:** Plan de preservación digital con formatos, copias, verificación y calendario de migración · [Abrir la clase →](../classes/30/17/README.md)
 
 ### 18. Persistencia de enlaces y URN
 
 ¿Por qué los enlaces dejan de funcionar y cómo se evita? Una dirección web puede cambiar o desaparecer; los identificadores persistentes, como los URN y los DOI, apuntan al objeto mediante un servicio de resolución que se actualiza. Ejemplo: una cita con DOI sigue resolviendo aunque cambie el servidor. Cuesta que alguien mantenga el servicio. Se conecta con ISSN, DOI, ORCID y otros identificadores en la parte 27 y con Bibliotecas digitales y repositorios.
 
-**Evidencia:** Auditoría de veinte enlaces de un documento, con estado, causa del fallo y alternativa persistente · [Abrir la clase →](../classes/0689/README.md)
+**Evidencia:** Auditoría de veinte enlaces de un documento, con estado, causa del fallo y alternativa persistente · [Abrir la clase →](../classes/30/18/README.md)
 
 ### 19. Gestión de fondos editoriales históricos
 
 ¿Qué hacer con el catálogo antiguo de una editorial, sus archivos y su memoria? Se inventaría, se ordena, se protege y se decide qué se digitaliza o dona. Ejemplo: una editorial con cincuenta años de historia encuentra cajas de originales y cartas de autores. Cuesta valorar qué tiene interés histórico y resolver derechos pendientes. Se conecta con Archivística básica para editoriales, con Preservación física: conservación y restauración y con Historia del libro y de la edición (parte 41).
 
-**Evidencia:** Inventario de un fondo con criterios de valoración, estado de conservación y plan de acción · [Abrir la clase →](../classes/0690/README.md)
+**Evidencia:** Inventario de un fondo con criterios de valoración, estado de conservación y plan de acción · [Abrir la clase →](../classes/30/19/README.md)
 
 ### 20. Bibliotecas escolares y fomento lector
 
 ¿Qué función cumple la biblioteca dentro de una escuela? Apoya el currículo, forma en búsqueda de información y despierta el gusto por leer. Ejemplo: un programa de lectura donde cada curso elige un libro del mes y comenta en grupo. Cuesta conseguir presupuesto, espacio y tiempo. Se conecta con Tipos de bibliotecas y repositorios, con Psicología del lector (parte 34) y con Edición educativa, técnica y especializada (parte 47).
 
-**Evidencia:** Plan anual de una biblioteca escolar con colección, actividades y medición de uso · [Abrir la clase →](../classes/0691/README.md)
+**Evidencia:** Plan anual de una biblioteca escolar con colección, actividades y medición de uso · [Abrir la clase →](../classes/30/20/README.md)
 
 ### 21. Bibliotecas y editoriales: compras y licencias
 
 ¿Cómo compra una biblioteca y qué necesita una editorial para venderle? Las compras pasan por catálogos, proveedores y licitaciones; los libros digitales se suelen licenciar con condiciones de uso. Ejemplo: una biblioteca pide un libro con descuento por volumen y metadatos listos para catalogar. Cuesta conocer procesos y plazos de cada país. Las condiciones comerciales cambian: verificar vigencia. Se conecta con Cadena de suministro, distribución y ventas (parte 39).
 
-**Evidencia:** Dossier de oferta de una editorial para bibliotecas con catálogo, metadatos, precios y licencias · [Abrir la clase →](../classes/0692/README.md)
+**Evidencia:** Dossier de oferta de una editorial para bibliotecas con catálogo, metadatos, precios y licencias · [Abrir la clase →](../classes/30/21/README.md)
 
 ### 22. Ética bibliotecaria: censura y libre acceso
 
 ¿Hasta dónde llega el deber de ofrecer información a todas las personas? Los códigos éticos del sector defienden el acceso libre y la confidencialidad de la persona usuaria, pero conviven con leyes, presiones sociales y límites de edad. Ejemplo: una petición de retirar un libro de una biblioteca escolar. Cuesta equilibrar derechos y sensibilidades; la respuesta depende de la ley aplicable y de la política institucional. Se conecta con Ética, sostenibilidad y responsabilidad editorial (parte 48).
 
-**Evidencia:** Protocolo de respuesta a una solicitud de retirada de un libro, con criterios y pasos · [Abrir la clase →](../classes/0693/README.md)
+**Evidencia:** Protocolo de respuesta a una solicitud de retirada de un libro, con criterios y pasos · [Abrir la clase →](../classes/30/22/README.md)
 
 ### 23. Proyecto: catalogar una colección pequeña
 
 Se entrega el catálogo de una colección de entre quince y treinta libros: clasificación, encabezamientos de materia, descripción, registros MARC y registros de autoridad para nombres repetidos. Criterio de aceptación: cada registro valida, cada dato proviene de una fuente indicada y las búsquedas por autor, título y materia dan resultados coherentes. Cuesta mantener decisiones uniformes entre registros. Integra desde Sistemas de clasificación: Dewey y CDU hasta Control de autoridades.
 
-**Evidencia:** Catálogo en MARC de una colección pequeña, con autoridades y manual de decisiones · [Abrir la clase →](../classes/0694/README.md)
+**Evidencia:** Catálogo en MARC de una colección pequeña, con autoridades y manual de decisiones · [Abrir la clase →](../classes/30/23/README.md)
 
 ### 24. Simulador: auditoría de un catálogo
 
 Recibes un catálogo con errores sembrados: duplicados, nombres sin autoridad, clasificaciones incoherentes, campos vacíos y enlaces rotos. Debes medir una muestra, clasificar los fallos, proponer correcciones y priorizarlas. Criterio de aceptación: el informe cuantifica los errores, identifica sus causas y propone acciones realistas. Cuesta distinguir un error de una decisión de catalogación defendible. Aplica Registros MARC en la práctica, Control de autoridades y Catálogos en línea (OPAC) y descubrimiento, y se compara con Calidad de metadatos y auditoría en la parte 27.
 
-**Evidencia:** Informe de auditoría con muestra, errores por tipo, causas y plan de correcciones priorizado · [Abrir la clase →](../classes/0695/README.md)
+**Evidencia:** Informe de auditoría con muestra, errores por tipo, causas y plan de correcciones priorizado · [Abrir la clase →](../classes/30/24/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

@@ -84,25 +84,25 @@ Este rol importa porque las decisiones de portafolio son lentas y caras de rever
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 38 · Dirección y gerencia editorial](../classes/0842/README.md)**
-  - [0842 · El rol del gerente editorial: mandato y alcance](../classes/0842/README.md)
-  - [0843 · Estrategia editorial de tres a cinco años](../classes/0843/README.md)
-  - [0845 · Comité editorial: diseño, reglas y decisiones](../classes/0845/README.md)
-  - [0846 · Gestión de presupuestos y control de gestión](../classes/0846/README.md)
-  - [0854 · Indicadores de gestión y tablero directivo](../classes/0854/README.md)
-  - [0863 · Proyecto: plan de dirección editorial a 12 meses](../classes/0863/README.md)
-- **[Parte 37 · La editorial como empresa](../classes/0818/README.md)**
-  - [0818 · Modelo de negocio editorial](../classes/0818/README.md)
-  - [0821 · Costos de producción de un libro](../classes/0821/README.md)
-  - [0823 · Punto de equilibrio y tirada](../classes/0823/README.md)
-  - [0834 · Gobernanza y toma de decisiones](../classes/0834/README.md)
-  - [0841 · Proyecto: plan de negocio de una editorial](../classes/0841/README.md)
-- **[Parte 21 · Editorial tradicional y cargos](../classes/0458/README.md)**
-  - [0460 · Organigrama editorial](../classes/0460/README.md)
-  - [0461 · Editor/a y director/a editorial](../classes/0461/README.md)
-  - [0476 · Líneas y colecciones editoriales](../classes/0476/README.md)
-  - [0477 · Catálogo: planificación y rotación](../classes/0477/README.md)
-  - [0485 · Proyecto: plan de colección editorial](../classes/0485/README.md)
+- **[Parte 38 · Dirección y gerencia editorial](../classes/38/01/README.md)**
+  - [38.01 · El rol del gerente editorial: mandato y alcance](../classes/38/01/README.md)
+  - [38.02 · Estrategia editorial de tres a cinco años](../classes/38/02/README.md)
+  - [38.04 · Comité editorial: diseño, reglas y decisiones](../classes/38/04/README.md)
+  - [38.05 · Gestión de presupuestos y control de gestión](../classes/38/05/README.md)
+  - [38.13 · Indicadores de gestión y tablero directivo](../classes/38/13/README.md)
+  - [38.22 · Proyecto: plan de dirección editorial a 12 meses](../classes/38/22/README.md)
+- **[Parte 37 · La editorial como empresa](../classes/37/01/README.md)**
+  - [37.01 · Modelo de negocio editorial](../classes/37/01/README.md)
+  - [37.04 · Costos de producción de un libro](../classes/37/04/README.md)
+  - [37.06 · Punto de equilibrio y tirada](../classes/37/06/README.md)
+  - [37.17 · Gobernanza y toma de decisiones](../classes/37/17/README.md)
+  - [37.24 · Proyecto: plan de negocio de una editorial](../classes/37/24/README.md)
+- **[Parte 21 · Editorial tradicional y cargos](../classes/21/01/README.md)**
+  - [21.03 · Organigrama editorial](../classes/21/03/README.md)
+  - [21.04 · Editor/a y director/a editorial](../classes/21/04/README.md)
+  - [21.19 · Líneas y colecciones editoriales](../classes/21/19/README.md)
+  - [21.20 · Catálogo: planificación y rotación](../classes/21/20/README.md)
+  - [21.28 · Proyecto: plan de colección editorial](../classes/21/28/README.md)
 
 ## 📈 Progresión de carrera
 

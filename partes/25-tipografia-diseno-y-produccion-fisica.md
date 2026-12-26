@@ -64,30 +64,30 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0560 · Anatomía de la letra y familias tipográficas](../classes/0560/README.md) | Esquema rotulado de una letra y tabla de una familia con sus estilos y pesos. | ✅ desarrollada |
-| 2 | [0561 · Clasificación tipográfica](../classes/0561/README.md) | Seis muestras clasificadas con los rasgos que justifican cada categoría. | ✅ desarrollada |
-| 3 | [0562 · Legibilidad y lectura continua](../classes/0562/README.md) | Prueba de lectura con dos composiciones de un mismo texto y tus observaciones. | ✅ desarrollada |
-| 4 | [0563 · Tipografía para texto, títulos y notas](../classes/0563/README.md) | Hoja de estilos tipográficos con familia, cuerpo y uso para cinco elementos del libro. | ✅ desarrollada |
-| 5 | [0564 · Espaciado: interletra, interlínea, justificación](../classes/0564/README.md) | Comparación de un párrafo justificado y en bandera con ajustes de espaciado anotados. | ✅ desarrollada |
-| 6 | [0565 · Retícula, mancha y márgenes](../classes/0565/README.md) | Plantilla de página con medidas de márgenes, mancha y columnas para un formato concreto. | ✅ desarrollada |
-| 7 | [0566 · Jerarquías y estilos de párrafo](../classes/0566/README.md) | Guía de estilos con niveles, parámetros y un capítulo de prueba maquetado con ellos. | ✅ desarrollada |
-| 8 | [0567 · Cubierta: composición, color y lectura](../classes/0567/README.md) | Tres propuestas de cubierta evaluadas en tamaño real y en miniatura con una elección argumentada. | ✅ desarrollada |
-| 9 | [0568 · Color: RGB, CMYK y Pantone](../classes/0568/README.md) | Tabla de un mismo color en RGB, CMYK y directo con observaciones del cambio visual. | ✅ desarrollada |
-| 10 | [0569 · Resolución, formatos de imagen y PDF/X](../classes/0569/README.md) | Lista de verificación de un PDF/X con resolución de imágenes y fuentes incrustadas. | ✅ desarrollada |
-| 11 | [0570 · Papel: tipos, gramaje y volumen](../classes/0570/README.md) | Muestras de tres papeles con tipo, gramaje y volumen, y su cálculo de grosor para un libro. | ✅ desarrollada |
-| 12 | [0571 · Formatos y tamaños de libro](../classes/0571/README.md) | Cuadro comparativo de tres formatos para un mismo título con ventajas y costos aproximados por verificar. | ✅ desarrollada |
-| 13 | [0572 · Encuadernación: rústica, tapa dura, cosido, hot-melt](../classes/0572/README.md) | Tabla de cuatro tipos de encuadernación con ventajas, límites y un caso de uso para cada uno. | ✅ desarrollada |
-| 14 | [0573 · Acabados: laminado, barniz, estampado](../classes/0573/README.md) | Ficha con dos acabados para una cubierta, su efecto, su riesgo y su impacto en costo. | ✅ desarrollada |
-| 15 | [0574 · Offset, digital y tirada corta](../classes/0574/README.md) | Comparación de costos entre offset y digital para tres tiradas con supuestos declarados. | ✅ desarrollada |
-| 16 | [0575 · Impresión bajo demanda](../classes/0575/README.md) | Informe sobre dos servicios de impresión bajo demanda con opciones, límites y condiciones por verificar. | ✅ desarrollada |
-| 17 | [0576 · Preprensa: sangrado, trazado y troquel](../classes/0576/README.md) | Un archivo de cubierta con sangrado y marcas correctas y una lista de revisión de preprensa. | ✅ desarrollada |
-| 18 | [0577 · Pruebas de color y pruebas de máquina](../classes/0577/README.md) | Hoja de aprobación de prueba con lista de puntos revisados y firma o fecha. | ✅ desarrollada |
-| 19 | [0578 · Cálculo de costos de producción](../classes/0578/README.md) | Hoja de cálculo con desglose de costos y tres escenarios de tirada con supuestos. | ✅ desarrollada |
-| 20 | [0579 · Cotización y trato con imprentas](../classes/0579/README.md) | Solicitud de cotización con especificaciones y un cuadro comparativo de dos presupuestos. | ✅ desarrollada |
-| 21 | [0580 · Autopsia de un libro físico defectuoso](../classes/0580/README.md) | Informe de diagnóstico de un libro con defectos, causa probable y medidas preventivas. | ✅ desarrollada |
-| 22 | [0581 · Sostenibilidad: papel, tintas y logística](../classes/0581/README.md) | Lista de cinco decisiones de producción que reducen impacto y la evidencia que las respalda. | ✅ desarrollada |
-| 23 | [0582 · Libros accesibles impresos: braille y letra grande](../classes/0582/README.md) | Especificación de una edición en letra grande con tamaño, contraste y estimación de páginas. | ✅ desarrollada |
-| 24 | [0583 · Proyecto: especificación técnica para imprenta](../classes/0583/README.md) | Documento de especificación técnica con maqueta de muestra y solicitud de cotización completa. | ✅ desarrollada |
+| 1 | [25.01 · Anatomía de la letra y familias tipográficas](../classes/25/01/README.md) | Esquema rotulado de una letra y tabla de una familia con sus estilos y pesos. | ✅ desarrollada |
+| 2 | [25.02 · Clasificación tipográfica](../classes/25/02/README.md) | Seis muestras clasificadas con los rasgos que justifican cada categoría. | ✅ desarrollada |
+| 3 | [25.03 · Legibilidad y lectura continua](../classes/25/03/README.md) | Prueba de lectura con dos composiciones de un mismo texto y tus observaciones. | ✅ desarrollada |
+| 4 | [25.04 · Tipografía para texto, títulos y notas](../classes/25/04/README.md) | Hoja de estilos tipográficos con familia, cuerpo y uso para cinco elementos del libro. | ✅ desarrollada |
+| 5 | [25.05 · Espaciado: interletra, interlínea, justificación](../classes/25/05/README.md) | Comparación de un párrafo justificado y en bandera con ajustes de espaciado anotados. | ✅ desarrollada |
+| 6 | [25.06 · Retícula, mancha y márgenes](../classes/25/06/README.md) | Plantilla de página con medidas de márgenes, mancha y columnas para un formato concreto. | ✅ desarrollada |
+| 7 | [25.07 · Jerarquías y estilos de párrafo](../classes/25/07/README.md) | Guía de estilos con niveles, parámetros y un capítulo de prueba maquetado con ellos. | ✅ desarrollada |
+| 8 | [25.08 · Cubierta: composición, color y lectura](../classes/25/08/README.md) | Tres propuestas de cubierta evaluadas en tamaño real y en miniatura con una elección argumentada. | ✅ desarrollada |
+| 9 | [25.09 · Color: RGB, CMYK y Pantone](../classes/25/09/README.md) | Tabla de un mismo color en RGB, CMYK y directo con observaciones del cambio visual. | ✅ desarrollada |
+| 10 | [25.10 · Resolución, formatos de imagen y PDF/X](../classes/25/10/README.md) | Lista de verificación de un PDF/X con resolución de imágenes y fuentes incrustadas. | ✅ desarrollada |
+| 11 | [25.11 · Papel: tipos, gramaje y volumen](../classes/25/11/README.md) | Muestras de tres papeles con tipo, gramaje y volumen, y su cálculo de grosor para un libro. | ✅ desarrollada |
+| 12 | [25.12 · Formatos y tamaños de libro](../classes/25/12/README.md) | Cuadro comparativo de tres formatos para un mismo título con ventajas y costos aproximados por verificar. | ✅ desarrollada |
+| 13 | [25.13 · Encuadernación: rústica, tapa dura, cosido, hot-melt](../classes/25/13/README.md) | Tabla de cuatro tipos de encuadernación con ventajas, límites y un caso de uso para cada uno. | ✅ desarrollada |
+| 14 | [25.14 · Acabados: laminado, barniz, estampado](../classes/25/14/README.md) | Ficha con dos acabados para una cubierta, su efecto, su riesgo y su impacto en costo. | ✅ desarrollada |
+| 15 | [25.15 · Offset, digital y tirada corta](../classes/25/15/README.md) | Comparación de costos entre offset y digital para tres tiradas con supuestos declarados. | ✅ desarrollada |
+| 16 | [25.16 · Impresión bajo demanda](../classes/25/16/README.md) | Informe sobre dos servicios de impresión bajo demanda con opciones, límites y condiciones por verificar. | ✅ desarrollada |
+| 17 | [25.17 · Preprensa: sangrado, trazado y troquel](../classes/25/17/README.md) | Un archivo de cubierta con sangrado y marcas correctas y una lista de revisión de preprensa. | ✅ desarrollada |
+| 18 | [25.18 · Pruebas de color y pruebas de máquina](../classes/25/18/README.md) | Hoja de aprobación de prueba con lista de puntos revisados y firma o fecha. | ✅ desarrollada |
+| 19 | [25.19 · Cálculo de costos de producción](../classes/25/19/README.md) | Hoja de cálculo con desglose de costos y tres escenarios de tirada con supuestos. | ✅ desarrollada |
+| 20 | [25.20 · Cotización y trato con imprentas](../classes/25/20/README.md) | Solicitud de cotización con especificaciones y un cuadro comparativo de dos presupuestos. | ✅ desarrollada |
+| 21 | [25.21 · Autopsia de un libro físico defectuoso](../classes/25/21/README.md) | Informe de diagnóstico de un libro con defectos, causa probable y medidas preventivas. | ✅ desarrollada |
+| 22 | [25.22 · Sostenibilidad: papel, tintas y logística](../classes/25/22/README.md) | Lista de cinco decisiones de producción que reducen impacto y la evidencia que las respalda. | ✅ desarrollada |
+| 23 | [25.23 · Libros accesibles impresos: braille y letra grande](../classes/25/23/README.md) | Especificación de una edición en letra grande con tamaño, contraste y estimación de páginas. | ✅ desarrollada |
+| 24 | [25.24 · Proyecto: especificación técnica para imprenta](../classes/25/24/README.md) | Documento de especificación técnica con maqueta de muestra y solicitud de cotización completa. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
@@ -97,145 +97,145 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿De qué está hecha una letra y qué es una familia? La clase nombra las partes (asta, ojo, remate, altura de x, ascendente, descendente) y explica familia, estilo, peso y cuerpo. Un ejemplo: la altura de x grande hace que un cuerpo 10 parezca mayor que otro. Suele costar distinguir fuente de familia y estilo. Da el vocabulario para Clasificación tipográfica, Legibilidad y lectura continua y para hablar con quien diseña.
 
-**Evidencia:** Esquema rotulado de una letra y tabla de una familia con sus estilos y pesos. · [Abrir la clase →](../classes/0560/README.md)
+**Evidencia:** Esquema rotulado de una letra y tabla de una familia con sus estilos y pesos. · [Abrir la clase →](../classes/25/01/README.md)
 
 ### 02. Clasificación tipográfica
 
 Las letras se agrupan por rasgos y época. La clase presenta las grandes categorías: romanas o con serifa (humanistas, garaldas, transicionales, didonas), de palo seco, egipcias, góticas, manuales y de rotulación. Un ejemplo: una novela suele componerse en una romana de texto, mientras un manual técnico se beneficia de una familia con muchos pesos. Cuesta memorizar nombres, pero lo útil es reconocer rasgos. Se conecta con la parte 41, Historia del libro y de la edición, y con Tipografía para texto, títulos y notas.
 
-**Evidencia:** Seis muestras clasificadas con los rasgos que justifican cada categoría. · [Abrir la clase →](../classes/0561/README.md)
+**Evidencia:** Seis muestras clasificadas con los rasgos que justifican cada categoría. · [Abrir la clase →](../classes/25/02/README.md)
 
 ### 03. Legibilidad y lectura continua
 
 ¿Por qué algunas páginas se leen sin esfuerzo? La clase distingue legibilidad (reconocer letras) de lectura continua (seguir un texto largo) y analiza el tamaño, la longitud de línea, el interlineado y el contraste. Un ejemplo: líneas de más de cien caracteres cansan al volver al inicio de la siguiente. Cuesta aceptar que lo vistoso suele ser menos legible. Se apoya en Anatomía de la letra y familias tipográficas y se conecta con la parte 1, Fundamentos de lectura y escucha.
 
-**Evidencia:** Prueba de lectura con dos composiciones de un mismo texto y tus observaciones. · [Abrir la clase →](../classes/0562/README.md)
+**Evidencia:** Prueba de lectura con dos composiciones de un mismo texto y tus observaciones. · [Abrir la clase →](../classes/25/03/README.md)
 
 ### 04. Tipografía para texto, títulos y notas
 
 No se elige la misma letra para todo. La clase explica cómo escoger y combinar tipografías para el cuerpo de texto, los títulos, las notas al pie, los pies de foto y las citas. Un ejemplo: una romana para el texto y un palo seco para los pies de foto, con pocos pesos para mantener sobriedad. Cuesta limitar la cantidad de familias. Se conecta con Jerarquías y estilos de párrafo y con la parte 28 cuando hay aparato crítico o notas.
 
-**Evidencia:** Hoja de estilos tipográficos con familia, cuerpo y uso para cinco elementos del libro. · [Abrir la clase →](../classes/0563/README.md)
+**Evidencia:** Hoja de estilos tipográficos con familia, cuerpo y uso para cinco elementos del libro. · [Abrir la clase →](../classes/25/04/README.md)
 
 ### 05. Espaciado: interletra, interlínea, justificación
 
 El espacio es parte del diseño. La clase trata el espaciado entre letras y entre palabras, el interlineado y la justificación, y explica por qué una justificación forzada produce ríos de blanco y cortes de palabra malos. Un ejemplo: ajustar la tracking en un título sin deformar la letra. Cuesta tolerar las bandas irregulares. Se conecta con Legibilidad y lectura continua, con Retícula, mancha y márgenes y con la parte 3, Lengua: gramática, ortografía y puntuación, para la partición de palabras.
 
-**Evidencia:** Comparación de un párrafo justificado y en bandera con ajustes de espaciado anotados. · [Abrir la clase →](../classes/0564/README.md)
+**Evidencia:** Comparación de un párrafo justificado y en bandera con ajustes de espaciado anotados. · [Abrir la clase →](../classes/25/05/README.md)
 
 ### 06. Retícula, mancha y márgenes
 
 La retícula ordena la página. La clase explica la mancha (la zona impresa), los márgenes, las columnas y las proporciones, y cómo estas decisiones afectan el lomo y la lectura. Un ejemplo: un margen interior estrecho esconde texto en un libro cosido. Cuesta calcular márgenes para la encuadernación. Se conecta con Formatos y tamaños de libro, con Encuadernación: rústica, tapa dura, cosido, hot-melt y con la parte 24, Software y producción editorial.
 
-**Evidencia:** Plantilla de página con medidas de márgenes, mancha y columnas para un formato concreto. · [Abrir la clase →](../classes/0565/README.md)
+**Evidencia:** Plantilla de página con medidas de márgenes, mancha y columnas para un formato concreto. · [Abrir la clase →](../classes/25/06/README.md)
 
 ### 07. Jerarquías y estilos de párrafo
 
 Una página legible deja ver qué importa más. La clase enseña a definir niveles de títulos, cuerpo, citas, listas y notas con estilos de párrafo y carácter, de modo que el diseño sea coherente y modificable. Un ejemplo: cambiar el cuerpo de todos los subtítulos con un solo ajuste de estilo. Cuesta evitar formatear a mano. Se conecta con Tipografía para texto, títulos y notas y con la parte 26, Digital publishing, EPUB y accesibilidad, donde los estilos son estructura.
 
-**Evidencia:** Guía de estilos con niveles, parámetros y un capítulo de prueba maquetado con ellos. · [Abrir la clase →](../classes/0566/README.md)
+**Evidencia:** Guía de estilos con niveles, parámetros y un capítulo de prueba maquetado con ellos. · [Abrir la clase →](../classes/25/07/README.md)
 
 ### 08. Cubierta: composición, color y lectura
 
 La cubierta tiene que atraer y también informar. La clase explica sus partes (tapa, lomo, contratapa, solapas), el equilibrio entre título, imagen y autoría, y la legibilidad en miniatura. Un ejemplo: un título que se pierde en la miniatura de una tienda en línea. Cuesta mantener la coherencia con el género y el público. Se conecta con Color: RGB, CMYK y Pantone, con la parte 40, Marketing del libro y comunidad, y con Cálculo de costos de producción.
 
-**Evidencia:** Tres propuestas de cubierta evaluadas en tamaño real y en miniatura con una elección argumentada. · [Abrir la clase →](../classes/0567/README.md)
+**Evidencia:** Tres propuestas de cubierta evaluadas en tamaño real y en miniatura con una elección argumentada. · [Abrir la clase →](../classes/25/08/README.md)
 
 ### 09. Color: RGB, CMYK y Pantone
 
 El color en pantalla y en papel no es el mismo. La clase explica RGB (luz), CMYK (tintas de cuatricromía) y los colores directos tipo Pantone, y las diferencias de gama. Un ejemplo: un azul muy vivo en pantalla se ve apagado al imprimir en CMYK. Cuesta aceptar que lo visto en el monitor no es lo que saldrá. Se conecta con Pruebas de color y pruebas de máquina y con Resolución, formatos de imagen y PDF/X.
 
-**Evidencia:** Tabla de un mismo color en RGB, CMYK y directo con observaciones del cambio visual. · [Abrir la clase →](../classes/0568/README.md)
+**Evidencia:** Tabla de un mismo color en RGB, CMYK y directo con observaciones del cambio visual. · [Abrir la clase →](../classes/25/09/README.md)
 
 ### 10. Resolución, formatos de imagen y PDF/X
 
 Una imagen mala se nota al imprimir. La clase explica resolución, píxeles y ppp, formatos (JPEG, TIFF, PNG, vectoriales), incrustación de fuentes y el estándar PDF/X para enviar archivos a imprenta. Un ejemplo: una imagen de 72 ppp ampliada se ve pixelada. Cuesta calcular la resolución según el tamaño final. Se conecta con Preprensa: sangrado, trazado y troquel y con la parte 26, para contrastar con imágenes de pantalla.
 
-**Evidencia:** Lista de verificación de un PDF/X con resolución de imágenes y fuentes incrustadas. · [Abrir la clase →](../classes/0569/README.md)
+**Evidencia:** Lista de verificación de un PDF/X con resolución de imágenes y fuentes incrustadas. · [Abrir la clase →](../classes/25/10/README.md)
 
 ### 11. Papel: tipos, gramaje y volumen
 
 El papel define el tacto y el costo. La clase explica tipos (offset, estucado, reciclado, ahuesado), gramaje, volumen (grosor por peso), opacidad y dirección de fibra. Un ejemplo: un papel ahuesado de volumen alto engrosa un libro sin añadir páginas. Cuesta imaginar el grosor del lomo. Se conecta con Formatos y tamaños de libro, Encuadernación: rústica, tapa dura, cosido, hot-melt y Sostenibilidad: papel, tintas y logística.
 
-**Evidencia:** Muestras de tres papeles con tipo, gramaje y volumen, y su cálculo de grosor para un libro. · [Abrir la clase →](../classes/0570/README.md)
+**Evidencia:** Muestras de tres papeles con tipo, gramaje y volumen, y su cálculo de grosor para un libro. · [Abrir la clase →](../classes/25/11/README.md)
 
 ### 12. Formatos y tamaños de libro
 
 El formato afecta el uso, el aprovechamiento del papel y el costo. La clase presenta tamaños habituales, la relación entre pliego y formato, y cómo elegir según género y público. Un ejemplo: un formato de bolsillo para novela frente a uno mayor para un libro ilustrado. Cuesta equilibrar estética y desperdicio de papel. Se conecta con Papel: tipos, gramaje y volumen, Retícula, mancha y márgenes y con la parte 39, Cadena de suministro, distribución y ventas, porque el formato afecta el almacenamiento.
 
-**Evidencia:** Cuadro comparativo de tres formatos para un mismo título con ventajas y costos aproximados por verificar. · [Abrir la clase →](../classes/0571/README.md)
+**Evidencia:** Cuadro comparativo de tres formatos para un mismo título con ventajas y costos aproximados por verificar. · [Abrir la clase →](../classes/25/12/README.md)
 
 ### 13. Encuadernación: rústica, tapa dura, cosido, hot-melt
 
 La encuadernación decide la durabilidad y la apertura del libro. La clase compara rústica con adhesivo hot-melt, rústica cosida, tapa dura, espiral y otras, y los criterios de elección. Un ejemplo: un libro de cocina que debe quedar abierto pide una encuadernación que abra plano. Cuesta predecir el desgaste. Se conecta con Acabados: laminado, barniz, estampado y con Autopsia de un libro físico defectuoso.
 
-**Evidencia:** Tabla de cuatro tipos de encuadernación con ventajas, límites y un caso de uso para cada uno. · [Abrir la clase →](../classes/0572/README.md)
+**Evidencia:** Tabla de cuatro tipos de encuadernación con ventajas, límites y un caso de uso para cada uno. · [Abrir la clase →](../classes/25/13/README.md)
 
 ### 14. Acabados: laminado, barniz, estampado
 
 Los acabados protegen y decoran la cubierta. La clase presenta laminado mate y brillante, barniz selectivo, estampado en caliente, relieve y troquelado, con sus costos y riesgos. Un ejemplo: un laminado mate mejora el tacto pero puede marcar rayones en colores oscuros. Cuesta pedir acabados sin encarecer en exceso. Se conecta con Cubierta: composición, color y lectura y Cálculo de costos de producción.
 
-**Evidencia:** Ficha con dos acabados para una cubierta, su efecto, su riesgo y su impacto en costo. · [Abrir la clase →](../classes/0573/README.md)
+**Evidencia:** Ficha con dos acabados para una cubierta, su efecto, su riesgo y su impacto en costo. · [Abrir la clase →](../classes/25/14/README.md)
 
 ### 15. Offset, digital y tirada corta
 
 ¿Cómo se imprime y cuándo conviene cada método? La clase compara offset (alta tirada, costo unitario bajo con preparación) y digital (sin placas, ideal para tiradas cortas), y explica el punto en que conviene cambiar. Un ejemplo: 300 ejemplares de un poemario suelen ser candidatos a digital. Cuesta calcular el punto de equilibrio. Se conecta con Impresión bajo demanda, Cotización y trato con imprentas y la parte 42, Datos, analítica y economía editorial.
 
-**Evidencia:** Comparación de costos entre offset y digital para tres tiradas con supuestos declarados. · [Abrir la clase →](../classes/0574/README.md)
+**Evidencia:** Comparación de costos entre offset y digital para tres tiradas con supuestos declarados. · [Abrir la clase →](../classes/25/15/README.md)
 
 ### 16. Impresión bajo demanda
 
 La impresión bajo demanda produce un ejemplar cuando se vende. La clase explica cómo funciona, sus ventajas (sin inventario) y sus límites (costo unitario mayor, opciones de papel y acabado restringidas, calidad variable). Un ejemplo: un título de fondo con poca salida se mantiene disponible sin stock. Cuesta aceptar los márgenes más bajos. Se conecta con la parte 23, Autopublicación y plataformas online, y la parte 39, Cadena de suministro, distribución y ventas.
 
-**Evidencia:** Informe sobre dos servicios de impresión bajo demanda con opciones, límites y condiciones por verificar. · [Abrir la clase →](../classes/0575/README.md)
+**Evidencia:** Informe sobre dos servicios de impresión bajo demanda con opciones, límites y condiciones por verificar. · [Abrir la clase →](../classes/25/16/README.md)
 
 ### 17. Preprensa: sangrado, trazado y troquel
 
 La preprensa prepara el archivo para la imprenta. La clase explica el sangrado, las marcas de corte, la zona de seguridad, el trapping o trazado, la imposición y el troquel. Un ejemplo: una imagen que no llega al borde deja una línea blanca tras el corte. Cuesta recordar márgenes de seguridad. Se conecta con Resolución, formatos de imagen y PDF/X, Pruebas de color y pruebas de máquina y Proyecto: especificación técnica para imprenta.
 
-**Evidencia:** Un archivo de cubierta con sangrado y marcas correctas y una lista de revisión de preprensa. · [Abrir la clase →](../classes/0576/README.md)
+**Evidencia:** Un archivo de cubierta con sangrado y marcas correctas y una lista de revisión de preprensa. · [Abrir la clase →](../classes/25/17/README.md)
 
 ### 18. Pruebas de color y pruebas de máquina
 
 Antes de imprimir toda la tirada se comprueba cómo saldrá. La clase distingue pruebas de pantalla, pruebas de color certificadas (contract proof) y pruebas de máquina, y explica qué se aprueba en cada una. Un ejemplo: aprobar la prueba firmada para respaldar un reclamo si el resultado difiere. Cuesta saber qué mirar. Se conecta con Color: RGB, CMYK y Pantone y con Autopsia de un libro físico defectuoso.
 
-**Evidencia:** Hoja de aprobación de prueba con lista de puntos revisados y firma o fecha. · [Abrir la clase →](../classes/0577/README.md)
+**Evidencia:** Hoja de aprobación de prueba con lista de puntos revisados y firma o fecha. · [Abrir la clase →](../classes/25/18/README.md)
 
 ### 19. Cálculo de costos de producción
 
 ¿Cuánto cuesta realmente fabricar un libro? La clase desglosa papel, impresión, encuadernación, acabados, fletes y mermas, y enseña a calcular un costo unitario y su sensibilidad a la tirada. Un ejemplo: aumentar de 500 a 1.000 ejemplares reduce el costo unitario pero amplía el capital inmovilizado. Los valores del ejemplo son ilustrativos y deben verificarse. Se conecta con la parte 37, La editorial como empresa, y con Cotización y trato con imprentas.
 
-**Evidencia:** Hoja de cálculo con desglose de costos y tres escenarios de tirada con supuestos. · [Abrir la clase →](../classes/0578/README.md)
+**Evidencia:** Hoja de cálculo con desglose de costos y tres escenarios de tirada con supuestos. · [Abrir la clase →](../classes/25/19/README.md)
 
 ### 20. Cotización y trato con imprentas
 
 Pedir bien un presupuesto evita sorpresas. La clase enseña a elaborar una solicitud clara con especificaciones, tiradas alternativas, plazos y condiciones de pago, y a comparar cotizaciones sobre la misma base. Un ejemplo: dos imprentas parecen distintas hasta que se nota que una cotiza otro papel. Cuesta negociar sin sacrificar la calidad. Se conecta con Cálculo de costos de producción, la parte 37, La editorial como empresa y la parte 39.
 
-**Evidencia:** Solicitud de cotización con especificaciones y un cuadro comparativo de dos presupuestos. · [Abrir la clase →](../classes/0579/README.md)
+**Evidencia:** Solicitud de cotización con especificaciones y un cuadro comparativo de dos presupuestos. · [Abrir la clase →](../classes/25/20/README.md)
 
 ### 21. Autopsia de un libro físico defectuoso
 
 Aprender de lo que falla. La clase propone examinar un libro con problemas (páginas sueltas, color desviado, lomo torcido, texto cortado) y rastrear su causa en diseño, archivo, papel, impresión o encuadernación. Un ejemplo: un lomo que se despega por una fibra de papel mal orientada. Cuesta no culpar al primer sospechoso. Se conecta con Encuadernación: rústica, tapa dura, cosido, hot-melt, Preprensa: sangrado, trazado y troquel y Pruebas de color y pruebas de máquina.
 
-**Evidencia:** Informe de diagnóstico de un libro con defectos, causa probable y medidas preventivas. · [Abrir la clase →](../classes/0580/README.md)
+**Evidencia:** Informe de diagnóstico de un libro con defectos, causa probable y medidas preventivas. · [Abrir la clase →](../classes/25/21/README.md)
 
 ### 22. Sostenibilidad: papel, tintas y logística
 
 Producir un libro tiene impacto ambiental. La clase repasa papeles con certificaciones forestales, papeles reciclados, tintas, desperdicio, transporte y devoluciones, y qué decisiones de diseño reducen el impacto. Un ejemplo: ajustar el formato para aprovechar mejor el pliego. Cuesta evitar el lavado verde: verificar certificaciones y afirmaciones. Se conecta con la parte 48, Ética, sostenibilidad y responsabilidad editorial, y Papel: tipos, gramaje y volumen.
 
-**Evidencia:** Lista de cinco decisiones de producción que reducen impacto y la evidencia que las respalda. · [Abrir la clase →](../classes/0581/README.md)
+**Evidencia:** Lista de cinco decisiones de producción que reducen impacto y la evidencia que las respalda. · [Abrir la clase →](../classes/25/22/README.md)
 
 ### 23. Libros accesibles impresos: braille y letra grande
 
 Un libro físico también puede ser accesible. La clase presenta la letra grande (tamaño, contraste, espaciado), el braille y los libros táctiles, y cómo planificar estas ediciones y trabajar con organizaciones especializadas. Un ejemplo: una edición en letra grande necesita más páginas y cambia el costo. Cuesta anticipar la producción y la distribución. Se conecta con la parte 26, Digital publishing, EPUB y accesibilidad, y con Legibilidad y lectura continua.
 
-**Evidencia:** Especificación de una edición en letra grande con tamaño, contraste y estimación de páginas. · [Abrir la clase →](../classes/0582/README.md)
+**Evidencia:** Especificación de una edición en letra grande con tamaño, contraste y estimación de páginas. · [Abrir la clase →](../classes/25/23/README.md)
 
 ### 24. Proyecto: especificación técnica para imprenta
 
 Proyecto de cierre. Se entrega la especificación técnica completa de un libro: formato, mancha y márgenes, tipografías y estilos, papel y gramaje, encuadernación, acabados, color, tirada, archivos (PDF/X, sangrado), plazos y una solicitud de cotización. Criterio de aceptación: una imprenta podría cotizar y fabricar el libro sin hacer preguntas, y un tercero puede calcular el costo unitario con los supuestos declarados. Reúne todas las clases del bloque y conecta con la parte 39.
 
-**Evidencia:** Documento de especificación técnica con maqueta de muestra y solicitud de cotización completa. · [Abrir la clase →](../classes/0583/README.md)
+**Evidencia:** Documento de especificación técnica con maqueta de muestra y solicitud de cotización completa. · [Abrir la clase →](../classes/25/24/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

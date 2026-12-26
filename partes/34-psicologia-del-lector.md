@@ -67,24 +67,24 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0760 · Cognición de la lectura](../classes/0760/README.md) | Esquema propio del proceso de lectura con un ejemplo en cada paso | 📝 ficha (por desarrollar) |
-| 2 | [0761 · Atención, memoria y comprensión](../classes/0761/README.md) | Análisis de un capítulo con puntos donde la carga de memoria es alta y propuestas de ayuda | 📝 ficha (por desarrollar) |
-| 3 | [0762 · Emoción y empatía en la lectura](../classes/0762/README.md) | Registro de tres lecturas con emociones sentidas, causa en el texto y reflexión | 📝 ficha (por desarrollar) |
-| 4 | [0763 · Motivación y hábito lector](../classes/0763/README.md) | Plan de fomento de hábito lector para un perfil concreto con tres acciones medibles | 📝 ficha (por desarrollar) |
-| 5 | [0764 · Lectura infantil y desarrollo](../classes/0764/README.md) | Ficha de análisis de un libro infantil con edad objetivo, recursos y justificación | 📝 ficha (por desarrollar) |
-| 6 | [0765 · Lectura adolescente](../classes/0765/README.md) | Informe breve sobre prácticas lectoras de adolescentes con tres entrevistas o fuentes | 📝 ficha (por desarrollar) |
-| 7 | [0766 · Lectura adulta y de por vida](../classes/0766/README.md) | Mapa de momentos de lectura adulta con necesidades editoriales de cada uno | 📝 ficha (por desarrollar) |
-| 8 | [0767 · Neurodiversidad y lectura](../classes/0767/README.md) | Lista de verificación editorial para lectores neurodivergentes aplicada a un libro | 📝 ficha (por desarrollar) |
-| 9 | [0768 · Decisión de compra: portada, título y sinopsis](../classes/0768/README.md) | Análisis comparativo de tres portadas y sinopsis con la promesa de cada una | 📝 ficha (por desarrollar) |
-| 10 | [0769 · Gustos, identidad y comunidad lectora](../classes/0769/README.md) | Mapa de comunidades lectoras de un género con espacios, rituales y lenguaje propio | 📝 ficha (por desarrollar) |
-| 11 | [0770 · Lectura social: reseñas y recomendaciones](../classes/0770/README.md) | Análisis de veinte reseñas de un libro con tipos de argumento y sesgos | 📝 ficha (por desarrollar) |
-| 12 | [0771 · Fatiga y abandono de lectura](../classes/0771/README.md) | Diagnóstico de un posible punto de abandono en un libro con propuesta de ajuste | 📝 ficha (por desarrollar) |
-| 13 | [0772 · Lectura digital: atención y pantallas](../classes/0772/README.md) | Comparación de una misma lectura en dos soportes con notas de atención y comprensión | 📝 ficha (por desarrollar) |
-| 14 | [0773 · Bibliotecas, escuela y mediación lectora](../classes/0773/README.md) | Propuesta de actividad de mediación lectora con objetivo, público y forma de evaluar | 📝 ficha (por desarrollar) |
-| 15 | [0774 · Investigación de lectores y encuestas](../classes/0774/README.md) | Encuesta diseñada y probada con diez participantes y análisis simple de resultados | 📝 ficha (por desarrollar) |
-| 16 | [0775 · Perfil de lector: personas objetivo](../classes/0775/README.md) | Dos perfiles de lector con evidencia de apoyo y supuestos marcados | 📝 ficha (por desarrollar) |
-| 17 | [0776 · Pruebas con lectores y grupos de enfoque](../classes/0776/README.md) | Protocolo de prueba con guía de moderación, consentimiento y registro de hallazgos | 📝 ficha (por desarrollar) |
-| 18 | [0777 · Proyecto: estudio de lector para un título](../classes/0777/README.md) | Informe de estudio de lector con datos, perfiles, recomendaciones y limitaciones | 📝 ficha (por desarrollar) |
+| 1 | [34.01 · Cognición de la lectura](../classes/34/01/README.md) | Esquema propio del proceso de lectura con un ejemplo en cada paso | 📝 ficha (por desarrollar) |
+| 2 | [34.02 · Atención, memoria y comprensión](../classes/34/02/README.md) | Análisis de un capítulo con puntos donde la carga de memoria es alta y propuestas de ayuda | 📝 ficha (por desarrollar) |
+| 3 | [34.03 · Emoción y empatía en la lectura](../classes/34/03/README.md) | Registro de tres lecturas con emociones sentidas, causa en el texto y reflexión | 📝 ficha (por desarrollar) |
+| 4 | [34.04 · Motivación y hábito lector](../classes/34/04/README.md) | Plan de fomento de hábito lector para un perfil concreto con tres acciones medibles | 📝 ficha (por desarrollar) |
+| 5 | [34.05 · Lectura infantil y desarrollo](../classes/34/05/README.md) | Ficha de análisis de un libro infantil con edad objetivo, recursos y justificación | 📝 ficha (por desarrollar) |
+| 6 | [34.06 · Lectura adolescente](../classes/34/06/README.md) | Informe breve sobre prácticas lectoras de adolescentes con tres entrevistas o fuentes | 📝 ficha (por desarrollar) |
+| 7 | [34.07 · Lectura adulta y de por vida](../classes/34/07/README.md) | Mapa de momentos de lectura adulta con necesidades editoriales de cada uno | 📝 ficha (por desarrollar) |
+| 8 | [34.08 · Neurodiversidad y lectura](../classes/34/08/README.md) | Lista de verificación editorial para lectores neurodivergentes aplicada a un libro | 📝 ficha (por desarrollar) |
+| 9 | [34.09 · Decisión de compra: portada, título y sinopsis](../classes/34/09/README.md) | Análisis comparativo de tres portadas y sinopsis con la promesa de cada una | 📝 ficha (por desarrollar) |
+| 10 | [34.10 · Gustos, identidad y comunidad lectora](../classes/34/10/README.md) | Mapa de comunidades lectoras de un género con espacios, rituales y lenguaje propio | 📝 ficha (por desarrollar) |
+| 11 | [34.11 · Lectura social: reseñas y recomendaciones](../classes/34/11/README.md) | Análisis de veinte reseñas de un libro con tipos de argumento y sesgos | 📝 ficha (por desarrollar) |
+| 12 | [34.12 · Fatiga y abandono de lectura](../classes/34/12/README.md) | Diagnóstico de un posible punto de abandono en un libro con propuesta de ajuste | 📝 ficha (por desarrollar) |
+| 13 | [34.13 · Lectura digital: atención y pantallas](../classes/34/13/README.md) | Comparación de una misma lectura en dos soportes con notas de atención y comprensión | 📝 ficha (por desarrollar) |
+| 14 | [34.14 · Bibliotecas, escuela y mediación lectora](../classes/34/14/README.md) | Propuesta de actividad de mediación lectora con objetivo, público y forma de evaluar | 📝 ficha (por desarrollar) |
+| 15 | [34.15 · Investigación de lectores y encuestas](../classes/34/15/README.md) | Encuesta diseñada y probada con diez participantes y análisis simple de resultados | 📝 ficha (por desarrollar) |
+| 16 | [34.16 · Perfil de lector: personas objetivo](../classes/34/16/README.md) | Dos perfiles de lector con evidencia de apoyo y supuestos marcados | 📝 ficha (por desarrollar) |
+| 17 | [34.17 · Pruebas con lectores y grupos de enfoque](../classes/34/17/README.md) | Protocolo de prueba con guía de moderación, consentimiento y registro de hallazgos | 📝 ficha (por desarrollar) |
+| 18 | [34.18 · Proyecto: estudio de lector para un título](../classes/34/18/README.md) | Informe de estudio de lector con datos, perfiles, recomendaciones y limitaciones | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -94,109 +94,109 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Qué ocurre en la mente cuando se lee? La clase explica de forma sencilla los procesos de reconocer letras y palabras, acceder al significado y construir una representación del texto. Ejemplo: reconocemos «casa» al instante, sin deletrearla. Cuesta recordar que leer no es natural como hablar: se aprende. La neurociencia ofrece modelos, pero no todos son concluyentes. Prepara Atención, memoria y comprensión y retoma lo visto en Fundamentos de lectura y escucha.
 
-**Evidencia:** Esquema propio del proceso de lectura con un ejemplo en cada paso · [Abrir la clase →](../classes/0760/README.md)
+**Evidencia:** Esquema propio del proceso de lectura con un ejemplo en cada paso · [Abrir la clase →](../classes/34/01/README.md)
 
 ### 02. Atención, memoria y comprensión
 
 ¿Por qué algunas cosas se entienden y otras se olvidan? Se estudian la atención sostenida, la memoria de trabajo y la de largo plazo, y cómo se construye el sentido a partir de lo que el lector ya sabe. Ejemplo: un capítulo con muchos personajes nuevos desborda la memoria de trabajo. Cuesta separar lo difícil del texto de lo que el lector no sabe. De aquí salen decisiones editoriales: glosarios, recapitulaciones, resúmenes. Se conecta con Cognición de la lectura y con Fatiga y abandono de lectura.
 
-**Evidencia:** Análisis de un capítulo con puntos donde la carga de memoria es alta y propuestas de ayuda · [Abrir la clase →](../classes/0761/README.md)
+**Evidencia:** Análisis de un capítulo con puntos donde la carga de memoria es alta y propuestas de ayuda · [Abrir la clase →](../classes/34/02/README.md)
 
 ### 03. Emoción y empatía en la lectura
 
 ¿Por qué un libro puede conmovernos? La clase trata cómo los textos generan emociones, identificación con personajes y perspectiva de otros. Se presentan investigaciones sobre ficción y empatía, y se advierte que los resultados se discuten y no son definitivos. Ejemplo: llorar con un personaje no existente. Cuesta no afirmar que leer ficción siempre vuelve mejores a las personas. Se conecta con Lectura de ficción versus lectura de no ficción en Fundamentos de lectura y escucha y con Gustos, identidad y comunidad lectora.
 
-**Evidencia:** Registro de tres lecturas con emociones sentidas, causa en el texto y reflexión · [Abrir la clase →](../classes/0762/README.md)
+**Evidencia:** Registro de tres lecturas con emociones sentidas, causa en el texto y reflexión · [Abrir la clase →](../classes/34/03/README.md)
 
 ### 04. Motivación y hábito lector
 
 ¿Por qué se lee y qué mantiene la costumbre? Se distinguen motivación intrínseca y extrínseca, el papel de la elección libre, del tiempo y de los referentes. Ejemplo: un joven lee más cuando elige sus libros que cuando le imponen una lista. Cuesta que los hábitos se rompen con facilidad ante cambios de vida. Retoma Hábito lector: tiempo, lugar y metas y se conecta con Lectura adolescente y con Bibliotecas, escuela y mediación lectora.
 
-**Evidencia:** Plan de fomento de hábito lector para un perfil concreto con tres acciones medibles · [Abrir la clase →](../classes/0763/README.md)
+**Evidencia:** Plan de fomento de hábito lector para un perfil concreto con tres acciones medibles · [Abrir la clase →](../classes/34/04/README.md)
 
 ### 05. Lectura infantil y desarrollo
 
 ¿Cómo se acerca un niño a los libros? La clase recorre la lectura compartida, la conciencia fonológica, el vocabulario y el papel del álbum ilustrado, y cómo cambian las necesidades con la edad. Ejemplo: un libro con rimas y repeticiones para primeras edades. Cuesta confundir enseñar a decodificar con formar lectores. Se relaciona con Bibliotecas, escuela y mediación lectora y con Edición educativa, técnica y especializada, donde se aplican estas ideas al libro.
 
-**Evidencia:** Ficha de análisis de un libro infantil con edad objetivo, recursos y justificación · [Abrir la clase →](../classes/0764/README.md)
+**Evidencia:** Ficha de análisis de un libro infantil con edad objetivo, recursos y justificación · [Abrir la clase →](../classes/34/05/README.md)
 
 ### 06. Lectura adolescente
 
 ¿Por qué muchos adolescentes dejan de leer o cambian lo que leen? Se estudian la búsqueda de identidad, la influencia de pares, la lectura en pantalla y el peso de las lecturas obligatorias. Ejemplo: un lector que abandona los clásicos pero lee mucho en plataformas. Cuesta reconocer como lectura lo que los jóvenes eligen. Se conecta con Motivación y hábito lector y con Wattpad, Substack y publicación por entregas en Autopublicación y plataformas online.
 
-**Evidencia:** Informe breve sobre prácticas lectoras de adolescentes con tres entrevistas o fuentes · [Abrir la clase →](../classes/0765/README.md)
+**Evidencia:** Informe breve sobre prácticas lectoras de adolescentes con tres entrevistas o fuentes · [Abrir la clase →](../classes/34/06/README.md)
 
 ### 07. Lectura adulta y de por vida
 
 ¿Cómo cambia la lectura a lo largo de la adultez? Se estudian el tiempo disponible, la lectura por trabajo, por placer y por consuelo, y los cambios de la vejez, como la visión y la memoria. Ejemplo: letra grande y audiolibros para adultos mayores. Cuesta pensar al lector adulto como alguien constante. Se conecta con Lectura digital: atención y pantallas y con Audiolibro y oralidad, y orienta decisiones de formato y de accesibilidad.
 
-**Evidencia:** Mapa de momentos de lectura adulta con necesidades editoriales de cada uno · [Abrir la clase →](../classes/0766/README.md)
+**Evidencia:** Mapa de momentos de lectura adulta con necesidades editoriales de cada uno · [Abrir la clase →](../classes/34/07/README.md)
 
 ### 08. Neurodiversidad y lectura
 
 ¿Cómo leen las personas con dislexia, TDAH, autismo u otras condiciones? La clase muestra que no hay una forma única de leer y qué decisiones editoriales ayudan: tipografía, espaciado, estructura clara, formatos alternativos. Ejemplo: un texto con párrafos cortos y títulos claros beneficia a muchos lectores. Cuesta no generalizar ni estereotipar. Se trabaja con lenguaje respetuoso y se consulta a personas del grupo. Se conecta con Accesibilidad y con Digital publishing, EPUB y accesibilidad.
 
-**Evidencia:** Lista de verificación editorial para lectores neurodivergentes aplicada a un libro · [Abrir la clase →](../classes/0767/README.md)
+**Evidencia:** Lista de verificación editorial para lectores neurodivergentes aplicada a un libro · [Abrir la clase →](../classes/34/08/README.md)
 
 ### 09. Decisión de compra: portada, título y sinopsis
 
 ¿Qué mira alguien antes de elegir un libro? Se analizan la portada, el título, la sinopsis, la contraportada, las reseñas y el precio como señales que ayudan a decidir. Ejemplo: dos portadas para el mismo libro que sugieren géneros distintos. Cuesta que los datos de compra son contextuales y que la portada promete lo que el libro debe cumplir. Se evita la manipulación y se busca la honestidad. Se conecta con Metadatos y descubribilidad en Autopublicación y plataformas online.
 
-**Evidencia:** Análisis comparativo de tres portadas y sinopsis con la promesa de cada una · [Abrir la clase →](../classes/0768/README.md)
+**Evidencia:** Análisis comparativo de tres portadas y sinopsis con la promesa de cada una · [Abrir la clase →](../classes/34/09/README.md)
 
 ### 10. Gustos, identidad y comunidad lectora
 
 ¿Por qué lees lo que lees? Los gustos se forman por familia, escuela, pares y cultura, y los libros ayudan a construir identidad y pertenencia. Ejemplo: clubes de lectura de un género. Cuesta separar gusto y estatus, ya que algunas lecturas se valoran más socialmente. Se examinan comunidades de lectores, fandoms y clubes. Se conecta con Lectura social: reseñas y recomendaciones y con Marketing del libro y comunidad.
 
-**Evidencia:** Mapa de comunidades lectoras de un género con espacios, rituales y lenguaje propio · [Abrir la clase →](../classes/0769/README.md)
+**Evidencia:** Mapa de comunidades lectoras de un género con espacios, rituales y lenguaje propio · [Abrir la clase →](../classes/34/10/README.md)
 
 ### 11. Lectura social: reseñas y recomendaciones
 
 ¿Cómo influyen otros lectores en lo que leemos? La clase estudia reseñas, recomendaciones de amistades, redes de lectores y clubes, y sus sesgos. Ejemplo: un libro que se vuelve popular por recomendaciones en redes. Cuesta confiar en reseñas sin saber su origen. Se trata el riesgo de reseñas falsas o pagadas. Se conecta con Reseñas, ranking y algoritmos en Autopublicación y plataformas online y con Crítica y reseña en el programa.
 
-**Evidencia:** Análisis de veinte reseñas de un libro con tipos de argumento y sesgos · [Abrir la clase →](../classes/0770/README.md)
+**Evidencia:** Análisis de veinte reseñas de un libro con tipos de argumento y sesgos · [Abrir la clase →](../classes/34/11/README.md)
 
 ### 12. Fatiga y abandono de lectura
 
 ¿Por qué la gente deja libros a medias? Se estudian causas: dificultad, ritmo, falta de interés, interrupciones, fatiga digital y expectativas incumplidas. Ejemplo: abandono en el capítulo tres por comienzo lento. Cuesta aceptar que abandonar un libro es normal y no un fracaso. Para quien edita, el abandono entrega pistas sobre estructura y ritmo. Se conecta con Atención, memoria y comprensión y con Lectura digital: atención y pantallas.
 
-**Evidencia:** Diagnóstico de un posible punto de abandono en un libro con propuesta de ajuste · [Abrir la clase →](../classes/0771/README.md)
+**Evidencia:** Diagnóstico de un posible punto de abandono en un libro con propuesta de ajuste · [Abrir la clase →](../classes/34/12/README.md)
 
 ### 13. Lectura digital: atención y pantallas
 
 ¿Se lee distinto en pantalla? La clase revisa lo que se sabe sobre lectura en pantalla frente a papel, la distracción por notificaciones, la lectura en diagonal y el rol de la tipografía y la maquetación. Ejemplo: un ebook con capítulos breves para lectura en movimiento. Cuesta que los estudios no siempre coinciden. Se evita afirmar que un soporte es mejor en general. Retoma Lectura en pantalla, papel y audio y se conecta con Kindle y ebook.
 
-**Evidencia:** Comparación de una misma lectura en dos soportes con notas de atención y comprensión · [Abrir la clase →](../classes/0772/README.md)
+**Evidencia:** Comparación de una misma lectura en dos soportes con notas de atención y comprensión · [Abrir la clase →](../classes/34/13/README.md)
 
 ### 14. Bibliotecas, escuela y mediación lectora
 
 ¿Quién acerca los libros a las personas? Se estudia el papel de bibliotecas, docentes, mediadores y programas de lectura, y cómo una buena mediación crea lectores sin imponer. Ejemplo: un bibliotecario que recomienda según los intereses de cada visitante. Cuesta medir resultados de la mediación. Se conecta con Bibliotecología, catalogación y preservación y con Motivación y hábito lector, y con las ventas institucionales de Cadena de suministro, distribución y ventas.
 
-**Evidencia:** Propuesta de actividad de mediación lectora con objetivo, público y forma de evaluar · [Abrir la clase →](../classes/0773/README.md)
+**Evidencia:** Propuesta de actividad de mediación lectora con objetivo, público y forma de evaluar · [Abrir la clase →](../classes/34/14/README.md)
 
 ### 15. Investigación de lectores y encuestas
 
 ¿Cómo se pregunta a los lectores sin sesgos? Se diseñan encuestas con preguntas claras, muestras razonables y formas de análisis básico. Ejemplo: preguntar cuánto tiempo leyó la semana pasada, y no cuánto lee en general. Cuesta evitar preguntas que inducen la respuesta y muestras demasiado pequeñas. Se tratan consentimiento y protección de datos. Se apoya en Investigación y documentación y alimenta Perfil de lector: personas objetivo.
 
-**Evidencia:** Encuesta diseñada y probada con diez participantes y análisis simple de resultados · [Abrir la clase →](../classes/0774/README.md)
+**Evidencia:** Encuesta diseñada y probada con diez participantes y análisis simple de resultados · [Abrir la clase →](../classes/34/15/README.md)
 
 ### 16. Perfil de lector: personas objetivo
 
 ¿Quién es el lector de este libro? Se construye una persona objetivo, una descripción basada en datos y entrevistas que incluye hábitos, necesidades y contextos. Ejemplo: una lectora de divulgación científica que escucha audiolibros en el transporte. Cuesta que el perfil sea un estereotipo inventado. Debe apoyarse en evidencia. Se conecta con Investigación de lectores y encuestas y con Marketing del libro y comunidad.
 
-**Evidencia:** Dos perfiles de lector con evidencia de apoyo y supuestos marcados · [Abrir la clase →](../classes/0775/README.md)
+**Evidencia:** Dos perfiles de lector con evidencia de apoyo y supuestos marcados · [Abrir la clase →](../classes/34/16/README.md)
 
 ### 17. Pruebas con lectores y grupos de enfoque
 
 ¿Cómo se prueba un libro antes de publicarlo? Se estudian lectores beta, pruebas de portada, de título y de sinopsis, y grupos de enfoque. Ejemplo: mostrar tres títulos a quince lectores y registrar cuál entienden mejor. Cuesta que la opinión del grupo no sea una verdad, y que una persona dominante sesga la sesión. Se trata consentimiento, anonimato y devolución. Se conecta con Decisión de compra: portada, título y sinopsis.
 
-**Evidencia:** Protocolo de prueba con guía de moderación, consentimiento y registro de hallazgos · [Abrir la clase →](../classes/0776/README.md)
+**Evidencia:** Protocolo de prueba con guía de moderación, consentimiento y registro de hallazgos · [Abrir la clase →](../classes/34/17/README.md)
 
 ### 18. Proyecto: estudio de lector para un título
 
 Entrega un estudio de lector para un título real o simulado. Debe incluir objetivo, método, instrumentos, muestra, consentimiento, resultados, dos perfiles de lector, hallazgos sobre portada, título o sinopsis y recomendaciones editoriales con sus límites. Criterio de aceptación: conclusiones sostenidas por datos, supuestos declarados y protección de datos personales. Cuesta no sobreinterpretar una muestra pequeña. Reúne todo lo visto desde Cognición de la lectura.
 
-**Evidencia:** Informe de estudio de lector con datos, perfiles, recomendaciones y limitaciones · [Abrir la clase →](../classes/0777/README.md)
+**Evidencia:** Informe de estudio de lector con datos, perfiles, recomendaciones y limitaciones · [Abrir la clase →](../classes/34/18/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

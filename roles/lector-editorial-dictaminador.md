@@ -84,22 +84,22 @@ La decisión editorial corresponde al editor, comité o evaluadores designados; 
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 05 · Lectura crítica y comprensión](../classes/0077/README.md)**
-  - [0077 · Niveles de comprensión: literal, inferencial, crítico](../classes/0077/README.md)
-  - [0083 · Detectar sesgos y posicionamiento del autor](../classes/0083/README.md)
-  - [0092 · Ficha de lectura profesional](../classes/0092/README.md)
-  - [0094 · Lectura de manuscritos ajenos](../classes/0094/README.md)
-  - [0096 · Lectura de informes de lectura editorial](../classes/0096/README.md)
-  - [0097 · Proyecto: dossier de lectura crítica](../classes/0097/README.md)
-- **[Parte 19 · Corrección y edición profesional](../classes/0399/README.md)**
-  - [0399 · Qué es editar: tipos de edición](../classes/0399/README.md)
-  - [0407 · Lectura beta y lectura de dictamen](../classes/0407/README.md)
-  - [0408 · Informe de lectura editorial](../classes/0408/README.md)
-  - [0409 · Informe de edición para el autor](../classes/0409/README.md)
-- **[Parte 21 · Editorial tradicional y cargos](../classes/0458/README.md)**
-  - [0462 · Editor de adquisiciones y comité de lectura](../classes/0462/README.md)
-  - [0476 · Líneas y colecciones editoriales](../classes/0476/README.md)
-  - [0478 · Recepción de manuscritos y comité](../classes/0478/README.md)
+- **[Parte 05 · Lectura crítica y comprensión](../classes/05/01/README.md)**
+  - [05.01 · Niveles de comprensión: literal, inferencial, crítico](../classes/05/01/README.md)
+  - [05.07 · Detectar sesgos y posicionamiento del autor](../classes/05/07/README.md)
+  - [05.16 · Ficha de lectura profesional](../classes/05/16/README.md)
+  - [05.18 · Lectura de manuscritos ajenos](../classes/05/18/README.md)
+  - [05.20 · Lectura de informes de lectura editorial](../classes/05/20/README.md)
+  - [05.21 · Proyecto: dossier de lectura crítica](../classes/05/21/README.md)
+- **[Parte 19 · Corrección y edición profesional](../classes/19/01/README.md)**
+  - [19.01 · Qué es editar: tipos de edición](../classes/19/01/README.md)
+  - [19.09 · Lectura beta y lectura de dictamen](../classes/19/09/README.md)
+  - [19.10 · Informe de lectura editorial](../classes/19/10/README.md)
+  - [19.11 · Informe de edición para el autor](../classes/19/11/README.md)
+- **[Parte 21 · Editorial tradicional y cargos](../classes/21/01/README.md)**
+  - [21.05 · Editor de adquisiciones y comité de lectura](../classes/21/05/README.md)
+  - [21.19 · Líneas y colecciones editoriales](../classes/21/19/README.md)
+  - [21.21 · Recepción de manuscritos y comité](../classes/21/21/README.md)
 
 ## 📈 Progresión de carrera
 

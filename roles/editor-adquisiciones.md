@@ -87,29 +87,29 @@ La decisión final de compra suele pertenecer al comité editorial o a la gerenc
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 21 · Editorial tradicional y cargos](../classes/0458/README.md)**
-  - [0462 · Editor de adquisiciones y comité de lectura](../classes/0462/README.md)
-  - [0478 · Recepción de manuscritos y comité](../classes/0478/README.md)
-  - [0476 · Líneas y colecciones editoriales](../classes/0476/README.md)
-  - [0479 · Contrato de edición](../classes/0479/README.md)
-  - [0480 · Anticipos, regalías y liquidaciones](../classes/0480/README.md)
-- **[Parte 19 · Corrección y edición profesional](../classes/0399/README.md)**
-  - [0407 · Lectura beta y lectura de dictamen](../classes/0407/README.md)
-  - [0408 · Informe de lectura editorial](../classes/0408/README.md)
-  - [0400 · Edición de desarrollo](../classes/0400/README.md)
-  - [0426 · Cómo negociar cambios con el autor](../classes/0426/README.md)
-- **[Parte 37 · La editorial como empresa](../classes/0818/README.md)**
-  - [0820 · Selección de títulos y análisis de viabilidad](../classes/0820/README.md)
-  - [0821 · Costos de producción de un libro](../classes/0821/README.md)
-  - [0822 · Precio de venta y márgenes](../classes/0822/README.md)
-  - [0823 · Punto de equilibrio y tirada](../classes/0823/README.md)
-  - [0825 · Anticipos y regalías: impacto financiero](../classes/0825/README.md)
-- **[Parte 36 · Propiedad intelectual y derechos](../classes/0796/README.md)**
-  - [0797 · Derechos morales y patrimoniales](../classes/0797/README.md)
-  - [0801 · Contrato de edición: cláusulas](../classes/0801/README.md)
-  - [0802 · Cesión, licencia y reversión de derechos](../classes/0802/README.md)
-  - [0803 · Derechos subsidiarios: traducción, audio, adaptación](../classes/0803/README.md)
-  - [0816 · Contratos modelo y negociación](../classes/0816/README.md)
+- **[Parte 21 · Editorial tradicional y cargos](../classes/21/01/README.md)**
+  - [21.05 · Editor de adquisiciones y comité de lectura](../classes/21/05/README.md)
+  - [21.21 · Recepción de manuscritos y comité](../classes/21/21/README.md)
+  - [21.19 · Líneas y colecciones editoriales](../classes/21/19/README.md)
+  - [21.22 · Contrato de edición](../classes/21/22/README.md)
+  - [21.23 · Anticipos, regalías y liquidaciones](../classes/21/23/README.md)
+- **[Parte 19 · Corrección y edición profesional](../classes/19/01/README.md)**
+  - [19.09 · Lectura beta y lectura de dictamen](../classes/19/09/README.md)
+  - [19.10 · Informe de lectura editorial](../classes/19/10/README.md)
+  - [19.02 · Edición de desarrollo](../classes/19/02/README.md)
+  - [19.31 · Cómo negociar cambios con el autor](../classes/19/31/README.md)
+- **[Parte 37 · La editorial como empresa](../classes/37/01/README.md)**
+  - [37.03 · Selección de títulos y análisis de viabilidad](../classes/37/03/README.md)
+  - [37.04 · Costos de producción de un libro](../classes/37/04/README.md)
+  - [37.05 · Precio de venta y márgenes](../classes/37/05/README.md)
+  - [37.06 · Punto de equilibrio y tirada](../classes/37/06/README.md)
+  - [37.08 · Anticipos y regalías: impacto financiero](../classes/37/08/README.md)
+- **[Parte 36 · Propiedad intelectual y derechos](../classes/36/01/README.md)**
+  - [36.02 · Derechos morales y patrimoniales](../classes/36/02/README.md)
+  - [36.06 · Contrato de edición: cláusulas](../classes/36/06/README.md)
+  - [36.07 · Cesión, licencia y reversión de derechos](../classes/36/07/README.md)
+  - [36.08 · Derechos subsidiarios: traducción, audio, adaptación](../classes/36/08/README.md)
+  - [36.21 · Contratos modelo y negociación](../classes/36/21/README.md)
 
 ## 📈 Progresión de carrera
 

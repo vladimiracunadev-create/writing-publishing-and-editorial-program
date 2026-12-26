@@ -74,14 +74,14 @@ Publicar no es lo mismo que ser encontrado. Cada año aparecen más títulos de 
 - [Parte 40 · Marketing del libro y comunidad](../partes/40-marketing-del-libro-y-comunidad.md).
 - [Parte 22 · Autor profesional y negocio](../partes/22-autor-profesional-y-negocio.md).
 - Clases recomendadas:
-  - [0881 · Público objetivo y posicionamiento](../classes/0881/README.md)
-  - [0883 · Sinopsis, solapas y textos de venta](../classes/0883/README.md)
-  - [0884 · Dossier de prensa y nota de prensa](../classes/0884/README.md)
-  - [0886 · Lanzamiento: calendario y plan](../classes/0886/README.md)
-  - [0894 · Reseñas y prelectores (ARC)](../classes/0894/README.md)
-  - [0898 · Marketing de fondo y largo plazo](../classes/0898/README.md)
-  - [0903 · Ética del marketing: reseñas falsas y manipulación](../classes/0903/README.md)
-  - [0905 · Proyecto: plan de marketing de lanzamiento](../classes/0905/README.md)
+  - [40.02 · Público objetivo y posicionamiento](../classes/40/02/README.md)
+  - [40.04 · Sinopsis, solapas y textos de venta](../classes/40/04/README.md)
+  - [40.05 · Dossier de prensa y nota de prensa](../classes/40/05/README.md)
+  - [40.07 · Lanzamiento: calendario y plan](../classes/40/07/README.md)
+  - [40.15 · Reseñas y prelectores (ARC)](../classes/40/15/README.md)
+  - [40.19 · Marketing de fondo y largo plazo](../classes/40/19/README.md)
+  - [40.24 · Ética del marketing: reseñas falsas y manipulación](../classes/40/24/README.md)
+  - [40.26 · Proyecto: plan de marketing de lanzamiento](../classes/40/26/README.md)
 
 ## 👥 Roles relacionados
 

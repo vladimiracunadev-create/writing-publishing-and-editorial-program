@@ -45,13 +45,13 @@ Las modalidades son diversas. Hay dramaturgos/as que escriben solos/as y entrega
 
 - Texto dramático completo en formato claro, con acotaciones justificadas.
 - Versiones sucesivas con notas de ensayo y decisiones.
-- Sinopsis, nota de intención y dossier de proyecto para fondos y festivales (ver clase [1006](../classes/1006/README.md) como modelo de pitch).
-- Lectura dramatizada documentada (clase [1014](../classes/1014/README.md)).
+- Sinopsis, nota de intención y dossier de proyecto para fondos y festivales (ver clase [45.23](../classes/45/23/README.md) como modelo de pitch).
+- Lectura dramatizada documentada (clase [46.07](../classes/46/07/README.md)).
 - Registro de la obra y de la autoría ante entidad competente.
 - Contratos de montaje y cesión de derechos.
 - Publicación de la obra en libro, revista o plataforma.
-- Carpeta de producción de una puesta o adaptación (proyecto [1035](../classes/1035/README.md)).
-- Portafolio profesional del escritor (clase [1070](../classes/1070/README.md)).
+- Carpeta de producción de una puesta o adaptación (proyecto [46.28](../classes/46/28/README.md)).
+- Portafolio profesional del escritor (clase [49.04](../classes/49/04/README.md)).
 
 ## 🧩 Competencias y herramientas
 
@@ -87,25 +87,25 @@ Las modalidades son diversas. Hay dramaturgos/as que escriben solos/as y entrega
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 45 · Guion, dramaturgia y escritura audiovisual](../classes/0984/README.md)**
-  - [0997 · Dramaturgia teatral: estructura y espacio](../classes/0997/README.md)
-  - [0998 · Dramaturgia para el hecho escénico contemporáneo](../classes/0998/README.md)
-  - [0999 · Guion radiofónico y audiodrama](../classes/0999/README.md)
-  - [1004 · Reescrituras, notas de producción y desarrollo](../classes/1004/README.md)
-  - [1005 · Registro y protección del guion](../classes/1005/README.md)
-- **[Parte 46 · Escena, pantalla y producción de obras](../classes/1008/README.md)**
-  - [1008 · Del texto a la puesta en escena](../classes/1008/README.md)
-  - [1009 · Dirección teatral: concepto, ensayo y montaje](../classes/1009/README.md)
-  - [1011 · Actuación para teatro: voz, cuerpo y texto](../classes/1011/README.md)
-  - [1014 · Lectura dramatizada y recital](../classes/1014/README.md)
-  - [1027 · Producción de teatro: sala, gira y público](../classes/1027/README.md)
-  - [1034 · Ética en el set y la sala de ensayo](../classes/1034/README.md)
-- **[Parte 07 · Narrativa, storytelling y personajes](../classes/0125/README.md)**
-  - [0125 · Qué es una historia: acontecimiento, conflicto y cambio](../classes/0125/README.md)
-  - [0130 · Conflicto interno y externo](../classes/0130/README.md)
-  - [0133 · Personaje: deseo, necesidad y miedo](../classes/0133/README.md)
-  - [0138 · Voz del personaje](../classes/0138/README.md)
-  - [0143 · Tema y mensaje](../classes/0143/README.md)
+- **[Parte 45 · Guion, dramaturgia y escritura audiovisual](../classes/45/01/README.md)**
+  - [45.14 · Dramaturgia teatral: estructura y espacio](../classes/45/14/README.md)
+  - [45.15 · Dramaturgia para el hecho escénico contemporáneo](../classes/45/15/README.md)
+  - [45.16 · Guion radiofónico y audiodrama](../classes/45/16/README.md)
+  - [45.21 · Reescrituras, notas de producción y desarrollo](../classes/45/21/README.md)
+  - [45.22 · Registro y protección del guion](../classes/45/22/README.md)
+- **[Parte 46 · Escena, pantalla y producción de obras](../classes/46/01/README.md)**
+  - [46.01 · Del texto a la puesta en escena](../classes/46/01/README.md)
+  - [46.02 · Dirección teatral: concepto, ensayo y montaje](../classes/46/02/README.md)
+  - [46.04 · Actuación para teatro: voz, cuerpo y texto](../classes/46/04/README.md)
+  - [46.07 · Lectura dramatizada y recital](../classes/46/07/README.md)
+  - [46.20 · Producción de teatro: sala, gira y público](../classes/46/20/README.md)
+  - [46.27 · Ética en el set y la sala de ensayo](../classes/46/27/README.md)
+- **[Parte 07 · Narrativa, storytelling y personajes](../classes/07/01/README.md)**
+  - [07.01 · Qué es una historia: acontecimiento, conflicto y cambio](../classes/07/01/README.md)
+  - [07.06 · Conflicto interno y externo](../classes/07/06/README.md)
+  - [07.09 · Personaje: deseo, necesidad y miedo](../classes/07/09/README.md)
+  - [07.14 · Voz del personaje](../classes/07/14/README.md)
+  - [07.19 · Tema y mensaje](../classes/07/19/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -120,19 +120,19 @@ Las modalidades son diversas. Hay dramaturgos/as que escriben solos/as y entrega
 
 - **Modalidades:** escritura individual combinada con ensayos presenciales; trabajo con horarios de sala; gira cuando la obra circula.
 - **Remuneración:** derechos de autor por funciones (pago por representación o porcentaje de taquilla según acuerdo), anticipo o encargo de escritura, fondos y premios, regalías de edición, honorarios por talleres y charlas.
-- **Contratación:** contrato de cesión o licencia de montaje con territorio, plazo y número de funciones; contrato de encargo para textos por pedido; acuerdos de autoría compartida en procesos colectivos (ver [0798](../classes/0798/README.md) y [0802](../classes/0802/README.md)).
-- **Gestión colectiva:** sociedades de autores recaudan derechos por representación en varios países ([0807](../classes/0807/README.md)).
+- **Contratación:** contrato de cesión o licencia de montaje con territorio, plazo y número de funciones; contrato de encargo para textos por pedido; acuerdos de autoría compartida en procesos colectivos (ver [36.03](../classes/36/03/README.md) y [36.07](../classes/36/07/README.md)).
+- **Gestión colectiva:** sociedades de autores recaudan derechos por representación en varios países ([36.12](../classes/36/12/README.md)).
 - **Sin ingresos garantizados:** los presupuestos escénicos suelen ser acotados; conviene pactar condiciones por escrito.
 
 ## ⚠️ Errores frecuentes, riesgos éticos y legales
 
 - Montar o ensayar sin contrato ni acuerdo de autoría, sobre todo en procesos de creación colectiva.
 - Escribir textos "para leer" sin pensar en la escena, o al contrario, sin construcción verbal.
-- Reproducir textos, música o imágenes ajenas sin autorización ([1025](../classes/1025/README.md)).
-- Retratar a personas reales en teatro documental sin consentimiento ni cautela legal ([0815](../classes/0815/README.md)).
+- Reproducir textos, música o imágenes ajenas sin autorización ([46.18](../classes/46/18/README.md)).
+- Retratar a personas reales en teatro documental sin consentimiento ni cautela legal ([36.20](../classes/36/20/README.md)).
 - Alterar el texto de otros en montaje sin autorización.
-- Condiciones de trabajo abusivas en ensayo ([1034](../classes/1034/README.md)).
-- Ignorar la accesibilidad de la sala y de la función ([1033](../classes/1033/README.md)).
+- Condiciones de trabajo abusivas en ensayo ([46.27](../classes/46/27/README.md)).
+- Ignorar la accesibilidad de la sala y de la función ([46.26](../classes/46/26/README.md)).
 
 ## ✅ Señales de que estás listo/a
 

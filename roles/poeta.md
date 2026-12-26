@@ -1,7 +1,7 @@
 # 🪶 Poeta
 
 > Persona que escribe poesía como práctica sostenida —en verso, verso libre, prosa poética, formas breves, poesía oral o visual— y la lleva a lectores a través de libros, revistas, lecturas y otros circuitos.
-> No es lo mismo que el/la letrista de canciones (aunque haya cruces; ver clase [0212](../classes/0212/README.md)), ni que el/la crítico/a de poesía ([critico-literario](./critico-literario.md)), ni que el/la docente de escritura.
+> No es lo mismo que el/la letrista de canciones (aunque haya cruces; ver clase [09.15](../classes/09/15/README.md)), ni que el/la crítico/a de poesía ([critico-literario](./critico-literario.md)), ni que el/la docente de escritura.
 > Es un oficio de formación larga y de ingresos modestos, con circuitos propios: editoriales pequeñas, premios, festivales, revistas, slam y plataformas digitales.
 > **Nivel de entrada:** accesible sin título; lectura amplia de poesía y práctica de taller · **Foco:** poema, libro de poemas y presencia pública · **Formación/credenciales de referencia:** talleres, letras o humanidades (opcional); poemas publicados, premios y lecturas como evidencia
 
@@ -46,13 +46,13 @@ Variantes: poeta de página (libro y revista), poeta oral o de performance (slam
 ## 📦 Entregables y evidencias
 
 - Cuaderno de trabajo con borradores fechados y variantes.
-- Manuscrito de poemario con criterio de composición y justificación (ver clase [0214](../classes/0214/README.md)).
+- Manuscrito de poemario con criterio de composición y justificación (ver clase [09.17](../classes/09/17/README.md)).
 - Poemas publicados en revistas, antologías o sitios.
 - Registro de convocatorias, premios y rechazos.
 - Textos de poética: ensayo breve sobre sus decisiones formales.
 - Materiales de lectura pública: programa, selección, grabaciones.
 - Cartas de presentación a editoriales y concursos.
-- Portafolio profesional del escritor (clase [1070](../classes/1070/README.md)).
+- Portafolio profesional del escritor (clase [49.04](../classes/49/04/README.md)).
 
 ## 🧩 Competencias y herramientas
 
@@ -88,28 +88,28 @@ Variantes: poeta de página (libro y revista), poeta oral o de performance (slam
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 09 · Poesía y antipoesía](../classes/0198/README.md)**
-  - [0198 · Qué es poesía: definiciones y debates](../classes/0198/README.md)
-  - [0199 · Verso, estrofa y ritmo](../classes/0199/README.md)
-  - [0200 · Métrica española: medida y acentuación](../classes/0200/README.md)
-  - [0202 · Verso libre y prosa poética](../classes/0202/README.md)
-  - [0203 · Imagen y metáfora poética](../classes/0203/README.md)
-  - [0208 · Antipoesía: Nicanor Parra y su legado](../classes/0208/README.md)
-  - [0214 · Editar un poemario: orden, ciclos y ritmo](../classes/0214/README.md)
-  - [0215 · Lectura pública y recitación](../classes/0215/README.md)
-  - [0217 · Proyecto: poemario breve con criterio editorial](../classes/0217/README.md)
-- **[Parte 06 · Oficio de escribir](../classes/0099/README.md)**
-  - [0105 · Voz, estilo y tono](../classes/0105/README.md)
-  - [0114 · Metáforas propias y clichés](../classes/0114/README.md)
-  - [0115 · Precisión léxica](../classes/0115/README.md)
-  - [0116 · Edición en frío del propio texto](../classes/0116/README.md)
-  - [0121 · Escribir con restricciones](../classes/0121/README.md)
-- **[Parte 17 · Escritura avanzada y voz propia](../classes/0363/README.md)**
-  - [0363 · Qué es la voz y cómo se encuentra](../classes/0363/README.md)
-  - [0365 · Influencias y diálogo con la tradición](../classes/0365/README.md)
-  - [0375 · Talleres, residencias y comunidades de escritores](../classes/0375/README.md)
-  - [0376 · Concursos, convocatorias y becas](../classes/0376/README.md)
-  - [0378 · Gestionar el rechazo](../classes/0378/README.md)
+- **[Parte 09 · Poesía y antipoesía](../classes/09/01/README.md)**
+  - [09.01 · Qué es poesía: definiciones y debates](../classes/09/01/README.md)
+  - [09.02 · Verso, estrofa y ritmo](../classes/09/02/README.md)
+  - [09.03 · Métrica española: medida y acentuación](../classes/09/03/README.md)
+  - [09.05 · Verso libre y prosa poética](../classes/09/05/README.md)
+  - [09.06 · Imagen y metáfora poética](../classes/09/06/README.md)
+  - [09.11 · Antipoesía: Nicanor Parra y su legado](../classes/09/11/README.md)
+  - [09.17 · Editar un poemario: orden, ciclos y ritmo](../classes/09/17/README.md)
+  - [09.18 · Lectura pública y recitación](../classes/09/18/README.md)
+  - [09.20 · Proyecto: poemario breve con criterio editorial](../classes/09/20/README.md)
+- **[Parte 06 · Oficio de escribir](../classes/06/01/README.md)**
+  - [06.07 · Voz, estilo y tono](../classes/06/07/README.md)
+  - [06.16 · Metáforas propias y clichés](../classes/06/16/README.md)
+  - [06.17 · Precisión léxica](../classes/06/17/README.md)
+  - [06.18 · Edición en frío del propio texto](../classes/06/18/README.md)
+  - [06.23 · Escribir con restricciones](../classes/06/23/README.md)
+- **[Parte 17 · Escritura avanzada y voz propia](../classes/17/01/README.md)**
+  - [17.01 · Qué es la voz y cómo se encuentra](../classes/17/01/README.md)
+  - [17.03 · Influencias y diálogo con la tradición](../classes/17/03/README.md)
+  - [17.13 · Talleres, residencias y comunidades de escritores](../classes/17/13/README.md)
+  - [17.14 · Concursos, convocatorias y becas](../classes/17/14/README.md)
+  - [17.16 · Gestionar el rechazo](../classes/17/16/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -126,13 +126,13 @@ Variantes: poeta de página (libro y revista), poeta oral o de performance (slam
 - **Remuneración:** regalías pequeñas por ventas, anticipos poco frecuentes, premios y becas, honorarios por lecturas y talleres, pagos por traducciones o antologías, apoyos de fondos públicos de cultura.
 - **Contratación:** contratos de edición con cláusulas habituales; atención a la cesión de derechos para antologías, traducciones y musicalizaciones.
 - **Circuito:** las editoriales de poesía suelen ser pequeñas, con tiradas cortas; la circulación depende de presentaciones y librerías afines.
-- **No hay promesa de ingreso:** conviene planificar sustento paralelo (ver [0493](../classes/0493/README.md) y [0504](../classes/0504/README.md)).
+- **No hay promesa de ingreso:** conviene planificar sustento paralelo (ver [22.08](../classes/22/08/README.md) y [22.19](../classes/22/19/README.md)).
 
 ## ⚠️ Errores frecuentes, riesgos éticos y legales
 
 - Confundir autenticidad con ausencia de oficio; no revisar ni cortar.
-- Imitar a un autor sin trabajo propio ([0270](../classes/0270/README.md)); apropiación de versos ajenos sin cita ni permiso ([0373](../classes/0373/README.md) y [0809](../classes/0809/README.md)).
-- Usar fragmentos de canciones o poemas de otros sin licencia ([0808](../classes/0808/README.md)).
+- Imitar a un autor sin trabajo propio ([13.01](../classes/13/01/README.md)); apropiación de versos ajenos sin cita ni permiso ([17.11](../classes/17/11/README.md) y [36.14](../classes/36/14/README.md)).
+- Usar fragmentos de canciones o poemas de otros sin licencia ([36.13](../classes/36/13/README.md)).
 - Pagar ediciones que prometen distribución sin evaluar condiciones reales.
 - Enviar a premios sin leer las bases, o con manuscritos que ya no son inéditos cuando se exige.
 - Exposición de terceros en poemas confesionales (privacidad y difamación).

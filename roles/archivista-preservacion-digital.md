@@ -81,18 +81,18 @@ La política de conservación, los plazos legales y el presupuesto los aprueba l
 
 ## 🎓 Ruta de formación en este programa
 
-- [Parte 30 · Bibliotecología, catalogación y preservación](../classes/0672/README.md)
-  - [0682 · Bibliotecas digitales y repositorios](../classes/0682/README.md)
-  - [0683 · Depósito legal y bibliotecas nacionales](../classes/0683/README.md)
-  - [0686 · Archivística básica para editoriales](../classes/0686/README.md)
-  - [0687 · Preservación física: conservación y restauración](../classes/0687/README.md)
-  - [0688 · Preservación digital: formatos, migración y OAIS](../classes/0688/README.md)
-  - [0689 · Persistencia de enlaces y URN](../classes/0689/README.md)
-  - [0690 · Gestión de fondos editoriales históricos](../classes/0690/README.md)
-- [Parte 26 · Digital publishing, EPUB y accesibilidad](../classes/0584/README.md)
-  - [0585 · EPUB: estructura y paquete](../classes/0585/README.md)
-  - [0592 · PDF accesible](../classes/0592/README.md)
-  - [0602 · DRM, marca de agua y protección](../classes/0602/README.md)
+- [Parte 30 · Bibliotecología, catalogación y preservación](../classes/30/01/README.md)
+  - [30.11 · Bibliotecas digitales y repositorios](../classes/30/11/README.md)
+  - [30.12 · Depósito legal y bibliotecas nacionales](../classes/30/12/README.md)
+  - [30.15 · Archivística básica para editoriales](../classes/30/15/README.md)
+  - [30.16 · Preservación física: conservación y restauración](../classes/30/16/README.md)
+  - [30.17 · Preservación digital: formatos, migración y OAIS](../classes/30/17/README.md)
+  - [30.18 · Persistencia de enlaces y URN](../classes/30/18/README.md)
+  - [30.19 · Gestión de fondos editoriales históricos](../classes/30/19/README.md)
+- [Parte 26 · Digital publishing, EPUB y accesibilidad](../classes/26/01/README.md)
+  - [26.02 · EPUB: estructura y paquete](../classes/26/02/README.md)
+  - [26.09 · PDF accesible](../classes/26/09/README.md)
+  - [26.19 · DRM, marca de agua y protección](../classes/26/19/README.md)
 
 ## 📈 Progresión de carrera
 

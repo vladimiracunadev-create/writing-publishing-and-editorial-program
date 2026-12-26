@@ -66,26 +66,26 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0198 · Qué es poesía: definiciones y debates](../classes/0198/README.md) | Texto breve que defiende una definición de poesía con tres ejemplos comparados. | ✅ desarrollada |
-| 2 | [0199 · Verso, estrofa y ritmo](../classes/0199/README.md) | Poema ajeno segmentado en versos y estrofas con las pausas marcadas. | ✅ desarrollada |
-| 3 | [0200 · Métrica española: medida y acentuación](../classes/0200/README.md) | Tabla de escansión de diez versos con sílabas, licencias y acentos. | ✅ desarrollada |
-| 4 | [0201 · Rima, asonancia y consonancia](../classes/0201/README.md) | Cuarteto en rima consonante y su versión asonante con esquema anotado. | ✅ desarrollada |
-| 5 | [0202 · Verso libre y prosa poética](../classes/0202/README.md) | Dos versiones del mismo texto, en verso libre y en prosa poética, con comentario. | ✅ desarrollada |
-| 6 | [0203 · Imagen y metáfora poética](../classes/0203/README.md) | Cinco imágenes originales con su análisis frente al cliché que reemplazan. | ✅ desarrollada |
-| 7 | [0204 · Formas clásicas: soneto, décima, romance](../classes/0204/README.md) | Un soneto, una décima o un romance breve con su análisis métrico. | ✅ desarrollada |
-| 8 | [0205 · Haiku, tanka y formas breves](../classes/0205/README.md) | Seis poemas breves nacidos de observaciones reales, con la fecha y el lugar anotados. | ✅ desarrollada |
-| 9 | [0206 · Poesía visual y concreta](../classes/0206/README.md) | Poema visual propio con su versión lineal y una nota de intención. | ✅ desarrollada |
-| 10 | [0207 · Vanguardias: creacionismo, surrealismo, ultraísmo](../classes/0207/README.md) | Ficha comparativa de tres movimientos con un fragmento de ejercicio propio por cada uno. | ✅ desarrollada |
-| 11 | [0208 · Antipoesía: Nicanor Parra y su legado](../classes/0208/README.md) | Antipoema propio y un comentario de una página sobre cómo dialoga con Parra. | ✅ desarrollada |
-| 12 | [0209 · Poesía chilena: Mistral, Neruda, Huidobro, De Rokha](../classes/0209/README.md) | Cuadro comparativo de cuatro poetas con un fragmento comentado de cada uno. | ✅ desarrollada |
-| 13 | [0210 · Poesía latinoamericana contemporánea](../classes/0210/README.md) | Mini antología de cinco poetas con criterio de selección y nota introductoria. | ✅ desarrollada |
-| 14 | [0211 · Poesía oral, performance y slam](../classes/0211/README.md) | Poema versionado para voz, con marcas de pausa y énfasis, y grabación de ensayo. | ✅ desarrollada |
-| 15 | [0212 · Poesía y música: canción y letra](../classes/0212/README.md) | Letra analizada como poema y poema adaptado a canción, con comparación escrita. | ✅ desarrollada |
-| 16 | [0213 · Traducir poesía](../classes/0213/README.md) | Traducción comentada de un poema breve con tres decisiones justificadas. | ✅ desarrollada |
-| 17 | [0214 · Editar un poemario: orden, ciclos y ritmo](../classes/0214/README.md) | Índice de poemario con secciones, justificación del orden y lista de descartes. | ✅ desarrollada |
-| 18 | [0215 · Lectura pública y recitación](../classes/0215/README.md) | Guion de lectura de diez minutos con orden de poemas, tiempos y ensayo grabado. | ✅ desarrollada |
-| 19 | [0216 · Mercado de la poesía: editoriales, premios y circulación](../classes/0216/README.md) | Plan de circulación con tres destinos, requisitos verificados y calendario. | ✅ desarrollada |
-| 20 | [0217 · Proyecto: poemario breve con criterio editorial](../classes/0217/README.md) | Manuscrito del poemario con índice, nota, ficha de edición y plan de circulación. | ✅ desarrollada |
+| 1 | [09.01 · Qué es poesía: definiciones y debates](../classes/09/01/README.md) | Texto breve que defiende una definición de poesía con tres ejemplos comparados. | ✅ desarrollada |
+| 2 | [09.02 · Verso, estrofa y ritmo](../classes/09/02/README.md) | Poema ajeno segmentado en versos y estrofas con las pausas marcadas. | ✅ desarrollada |
+| 3 | [09.03 · Métrica española: medida y acentuación](../classes/09/03/README.md) | Tabla de escansión de diez versos con sílabas, licencias y acentos. | ✅ desarrollada |
+| 4 | [09.04 · Rima, asonancia y consonancia](../classes/09/04/README.md) | Cuarteto en rima consonante y su versión asonante con esquema anotado. | ✅ desarrollada |
+| 5 | [09.05 · Verso libre y prosa poética](../classes/09/05/README.md) | Dos versiones del mismo texto, en verso libre y en prosa poética, con comentario. | ✅ desarrollada |
+| 6 | [09.06 · Imagen y metáfora poética](../classes/09/06/README.md) | Cinco imágenes originales con su análisis frente al cliché que reemplazan. | ✅ desarrollada |
+| 7 | [09.07 · Formas clásicas: soneto, décima, romance](../classes/09/07/README.md) | Un soneto, una décima o un romance breve con su análisis métrico. | ✅ desarrollada |
+| 8 | [09.08 · Haiku, tanka y formas breves](../classes/09/08/README.md) | Seis poemas breves nacidos de observaciones reales, con la fecha y el lugar anotados. | ✅ desarrollada |
+| 9 | [09.09 · Poesía visual y concreta](../classes/09/09/README.md) | Poema visual propio con su versión lineal y una nota de intención. | ✅ desarrollada |
+| 10 | [09.10 · Vanguardias: creacionismo, surrealismo, ultraísmo](../classes/09/10/README.md) | Ficha comparativa de tres movimientos con un fragmento de ejercicio propio por cada uno. | ✅ desarrollada |
+| 11 | [09.11 · Antipoesía: Nicanor Parra y su legado](../classes/09/11/README.md) | Antipoema propio y un comentario de una página sobre cómo dialoga con Parra. | ✅ desarrollada |
+| 12 | [09.12 · Poesía chilena: Mistral, Neruda, Huidobro, De Rokha](../classes/09/12/README.md) | Cuadro comparativo de cuatro poetas con un fragmento comentado de cada uno. | ✅ desarrollada |
+| 13 | [09.13 · Poesía latinoamericana contemporánea](../classes/09/13/README.md) | Mini antología de cinco poetas con criterio de selección y nota introductoria. | ✅ desarrollada |
+| 14 | [09.14 · Poesía oral, performance y slam](../classes/09/14/README.md) | Poema versionado para voz, con marcas de pausa y énfasis, y grabación de ensayo. | ✅ desarrollada |
+| 15 | [09.15 · Poesía y música: canción y letra](../classes/09/15/README.md) | Letra analizada como poema y poema adaptado a canción, con comparación escrita. | ✅ desarrollada |
+| 16 | [09.16 · Traducir poesía](../classes/09/16/README.md) | Traducción comentada de un poema breve con tres decisiones justificadas. | ✅ desarrollada |
+| 17 | [09.17 · Editar un poemario: orden, ciclos y ritmo](../classes/09/17/README.md) | Índice de poemario con secciones, justificación del orden y lista de descartes. | ✅ desarrollada |
+| 18 | [09.18 · Lectura pública y recitación](../classes/09/18/README.md) | Guion de lectura de diez minutos con orden de poemas, tiempos y ensayo grabado. | ✅ desarrollada |
+| 19 | [09.19 · Mercado de la poesía: editoriales, premios y circulación](../classes/09/19/README.md) | Plan de circulación con tres destinos, requisitos verificados y calendario. | ✅ desarrollada |
+| 20 | [09.20 · Proyecto: poemario breve con criterio editorial](../classes/09/20/README.md) | Manuscrito del poemario con índice, nota, ficha de edición y plan de circulación. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
@@ -95,121 +95,121 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Qué distingue un poema de un texto en prosa cortado en líneas? La clase presenta varias definiciones históricas, desde la que pone el acento en el ritmo hasta la que lo pone en la intensidad del lenguaje, y muestra que ninguna cierra el debate. Compararás un poema, un aviso publicitario y un párrafo narrativo para ver qué rasgos se repiten. Suele costar aceptar que no hay una respuesta única. Sirve de base para Verso, estrofa y ritmo y para Verso libre y prosa poética, donde el límite entre géneros vuelve a ponerse a prueba.
 
-**Evidencia:** Texto breve que defiende una definición de poesía con tres ejemplos comparados. · [Abrir la clase →](../classes/0198/README.md)
+**Evidencia:** Texto breve que defiende una definición de poesía con tres ejemplos comparados. · [Abrir la clase →](../classes/09/01/README.md)
 
 ### 02. Verso, estrofa y ritmo
 
 ¿Cómo se organiza un poema en el espacio y en el tiempo? Verás qué es un verso, cómo se agrupan en estrofas con nombre y cómo el ritmo nace de pausas, acentos y repeticiones. Un ejemplo: tomar cuatro líneas de un poema conocido y marcar dónde respira la voz. Lo difícil es separar el corte visual del ritmo oral. Prepara el terreno para Métrica española: medida y acentuación, que cuenta sílabas con precisión, y para Rima, asonancia y consonancia.
 
-**Evidencia:** Poema ajeno segmentado en versos y estrofas con las pausas marcadas. · [Abrir la clase →](../classes/0199/README.md)
+**Evidencia:** Poema ajeno segmentado en versos y estrofas con las pausas marcadas. · [Abrir la clase →](../classes/09/02/README.md)
 
 ### 03. Métrica española: medida y acentuación
 
 ¿Cuántas sílabas tiene un verso y por qué no siempre coinciden con las gramaticales? Aprenderás a contar sílabas métricas, con sinalefa, hiato, diéresis y la regla del último acento, y a reconocer versos de arte menor y de arte mayor. Ejemplo: escandir un endecasílabo y comprobar sus acentos. Cuesta la sinalefa y el cambio de cuenta entre palabras agudas, llanas y esdrújulas. Se apoya en Verso, estrofa y ritmo y se usa luego en Formas clásicas: soneto, décima, romance.
 
-**Evidencia:** Tabla de escansión de diez versos con sílabas, licencias y acentos. · [Abrir la clase →](../classes/0200/README.md)
+**Evidencia:** Tabla de escansión de diez versos con sílabas, licencias y acentos. · [Abrir la clase →](../classes/09/03/README.md)
 
 ### 04. Rima, asonancia y consonancia
 
 ¿Qué hace la repetición de sonidos al final del verso? Distinguirás rima consonante, asonante y verso suelto, y aprenderás a anotar esquemas como ABBA. Ejemplo: reescribir un cuarteto consonante en rima asonante y comparar el efecto. Lo que más cuesta es evitar la rima forzada que sacrifica el sentido. La clase conecta con Métrica española: medida y acentuación, porque rima y medida se piensan juntas, y prepara el terreno para Verso libre y prosa poética, donde la rima se vuelve opcional.
 
-**Evidencia:** Cuarteto en rima consonante y su versión asonante con esquema anotado. · [Abrir la clase →](../classes/0201/README.md)
+**Evidencia:** Cuarteto en rima consonante y su versión asonante con esquema anotado. · [Abrir la clase →](../classes/09/04/README.md)
 
 ### 05. Verso libre y prosa poética
 
 ¿Se puede escribir poesía sin medida ni rima fija? Verás cómo el verso libre construye ritmo con sintaxis, cortes y repetición, y cómo la prosa poética lo hace dentro del párrafo. Ejemplo: convertir un párrafo lírico en versos y luego devolverlo a prosa, comparando qué cambia. Lo difícil es que la libertad no se vuelva arbitrariedad. Se conecta con Qué es poesía: definiciones y debates y con Vanguardias: creacionismo, surrealismo, ultraísmo, donde nace buena parte de esta libertad.
 
-**Evidencia:** Dos versiones del mismo texto, en verso libre y en prosa poética, con comentario. · [Abrir la clase →](../classes/0202/README.md)
+**Evidencia:** Dos versiones del mismo texto, en verso libre y en prosa poética, con comentario. · [Abrir la clase →](../classes/09/05/README.md)
 
 ### 06. Imagen y metáfora poética
 
 ¿Cómo se dice algo nuevo con palabras gastadas? La clase explica imagen, comparación, metáfora, símbolo y alegoría, y muestra cómo una imagen funciona por tensión entre dos términos distantes. Ejemplo: partir de un tópico como «tus ojos son estrellas» y reemplazarlo por una imagen propia y precisa. Cuesta evitar el cliché y mezclar metáforas incoherentes. Se retoma en Haiku, tanka y formas breves, donde casi todo el poema es una imagen, y en Vanguardias: creacionismo, surrealismo, ultraísmo.
 
-**Evidencia:** Cinco imágenes originales con su análisis frente al cliché que reemplazan. · [Abrir la clase →](../classes/0203/README.md)
+**Evidencia:** Cinco imágenes originales con su análisis frente al cliché que reemplazan. · [Abrir la clase →](../classes/09/06/README.md)
 
 ### 07. Formas clásicas: soneto, décima, romance
 
 ¿Por qué siguen vivas formas de siglos atrás? Estudiarás la estructura del soneto, la décima espinela y el romance, con su rima, su medida y su función en la tradición hispánica. Ejemplo: escribir un cuarteto de soneto respetando endecasílabos y rima consonante. Lo difícil es mantener naturalidad bajo la restricción. Usa lo visto en Métrica española: medida y acentuación y en Rima, asonancia y consonancia. La décima además enlaza con la tradición oral que se retoma en Poesía oral, performance y slam.
 
-**Evidencia:** Un soneto, una décima o un romance breve con su análisis métrico. · [Abrir la clase →](../classes/0204/README.md)
+**Evidencia:** Un soneto, una décima o un romance breve con su análisis métrico. · [Abrir la clase →](../classes/09/07/README.md)
 
 ### 08. Haiku, tanka y formas breves
 
 ¿Qué se puede decir en muy pocas palabras? Verás el haiku y el tanka japoneses, su relación con la estación y el instante, y cómo se adaptan al español, donde la cuenta silábica no es la misma. Ejemplo: escribir un haiku partiendo de una escena observada, sin explicar la emoción. Cuesta resistir la tentación de comentar lo que la imagen ya dice. Se apoya en Imagen y metáfora poética y anticipa la economía de Poesía visual y concreta.
 
-**Evidencia:** Seis poemas breves nacidos de observaciones reales, con la fecha y el lugar anotados. · [Abrir la clase →](../classes/0205/README.md)
+**Evidencia:** Seis poemas breves nacidos de observaciones reales, con la fecha y el lugar anotados. · [Abrir la clase →](../classes/09/08/README.md)
 
 ### 09. Poesía visual y concreta
 
 ¿Y si el poema también se ve? La clase estudia caligramas, poesía concreta y experimentos tipográficos, donde la disposición en la página es parte del sentido. Ejemplo: maquetar un poema para que su forma refuerce su tema, y compararlo con la versión lineal. Lo difícil es que el efecto visual no tape el contenido. Conecta con Vanguardias: creacionismo, surrealismo, ultraísmo y, en lo editorial, con las decisiones de maqueta que se verán en Editar un poemario: orden, ciclos y ritmo.
 
-**Evidencia:** Poema visual propio con su versión lineal y una nota de intención. · [Abrir la clase →](../classes/0206/README.md)
+**Evidencia:** Poema visual propio con su versión lineal y una nota de intención. · [Abrir la clase →](../classes/09/09/README.md)
 
 ### 10. Vanguardias: creacionismo, surrealismo, ultraísmo
 
 ¿Cómo rompieron las vanguardias con la tradición? Recorrerás tres movimientos, el creacionismo de Huidobro, el surrealismo y el ultraísmo, con sus manifiestos, sus técnicas como la escritura automática y su desconfianza en la lógica. Ejemplo: practicar una asociación libre y luego editarla con criterio. Cuesta distinguir ruptura real de mero desorden. Prepara Antipoesía: Nicanor Parra y su legado y Poesía chilena: Mistral, Neruda, Huidobro, De Rokha.
 
-**Evidencia:** Ficha comparativa de tres movimientos con un fragmento de ejercicio propio por cada uno. · [Abrir la clase →](../classes/0207/README.md)
+**Evidencia:** Ficha comparativa de tres movimientos con un fragmento de ejercicio propio por cada uno. · [Abrir la clase →](../classes/09/10/README.md)
 
 ### 11. Antipoesía: Nicanor Parra y su legado
 
 ¿Qué es una poesía que desconfía de la poesía? Estudiarás la antipoesía de Nicanor Parra: lenguaje coloquial, ironía, humor y rechazo a la grandilocuencia, y su influencia en poetas posteriores. Ejemplo: reescribir un poema solemne con voz cotidiana y comparar. Lo difícil es no confundir lo coloquial con lo descuidado. Dialoga con Humor y comedia, con Poesía chilena: Mistral, Neruda, Huidobro, De Rokha y con la ficha de autor de Parra en Autores, obras y escuelas.
 
-**Evidencia:** Antipoema propio y un comentario de una página sobre cómo dialoga con Parra. · [Abrir la clase →](../classes/0208/README.md)
+**Evidencia:** Antipoema propio y un comentario de una página sobre cómo dialoga con Parra. · [Abrir la clase →](../classes/09/11/README.md)
 
 ### 12. Poesía chilena: Mistral, Neruda, Huidobro, De Rokha
 
 ¿Cómo se relacionan cuatro voces muy distintas de una misma tradición? Leerás a Gabriela Mistral, Pablo Neruda, Vicente Huidobro y Pablo de Rokha, con atención a sus temas, sus formas y sus polémicas. Ejemplo: comparar cómo cada uno trata la tierra o el amor en un fragmento breve. Cuesta evitar la lectura de manual y leer los textos mismos. Se profundiza en Autores, obras y escuelas y se contrasta con Poesía latinoamericana contemporánea.
 
-**Evidencia:** Cuadro comparativo de cuatro poetas con un fragmento comentado de cada uno. · [Abrir la clase →](../classes/0209/README.md)
+**Evidencia:** Cuadro comparativo de cuatro poetas con un fragmento comentado de cada uno. · [Abrir la clase →](../classes/09/12/README.md)
 
 ### 13. Poesía latinoamericana contemporánea
 
 ¿Qué se escribe hoy en poesía en América Latina? La clase propone un mapa abierto de voces recientes, con sus temas, su relación con la ciudad, el cuerpo, la memoria y la política, y con las lenguas originarias y el español en contacto. Ejemplo: armar una mini antología de cinco poetas de países distintos con un criterio explícito. Cuesta que cualquier selección es parcial. Se conecta con Poesía chilena: Mistral, Neruda, Huidobro, De Rokha y con Literatura de pueblos originarios.
 
-**Evidencia:** Mini antología de cinco poetas con criterio de selección y nota introductoria. · [Abrir la clase →](../classes/0210/README.md)
+**Evidencia:** Mini antología de cinco poetas con criterio de selección y nota introductoria. · [Abrir la clase →](../classes/09/13/README.md)
 
 ### 14. Poesía oral, performance y slam
 
 ¿Qué cambia cuando el poema se dice en voz alta ante público? Verás la tradición oral, la performance y el slam, con sus reglas de tiempo y su relación con el cuerpo y la escena. Ejemplo: preparar un poema para tres minutos y ensayar con cronómetro. Cuesta que un buen poema escrito no siempre funciona dicho. Se vincula con Formas clásicas: soneto, décima, romance por la tradición de la décima cantada, y prepara Lectura pública y recitación.
 
-**Evidencia:** Poema versionado para voz, con marcas de pausa y énfasis, y grabación de ensayo. · [Abrir la clase →](../classes/0211/README.md)
+**Evidencia:** Poema versionado para voz, con marcas de pausa y énfasis, y grabación de ensayo. · [Abrir la clase →](../classes/09/14/README.md)
 
 ### 15. Poesía y música: canción y letra
 
 ¿Es una letra de canción poesía? La clase compara texto y música: cómo la melodía impone ritmo, repetición y estribillo, y qué se pierde o se gana al leer la letra sola. Ejemplo: tomar una letra y leerla como poema, y tomar un poema y adaptarlo a una melodía sencilla. Cuesta separar el valor del texto del de la interpretación. Dialoga con Poesía oral, performance y slam y con Antipoesía: Nicanor Parra y su legado por el uso de la voz cotidiana.
 
-**Evidencia:** Letra analizada como poema y poema adaptado a canción, con comparación escrita. · [Abrir la clase →](../classes/0212/README.md)
+**Evidencia:** Letra analizada como poema y poema adaptado a canción, con comparación escrita. · [Abrir la clase →](../classes/09/15/README.md)
 
 ### 16. Traducir poesía
 
 ¿Qué se conserva al traducir un poema: el sentido, el sonido o la forma? Verás las opciones y pérdidas inevitables, y el trabajo con versiones literales, notas y revisión. Ejemplo: traducir cuatro versos de un poema breve y justificar tres decisiones. Cuesta aceptar que no existe la versión perfecta. Se relaciona con Imagen y metáfora poética y con Métrica española: medida y acentuación, y abre la puerta a Localización, traducción e internacionalización. Los derechos de traducción dependen de la ley aplicable.
 
-**Evidencia:** Traducción comentada de un poema breve con tres decisiones justificadas. · [Abrir la clase →](../classes/0213/README.md)
+**Evidencia:** Traducción comentada de un poema breve con tres decisiones justificadas. · [Abrir la clase →](../classes/09/16/README.md)
 
 ### 17. Editar un poemario: orden, ciclos y ritmo
 
 ¿En qué orden van los poemas de un libro? Aprenderás a seleccionar, descartar y ordenar poemas en secciones, ciclos o recorridos, cuidando el ritmo de lectura, las repeticiones y los poemas que abren y cierran. Ejemplo: partir de treinta poemas y llegar a un libro de veinte con tres secciones. Cuesta descartar textos queridos. Usa Poesía visual y concreta para decisiones de maqueta y prepara Mercado de la poesía: editoriales, premios y circulación y el proyecto final.
 
-**Evidencia:** Índice de poemario con secciones, justificación del orden y lista de descartes. · [Abrir la clase →](../classes/0214/README.md)
+**Evidencia:** Índice de poemario con secciones, justificación del orden y lista de descartes. · [Abrir la clase →](../classes/09/17/README.md)
 
 ### 18. Lectura pública y recitación
 
 ¿Cómo se prepara una lectura en vivo? La clase trata voz, respiración, silencios, elección de textos, presentación del poema y trato con el público. Ejemplo: armar una lectura de diez minutos con tres poemas y una introducción breve. Cuesta controlar el nervio y no leer demasiado rápido. Se apoya en Poesía oral, performance y slam y en Oratoria y entrevista, y sirve para dar visibilidad al libro que se arma en Editar un poemario: orden, ciclos y ritmo.
 
-**Evidencia:** Guion de lectura de diez minutos con orden de poemas, tiempos y ensayo grabado. · [Abrir la clase →](../classes/0215/README.md)
+**Evidencia:** Guion de lectura de diez minutos con orden de poemas, tiempos y ensayo grabado. · [Abrir la clase →](../classes/09/18/README.md)
 
 ### 19. Mercado de la poesía: editoriales, premios y circulación
 
 ¿Cómo llega un poemario a sus lectores? Verás el panorama de editoriales pequeñas e independientes, concursos, premios, revistas, ferias, lecturas y autopublicación, con sus costos y alcances. Ejemplo: elegir tres destinos posibles para un manuscrito y justificar cuál conviene primero. Cuesta que las tiradas y condiciones cambian por país y año, y deben verificarse. Conecta con Editar un poemario: orden, ciclos y ritmo, con Autopublicación y plataformas online y con Metadatos, identificadores y descubribilidad.
 
-**Evidencia:** Plan de circulación con tres destinos, requisitos verificados y calendario. · [Abrir la clase →](../classes/0216/README.md)
+**Evidencia:** Plan de circulación con tres destinos, requisitos verificados y calendario. · [Abrir la clase →](../classes/09/19/README.md)
 
 ### 20. Proyecto: poemario breve con criterio editorial
 
 El proyecto integra todo el bloque. Se entrega un poemario de entre 15 y 25 poemas propios o una antología comentada, con título, orden justificado, epígrafe si corresponde, nota del autor o editor y ficha de edición con créditos y declaración de uso de IA. Criterio de aceptación: cada poema tiene versión final revisada en métrica, ritmo y ortografía; el orden tiene lógica explicada; y hay un plan de circulación. Se evalúa con la rúbrica del programa.
 
-**Evidencia:** Manuscrito del poemario con índice, nota, ficha de edición y plan de circulación. · [Abrir la clase →](../classes/0217/README.md)
+**Evidencia:** Manuscrito del poemario con índice, nota, ficha de edición y plan de circulación. · [Abrir la clase →](../classes/09/20/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

@@ -67,34 +67,34 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [1008 · Del texto a la puesta en escena](../classes/1008/README.md) | Análisis de un texto con tres decisiones de puesta y su justificación | 📝 ficha (por desarrollar) |
-| 2 | [1009 · Dirección teatral: concepto, ensayo y montaje](../classes/1009/README.md) | Cuaderno de dirección con concepto, calendario de ensayos y plano de espacio | 📝 ficha (por desarrollar) |
-| 3 | [1010 · Dirección de actores](../classes/1010/README.md) | Hoja de notas de una escena con objetivos, acciones y ajustes | 📝 ficha (por desarrollar) |
-| 4 | [1011 · Actuación para teatro: voz, cuerpo y texto](../classes/1011/README.md) | Grabación y bitácora de un monólogo trabajado durante tres sesiones | 📝 ficha (por desarrollar) |
-| 5 | [1012 · Actuación para cámara](../classes/1012/README.md) | Dos tomas de la misma escena en planos distintos con análisis de escala | 📝 ficha (por desarrollar) |
-| 6 | [1013 · Actuación de voz y doblaje](../classes/1013/README.md) | Sesión de doblaje de una escena breve con registro de ajustes de sincronía | 📝 ficha (por desarrollar) |
-| 7 | [1014 · Lectura dramatizada y recital](../classes/1014/README.md) | Programa de lectura con orden, tiempos y guion de presentación | 📝 ficha (por desarrollar) |
-| 8 | [1015 · Casting y audiciones](../classes/1015/README.md) | Convocatoria, ficha de rol, plantilla de evaluación y acta de decisión | 📝 ficha (por desarrollar) |
-| 9 | [1016 · Dirección cinematográfica: decupaje y puesta en cámara](../classes/1016/README.md) | Lista de planos y storyboard de una secuencia con plano de planta | 📝 ficha (por desarrollar) |
-| 10 | [1017 · Dirección de fotografía y arte para adaptaciones](../classes/1017/README.md) | Documento de referencias visuales con paleta, texturas y decisiones justificadas | 📝 ficha (por desarrollar) |
-| 11 | [1018 · Montaje y postproducción](../classes/1018/README.md) | Primer corte comentado con lista de cambios y razón de cada uno | 📝 ficha (por desarrollar) |
-| 12 | [1019 · Música, sonido y diseño sonoro](../classes/1019/README.md) | Plano sonoro de una escena con capas, momentos de silencio y música | 📝 ficha (por desarrollar) |
-| 13 | [1020 · Dirección de producción y plan de rodaje](../classes/1020/README.md) | Desglose de guion, plan de rodaje por días y hoja de llamado | 📝 ficha (por desarrollar) |
-| 14 | [1021 · Producción ejecutiva y financiamiento](../classes/1021/README.md) | Plan de financiamiento con fuentes, montos supuestos y calendario de entrada | 📝 ficha (por desarrollar) |
-| 15 | [1022 · Presupuestos audiovisuales y escénicos](../classes/1022/README.md) | Presupuesto con capítulos, supuestos declarados, contingencia y fuente de cada cotización | 📝 ficha (por desarrollar) |
-| 16 | [1023 · Fondos concursables, coproducción e incentivos](../classes/1023/README.md) | Expediente de postulación con checklist de bases y calendario de plazos | 📝 ficha (por desarrollar) |
-| 17 | [1024 · Contratos de actores, directores y equipo técnico](../classes/1024/README.md) | Lista comentada de cláusulas de un contrato modelo con dudas para consulta legal | 📝 ficha (por desarrollar) |
-| 18 | [1025 · Derechos musicales y de imagen en producción](../classes/1025/README.md) | Matriz de licencias de música, imágenes y locaciones con titular y estado | 📝 ficha (por desarrollar) |
-| 19 | [1026 · Seguros, seguridad y gestión de riesgos en rodaje y escena](../classes/1026/README.md) | Matriz de riesgos con prevención, responsable y plan de emergencia | 📝 ficha (por desarrollar) |
-| 20 | [1027 · Producción de teatro: sala, gira y público](../classes/1027/README.md) | Dossier de producción con ficha técnica, calendario de funciones y plan de difusión | 📝 ficha (por desarrollar) |
-| 21 | [1028 · Producción de podcast y audiodrama](../classes/1028/README.md) | Plan de producción de una temporada con flujo de episodio y calendario | 📝 ficha (por desarrollar) |
-| 22 | [1029 · Producción de audiolibro dirigida](../classes/1029/README.md) | Hoja de producción con guía de pronunciación, control de calidad y entrega | 📝 ficha (por desarrollar) |
-| 23 | [1030 · Festivales, mercados y distribución audiovisual](../classes/1030/README.md) | Plan de festivales con criterios de selección, calendario y material de prensa | 📝 ficha (por desarrollar) |
-| 24 | [1031 · Plataformas de streaming y ventas de formato](../classes/1031/README.md) | Cuadro comparativo de tres modelos de venta con derechos cedidos y plazos | 📝 ficha (por desarrollar) |
-| 25 | [1032 · Producción transmedia: coordinación de medios](../classes/1032/README.md) | Plan transmedia con mapa de medios, calendario y responsables | 📝 ficha (por desarrollar) |
-| 26 | [1033 · Accesibilidad en escena y pantalla: subtítulos y audiodescripción](../classes/1033/README.md) | Plan de accesibilidad con medios, responsables y coste estimado | 📝 ficha (por desarrollar) |
-| 27 | [1034 · Ética en el set y la sala de ensayo](../classes/1034/README.md) | Protocolo de trabajo seguro con roles, canal de queja y medidas ante incumplimiento | 📝 ficha (por desarrollar) |
-| 28 | [1035 · Proyecto: carpeta de producción de una adaptación](../classes/1035/README.md) | Carpeta de producción completa con plan, presupuesto, riesgos y derechos | 📝 ficha (por desarrollar) |
+| 1 | [46.01 · Del texto a la puesta en escena](../classes/46/01/README.md) | Análisis de un texto con tres decisiones de puesta y su justificación | 📝 ficha (por desarrollar) |
+| 2 | [46.02 · Dirección teatral: concepto, ensayo y montaje](../classes/46/02/README.md) | Cuaderno de dirección con concepto, calendario de ensayos y plano de espacio | 📝 ficha (por desarrollar) |
+| 3 | [46.03 · Dirección de actores](../classes/46/03/README.md) | Hoja de notas de una escena con objetivos, acciones y ajustes | 📝 ficha (por desarrollar) |
+| 4 | [46.04 · Actuación para teatro: voz, cuerpo y texto](../classes/46/04/README.md) | Grabación y bitácora de un monólogo trabajado durante tres sesiones | 📝 ficha (por desarrollar) |
+| 5 | [46.05 · Actuación para cámara](../classes/46/05/README.md) | Dos tomas de la misma escena en planos distintos con análisis de escala | 📝 ficha (por desarrollar) |
+| 6 | [46.06 · Actuación de voz y doblaje](../classes/46/06/README.md) | Sesión de doblaje de una escena breve con registro de ajustes de sincronía | 📝 ficha (por desarrollar) |
+| 7 | [46.07 · Lectura dramatizada y recital](../classes/46/07/README.md) | Programa de lectura con orden, tiempos y guion de presentación | 📝 ficha (por desarrollar) |
+| 8 | [46.08 · Casting y audiciones](../classes/46/08/README.md) | Convocatoria, ficha de rol, plantilla de evaluación y acta de decisión | 📝 ficha (por desarrollar) |
+| 9 | [46.09 · Dirección cinematográfica: decupaje y puesta en cámara](../classes/46/09/README.md) | Lista de planos y storyboard de una secuencia con plano de planta | 📝 ficha (por desarrollar) |
+| 10 | [46.10 · Dirección de fotografía y arte para adaptaciones](../classes/46/10/README.md) | Documento de referencias visuales con paleta, texturas y decisiones justificadas | 📝 ficha (por desarrollar) |
+| 11 | [46.11 · Montaje y postproducción](../classes/46/11/README.md) | Primer corte comentado con lista de cambios y razón de cada uno | 📝 ficha (por desarrollar) |
+| 12 | [46.12 · Música, sonido y diseño sonoro](../classes/46/12/README.md) | Plano sonoro de una escena con capas, momentos de silencio y música | 📝 ficha (por desarrollar) |
+| 13 | [46.13 · Dirección de producción y plan de rodaje](../classes/46/13/README.md) | Desglose de guion, plan de rodaje por días y hoja de llamado | 📝 ficha (por desarrollar) |
+| 14 | [46.14 · Producción ejecutiva y financiamiento](../classes/46/14/README.md) | Plan de financiamiento con fuentes, montos supuestos y calendario de entrada | 📝 ficha (por desarrollar) |
+| 15 | [46.15 · Presupuestos audiovisuales y escénicos](../classes/46/15/README.md) | Presupuesto con capítulos, supuestos declarados, contingencia y fuente de cada cotización | 📝 ficha (por desarrollar) |
+| 16 | [46.16 · Fondos concursables, coproducción e incentivos](../classes/46/16/README.md) | Expediente de postulación con checklist de bases y calendario de plazos | 📝 ficha (por desarrollar) |
+| 17 | [46.17 · Contratos de actores, directores y equipo técnico](../classes/46/17/README.md) | Lista comentada de cláusulas de un contrato modelo con dudas para consulta legal | 📝 ficha (por desarrollar) |
+| 18 | [46.18 · Derechos musicales y de imagen en producción](../classes/46/18/README.md) | Matriz de licencias de música, imágenes y locaciones con titular y estado | 📝 ficha (por desarrollar) |
+| 19 | [46.19 · Seguros, seguridad y gestión de riesgos en rodaje y escena](../classes/46/19/README.md) | Matriz de riesgos con prevención, responsable y plan de emergencia | 📝 ficha (por desarrollar) |
+| 20 | [46.20 · Producción de teatro: sala, gira y público](../classes/46/20/README.md) | Dossier de producción con ficha técnica, calendario de funciones y plan de difusión | 📝 ficha (por desarrollar) |
+| 21 | [46.21 · Producción de podcast y audiodrama](../classes/46/21/README.md) | Plan de producción de una temporada con flujo de episodio y calendario | 📝 ficha (por desarrollar) |
+| 22 | [46.22 · Producción de audiolibro dirigida](../classes/46/22/README.md) | Hoja de producción con guía de pronunciación, control de calidad y entrega | 📝 ficha (por desarrollar) |
+| 23 | [46.23 · Festivales, mercados y distribución audiovisual](../classes/46/23/README.md) | Plan de festivales con criterios de selección, calendario y material de prensa | 📝 ficha (por desarrollar) |
+| 24 | [46.24 · Plataformas de streaming y ventas de formato](../classes/46/24/README.md) | Cuadro comparativo de tres modelos de venta con derechos cedidos y plazos | 📝 ficha (por desarrollar) |
+| 25 | [46.25 · Producción transmedia: coordinación de medios](../classes/46/25/README.md) | Plan transmedia con mapa de medios, calendario y responsables | 📝 ficha (por desarrollar) |
+| 26 | [46.26 · Accesibilidad en escena y pantalla: subtítulos y audiodescripción](../classes/46/26/README.md) | Plan de accesibilidad con medios, responsables y coste estimado | 📝 ficha (por desarrollar) |
+| 27 | [46.27 · Ética en el set y la sala de ensayo](../classes/46/27/README.md) | Protocolo de trabajo seguro con roles, canal de queja y medidas ante incumplimiento | 📝 ficha (por desarrollar) |
+| 28 | [46.28 · Proyecto: carpeta de producción de una adaptación](../classes/46/28/README.md) | Carpeta de producción completa con plan, presupuesto, riesgos y derechos | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -104,169 +104,169 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Qué ocurre cuando un texto deja la página y se vuelve cuerpo, espacio y tiempo? La clase presenta el paso del texto a la obra: lectura analítica, decisión de concepto y reparto de responsabilidades entre dirección, actuación, diseño y producción. Ejemplo: de una obra de dos personajes salen cuatro lecturas posibles según el espacio y el tono. Cuesta aceptar que el texto no lo contiene todo. Retoma la parte Guion, dramaturgia y escritura audiovisual y abre Dirección teatral: concepto, ensayo y montaje y Dirección cinematográfica: decupaje y puesta en cámara.
 
-**Evidencia:** Análisis de un texto con tres decisiones de puesta y su justificación · [Abrir la clase →](../classes/1008/README.md)
+**Evidencia:** Análisis de un texto con tres decisiones de puesta y su justificación · [Abrir la clase →](../classes/46/01/README.md)
 
 ### 02. Dirección teatral: concepto, ensayo y montaje
 
 ¿Cómo se convierte una lectura de la obra en una función? La dirección define un concepto, lo traduce en un plan de ensayos y coordina espacio, luz, sonido y actores hasta el estreno. La clase organiza el proceso: mesa, ensayo por bloques, pasadas técnicas y ensayo general. Ejemplo: calendario de seis semanas con hitos. Lo difícil es sostener el concepto cuando aparecen límites de tiempo y presupuesto. Se une a Dirección de actores y a Producción de teatro: sala, gira y público, y se apoya en Dramaturgia teatral: estructura y espacio.
 
-**Evidencia:** Cuaderno de dirección con concepto, calendario de ensayos y plano de espacio · [Abrir la clase →](../classes/1009/README.md)
+**Evidencia:** Cuaderno de dirección con concepto, calendario de ensayos y plano de espacio · [Abrir la clase →](../classes/46/02/README.md)
 
 ### 03. Dirección de actores
 
 ¿Cómo se pide a una persona que actúe sin decirle cómo sentir? Dirigir actores es dar objetivos claros, acciones jugables y un clima seguro de trabajo. La clase enseña a sustituir «hazlo más triste» por una acción concreta, a observar antes de corregir y a dar notas breves. Ejemplo: en una escena de despedida, el objetivo es evitar que el otro vea la maleta. Cuesta no imponer una imitación. Se relaciona con Diálogo cinematográfico y subtexto, con Actuación para teatro: voz, cuerpo y texto y con Ética en el set y la sala de ensayo.
 
-**Evidencia:** Hoja de notas de una escena con objetivos, acciones y ajustes · [Abrir la clase →](../classes/1010/README.md)
+**Evidencia:** Hoja de notas de una escena con objetivos, acciones y ajustes · [Abrir la clase →](../classes/46/03/README.md)
 
 ### 04. Actuación para teatro: voz, cuerpo y texto
 
 ¿Qué trabaja una actriz o un actor para que el público escuche al fondo de una sala? La clase presenta voz, respiración, presencia corporal, análisis de texto y escucha del compañero. Ejemplo: decir un mismo parlamento con tres objetivos y observar qué cambia. Lo difícil es sostener la energía repetida de cada función sin mecanizarla. Se articula con Dirección de actores y con Lectura dramatizada y recital, y contrasta con Actuación para cámara, donde la escala cambia. No sustituye el entrenamiento con un docente.
 
-**Evidencia:** Grabación y bitácora de un monólogo trabajado durante tres sesiones · [Abrir la clase →](../classes/1011/README.md)
+**Evidencia:** Grabación y bitácora de un monólogo trabajado durante tres sesiones · [Abrir la clase →](../classes/46/04/README.md)
 
 ### 05. Actuación para cámara
 
 ¿Qué cambia cuando el público es una lente? La cámara captura detalles mínimos, así que el gesto se reduce y el pensamiento se vuelve visible; además se filma fuera de orden y con repeticiones. La clase aborda continuidad, tamaño de plano, texto con marcas y trabajo con el equipo. Ejemplo: repetir un diálogo en plano general y primer plano con dos escalas distintas. Cuesta mantener la verdad en la décima toma. Contrasta con Actuación para teatro: voz, cuerpo y texto y se vincula con Dirección cinematográfica: decupaje y puesta en cámara.
 
-**Evidencia:** Dos tomas de la misma escena en planos distintos con análisis de escala · [Abrir la clase →](../classes/1012/README.md)
+**Evidencia:** Dos tomas de la misma escena en planos distintos con análisis de escala · [Abrir la clase →](../classes/46/05/README.md)
 
 ### 06. Actuación de voz y doblaje
 
 ¿Cómo se interpreta solo con la voz? La clase cubre locución, voz en animación, doblaje y narración, con micrófono, sincronía labial y cuidado de la salud vocal. Ejemplo: doblar una escena breve ajustando duración y emoción al original. Lo difícil es sonar natural y coincidir con la boca de la imagen. Conecta con Guion de animación, con Narración: voz, interpretación y ritmo de la parte Audiolibro y oralidad y con Producción de audiolibro dirigida. Los derechos de voz e imagen se tratan en Derechos musicales y de imagen en producción.
 
-**Evidencia:** Sesión de doblaje de una escena breve con registro de ajustes de sincronía · [Abrir la clase →](../classes/1013/README.md)
+**Evidencia:** Sesión de doblaje de una escena breve con registro de ajustes de sincronía · [Abrir la clase →](../classes/46/06/README.md)
 
 ### 07. Lectura dramatizada y recital
 
 ¿Cómo se lleva un texto al público con pocos medios? La lectura dramatizada y el recital usan voz, pausa y presencia sin una puesta completa. La clase enseña a elegir el repertorio, ordenar un programa, ensayar con atril y presentar con claridad. Ejemplo: una lectura de media hora de cuentos con tres voces. Cuesta no caer en el tono monótono. Es una vía de bajo costo para probar textos nuevos y se vincula con Actuación para teatro: voz, cuerpo y texto y con Oratoria y entrevista, además de con los derechos de lectura pública.
 
-**Evidencia:** Programa de lectura con orden, tiempos y guion de presentación · [Abrir la clase →](../classes/1014/README.md)
+**Evidencia:** Programa de lectura con orden, tiempos y guion de presentación · [Abrir la clase →](../classes/46/07/README.md)
 
 ### 08. Casting y audiciones
 
 ¿Cómo se elige a quien interpretará cada personaje? El casting combina el análisis de roles, la convocatoria, la audición y la decisión final. La clase enseña a escribir descripciones de rol útiles, a preparar pruebas comparables y a dar un trato respetuoso, incluida la devolución. Ejemplo: tres escenas de prueba iguales para todas las personas. Cuesta separar la química del prejuicio. Retoma Personaje y casting en el guion y se une a Contratos de actores, directores y equipo técnico y a Ética en el set y la sala de ensayo.
 
-**Evidencia:** Convocatoria, ficha de rol, plantilla de evaluación y acta de decisión · [Abrir la clase →](../classes/1015/README.md)
+**Evidencia:** Convocatoria, ficha de rol, plantilla de evaluación y acta de decisión · [Abrir la clase →](../classes/46/08/README.md)
 
 ### 09. Dirección cinematográfica: decupaje y puesta en cámara
 
 ¿Cómo se decide dónde poner la cámara? El decupaje traduce el guion a planos, ángulos y movimientos, y la puesta en cámara coloca actores y cámara en el espacio. La clase enseña lista de planos, storyboard, eje de acción y cobertura. Ejemplo: una conversación en una mesa resuelta con cinco planos. Cuesta equilibrar intención y tiempo disponible. Se apoya en Escena, secuencia y transiciones visuales y se une a Dirección de fotografía y arte para adaptaciones y a Montaje y postproducción.
 
-**Evidencia:** Lista de planos y storyboard de una secuencia con plano de planta · [Abrir la clase →](../classes/1016/README.md)
+**Evidencia:** Lista de planos y storyboard de una secuencia con plano de planta · [Abrir la clase →](../classes/46/09/README.md)
 
 ### 10. Dirección de fotografía y arte para adaptaciones
 
 ¿Cómo se ve una obra adaptada? La fotografía decide luz, color y encuadre; el arte, el espacio, el vestuario y los objetos. La clase muestra cómo derivar un lenguaje visual del libro sin ilustrarlo literalmente. Ejemplo: usar una paleta fría para la casa del pasado y cálida para el presente. Cuesta mantener coherencia con poco presupuesto. Se une a Adaptación, transmedia y narrativa multiformato, a Dirección cinematográfica: decupaje y puesta en cámara y a Presupuestos audiovisuales y escénicos, porque cada elección tiene coste.
 
-**Evidencia:** Documento de referencias visuales con paleta, texturas y decisiones justificadas · [Abrir la clase →](../classes/1017/README.md)
+**Evidencia:** Documento de referencias visuales con paleta, texturas y decisiones justificadas · [Abrir la clase →](../classes/46/10/README.md)
 
 ### 11. Montaje y postproducción
 
 ¿Dónde se termina de escribir una película? En el montaje, que ordena, recorta y ritma el material rodado, y en la postproducción, que añade color, efectos y mezcla. La clase presenta el flujo: material en bruto, primer corte, ajustes, bloqueo de imagen y entrega. Ejemplo: quitar una escena y descubrir que otra gana fuerza. Cuesta soltar lo filmado con cariño. Se vincula con Escena, secuencia y transiciones visuales, con Música, sonido y diseño sonoro y con Guion documental.
 
-**Evidencia:** Primer corte comentado con lista de cambios y razón de cada uno · [Abrir la clase →](../classes/1018/README.md)
+**Evidencia:** Primer corte comentado con lista de cambios y razón de cada uno · [Abrir la clase →](../classes/46/11/README.md)
 
 ### 12. Música, sonido y diseño sonoro
 
 ¿Cómo escucha una historia el público? Música, voces, ambiente y silencios construyen emoción y espacio. La clase distingue diálogo, efectos, ambiente y música, y explica por qué el sonido de rodaje y la mezcla pesan tanto como la imagen. Ejemplo: una escena que cambia de sentido al retirar la música. Cuesta decidir cuándo callar. Se relaciona con Guion radiofónico y audiodrama, con Montaje y postproducción y con Derechos musicales y de imagen en producción, donde se trata la licencia de lo que suena.
 
-**Evidencia:** Plano sonoro de una escena con capas, momentos de silencio y música · [Abrir la clase →](../classes/1019/README.md)
+**Evidencia:** Plano sonoro de una escena con capas, momentos de silencio y música · [Abrir la clase →](../classes/46/12/README.md)
 
 ### 13. Dirección de producción y plan de rodaje
 
 ¿Cómo se logra que lo escrito pueda filmarse en los días disponibles? La dirección de producción desglosa el guion, agrupa escenas por locación y reparte recursos. La clase construye el desglose, el plan de rodaje y la hoja de llamado diaria. Ejemplo: reordenar escenas por locación ahorra dos días. Cuesta prever imprevistos y cumplir descansos del equipo. Se vincula con Presupuestos audiovisuales y escénicos y con Seguros, seguridad y gestión de riesgos en rodaje y escena, y parte del guion de Guion de cortometraje.
 
-**Evidencia:** Desglose de guion, plan de rodaje por días y hoja de llamado · [Abrir la clase →](../classes/1020/README.md)
+**Evidencia:** Desglose de guion, plan de rodaje por días y hoja de llamado · [Abrir la clase →](../classes/46/13/README.md)
 
 ### 14. Producción ejecutiva y financiamiento
 
 ¿Quién consigue que el proyecto exista? La producción ejecutiva reúne dinero, equipo y decisiones: define el plan de financiamiento, negocia con socios y responde por el resultado. La clase compara fuentes (aportes propios, preventas, fondos, coproducción, patrocinio) y explica un plan financiero con calendario. Ejemplo: combinar un fondo público con una preventa. Cuesta aceptar que la financiación condiciona el contenido. Conecta con Showrunner: rol y responsabilidades, con Fondos concursables, coproducción e incentivos y con Presupuestos audiovisuales y escénicos.
 
-**Evidencia:** Plan de financiamiento con fuentes, montos supuestos y calendario de entrada · [Abrir la clase →](../classes/1021/README.md)
+**Evidencia:** Plan de financiamiento con fuentes, montos supuestos y calendario de entrada · [Abrir la clase →](../classes/46/14/README.md)
 
 ### 15. Presupuestos audiovisuales y escénicos
 
 ¿Cuánto cuesta una obra y de qué depende? La clase enseña a presupuestar por capítulos (desarrollo, preproducción, rodaje o funciones, postproducción, imprevistos) y a distinguir costos fijos, variables y contingencia. Ejemplo: presupuesto de un cortometraje con cifras supuestas, marcadas como tales. Cuesta estimar sin referencias reales, por eso se pide cotizar y declarar supuestos. Se conecta con Dirección de producción y plan de rodaje y con Fondos concursables, coproducción e incentivos. No se dan cifras de mercado sin fuente.
 
-**Evidencia:** Presupuesto con capítulos, supuestos declarados, contingencia y fuente de cada cotización · [Abrir la clase →](../classes/1022/README.md)
+**Evidencia:** Presupuesto con capítulos, supuestos declarados, contingencia y fuente de cada cotización · [Abrir la clase →](../classes/46/15/README.md)
 
 ### 16. Fondos concursables, coproducción e incentivos
 
 ¿Dónde se busca apoyo para producir? Existen fondos públicos y privados, esquemas de coproducción entre países e incentivos fiscales; sus reglas, plazos y montos cambian según el país y la convocatoria. La clase enseña a leer bases, armar una postulación y evaluar condiciones, incluidas cesiones de derechos. Ejemplo: una checklist de requisitos antes de postular. Cuesta cumplir la documentación. Verifica siempre la vigencia. Se une a Producción ejecutiva y financiamiento y a Contratos de actores, directores y equipo técnico.
 
-**Evidencia:** Expediente de postulación con checklist de bases y calendario de plazos · [Abrir la clase →](../classes/1023/README.md)
+**Evidencia:** Expediente de postulación con checklist de bases y calendario de plazos · [Abrir la clase →](../classes/46/16/README.md)
 
 ### 17. Contratos de actores, directores y equipo técnico
 
 ¿Qué debe quedar escrito cuando alguien trabaja en una obra? Los contratos fijan tareas, plazos, pago, derechos de imagen y autoría, créditos y condiciones. La clase explica cláusulas frecuentes y cómo leerlas, sin reemplazar a un abogado: depende de la ley aplicable y no es asesoría legal. Ejemplo: revisar quién cede qué y por cuánto tiempo. Cuesta entender cesiones amplias. Se apoya en Propiedad intelectual y derechos, se amplía con Derechos musicales y de imagen en producción y se vincula con Casting y audiciones.
 
-**Evidencia:** Lista comentada de cláusulas de un contrato modelo con dudas para consulta legal · [Abrir la clase →](../classes/1024/README.md)
+**Evidencia:** Lista comentada de cláusulas de un contrato modelo con dudas para consulta legal · [Abrir la clase →](../classes/46/17/README.md)
 
 ### 18. Derechos musicales y de imagen en producción
 
 ¿Puede sonar esa canción o aparecer ese rostro? La música, la imagen de las personas, las marcas y los espacios tienen derechos que se licencian. La clase distingue obra, interpretación y fonograma, y explica la sincronización, el consentimiento de imagen y los riesgos del material de terceros. Ejemplo: una música de fondo en una escena de bar. Cuesta rastrear titulares. Depende de la ley aplicable; no es asesoría legal. Se relaciona con Música, sonido y diseño sonoro y con Seguros, seguridad y gestión de riesgos en rodaje y escena.
 
-**Evidencia:** Matriz de licencias de música, imágenes y locaciones con titular y estado · [Abrir la clase →](../classes/1025/README.md)
+**Evidencia:** Matriz de licencias de música, imágenes y locaciones con titular y estado · [Abrir la clase →](../classes/46/18/README.md)
 
 ### 19. Seguros, seguridad y gestión de riesgos en rodaje y escena
 
 ¿Qué puede salir mal y cómo se previene? La clase organiza el análisis de riesgos: seguridad de personas, escenas peligrosas, equipos, locaciones, clima y responsabilidad civil. Explica el plan de seguridad, el rol del responsable y qué suele cubrir un seguro, que debe verificarse con la póliza. Ejemplo: una escena nocturna en la calle con permiso y personal de apoyo. Cuesta dar prioridad a lo no visible. Se vincula con Dirección de producción y plan de rodaje y con Ética en el set y la sala de ensayo.
 
-**Evidencia:** Matriz de riesgos con prevención, responsable y plan de emergencia · [Abrir la clase →](../classes/1026/README.md)
+**Evidencia:** Matriz de riesgos con prevención, responsable y plan de emergencia · [Abrir la clase →](../classes/46/19/README.md)
 
 ### 20. Producción de teatro: sala, gira y público
 
 ¿Cómo se sostiene una obra más allá del estreno? La producción teatral abarca sala, calendario, ventas, difusión, técnica y gira. La clase compara alquiler, coproducción y circuito, y enseña a calcular el punto de equilibrio con supuestos declarados. Ejemplo: temporada de ocho funciones con ficha técnica adaptable a otra sala. Cuesta formar público. Se une a Dirección teatral: concepto, ensayo y montaje, a Presupuestos audiovisuales y escénicos y a Dramaturgia para el hecho escénico contemporáneo.
 
-**Evidencia:** Dossier de producción con ficha técnica, calendario de funciones y plan de difusión · [Abrir la clase →](../classes/1027/README.md)
+**Evidencia:** Dossier de producción con ficha técnica, calendario de funciones y plan de difusión · [Abrir la clase →](../classes/46/20/README.md)
 
 ### 21. Producción de podcast y audiodrama
 
 ¿Qué hace falta para publicar un audio con regularidad? Equipo mínimo, grabación limpia, edición, mezcla, música con licencia, alojamiento y calendario. La clase organiza el flujo de un episodio y calcula tiempos y costos. Ejemplo: un episodio de veinte minutos con ocho horas de edición previstas como supuesto a verificar. Cuesta mantener la regularidad. Aplica Guion radiofónico y audiodrama y Guion de podcast narrativo, y se conecta con Música, sonido y diseño sonoro y con Producción de audiolibro dirigida.
 
-**Evidencia:** Plan de producción de una temporada con flujo de episodio y calendario · [Abrir la clase →](../classes/1028/README.md)
+**Evidencia:** Plan de producción de una temporada con flujo de episodio y calendario · [Abrir la clase →](../classes/46/21/README.md)
 
 ### 22. Producción de audiolibro dirigida
 
 ¿Cómo se produce un audiolibro con calidad? Se elige a la persona narradora, se prepara el texto, se dirige la grabación, se edita, se revisa y se entrega según las especificaciones de cada plataforma, que deben verificarse. La clase cubre guía de pronunciación, ritmo, control de calidad y derechos. Ejemplo: una hoja de pronunciación de nombres propios. Cuesta mantener consistencia en horas de grabación. Se apoya en Audiolibro y oralidad, en Actuación de voz y doblaje y en Música, sonido y diseño sonoro.
 
-**Evidencia:** Hoja de producción con guía de pronunciación, control de calidad y entrega · [Abrir la clase →](../classes/1029/README.md)
+**Evidencia:** Hoja de producción con guía de pronunciación, control de calidad y entrega · [Abrir la clase →](../classes/46/22/README.md)
 
 ### 23. Festivales, mercados y distribución audiovisual
 
 ¿Cómo llega una obra al público? Festivales, mercados, distribuidores y ventanas de exhibición forman el camino. La clase enseña a elegir festivales según la obra, preparar material de promoción, entender tarifas de inscripción y negociar una distribución. Ejemplo: un plan de envío escalonado de un cortometraje. Cuesta aceptar que no todo festival conviene. Verifica requisitos vigentes. Se vincula con Pitch, logline y dossier de guion, con Plataformas de streaming y ventas de formato y con Producción ejecutiva y financiamiento.
 
-**Evidencia:** Plan de festivales con criterios de selección, calendario y material de prensa · [Abrir la clase →](../classes/1030/README.md)
+**Evidencia:** Plan de festivales con criterios de selección, calendario y material de prensa · [Abrir la clase →](../classes/46/23/README.md)
 
 ### 24. Plataformas de streaming y ventas de formato
 
 ¿Cómo se vende una serie o una idea? Las plataformas compran, encargan o licencian contenido, y los formatos (la estructura reutilizable de un programa) se venden a otros países. La clase explica modelos de contratación en general, derechos que se ceden y la importancia del dossier. Ejemplo: comparar cesión total y licencia por territorio. Las condiciones cambian y deben verificarse. Se une a Guion de series: biblia y arco de temporada, a Festivales, mercados y distribución audiovisual y a Contratos de actores, directores y equipo técnico.
 
-**Evidencia:** Cuadro comparativo de tres modelos de venta con derechos cedidos y plazos · [Abrir la clase →](../classes/1031/README.md)
+**Evidencia:** Cuadro comparativo de tres modelos de venta con derechos cedidos y plazos · [Abrir la clase →](../classes/46/24/README.md)
 
 ### 25. Producción transmedia: coordinación de medios
 
 ¿Cómo se coordina un universo que vive en varios medios? La producción transmedia define qué se cuenta en cada medio, quién lo hace, con qué calendario y con qué derechos. La clase usa el mapa de medios, la biblia del universo y un tablero de dependencias. Ejemplo: una novela, un podcast y una serie con una cronología compartida. Cuesta mantener coherencia y presupuesto. Se une a Adaptación, transmedia y narrativa multiformato y a Narrativa interactiva: ramificación, estados y agencia.
 
-**Evidencia:** Plan transmedia con mapa de medios, calendario y responsables · [Abrir la clase →](../classes/1032/README.md)
+**Evidencia:** Plan transmedia con mapa de medios, calendario y responsables · [Abrir la clase →](../classes/46/25/README.md)
 
 ### 26. Accesibilidad en escena y pantalla: subtítulos y audiodescripción
 
 ¿Quién puede disfrutar la obra? La accesibilidad incorpora subtítulos, subtitulado para personas sordas, audiodescripción, interpretación en lengua de señas y espacios adaptados. La clase enseña a planificarlos desde el inicio y a trabajar con personas especialistas. Ejemplo: guion de audiodescripción de una escena sin diálogo. Cuesta presupuestar tarde. Se vincula con Edición de libros para personas con discapacidad, con Presupuestos audiovisuales y escénicos y con Producción de teatro: sala, gira y público.
 
-**Evidencia:** Plan de accesibilidad con medios, responsables y coste estimado · [Abrir la clase →](../classes/1033/README.md)
+**Evidencia:** Plan de accesibilidad con medios, responsables y coste estimado · [Abrir la clase →](../classes/46/26/README.md)
 
 ### 27. Ética en el set y la sala de ensayo
 
 ¿Cómo se trabaja con respeto cuando hay presión y jerarquía? La clase trata consentimiento, escenas íntimas, acoso, descansos, condiciones laborales y canales de denuncia. Ejemplo: un protocolo para escenas de contacto con ensayo coreografiado. Cuesta hablar a tiempo cuando hay poder desigual. Las normas laborales dependen del país. Se une a Dirección de actores, a Casting y audiciones, a Seguros, seguridad y gestión de riesgos en rodaje y escena y a la parte Ética, sostenibilidad y responsabilidad editorial.
 
-**Evidencia:** Protocolo de trabajo seguro con roles, canal de queja y medidas ante incumplimiento · [Abrir la clase →](../classes/1034/README.md)
+**Evidencia:** Protocolo de trabajo seguro con roles, canal de queja y medidas ante incumplimiento · [Abrir la clase →](../classes/46/27/README.md)
 
 ### 28. Proyecto: carpeta de producción de una adaptación
 
 ¿Puedes dejar listo un proyecto para producirlo? Se entrega la carpeta de una adaptación a medio elegido: obra de origen con situación de derechos, nota de adaptación, guion o escaleta, plan de producción, presupuesto con supuestos, plan de financiamiento, plan de riesgos y accesibilidad. Criterio de aceptación: cada documento es coherente con los demás y las cifras indican su fuente o supuesto. Integra Presupuestos audiovisuales y escénicos, Contratos de actores, directores y equipo técnico y Festivales, mercados y distribución audiovisual.
 
-**Evidencia:** Carpeta de producción completa con plan, presupuesto, riesgos y derechos · [Abrir la clase →](../classes/1035/README.md)
+**Evidencia:** Carpeta de producción completa con plan, presupuesto, riesgos y derechos · [Abrir la clase →](../classes/46/28/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

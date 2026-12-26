@@ -65,26 +65,26 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0696 · Traducción literaria: panorama y oficio](../classes/0696/README.md) | Comparación comentada de un fragmento con dos traducciones publicadas, con tres decisiones analizadas | 📝 ficha (por desarrollar) |
-| 2 | [0697 · Traducir ficción](../classes/0697/README.md) | Traducción de dos páginas de ficción con nota breve sobre voz, registro y soluciones elegidas | 📝 ficha (por desarrollar) |
-| 3 | [0698 · Traducir no ficción y textos técnicos](../classes/0698/README.md) | Glosario terminológico de veinte términos con fuente y traducción de un párrafo técnico | 📝 ficha (por desarrollar) |
-| 4 | [0699 · Revisión de traducción y cotejo](../classes/0699/README.md) | Informe de cotejo de un capítulo con errores clasificados y propuestas de corrección | 📝 ficha (por desarrollar) |
-| 5 | [0700 · Traducción y derechos: licencias y contratos](../classes/0700/README.md) | Resumen anotado de un contrato de traducción modelo con cláusulas clave y dudas para asesoría | 📝 ficha (por desarrollar) |
-| 6 | [0701 · Cómo vender derechos de traducción](../classes/0701/README.md) | Dossier de venta de derechos de un título con sinopsis, muestra, ficha de derechos y lista de destinatarios | 📝 ficha (por desarrollar) |
-| 7 | [0702 · Ferias internacionales de derechos](../classes/0702/README.md) | Plan de participación en una feria con agenda de citas, fichas de título y seguimiento | 📝 ficha (por desarrollar) |
-| 8 | [0703 · Localización de libros: más allá de traducir](../classes/0703/README.md) | Lista de elementos localizables de un libro con decisión de adaptar o mantener y su razón | 📝 ficha (por desarrollar) |
-| 9 | [0704 · Tipografía multilingüe y codificación Unicode](../classes/0704/README.md) | Prueba de un archivo con caracteres de seis idiomas, con fuentes verificadas y fallos corregidos | 📝 ficha (por desarrollar) |
-| 10 | [0705 · Escrituras de derecha a izquierda (RTL)](../classes/0705/README.md) | Maqueta de una página bilingüe con texto RTL y LTR, con revisión de dirección y puntuación | 📝 ficha (por desarrollar) |
-| 11 | [0706 · Escrituras CJK](../classes/0706/README.md) | Ficha técnica de los requisitos de maquetación de un idioma CJK, con fuentes, dirección y saltos de línea | 📝 ficha (por desarrollar) |
-| 12 | [0707 · Idiomas con alfabetos no latinos](../classes/0707/README.md) | Guía de transliteración para un idioma con tabla de equivalencias y ejemplos de nombres | 📝 ficha (por desarrollar) |
-| 13 | [0708 · Metadatos y precios internacionales](../classes/0708/README.md) | Tabla de edición por territorio con ISBN, idioma, moneda, precio, derechos y fecha de salida | 📝 ficha (por desarrollar) |
-| 14 | [0709 · Subtitulado y adaptación cultural](../classes/0709/README.md) | Subtitulado de un clip de un minuto con criterios de síntesis y una lista de adaptaciones culturales | 📝 ficha (por desarrollar) |
-| 15 | [0710 · Traducción asistida (TAO) y memorias de traducción](../classes/0710/README.md) | Memoria y glosario construidos a partir de un texto de dos mil palabras, con informe de repeticiones | 📝 ficha (por desarrollar) |
-| 16 | [0711 · Traducción con IA: límites y revisión humana](../classes/0711/README.md) | Informe de revisión de un borrador automático con errores clasificados y declaración de uso de IA | 📝 ficha (por desarrollar) |
-| 17 | [0712 · Ética de la traducción: fidelidad y visibilidad del traductor](../classes/0712/README.md) | Texto de una página con posición razonada sobre una decisión ética de traducción y sus alternativas | 📝 ficha (por desarrollar) |
-| 18 | [0713 · Mercados y territorios editoriales](../classes/0713/README.md) | Análisis comparado de tres mercados para un título con fuentes y decisión justificada | 📝 ficha (por desarrollar) |
-| 19 | [0714 · Proyecto: dossier de localización](../classes/0714/README.md) | Dossier de localización de un título con mercado, glosario, tipografía, metadatos, derechos y calendario | 📝 ficha (por desarrollar) |
-| 20 | [0715 · Simulador: lanzar un título en tres idiomas](../classes/0715/README.md) | Plan de lanzamiento en tres idiomas con calendario, presupuesto, derechos, metadatos y riesgos | 📝 ficha (por desarrollar) |
+| 1 | [31.01 · Traducción literaria: panorama y oficio](../classes/31/01/README.md) | Comparación comentada de un fragmento con dos traducciones publicadas, con tres decisiones analizadas | 📝 ficha (por desarrollar) |
+| 2 | [31.02 · Traducir ficción](../classes/31/02/README.md) | Traducción de dos páginas de ficción con nota breve sobre voz, registro y soluciones elegidas | 📝 ficha (por desarrollar) |
+| 3 | [31.03 · Traducir no ficción y textos técnicos](../classes/31/03/README.md) | Glosario terminológico de veinte términos con fuente y traducción de un párrafo técnico | 📝 ficha (por desarrollar) |
+| 4 | [31.04 · Revisión de traducción y cotejo](../classes/31/04/README.md) | Informe de cotejo de un capítulo con errores clasificados y propuestas de corrección | 📝 ficha (por desarrollar) |
+| 5 | [31.05 · Traducción y derechos: licencias y contratos](../classes/31/05/README.md) | Resumen anotado de un contrato de traducción modelo con cláusulas clave y dudas para asesoría | 📝 ficha (por desarrollar) |
+| 6 | [31.06 · Cómo vender derechos de traducción](../classes/31/06/README.md) | Dossier de venta de derechos de un título con sinopsis, muestra, ficha de derechos y lista de destinatarios | 📝 ficha (por desarrollar) |
+| 7 | [31.07 · Ferias internacionales de derechos](../classes/31/07/README.md) | Plan de participación en una feria con agenda de citas, fichas de título y seguimiento | 📝 ficha (por desarrollar) |
+| 8 | [31.08 · Localización de libros: más allá de traducir](../classes/31/08/README.md) | Lista de elementos localizables de un libro con decisión de adaptar o mantener y su razón | 📝 ficha (por desarrollar) |
+| 9 | [31.09 · Tipografía multilingüe y codificación Unicode](../classes/31/09/README.md) | Prueba de un archivo con caracteres de seis idiomas, con fuentes verificadas y fallos corregidos | 📝 ficha (por desarrollar) |
+| 10 | [31.10 · Escrituras de derecha a izquierda (RTL)](../classes/31/10/README.md) | Maqueta de una página bilingüe con texto RTL y LTR, con revisión de dirección y puntuación | 📝 ficha (por desarrollar) |
+| 11 | [31.11 · Escrituras CJK](../classes/31/11/README.md) | Ficha técnica de los requisitos de maquetación de un idioma CJK, con fuentes, dirección y saltos de línea | 📝 ficha (por desarrollar) |
+| 12 | [31.12 · Idiomas con alfabetos no latinos](../classes/31/12/README.md) | Guía de transliteración para un idioma con tabla de equivalencias y ejemplos de nombres | 📝 ficha (por desarrollar) |
+| 13 | [31.13 · Metadatos y precios internacionales](../classes/31/13/README.md) | Tabla de edición por territorio con ISBN, idioma, moneda, precio, derechos y fecha de salida | 📝 ficha (por desarrollar) |
+| 14 | [31.14 · Subtitulado y adaptación cultural](../classes/31/14/README.md) | Subtitulado de un clip de un minuto con criterios de síntesis y una lista de adaptaciones culturales | 📝 ficha (por desarrollar) |
+| 15 | [31.15 · Traducción asistida (TAO) y memorias de traducción](../classes/31/15/README.md) | Memoria y glosario construidos a partir de un texto de dos mil palabras, con informe de repeticiones | 📝 ficha (por desarrollar) |
+| 16 | [31.16 · Traducción con IA: límites y revisión humana](../classes/31/16/README.md) | Informe de revisión de un borrador automático con errores clasificados y declaración de uso de IA | 📝 ficha (por desarrollar) |
+| 17 | [31.17 · Ética de la traducción: fidelidad y visibilidad del traductor](../classes/31/17/README.md) | Texto de una página con posición razonada sobre una decisión ética de traducción y sus alternativas | 📝 ficha (por desarrollar) |
+| 18 | [31.18 · Mercados y territorios editoriales](../classes/31/18/README.md) | Análisis comparado de tres mercados para un título con fuentes y decisión justificada | 📝 ficha (por desarrollar) |
+| 19 | [31.19 · Proyecto: dossier de localización](../classes/31/19/README.md) | Dossier de localización de un título con mercado, glosario, tipografía, metadatos, derechos y calendario | 📝 ficha (por desarrollar) |
+| 20 | [31.20 · Simulador: lanzar un título en tres idiomas](../classes/31/20/README.md) | Plan de lanzamiento en tres idiomas con calendario, presupuesto, derechos, metadatos y riesgos | 📝 ficha (por desarrollar) |
 
 ## 📖 Clase por clase
 
@@ -94,121 +94,121 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Qué hace una persona que traduce literatura? Lee a fondo, entiende voz, ritmo y referencias, y reconstruye todo eso en otro idioma sin copiar la estructura de la fuente. Ejemplo: un chiste que no funciona palabra por palabra obliga a buscar otro equivalente. Cuesta aceptar que no hay traducción única y que cada decisión tiene un costo. Se conecta con Traducir ficción, con Traducir no ficción y textos técnicos y con Ética de la traducción: fidelidad y visibilidad del traductor.
 
-**Evidencia:** Comparación comentada de un fragmento con dos traducciones publicadas, con tres decisiones analizadas · [Abrir la clase →](../classes/0696/README.md)
+**Evidencia:** Comparación comentada de un fragmento con dos traducciones publicadas, con tres decisiones analizadas · [Abrir la clase →](../classes/31/01/README.md)
 
 ### 02. Traducir ficción
 
 ¿Cómo se conserva una voz narrativa al cambiar de idioma? Se identifica el registro, el ritmo, los juegos de palabras y los diálogos, y se decide qué prioridad tiene cada uno. Ejemplo: un narrador coloquial no debe sonar académico en español. Cuesta mantener coherencia en nombres, apodos y expresiones a lo largo de una novela. Se apoya en Narrativa, storytelling y personajes (parte 7), y se conecta con Revisión de traducción y cotejo.
 
-**Evidencia:** Traducción de dos páginas de ficción con nota breve sobre voz, registro y soluciones elegidas · [Abrir la clase →](../classes/0697/README.md)
+**Evidencia:** Traducción de dos páginas de ficción con nota breve sobre voz, registro y soluciones elegidas · [Abrir la clase →](../classes/31/02/README.md)
 
 ### 03. Traducir no ficción y textos técnicos
 
 ¿Qué cambia cuando importa más la exactitud que el estilo? En no ficción y textos técnicos se cuida la terminología, la coherencia, las cifras, las unidades y las citas. Ejemplo: un manual traducido debe usar siempre el mismo término para una pieza y mantener las unidades que la audiencia entiende. Cuesta investigar términos y decidir cuándo mantener un préstamo. Se conecta con Edición educativa, técnica y especializada (parte 47) y con Traducción asistida (TAO) y memorias de traducción.
 
-**Evidencia:** Glosario terminológico de veinte términos con fuente y traducción de un párrafo técnico · [Abrir la clase →](../classes/0698/README.md)
+**Evidencia:** Glosario terminológico de veinte términos con fuente y traducción de un párrafo técnico · [Abrir la clase →](../classes/31/03/README.md)
 
 ### 04. Revisión de traducción y cotejo
 
 ¿Cómo se comprueba que una traducción es fiel y se lee bien? El cotejo compara fuente y traducción para detectar omisiones, errores de sentido y calcos; la revisión pule el texto en español. Ejemplo: un falso amigo cambia el sentido de una frase y solo se detecta al comparar. Cuesta dar observaciones útiles sin reescribir. Se conecta con Corrección y edición profesional (parte 19) y con Traducir ficción.
 
-**Evidencia:** Informe de cotejo de un capítulo con errores clasificados y propuestas de corrección · [Abrir la clase →](../classes/0699/README.md)
+**Evidencia:** Informe de cotejo de un capítulo con errores clasificados y propuestas de corrección · [Abrir la clase →](../classes/31/04/README.md)
 
 ### 05. Traducción y derechos: licencias y contratos
 
 ¿Quién puede traducir y publicar y bajo qué condiciones? Una traducción es una obra derivada y necesita licencia del titular de la obra original; además, la persona que traduce firma un contrato con la editorial. Ejemplo: un contrato define idioma, territorio, plazo, anticipo y créditos. Cuesta entender que los derechos varían por país; no es asesoría legal. Se conecta con Propiedad intelectual y derechos (parte 36) y con Cómo vender derechos de traducción.
 
-**Evidencia:** Resumen anotado de un contrato de traducción modelo con cláusulas clave y dudas para asesoría · [Abrir la clase →](../classes/0700/README.md)
+**Evidencia:** Resumen anotado de un contrato de traducción modelo con cláusulas clave y dudas para asesoría · [Abrir la clase →](../classes/31/05/README.md)
 
 ### 06. Cómo vender derechos de traducción
 
 ¿Cómo logra una editorial que otra publique su libro en otro idioma? Prepara un dossier con sinopsis, muestra, reseñas y datos de ventas, identifica editoriales afines y contacta directamente o mediante agencia. Ejemplo: se envía a cinco editoriales un dossier con capítulo de muestra y ficha de derechos disponibles. Cuesta definir qué derechos se ofrecen y esperar respuestas. Se conecta con Ferias internacionales de derechos y con Editorial tradicional y cargos (parte 21).
 
-**Evidencia:** Dossier de venta de derechos de un título con sinopsis, muestra, ficha de derechos y lista de destinatarios · [Abrir la clase →](../classes/0701/README.md)
+**Evidencia:** Dossier de venta de derechos de un título con sinopsis, muestra, ficha de derechos y lista de destinatarios · [Abrir la clase →](../classes/31/06/README.md)
 
 ### 07. Ferias internacionales de derechos
 
 ¿Qué ocurre en una feria de derechos y cómo se prepara? Son encuentros donde editoriales y agencias presentan catálogos y negocian licencias en citas cortas. Ejemplo: una editorial prepara una agenda de reuniones con una ficha de cada título. Cuesta decidir qué ferias convienen por costo y por mercado, y hacer seguimiento posterior. Las fechas y condiciones cambian: verificar vigencia. Se conecta con Cómo vender derechos de traducción y con Mercados y territorios editoriales.
 
-**Evidencia:** Plan de participación en una feria con agenda de citas, fichas de título y seguimiento · [Abrir la clase →](../classes/0702/README.md)
+**Evidencia:** Plan de participación en una feria con agenda de citas, fichas de título y seguimiento · [Abrir la clase →](../classes/31/07/README.md)
 
 ### 08. Localización de libros: más allá de traducir
 
 ¿Qué más cambia además del texto? La localización adapta unidades, fechas, ejemplos, referencias culturales, imágenes, tono y a veces el título. Ejemplo: un libro infantil con una receta de un país necesita ajustar ingredientes y medidas. Cuesta distinguir lo que debe adaptarse de lo que debe mantenerse. Se conecta con Subtitulado y adaptación cultural y con Metadatos y precios internacionales, y se apoya en Traducir no ficción y textos técnicos.
 
-**Evidencia:** Lista de elementos localizables de un libro con decisión de adaptar o mantener y su razón · [Abrir la clase →](../classes/0703/README.md)
+**Evidencia:** Lista de elementos localizables de un libro con decisión de adaptar o mantener y su razón · [Abrir la clase →](../classes/31/08/README.md)
 
 ### 09. Tipografía multilingüe y codificación Unicode
 
 ¿Cómo se escribe correctamente en muchos idiomas dentro de un mismo archivo? Unicode asigna un código a cada carácter, y las fuentes deben contener los glifos necesarios. Ejemplo: un nombre con diacríticos aparece como cuadros vacíos porque la fuente no los incluye. Cuesta entender la diferencia entre carácter, glifo y fuente. Se conecta con Tipografía, diseño y producción física (parte 25) y con Digital publishing, EPUB y accesibilidad (parte 26).
 
-**Evidencia:** Prueba de un archivo con caracteres de seis idiomas, con fuentes verificadas y fallos corregidos · [Abrir la clase →](../classes/0704/README.md)
+**Evidencia:** Prueba de un archivo con caracteres de seis idiomas, con fuentes verificadas y fallos corregidos · [Abrir la clase →](../classes/31/09/README.md)
 
 ### 10. Escrituras de derecha a izquierda (RTL)
 
 ¿Qué cambia al maquetar árabe o hebreo? La dirección del texto, el orden de páginas, la ubicación de elementos y el comportamiento de números y texto mezclado. Ejemplo: un libro en árabe se hojea de derecha a izquierda y su lomo queda en el otro lado. Cuesta manejar fragmentos que mezclan direcciones. Se conecta con Tipografía multilingüe y codificación Unicode y con Idiomas con alfabetos no latinos. No sustituye la revisión de una persona nativa.
 
-**Evidencia:** Maqueta de una página bilingüe con texto RTL y LTR, con revisión de dirección y puntuación · [Abrir la clase →](../classes/0705/README.md)
+**Evidencia:** Maqueta de una página bilingüe con texto RTL y LTR, con revisión de dirección y puntuación · [Abrir la clase →](../classes/31/10/README.md)
 
 ### 11. Escrituras CJK
 
 ¿Qué particularidades tienen el chino, el japonés y el coreano en un libro? Usan miles de caracteres, no separan palabras con espacios y pueden escribirse en horizontal o en vertical. Ejemplo: un salto de línea que parte una palabra de forma inadecuada exige reglas propias. Cuesta elegir fuentes con cobertura suficiente y respetar las convenciones de cada idioma. Se conecta con Tipografía multilingüe y codificación Unicode y con Mercados y territorios editoriales.
 
-**Evidencia:** Ficha técnica de los requisitos de maquetación de un idioma CJK, con fuentes, dirección y saltos de línea · [Abrir la clase →](../classes/0706/README.md)
+**Evidencia:** Ficha técnica de los requisitos de maquetación de un idioma CJK, con fuentes, dirección y saltos de línea · [Abrir la clase →](../classes/31/11/README.md)
 
 ### 12. Idiomas con alfabetos no latinos
 
 ¿Cómo se trabaja con cirílico, griego, devanagari u otros alfabetos? Se cuida la transliteración, la ordenación alfabética, las fuentes y los nombres propios. Ejemplo: un nombre ruso puede transliterarse de varias formas y conviene fijar una norma y mantenerla. Cuesta la coherencia en transliteraciones y la revisión sin dominar la escritura. Se conecta con Escrituras de derecha a izquierda (RTL), con Datos de autoridad y control de nombres en la parte 27 y con Tipografía multilingüe y codificación Unicode.
 
-**Evidencia:** Guía de transliteración para un idioma con tabla de equivalencias y ejemplos de nombres · [Abrir la clase →](../classes/0707/README.md)
+**Evidencia:** Guía de transliteración para un idioma con tabla de equivalencias y ejemplos de nombres · [Abrir la clase →](../classes/31/12/README.md)
 
 ### 13. Metadatos y precios internacionales
 
 ¿Cómo se describe y se pone precio a un libro en distintos territorios? Cada edición lleva su ISBN, su idioma, su moneda, sus derechos territoriales y a veces sus impuestos incluidos o no. Ejemplo: el mismo libro se vende en dos países con precios y fechas distintas. Cuesta mantener coherencia entre ediciones y no vender donde no hay derechos. Se conecta con ISBN: estructura, asignación y errores, con ONIX para libros en la parte 27 y con Cadena de suministro, distribución y ventas (parte 39).
 
-**Evidencia:** Tabla de edición por territorio con ISBN, idioma, moneda, precio, derechos y fecha de salida · [Abrir la clase →](../classes/0708/README.md)
+**Evidencia:** Tabla de edición por territorio con ISBN, idioma, moneda, precio, derechos y fecha de salida · [Abrir la clase →](../classes/31/13/README.md)
 
 ### 14. Subtitulado y adaptación cultural
 
 ¿Qué se pierde y qué se gana al subtitular o adaptar contenido audiovisual y gráfico? El subtitulado exige síntesis por límites de tiempo y espacio; la adaptación cambia referencias que el público no reconocería. Ejemplo: un chiste local se sustituye por otro de efecto equivalente. Cuesta equilibrar fidelidad y comprensión. Se conecta con Guion, dramaturgia y escritura audiovisual (parte 45) y con Localización de libros: más allá de traducir.
 
-**Evidencia:** Subtitulado de un clip de un minuto con criterios de síntesis y una lista de adaptaciones culturales · [Abrir la clase →](../classes/0709/README.md)
+**Evidencia:** Subtitulado de un clip de un minuto con criterios de síntesis y una lista de adaptaciones culturales · [Abrir la clase →](../classes/31/14/README.md)
 
 ### 15. Traducción asistida (TAO) y memorias de traducción
 
 ¿Cómo ayudan las herramientas a traducir con coherencia? Una memoria de traducción guarda pares de segmentos ya traducidos y los propone cuando se repiten; un glosario controla términos. Ejemplo: en un manual con frases repetidas, la herramienta propone la traducción previa. Cuesta mantener la memoria limpia y no aplicar sugerencias sin leer el contexto. Se conecta con Traducir no ficción y textos técnicos y con Traducción con IA: límites y revisión humana.
 
-**Evidencia:** Memoria y glosario construidos a partir de un texto de dos mil palabras, con informe de repeticiones · [Abrir la clase →](../classes/0710/README.md)
+**Evidencia:** Memoria y glosario construidos a partir de un texto de dos mil palabras, con informe de repeticiones · [Abrir la clase →](../classes/31/15/README.md)
 
 ### 16. Traducción con IA: límites y revisión humana
 
 ¿Qué puede hacer la traducción automática y dónde falla? Produce borradores rápidos y útiles, pero puede omitir, inventar, aplanar el estilo y errar en términos y matices. Ejemplo: un modelo traduce con fluidez una frase cuyo sentido está invertido. Cuesta detectar errores que suenan bien. Cualquier uso debe declararse y revisarse por una persona competente. Se conecta con Revisión de traducción y cotejo, con IA aplicada al ecosistema editorial (parte 32) y con Ética de la traducción: fidelidad y visibilidad del traductor.
 
-**Evidencia:** Informe de revisión de un borrador automático con errores clasificados y declaración de uso de IA · [Abrir la clase →](../classes/0711/README.md)
+**Evidencia:** Informe de revisión de un borrador automático con errores clasificados y declaración de uso de IA · [Abrir la clase →](../classes/31/16/README.md)
 
 ### 17. Ética de la traducción: fidelidad y visibilidad del traductor
 
 ¿Qué se le debe al original, al público y a quien traduce? Se discuten la fidelidad, el derecho a que el nombre figure en portada, la remuneración justa, la transparencia sobre adaptaciones y la responsabilidad ante textos sensibles. Ejemplo: se decide si se suaviza una expresión ofensiva o se explica en nota. Cuesta asumir que ninguna elección es neutral. Se conecta con Traducción y derechos: licencias y contratos y con Ética, sostenibilidad y responsabilidad editorial (parte 48).
 
-**Evidencia:** Texto de una página con posición razonada sobre una decisión ética de traducción y sus alternativas · [Abrir la clase →](../classes/0712/README.md)
+**Evidencia:** Texto de una página con posición razonada sobre una decisión ética de traducción y sus alternativas · [Abrir la clase →](../classes/31/17/README.md)
 
 ### 18. Mercados y territorios editoriales
 
 ¿Dónde conviene publicar un título y por qué? Cada mercado tiene tamaño, idioma, canales, hábitos de lectura, impuestos y formas de distribución distintos. Ejemplo: un libro de cocina funciona en un país por la tradición culinaria y no en otro. Cuesta obtener datos fiables y evitar generalizar. Las cifras deben provenir de fuentes citadas y vigentes. Se conecta con Metadatos y precios internacionales, con Ferias internacionales de derechos y con Datos, analítica y economía editorial (parte 42).
 
-**Evidencia:** Análisis comparado de tres mercados para un título con fuentes y decisión justificada · [Abrir la clase →](../classes/0713/README.md)
+**Evidencia:** Análisis comparado de tres mercados para un título con fuentes y decisión justificada · [Abrir la clase →](../classes/31/18/README.md)
 
 ### 19. Proyecto: dossier de localización
 
 Se entrega un dossier para llevar un libro a un idioma y mercado: análisis del mercado, decisión de traducción y adaptación, glosario de términos, requisitos tipográficos, metadatos y precios, ficha de derechos y plan de revisión. Criterio de aceptación: cada decisión tiene motivo, las fuentes están citadas y otra persona podría ejecutar el plan. Cuesta cerrar un presupuesto y un calendario realistas. Integra desde Traducción literaria: panorama y oficio hasta Mercados y territorios editoriales.
 
-**Evidencia:** Dossier de localización de un título con mercado, glosario, tipografía, metadatos, derechos y calendario · [Abrir la clase →](../classes/0714/README.md)
+**Evidencia:** Dossier de localización de un título con mercado, glosario, tipografía, metadatos, derechos y calendario · [Abrir la clase →](../classes/31/19/README.md)
 
 ### 20. Simulador: lanzar un título en tres idiomas
 
 Dado un título con su ficha y un presupuesto, debes planificar un lanzamiento simultáneo en tres idiomas, uno de ellos con escritura distinta. Tienes que decidir quién traduce, cómo se revisa, qué derechos y metadatos se necesitan, qué tipografía y qué calendario. Criterio de aceptación: no hay conflictos de fechas, derechos ni costos, y cada decisión está justificada. Cuesta coordinar tiempos. Aplica Revisión de traducción y cotejo, Metadatos y precios internacionales y Tipografía multilingüe y codificación Unicode.
 
-**Evidencia:** Plan de lanzamiento en tres idiomas con calendario, presupuesto, derechos, metadatos y riesgos · [Abrir la clase →](../classes/0715/README.md)
+**Evidencia:** Plan de lanzamiento en tres idiomas con calendario, presupuesto, derechos, metadatos y riesgos · [Abrir la clase →](../classes/31/20/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

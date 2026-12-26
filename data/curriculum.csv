@@ -1,1098 +1,1098 @@
-id,part,lesson,title,part_title
-1,1,1,"Qué es leer: decodificar, comprender, interpretar",Fundamentos de lectura y escucha
-2,1,2,Escucha activa y atención sostenida,Fundamentos de lectura y escucha
-3,1,3,"Lectura lenta, lectura rápida y relectura",Fundamentos de lectura y escucha
-4,1,4,"Tipos de lector: curioso, estudiante, crítico, profesional",Fundamentos de lectura y escucha
-5,1,5,Vocabulario y mundo conceptual del lector,Fundamentos de lectura y escucha
-6,1,6,Lectura en voz alta y prosodia,Fundamentos de lectura y escucha
-7,1,7,"Anotar, subrayar y registrar lo leído",Fundamentos de lectura y escucha
-8,1,8,Lectura de ficción versus lectura de no ficción,Fundamentos de lectura y escucha
-9,1,9,"Lectura en pantalla, papel y audio",Fundamentos de lectura y escucha
-10,1,10,Lectura en lengua materna y en segunda lengua,Fundamentos de lectura y escucha
-11,1,11,"Hábito lector: tiempo, lugar y metas",Fundamentos de lectura y escucha
-12,1,12,Bitácora de lectura y ficha de obra,Fundamentos de lectura y escucha
-13,1,13,"Desmontar un texto: estructura, voz y propósito",Fundamentos de lectura y escucha
-14,1,14,Proyecto: diagnóstico personal de lector,Fundamentos de lectura y escucha
-15,2,1,Por qué escribir y para quién,Fundamentos de escritura
-16,2,2,Hábito de escritura y rutinas sostenibles,Fundamentos de escritura
-17,2,3,"Escritura libre, borrador y versión",Fundamentos de escritura
-18,2,4,"Proceso de escritura: planificar, escribir, revisar",Fundamentos de escritura
-19,2,5,"La frase, el párrafo y el texto",Fundamentos de escritura
-20,2,6,"Claridad, concisión y precisión",Fundamentos de escritura
-21,2,7,"Tono, registro y destinatario",Fundamentos de escritura
-22,2,8,"Tipos de texto: narrar, describir, exponer, argumentar",Fundamentos de escritura
-23,2,9,Bloqueo de escritor y cómo trabajarlo,Fundamentos de escritura
-24,2,10,Escritura a mano y escritura digital,Fundamentos de escritura
-25,2,11,"Copiar, imitar y transformar: aprendizaje por modelos",Fundamentos de escritura
-26,2,12,Reescritura como método,Fundamentos de escritura
-27,2,13,"Feedback: pedirlo, recibirlo y usarlo",Fundamentos de escritura
-28,2,14,Portafolio inicial de escritura,Fundamentos de escritura
-29,2,15,"Ética básica: autoría, citas y plagio",Fundamentos de escritura
-30,2,16,Proyecto: texto breve con tres versiones,Fundamentos de escritura
-31,3,1,Fonética y fonología para escribir mejor,"Lengua: gramática, ortografía y puntuación"
-32,3,2,Ortografía: acentuación y tilde diacrítica,"Lengua: gramática, ortografía y puntuación"
-33,3,3,"Ortografía: b/v, g/j, h, c/s/z, ll/y","Lengua: gramática, ortografía y puntuación"
-34,3,4,Mayúsculas y minúsculas,"Lengua: gramática, ortografía y puntuación"
-35,3,5,"Abreviaturas, siglas y acrónimos","Lengua: gramática, ortografía y puntuación"
-36,3,6,"Números, cifras y fechas","Lengua: gramática, ortografía y puntuación"
-37,3,7,"Signos de puntuación: punto, coma y punto y coma","Lengua: gramática, ortografía y puntuación"
-38,3,8,"Dos puntos, raya, paréntesis y comillas","Lengua: gramática, ortografía y puntuación"
-39,3,9,"Signos de interrogación, exclamación y puntos suspensivos","Lengua: gramática, ortografía y puntuación"
-40,3,10,"Morfología: sustantivo, adjetivo y artículo","Lengua: gramática, ortografía y puntuación"
-41,3,11,"Morfología: verbo, tiempos y modos","Lengua: gramática, ortografía y puntuación"
-42,3,12,"Morfología: adverbio, preposición y conjunción","Lengua: gramática, ortografía y puntuación"
-43,3,13,Concordancia y régimen preposicional,"Lengua: gramática, ortografía y puntuación"
-44,3,14,Sintaxis de la oración simple,"Lengua: gramática, ortografía y puntuación"
-45,3,15,Sintaxis de la oración compuesta,"Lengua: gramática, ortografía y puntuación"
-46,3,16,Orden de palabras y énfasis,"Lengua: gramática, ortografía y puntuación"
-47,3,17,"Oraciones largas, cortas y ritmo","Lengua: gramática, ortografía y puntuación"
-48,3,18,"Voz activa, voz pasiva y construcciones impersonales","Lengua: gramática, ortografía y puntuación"
-49,3,19,"Queísmo, dequeísmo, laísmo, leísmo y loísmo","Lengua: gramática, ortografía y puntuación"
-50,3,20,"Gerundio, infinitivo y participio: usos y abusos","Lengua: gramática, ortografía y puntuación"
-51,3,21,"Barbarismos, extranjerismos y calcos","Lengua: gramática, ortografía y puntuación"
-52,3,22,Neologismos y préstamos,"Lengua: gramática, ortografía y puntuación"
-53,3,23,Lenguaje inclusivo y decisiones editoriales,"Lengua: gramática, ortografía y puntuación"
-54,3,24,"Variedades del español: Chile, Latinoamérica, España","Lengua: gramática, ortografía y puntuación"
-55,3,25,Normas de la RAE y ASALE: cómo consultarlas,"Lengua: gramática, ortografía y puntuación"
-56,3,26,"Diccionarios, corpus y manuales de estilo","Lengua: gramática, ortografía y puntuación"
-57,3,27,Errores frecuentes del español escrito,"Lengua: gramática, ortografía y puntuación"
-58,3,28,Ejercicio de normalización de un texto,"Lengua: gramática, ortografía y puntuación"
-59,3,29,Proyecto: guía de estilo personal,"Lengua: gramática, ortografía y puntuación"
-60,3,30,Evaluación: diagnóstico lingüístico,"Lengua: gramática, ortografía y puntuación"
-61,4,1,"Significado, sentido y referencia","Semántica, pragmática y registro"
-62,4,2,"Sinonimia, antonimia y campos semánticos","Semántica, pragmática y registro"
-63,4,3,Polisemia y ambigüedad,"Semántica, pragmática y registro"
-64,4,4,Denotación y connotación,"Semántica, pragmática y registro"
-65,4,5,Figuras retóricas y su función,"Semántica, pragmática y registro"
-66,4,6,Metáfora y metonimia,"Semántica, pragmática y registro"
-67,4,7,Implicaturas e intención del hablante,"Semántica, pragmática y registro"
-68,4,8,Actos de habla,"Semántica, pragmática y registro"
-69,4,9,Cortesía y registro formal e informal,"Semántica, pragmática y registro"
-70,4,10,Marcadores discursivos,"Semántica, pragmática y registro"
-71,4,11,Coherencia y cohesión textual,"Semántica, pragmática y registro"
-72,4,12,"Anáfora, deixis y referencia textual","Semántica, pragmática y registro"
-73,4,13,"Texto, discurso y género discursivo","Semántica, pragmática y registro"
-74,4,14,"Ironía, sarcasmo y humor verbal","Semántica, pragmática y registro"
-75,4,15,Léxico especializado y terminología,"Semántica, pragmática y registro"
-76,4,16,Proyecto: análisis pragmático de un texto,"Semántica, pragmática y registro"
-77,5,1,"Niveles de comprensión: literal, inferencial, crítico",Lectura crítica y comprensión
-78,5,2,"Idea principal, tesis y argumentos",Lectura crítica y comprensión
-79,5,3,Inferencias y supuestos implícitos,Lectura crítica y comprensión
-80,5,4,Estructura textual y organizadores,Lectura crítica y comprensión
-81,5,5,Lectura de textos expositivos,Lectura crítica y comprensión
-82,5,6,Lectura de textos argumentativos,Lectura crítica y comprensión
-83,5,7,Detectar sesgos y posicionamiento del autor,Lectura crítica y comprensión
-84,5,8,Falacias y razonamiento defectuoso,Lectura crítica y comprensión
-85,5,9,Evaluar fuentes y su fiabilidad,Lectura crítica y comprensión
-86,5,10,"Desinformación, noticias falsas y verificación",Lectura crítica y comprensión
-87,5,11,"Lectura de datos, tablas y gráficos",Lectura crítica y comprensión
-88,5,12,"Lectura de imágenes, portadas e ilustraciones",Lectura crítica y comprensión
-89,5,13,"Lectura de paratextos: prólogos, notas y epígrafes",Lectura crítica y comprensión
-90,5,14,Lectura comparada de dos obras,Lectura crítica y comprensión
-91,5,15,"Resumen, síntesis y reseña breve",Lectura crítica y comprensión
-92,5,16,Ficha de lectura profesional,Lectura crítica y comprensión
-93,5,17,Club de lectura y discusión guiada,Lectura crítica y comprensión
-94,5,18,Lectura de manuscritos ajenos,Lectura crítica y comprensión
-95,5,19,Lectura de contratos y condiciones editoriales,Lectura crítica y comprensión
-96,5,20,Lectura de informes de lectura editorial,Lectura crítica y comprensión
-97,5,21,Proyecto: dossier de lectura crítica,Lectura crítica y comprensión
-98,5,22,Evaluación: comprensión crítica,Lectura crítica y comprensión
-99,6,1,"Idea, premisa y propuesta",Oficio de escribir
-100,6,2,Investigación previa a escribir,Oficio de escribir
-101,6,3,"Planificación: esquema, mapa y tratamiento",Oficio de escribir
-102,6,4,Escribir escenas y bloques,Oficio de escribir
-103,6,5,"Descripción: detalle, selección y economía",Oficio de escribir
-104,6,6,"Diálogo: función, ritmo y subtexto",Oficio de escribir
-105,6,7,"Voz, estilo y tono",Oficio de escribir
-106,6,8,Punto de vista y distancia narrativa,Oficio de escribir
-107,6,9,Tiempo verbal y manejo del tiempo,Oficio de escribir
-108,6,10,Ritmo y estructura del capítulo,Oficio de escribir
-109,6,11,Aperturas y cierres,Oficio de escribir
-110,6,12,Transiciones y conexión entre partes,Oficio de escribir
-111,6,13,Mostrar y contar,Oficio de escribir
-112,6,14,Subtexto y sugerencia,Oficio de escribir
-113,6,15,Lenguaje sensorial,Oficio de escribir
-114,6,16,Metáforas propias y clichés,Oficio de escribir
-115,6,17,Precisión léxica,Oficio de escribir
-116,6,18,Edición en frío del propio texto,Oficio de escribir
-117,6,19,"Revisión por capas: estructura, escena, frase",Oficio de escribir
-118,6,20,"Plazos, metas y gestión del proceso creativo",Oficio de escribir
-119,6,21,Colaborar con coautores,Oficio de escribir
-120,6,22,Escribir por encargo,Oficio de escribir
-121,6,23,Escribir con restricciones,Oficio de escribir
-122,6,24,Taller de escritura: dinámica y retroalimentación,Oficio de escribir
-123,6,25,Proyecto: capítulo pulido,Oficio de escribir
-124,6,26,Evaluación: oficio narrativo,Oficio de escribir
-125,7,1,"Qué es una historia: acontecimiento, conflicto y cambio","Narrativa, storytelling y personajes"
-126,7,2,Estructura en tres actos,"Narrativa, storytelling y personajes"
-127,7,3,Viaje del héroe y monomito,"Narrativa, storytelling y personajes"
-128,7,4,"Estructuras alternativas: en cinco actos, kishōtenketsu, mosaico","Narrativa, storytelling y personajes"
-129,7,5,Trama y subtrama,"Narrativa, storytelling y personajes"
-130,7,6,Conflicto interno y externo,"Narrativa, storytelling y personajes"
-131,7,7,"Tensión, suspenso y sorpresa","Narrativa, storytelling y personajes"
-132,7,8,Escena y secuencia,"Narrativa, storytelling y personajes"
-133,7,9,"Personaje: deseo, necesidad y miedo","Narrativa, storytelling y personajes"
-134,7,10,Arco de transformación,"Narrativa, storytelling y personajes"
-135,7,11,"Protagonista, antagonista y secundarios","Narrativa, storytelling y personajes"
-136,7,12,Personajes complejos y ambiguos,"Narrativa, storytelling y personajes"
-137,7,13,Caracterización directa e indirecta,"Narrativa, storytelling y personajes"
-138,7,14,Voz del personaje,"Narrativa, storytelling y personajes"
-139,7,15,Relaciones entre personajes,"Narrativa, storytelling y personajes"
-140,7,16,Construcción de mundo,"Narrativa, storytelling y personajes"
-141,7,17,Worldbuilding de fantasía y ciencia ficción,"Narrativa, storytelling y personajes"
-142,7,18,Ambientación y atmósfera,"Narrativa, storytelling y personajes"
-143,7,19,Tema y mensaje,"Narrativa, storytelling y personajes"
-144,7,20,Motivos y símbolos,"Narrativa, storytelling y personajes"
-145,7,21,Narrador fiable y no fiable,"Narrativa, storytelling y personajes"
-146,7,22,Narración coral y multiperspectiva,"Narrativa, storytelling y personajes"
-147,7,23,Estructura no lineal y flashbacks,"Narrativa, storytelling y personajes"
-148,7,24,"Giros, revelaciones y anticlímax","Narrativa, storytelling y personajes"
-149,7,25,"Final: cierre, final abierto y resonancia","Narrativa, storytelling y personajes"
-150,7,26,"Storytelling no literario: marca, discurso y educación","Narrativa, storytelling y personajes"
-151,7,27,"Narrativa breve: cuento, microrrelato y flash fiction","Narrativa, storytelling y personajes"
-152,7,28,Novela corta y novela larga,"Narrativa, storytelling y personajes"
-153,7,29,Serie y sagas: continuidad y arcos,"Narrativa, storytelling y personajes"
-154,7,30,Narrativa interactiva y ramificada,"Narrativa, storytelling y personajes"
-155,7,31,Narrativa oral y mito,"Narrativa, storytelling y personajes"
-156,7,32,Errores de trama frecuentes,"Narrativa, storytelling y personajes"
-157,7,33,Análisis narrativo de una obra completa,"Narrativa, storytelling y personajes"
-158,7,34,Proyecto: sinopsis y escaleta de una novela,"Narrativa, storytelling y personajes"
-159,8,1,Qué es un género y cómo se negocia,Géneros y tipos de libros
-160,8,2,Novela realista y literaria,Géneros y tipos de libros
-161,8,3,Novela histórica,Géneros y tipos de libros
-162,8,4,Novela policial y negra,Géneros y tipos de libros
-163,8,5,Thriller y suspenso,Géneros y tipos de libros
-164,8,6,Misterio clásico,Géneros y tipos de libros
-165,8,7,Terror y gótico,Géneros y tipos de libros
-166,8,8,Fantasía,Géneros y tipos de libros
-167,8,9,Ciencia ficción,Géneros y tipos de libros
-168,8,10,Realismo mágico y literatura fantástica,Géneros y tipos de libros
-169,8,11,Romance y novela sentimental,Géneros y tipos de libros
-170,8,12,Aventuras,Géneros y tipos de libros
-171,8,13,Distopía y utopía,Géneros y tipos de libros
-172,8,14,Novela juvenil (Young Adult),Géneros y tipos de libros
-173,8,15,Literatura infantil y álbum ilustrado,Géneros y tipos de libros
-174,8,16,Libros de imágenes y primeros lectores,Géneros y tipos de libros
-175,8,17,"Cómic, manga y novela gráfica",Géneros y tipos de libros
-176,8,18,Cuento y antología,Géneros y tipos de libros
-177,8,19,Teatro y dramaturgia publicada,Géneros y tipos de libros
-178,8,20,"Memoria, autobiografía y biografía",Géneros y tipos de libros
-179,8,21,Crónica y reportaje largo,Géneros y tipos de libros
-180,8,22,Ensayo,Géneros y tipos de libros
-181,8,23,Divulgación científica,Géneros y tipos de libros
-182,8,24,Libros de divulgación histórica,Géneros y tipos de libros
-183,8,25,Autoayuda y desarrollo personal,Géneros y tipos de libros
-184,8,26,Negocios y liderazgo,Géneros y tipos de libros
-185,8,27,Libros prácticos y de cocina,Géneros y tipos de libros
-186,8,28,Libros de viajes,Géneros y tipos de libros
-187,8,29,Libros de arte y fotografía,Géneros y tipos de libros
-188,8,30,Libros de texto y educativos,Géneros y tipos de libros
-189,8,31,Libros técnicos y manuales,Géneros y tipos de libros
-190,8,32,Libros académicos y monografías,Géneros y tipos de libros
-191,8,33,Libros religiosos y espirituales,Géneros y tipos de libros
-192,8,34,Libros de poesía,Géneros y tipos de libros
-193,8,35,Libros de humor,Géneros y tipos de libros
-194,8,36,Libros por encargo e institucionales,Géneros y tipos de libros
-195,8,37,Libros de regalo y beautiful books,Géneros y tipos de libros
-196,8,38,Fan fiction y literatura derivada,Géneros y tipos de libros
-197,8,39,Libros híbridos y experimentales,Géneros y tipos de libros
-198,9,1,Qué es poesía: definiciones y debates,Poesía y antipoesía
-199,9,2,"Verso, estrofa y ritmo",Poesía y antipoesía
-200,9,3,Métrica española: medida y acentuación,Poesía y antipoesía
-201,9,4,"Rima, asonancia y consonancia",Poesía y antipoesía
-202,9,5,Verso libre y prosa poética,Poesía y antipoesía
-203,9,6,Imagen y metáfora poética,Poesía y antipoesía
-204,9,7,"Formas clásicas: soneto, décima, romance",Poesía y antipoesía
-205,9,8,"Haiku, tanka y formas breves",Poesía y antipoesía
-206,9,9,Poesía visual y concreta,Poesía y antipoesía
-207,9,10,"Vanguardias: creacionismo, surrealismo, ultraísmo",Poesía y antipoesía
-208,9,11,Antipoesía: Nicanor Parra y su legado,Poesía y antipoesía
-209,9,12,"Poesía chilena: Mistral, Neruda, Huidobro, De Rokha",Poesía y antipoesía
-210,9,13,Poesía latinoamericana contemporánea,Poesía y antipoesía
-211,9,14,"Poesía oral, performance y slam",Poesía y antipoesía
-212,9,15,Poesía y música: canción y letra,Poesía y antipoesía
-213,9,16,Traducir poesía,Poesía y antipoesía
-214,9,17,"Editar un poemario: orden, ciclos y ritmo",Poesía y antipoesía
-215,9,18,Lectura pública y recitación,Poesía y antipoesía
-216,9,19,"Mercado de la poesía: editoriales, premios y circulación",Poesía y antipoesía
-217,9,20,Proyecto: poemario breve con criterio editorial,Poesía y antipoesía
-218,10,1,"Teorías del humor: incongruencia, superioridad, alivio",Humor y comedia
-219,10,2,"Tipos de humor: ironía, parodia, sátira, absurdo",Humor y comedia
-220,10,3,"Timing, ritmo y economía cómica",Humor y comedia
-221,10,4,Estructura del chiste y del remate,Humor y comedia
-222,10,5,Humor en la narrativa,Humor y comedia
-223,10,6,Comedia de situación y de personajes,Humor y comedia
-224,10,7,Sátira política y social,Humor y comedia
-225,10,8,Parodia y pastiche,Humor y comedia
-226,10,9,Humor gráfico y viñeta,Humor y comedia
-227,10,10,Escribir monólogos y stand-up,Humor y comedia
-228,10,11,"Límites, ética y daño en el humor",Humor y comedia
-229,10,12,Humor y traducción,Humor y comedia
-230,10,13,Editar libros de humor,Humor y comedia
-231,10,14,Proyecto: pieza cómica con análisis de mecanismos,Humor y comedia
-232,11,1,Qué es el periodismo y para qué sirve,Periodismo
-233,11,2,Noticia: valor noticioso y pirámide invertida,Periodismo
-234,11,3,"Fuentes: tipos, verificación y protección",Periodismo
-235,11,4,Entrevista periodística,Periodismo
-236,11,5,Crónica,Periodismo
-237,11,6,Reportaje,Periodismo
-238,11,7,Perfil,Periodismo
-239,11,8,Opinión y columna,Periodismo
-240,11,9,Editorial y línea editorial,Periodismo
-241,11,10,Periodismo de investigación,Periodismo
-242,11,11,Periodismo de datos,Periodismo
-243,11,12,Verificación de hechos (fact-checking),Periodismo
-244,11,13,"Titulares, bajadas y copetes",Periodismo
-245,11,14,Estilo periodístico y manual de estilo,Periodismo
-246,11,15,Fotografía y fotoperiodismo,Periodismo
-247,11,16,Periodismo digital y SEO,Periodismo
-248,11,17,Periodismo narrativo y no ficción creativa,Periodismo
-249,11,18,"Ética, errores y rectificaciones",Periodismo
-250,11,19,Derecho a la información y límites legales,Periodismo
-251,11,20,Redacción: roles y flujo de trabajo,Periodismo
-252,11,21,Periodismo cultural y reseña,Periodismo
-253,11,22,Proyecto: reportaje con dossier de fuentes,Periodismo
-254,12,1,Qué es un artículo y qué es un ensayo,"Artículos, ensayo y no ficción"
-255,12,2,"Tesis, argumento y estructura","Artículos, ensayo y no ficción"
-256,12,3,Ensayo personal,"Artículos, ensayo y no ficción"
-257,12,4,Ensayo crítico y académico,"Artículos, ensayo y no ficción"
-258,12,5,Artículo de divulgación,"Artículos, ensayo y no ficción"
-259,12,6,Artículo de opinión,"Artículos, ensayo y no ficción"
-260,12,7,Artículo científico: estructura IMRyD,"Artículos, ensayo y no ficción"
-261,12,8,Reseña de libro,"Artículos, ensayo y no ficción"
-262,12,9,Texto de no ficción narrativa,"Artículos, ensayo y no ficción"
-263,12,10,Ensayo visual y fotoensayo,"Artículos, ensayo y no ficción"
-264,12,11,"Citas, referencias y bibliografía","Artículos, ensayo y no ficción"
-265,12,12,"Estilos de citación: APA, Chicago, MLA, Vancouver","Artículos, ensayo y no ficción"
-266,12,13,Notas al pie y aparato crítico,"Artículos, ensayo y no ficción"
-267,12,14,Escribir una propuesta de libro de no ficción,"Artículos, ensayo y no ficción"
-268,12,15,Edición de no ficción: verificación y estructura,"Artículos, ensayo y no ficción"
-269,12,16,Proyecto: ensayo de 3.000 palabras con aparato crítico,"Artículos, ensayo y no ficción"
-270,13,1,Cómo estudiar a un autor sin copiarlo,"Autores, obras y escuelas"
-271,13,2,"Canon, canonicidad y debates sobre el canon","Autores, obras y escuelas"
-272,13,3,Autores clásicos de la tradición grecolatina,"Autores, obras y escuelas"
-273,13,4,Cervantes y el Siglo de Oro,"Autores, obras y escuelas"
-274,13,5,Romanticismo y realismo,"Autores, obras y escuelas"
-275,13,6,Modernismo y generación del 98,"Autores, obras y escuelas"
-276,13,7,Vanguardias del siglo XX,"Autores, obras y escuelas"
-277,13,8,Boom latinoamericano,"Autores, obras y escuelas"
-278,13,9,Postboom y narrativa reciente,"Autores, obras y escuelas"
-279,13,10,Borges,"Autores, obras y escuelas"
-280,13,11,García Márquez,"Autores, obras y escuelas"
-281,13,12,Cortázar,"Autores, obras y escuelas"
-282,13,13,Vargas Llosa,"Autores, obras y escuelas"
-283,13,14,Rulfo,"Autores, obras y escuelas"
-284,13,15,Gabriela Mistral,"Autores, obras y escuelas"
-285,13,16,Pablo Neruda,"Autores, obras y escuelas"
-286,13,17,Vicente Huidobro,"Autores, obras y escuelas"
-287,13,18,Nicanor Parra,"Autores, obras y escuelas"
-288,13,19,María Luisa Bombal,"Autores, obras y escuelas"
-289,13,20,Manuel Rojas,"Autores, obras y escuelas"
-290,13,21,José Donoso,"Autores, obras y escuelas"
-291,13,22,Roberto Bolaño,"Autores, obras y escuelas"
-292,13,23,Isabel Allende,"Autores, obras y escuelas"
-293,13,24,Autoras latinoamericanas contemporáneas,"Autores, obras y escuelas"
-294,13,25,Narrativa chilena actual,"Autores, obras y escuelas"
-295,13,26,Literatura de pueblos originarios,"Autores, obras y escuelas"
-296,13,27,Narrativa anglosajona clave,"Autores, obras y escuelas"
-297,13,28,"Narrativa francesa, alemana y rusa clave","Autores, obras y escuelas"
-298,13,29,"Literatura africana, asiática y árabe contemporánea","Autores, obras y escuelas"
-299,13,30,Atlas: cómo construir una ficha de autor,"Autores, obras y escuelas"
-300,13,31,Atlas: cómo construir una ficha de obra,"Autores, obras y escuelas"
-301,13,32,Atlas: cómo construir una ficha de movimiento,"Autores, obras y escuelas"
-302,13,33,Proyecto: ficha de autor con lectura guiada,"Autores, obras y escuelas"
-303,14,1,Oralidad y epopeya antigua,Literatura mundial y tradiciones
-304,14,2,Literatura mesopotámica y egipcia,Literatura mundial y tradiciones
-305,14,3,"Literatura griega: épica, tragedia y filosofía",Literatura mundial y tradiciones
-306,14,4,Literatura latina,Literatura mundial y tradiciones
-307,14,5,Literatura hebrea y bíblica,Literatura mundial y tradiciones
-308,14,6,"Literatura india: Mahabharata, Ramayana y Panchatantra",Literatura mundial y tradiciones
-309,14,7,Literatura china clásica,Literatura mundial y tradiciones
-310,14,8,"Literatura japonesa: Heian, haiku y novela moderna",Literatura mundial y tradiciones
-311,14,9,Literatura persa y árabe: Las mil y una noches,Literatura mundial y tradiciones
-312,14,10,Edad Media europea,Literatura mundial y tradiciones
-313,14,11,Renacimiento y humanismo,Literatura mundial y tradiciones
-314,14,12,Barroco y Siglo de Oro,Literatura mundial y tradiciones
-315,14,13,Ilustración,Literatura mundial y tradiciones
-316,14,14,Romanticismo,Literatura mundial y tradiciones
-317,14,15,Realismo y naturalismo,Literatura mundial y tradiciones
-318,14,16,Simbolismo y modernismo,Literatura mundial y tradiciones
-319,14,17,Vanguardias,Literatura mundial y tradiciones
-320,14,18,Literatura posmoderna,Literatura mundial y tradiciones
-321,14,19,Literatura poscolonial,Literatura mundial y tradiciones
-322,14,20,Literatura de la diáspora,Literatura mundial y tradiciones
-323,14,21,Literatura africana,Literatura mundial y tradiciones
-324,14,22,Literatura latinoamericana: panorama,Literatura mundial y tradiciones
-325,14,23,Literatura de pueblos originarios de América,Literatura mundial y tradiciones
-326,14,24,Literatura de mujeres: historia y reaparición,Literatura mundial y tradiciones
-327,14,25,Literatura LGBTQ+,Literatura mundial y tradiciones
-328,14,26,Literatura infantil y juvenil mundial,Literatura mundial y tradiciones
-329,14,27,Ciencia ficción y fantasía en el mundo,Literatura mundial y tradiciones
-330,14,28,Literatura digital y electrónica,Literatura mundial y tradiciones
-331,14,29,Traducción y circulación de la literatura mundial,Literatura mundial y tradiciones
-332,14,30,Premios literarios y canon contemporáneo,Literatura mundial y tradiciones
-333,14,31,"Atlas de tradiciones, textos y movimientos",Literatura mundial y tradiciones
-334,14,32,Proyecto: mapa comparado de dos tradiciones,Literatura mundial y tradiciones
-335,15,1,Cómo estudiar un texto sagrado como objeto histórico,La Biblia y los textos sagrados como objeto histórico-literario
-336,15,2,Formación del canon bíblico,La Biblia y los textos sagrados como objeto histórico-literario
-337,15,3,Manuscritos antiguos y crítica textual,La Biblia y los textos sagrados como objeto histórico-literario
-338,15,4,"Septuaginta, Vulgata y versiones antiguas",La Biblia y los textos sagrados como objeto histórico-literario
-339,15,5,Traducciones modernas de la Biblia al español,La Biblia y los textos sagrados como objeto histórico-literario
-340,15,6,Géneros literarios bíblicos,La Biblia y los textos sagrados como objeto histórico-literario
-341,15,7,Historia de la edición bíblica: del códice a la imprenta,La Biblia y los textos sagrados como objeto histórico-literario
-342,15,8,Biblia de Gutenberg y la imprenta,La Biblia y los textos sagrados como objeto histórico-literario
-343,15,9,Aparato crítico y ediciones de estudio,La Biblia y los textos sagrados como objeto histórico-literario
-344,15,10,"Otros textos fundacionales: Corán, Vedas, Tripiṭaka",La Biblia y los textos sagrados como objeto histórico-literario
-345,15,11,Edición contemporánea de textos sagrados,La Biblia y los textos sagrados como objeto histórico-literario
-346,15,12,Proyecto: ficha comparada de dos ediciones,La Biblia y los textos sagrados como objeto histórico-literario
-347,16,1,Origen del lenguaje,Historia del lenguaje y de la escritura
-348,16,2,Familias lingüísticas,Historia del lenguaje y de la escritura
-349,16,3,Del latín al español,Historia del lenguaje y de la escritura
-350,16,4,Historia del español en América,Historia del lenguaje y de la escritura
-351,16,5,Lenguas originarias de Chile y América,Historia del lenguaje y de la escritura
-352,16,6,Pictogramas e ideogramas,Historia del lenguaje y de la escritura
-353,16,7,Cuneiforme y jeroglíficos,Historia del lenguaje y de la escritura
-354,16,8,"Alfabetos: fenicio, griego, latino",Historia del lenguaje y de la escritura
-355,16,9,Escrituras asiáticas,Historia del lenguaje y de la escritura
-356,16,10,"Soportes de la escritura: arcilla, papiro, pergamino, papel",Historia del lenguaje y de la escritura
-357,16,11,Del rollo al códice,Historia del lenguaje y de la escritura
-358,16,12,"Escribas, copistas y scriptoria",Historia del lenguaje y de la escritura
-359,16,13,Ortografía y estandarización,Historia del lenguaje y de la escritura
-360,16,14,Imprenta y lengua estándar,Historia del lenguaje y de la escritura
-361,16,15,Escritura digital y nuevas formas,Historia del lenguaje y de la escritura
-362,16,16,Proyecto: línea de tiempo comentada,Historia del lenguaje y de la escritura
-363,17,1,Qué es la voz y cómo se encuentra,Escritura avanzada y voz propia
-364,17,2,"Estilo: sintaxis, léxico y música de la prosa",Escritura avanzada y voz propia
-365,17,3,Influencias y diálogo con la tradición,Escritura avanzada y voz propia
-366,17,4,Obsesiones temáticas y proyecto de obra,Escritura avanzada y voz propia
-367,17,5,Escribir un libro de principio a fin,Escritura avanzada y voz propia
-368,17,6,Disciplina de proyecto largo,Escritura avanzada y voz propia
-369,17,7,Estructuras complejas y experimentación,Escritura avanzada y voz propia
-370,17,8,Autoficción y escritura del yo,Escritura avanzada y voz propia
-371,17,9,Escritura colaborativa y coescritura,Escritura avanzada y voz propia
-372,17,10,Escribir para series y universos,Escritura avanzada y voz propia
-373,17,11,"Intertextualidad, cita y apropiación",Escritura avanzada y voz propia
-374,17,12,Revisión profunda del manuscrito,Escritura avanzada y voz propia
-375,17,13,"Talleres, residencias y comunidades de escritores",Escritura avanzada y voz propia
-376,17,14,"Concursos, convocatorias y becas",Escritura avanzada y voz propia
-377,17,15,Cómo leer y usar una devolución editorial,Escritura avanzada y voz propia
-378,17,16,Gestionar el rechazo,Escritura avanzada y voz propia
-379,17,17,Escribir carta de presentación y sinopsis,Escritura avanzada y voz propia
-380,17,18,Proyecto: manuscrito de 30 páginas con carpeta de revisión,Escritura avanzada y voz propia
-381,18,1,Fundamentos de la oratoria,Oratoria y entrevista
-382,18,2,"Voz, respiración y dicción",Oratoria y entrevista
-383,18,3,Estructura de un discurso,Oratoria y entrevista
-384,18,4,"Retórica clásica: inventio, dispositio, elocutio",Oratoria y entrevista
-385,18,5,Argumentación oral y refutación,Oratoria y entrevista
-386,18,6,Presentación de libros y lecturas públicas,Oratoria y entrevista
-387,18,7,Hablar ante cámara y micrófono,Oratoria y entrevista
-388,18,8,Gestión del nervio escénico,Oratoria y entrevista
-389,18,9,Debate y moderación,Oratoria y entrevista
-390,18,10,Storytelling oral,Oratoria y entrevista
-391,18,11,Preparar una entrevista,Oratoria y entrevista
-392,18,12,Tipos de pregunta y escucha en entrevista,Oratoria y entrevista
-393,18,13,Entrevistar a autores,Oratoria y entrevista
-394,18,14,Ser entrevistado: mensajes y límites,Oratoria y entrevista
-395,18,15,"Entrevista radial, podcast y televisiva",Oratoria y entrevista
-396,18,16,Transcribir y editar una entrevista,Oratoria y entrevista
-397,18,17,Ética de la entrevista: consentimiento y citas,Oratoria y entrevista
-398,18,18,Proyecto: entrevista publicada con dossier,Oratoria y entrevista
-399,19,1,Qué es editar: tipos de edición,Corrección y edición profesional
-400,19,2,Edición de desarrollo,Corrección y edición profesional
-401,19,3,Edición de estructura,Corrección y edición profesional
-402,19,4,Edición de línea,Corrección y edición profesional
-403,19,5,Corrección de estilo,Corrección y edición profesional
-404,19,6,Corrección ortotipográfica,Corrección y edición profesional
-405,19,7,Corrección de pruebas,Corrección y edición profesional
-406,19,8,Cotejo y lectura de confrontación,Corrección y edición profesional
-407,19,9,Lectura beta y lectura de dictamen,Corrección y edición profesional
-408,19,10,Informe de lectura editorial,Corrección y edición profesional
-409,19,11,Informe de edición para el autor,Corrección y edición profesional
-410,19,12,Marcas de corrección y símbolos,Corrección y edición profesional
-411,19,13,Corrección sobre papel y en pantalla,Corrección y edición profesional
-412,19,14,Control de cambios en Word y Google Docs,Corrección y edición profesional
-413,19,15,"Consistencia: nombres, cronología, datos",Corrección y edición profesional
-414,19,16,Verificación de datos y citas,Corrección y edición profesional
-415,19,17,Uso de la hoja de estilo editorial,Corrección y edición profesional
-416,19,18,Diccionarios y recursos de consulta del corrector,Corrección y edición profesional
-417,19,19,Normas de la RAE y consultas lingüísticas,Corrección y edición profesional
-418,19,20,"Tipografía para correctores: comillas, rayas, espacios",Corrección y edición profesional
-419,19,21,"Corrección de notas, bibliografía e índices",Corrección y edición profesional
-420,19,22,"Corrección de tablas, listas y elementos gráficos",Corrección y edición profesional
-421,19,23,Corrección de poesía y teatro,Corrección y edición profesional
-422,19,24,Corrección de literatura infantil,Corrección y edición profesional
-423,19,25,Corrección de textos técnicos,Corrección y edición profesional
-424,19,26,Corrección de traducciones,Corrección y edición profesional
-425,19,27,Corrección en lengua inclusiva y sensible,Corrección y edición profesional
-426,19,28,Cómo negociar cambios con el autor,Corrección y edición profesional
-427,19,29,"Tarifas, plazos y presupuesto del corrector",Corrección y edición profesional
-428,19,30,Contratos y condiciones de trabajo freelance,Corrección y edición profesional
-429,19,31,Corrección de pruebas de imprenta,Corrección y edición profesional
-430,19,32,Corrección de ebooks y archivos digitales,Corrección y edición profesional
-431,19,33,Corrección asistida por herramientas,Corrección y edición profesional
-432,19,34,Errores graves: riesgos legales y de integridad,Corrección y edición profesional
-433,19,35,Simulador: corregir un manuscrito con errores sembrados,Corrección y edición profesional
-434,19,36,Proyecto: informe de edición completo,Corrección y edición profesional
-435,20,1,Anatomía del libro: partes y paratextos,Construcción integral de un libro
-436,20,2,De la idea al manuscrito final,Construcción integral de un libro
-437,20,3,Estructura de un libro de ficción,Construcción integral de un libro
-438,20,4,Estructura de un libro de no ficción,Construcción integral de un libro
-439,20,5,"Portada, contraportada y solapas",Construcción integral de un libro
-440,20,6,"Páginas preliminares: portada, legales, dedicatoria",Construcción integral de un libro
-441,20,7,"Índice, tabla de contenido y paginación",Construcción integral de un libro
-442,20,8,"Prólogo, introducción, epílogo y notas",Construcción integral de un libro
-443,20,9,"Bibliografía, glosario y apéndices",Construcción integral de un libro
-444,20,10,"Tamaño, formato y papel",Construcción integral de un libro
-445,20,11,"Maquetación: mancha, márgenes y retícula",Construcción integral de un libro
-446,20,12,Jerarquía tipográfica interior,Construcción integral de un libro
-447,20,13,"Ilustraciones, figuras y permisos",Construcción integral de un libro
-448,20,14,Diseño de cubierta,Construcción integral de un libro
-449,20,15,Cubierta: briefing con el diseñador,Construcción integral de un libro
-450,20,16,Pruebas de color y ploteado,Construcción integral de un libro
-451,20,17,Originales para imprenta: PDF/X,Construcción integral de un libro
-452,20,18,Archivos digitales: EPUB y PDF,Construcción integral de un libro
-453,20,19,Ficha del libro y metadatos,Construcción integral de un libro
-454,20,20,ISBN y depósito legal,Construcción integral de un libro
-455,20,21,Dossier de producción,Construcción integral de un libro
-456,20,22,Lista de verificación final antes de publicar,Construcción integral de un libro
-457,20,23,Proyecto: maqueta completa de un libro,Construcción integral de un libro
-458,21,1,Panorama de la industria editorial,Editorial tradicional y cargos
-459,21,2,"Tipos de editorial: grande, independiente, universitaria, institucional",Editorial tradicional y cargos
-460,21,3,Organigrama editorial,Editorial tradicional y cargos
-461,21,4,Editor/a y director/a editorial,Editorial tradicional y cargos
-462,21,5,Editor de adquisiciones y comité de lectura,Editorial tradicional y cargos
-463,21,6,Editor de producción y gestor de proyectos,Editorial tradicional y cargos
-464,21,7,Corrector y revisor,Editorial tradicional y cargos
-465,21,8,Diseñador/a editorial y maquetador/a,Editorial tradicional y cargos
-466,21,9,Ilustrador/a y portadista,Editorial tradicional y cargos
-467,21,10,Agente literario,Editorial tradicional y cargos
-468,21,11,Traductor/a literario,Editorial tradicional y cargos
-469,21,12,Responsable de derechos,Editorial tradicional y cargos
-470,21,13,Responsable de marketing y comunicación,Editorial tradicional y cargos
-471,21,14,Responsable de ventas y distribución,Editorial tradicional y cargos
-472,21,15,Prensa y relaciones públicas,Editorial tradicional y cargos
-473,21,16,Community manager editorial,Editorial tradicional y cargos
-474,21,17,Responsable de metadatos,Editorial tradicional y cargos
-475,21,18,Bibliotecario/a editorial y documentalista,Editorial tradicional y cargos
-476,21,19,Líneas y colecciones editoriales,Editorial tradicional y cargos
-477,21,20,Catálogo: planificación y rotación,Editorial tradicional y cargos
-478,21,21,Recepción de manuscritos y comité,Editorial tradicional y cargos
-479,21,22,Contrato de edición,Editorial tradicional y cargos
-480,21,23,"Anticipos, regalías y liquidaciones",Editorial tradicional y cargos
-481,21,24,Calendario de producción,Editorial tradicional y cargos
-482,21,25,Edición de colecciones y series,Editorial tradicional y cargos
-483,21,26,Edición de coediciones,Editorial tradicional y cargos
-484,21,27,Cultura de equipo y comunicación editorial,Editorial tradicional y cargos
-485,21,28,Proyecto: plan de colección editorial,Editorial tradicional y cargos
-486,22,1,El autor como profesional,Autor profesional y negocio
-487,22,2,Marca de autor y posicionamiento,Autor profesional y negocio
-488,22,3,"Plataforma de autor: sitio, boletín y redes",Autor profesional y negocio
-489,22,4,Propuesta de libro y carta a editoriales,Autor profesional y negocio
-490,22,5,Agentes: cómo buscarlos y qué ofrecen,Autor profesional y negocio
-491,22,6,Contratos: cláusulas clave,Autor profesional y negocio
-492,22,7,Derechos y licencias subsidiarias,Autor profesional y negocio
-493,22,8,"Ingresos del autor: regalías, becas, talleres, charlas",Autor profesional y negocio
-494,22,9,Fiscalidad del autor,Autor profesional y negocio
-495,22,10,Anticipos y flujo de caja,Autor profesional y negocio
-496,22,11,Gestión del tiempo creativo,Autor profesional y negocio
-497,22,12,"Ferias, festivales y presentaciones",Autor profesional y negocio
-498,22,13,Relación con lectores y comunidad,Autor profesional y negocio
-499,22,14,"Reseñas, prensa y reputación",Autor profesional y negocio
-500,22,15,Seudónimos y múltiples marcas,Autor profesional y negocio
-501,22,16,Escribir como oficio freelance,Autor profesional y negocio
-502,22,17,Crowdfunding y mecenazgo,Autor profesional y negocio
-503,22,18,Autor híbrido: tradicional y autopublicado,Autor profesional y negocio
-504,22,19,"Salud, hábitos y sostenibilidad del escritor",Autor profesional y negocio
-505,22,20,Plan de carrera a cinco años,Autor profesional y negocio
-506,23,1,Autopublicación: panorama y decisiones,Autopublicación y plataformas online
-507,23,2,"Amazon KDP: flujo, políticas, ventajas y desventajas",Autopublicación y plataformas online
-508,23,3,Kindle y ebook,Autopublicación y plataformas online
-509,23,4,Paperback y POD,Autopublicación y plataformas online
-510,23,5,Hardcover y POD,Autopublicación y plataformas online
-511,23,6,"ISBN, ASIN, sello y ediciones",Autopublicación y plataformas online
-512,23,7,"EPUB, PDF y archivos",Autopublicación y plataformas online
-513,23,8,Metadatos y descubribilidad,Autopublicación y plataformas online
-514,23,9,"Precio, impresión y regalías",Autopublicación y plataformas online
-515,23,10,KDP Select y exclusividad,Autopublicación y plataformas online
-516,23,11,IngramSpark,Autopublicación y plataformas online
-517,23,12,Draft2Digital,Autopublicación y plataformas online
-518,23,13,"Apple Books, Kobo y Google Play Books",Autopublicación y plataformas online
-519,23,14,"Smashwords, Streetlib y otros agregadores",Autopublicación y plataformas online
-520,23,15,Plataformas de lectura por suscripción,Autopublicación y plataformas online
-521,23,16,"Wattpad, Substack y publicación por entregas",Autopublicación y plataformas online
-522,23,17,POD versus tirada,Autopublicación y plataformas online
-523,23,18,Pruebas físicas y QA,Autopublicación y plataformas online
-524,23,19,Territorios e idiomas,Autopublicación y plataformas online
-525,23,20,Comparativa de plataformas,Autopublicación y plataformas online
-526,23,21,Distribución multicanal,Autopublicación y plataformas online
-527,23,22,Impuestos y retenciones en plataformas,Autopublicación y plataformas online
-528,23,23,"Reseñas, ranking y algoritmos",Autopublicación y plataformas online
-529,23,24,Auditoría prepublicación,Autopublicación y plataformas online
-530,23,25,Proyecto de autopublicación,Autopublicación y plataformas online
-531,24,1,Elegir herramientas: criterios y flujo de trabajo,Software y producción editorial
-532,24,2,Word y estilos,Software y producción editorial
-533,24,3,Google Docs,Software y producción editorial
-534,24,4,LibreOffice,Software y producción editorial
-535,24,5,Scrivener,Software y producción editorial
-536,24,6,Obsidian,Software y producción editorial
-537,24,7,Markdown,Software y producción editorial
-538,24,8,Pandoc y conversión de formatos,Software y producción editorial
-539,24,9,LaTeX,Software y producción editorial
-540,24,10,Control de versiones con Git para textos,Software y producción editorial
-541,24,11,Reedsy Studio,Software y producción editorial
-542,24,12,Atticus,Software y producción editorial
-543,24,13,Vellum y herramientas de maquetación sencillas,Software y producción editorial
-544,24,14,Adobe InDesign,Software y producción editorial
-545,24,15,Affinity Publisher,Software y producción editorial
-546,24,16,Scribus y alternativas libres,Software y producción editorial
-547,24,17,"Photoshop, GIMP y tratamiento de imagen",Software y producción editorial
-548,24,18,"Illustrator, Inkscape y vectores",Software y producción editorial
-549,24,19,Kindle Create,Software y producción editorial
-550,24,20,Sigil,Software y producción editorial
-551,24,21,Calibre,Software y producción editorial
-552,24,22,HTML/CSS para EPUB,Software y producción editorial
-553,24,23,"Automatización editorial: macros, scripts y plantillas",Software y producción editorial
-554,24,24,Sistemas de gestión editorial y DAM,Software y producción editorial
-555,24,25,"Gestión de proyectos editoriales: Notion, Trello, Airtable",Software y producción editorial
-556,24,26,Colaboración y control de cambios,Software y producción editorial
-557,24,27,QA digital,Software y producción editorial
-558,24,28,Copias de seguridad y gestión de archivos,Software y producción editorial
-559,24,29,Proyecto EPUB + PDF,Software y producción editorial
-560,25,1,Anatomía de la letra y familias tipográficas,"Tipografía, diseño y producción física"
-561,25,2,Clasificación tipográfica,"Tipografía, diseño y producción física"
-562,25,3,Legibilidad y lectura continua,"Tipografía, diseño y producción física"
-563,25,4,"Tipografía para texto, títulos y notas","Tipografía, diseño y producción física"
-564,25,5,"Espaciado: interletra, interlínea, justificación","Tipografía, diseño y producción física"
-565,25,6,"Retícula, mancha y márgenes","Tipografía, diseño y producción física"
-566,25,7,Jerarquías y estilos de párrafo,"Tipografía, diseño y producción física"
-567,25,8,"Cubierta: composición, color y lectura","Tipografía, diseño y producción física"
-568,25,9,"Color: RGB, CMYK y Pantone","Tipografía, diseño y producción física"
-569,25,10,"Resolución, formatos de imagen y PDF/X","Tipografía, diseño y producción física"
-570,25,11,"Papel: tipos, gramaje y volumen","Tipografía, diseño y producción física"
-571,25,12,Formatos y tamaños de libro,"Tipografía, diseño y producción física"
-572,25,13,"Encuadernación: rústica, tapa dura, cosido, hot-melt","Tipografía, diseño y producción física"
-573,25,14,"Acabados: laminado, barniz, estampado","Tipografía, diseño y producción física"
-574,25,15,"Offset, digital y tirada corta","Tipografía, diseño y producción física"
-575,25,16,Impresión bajo demanda,"Tipografía, diseño y producción física"
-576,25,17,"Preprensa: sangrado, trazado y troquel","Tipografía, diseño y producción física"
-577,25,18,Pruebas de color y pruebas de máquina,"Tipografía, diseño y producción física"
-578,25,19,Cálculo de costos de producción,"Tipografía, diseño y producción física"
-579,25,20,Cotización y trato con imprentas,"Tipografía, diseño y producción física"
-580,25,21,Autopsia de un libro físico defectuoso,"Tipografía, diseño y producción física"
-581,25,22,"Sostenibilidad: papel, tintas y logística","Tipografía, diseño y producción física"
-582,25,23,Libros accesibles impresos: braille y letra grande,"Tipografía, diseño y producción física"
-583,25,24,Proyecto: especificación técnica para imprenta,"Tipografía, diseño y producción física"
-584,26,1,Del libro físico al libro digital,"Digital publishing, EPUB y accesibilidad"
-585,26,2,EPUB: estructura y paquete,"Digital publishing, EPUB y accesibilidad"
-586,26,3,EPUB reflowable y fixed layout,"Digital publishing, EPUB y accesibilidad"
-587,26,4,CSS para ebooks y compatibilidad en lectores,"Digital publishing, EPUB y accesibilidad"
-588,26,5,"Navegación, tabla de contenido y landmarks","Digital publishing, EPUB y accesibilidad"
-589,26,6,"Imágenes, fuentes y multimedia en EPUB","Digital publishing, EPUB y accesibilidad"
-590,26,7,Validación con EPUBCheck,"Digital publishing, EPUB y accesibilidad"
-591,26,8,Ebooks en Kindle y conversión,"Digital publishing, EPUB y accesibilidad"
-592,26,9,PDF accesible,"Digital publishing, EPUB y accesibilidad"
-593,26,10,Accesibilidad: principios WCAG y EPUB Accessibility,"Digital publishing, EPUB y accesibilidad"
-594,26,11,Texto alternativo y descripciones de imágenes,"Digital publishing, EPUB y accesibilidad"
-595,26,12,Estructura semántica y orden de lectura,"Digital publishing, EPUB y accesibilidad"
-596,26,13,Lectores de pantalla y pruebas con usuarios,"Digital publishing, EPUB y accesibilidad"
-597,26,14,"Dislexia, baja visión y otras necesidades","Digital publishing, EPUB y accesibilidad"
-598,26,15,Metadatos de accesibilidad,"Digital publishing, EPUB y accesibilidad"
-599,26,16,Normativa de accesibilidad: European Accessibility Act y otras,"Digital publishing, EPUB y accesibilidad"
-600,26,17,Audiolibros accesibles y sincronización,"Digital publishing, EPUB y accesibilidad"
-601,26,18,Libros interactivos y enriquecidos,"Digital publishing, EPUB y accesibilidad"
-602,26,19,"DRM, marca de agua y protección","Digital publishing, EPUB y accesibilidad"
-603,26,20,Apps de lectura y plataformas de préstamo digital,"Digital publishing, EPUB y accesibilidad"
-604,26,21,Proyecto: EPUB3 accesible validado,"Digital publishing, EPUB y accesibilidad"
-605,26,22,Auditoría de accesibilidad de un libro existente,"Digital publishing, EPUB y accesibilidad"
-606,27,1,Qué son los metadatos y por qué importan,"Metadatos, identificadores y descubribilidad"
-607,27,2,"ISBN: estructura, asignación y errores","Metadatos, identificadores y descubribilidad"
-608,27,3,"ISSN, DOI, ORCID y otros identificadores","Metadatos, identificadores y descubribilidad"
-609,27,4,"ISNI, GTIN y códigos de barras","Metadatos, identificadores y descubribilidad"
-610,27,5,"Clasificaciones temáticas: BISAC, Thema, CDU, Dewey","Metadatos, identificadores y descubribilidad"
-611,27,6,ONIX para libros,"Metadatos, identificadores y descubribilidad"
-612,27,7,Registros MARC,"Metadatos, identificadores y descubribilidad"
-613,27,8,BIBFRAME y datos enlazados,"Metadatos, identificadores y descubribilidad"
-614,27,9,Dublin Core y esquemas simples,"Metadatos, identificadores y descubribilidad"
-615,27,10,Palabras clave y categorías en tiendas,"Metadatos, identificadores y descubribilidad"
-616,27,11,"Sinopsis, texto de ventas y SEO","Metadatos, identificadores y descubribilidad"
-617,27,12,Metadatos para plataformas de autopublicación,"Metadatos, identificadores y descubribilidad"
-618,27,13,Metadatos para librerías y distribuidores,"Metadatos, identificadores y descubribilidad"
-619,27,14,Metadatos para bibliotecas,"Metadatos, identificadores y descubribilidad"
-620,27,15,Calidad de metadatos y auditoría,"Metadatos, identificadores y descubribilidad"
-621,27,16,Metadatos de accesibilidad y de derechos,"Metadatos, identificadores y descubribilidad"
-622,27,17,Metadatos en EPUB y PDF,"Metadatos, identificadores y descubribilidad"
-623,27,18,Datos de autoridad y control de nombres,"Metadatos, identificadores y descubribilidad"
-624,27,19,Descubribilidad en buscadores y catálogos,"Metadatos, identificadores y descubribilidad"
-625,27,20,Gestión de metadatos a escala,"Metadatos, identificadores y descubribilidad"
-626,27,21,Proyecto: ficha de metadatos completa multicanal,"Metadatos, identificadores y descubribilidad"
-627,27,22,Simulador: corregir un feed ONIX defectuoso,"Metadatos, identificadores y descubribilidad"
-628,28,1,Ecosistema de la publicación científica,Publicación científica y editorial académica
-629,28,2,"Tipos de revistas, libros y actas",Publicación científica y editorial académica
-630,28,3,Revisión por pares: modelos y ética,Publicación científica y editorial académica
-631,28,4,"Acceso abierto: vías, licencias y políticas",Publicación científica y editorial académica
-632,28,5,Editorial universitaria y de investigación,Publicación científica y editorial académica
-633,28,6,Estructura de un artículo científico,Publicación científica y editorial académica
-634,28,7,Preparar un manuscrito para revisión,Publicación científica y editorial académica
-635,28,8,Cartas de respuesta a revisores,Publicación científica y editorial académica
-636,28,9,Gestión de revisiones y decisiones editoriales,Publicación científica y editorial académica
-637,28,10,Plataformas editoriales: OJS y otras,Publicación científica y editorial académica
-638,28,11,JATS XML: fundamentos,Publicación científica y editorial académica
-639,28,12,Flujo de producción con XML,Publicación científica y editorial académica
-640,28,13,"Citas, referencias y gestores bibliográficos",Publicación científica y editorial académica
-641,28,14,Estilos de referencia y normalización,Publicación científica y editorial académica
-642,28,15,"Figuras, tablas y datos suplementarios",Publicación científica y editorial académica
-643,28,16,Datos abiertos y reproducibilidad,Publicación científica y editorial académica
-644,28,17,"Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc",Publicación científica y editorial académica
-645,28,18,Indicadores bibliométricos y su crítica,Publicación científica y editorial académica
-646,28,19,"Integridad: plagio, fabricación y revistas depredadoras",Publicación científica y editorial académica
-647,28,20,Retractaciones y correcciones,Publicación científica y editorial académica
-648,28,21,Derechos de autor y licencias Creative Commons en ciencia,Publicación científica y editorial académica
-649,28,22,Repositorios institucionales,Publicación científica y editorial académica
-650,28,23,Preprints y ciencia abierta,Publicación científica y editorial académica
-651,28,24,"Libros académicos: propuesta, evaluación y producción",Publicación científica y editorial académica
-652,28,25,Edición de actas y volúmenes colectivos,Publicación científica y editorial académica
-653,28,26,Edición crítica y aparato filológico,Publicación científica y editorial académica
-654,28,27,Humanidades digitales y edición digital académica,Publicación científica y editorial académica
-655,28,28,Traducción científica,Publicación científica y editorial académica
-656,28,29,Comunicación científica y divulgación,Publicación científica y editorial académica
-657,28,30,Proyecto: dossier editorial de un artículo hasta su publicación,Publicación científica y editorial académica
-658,29,1,Qué es una publicación seriada,Revistas y publicaciones seriadas
-659,29,2,Línea editorial y consejo editorial,Revistas y publicaciones seriadas
-660,29,3,"Periodicidad, números y volúmenes",Revistas y publicaciones seriadas
-661,29,4,Convocatorias y calendarios,Revistas y publicaciones seriadas
-662,29,5,Gestión de colaboraciones y evaluación,Revistas y publicaciones seriadas
-663,29,6,Producción de un número,Revistas y publicaciones seriadas
-664,29,7,Diseño de revista,Revistas y publicaciones seriadas
-665,29,8,Revistas culturales y literarias,Revistas y publicaciones seriadas
-666,29,9,Newsletters y boletines,Revistas y publicaciones seriadas
-667,29,10,Fanzines y publicación independiente,Revistas y publicaciones seriadas
-668,29,11,"Financiamiento, suscripciones y publicidad",Revistas y publicaciones seriadas
-669,29,12,Indexación y visibilidad de revistas,Revistas y publicaciones seriadas
-670,29,13,Archivo y preservación de números anteriores,Revistas y publicaciones seriadas
-671,29,14,Proyecto: plan editorial de una revista,Revistas y publicaciones seriadas
-672,30,1,Qué es una biblioteca y qué hace,"Bibliotecología, catalogación y preservación"
-673,30,2,Tipos de bibliotecas y repositorios,"Bibliotecología, catalogación y preservación"
-674,30,3,Sistemas de clasificación: Dewey y CDU,"Bibliotecología, catalogación y preservación"
-675,30,4,Encabezamientos de materia y tesauros,"Bibliotecología, catalogación y preservación"
-676,30,5,Catalogación descriptiva: RDA e ISBD,"Bibliotecología, catalogación y preservación"
-677,30,6,Registros MARC en la práctica,"Bibliotecología, catalogación y preservación"
-678,30,7,Control de autoridades,"Bibliotecología, catalogación y preservación"
-679,30,8,Catálogos en línea (OPAC) y descubrimiento,"Bibliotecología, catalogación y preservación"
-680,30,9,"Colecciones: selección, desarrollo y expurgo","Bibliotecología, catalogación y preservación"
-681,30,10,"Préstamo, circulación y derechos de acceso","Bibliotecología, catalogación y preservación"
-682,30,11,Bibliotecas digitales y repositorios,"Bibliotecología, catalogación y preservación"
-683,30,12,Depósito legal y bibliotecas nacionales,"Bibliotecología, catalogación y preservación"
-684,30,13,Indexación de libros: índices analíticos,"Bibliotecología, catalogación y preservación"
-685,30,14,Indexación automática y asistida,"Bibliotecología, catalogación y preservación"
-686,30,15,Archivística básica para editoriales,"Bibliotecología, catalogación y preservación"
-687,30,16,Preservación física: conservación y restauración,"Bibliotecología, catalogación y preservación"
-688,30,17,"Preservación digital: formatos, migración y OAIS","Bibliotecología, catalogación y preservación"
-689,30,18,Persistencia de enlaces y URN,"Bibliotecología, catalogación y preservación"
-690,30,19,Gestión de fondos editoriales históricos,"Bibliotecología, catalogación y preservación"
-691,30,20,Bibliotecas escolares y fomento lector,"Bibliotecología, catalogación y preservación"
-692,30,21,Bibliotecas y editoriales: compras y licencias,"Bibliotecología, catalogación y preservación"
-693,30,22,Ética bibliotecaria: censura y libre acceso,"Bibliotecología, catalogación y preservación"
-694,30,23,Proyecto: catalogar una colección pequeña,"Bibliotecología, catalogación y preservación"
-695,30,24,Simulador: auditoría de un catálogo,"Bibliotecología, catalogación y preservación"
-696,31,1,Traducción literaria: panorama y oficio,"Localización, traducción e internacionalización"
-697,31,2,Traducir ficción,"Localización, traducción e internacionalización"
-698,31,3,Traducir no ficción y textos técnicos,"Localización, traducción e internacionalización"
-699,31,4,Revisión de traducción y cotejo,"Localización, traducción e internacionalización"
-700,31,5,Traducción y derechos: licencias y contratos,"Localización, traducción e internacionalización"
-701,31,6,Cómo vender derechos de traducción,"Localización, traducción e internacionalización"
-702,31,7,Ferias internacionales de derechos,"Localización, traducción e internacionalización"
-703,31,8,Localización de libros: más allá de traducir,"Localización, traducción e internacionalización"
-704,31,9,Tipografía multilingüe y codificación Unicode,"Localización, traducción e internacionalización"
-705,31,10,Escrituras de derecha a izquierda (RTL),"Localización, traducción e internacionalización"
-706,31,11,Escrituras CJK,"Localización, traducción e internacionalización"
-707,31,12,Idiomas con alfabetos no latinos,"Localización, traducción e internacionalización"
-708,31,13,Metadatos y precios internacionales,"Localización, traducción e internacionalización"
-709,31,14,Subtitulado y adaptación cultural,"Localización, traducción e internacionalización"
-710,31,15,Traducción asistida (TAO) y memorias de traducción,"Localización, traducción e internacionalización"
-711,31,16,Traducción con IA: límites y revisión humana,"Localización, traducción e internacionalización"
-712,31,17,Ética de la traducción: fidelidad y visibilidad del traductor,"Localización, traducción e internacionalización"
-713,31,18,Mercados y territorios editoriales,"Localización, traducción e internacionalización"
-714,31,19,Proyecto: dossier de localización,"Localización, traducción e internacionalización"
-715,31,20,Simulador: lanzar un título en tres idiomas,"Localización, traducción e internacionalización"
-716,32,1,IA y edición: panorama y vocabulario,IA aplicada al ecosistema editorial
-717,32,2,IA asistida vs generada,IA aplicada al ecosistema editorial
-718,32,3,Ideación con IA,IA aplicada al ecosistema editorial
-719,32,4,Investigación con IA,IA aplicada al ecosistema editorial
-720,32,5,Consistencia con IA,IA aplicada al ecosistema editorial
-721,32,6,Análisis semántico con IA,IA aplicada al ecosistema editorial
-722,32,7,Corrección asistida,IA aplicada al ecosistema editorial
-723,32,8,Edición asistida,IA aplicada al ecosistema editorial
-724,32,9,Alucinaciones y fact-checking,IA aplicada al ecosistema editorial
-725,32,10,Traducción + revisión humana,IA aplicada al ecosistema editorial
-726,32,11,Imagen y portada con IA,IA aplicada al ecosistema editorial
-727,32,12,Voz sintética,IA aplicada al ecosistema editorial
-728,32,13,Marketing con IA,IA aplicada al ecosistema editorial
-729,32,14,Agentes editoriales,IA aplicada al ecosistema editorial
-730,32,15,Pipeline multiagente + humano,IA aplicada al ecosistema editorial
-731,32,16,"Copyright, procedencia y privacidad",IA aplicada al ecosistema editorial
-732,32,17,Políticas de plataformas sobre IA,IA aplicada al ecosistema editorial
-733,32,18,Humano vs IA vs humano+IA,IA aplicada al ecosistema editorial
-734,32,19,Auditoría de obra asistida,IA aplicada al ecosistema editorial
-735,32,20,Sesgos y representación en modelos,IA aplicada al ecosistema editorial
-736,32,21,Datos de entrenamiento y licencias,IA aplicada al ecosistema editorial
-737,32,22,Detección de texto generado: límites,IA aplicada al ecosistema editorial
-738,32,23,Evaluación y métricas de calidad editorial con IA,IA aplicada al ecosistema editorial
-739,32,24,Seguridad y confidencialidad de manuscritos,IA aplicada al ecosistema editorial
-740,32,25,Registro de procedencia de intervenciones,IA aplicada al ecosistema editorial
-741,32,26,Proyecto humano+IA auditable,IA aplicada al ecosistema editorial
-742,33,1,Preguntas de investigación,Investigación y documentación
-743,33,2,"Tipos de fuente: primaria, secundaria, terciaria",Investigación y documentación
-744,33,3,Búsqueda en catálogos y bases de datos,Investigación y documentación
-745,33,4,Búsqueda avanzada y operadores,Investigación y documentación
-746,33,5,"Archivos, hemerotecas y fuentes orales",Investigación y documentación
-747,33,6,Evaluación de fuentes,Investigación y documentación
-748,33,7,Gestión de notas y bibliografía,Investigación y documentación
-749,33,8,Zotero y gestores de referencias,Investigación y documentación
-750,33,9,"Citas, paráfrasis y plagio",Investigación y documentación
-751,33,10,Verificación de datos y cifras,Investigación y documentación
-752,33,11,Documentación para novela histórica,Investigación y documentación
-753,33,12,Investigación para no ficción,Investigación y documentación
-754,33,13,Entrevistas como fuente,Investigación y documentación
-755,33,14,Derechos de uso de fuentes y archivos,Investigación y documentación
-756,33,15,Dossier de documentación,Investigación y documentación
-757,33,16,Trazabilidad: de la nota al texto final,Investigación y documentación
-758,33,17,Revisión sistemática y estado del arte,Investigación y documentación
-759,33,18,Proyecto: dossier de investigación para un libro,Investigación y documentación
-760,34,1,Cognición de la lectura,Psicología del lector
-761,34,2,"Atención, memoria y comprensión",Psicología del lector
-762,34,3,Emoción y empatía en la lectura,Psicología del lector
-763,34,4,Motivación y hábito lector,Psicología del lector
-764,34,5,Lectura infantil y desarrollo,Psicología del lector
-765,34,6,Lectura adolescente,Psicología del lector
-766,34,7,Lectura adulta y de por vida,Psicología del lector
-767,34,8,Neurodiversidad y lectura,Psicología del lector
-768,34,9,"Decisión de compra: portada, título y sinopsis",Psicología del lector
-769,34,10,"Gustos, identidad y comunidad lectora",Psicología del lector
-770,34,11,Lectura social: reseñas y recomendaciones,Psicología del lector
-771,34,12,Fatiga y abandono de lectura,Psicología del lector
-772,34,13,Lectura digital: atención y pantallas,Psicología del lector
-773,34,14,"Bibliotecas, escuela y mediación lectora",Psicología del lector
-774,34,15,Investigación de lectores y encuestas,Psicología del lector
-775,34,16,Perfil de lector: personas objetivo,Psicología del lector
-776,34,17,Pruebas con lectores y grupos de enfoque,Psicología del lector
-777,34,18,Proyecto: estudio de lector para un título,Psicología del lector
-778,35,1,Historia del audiolibro,Audiolibro y oralidad
-779,35,2,Mercado y plataformas de audiolibros,Audiolibro y oralidad
-780,35,3,Adaptar un texto para el oído,Audiolibro y oralidad
-781,35,4,"Narración: voz, interpretación y ritmo",Audiolibro y oralidad
-782,35,5,Dirigir una narración,Audiolibro y oralidad
-783,35,6,Guion de grabación y preparación del texto,Audiolibro y oralidad
-784,35,7,"Estudio, equipo y acústica",Audiolibro y oralidad
-785,35,8,"Grabación, edición y masterización",Audiolibro y oralidad
-786,35,9,Estándares técnicos de entrega (ACX y otros),Audiolibro y oralidad
-787,35,10,Metadatos y archivos de audio,Audiolibro y oralidad
-788,35,11,Podcast narrativo y ficción sonora,Audiolibro y oralidad
-789,35,12,Radioteatro y dramatización,Audiolibro y oralidad
-790,35,13,"Voces sintéticas: ventajas, riesgos y ética",Audiolibro y oralidad
-791,35,14,Derechos de audio y contratos con narradores,Audiolibro y oralidad
-792,35,15,Costos y modelos de negocio,Audiolibro y oralidad
-793,35,16,Accesibilidad en audio,Audiolibro y oralidad
-794,35,17,Marketing de audiolibros,Audiolibro y oralidad
-795,35,18,Proyecto: capítulo de audiolibro producido,Audiolibro y oralidad
-796,36,1,Derecho de autor: principios,Propiedad intelectual y derechos
-797,36,2,Derechos morales y patrimoniales,Propiedad intelectual y derechos
-798,36,3,"Obra, titularidad y obra por encargo",Propiedad intelectual y derechos
-799,36,4,Plazos de protección y dominio público,Propiedad intelectual y derechos
-800,36,5,"Excepciones y límites: cita, parodia, educación",Propiedad intelectual y derechos
-801,36,6,Contrato de edición: cláusulas,Propiedad intelectual y derechos
-802,36,7,"Cesión, licencia y reversión de derechos",Propiedad intelectual y derechos
-803,36,8,"Derechos subsidiarios: traducción, audio, adaptación",Propiedad intelectual y derechos
-804,36,9,Derechos audiovisuales y derivados,Propiedad intelectual y derechos
-805,36,10,"Copyright, copyleft y Creative Commons",Propiedad intelectual y derechos
-806,36,11,Registros de obra y depósito,Propiedad intelectual y derechos
-807,36,12,Gestión colectiva y sociedades de autores,Propiedad intelectual y derechos
-808,36,13,"Permisos de imágenes, textos y música",Propiedad intelectual y derechos
-809,36,14,"Plagio, apropiación e inspiración",Propiedad intelectual y derechos
-810,36,15,"Marcas, títulos y nombres",Propiedad intelectual y derechos
-811,36,16,Piratería y gestión de infracciones,Propiedad intelectual y derechos
-812,36,17,Derechos y plataformas digitales,Propiedad intelectual y derechos
-813,36,18,Derechos e inteligencia artificial,Propiedad intelectual y derechos
-814,36,19,Protección de datos de autores y lectores,Propiedad intelectual y derechos
-815,36,20,"Derecho a la información, difamación y privacidad",Propiedad intelectual y derechos
-816,36,21,Contratos modelo y negociación,Propiedad intelectual y derechos
-817,36,22,Proyecto: matriz de derechos de un título,Propiedad intelectual y derechos
-818,37,1,Modelo de negocio editorial,La editorial como empresa
-819,37,2,Plan editorial y de catálogo,La editorial como empresa
-820,37,3,Selección de títulos y análisis de viabilidad,La editorial como empresa
-821,37,4,Costos de producción de un libro,La editorial como empresa
-822,37,5,Precio de venta y márgenes,La editorial como empresa
-823,37,6,Punto de equilibrio y tirada,La editorial como empresa
-824,37,7,Flujo de caja editorial,La editorial como empresa
-825,37,8,Anticipos y regalías: impacto financiero,La editorial como empresa
-826,37,9,Presupuesto anual,La editorial como empresa
-827,37,10,Gestión de inventario y devoluciones,La editorial como empresa
-828,37,11,Impuestos y obligaciones legales,La editorial como empresa
-829,37,12,Financiamiento y fondos concursables,La editorial como empresa
-830,37,13,"Alianzas, coediciones y distribución",La editorial como empresa
-831,37,14,Contratación de freelancers y proveedores,La editorial como empresa
-832,37,15,Gestión de proyectos y equipos,La editorial como empresa
-833,37,16,Indicadores clave de una editorial (KPI),La editorial como empresa
-834,37,17,Gobernanza y toma de decisiones,La editorial como empresa
-835,37,18,Riesgo editorial y reputación,La editorial como empresa
-836,37,19,"Crisis: errores, retiradas y fe de erratas",La editorial como empresa
-837,37,20,Editorial independiente: casos y modelos,La editorial como empresa
-838,37,21,Emprender una microeditorial,La editorial como empresa
-839,37,22,Formación de equipos y cultura editorial,La editorial como empresa
-840,37,23,Plan de negocio editorial,La editorial como empresa
-841,37,24,Proyecto: plan de negocio de una editorial,La editorial como empresa
-842,38,1,El rol del gerente editorial: mandato y alcance,Dirección y gerencia editorial
-843,38,2,Estrategia editorial de tres a cinco años,Dirección y gerencia editorial
-844,38,3,Gestión de portafolio de títulos y colecciones,Dirección y gerencia editorial
-845,38,4,"Comité editorial: diseño, reglas y decisiones",Dirección y gerencia editorial
-846,38,5,Gestión de presupuestos y control de gestión,Dirección y gerencia editorial
-847,38,6,Liderazgo de equipos editoriales,Dirección y gerencia editorial
-848,38,7,"Contratación, onboarding y desarrollo de talento",Dirección y gerencia editorial
-849,38,8,Gestión de autores clave y relaciones de largo plazo,Dirección y gerencia editorial
-850,38,9,"Negociación con autores, agentes y distribuidores",Dirección y gerencia editorial
-851,38,10,"Gestión de proveedores: imprentas, diseño, traducción",Dirección y gerencia editorial
-852,38,11,Calendario maestro y gestión de capacidad,Dirección y gerencia editorial
-853,38,12,Gestión de riesgos editoriales y legales,Dirección y gerencia editorial
-854,38,13,Indicadores de gestión y tablero directivo,Dirección y gerencia editorial
-855,38,14,Transformación digital de la editorial,Dirección y gerencia editorial
-856,38,15,Gestión del cambio y comunicación interna,Dirección y gerencia editorial
-857,38,16,Gestión de crisis y reputación,Dirección y gerencia editorial
-858,38,17,Política de calidad editorial y procesos,Dirección y gerencia editorial
-859,38,18,Gobernanza de datos y metadatos en la organización,Dirección y gerencia editorial
-860,38,19,"Alianzas, coediciones y fusiones",Dirección y gerencia editorial
-861,38,20,"Sucesión, continuidad y gestión del conocimiento",Dirección y gerencia editorial
-862,38,21,Ética directiva y cumplimiento,Dirección y gerencia editorial
-863,38,22,Proyecto: plan de dirección editorial a 12 meses,Dirección y gerencia editorial
-864,39,1,Cadena del libro: autor a lector,"Cadena de suministro, distribución y ventas"
-865,39,2,Distribuidores y mayoristas,"Cadena de suministro, distribución y ventas"
-866,39,3,"Librerías: independientes, cadenas y online","Cadena de suministro, distribución y ventas"
-867,39,4,"Consignación, devolución y descuentos","Cadena de suministro, distribución y ventas"
-868,39,5,Logística y almacenaje,"Cadena de suministro, distribución y ventas"
-869,39,6,Ventas directas y suscripciones,"Cadena de suministro, distribución y ventas"
-870,39,7,Ventas institucionales y compras públicas,"Cadena de suministro, distribución y ventas"
-871,39,8,Ferias del libro y eventos,"Cadena de suministro, distribución y ventas"
-872,39,9,Exportación e importación de libros,"Cadena de suministro, distribución y ventas"
-873,39,10,Ebooks y distribución digital,"Cadena de suministro, distribución y ventas"
-874,39,11,Comercio electrónico y marketplace,"Cadena de suministro, distribución y ventas"
-875,39,12,Precios fijos y políticas de descuento,"Cadena de suministro, distribución y ventas"
-876,39,13,Gestión de stock y reimpresiones,"Cadena de suministro, distribución y ventas"
-877,39,14,Datos de ventas: fuentes y uso,"Cadena de suministro, distribución y ventas"
-878,39,15,Trazabilidad y sostenibilidad logística,"Cadena de suministro, distribución y ventas"
-879,39,16,Proyecto: plan de distribución de un título,"Cadena de suministro, distribución y ventas"
-880,40,1,Marketing editorial: principios,Marketing del libro y comunidad
-881,40,2,Público objetivo y posicionamiento,Marketing del libro y comunidad
-882,40,3,"Título, subtítulo y portada como marketing",Marketing del libro y comunidad
-883,40,4,"Sinopsis, solapas y textos de venta",Marketing del libro y comunidad
-884,40,5,Dossier de prensa y nota de prensa,Marketing del libro y comunidad
-885,40,6,Relaciones con medios y reseñistas,Marketing del libro y comunidad
-886,40,7,Lanzamiento: calendario y plan,Marketing del libro y comunidad
-887,40,8,Presentaciones y eventos,Marketing del libro y comunidad
-888,40,9,"Ferias, festivales y circuitos literarios",Marketing del libro y comunidad
-889,40,10,"Booktubers, bookstagram y booktok",Marketing del libro y comunidad
-890,40,11,Redes sociales para libros,Marketing del libro y comunidad
-891,40,12,Newsletter y marketing de correo,Marketing del libro y comunidad
-892,40,13,Sitio web y SEO,Marketing del libro y comunidad
-893,40,14,"Publicidad paga: Amazon Ads, Meta y otras",Marketing del libro y comunidad
-894,40,15,Reseñas y prelectores (ARC),Marketing del libro y comunidad
-895,40,16,Comunidad de lectores y clubes,Marketing del libro y comunidad
-896,40,17,Alianzas con librerías y bibliotecas,Marketing del libro y comunidad
-897,40,18,Premios y reconocimientos,Marketing del libro y comunidad
-898,40,19,Marketing de fondo y largo plazo,Marketing del libro y comunidad
-899,40,20,Marketing de no ficción y autoridad,Marketing del libro y comunidad
-900,40,21,Marketing de literatura infantil,Marketing del libro y comunidad
-901,40,22,Marketing de poesía y nichos,Marketing del libro y comunidad
-902,40,23,Merchandising y extensiones de marca,Marketing del libro y comunidad
-903,40,24,Ética del marketing: reseñas falsas y manipulación,Marketing del libro y comunidad
-904,40,25,Medición de campañas,Marketing del libro y comunidad
-905,40,26,Proyecto: plan de marketing de lanzamiento,Marketing del libro y comunidad
-906,41,1,"Orígenes: tablillas, rollos y papiros",Historia del libro y de la edición
-907,41,2,Códice y libro manuscrito,Historia del libro y de la edición
-908,41,3,"Scriptoria, copistas y bibliotecas medievales",Historia del libro y de la edición
-909,41,4,Papel y su difusión,Historia del libro y de la edición
-910,41,5,Gutenberg y la imprenta de tipos móviles,Historia del libro y de la edición
-911,41,6,Incunables y primeros impresores,Historia del libro y de la edición
-912,41,7,Edición renacentista y Aldo Manuzio,Historia del libro y de la edición
-913,41,8,"Libro, Reforma y censura",Historia del libro y de la edición
-914,41,9,Imprenta en América,Historia del libro y de la edición
-915,41,10,Del siglo XVIII al XIX: prensa y alfabetización,Historia del libro y de la edición
-916,41,11,Industrialización del libro,Historia del libro y de la edición
-917,41,12,Edición moderna: colecciones y bolsillo,Historia del libro y de la edición
-918,41,13,Editoriales latinoamericanas y chilenas: historia,Historia del libro y de la edición
-919,41,14,Edición en el siglo XX: grandes casas,Historia del libro y de la edición
-920,41,15,Libro de bolsillo y revolución del paperback,Historia del libro y de la edición
-921,41,16,Edición independiente y contracultura,Historia del libro y de la edición
-922,41,17,Edición digital y Kindle,Historia del libro y de la edición
-923,41,18,Autopublicación y plataformas,Historia del libro y de la edición
-924,41,19,Historia de la censura y del índice,Historia del libro y de la edición
-925,41,20,Historia de las bibliotecas,Historia del libro y de la edición
-926,41,21,Historia de los derechos de autor,Historia del libro y de la edición
-927,41,22,Futuro del libro: escenarios,Historia del libro y de la edición
-928,42,1,Fuentes de datos editoriales,"Datos, analítica y economía editorial"
-929,42,2,Indicadores de ventas y rotación,"Datos, analítica y economía editorial"
-930,42,3,Análisis de mercado del libro,"Datos, analítica y economía editorial"
-931,42,4,Estudios de lectura y hábitos,"Datos, analítica y economía editorial"
-932,42,5,Panel de control editorial,"Datos, analítica y economía editorial"
-933,42,6,Analítica de plataformas de autopublicación,"Datos, analítica y economía editorial"
-934,42,7,Analítica web y de campañas,"Datos, analítica y economía editorial"
-935,42,8,Hojas de cálculo para editores,"Datos, analítica y economía editorial"
-936,42,9,Visualización de datos editoriales,"Datos, analítica y economía editorial"
-937,42,10,Estadística básica para decisiones editoriales,"Datos, analítica y economía editorial"
-938,42,11,Pronóstico de ventas y de tirada,"Datos, analítica y economía editorial"
-939,42,12,Elasticidad de precios,"Datos, analítica y economía editorial"
-940,42,13,Análisis de catálogo y portafolio,"Datos, analítica y economía editorial"
-941,42,14,Economía de la industria del libro,"Datos, analítica y economía editorial"
-942,42,15,Economía del autor,"Datos, analítica y economía editorial"
-943,42,16,Economía de plataformas y algoritmos,"Datos, analítica y economía editorial"
-944,42,17,Ética y privacidad de datos,"Datos, analítica y economía editorial"
-945,42,18,Proyecto: informe de analítica de un catálogo,"Datos, analítica y economía editorial"
-946,43,1,Qué es la crítica literaria,Crítica y teoría literaria
-947,43,2,Teoría literaria: panorama,Crítica y teoría literaria
-948,43,3,Formalismo y estructuralismo,Crítica y teoría literaria
-949,43,4,Narratología,Crítica y teoría literaria
-950,43,5,Estilística y estilometría,Crítica y teoría literaria
-951,43,6,Hermenéutica y recepción,Crítica y teoría literaria
-952,43,7,Psicoanálisis y literatura,Crítica y teoría literaria
-953,43,8,Crítica marxista y sociología de la literatura,Crítica y teoría literaria
-954,43,9,Feminismo y estudios de género,Crítica y teoría literaria
-955,43,10,Estudios poscoloniales,Crítica y teoría literaria
-956,43,11,Ecocrítica,Crítica y teoría literaria
-957,43,12,Literatura comparada,Crítica y teoría literaria
-958,43,13,Intertextualidad y teoría del canon,Crítica y teoría literaria
-959,43,14,Lingüística de corpus,Crítica y teoría literaria
-960,43,15,"Retórica, argumentación y falacias",Crítica y teoría literaria
-961,43,16,Escribir una reseña,Crítica y teoría literaria
-962,43,17,Escribir un ensayo crítico,Crítica y teoría literaria
-963,43,18,Proyecto: lectura crítica de una obra con marco teórico,Crítica y teoría literaria
-964,44,1,"Adaptar no es copiar: fidelidad, transformación y medio","Adaptación, transmedia y narrativa multiformato"
-965,44,2,Del libro al cine: lenguaje audiovisual y núcleo dramático,"Adaptación, transmedia y narrativa multiformato"
-966,44,3,"Novela a largometraje: tratamiento, secuencias y guion","Adaptación, transmedia y narrativa multiformato"
-967,44,4,"Libro a serie: biblia, piloto, episodios y temporadas","Adaptación, transmedia y narrativa multiformato"
-968,44,5,"Libro a teatro: dramaturgia, actos, escena y espacio","Adaptación, transmedia y narrativa multiformato"
-969,44,6,"Libro a musical, animación y formatos híbridos","Adaptación, transmedia y narrativa multiformato"
-970,44,7,Libro a cómic y novela gráfica,"Adaptación, transmedia y narrativa multiformato"
-971,44,8,Libro a videojuego: narrativa interactiva y agencia,"Adaptación, transmedia y narrativa multiformato"
-972,44,9,Libro a podcast y ficción sonora,"Adaptación, transmedia y narrativa multiformato"
-973,44,10,"Novelización: cine, serie, juego o podcast hacia libro","Adaptación, transmedia y narrativa multiformato"
-974,44,11,"Transmedia: un universo, múltiples medios","Adaptación, transmedia y narrativa multiformato"
-975,44,12,"Derechos audiovisuales, opción, adaptación y derivados","Adaptación, transmedia y narrativa multiformato"
-976,44,13,"Industria y cargos de cine, TV, teatro y transmedia","Adaptación, transmedia y narrativa multiformato"
-977,44,14,"Pitch de adaptación, dossier, tratamiento y paquete","Adaptación, transmedia y narrativa multiformato"
-978,44,15,"Guion: formato, escena y diálogo","Adaptación, transmedia y narrativa multiformato"
-979,44,16,Storyboard y lenguaje visual,"Adaptación, transmedia y narrativa multiformato"
-980,44,17,Adaptación y lengua: subtítulos y doblaje,"Adaptación, transmedia y narrativa multiformato"
-981,44,18,Adaptar un clásico: dominio público y reescrituras,"Adaptación, transmedia y narrativa multiformato"
-982,44,19,Simulador: adaptar una misma obra a tres medios,"Adaptación, transmedia y narrativa multiformato"
-983,44,20,Proyecto: biblia transmedia de un universo,"Adaptación, transmedia y narrativa multiformato"
-984,45,1,Lenguaje audiovisual para escritores,"Guion, dramaturgia y escritura audiovisual"
-985,45,2,Formato de guion cinematográfico,"Guion, dramaturgia y escritura audiovisual"
-986,45,3,Estructura del largometraje,"Guion, dramaturgia y escritura audiovisual"
-987,45,4,"Escena, secuencia y transiciones visuales","Guion, dramaturgia y escritura audiovisual"
-988,45,5,Diálogo cinematográfico y subtexto,"Guion, dramaturgia y escritura audiovisual"
-989,45,6,Personaje y casting en el guion,"Guion, dramaturgia y escritura audiovisual"
-990,45,7,Guion de cortometraje,"Guion, dramaturgia y escritura audiovisual"
-991,45,8,Guion de series: biblia y arco de temporada,"Guion, dramaturgia y escritura audiovisual"
-992,45,9,Sala de guionistas y trabajo colaborativo,"Guion, dramaturgia y escritura audiovisual"
-993,45,10,Showrunner: rol y responsabilidades,"Guion, dramaturgia y escritura audiovisual"
-994,45,11,Guion de animación,"Guion, dramaturgia y escritura audiovisual"
-995,45,12,Guion documental,"Guion, dramaturgia y escritura audiovisual"
-996,45,13,Guion publicitario y de contenido corporativo,"Guion, dramaturgia y escritura audiovisual"
-997,45,14,Dramaturgia teatral: estructura y espacio,"Guion, dramaturgia y escritura audiovisual"
-998,45,15,Dramaturgia para el hecho escénico contemporáneo,"Guion, dramaturgia y escritura audiovisual"
-999,45,16,Guion radiofónico y audiodrama,"Guion, dramaturgia y escritura audiovisual"
-1000,45,17,Guion de podcast narrativo,"Guion, dramaturgia y escritura audiovisual"
-1001,45,18,Guion de cómic y novela gráfica,"Guion, dramaturgia y escritura audiovisual"
-1002,45,19,Diseño narrativo de videojuegos,"Guion, dramaturgia y escritura audiovisual"
-1003,45,20,"Narrativa interactiva: ramificación, estados y agencia","Guion, dramaturgia y escritura audiovisual"
-1004,45,21,"Reescrituras, notas de producción y desarrollo","Guion, dramaturgia y escritura audiovisual"
-1005,45,22,Registro y protección del guion,"Guion, dramaturgia y escritura audiovisual"
-1006,45,23,"Pitch, logline y dossier de guion","Guion, dramaturgia y escritura audiovisual"
-1007,45,24,Proyecto: guion de un cortometraje con carpeta de desarrollo,"Guion, dramaturgia y escritura audiovisual"
-1008,46,1,Del texto a la puesta en escena,"Escena, pantalla y producción de obras"
-1009,46,2,"Dirección teatral: concepto, ensayo y montaje","Escena, pantalla y producción de obras"
-1010,46,3,Dirección de actores,"Escena, pantalla y producción de obras"
-1011,46,4,"Actuación para teatro: voz, cuerpo y texto","Escena, pantalla y producción de obras"
-1012,46,5,Actuación para cámara,"Escena, pantalla y producción de obras"
-1013,46,6,Actuación de voz y doblaje,"Escena, pantalla y producción de obras"
-1014,46,7,Lectura dramatizada y recital,"Escena, pantalla y producción de obras"
-1015,46,8,Casting y audiciones,"Escena, pantalla y producción de obras"
-1016,46,9,Dirección cinematográfica: decupaje y puesta en cámara,"Escena, pantalla y producción de obras"
-1017,46,10,Dirección de fotografía y arte para adaptaciones,"Escena, pantalla y producción de obras"
-1018,46,11,Montaje y postproducción,"Escena, pantalla y producción de obras"
-1019,46,12,"Música, sonido y diseño sonoro","Escena, pantalla y producción de obras"
-1020,46,13,Dirección de producción y plan de rodaje,"Escena, pantalla y producción de obras"
-1021,46,14,Producción ejecutiva y financiamiento,"Escena, pantalla y producción de obras"
-1022,46,15,Presupuestos audiovisuales y escénicos,"Escena, pantalla y producción de obras"
-1023,46,16,"Fondos concursables, coproducción e incentivos","Escena, pantalla y producción de obras"
-1024,46,17,"Contratos de actores, directores y equipo técnico","Escena, pantalla y producción de obras"
-1025,46,18,Derechos musicales y de imagen en producción,"Escena, pantalla y producción de obras"
-1026,46,19,"Seguros, seguridad y gestión de riesgos en rodaje y escena","Escena, pantalla y producción de obras"
-1027,46,20,"Producción de teatro: sala, gira y público","Escena, pantalla y producción de obras"
-1028,46,21,Producción de podcast y audiodrama,"Escena, pantalla y producción de obras"
-1029,46,22,Producción de audiolibro dirigida,"Escena, pantalla y producción de obras"
-1030,46,23,"Festivales, mercados y distribución audiovisual","Escena, pantalla y producción de obras"
-1031,46,24,Plataformas de streaming y ventas de formato,"Escena, pantalla y producción de obras"
-1032,46,25,Producción transmedia: coordinación de medios,"Escena, pantalla y producción de obras"
-1033,46,26,Accesibilidad en escena y pantalla: subtítulos y audiodescripción,"Escena, pantalla y producción de obras"
-1034,46,27,Ética en el set y la sala de ensayo,"Escena, pantalla y producción de obras"
-1035,46,28,Proyecto: carpeta de producción de una adaptación,"Escena, pantalla y producción de obras"
-1036,47,1,"Edición educativa: currículo, aula y evaluación","Edición educativa, técnica y especializada"
-1037,47,2,Libros de texto: estructura y didáctica,"Edición educativa, técnica y especializada"
-1038,47,3,Material para docentes y recursos digitales,"Edición educativa, técnica y especializada"
-1039,47,4,Edición para lectura inicial y alfabetización,"Edición educativa, técnica y especializada"
-1040,47,5,Edición técnica: manuales y documentación,"Edición educativa, técnica y especializada"
-1041,47,6,Documentación de software y APIs,"Edición educativa, técnica y especializada"
-1042,47,7,Edición jurídica y legislativa,"Edición educativa, técnica y especializada"
-1043,47,8,Edición médica y sanitaria,"Edición educativa, técnica y especializada"
-1044,47,9,Edición de libros de cocina y estilo de vida,"Edición educativa, técnica y especializada"
-1045,47,10,"Edición de arte, catálogos y exposiciones","Edición educativa, técnica y especializada"
-1046,47,11,Edición de libros de música y partituras,"Edición educativa, técnica y especializada"
-1047,47,12,"Edición de mapas, atlas y cartografía","Edición educativa, técnica y especializada"
-1048,47,13,Edición de diccionarios y obras de referencia,"Edición educativa, técnica y especializada"
-1049,47,14,Edición de libros ilustrados y álbumes,"Edición educativa, técnica y especializada"
-1050,47,15,Edición de libros para personas con discapacidad,"Edición educativa, técnica y especializada"
-1051,47,16,Edición institucional y corporativa,"Edición educativa, técnica y especializada"
-1052,47,17,Proyecto: manual técnico o texto educativo completo,"Edición educativa, técnica y especializada"
-1053,48,1,Ética editorial: principios,"Ética, sostenibilidad y responsabilidad editorial"
-1054,48,2,Integridad académica y autoría,"Ética, sostenibilidad y responsabilidad editorial"
-1055,48,3,"Representación, diversidad e inclusión","Ética, sostenibilidad y responsabilidad editorial"
-1056,48,4,Sensibilidad cultural y lectores sensibles,"Ética, sostenibilidad y responsabilidad editorial"
-1057,48,5,"Censura, autocensura y libertad de expresión","Ética, sostenibilidad y responsabilidad editorial"
-1058,48,6,Conflictos de interés,"Ética, sostenibilidad y responsabilidad editorial"
-1059,48,7,Transparencia y trato con autores,"Ética, sostenibilidad y responsabilidad editorial"
-1060,48,8,Transparencia en el uso de IA,"Ética, sostenibilidad y responsabilidad editorial"
-1061,48,9,Sostenibilidad ambiental del libro,"Ética, sostenibilidad y responsabilidad editorial"
-1062,48,10,Condiciones laborales en la cadena editorial,"Ética, sostenibilidad y responsabilidad editorial"
-1063,48,11,Bibliodiversidad y pluralidad editorial,"Ética, sostenibilidad y responsabilidad editorial"
-1064,48,12,Lenguas minoritarias y pueblos originarios en edición,"Ética, sostenibilidad y responsabilidad editorial"
-1065,48,13,Gestión de errores y rectificación pública,"Ética, sostenibilidad y responsabilidad editorial"
-1066,48,14,Política institucional de ética editorial,"Ética, sostenibilidad y responsabilidad editorial"
-1067,49,1,Evaluación por competencias L0–L10,"Evaluación, portafolio y simuladores"
-1068,49,2,Rúbricas de evidencia,"Evaluación, portafolio y simuladores"
-1069,49,3,Portafolio profesional del editor,"Evaluación, portafolio y simuladores"
-1070,49,4,Portafolio profesional del escritor,"Evaluación, portafolio y simuladores"
-1071,49,5,Autoevaluación y coevaluación,"Evaluación, portafolio y simuladores"
-1072,49,6,Registro de errores y mejora continua,"Evaluación, portafolio y simuladores"
-1073,49,7,Simulador: dirigir una editorial por un año,"Evaluación, portafolio y simuladores"
-1074,49,8,Simulador: crisis editorial,"Evaluación, portafolio y simuladores"
-1075,49,9,Simulador: manuscrito problemático,"Evaluación, portafolio y simuladores"
-1076,49,10,Simulador: lanzamiento de un libro,"Evaluación, portafolio y simuladores"
-1077,49,11,Auditoría de proyecto editorial,"Evaluación, portafolio y simuladores"
-1078,49,12,Certificación interna de competencias,"Evaluación, portafolio y simuladores"
-1079,50,1,Mapa de carreras del sector del libro,"Carrera, innovación y proyecto final"
-1080,50,2,Elegir una ruta de especialización,"Carrera, innovación y proyecto final"
-1081,50,3,"Currículum, portafolio y presencia profesional","Carrera, innovación y proyecto final"
-1082,50,4,Búsqueda de trabajo y freelance en edición,"Carrera, innovación y proyecto final"
-1083,50,5,Redes profesionales y comunidades,"Carrera, innovación y proyecto final"
-1084,50,6,Formación continua y certificaciones,"Carrera, innovación y proyecto final"
-1085,50,7,"Tendencias: lectura, tecnología y mercados","Carrera, innovación y proyecto final"
-1086,50,8,"Nuevos formatos: suscripción, serialización, audio, interactivo","Carrera, innovación y proyecto final"
-1087,50,9,Innovación editorial y experimentación,"Carrera, innovación y proyecto final"
-1088,50,10,Emprendimiento editorial,"Carrera, innovación y proyecto final"
-1089,50,11,Liderazgo y gestión de equipos,"Carrera, innovación y proyecto final"
-1090,50,12,Capstone: planificación del proyecto,"Carrera, innovación y proyecto final"
-1091,50,13,"Capstone: manuscrito, versiones y fuentes","Carrera, innovación y proyecto final"
-1092,50,14,Capstone: informe editorial y corrección,"Carrera, innovación y proyecto final"
-1093,50,15,"Capstone: cubierta, interior, EPUB y PDF de impresión","Carrera, innovación y proyecto final"
-1094,50,16,"Capstone: metadatos, ISBN modelado y costos","Carrera, innovación y proyecto final"
-1095,50,17,"Capstone: contrato modelo, plan multicanal y marketing","Carrera, innovación y proyecto final"
-1096,50,18,"Capstone: accesibilidad, declaración de IA y derechos","Carrera, innovación y proyecto final"
-1097,50,19,"Capstone: analítica, preservación y presentación final","Carrera, innovación y proyecto final"
+code,part,lesson,title,part_title
+01.01,1,1,"Qué es leer: decodificar, comprender, interpretar",Fundamentos de lectura y escucha
+01.02,1,2,Escucha activa y atención sostenida,Fundamentos de lectura y escucha
+01.03,1,3,"Lectura lenta, lectura rápida y relectura",Fundamentos de lectura y escucha
+01.04,1,4,"Tipos de lector: curioso, estudiante, crítico, profesional",Fundamentos de lectura y escucha
+01.05,1,5,Vocabulario y mundo conceptual del lector,Fundamentos de lectura y escucha
+01.06,1,6,Lectura en voz alta y prosodia,Fundamentos de lectura y escucha
+01.07,1,7,"Anotar, subrayar y registrar lo leído",Fundamentos de lectura y escucha
+01.08,1,8,Lectura de ficción versus lectura de no ficción,Fundamentos de lectura y escucha
+01.09,1,9,"Lectura en pantalla, papel y audio",Fundamentos de lectura y escucha
+01.10,1,10,Lectura en lengua materna y en segunda lengua,Fundamentos de lectura y escucha
+01.11,1,11,"Hábito lector: tiempo, lugar y metas",Fundamentos de lectura y escucha
+01.12,1,12,Bitácora de lectura y ficha de obra,Fundamentos de lectura y escucha
+01.13,1,13,"Desmontar un texto: estructura, voz y propósito",Fundamentos de lectura y escucha
+01.14,1,14,Proyecto: diagnóstico personal de lector,Fundamentos de lectura y escucha
+02.01,2,1,Por qué escribir y para quién,Fundamentos de escritura
+02.02,2,2,Hábito de escritura y rutinas sostenibles,Fundamentos de escritura
+02.03,2,3,"Escritura libre, borrador y versión",Fundamentos de escritura
+02.04,2,4,"Proceso de escritura: planificar, escribir, revisar",Fundamentos de escritura
+02.05,2,5,"La frase, el párrafo y el texto",Fundamentos de escritura
+02.06,2,6,"Claridad, concisión y precisión",Fundamentos de escritura
+02.07,2,7,"Tono, registro y destinatario",Fundamentos de escritura
+02.08,2,8,"Tipos de texto: narrar, describir, exponer, argumentar",Fundamentos de escritura
+02.09,2,9,Bloqueo de escritor y cómo trabajarlo,Fundamentos de escritura
+02.10,2,10,Escritura a mano y escritura digital,Fundamentos de escritura
+02.11,2,11,"Copiar, imitar y transformar: aprendizaje por modelos",Fundamentos de escritura
+02.12,2,12,Reescritura como método,Fundamentos de escritura
+02.13,2,13,"Feedback: pedirlo, recibirlo y usarlo",Fundamentos de escritura
+02.14,2,14,Portafolio inicial de escritura,Fundamentos de escritura
+02.15,2,15,"Ética básica: autoría, citas y plagio",Fundamentos de escritura
+02.16,2,16,Proyecto: texto breve con tres versiones,Fundamentos de escritura
+03.01,3,1,Fonética y fonología para escribir mejor,"Lengua: gramática, ortografía y puntuación"
+03.02,3,2,Ortografía: acentuación y tilde diacrítica,"Lengua: gramática, ortografía y puntuación"
+03.03,3,3,"Ortografía: b/v, g/j, h, c/s/z, ll/y","Lengua: gramática, ortografía y puntuación"
+03.04,3,4,Mayúsculas y minúsculas,"Lengua: gramática, ortografía y puntuación"
+03.05,3,5,"Abreviaturas, siglas y acrónimos","Lengua: gramática, ortografía y puntuación"
+03.06,3,6,"Números, cifras y fechas","Lengua: gramática, ortografía y puntuación"
+03.07,3,7,"Signos de puntuación: punto, coma y punto y coma","Lengua: gramática, ortografía y puntuación"
+03.08,3,8,"Dos puntos, raya, paréntesis y comillas","Lengua: gramática, ortografía y puntuación"
+03.09,3,9,"Signos de interrogación, exclamación y puntos suspensivos","Lengua: gramática, ortografía y puntuación"
+03.10,3,10,"Morfología: sustantivo, adjetivo y artículo","Lengua: gramática, ortografía y puntuación"
+03.11,3,11,"Morfología: verbo, tiempos y modos","Lengua: gramática, ortografía y puntuación"
+03.12,3,12,"Morfología: adverbio, preposición y conjunción","Lengua: gramática, ortografía y puntuación"
+03.13,3,13,Concordancia y régimen preposicional,"Lengua: gramática, ortografía y puntuación"
+03.14,3,14,Sintaxis de la oración simple,"Lengua: gramática, ortografía y puntuación"
+03.15,3,15,Sintaxis de la oración compuesta,"Lengua: gramática, ortografía y puntuación"
+03.16,3,16,Orden de palabras y énfasis,"Lengua: gramática, ortografía y puntuación"
+03.17,3,17,"Oraciones largas, cortas y ritmo","Lengua: gramática, ortografía y puntuación"
+03.18,3,18,"Voz activa, voz pasiva y construcciones impersonales","Lengua: gramática, ortografía y puntuación"
+03.19,3,19,"Queísmo, dequeísmo, laísmo, leísmo y loísmo","Lengua: gramática, ortografía y puntuación"
+03.20,3,20,"Gerundio, infinitivo y participio: usos y abusos","Lengua: gramática, ortografía y puntuación"
+03.21,3,21,"Barbarismos, extranjerismos y calcos","Lengua: gramática, ortografía y puntuación"
+03.22,3,22,Neologismos y préstamos,"Lengua: gramática, ortografía y puntuación"
+03.23,3,23,Lenguaje inclusivo y decisiones editoriales,"Lengua: gramática, ortografía y puntuación"
+03.24,3,24,"Variedades del español: Chile, Latinoamérica, España","Lengua: gramática, ortografía y puntuación"
+03.25,3,25,Normas de la RAE y ASALE: cómo consultarlas,"Lengua: gramática, ortografía y puntuación"
+03.26,3,26,"Diccionarios, corpus y manuales de estilo","Lengua: gramática, ortografía y puntuación"
+03.27,3,27,Errores frecuentes del español escrito,"Lengua: gramática, ortografía y puntuación"
+03.28,3,28,Ejercicio de normalización de un texto,"Lengua: gramática, ortografía y puntuación"
+03.29,3,29,Proyecto: guía de estilo personal,"Lengua: gramática, ortografía y puntuación"
+03.30,3,30,Evaluación: diagnóstico lingüístico,"Lengua: gramática, ortografía y puntuación"
+04.01,4,1,"Significado, sentido y referencia","Semántica, pragmática y registro"
+04.02,4,2,"Sinonimia, antonimia y campos semánticos","Semántica, pragmática y registro"
+04.03,4,3,Polisemia y ambigüedad,"Semántica, pragmática y registro"
+04.04,4,4,Denotación y connotación,"Semántica, pragmática y registro"
+04.05,4,5,Figuras retóricas y su función,"Semántica, pragmática y registro"
+04.06,4,6,Metáfora y metonimia,"Semántica, pragmática y registro"
+04.07,4,7,Implicaturas e intención del hablante,"Semántica, pragmática y registro"
+04.08,4,8,Actos de habla,"Semántica, pragmática y registro"
+04.09,4,9,Cortesía y registro formal e informal,"Semántica, pragmática y registro"
+04.10,4,10,Marcadores discursivos,"Semántica, pragmática y registro"
+04.11,4,11,Coherencia y cohesión textual,"Semántica, pragmática y registro"
+04.12,4,12,"Anáfora, deixis y referencia textual","Semántica, pragmática y registro"
+04.13,4,13,"Texto, discurso y género discursivo","Semántica, pragmática y registro"
+04.14,4,14,"Ironía, sarcasmo y humor verbal","Semántica, pragmática y registro"
+04.15,4,15,Léxico especializado y terminología,"Semántica, pragmática y registro"
+04.16,4,16,Proyecto: análisis pragmático de un texto,"Semántica, pragmática y registro"
+05.01,5,1,"Niveles de comprensión: literal, inferencial, crítico",Lectura crítica y comprensión
+05.02,5,2,"Idea principal, tesis y argumentos",Lectura crítica y comprensión
+05.03,5,3,Inferencias y supuestos implícitos,Lectura crítica y comprensión
+05.04,5,4,Estructura textual y organizadores,Lectura crítica y comprensión
+05.05,5,5,Lectura de textos expositivos,Lectura crítica y comprensión
+05.06,5,6,Lectura de textos argumentativos,Lectura crítica y comprensión
+05.07,5,7,Detectar sesgos y posicionamiento del autor,Lectura crítica y comprensión
+05.08,5,8,Falacias y razonamiento defectuoso,Lectura crítica y comprensión
+05.09,5,9,Evaluar fuentes y su fiabilidad,Lectura crítica y comprensión
+05.10,5,10,"Desinformación, noticias falsas y verificación",Lectura crítica y comprensión
+05.11,5,11,"Lectura de datos, tablas y gráficos",Lectura crítica y comprensión
+05.12,5,12,"Lectura de imágenes, portadas e ilustraciones",Lectura crítica y comprensión
+05.13,5,13,"Lectura de paratextos: prólogos, notas y epígrafes",Lectura crítica y comprensión
+05.14,5,14,Lectura comparada de dos obras,Lectura crítica y comprensión
+05.15,5,15,"Resumen, síntesis y reseña breve",Lectura crítica y comprensión
+05.16,5,16,Ficha de lectura profesional,Lectura crítica y comprensión
+05.17,5,17,Club de lectura y discusión guiada,Lectura crítica y comprensión
+05.18,5,18,Lectura de manuscritos ajenos,Lectura crítica y comprensión
+05.19,5,19,Lectura de contratos y condiciones editoriales,Lectura crítica y comprensión
+05.20,5,20,Lectura de informes de lectura editorial,Lectura crítica y comprensión
+05.21,5,21,Proyecto: dossier de lectura crítica,Lectura crítica y comprensión
+05.22,5,22,Evaluación: comprensión crítica,Lectura crítica y comprensión
+06.01,6,1,"Idea, premisa y propuesta",Oficio de escribir
+06.02,6,2,Investigación previa a escribir,Oficio de escribir
+06.03,6,3,"Planificación: esquema, mapa y tratamiento",Oficio de escribir
+06.04,6,4,Escribir escenas y bloques,Oficio de escribir
+06.05,6,5,"Descripción: detalle, selección y economía",Oficio de escribir
+06.06,6,6,"Diálogo: función, ritmo y subtexto",Oficio de escribir
+06.07,6,7,"Voz, estilo y tono",Oficio de escribir
+06.08,6,8,Punto de vista y distancia narrativa,Oficio de escribir
+06.09,6,9,Tiempo verbal y manejo del tiempo,Oficio de escribir
+06.10,6,10,Ritmo y estructura del capítulo,Oficio de escribir
+06.11,6,11,Aperturas y cierres,Oficio de escribir
+06.12,6,12,Transiciones y conexión entre partes,Oficio de escribir
+06.13,6,13,Mostrar y contar,Oficio de escribir
+06.14,6,14,Subtexto y sugerencia,Oficio de escribir
+06.15,6,15,Lenguaje sensorial,Oficio de escribir
+06.16,6,16,Metáforas propias y clichés,Oficio de escribir
+06.17,6,17,Precisión léxica,Oficio de escribir
+06.18,6,18,Edición en frío del propio texto,Oficio de escribir
+06.19,6,19,"Revisión por capas: estructura, escena, frase",Oficio de escribir
+06.20,6,20,"Plazos, metas y gestión del proceso creativo",Oficio de escribir
+06.21,6,21,Colaborar con coautores,Oficio de escribir
+06.22,6,22,Escribir por encargo,Oficio de escribir
+06.23,6,23,Escribir con restricciones,Oficio de escribir
+06.24,6,24,Taller de escritura: dinámica y retroalimentación,Oficio de escribir
+06.25,6,25,Proyecto: capítulo pulido,Oficio de escribir
+06.26,6,26,Evaluación: oficio narrativo,Oficio de escribir
+07.01,7,1,"Qué es una historia: acontecimiento, conflicto y cambio","Narrativa, storytelling y personajes"
+07.02,7,2,Estructura en tres actos,"Narrativa, storytelling y personajes"
+07.03,7,3,Viaje del héroe y monomito,"Narrativa, storytelling y personajes"
+07.04,7,4,"Estructuras alternativas: en cinco actos, kishōtenketsu, mosaico","Narrativa, storytelling y personajes"
+07.05,7,5,Trama y subtrama,"Narrativa, storytelling y personajes"
+07.06,7,6,Conflicto interno y externo,"Narrativa, storytelling y personajes"
+07.07,7,7,"Tensión, suspenso y sorpresa","Narrativa, storytelling y personajes"
+07.08,7,8,Escena y secuencia,"Narrativa, storytelling y personajes"
+07.09,7,9,"Personaje: deseo, necesidad y miedo","Narrativa, storytelling y personajes"
+07.10,7,10,Arco de transformación,"Narrativa, storytelling y personajes"
+07.11,7,11,"Protagonista, antagonista y secundarios","Narrativa, storytelling y personajes"
+07.12,7,12,Personajes complejos y ambiguos,"Narrativa, storytelling y personajes"
+07.13,7,13,Caracterización directa e indirecta,"Narrativa, storytelling y personajes"
+07.14,7,14,Voz del personaje,"Narrativa, storytelling y personajes"
+07.15,7,15,Relaciones entre personajes,"Narrativa, storytelling y personajes"
+07.16,7,16,Construcción de mundo,"Narrativa, storytelling y personajes"
+07.17,7,17,Worldbuilding de fantasía y ciencia ficción,"Narrativa, storytelling y personajes"
+07.18,7,18,Ambientación y atmósfera,"Narrativa, storytelling y personajes"
+07.19,7,19,Tema y mensaje,"Narrativa, storytelling y personajes"
+07.20,7,20,Motivos y símbolos,"Narrativa, storytelling y personajes"
+07.21,7,21,Narrador fiable y no fiable,"Narrativa, storytelling y personajes"
+07.22,7,22,Narración coral y multiperspectiva,"Narrativa, storytelling y personajes"
+07.23,7,23,Estructura no lineal y flashbacks,"Narrativa, storytelling y personajes"
+07.24,7,24,"Giros, revelaciones y anticlímax","Narrativa, storytelling y personajes"
+07.25,7,25,"Final: cierre, final abierto y resonancia","Narrativa, storytelling y personajes"
+07.26,7,26,"Storytelling no literario: marca, discurso y educación","Narrativa, storytelling y personajes"
+07.27,7,27,"Narrativa breve: cuento, microrrelato y flash fiction","Narrativa, storytelling y personajes"
+07.28,7,28,Novela corta y novela larga,"Narrativa, storytelling y personajes"
+07.29,7,29,Serie y sagas: continuidad y arcos,"Narrativa, storytelling y personajes"
+07.30,7,30,Narrativa interactiva y ramificada,"Narrativa, storytelling y personajes"
+07.31,7,31,Narrativa oral y mito,"Narrativa, storytelling y personajes"
+07.32,7,32,Errores de trama frecuentes,"Narrativa, storytelling y personajes"
+07.33,7,33,Análisis narrativo de una obra completa,"Narrativa, storytelling y personajes"
+07.34,7,34,Proyecto: sinopsis y escaleta de una novela,"Narrativa, storytelling y personajes"
+08.01,8,1,Qué es un género y cómo se negocia,Géneros y tipos de libros
+08.02,8,2,Novela realista y literaria,Géneros y tipos de libros
+08.03,8,3,Novela histórica,Géneros y tipos de libros
+08.04,8,4,Novela policial y negra,Géneros y tipos de libros
+08.05,8,5,Thriller y suspenso,Géneros y tipos de libros
+08.06,8,6,Misterio clásico,Géneros y tipos de libros
+08.07,8,7,Terror y gótico,Géneros y tipos de libros
+08.08,8,8,Fantasía,Géneros y tipos de libros
+08.09,8,9,Ciencia ficción,Géneros y tipos de libros
+08.10,8,10,Realismo mágico y literatura fantástica,Géneros y tipos de libros
+08.11,8,11,Romance y novela sentimental,Géneros y tipos de libros
+08.12,8,12,Aventuras,Géneros y tipos de libros
+08.13,8,13,Distopía y utopía,Géneros y tipos de libros
+08.14,8,14,Novela juvenil (Young Adult),Géneros y tipos de libros
+08.15,8,15,Literatura infantil y álbum ilustrado,Géneros y tipos de libros
+08.16,8,16,Libros de imágenes y primeros lectores,Géneros y tipos de libros
+08.17,8,17,"Cómic, manga y novela gráfica",Géneros y tipos de libros
+08.18,8,18,Cuento y antología,Géneros y tipos de libros
+08.19,8,19,Teatro y dramaturgia publicada,Géneros y tipos de libros
+08.20,8,20,"Memoria, autobiografía y biografía",Géneros y tipos de libros
+08.21,8,21,Crónica y reportaje largo,Géneros y tipos de libros
+08.22,8,22,Ensayo,Géneros y tipos de libros
+08.23,8,23,Divulgación científica,Géneros y tipos de libros
+08.24,8,24,Libros de divulgación histórica,Géneros y tipos de libros
+08.25,8,25,Autoayuda y desarrollo personal,Géneros y tipos de libros
+08.26,8,26,Negocios y liderazgo,Géneros y tipos de libros
+08.27,8,27,Libros prácticos y de cocina,Géneros y tipos de libros
+08.28,8,28,Libros de viajes,Géneros y tipos de libros
+08.29,8,29,Libros de arte y fotografía,Géneros y tipos de libros
+08.30,8,30,Libros de texto y educativos,Géneros y tipos de libros
+08.31,8,31,Libros técnicos y manuales,Géneros y tipos de libros
+08.32,8,32,Libros académicos y monografías,Géneros y tipos de libros
+08.33,8,33,Libros religiosos y espirituales,Géneros y tipos de libros
+08.34,8,34,Libros de poesía,Géneros y tipos de libros
+08.35,8,35,Libros de humor,Géneros y tipos de libros
+08.36,8,36,Libros por encargo e institucionales,Géneros y tipos de libros
+08.37,8,37,Libros de regalo y beautiful books,Géneros y tipos de libros
+08.38,8,38,Fan fiction y literatura derivada,Géneros y tipos de libros
+08.39,8,39,Libros híbridos y experimentales,Géneros y tipos de libros
+09.01,9,1,Qué es poesía: definiciones y debates,Poesía y antipoesía
+09.02,9,2,"Verso, estrofa y ritmo",Poesía y antipoesía
+09.03,9,3,Métrica española: medida y acentuación,Poesía y antipoesía
+09.04,9,4,"Rima, asonancia y consonancia",Poesía y antipoesía
+09.05,9,5,Verso libre y prosa poética,Poesía y antipoesía
+09.06,9,6,Imagen y metáfora poética,Poesía y antipoesía
+09.07,9,7,"Formas clásicas: soneto, décima, romance",Poesía y antipoesía
+09.08,9,8,"Haiku, tanka y formas breves",Poesía y antipoesía
+09.09,9,9,Poesía visual y concreta,Poesía y antipoesía
+09.10,9,10,"Vanguardias: creacionismo, surrealismo, ultraísmo",Poesía y antipoesía
+09.11,9,11,Antipoesía: Nicanor Parra y su legado,Poesía y antipoesía
+09.12,9,12,"Poesía chilena: Mistral, Neruda, Huidobro, De Rokha",Poesía y antipoesía
+09.13,9,13,Poesía latinoamericana contemporánea,Poesía y antipoesía
+09.14,9,14,"Poesía oral, performance y slam",Poesía y antipoesía
+09.15,9,15,Poesía y música: canción y letra,Poesía y antipoesía
+09.16,9,16,Traducir poesía,Poesía y antipoesía
+09.17,9,17,"Editar un poemario: orden, ciclos y ritmo",Poesía y antipoesía
+09.18,9,18,Lectura pública y recitación,Poesía y antipoesía
+09.19,9,19,"Mercado de la poesía: editoriales, premios y circulación",Poesía y antipoesía
+09.20,9,20,Proyecto: poemario breve con criterio editorial,Poesía y antipoesía
+10.01,10,1,"Teorías del humor: incongruencia, superioridad, alivio",Humor y comedia
+10.02,10,2,"Tipos de humor: ironía, parodia, sátira, absurdo",Humor y comedia
+10.03,10,3,"Timing, ritmo y economía cómica",Humor y comedia
+10.04,10,4,Estructura del chiste y del remate,Humor y comedia
+10.05,10,5,Humor en la narrativa,Humor y comedia
+10.06,10,6,Comedia de situación y de personajes,Humor y comedia
+10.07,10,7,Sátira política y social,Humor y comedia
+10.08,10,8,Parodia y pastiche,Humor y comedia
+10.09,10,9,Humor gráfico y viñeta,Humor y comedia
+10.10,10,10,Escribir monólogos y stand-up,Humor y comedia
+10.11,10,11,"Límites, ética y daño en el humor",Humor y comedia
+10.12,10,12,Humor y traducción,Humor y comedia
+10.13,10,13,Editar libros de humor,Humor y comedia
+10.14,10,14,Proyecto: pieza cómica con análisis de mecanismos,Humor y comedia
+11.01,11,1,Qué es el periodismo y para qué sirve,Periodismo
+11.02,11,2,Noticia: valor noticioso y pirámide invertida,Periodismo
+11.03,11,3,"Fuentes: tipos, verificación y protección",Periodismo
+11.04,11,4,Entrevista periodística,Periodismo
+11.05,11,5,Crónica,Periodismo
+11.06,11,6,Reportaje,Periodismo
+11.07,11,7,Perfil,Periodismo
+11.08,11,8,Opinión y columna,Periodismo
+11.09,11,9,Editorial y línea editorial,Periodismo
+11.10,11,10,Periodismo de investigación,Periodismo
+11.11,11,11,Periodismo de datos,Periodismo
+11.12,11,12,Verificación de hechos (fact-checking),Periodismo
+11.13,11,13,"Titulares, bajadas y copetes",Periodismo
+11.14,11,14,Estilo periodístico y manual de estilo,Periodismo
+11.15,11,15,Fotografía y fotoperiodismo,Periodismo
+11.16,11,16,Periodismo digital y SEO,Periodismo
+11.17,11,17,Periodismo narrativo y no ficción creativa,Periodismo
+11.18,11,18,"Ética, errores y rectificaciones",Periodismo
+11.19,11,19,Derecho a la información y límites legales,Periodismo
+11.20,11,20,Redacción: roles y flujo de trabajo,Periodismo
+11.21,11,21,Periodismo cultural y reseña,Periodismo
+11.22,11,22,Proyecto: reportaje con dossier de fuentes,Periodismo
+12.01,12,1,Qué es un artículo y qué es un ensayo,"Artículos, ensayo y no ficción"
+12.02,12,2,"Tesis, argumento y estructura","Artículos, ensayo y no ficción"
+12.03,12,3,Ensayo personal,"Artículos, ensayo y no ficción"
+12.04,12,4,Ensayo crítico y académico,"Artículos, ensayo y no ficción"
+12.05,12,5,Artículo de divulgación,"Artículos, ensayo y no ficción"
+12.06,12,6,Artículo de opinión,"Artículos, ensayo y no ficción"
+12.07,12,7,Artículo científico: estructura IMRyD,"Artículos, ensayo y no ficción"
+12.08,12,8,Reseña de libro,"Artículos, ensayo y no ficción"
+12.09,12,9,Texto de no ficción narrativa,"Artículos, ensayo y no ficción"
+12.10,12,10,Ensayo visual y fotoensayo,"Artículos, ensayo y no ficción"
+12.11,12,11,"Citas, referencias y bibliografía","Artículos, ensayo y no ficción"
+12.12,12,12,"Estilos de citación: APA, Chicago, MLA, Vancouver","Artículos, ensayo y no ficción"
+12.13,12,13,Notas al pie y aparato crítico,"Artículos, ensayo y no ficción"
+12.14,12,14,Escribir una propuesta de libro de no ficción,"Artículos, ensayo y no ficción"
+12.15,12,15,Edición de no ficción: verificación y estructura,"Artículos, ensayo y no ficción"
+12.16,12,16,Proyecto: ensayo de 3.000 palabras con aparato crítico,"Artículos, ensayo y no ficción"
+13.01,13,1,Cómo estudiar a un autor sin copiarlo,"Autores, obras y escuelas"
+13.02,13,2,"Canon, canonicidad y debates sobre el canon","Autores, obras y escuelas"
+13.03,13,3,Autores clásicos de la tradición grecolatina,"Autores, obras y escuelas"
+13.04,13,4,Cervantes y el Siglo de Oro,"Autores, obras y escuelas"
+13.05,13,5,Romanticismo y realismo,"Autores, obras y escuelas"
+13.06,13,6,Modernismo y generación del 98,"Autores, obras y escuelas"
+13.07,13,7,Vanguardias del siglo XX,"Autores, obras y escuelas"
+13.08,13,8,Boom latinoamericano,"Autores, obras y escuelas"
+13.09,13,9,Postboom y narrativa reciente,"Autores, obras y escuelas"
+13.10,13,10,Borges,"Autores, obras y escuelas"
+13.11,13,11,García Márquez,"Autores, obras y escuelas"
+13.12,13,12,Cortázar,"Autores, obras y escuelas"
+13.13,13,13,Vargas Llosa,"Autores, obras y escuelas"
+13.14,13,14,Rulfo,"Autores, obras y escuelas"
+13.15,13,15,Gabriela Mistral,"Autores, obras y escuelas"
+13.16,13,16,Pablo Neruda,"Autores, obras y escuelas"
+13.17,13,17,Vicente Huidobro,"Autores, obras y escuelas"
+13.18,13,18,Nicanor Parra,"Autores, obras y escuelas"
+13.19,13,19,María Luisa Bombal,"Autores, obras y escuelas"
+13.20,13,20,Manuel Rojas,"Autores, obras y escuelas"
+13.21,13,21,José Donoso,"Autores, obras y escuelas"
+13.22,13,22,Roberto Bolaño,"Autores, obras y escuelas"
+13.23,13,23,Isabel Allende,"Autores, obras y escuelas"
+13.24,13,24,Autoras latinoamericanas contemporáneas,"Autores, obras y escuelas"
+13.25,13,25,Narrativa chilena actual,"Autores, obras y escuelas"
+13.26,13,26,Literatura de pueblos originarios,"Autores, obras y escuelas"
+13.27,13,27,Narrativa anglosajona clave,"Autores, obras y escuelas"
+13.28,13,28,"Narrativa francesa, alemana y rusa clave","Autores, obras y escuelas"
+13.29,13,29,"Literatura africana, asiática y árabe contemporánea","Autores, obras y escuelas"
+13.30,13,30,Atlas: cómo construir una ficha de autor,"Autores, obras y escuelas"
+13.31,13,31,Atlas: cómo construir una ficha de obra,"Autores, obras y escuelas"
+13.32,13,32,Atlas: cómo construir una ficha de movimiento,"Autores, obras y escuelas"
+13.33,13,33,Proyecto: ficha de autor con lectura guiada,"Autores, obras y escuelas"
+14.01,14,1,Oralidad y epopeya antigua,Literatura mundial y tradiciones
+14.02,14,2,Literatura mesopotámica y egipcia,Literatura mundial y tradiciones
+14.03,14,3,"Literatura griega: épica, tragedia y filosofía",Literatura mundial y tradiciones
+14.04,14,4,Literatura latina,Literatura mundial y tradiciones
+14.05,14,5,Literatura hebrea y bíblica,Literatura mundial y tradiciones
+14.06,14,6,"Literatura india: Mahabharata, Ramayana y Panchatantra",Literatura mundial y tradiciones
+14.07,14,7,Literatura china clásica,Literatura mundial y tradiciones
+14.08,14,8,"Literatura japonesa: Heian, haiku y novela moderna",Literatura mundial y tradiciones
+14.09,14,9,Literatura persa y árabe: Las mil y una noches,Literatura mundial y tradiciones
+14.10,14,10,Edad Media europea,Literatura mundial y tradiciones
+14.11,14,11,Renacimiento y humanismo,Literatura mundial y tradiciones
+14.12,14,12,Barroco y Siglo de Oro,Literatura mundial y tradiciones
+14.13,14,13,Ilustración,Literatura mundial y tradiciones
+14.14,14,14,Romanticismo,Literatura mundial y tradiciones
+14.15,14,15,Realismo y naturalismo,Literatura mundial y tradiciones
+14.16,14,16,Simbolismo y modernismo,Literatura mundial y tradiciones
+14.17,14,17,Vanguardias,Literatura mundial y tradiciones
+14.18,14,18,Literatura posmoderna,Literatura mundial y tradiciones
+14.19,14,19,Literatura poscolonial,Literatura mundial y tradiciones
+14.20,14,20,Literatura de la diáspora,Literatura mundial y tradiciones
+14.21,14,21,Literatura africana,Literatura mundial y tradiciones
+14.22,14,22,Literatura latinoamericana: panorama,Literatura mundial y tradiciones
+14.23,14,23,Literatura de pueblos originarios de América,Literatura mundial y tradiciones
+14.24,14,24,Literatura de mujeres: historia y reaparición,Literatura mundial y tradiciones
+14.25,14,25,Literatura LGBTQ+,Literatura mundial y tradiciones
+14.26,14,26,Literatura infantil y juvenil mundial,Literatura mundial y tradiciones
+14.27,14,27,Ciencia ficción y fantasía en el mundo,Literatura mundial y tradiciones
+14.28,14,28,Literatura digital y electrónica,Literatura mundial y tradiciones
+14.29,14,29,Traducción y circulación de la literatura mundial,Literatura mundial y tradiciones
+14.30,14,30,Premios literarios y canon contemporáneo,Literatura mundial y tradiciones
+14.31,14,31,"Atlas de tradiciones, textos y movimientos",Literatura mundial y tradiciones
+14.32,14,32,Proyecto: mapa comparado de dos tradiciones,Literatura mundial y tradiciones
+15.01,15,1,Cómo estudiar un texto sagrado como objeto histórico,La Biblia y los textos sagrados como objeto histórico-literario
+15.02,15,2,Formación del canon bíblico,La Biblia y los textos sagrados como objeto histórico-literario
+15.03,15,3,Manuscritos antiguos y crítica textual,La Biblia y los textos sagrados como objeto histórico-literario
+15.04,15,4,"Septuaginta, Vulgata y versiones antiguas",La Biblia y los textos sagrados como objeto histórico-literario
+15.05,15,5,Traducciones modernas de la Biblia al español,La Biblia y los textos sagrados como objeto histórico-literario
+15.06,15,6,Géneros literarios bíblicos,La Biblia y los textos sagrados como objeto histórico-literario
+15.07,15,7,Historia de la edición bíblica: del códice a la imprenta,La Biblia y los textos sagrados como objeto histórico-literario
+15.08,15,8,Biblia de Gutenberg y la imprenta,La Biblia y los textos sagrados como objeto histórico-literario
+15.09,15,9,Aparato crítico y ediciones de estudio,La Biblia y los textos sagrados como objeto histórico-literario
+15.10,15,10,"Otros textos fundacionales: Corán, Vedas, Tripiṭaka",La Biblia y los textos sagrados como objeto histórico-literario
+15.11,15,11,Edición contemporánea de textos sagrados,La Biblia y los textos sagrados como objeto histórico-literario
+15.12,15,12,Proyecto: ficha comparada de dos ediciones,La Biblia y los textos sagrados como objeto histórico-literario
+16.01,16,1,Origen del lenguaje,Historia del lenguaje y de la escritura
+16.02,16,2,Familias lingüísticas,Historia del lenguaje y de la escritura
+16.03,16,3,Del latín al español,Historia del lenguaje y de la escritura
+16.04,16,4,Historia del español en América,Historia del lenguaje y de la escritura
+16.05,16,5,Lenguas originarias de Chile y América,Historia del lenguaje y de la escritura
+16.06,16,6,Pictogramas e ideogramas,Historia del lenguaje y de la escritura
+16.07,16,7,Cuneiforme y jeroglíficos,Historia del lenguaje y de la escritura
+16.08,16,8,"Alfabetos: fenicio, griego, latino",Historia del lenguaje y de la escritura
+16.09,16,9,Escrituras asiáticas,Historia del lenguaje y de la escritura
+16.10,16,10,"Soportes de la escritura: arcilla, papiro, pergamino, papel",Historia del lenguaje y de la escritura
+16.11,16,11,Del rollo al códice,Historia del lenguaje y de la escritura
+16.12,16,12,"Escribas, copistas y scriptoria",Historia del lenguaje y de la escritura
+16.13,16,13,Ortografía y estandarización,Historia del lenguaje y de la escritura
+16.14,16,14,Imprenta y lengua estándar,Historia del lenguaje y de la escritura
+16.15,16,15,Escritura digital y nuevas formas,Historia del lenguaje y de la escritura
+16.16,16,16,Proyecto: línea de tiempo comentada,Historia del lenguaje y de la escritura
+17.01,17,1,Qué es la voz y cómo se encuentra,Escritura avanzada y voz propia
+17.02,17,2,"Estilo: sintaxis, léxico y música de la prosa",Escritura avanzada y voz propia
+17.03,17,3,Influencias y diálogo con la tradición,Escritura avanzada y voz propia
+17.04,17,4,Obsesiones temáticas y proyecto de obra,Escritura avanzada y voz propia
+17.05,17,5,Escribir un libro de principio a fin,Escritura avanzada y voz propia
+17.06,17,6,Disciplina de proyecto largo,Escritura avanzada y voz propia
+17.07,17,7,Estructuras complejas y experimentación,Escritura avanzada y voz propia
+17.08,17,8,Autoficción y escritura del yo,Escritura avanzada y voz propia
+17.09,17,9,Escritura colaborativa y coescritura,Escritura avanzada y voz propia
+17.10,17,10,Escribir para series y universos,Escritura avanzada y voz propia
+17.11,17,11,"Intertextualidad, cita y apropiación",Escritura avanzada y voz propia
+17.12,17,12,Revisión profunda del manuscrito,Escritura avanzada y voz propia
+17.13,17,13,"Talleres, residencias y comunidades de escritores",Escritura avanzada y voz propia
+17.14,17,14,"Concursos, convocatorias y becas",Escritura avanzada y voz propia
+17.15,17,15,Cómo leer y usar una devolución editorial,Escritura avanzada y voz propia
+17.16,17,16,Gestionar el rechazo,Escritura avanzada y voz propia
+17.17,17,17,Escribir carta de presentación y sinopsis,Escritura avanzada y voz propia
+17.18,17,18,Proyecto: manuscrito de 30 páginas con carpeta de revisión,Escritura avanzada y voz propia
+18.01,18,1,Fundamentos de la oratoria,Oratoria y entrevista
+18.02,18,2,"Voz, respiración y dicción",Oratoria y entrevista
+18.03,18,3,Estructura de un discurso,Oratoria y entrevista
+18.04,18,4,"Retórica clásica: inventio, dispositio, elocutio",Oratoria y entrevista
+18.05,18,5,Argumentación oral y refutación,Oratoria y entrevista
+18.06,18,6,Presentación de libros y lecturas públicas,Oratoria y entrevista
+18.07,18,7,Hablar ante cámara y micrófono,Oratoria y entrevista
+18.08,18,8,Gestión del nervio escénico,Oratoria y entrevista
+18.09,18,9,Debate y moderación,Oratoria y entrevista
+18.10,18,10,Storytelling oral,Oratoria y entrevista
+18.11,18,11,Preparar una entrevista,Oratoria y entrevista
+18.12,18,12,Tipos de pregunta y escucha en entrevista,Oratoria y entrevista
+18.13,18,13,Entrevistar a autores,Oratoria y entrevista
+18.14,18,14,Ser entrevistado: mensajes y límites,Oratoria y entrevista
+18.15,18,15,"Entrevista radial, podcast y televisiva",Oratoria y entrevista
+18.16,18,16,Transcribir y editar una entrevista,Oratoria y entrevista
+18.17,18,17,Ética de la entrevista: consentimiento y citas,Oratoria y entrevista
+18.18,18,18,Proyecto: entrevista publicada con dossier,Oratoria y entrevista
+19.01,19,1,Qué es editar: tipos de edición,Corrección y edición profesional
+19.02,19,2,Edición de desarrollo,Corrección y edición profesional
+19.03,19,3,Edición de estructura,Corrección y edición profesional
+19.04,19,4,Edición de línea,Corrección y edición profesional
+19.05,19,5,Corrección de estilo,Corrección y edición profesional
+19.06,19,6,Corrección ortotipográfica,Corrección y edición profesional
+19.07,19,7,Corrección de pruebas,Corrección y edición profesional
+19.08,19,8,Cotejo y lectura de confrontación,Corrección y edición profesional
+19.09,19,9,Lectura beta y lectura de dictamen,Corrección y edición profesional
+19.10,19,10,Informe de lectura editorial,Corrección y edición profesional
+19.11,19,11,Informe de edición para el autor,Corrección y edición profesional
+19.12,19,12,Marcas de corrección y símbolos,Corrección y edición profesional
+19.13,19,13,Corrección sobre papel y en pantalla,Corrección y edición profesional
+19.14,19,14,Control de cambios en Word y Google Docs,Corrección y edición profesional
+19.15,19,15,"Consistencia: nombres, cronología, datos",Corrección y edición profesional
+19.16,19,16,Verificación de datos y citas,Corrección y edición profesional
+19.17,19,17,Uso de la hoja de estilo editorial,Corrección y edición profesional
+19.18,19,18,Diccionarios y recursos de consulta del corrector,Corrección y edición profesional
+19.19,19,19,Normas de la RAE y consultas lingüísticas,Corrección y edición profesional
+19.20,19,20,"Tipografía para correctores: comillas, rayas, espacios",Corrección y edición profesional
+19.21,19,21,"Corrección de notas, bibliografía e índices",Corrección y edición profesional
+19.22,19,22,"Corrección de tablas, listas y elementos gráficos",Corrección y edición profesional
+19.23,19,23,Corrección de poesía y teatro,Corrección y edición profesional
+19.24,19,24,Corrección de literatura infantil,Corrección y edición profesional
+19.25,19,25,Corrección de textos técnicos,Corrección y edición profesional
+19.26,19,26,Corrección de traducciones,Corrección y edición profesional
+19.27,19,27,Corrección en lengua inclusiva y sensible,Corrección y edición profesional
+19.28,19,28,Corrección de pruebas de imprenta,Corrección y edición profesional
+19.29,19,29,Corrección de ebooks y archivos digitales,Corrección y edición profesional
+19.30,19,30,Corrección asistida por herramientas,Corrección y edición profesional
+19.31,19,31,Cómo negociar cambios con el autor,Corrección y edición profesional
+19.32,19,32,"Tarifas, plazos y presupuesto del corrector",Corrección y edición profesional
+19.33,19,33,Contratos y condiciones de trabajo freelance,Corrección y edición profesional
+19.34,19,34,Errores graves: riesgos legales y de integridad,Corrección y edición profesional
+19.35,19,35,Simulador: corregir un manuscrito con errores sembrados,Corrección y edición profesional
+19.36,19,36,Proyecto: informe de edición completo,Corrección y edición profesional
+20.01,20,1,Anatomía del libro: partes y paratextos,Construcción integral de un libro
+20.02,20,2,De la idea al manuscrito final,Construcción integral de un libro
+20.03,20,3,Estructura de un libro de ficción,Construcción integral de un libro
+20.04,20,4,Estructura de un libro de no ficción,Construcción integral de un libro
+20.05,20,5,"Portada, contraportada y solapas",Construcción integral de un libro
+20.06,20,6,"Páginas preliminares: portada, legales, dedicatoria",Construcción integral de un libro
+20.07,20,7,"Índice, tabla de contenido y paginación",Construcción integral de un libro
+20.08,20,8,"Prólogo, introducción, epílogo y notas",Construcción integral de un libro
+20.09,20,9,"Bibliografía, glosario y apéndices",Construcción integral de un libro
+20.10,20,10,"Tamaño, formato y papel",Construcción integral de un libro
+20.11,20,11,"Maquetación: mancha, márgenes y retícula",Construcción integral de un libro
+20.12,20,12,Jerarquía tipográfica interior,Construcción integral de un libro
+20.13,20,13,"Ilustraciones, figuras y permisos",Construcción integral de un libro
+20.14,20,14,Diseño de cubierta,Construcción integral de un libro
+20.15,20,15,Cubierta: briefing con el diseñador,Construcción integral de un libro
+20.16,20,16,Pruebas de color y ploteado,Construcción integral de un libro
+20.17,20,17,Originales para imprenta: PDF/X,Construcción integral de un libro
+20.18,20,18,Archivos digitales: EPUB y PDF,Construcción integral de un libro
+20.19,20,19,Ficha del libro y metadatos,Construcción integral de un libro
+20.20,20,20,ISBN y depósito legal,Construcción integral de un libro
+20.21,20,21,Dossier de producción,Construcción integral de un libro
+20.22,20,22,Lista de verificación final antes de publicar,Construcción integral de un libro
+20.23,20,23,Proyecto: maqueta completa de un libro,Construcción integral de un libro
+21.01,21,1,Panorama de la industria editorial,Editorial tradicional y cargos
+21.02,21,2,"Tipos de editorial: grande, independiente, universitaria, institucional",Editorial tradicional y cargos
+21.03,21,3,Organigrama editorial,Editorial tradicional y cargos
+21.04,21,4,Editor/a y director/a editorial,Editorial tradicional y cargos
+21.05,21,5,Editor de adquisiciones y comité de lectura,Editorial tradicional y cargos
+21.06,21,6,Editor de producción y gestor de proyectos,Editorial tradicional y cargos
+21.07,21,7,Corrector y revisor,Editorial tradicional y cargos
+21.08,21,8,Diseñador/a editorial y maquetador/a,Editorial tradicional y cargos
+21.09,21,9,Ilustrador/a y portadista,Editorial tradicional y cargos
+21.10,21,10,Agente literario,Editorial tradicional y cargos
+21.11,21,11,Traductor/a literario,Editorial tradicional y cargos
+21.12,21,12,Responsable de derechos,Editorial tradicional y cargos
+21.13,21,13,Responsable de marketing y comunicación,Editorial tradicional y cargos
+21.14,21,14,Responsable de ventas y distribución,Editorial tradicional y cargos
+21.15,21,15,Prensa y relaciones públicas,Editorial tradicional y cargos
+21.16,21,16,Community manager editorial,Editorial tradicional y cargos
+21.17,21,17,Responsable de metadatos,Editorial tradicional y cargos
+21.18,21,18,Bibliotecario/a editorial y documentalista,Editorial tradicional y cargos
+21.19,21,19,Líneas y colecciones editoriales,Editorial tradicional y cargos
+21.20,21,20,Catálogo: planificación y rotación,Editorial tradicional y cargos
+21.21,21,21,Recepción de manuscritos y comité,Editorial tradicional y cargos
+21.22,21,22,Contrato de edición,Editorial tradicional y cargos
+21.23,21,23,"Anticipos, regalías y liquidaciones",Editorial tradicional y cargos
+21.24,21,24,Calendario de producción,Editorial tradicional y cargos
+21.25,21,25,Edición de colecciones y series,Editorial tradicional y cargos
+21.26,21,26,Edición de coediciones,Editorial tradicional y cargos
+21.27,21,27,Cultura de equipo y comunicación editorial,Editorial tradicional y cargos
+21.28,21,28,Proyecto: plan de colección editorial,Editorial tradicional y cargos
+22.01,22,1,El autor como profesional,Autor profesional y negocio
+22.02,22,2,Marca de autor y posicionamiento,Autor profesional y negocio
+22.03,22,3,"Plataforma de autor: sitio, boletín y redes",Autor profesional y negocio
+22.04,22,4,Propuesta de libro y carta a editoriales,Autor profesional y negocio
+22.05,22,5,Agentes: cómo buscarlos y qué ofrecen,Autor profesional y negocio
+22.06,22,6,Contratos: cláusulas clave,Autor profesional y negocio
+22.07,22,7,Derechos y licencias subsidiarias,Autor profesional y negocio
+22.08,22,8,"Ingresos del autor: regalías, becas, talleres, charlas",Autor profesional y negocio
+22.09,22,9,Fiscalidad del autor,Autor profesional y negocio
+22.10,22,10,Anticipos y flujo de caja,Autor profesional y negocio
+22.11,22,11,Gestión del tiempo creativo,Autor profesional y negocio
+22.12,22,12,"Ferias, festivales y presentaciones",Autor profesional y negocio
+22.13,22,13,Relación con lectores y comunidad,Autor profesional y negocio
+22.14,22,14,"Reseñas, prensa y reputación",Autor profesional y negocio
+22.15,22,15,Seudónimos y múltiples marcas,Autor profesional y negocio
+22.16,22,16,Escribir como oficio freelance,Autor profesional y negocio
+22.17,22,17,Crowdfunding y mecenazgo,Autor profesional y negocio
+22.18,22,18,Autor híbrido: tradicional y autopublicado,Autor profesional y negocio
+22.19,22,19,"Salud, hábitos y sostenibilidad del escritor",Autor profesional y negocio
+22.20,22,20,Plan de carrera a cinco años,Autor profesional y negocio
+23.01,23,1,Autopublicación: panorama y decisiones,Autopublicación y plataformas online
+23.02,23,2,"Amazon KDP: flujo, políticas, ventajas y desventajas",Autopublicación y plataformas online
+23.03,23,3,Kindle y ebook,Autopublicación y plataformas online
+23.04,23,4,Paperback y POD,Autopublicación y plataformas online
+23.05,23,5,Hardcover y POD,Autopublicación y plataformas online
+23.06,23,6,"ISBN, ASIN, sello y ediciones",Autopublicación y plataformas online
+23.07,23,7,"EPUB, PDF y archivos",Autopublicación y plataformas online
+23.08,23,8,Metadatos y descubribilidad,Autopublicación y plataformas online
+23.09,23,9,"Precio, impresión y regalías",Autopublicación y plataformas online
+23.10,23,10,KDP Select y exclusividad,Autopublicación y plataformas online
+23.11,23,11,IngramSpark,Autopublicación y plataformas online
+23.12,23,12,Draft2Digital,Autopublicación y plataformas online
+23.13,23,13,"Apple Books, Kobo y Google Play Books",Autopublicación y plataformas online
+23.14,23,14,"Smashwords, Streetlib y otros agregadores",Autopublicación y plataformas online
+23.15,23,15,Plataformas de lectura por suscripción,Autopublicación y plataformas online
+23.16,23,16,"Wattpad, Substack y publicación por entregas",Autopublicación y plataformas online
+23.17,23,17,POD versus tirada,Autopublicación y plataformas online
+23.18,23,18,Pruebas físicas y QA,Autopublicación y plataformas online
+23.19,23,19,Territorios e idiomas,Autopublicación y plataformas online
+23.20,23,20,Comparativa de plataformas,Autopublicación y plataformas online
+23.21,23,21,Distribución multicanal,Autopublicación y plataformas online
+23.22,23,22,Impuestos y retenciones en plataformas,Autopublicación y plataformas online
+23.23,23,23,"Reseñas, ranking y algoritmos",Autopublicación y plataformas online
+23.24,23,24,Auditoría prepublicación,Autopublicación y plataformas online
+23.25,23,25,Proyecto de autopublicación,Autopublicación y plataformas online
+24.01,24,1,Elegir herramientas: criterios y flujo de trabajo,Software y producción editorial
+24.02,24,2,Word y estilos,Software y producción editorial
+24.03,24,3,Google Docs,Software y producción editorial
+24.04,24,4,LibreOffice,Software y producción editorial
+24.05,24,5,Scrivener,Software y producción editorial
+24.06,24,6,Obsidian,Software y producción editorial
+24.07,24,7,Markdown,Software y producción editorial
+24.08,24,8,Pandoc y conversión de formatos,Software y producción editorial
+24.09,24,9,LaTeX,Software y producción editorial
+24.10,24,10,Control de versiones con Git para textos,Software y producción editorial
+24.11,24,11,Reedsy Studio,Software y producción editorial
+24.12,24,12,Atticus,Software y producción editorial
+24.13,24,13,Vellum y herramientas de maquetación sencillas,Software y producción editorial
+24.14,24,14,Adobe InDesign,Software y producción editorial
+24.15,24,15,Affinity Publisher,Software y producción editorial
+24.16,24,16,Scribus y alternativas libres,Software y producción editorial
+24.17,24,17,"Photoshop, GIMP y tratamiento de imagen",Software y producción editorial
+24.18,24,18,"Illustrator, Inkscape y vectores",Software y producción editorial
+24.19,24,19,Kindle Create,Software y producción editorial
+24.20,24,20,Sigil,Software y producción editorial
+24.21,24,21,Calibre,Software y producción editorial
+24.22,24,22,HTML/CSS para EPUB,Software y producción editorial
+24.23,24,23,"Automatización editorial: macros, scripts y plantillas",Software y producción editorial
+24.24,24,24,Sistemas de gestión editorial y DAM,Software y producción editorial
+24.25,24,25,"Gestión de proyectos editoriales: Notion, Trello, Airtable",Software y producción editorial
+24.26,24,26,Colaboración y control de cambios,Software y producción editorial
+24.27,24,27,QA digital,Software y producción editorial
+24.28,24,28,Copias de seguridad y gestión de archivos,Software y producción editorial
+24.29,24,29,Proyecto EPUB + PDF,Software y producción editorial
+25.01,25,1,Anatomía de la letra y familias tipográficas,"Tipografía, diseño y producción física"
+25.02,25,2,Clasificación tipográfica,"Tipografía, diseño y producción física"
+25.03,25,3,Legibilidad y lectura continua,"Tipografía, diseño y producción física"
+25.04,25,4,"Tipografía para texto, títulos y notas","Tipografía, diseño y producción física"
+25.05,25,5,"Espaciado: interletra, interlínea, justificación","Tipografía, diseño y producción física"
+25.06,25,6,"Retícula, mancha y márgenes","Tipografía, diseño y producción física"
+25.07,25,7,Jerarquías y estilos de párrafo,"Tipografía, diseño y producción física"
+25.08,25,8,"Cubierta: composición, color y lectura","Tipografía, diseño y producción física"
+25.09,25,9,"Color: RGB, CMYK y Pantone","Tipografía, diseño y producción física"
+25.10,25,10,"Resolución, formatos de imagen y PDF/X","Tipografía, diseño y producción física"
+25.11,25,11,"Papel: tipos, gramaje y volumen","Tipografía, diseño y producción física"
+25.12,25,12,Formatos y tamaños de libro,"Tipografía, diseño y producción física"
+25.13,25,13,"Encuadernación: rústica, tapa dura, cosido, hot-melt","Tipografía, diseño y producción física"
+25.14,25,14,"Acabados: laminado, barniz, estampado","Tipografía, diseño y producción física"
+25.15,25,15,"Offset, digital y tirada corta","Tipografía, diseño y producción física"
+25.16,25,16,Impresión bajo demanda,"Tipografía, diseño y producción física"
+25.17,25,17,"Preprensa: sangrado, trazado y troquel","Tipografía, diseño y producción física"
+25.18,25,18,Pruebas de color y pruebas de máquina,"Tipografía, diseño y producción física"
+25.19,25,19,Cálculo de costos de producción,"Tipografía, diseño y producción física"
+25.20,25,20,Cotización y trato con imprentas,"Tipografía, diseño y producción física"
+25.21,25,21,Autopsia de un libro físico defectuoso,"Tipografía, diseño y producción física"
+25.22,25,22,"Sostenibilidad: papel, tintas y logística","Tipografía, diseño y producción física"
+25.23,25,23,Libros accesibles impresos: braille y letra grande,"Tipografía, diseño y producción física"
+25.24,25,24,Proyecto: especificación técnica para imprenta,"Tipografía, diseño y producción física"
+26.01,26,1,Del libro físico al libro digital,"Digital publishing, EPUB y accesibilidad"
+26.02,26,2,EPUB: estructura y paquete,"Digital publishing, EPUB y accesibilidad"
+26.03,26,3,EPUB reflowable y fixed layout,"Digital publishing, EPUB y accesibilidad"
+26.04,26,4,CSS para ebooks y compatibilidad en lectores,"Digital publishing, EPUB y accesibilidad"
+26.05,26,5,"Navegación, tabla de contenido y landmarks","Digital publishing, EPUB y accesibilidad"
+26.06,26,6,"Imágenes, fuentes y multimedia en EPUB","Digital publishing, EPUB y accesibilidad"
+26.07,26,7,Validación con EPUBCheck,"Digital publishing, EPUB y accesibilidad"
+26.08,26,8,Ebooks en Kindle y conversión,"Digital publishing, EPUB y accesibilidad"
+26.09,26,9,PDF accesible,"Digital publishing, EPUB y accesibilidad"
+26.10,26,10,Accesibilidad: principios WCAG y EPUB Accessibility,"Digital publishing, EPUB y accesibilidad"
+26.11,26,11,Texto alternativo y descripciones de imágenes,"Digital publishing, EPUB y accesibilidad"
+26.12,26,12,Estructura semántica y orden de lectura,"Digital publishing, EPUB y accesibilidad"
+26.13,26,13,Lectores de pantalla y pruebas con usuarios,"Digital publishing, EPUB y accesibilidad"
+26.14,26,14,"Dislexia, baja visión y otras necesidades","Digital publishing, EPUB y accesibilidad"
+26.15,26,15,Metadatos de accesibilidad,"Digital publishing, EPUB y accesibilidad"
+26.16,26,16,Normativa de accesibilidad: European Accessibility Act y otras,"Digital publishing, EPUB y accesibilidad"
+26.17,26,17,Audiolibros accesibles y sincronización,"Digital publishing, EPUB y accesibilidad"
+26.18,26,18,Libros interactivos y enriquecidos,"Digital publishing, EPUB y accesibilidad"
+26.19,26,19,"DRM, marca de agua y protección","Digital publishing, EPUB y accesibilidad"
+26.20,26,20,Apps de lectura y plataformas de préstamo digital,"Digital publishing, EPUB y accesibilidad"
+26.21,26,21,Proyecto: EPUB3 accesible validado,"Digital publishing, EPUB y accesibilidad"
+26.22,26,22,Auditoría de accesibilidad de un libro existente,"Digital publishing, EPUB y accesibilidad"
+27.01,27,1,Qué son los metadatos y por qué importan,"Metadatos, identificadores y descubribilidad"
+27.02,27,2,"ISBN: estructura, asignación y errores","Metadatos, identificadores y descubribilidad"
+27.03,27,3,"ISSN, DOI, ORCID y otros identificadores","Metadatos, identificadores y descubribilidad"
+27.04,27,4,"ISNI, GTIN y códigos de barras","Metadatos, identificadores y descubribilidad"
+27.05,27,5,"Clasificaciones temáticas: BISAC, Thema, CDU, Dewey","Metadatos, identificadores y descubribilidad"
+27.06,27,6,ONIX para libros,"Metadatos, identificadores y descubribilidad"
+27.07,27,7,Registros MARC,"Metadatos, identificadores y descubribilidad"
+27.08,27,8,BIBFRAME y datos enlazados,"Metadatos, identificadores y descubribilidad"
+27.09,27,9,Dublin Core y esquemas simples,"Metadatos, identificadores y descubribilidad"
+27.10,27,10,Palabras clave y categorías en tiendas,"Metadatos, identificadores y descubribilidad"
+27.11,27,11,"Sinopsis, texto de ventas y SEO","Metadatos, identificadores y descubribilidad"
+27.12,27,12,Metadatos para plataformas de autopublicación,"Metadatos, identificadores y descubribilidad"
+27.13,27,13,Metadatos para librerías y distribuidores,"Metadatos, identificadores y descubribilidad"
+27.14,27,14,Metadatos para bibliotecas,"Metadatos, identificadores y descubribilidad"
+27.15,27,15,Calidad de metadatos y auditoría,"Metadatos, identificadores y descubribilidad"
+27.16,27,16,Metadatos de accesibilidad y de derechos,"Metadatos, identificadores y descubribilidad"
+27.17,27,17,Metadatos en EPUB y PDF,"Metadatos, identificadores y descubribilidad"
+27.18,27,18,Datos de autoridad y control de nombres,"Metadatos, identificadores y descubribilidad"
+27.19,27,19,Descubribilidad en buscadores y catálogos,"Metadatos, identificadores y descubribilidad"
+27.20,27,20,Gestión de metadatos a escala,"Metadatos, identificadores y descubribilidad"
+27.21,27,21,Proyecto: ficha de metadatos completa multicanal,"Metadatos, identificadores y descubribilidad"
+27.22,27,22,Simulador: corregir un feed ONIX defectuoso,"Metadatos, identificadores y descubribilidad"
+28.01,28,1,Ecosistema de la publicación científica,Publicación científica y editorial académica
+28.02,28,2,"Tipos de revistas, libros y actas",Publicación científica y editorial académica
+28.03,28,3,Revisión por pares: modelos y ética,Publicación científica y editorial académica
+28.04,28,4,"Acceso abierto: vías, licencias y políticas",Publicación científica y editorial académica
+28.05,28,5,Editorial universitaria y de investigación,Publicación científica y editorial académica
+28.06,28,6,Estructura de un artículo científico,Publicación científica y editorial académica
+28.07,28,7,Preparar un manuscrito para revisión,Publicación científica y editorial académica
+28.08,28,8,Cartas de respuesta a revisores,Publicación científica y editorial académica
+28.09,28,9,Gestión de revisiones y decisiones editoriales,Publicación científica y editorial académica
+28.10,28,10,Plataformas editoriales: OJS y otras,Publicación científica y editorial académica
+28.11,28,11,JATS XML: fundamentos,Publicación científica y editorial académica
+28.12,28,12,Flujo de producción con XML,Publicación científica y editorial académica
+28.13,28,13,"Citas, referencias y gestores bibliográficos",Publicación científica y editorial académica
+28.14,28,14,Estilos de referencia y normalización,Publicación científica y editorial académica
+28.15,28,15,"Figuras, tablas y datos suplementarios",Publicación científica y editorial académica
+28.16,28,16,Datos abiertos y reproducibilidad,Publicación científica y editorial académica
+28.17,28,17,"Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc",Publicación científica y editorial académica
+28.18,28,18,Indicadores bibliométricos y su crítica,Publicación científica y editorial académica
+28.19,28,19,"Integridad: plagio, fabricación y revistas depredadoras",Publicación científica y editorial académica
+28.20,28,20,Retractaciones y correcciones,Publicación científica y editorial académica
+28.21,28,21,Derechos de autor y licencias Creative Commons en ciencia,Publicación científica y editorial académica
+28.22,28,22,Repositorios institucionales,Publicación científica y editorial académica
+28.23,28,23,Preprints y ciencia abierta,Publicación científica y editorial académica
+28.24,28,24,"Libros académicos: propuesta, evaluación y producción",Publicación científica y editorial académica
+28.25,28,25,Edición de actas y volúmenes colectivos,Publicación científica y editorial académica
+28.26,28,26,Edición crítica y aparato filológico,Publicación científica y editorial académica
+28.27,28,27,Humanidades digitales y edición digital académica,Publicación científica y editorial académica
+28.28,28,28,Traducción científica,Publicación científica y editorial académica
+28.29,28,29,Comunicación científica y divulgación,Publicación científica y editorial académica
+28.30,28,30,Proyecto: dossier editorial de un artículo hasta su publicación,Publicación científica y editorial académica
+29.01,29,1,Qué es una publicación seriada,Revistas y publicaciones seriadas
+29.02,29,2,Línea editorial y consejo editorial,Revistas y publicaciones seriadas
+29.03,29,3,"Periodicidad, números y volúmenes",Revistas y publicaciones seriadas
+29.04,29,4,Convocatorias y calendarios,Revistas y publicaciones seriadas
+29.05,29,5,Gestión de colaboraciones y evaluación,Revistas y publicaciones seriadas
+29.06,29,6,Producción de un número,Revistas y publicaciones seriadas
+29.07,29,7,Diseño de revista,Revistas y publicaciones seriadas
+29.08,29,8,Revistas culturales y literarias,Revistas y publicaciones seriadas
+29.09,29,9,Newsletters y boletines,Revistas y publicaciones seriadas
+29.10,29,10,Fanzines y publicación independiente,Revistas y publicaciones seriadas
+29.11,29,11,"Financiamiento, suscripciones y publicidad",Revistas y publicaciones seriadas
+29.12,29,12,Indexación y visibilidad de revistas,Revistas y publicaciones seriadas
+29.13,29,13,Archivo y preservación de números anteriores,Revistas y publicaciones seriadas
+29.14,29,14,Proyecto: plan editorial de una revista,Revistas y publicaciones seriadas
+30.01,30,1,Qué es una biblioteca y qué hace,"Bibliotecología, catalogación y preservación"
+30.02,30,2,Tipos de bibliotecas y repositorios,"Bibliotecología, catalogación y preservación"
+30.03,30,3,Sistemas de clasificación: Dewey y CDU,"Bibliotecología, catalogación y preservación"
+30.04,30,4,Encabezamientos de materia y tesauros,"Bibliotecología, catalogación y preservación"
+30.05,30,5,Catalogación descriptiva: RDA e ISBD,"Bibliotecología, catalogación y preservación"
+30.06,30,6,Registros MARC en la práctica,"Bibliotecología, catalogación y preservación"
+30.07,30,7,Control de autoridades,"Bibliotecología, catalogación y preservación"
+30.08,30,8,Catálogos en línea (OPAC) y descubrimiento,"Bibliotecología, catalogación y preservación"
+30.09,30,9,"Colecciones: selección, desarrollo y expurgo","Bibliotecología, catalogación y preservación"
+30.10,30,10,"Préstamo, circulación y derechos de acceso","Bibliotecología, catalogación y preservación"
+30.11,30,11,Bibliotecas digitales y repositorios,"Bibliotecología, catalogación y preservación"
+30.12,30,12,Depósito legal y bibliotecas nacionales,"Bibliotecología, catalogación y preservación"
+30.13,30,13,Indexación de libros: índices analíticos,"Bibliotecología, catalogación y preservación"
+30.14,30,14,Indexación automática y asistida,"Bibliotecología, catalogación y preservación"
+30.15,30,15,Archivística básica para editoriales,"Bibliotecología, catalogación y preservación"
+30.16,30,16,Preservación física: conservación y restauración,"Bibliotecología, catalogación y preservación"
+30.17,30,17,"Preservación digital: formatos, migración y OAIS","Bibliotecología, catalogación y preservación"
+30.18,30,18,Persistencia de enlaces y URN,"Bibliotecología, catalogación y preservación"
+30.19,30,19,Gestión de fondos editoriales históricos,"Bibliotecología, catalogación y preservación"
+30.20,30,20,Bibliotecas escolares y fomento lector,"Bibliotecología, catalogación y preservación"
+30.21,30,21,Bibliotecas y editoriales: compras y licencias,"Bibliotecología, catalogación y preservación"
+30.22,30,22,Ética bibliotecaria: censura y libre acceso,"Bibliotecología, catalogación y preservación"
+30.23,30,23,Proyecto: catalogar una colección pequeña,"Bibliotecología, catalogación y preservación"
+30.24,30,24,Simulador: auditoría de un catálogo,"Bibliotecología, catalogación y preservación"
+31.01,31,1,Traducción literaria: panorama y oficio,"Localización, traducción e internacionalización"
+31.02,31,2,Traducir ficción,"Localización, traducción e internacionalización"
+31.03,31,3,Traducir no ficción y textos técnicos,"Localización, traducción e internacionalización"
+31.04,31,4,Revisión de traducción y cotejo,"Localización, traducción e internacionalización"
+31.05,31,5,Traducción y derechos: licencias y contratos,"Localización, traducción e internacionalización"
+31.06,31,6,Cómo vender derechos de traducción,"Localización, traducción e internacionalización"
+31.07,31,7,Ferias internacionales de derechos,"Localización, traducción e internacionalización"
+31.08,31,8,Localización de libros: más allá de traducir,"Localización, traducción e internacionalización"
+31.09,31,9,Tipografía multilingüe y codificación Unicode,"Localización, traducción e internacionalización"
+31.10,31,10,Escrituras de derecha a izquierda (RTL),"Localización, traducción e internacionalización"
+31.11,31,11,Escrituras CJK,"Localización, traducción e internacionalización"
+31.12,31,12,Idiomas con alfabetos no latinos,"Localización, traducción e internacionalización"
+31.13,31,13,Metadatos y precios internacionales,"Localización, traducción e internacionalización"
+31.14,31,14,Subtitulado y adaptación cultural,"Localización, traducción e internacionalización"
+31.15,31,15,Traducción asistida (TAO) y memorias de traducción,"Localización, traducción e internacionalización"
+31.16,31,16,Traducción con IA: límites y revisión humana,"Localización, traducción e internacionalización"
+31.17,31,17,Ética de la traducción: fidelidad y visibilidad del traductor,"Localización, traducción e internacionalización"
+31.18,31,18,Mercados y territorios editoriales,"Localización, traducción e internacionalización"
+31.19,31,19,Proyecto: dossier de localización,"Localización, traducción e internacionalización"
+31.20,31,20,Simulador: lanzar un título en tres idiomas,"Localización, traducción e internacionalización"
+32.01,32,1,IA y edición: panorama y vocabulario,IA aplicada al ecosistema editorial
+32.02,32,2,IA asistida vs generada,IA aplicada al ecosistema editorial
+32.03,32,3,Ideación con IA,IA aplicada al ecosistema editorial
+32.04,32,4,Investigación con IA,IA aplicada al ecosistema editorial
+32.05,32,5,Consistencia con IA,IA aplicada al ecosistema editorial
+32.06,32,6,Análisis semántico con IA,IA aplicada al ecosistema editorial
+32.07,32,7,Corrección asistida,IA aplicada al ecosistema editorial
+32.08,32,8,Edición asistida,IA aplicada al ecosistema editorial
+32.09,32,9,Alucinaciones y fact-checking,IA aplicada al ecosistema editorial
+32.10,32,10,Traducción + revisión humana,IA aplicada al ecosistema editorial
+32.11,32,11,Imagen y portada con IA,IA aplicada al ecosistema editorial
+32.12,32,12,Voz sintética,IA aplicada al ecosistema editorial
+32.13,32,13,Marketing con IA,IA aplicada al ecosistema editorial
+32.14,32,14,Agentes editoriales,IA aplicada al ecosistema editorial
+32.15,32,15,Pipeline multiagente + humano,IA aplicada al ecosistema editorial
+32.16,32,16,"Copyright, procedencia y privacidad",IA aplicada al ecosistema editorial
+32.17,32,17,Políticas de plataformas sobre IA,IA aplicada al ecosistema editorial
+32.18,32,18,Humano vs IA vs humano+IA,IA aplicada al ecosistema editorial
+32.19,32,19,Auditoría de obra asistida,IA aplicada al ecosistema editorial
+32.20,32,20,Sesgos y representación en modelos,IA aplicada al ecosistema editorial
+32.21,32,21,Datos de entrenamiento y licencias,IA aplicada al ecosistema editorial
+32.22,32,22,Detección de texto generado: límites,IA aplicada al ecosistema editorial
+32.23,32,23,Evaluación y métricas de calidad editorial con IA,IA aplicada al ecosistema editorial
+32.24,32,24,Seguridad y confidencialidad de manuscritos,IA aplicada al ecosistema editorial
+32.25,32,25,Registro de procedencia de intervenciones,IA aplicada al ecosistema editorial
+32.26,32,26,Proyecto humano+IA auditable,IA aplicada al ecosistema editorial
+33.01,33,1,Preguntas de investigación,Investigación y documentación
+33.02,33,2,"Tipos de fuente: primaria, secundaria, terciaria",Investigación y documentación
+33.03,33,3,Búsqueda en catálogos y bases de datos,Investigación y documentación
+33.04,33,4,Búsqueda avanzada y operadores,Investigación y documentación
+33.05,33,5,"Archivos, hemerotecas y fuentes orales",Investigación y documentación
+33.06,33,6,Evaluación de fuentes,Investigación y documentación
+33.07,33,7,Gestión de notas y bibliografía,Investigación y documentación
+33.08,33,8,Zotero y gestores de referencias,Investigación y documentación
+33.09,33,9,"Citas, paráfrasis y plagio",Investigación y documentación
+33.10,33,10,Verificación de datos y cifras,Investigación y documentación
+33.11,33,11,Documentación para novela histórica,Investigación y documentación
+33.12,33,12,Investigación para no ficción,Investigación y documentación
+33.13,33,13,Entrevistas como fuente,Investigación y documentación
+33.14,33,14,Derechos de uso de fuentes y archivos,Investigación y documentación
+33.15,33,15,Dossier de documentación,Investigación y documentación
+33.16,33,16,Trazabilidad: de la nota al texto final,Investigación y documentación
+33.17,33,17,Revisión sistemática y estado del arte,Investigación y documentación
+33.18,33,18,Proyecto: dossier de investigación para un libro,Investigación y documentación
+34.01,34,1,Cognición de la lectura,Psicología del lector
+34.02,34,2,"Atención, memoria y comprensión",Psicología del lector
+34.03,34,3,Emoción y empatía en la lectura,Psicología del lector
+34.04,34,4,Motivación y hábito lector,Psicología del lector
+34.05,34,5,Lectura infantil y desarrollo,Psicología del lector
+34.06,34,6,Lectura adolescente,Psicología del lector
+34.07,34,7,Lectura adulta y de por vida,Psicología del lector
+34.08,34,8,Neurodiversidad y lectura,Psicología del lector
+34.09,34,9,"Decisión de compra: portada, título y sinopsis",Psicología del lector
+34.10,34,10,"Gustos, identidad y comunidad lectora",Psicología del lector
+34.11,34,11,Lectura social: reseñas y recomendaciones,Psicología del lector
+34.12,34,12,Fatiga y abandono de lectura,Psicología del lector
+34.13,34,13,Lectura digital: atención y pantallas,Psicología del lector
+34.14,34,14,"Bibliotecas, escuela y mediación lectora",Psicología del lector
+34.15,34,15,Investigación de lectores y encuestas,Psicología del lector
+34.16,34,16,Perfil de lector: personas objetivo,Psicología del lector
+34.17,34,17,Pruebas con lectores y grupos de enfoque,Psicología del lector
+34.18,34,18,Proyecto: estudio de lector para un título,Psicología del lector
+35.01,35,1,Historia del audiolibro,Audiolibro y oralidad
+35.02,35,2,Mercado y plataformas de audiolibros,Audiolibro y oralidad
+35.03,35,3,Adaptar un texto para el oído,Audiolibro y oralidad
+35.04,35,4,"Narración: voz, interpretación y ritmo",Audiolibro y oralidad
+35.05,35,5,Dirigir una narración,Audiolibro y oralidad
+35.06,35,6,Guion de grabación y preparación del texto,Audiolibro y oralidad
+35.07,35,7,"Estudio, equipo y acústica",Audiolibro y oralidad
+35.08,35,8,"Grabación, edición y masterización",Audiolibro y oralidad
+35.09,35,9,Estándares técnicos de entrega (ACX y otros),Audiolibro y oralidad
+35.10,35,10,Metadatos y archivos de audio,Audiolibro y oralidad
+35.11,35,11,Podcast narrativo y ficción sonora,Audiolibro y oralidad
+35.12,35,12,Radioteatro y dramatización,Audiolibro y oralidad
+35.13,35,13,"Voces sintéticas: ventajas, riesgos y ética",Audiolibro y oralidad
+35.14,35,14,Derechos de audio y contratos con narradores,Audiolibro y oralidad
+35.15,35,15,Costos y modelos de negocio,Audiolibro y oralidad
+35.16,35,16,Accesibilidad en audio,Audiolibro y oralidad
+35.17,35,17,Marketing de audiolibros,Audiolibro y oralidad
+35.18,35,18,Proyecto: capítulo de audiolibro producido,Audiolibro y oralidad
+36.01,36,1,Derecho de autor: principios,Propiedad intelectual y derechos
+36.02,36,2,Derechos morales y patrimoniales,Propiedad intelectual y derechos
+36.03,36,3,"Obra, titularidad y obra por encargo",Propiedad intelectual y derechos
+36.04,36,4,Plazos de protección y dominio público,Propiedad intelectual y derechos
+36.05,36,5,"Excepciones y límites: cita, parodia, educación",Propiedad intelectual y derechos
+36.06,36,6,Contrato de edición: cláusulas,Propiedad intelectual y derechos
+36.07,36,7,"Cesión, licencia y reversión de derechos",Propiedad intelectual y derechos
+36.08,36,8,"Derechos subsidiarios: traducción, audio, adaptación",Propiedad intelectual y derechos
+36.09,36,9,Derechos audiovisuales y derivados,Propiedad intelectual y derechos
+36.10,36,10,"Copyright, copyleft y Creative Commons",Propiedad intelectual y derechos
+36.11,36,11,Registros de obra y depósito,Propiedad intelectual y derechos
+36.12,36,12,Gestión colectiva y sociedades de autores,Propiedad intelectual y derechos
+36.13,36,13,"Permisos de imágenes, textos y música",Propiedad intelectual y derechos
+36.14,36,14,"Plagio, apropiación e inspiración",Propiedad intelectual y derechos
+36.15,36,15,"Marcas, títulos y nombres",Propiedad intelectual y derechos
+36.16,36,16,Piratería y gestión de infracciones,Propiedad intelectual y derechos
+36.17,36,17,Derechos y plataformas digitales,Propiedad intelectual y derechos
+36.18,36,18,Derechos e inteligencia artificial,Propiedad intelectual y derechos
+36.19,36,19,Protección de datos de autores y lectores,Propiedad intelectual y derechos
+36.20,36,20,"Derecho a la información, difamación y privacidad",Propiedad intelectual y derechos
+36.21,36,21,Contratos modelo y negociación,Propiedad intelectual y derechos
+36.22,36,22,Proyecto: matriz de derechos de un título,Propiedad intelectual y derechos
+37.01,37,1,Modelo de negocio editorial,La editorial como empresa
+37.02,37,2,Plan editorial y de catálogo,La editorial como empresa
+37.03,37,3,Selección de títulos y análisis de viabilidad,La editorial como empresa
+37.04,37,4,Costos de producción de un libro,La editorial como empresa
+37.05,37,5,Precio de venta y márgenes,La editorial como empresa
+37.06,37,6,Punto de equilibrio y tirada,La editorial como empresa
+37.07,37,7,Flujo de caja editorial,La editorial como empresa
+37.08,37,8,Anticipos y regalías: impacto financiero,La editorial como empresa
+37.09,37,9,Presupuesto anual,La editorial como empresa
+37.10,37,10,Gestión de inventario y devoluciones,La editorial como empresa
+37.11,37,11,Impuestos y obligaciones legales,La editorial como empresa
+37.12,37,12,Financiamiento y fondos concursables,La editorial como empresa
+37.13,37,13,"Alianzas, coediciones y distribución",La editorial como empresa
+37.14,37,14,Contratación de freelancers y proveedores,La editorial como empresa
+37.15,37,15,Gestión de proyectos y equipos,La editorial como empresa
+37.16,37,16,Indicadores clave de una editorial (KPI),La editorial como empresa
+37.17,37,17,Gobernanza y toma de decisiones,La editorial como empresa
+37.18,37,18,Riesgo editorial y reputación,La editorial como empresa
+37.19,37,19,"Crisis: errores, retiradas y fe de erratas",La editorial como empresa
+37.20,37,20,Editorial independiente: casos y modelos,La editorial como empresa
+37.21,37,21,Emprender una microeditorial,La editorial como empresa
+37.22,37,22,Formación de equipos y cultura editorial,La editorial como empresa
+37.23,37,23,Plan de negocio editorial,La editorial como empresa
+37.24,37,24,Proyecto: plan de negocio de una editorial,La editorial como empresa
+38.01,38,1,El rol del gerente editorial: mandato y alcance,Dirección y gerencia editorial
+38.02,38,2,Estrategia editorial de tres a cinco años,Dirección y gerencia editorial
+38.03,38,3,Gestión de portafolio de títulos y colecciones,Dirección y gerencia editorial
+38.04,38,4,"Comité editorial: diseño, reglas y decisiones",Dirección y gerencia editorial
+38.05,38,5,Gestión de presupuestos y control de gestión,Dirección y gerencia editorial
+38.06,38,6,Liderazgo de equipos editoriales,Dirección y gerencia editorial
+38.07,38,7,"Contratación, onboarding y desarrollo de talento",Dirección y gerencia editorial
+38.08,38,8,Gestión de autores clave y relaciones de largo plazo,Dirección y gerencia editorial
+38.09,38,9,"Negociación con autores, agentes y distribuidores",Dirección y gerencia editorial
+38.10,38,10,"Gestión de proveedores: imprentas, diseño, traducción",Dirección y gerencia editorial
+38.11,38,11,Calendario maestro y gestión de capacidad,Dirección y gerencia editorial
+38.12,38,12,Gestión de riesgos editoriales y legales,Dirección y gerencia editorial
+38.13,38,13,Indicadores de gestión y tablero directivo,Dirección y gerencia editorial
+38.14,38,14,Transformación digital de la editorial,Dirección y gerencia editorial
+38.15,38,15,Gestión del cambio y comunicación interna,Dirección y gerencia editorial
+38.16,38,16,Gestión de crisis y reputación,Dirección y gerencia editorial
+38.17,38,17,Política de calidad editorial y procesos,Dirección y gerencia editorial
+38.18,38,18,Gobernanza de datos y metadatos en la organización,Dirección y gerencia editorial
+38.19,38,19,"Alianzas, coediciones y fusiones",Dirección y gerencia editorial
+38.20,38,20,"Sucesión, continuidad y gestión del conocimiento",Dirección y gerencia editorial
+38.21,38,21,Ética directiva y cumplimiento,Dirección y gerencia editorial
+38.22,38,22,Proyecto: plan de dirección editorial a 12 meses,Dirección y gerencia editorial
+39.01,39,1,Cadena del libro: autor a lector,"Cadena de suministro, distribución y ventas"
+39.02,39,2,Distribuidores y mayoristas,"Cadena de suministro, distribución y ventas"
+39.03,39,3,"Librerías: independientes, cadenas y online","Cadena de suministro, distribución y ventas"
+39.04,39,4,"Consignación, devolución y descuentos","Cadena de suministro, distribución y ventas"
+39.05,39,5,Logística y almacenaje,"Cadena de suministro, distribución y ventas"
+39.06,39,6,Ventas directas y suscripciones,"Cadena de suministro, distribución y ventas"
+39.07,39,7,Ventas institucionales y compras públicas,"Cadena de suministro, distribución y ventas"
+39.08,39,8,Ferias del libro y eventos,"Cadena de suministro, distribución y ventas"
+39.09,39,9,Exportación e importación de libros,"Cadena de suministro, distribución y ventas"
+39.10,39,10,Ebooks y distribución digital,"Cadena de suministro, distribución y ventas"
+39.11,39,11,Comercio electrónico y marketplace,"Cadena de suministro, distribución y ventas"
+39.12,39,12,Precios fijos y políticas de descuento,"Cadena de suministro, distribución y ventas"
+39.13,39,13,Gestión de stock y reimpresiones,"Cadena de suministro, distribución y ventas"
+39.14,39,14,Datos de ventas: fuentes y uso,"Cadena de suministro, distribución y ventas"
+39.15,39,15,Trazabilidad y sostenibilidad logística,"Cadena de suministro, distribución y ventas"
+39.16,39,16,Proyecto: plan de distribución de un título,"Cadena de suministro, distribución y ventas"
+40.01,40,1,Marketing editorial: principios,Marketing del libro y comunidad
+40.02,40,2,Público objetivo y posicionamiento,Marketing del libro y comunidad
+40.03,40,3,"Título, subtítulo y portada como marketing",Marketing del libro y comunidad
+40.04,40,4,"Sinopsis, solapas y textos de venta",Marketing del libro y comunidad
+40.05,40,5,Dossier de prensa y nota de prensa,Marketing del libro y comunidad
+40.06,40,6,Relaciones con medios y reseñistas,Marketing del libro y comunidad
+40.07,40,7,Lanzamiento: calendario y plan,Marketing del libro y comunidad
+40.08,40,8,Presentaciones y eventos,Marketing del libro y comunidad
+40.09,40,9,"Ferias, festivales y circuitos literarios",Marketing del libro y comunidad
+40.10,40,10,"Booktubers, bookstagram y booktok",Marketing del libro y comunidad
+40.11,40,11,Redes sociales para libros,Marketing del libro y comunidad
+40.12,40,12,Newsletter y marketing de correo,Marketing del libro y comunidad
+40.13,40,13,Sitio web y SEO,Marketing del libro y comunidad
+40.14,40,14,"Publicidad paga: Amazon Ads, Meta y otras",Marketing del libro y comunidad
+40.15,40,15,Reseñas y prelectores (ARC),Marketing del libro y comunidad
+40.16,40,16,Comunidad de lectores y clubes,Marketing del libro y comunidad
+40.17,40,17,Alianzas con librerías y bibliotecas,Marketing del libro y comunidad
+40.18,40,18,Premios y reconocimientos,Marketing del libro y comunidad
+40.19,40,19,Marketing de fondo y largo plazo,Marketing del libro y comunidad
+40.20,40,20,Marketing de no ficción y autoridad,Marketing del libro y comunidad
+40.21,40,21,Marketing de literatura infantil,Marketing del libro y comunidad
+40.22,40,22,Marketing de poesía y nichos,Marketing del libro y comunidad
+40.23,40,23,Merchandising y extensiones de marca,Marketing del libro y comunidad
+40.24,40,24,Ética del marketing: reseñas falsas y manipulación,Marketing del libro y comunidad
+40.25,40,25,Medición de campañas,Marketing del libro y comunidad
+40.26,40,26,Proyecto: plan de marketing de lanzamiento,Marketing del libro y comunidad
+41.01,41,1,"Orígenes: tablillas, rollos y papiros",Historia del libro y de la edición
+41.02,41,2,Códice y libro manuscrito,Historia del libro y de la edición
+41.03,41,3,"Scriptoria, copistas y bibliotecas medievales",Historia del libro y de la edición
+41.04,41,4,Papel y su difusión,Historia del libro y de la edición
+41.05,41,5,Gutenberg y la imprenta de tipos móviles,Historia del libro y de la edición
+41.06,41,6,Incunables y primeros impresores,Historia del libro y de la edición
+41.07,41,7,Edición renacentista y Aldo Manuzio,Historia del libro y de la edición
+41.08,41,8,"Libro, Reforma y censura",Historia del libro y de la edición
+41.09,41,9,Imprenta en América,Historia del libro y de la edición
+41.10,41,10,Del siglo XVIII al XIX: prensa y alfabetización,Historia del libro y de la edición
+41.11,41,11,Industrialización del libro,Historia del libro y de la edición
+41.12,41,12,Edición moderna: colecciones y bolsillo,Historia del libro y de la edición
+41.13,41,13,Editoriales latinoamericanas y chilenas: historia,Historia del libro y de la edición
+41.14,41,14,Edición en el siglo XX: grandes casas,Historia del libro y de la edición
+41.15,41,15,Libro de bolsillo y revolución del paperback,Historia del libro y de la edición
+41.16,41,16,Edición independiente y contracultura,Historia del libro y de la edición
+41.17,41,17,Edición digital y Kindle,Historia del libro y de la edición
+41.18,41,18,Autopublicación y plataformas,Historia del libro y de la edición
+41.19,41,19,Historia de la censura y del índice,Historia del libro y de la edición
+41.20,41,20,Historia de las bibliotecas,Historia del libro y de la edición
+41.21,41,21,Historia de los derechos de autor,Historia del libro y de la edición
+41.22,41,22,Futuro del libro: escenarios,Historia del libro y de la edición
+42.01,42,1,Fuentes de datos editoriales,"Datos, analítica y economía editorial"
+42.02,42,2,Indicadores de ventas y rotación,"Datos, analítica y economía editorial"
+42.03,42,3,Análisis de mercado del libro,"Datos, analítica y economía editorial"
+42.04,42,4,Estudios de lectura y hábitos,"Datos, analítica y economía editorial"
+42.05,42,5,Panel de control editorial,"Datos, analítica y economía editorial"
+42.06,42,6,Analítica de plataformas de autopublicación,"Datos, analítica y economía editorial"
+42.07,42,7,Analítica web y de campañas,"Datos, analítica y economía editorial"
+42.08,42,8,Hojas de cálculo para editores,"Datos, analítica y economía editorial"
+42.09,42,9,Visualización de datos editoriales,"Datos, analítica y economía editorial"
+42.10,42,10,Estadística básica para decisiones editoriales,"Datos, analítica y economía editorial"
+42.11,42,11,Pronóstico de ventas y de tirada,"Datos, analítica y economía editorial"
+42.12,42,12,Elasticidad de precios,"Datos, analítica y economía editorial"
+42.13,42,13,Análisis de catálogo y portafolio,"Datos, analítica y economía editorial"
+42.14,42,14,Economía de la industria del libro,"Datos, analítica y economía editorial"
+42.15,42,15,Economía del autor,"Datos, analítica y economía editorial"
+42.16,42,16,Economía de plataformas y algoritmos,"Datos, analítica y economía editorial"
+42.17,42,17,Ética y privacidad de datos,"Datos, analítica y economía editorial"
+42.18,42,18,Proyecto: informe de analítica de un catálogo,"Datos, analítica y economía editorial"
+43.01,43,1,Qué es la crítica literaria,Crítica y teoría literaria
+43.02,43,2,Teoría literaria: panorama,Crítica y teoría literaria
+43.03,43,3,Formalismo y estructuralismo,Crítica y teoría literaria
+43.04,43,4,Narratología,Crítica y teoría literaria
+43.05,43,5,Estilística y estilometría,Crítica y teoría literaria
+43.06,43,6,Hermenéutica y recepción,Crítica y teoría literaria
+43.07,43,7,Psicoanálisis y literatura,Crítica y teoría literaria
+43.08,43,8,Crítica marxista y sociología de la literatura,Crítica y teoría literaria
+43.09,43,9,Feminismo y estudios de género,Crítica y teoría literaria
+43.10,43,10,Estudios poscoloniales,Crítica y teoría literaria
+43.11,43,11,Ecocrítica,Crítica y teoría literaria
+43.12,43,12,Literatura comparada,Crítica y teoría literaria
+43.13,43,13,Intertextualidad y teoría del canon,Crítica y teoría literaria
+43.14,43,14,Lingüística de corpus,Crítica y teoría literaria
+43.15,43,15,"Retórica, argumentación y falacias",Crítica y teoría literaria
+43.16,43,16,Escribir una reseña,Crítica y teoría literaria
+43.17,43,17,Escribir un ensayo crítico,Crítica y teoría literaria
+43.18,43,18,Proyecto: lectura crítica de una obra con marco teórico,Crítica y teoría literaria
+44.01,44,1,"Adaptar no es copiar: fidelidad, transformación y medio","Adaptación, transmedia y narrativa multiformato"
+44.02,44,2,Del libro al cine: lenguaje audiovisual y núcleo dramático,"Adaptación, transmedia y narrativa multiformato"
+44.03,44,3,"Novela a largometraje: tratamiento, secuencias y guion","Adaptación, transmedia y narrativa multiformato"
+44.04,44,4,"Libro a serie: biblia, piloto, episodios y temporadas","Adaptación, transmedia y narrativa multiformato"
+44.05,44,5,"Libro a teatro: dramaturgia, actos, escena y espacio","Adaptación, transmedia y narrativa multiformato"
+44.06,44,6,"Libro a musical, animación y formatos híbridos","Adaptación, transmedia y narrativa multiformato"
+44.07,44,7,Libro a cómic y novela gráfica,"Adaptación, transmedia y narrativa multiformato"
+44.08,44,8,Libro a videojuego: narrativa interactiva y agencia,"Adaptación, transmedia y narrativa multiformato"
+44.09,44,9,Libro a podcast y ficción sonora,"Adaptación, transmedia y narrativa multiformato"
+44.10,44,10,"Novelización: cine, serie, juego o podcast hacia libro","Adaptación, transmedia y narrativa multiformato"
+44.11,44,11,"Transmedia: un universo, múltiples medios","Adaptación, transmedia y narrativa multiformato"
+44.12,44,12,"Derechos audiovisuales, opción, adaptación y derivados","Adaptación, transmedia y narrativa multiformato"
+44.13,44,13,"Industria y cargos de cine, TV, teatro y transmedia","Adaptación, transmedia y narrativa multiformato"
+44.14,44,14,"Guion: formato, escena y diálogo","Adaptación, transmedia y narrativa multiformato"
+44.15,44,15,Storyboard y lenguaje visual,"Adaptación, transmedia y narrativa multiformato"
+44.16,44,16,Adaptación y lengua: subtítulos y doblaje,"Adaptación, transmedia y narrativa multiformato"
+44.17,44,17,Adaptar un clásico: dominio público y reescrituras,"Adaptación, transmedia y narrativa multiformato"
+44.18,44,18,"Pitch de adaptación, dossier, tratamiento y paquete","Adaptación, transmedia y narrativa multiformato"
+44.19,44,19,Simulador: adaptar una misma obra a tres medios,"Adaptación, transmedia y narrativa multiformato"
+44.20,44,20,Proyecto: biblia transmedia de un universo,"Adaptación, transmedia y narrativa multiformato"
+45.01,45,1,Lenguaje audiovisual para escritores,"Guion, dramaturgia y escritura audiovisual"
+45.02,45,2,Formato de guion cinematográfico,"Guion, dramaturgia y escritura audiovisual"
+45.03,45,3,Estructura del largometraje,"Guion, dramaturgia y escritura audiovisual"
+45.04,45,4,"Escena, secuencia y transiciones visuales","Guion, dramaturgia y escritura audiovisual"
+45.05,45,5,Diálogo cinematográfico y subtexto,"Guion, dramaturgia y escritura audiovisual"
+45.06,45,6,Personaje y casting en el guion,"Guion, dramaturgia y escritura audiovisual"
+45.07,45,7,Guion de cortometraje,"Guion, dramaturgia y escritura audiovisual"
+45.08,45,8,Guion de series: biblia y arco de temporada,"Guion, dramaturgia y escritura audiovisual"
+45.09,45,9,Sala de guionistas y trabajo colaborativo,"Guion, dramaturgia y escritura audiovisual"
+45.10,45,10,Showrunner: rol y responsabilidades,"Guion, dramaturgia y escritura audiovisual"
+45.11,45,11,Guion de animación,"Guion, dramaturgia y escritura audiovisual"
+45.12,45,12,Guion documental,"Guion, dramaturgia y escritura audiovisual"
+45.13,45,13,Guion publicitario y de contenido corporativo,"Guion, dramaturgia y escritura audiovisual"
+45.14,45,14,Dramaturgia teatral: estructura y espacio,"Guion, dramaturgia y escritura audiovisual"
+45.15,45,15,Dramaturgia para el hecho escénico contemporáneo,"Guion, dramaturgia y escritura audiovisual"
+45.16,45,16,Guion radiofónico y audiodrama,"Guion, dramaturgia y escritura audiovisual"
+45.17,45,17,Guion de podcast narrativo,"Guion, dramaturgia y escritura audiovisual"
+45.18,45,18,Guion de cómic y novela gráfica,"Guion, dramaturgia y escritura audiovisual"
+45.19,45,19,Diseño narrativo de videojuegos,"Guion, dramaturgia y escritura audiovisual"
+45.20,45,20,"Narrativa interactiva: ramificación, estados y agencia","Guion, dramaturgia y escritura audiovisual"
+45.21,45,21,"Reescrituras, notas de producción y desarrollo","Guion, dramaturgia y escritura audiovisual"
+45.22,45,22,Registro y protección del guion,"Guion, dramaturgia y escritura audiovisual"
+45.23,45,23,"Pitch, logline y dossier de guion","Guion, dramaturgia y escritura audiovisual"
+45.24,45,24,Proyecto: guion de un cortometraje con carpeta de desarrollo,"Guion, dramaturgia y escritura audiovisual"
+46.01,46,1,Del texto a la puesta en escena,"Escena, pantalla y producción de obras"
+46.02,46,2,"Dirección teatral: concepto, ensayo y montaje","Escena, pantalla y producción de obras"
+46.03,46,3,Dirección de actores,"Escena, pantalla y producción de obras"
+46.04,46,4,"Actuación para teatro: voz, cuerpo y texto","Escena, pantalla y producción de obras"
+46.05,46,5,Actuación para cámara,"Escena, pantalla y producción de obras"
+46.06,46,6,Actuación de voz y doblaje,"Escena, pantalla y producción de obras"
+46.07,46,7,Lectura dramatizada y recital,"Escena, pantalla y producción de obras"
+46.08,46,8,Casting y audiciones,"Escena, pantalla y producción de obras"
+46.09,46,9,Dirección cinematográfica: decupaje y puesta en cámara,"Escena, pantalla y producción de obras"
+46.10,46,10,Dirección de fotografía y arte para adaptaciones,"Escena, pantalla y producción de obras"
+46.11,46,11,Montaje y postproducción,"Escena, pantalla y producción de obras"
+46.12,46,12,"Música, sonido y diseño sonoro","Escena, pantalla y producción de obras"
+46.13,46,13,Dirección de producción y plan de rodaje,"Escena, pantalla y producción de obras"
+46.14,46,14,Producción ejecutiva y financiamiento,"Escena, pantalla y producción de obras"
+46.15,46,15,Presupuestos audiovisuales y escénicos,"Escena, pantalla y producción de obras"
+46.16,46,16,"Fondos concursables, coproducción e incentivos","Escena, pantalla y producción de obras"
+46.17,46,17,"Contratos de actores, directores y equipo técnico","Escena, pantalla y producción de obras"
+46.18,46,18,Derechos musicales y de imagen en producción,"Escena, pantalla y producción de obras"
+46.19,46,19,"Seguros, seguridad y gestión de riesgos en rodaje y escena","Escena, pantalla y producción de obras"
+46.20,46,20,"Producción de teatro: sala, gira y público","Escena, pantalla y producción de obras"
+46.21,46,21,Producción de podcast y audiodrama,"Escena, pantalla y producción de obras"
+46.22,46,22,Producción de audiolibro dirigida,"Escena, pantalla y producción de obras"
+46.23,46,23,"Festivales, mercados y distribución audiovisual","Escena, pantalla y producción de obras"
+46.24,46,24,Plataformas de streaming y ventas de formato,"Escena, pantalla y producción de obras"
+46.25,46,25,Producción transmedia: coordinación de medios,"Escena, pantalla y producción de obras"
+46.26,46,26,Accesibilidad en escena y pantalla: subtítulos y audiodescripción,"Escena, pantalla y producción de obras"
+46.27,46,27,Ética en el set y la sala de ensayo,"Escena, pantalla y producción de obras"
+46.28,46,28,Proyecto: carpeta de producción de una adaptación,"Escena, pantalla y producción de obras"
+47.01,47,1,"Edición educativa: currículo, aula y evaluación","Edición educativa, técnica y especializada"
+47.02,47,2,Libros de texto: estructura y didáctica,"Edición educativa, técnica y especializada"
+47.03,47,3,Material para docentes y recursos digitales,"Edición educativa, técnica y especializada"
+47.04,47,4,Edición para lectura inicial y alfabetización,"Edición educativa, técnica y especializada"
+47.05,47,5,Edición técnica: manuales y documentación,"Edición educativa, técnica y especializada"
+47.06,47,6,Documentación de software y APIs,"Edición educativa, técnica y especializada"
+47.07,47,7,Edición jurídica y legislativa,"Edición educativa, técnica y especializada"
+47.08,47,8,Edición médica y sanitaria,"Edición educativa, técnica y especializada"
+47.09,47,9,Edición de libros de cocina y estilo de vida,"Edición educativa, técnica y especializada"
+47.10,47,10,"Edición de arte, catálogos y exposiciones","Edición educativa, técnica y especializada"
+47.11,47,11,Edición de libros de música y partituras,"Edición educativa, técnica y especializada"
+47.12,47,12,"Edición de mapas, atlas y cartografía","Edición educativa, técnica y especializada"
+47.13,47,13,Edición de diccionarios y obras de referencia,"Edición educativa, técnica y especializada"
+47.14,47,14,Edición de libros ilustrados y álbumes,"Edición educativa, técnica y especializada"
+47.15,47,15,Edición de libros para personas con discapacidad,"Edición educativa, técnica y especializada"
+47.16,47,16,Edición institucional y corporativa,"Edición educativa, técnica y especializada"
+47.17,47,17,Proyecto: manual técnico o texto educativo completo,"Edición educativa, técnica y especializada"
+48.01,48,1,Ética editorial: principios,"Ética, sostenibilidad y responsabilidad editorial"
+48.02,48,2,Integridad académica y autoría,"Ética, sostenibilidad y responsabilidad editorial"
+48.03,48,3,"Representación, diversidad e inclusión","Ética, sostenibilidad y responsabilidad editorial"
+48.04,48,4,Sensibilidad cultural y lectores sensibles,"Ética, sostenibilidad y responsabilidad editorial"
+48.05,48,5,"Censura, autocensura y libertad de expresión","Ética, sostenibilidad y responsabilidad editorial"
+48.06,48,6,Conflictos de interés,"Ética, sostenibilidad y responsabilidad editorial"
+48.07,48,7,Transparencia y trato con autores,"Ética, sostenibilidad y responsabilidad editorial"
+48.08,48,8,Transparencia en el uso de IA,"Ética, sostenibilidad y responsabilidad editorial"
+48.09,48,9,Sostenibilidad ambiental del libro,"Ética, sostenibilidad y responsabilidad editorial"
+48.10,48,10,Condiciones laborales en la cadena editorial,"Ética, sostenibilidad y responsabilidad editorial"
+48.11,48,11,Bibliodiversidad y pluralidad editorial,"Ética, sostenibilidad y responsabilidad editorial"
+48.12,48,12,Lenguas minoritarias y pueblos originarios en edición,"Ética, sostenibilidad y responsabilidad editorial"
+48.13,48,13,Gestión de errores y rectificación pública,"Ética, sostenibilidad y responsabilidad editorial"
+48.14,48,14,Política institucional de ética editorial,"Ética, sostenibilidad y responsabilidad editorial"
+49.01,49,1,Evaluación por competencias L0–L10,"Evaluación, portafolio y simuladores"
+49.02,49,2,Rúbricas de evidencia,"Evaluación, portafolio y simuladores"
+49.03,49,3,Portafolio profesional del editor,"Evaluación, portafolio y simuladores"
+49.04,49,4,Portafolio profesional del escritor,"Evaluación, portafolio y simuladores"
+49.05,49,5,Autoevaluación y coevaluación,"Evaluación, portafolio y simuladores"
+49.06,49,6,Registro de errores y mejora continua,"Evaluación, portafolio y simuladores"
+49.07,49,7,Simulador: dirigir una editorial por un año,"Evaluación, portafolio y simuladores"
+49.08,49,8,Simulador: crisis editorial,"Evaluación, portafolio y simuladores"
+49.09,49,9,Simulador: manuscrito problemático,"Evaluación, portafolio y simuladores"
+49.10,49,10,Simulador: lanzamiento de un libro,"Evaluación, portafolio y simuladores"
+49.11,49,11,Auditoría de proyecto editorial,"Evaluación, portafolio y simuladores"
+49.12,49,12,Certificación interna de competencias,"Evaluación, portafolio y simuladores"
+50.01,50,1,Mapa de carreras del sector del libro,"Carrera, innovación y proyecto final"
+50.02,50,2,Elegir una ruta de especialización,"Carrera, innovación y proyecto final"
+50.03,50,3,"Currículum, portafolio y presencia profesional","Carrera, innovación y proyecto final"
+50.04,50,4,Búsqueda de trabajo y freelance en edición,"Carrera, innovación y proyecto final"
+50.05,50,5,Redes profesionales y comunidades,"Carrera, innovación y proyecto final"
+50.06,50,6,Formación continua y certificaciones,"Carrera, innovación y proyecto final"
+50.07,50,7,"Tendencias: lectura, tecnología y mercados","Carrera, innovación y proyecto final"
+50.08,50,8,"Nuevos formatos: suscripción, serialización, audio, interactivo","Carrera, innovación y proyecto final"
+50.09,50,9,Innovación editorial y experimentación,"Carrera, innovación y proyecto final"
+50.10,50,10,Emprendimiento editorial,"Carrera, innovación y proyecto final"
+50.11,50,11,Liderazgo y gestión de equipos,"Carrera, innovación y proyecto final"
+50.12,50,12,Capstone: planificación del proyecto,"Carrera, innovación y proyecto final"
+50.13,50,13,"Capstone: manuscrito, versiones y fuentes","Carrera, innovación y proyecto final"
+50.14,50,14,Capstone: informe editorial y corrección,"Carrera, innovación y proyecto final"
+50.15,50,15,"Capstone: cubierta, interior, EPUB y PDF de impresión","Carrera, innovación y proyecto final"
+50.16,50,16,"Capstone: metadatos, ISBN modelado y costos","Carrera, innovación y proyecto final"
+50.17,50,17,"Capstone: contrato modelo, plan multicanal y marketing","Carrera, innovación y proyecto final"
+50.18,50,18,"Capstone: accesibilidad, declaración de IA y derechos","Carrera, innovación y proyecto final"
+50.19,50,19,"Capstone: analítica, preservación y presentación final","Carrera, innovación y proyecto final"

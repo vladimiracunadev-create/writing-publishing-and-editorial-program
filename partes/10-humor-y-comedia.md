@@ -67,20 +67,20 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0218 · Teorías del humor: incongruencia, superioridad, alivio](../classes/0218/README.md) | Cuadro que clasifica diez textos cómicos según la teoría que mejor los explica. | ✅ desarrollada |
-| 2 | [0219 · Tipos de humor: ironía, parodia, sátira, absurdo](../classes/0219/README.md) | Glosario ilustrado con un ejemplo propio y un ejemplo ajeno de cada tipo. | ✅ desarrollada |
-| 3 | [0220 · Timing, ritmo y economía cómica](../classes/0220/README.md) | Un mismo chiste en tres versiones, con la más breve justificada por escrito. | ✅ desarrollada |
-| 4 | [0221 · Estructura del chiste y del remate](../classes/0221/README.md) | Tres chistes propios con la preparación, el giro y el remate marcados. | ✅ desarrollada |
-| 5 | [0222 · Humor en la narrativa](../classes/0222/README.md) | Escena breve con un momento cómico y una nota que explica por qué sirve a la historia. | ✅ desarrollada |
-| 6 | [0223 · Comedia de situación y de personajes](../classes/0223/README.md) | Esquema de una escena con el malentendido o la obsesión que mueve la comedia. | ✅ desarrollada |
-| 7 | [0224 · Sátira política y social](../classes/0224/README.md) | Texto satírico breve con el blanco, la crítica y los hechos que lo sostienen. | ✅ desarrollada |
-| 8 | [0225 · Parodia y pastiche](../classes/0225/README.md) | Parodia y pastiche de un mismo modelo, con una nota sobre el uso lícito. | ✅ desarrollada |
-| 9 | [0226 · Humor gráfico y viñeta](../classes/0226/README.md) | Guion de tres viñetas con la distribución entre imagen y texto explicada. | ✅ desarrollada |
-| 10 | [0227 · Escribir monólogos y stand-up](../classes/0227/README.md) | Monólogo de tres minutos con guion y registro de una prueba ante público. | ✅ desarrollada |
-| 11 | [0228 · Límites, ética y daño en el humor](../classes/0228/README.md) | Lista de verificación ética aplicada a una pieza propia, con decisiones razonadas. | ✅ desarrollada |
-| 12 | [0229 · Humor y traducción](../classes/0229/README.md) | Traducción comentada de un fragmento cómico, con las decisiones justificadas. | ✅ desarrollada |
-| 13 | [0230 · Editar libros de humor](../classes/0230/README.md) | Informe de edición con cortes, reordenamientos y comentarios de dos lectores de prueba. | ✅ desarrollada |
-| 14 | [0231 · Proyecto: pieza cómica con análisis de mecanismos](../classes/0231/README.md) | Pieza cómica terminada, análisis de mecanismos y resultado de dos lecturas de prueba. | ✅ desarrollada |
+| 1 | [10.01 · Teorías del humor: incongruencia, superioridad, alivio](../classes/10/01/README.md) | Cuadro que clasifica diez textos cómicos según la teoría que mejor los explica. | ✅ desarrollada |
+| 2 | [10.02 · Tipos de humor: ironía, parodia, sátira, absurdo](../classes/10/02/README.md) | Glosario ilustrado con un ejemplo propio y un ejemplo ajeno de cada tipo. | ✅ desarrollada |
+| 3 | [10.03 · Timing, ritmo y economía cómica](../classes/10/03/README.md) | Un mismo chiste en tres versiones, con la más breve justificada por escrito. | ✅ desarrollada |
+| 4 | [10.04 · Estructura del chiste y del remate](../classes/10/04/README.md) | Tres chistes propios con la preparación, el giro y el remate marcados. | ✅ desarrollada |
+| 5 | [10.05 · Humor en la narrativa](../classes/10/05/README.md) | Escena breve con un momento cómico y una nota que explica por qué sirve a la historia. | ✅ desarrollada |
+| 6 | [10.06 · Comedia de situación y de personajes](../classes/10/06/README.md) | Esquema de una escena con el malentendido o la obsesión que mueve la comedia. | ✅ desarrollada |
+| 7 | [10.07 · Sátira política y social](../classes/10/07/README.md) | Texto satírico breve con el blanco, la crítica y los hechos que lo sostienen. | ✅ desarrollada |
+| 8 | [10.08 · Parodia y pastiche](../classes/10/08/README.md) | Parodia y pastiche de un mismo modelo, con una nota sobre el uso lícito. | ✅ desarrollada |
+| 9 | [10.09 · Humor gráfico y viñeta](../classes/10/09/README.md) | Guion de tres viñetas con la distribución entre imagen y texto explicada. | ✅ desarrollada |
+| 10 | [10.10 · Escribir monólogos y stand-up](../classes/10/10/README.md) | Monólogo de tres minutos con guion y registro de una prueba ante público. | ✅ desarrollada |
+| 11 | [10.11 · Límites, ética y daño en el humor](../classes/10/11/README.md) | Lista de verificación ética aplicada a una pieza propia, con decisiones razonadas. | ✅ desarrollada |
+| 12 | [10.12 · Humor y traducción](../classes/10/12/README.md) | Traducción comentada de un fragmento cómico, con las decisiones justificadas. | ✅ desarrollada |
+| 13 | [10.13 · Editar libros de humor](../classes/10/13/README.md) | Informe de edición con cortes, reordenamientos y comentarios de dos lectores de prueba. | ✅ desarrollada |
+| 14 | [10.14 · Proyecto: pieza cómica con análisis de mecanismos](../classes/10/14/README.md) | Pieza cómica terminada, análisis de mecanismos y resultado de dos lecturas de prueba. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
@@ -90,85 +90,85 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 Responde a la pregunta de por qué nos reímos. Presenta las tres familias clásicas: la incongruencia (algo no encaja con lo esperado), la superioridad (nos sentimos por encima de alguien) y el alivio (se descarga una tensión). Un ejemplo: un bibliotecario que pide silencio a gritos mezcla incongruencia y ligera superioridad. Cuesta aceptar que ninguna teoría lo explica todo; sirven como lentes, no como leyes. Aquí aprendes a elegir la lente adecuada para analizar un texto. Se conecta con Tipos de humor: ironía, parodia, sátira, absurdo, que baja la teoría a formas concretas, y con Límites, ética y daño en el humor, donde la superioridad se vuelve problema.
 
-**Evidencia:** Cuadro que clasifica diez textos cómicos según la teoría que mejor los explica. · [Abrir la clase →](../classes/0218/README.md)
+**Evidencia:** Cuadro que clasifica diez textos cómicos según la teoría que mejor los explica. · [Abrir la clase →](../classes/10/01/README.md)
 
 ### 02. Tipos de humor: ironía, parodia, sátira, absurdo
 
 Pregunta qué distingue unas formas cómicas de otras. La ironía dice una cosa para dar a entender otra; la parodia imita para exagerar; la sátira critica algo real mediante la burla; el absurdo rompe la lógica a propósito. Un ejemplo: elogiar un clima horrible con «qué día tan agradable» es ironía; reescribir un manual de instrucciones como si fuera un poema épico es parodia. Lo difícil es no confundirlas, porque suelen mezclarse. Se conecta con Sátira política y social y con Parodia y pastiche, que desarrollan cada una a fondo.
 
-**Evidencia:** Glosario ilustrado con un ejemplo propio y un ejemplo ajeno de cada tipo. · [Abrir la clase →](../classes/0219/README.md)
+**Evidencia:** Glosario ilustrado con un ejemplo propio y un ejemplo ajeno de cada tipo. · [Abrir la clase →](../classes/10/02/README.md)
 
 ### 03. Timing, ritmo y economía cómica
 
 Se ocupa de cuándo y cuánto decir. En un texto escrito, el timing se logra con la longitud de las frases, la puntuación y el lugar donde cae la palabra clave. Un ejemplo: «Tenía tres virtudes: era puntual, discreto y, según los vecinos, inexistente» funciona porque el golpe llega al final. Cuesta resistir la tentación de explicar la broma y de añadir adornos que la diluyen. Aquí practicas recortar hasta que cada palabra pague su lugar. Prepara Estructura del chiste y del remate y vuelve en Escribir monólogos y stand-up, donde el ritmo también es voz.
 
-**Evidencia:** Un mismo chiste en tres versiones, con la más breve justificada por escrito. · [Abrir la clase →](../classes/0220/README.md)
+**Evidencia:** Un mismo chiste en tres versiones, con la más breve justificada por escrito. · [Abrir la clase →](../classes/10/03/README.md)
 
 ### 04. Estructura del chiste y del remate
 
 Describe cómo se arma un chiste: una preparación que crea una expectativa, un remate que la rompe y, a veces, una vuelta final. Un ejemplo: preparas a la persona lectora para pensar que «el jefe» es una persona y el remate revela que es un gato. Lo que suele costar es esconder bien la información clave sin hacer trampa. Aprendes a señalar la preparación, el giro y el punto de quiebre, y a probar si el giro es justo. Se conecta con Timing, ritmo y economía cómica y con Humor en la narrativa, donde el chiste se integra en una historia.
 
-**Evidencia:** Tres chistes propios con la preparación, el giro y el remate marcados. · [Abrir la clase →](../classes/0221/README.md)
+**Evidencia:** Tres chistes propios con la preparación, el giro y el remate marcados. · [Abrir la clase →](../classes/10/04/README.md)
 
 ### 05. Humor en la narrativa
 
 Plantea cómo incluir humor dentro de un relato sin que parezca un parche. La comedia puede venir de la voz del narrador, de una situación o de un detalle del personaje. Un ejemplo: en una novela triste, una escena de velorio con una discusión absurda sobre el menú alivia sin traicionar el tono. Cuesta mantener el equilibrio para que el chiste no rompa la emoción. Aquí aprendes a decidir cuándo la risa ayuda a la historia. Se apoya en Narrativa, storytelling y personajes y abre paso a Comedia de situación y de personajes.
 
-**Evidencia:** Escena breve con un momento cómico y una nota que explica por qué sirve a la historia. · [Abrir la clase →](../classes/0222/README.md)
+**Evidencia:** Escena breve con un momento cómico y una nota que explica por qué sirve a la historia. · [Abrir la clase →](../classes/10/05/README.md)
 
 ### 06. Comedia de situación y de personajes
 
 Distingue dos fuentes de risa: la situación (un malentendido, un enredo, una trampa de la que no se puede salir) y el personaje (una manía, una obsesión, una contradicción). Un ejemplo: una persona que se jacta de ser puntual y llega tarde a su propia boda genera comedia de personaje; dos personas que creen hablar del mismo asunto, y hablan de cosas distintas, generan comedia de situación. Lo difícil es mantener la lógica interna del enredo. Se conecta con Humor en la narrativa y con Guion, dramaturgia y escritura audiovisual.
 
-**Evidencia:** Esquema de una escena con el malentendido o la obsesión que mueve la comedia. · [Abrir la clase →](../classes/0223/README.md)
+**Evidencia:** Esquema de una escena con el malentendido o la obsesión que mueve la comedia. · [Abrir la clase →](../classes/10/06/README.md)
 
 ### 07. Sátira política y social
 
 Trata de usar la burla para criticar el poder y las costumbres. La sátira necesita un blanco claro y una posición reconocible; si no, se queda en simple insulto. Un ejemplo: un falso comunicado oficial que explica con tono solemne por qué un servicio público dejó de funcionar. Lo que cuesta es evitar la caricatura fácil y no atacar a quien no tiene poder. Aprendes a escoger el blanco, a documentarte bien y a prever las consecuencias. Se conecta con Tipos de humor: ironía, parodia, sátira, absurdo y con Límites, ética y daño en el humor.
 
-**Evidencia:** Texto satírico breve con el blanco, la crítica y los hechos que lo sostienen. · [Abrir la clase →](../classes/0224/README.md)
+**Evidencia:** Texto satírico breve con el blanco, la crítica y los hechos que lo sostienen. · [Abrir la clase →](../classes/10/07/README.md)
 
 ### 08. Parodia y pastiche
 
 Explica dos formas de imitar. La parodia exagera un original para burlarse o comentar; el pastiche imita el estilo sin necesariamente burlarse, a veces como homenaje. Un ejemplo: escribir una receta de cocina con el tono de una novela negra es parodia; un cuento nuevo con la voz de un autor clásico es pastiche. Lo difícil es conocer tan bien el modelo que se pueda desmontar. Aquí también se toca el límite del plagio y la cita. Se conecta con Tipos de humor: ironía, parodia, sátira, absurdo y con Propiedad intelectual y derechos.
 
-**Evidencia:** Parodia y pastiche de un mismo modelo, con una nota sobre el uso lícito. · [Abrir la clase →](../classes/0225/README.md)
+**Evidencia:** Parodia y pastiche de un mismo modelo, con una nota sobre el uso lícito. · [Abrir la clase →](../classes/10/08/README.md)
 
 ### 09. Humor gráfico y viñeta
 
 Se centra en el humor que combina imagen y texto. La viñeta tiene muy poco espacio, así que cada elemento cuenta: el dibujo, el pie de texto, el silencio. Un ejemplo: una viñeta de una oficina donde el pie contradice lo que muestra el dibujo. Cuesta decidir qué dice la imagen y qué dice la palabra para no repetirse. Aprendes a escribir guiones de viñeta y a trabajar con una persona ilustradora. Se conecta con Estructura del chiste y del remate y con el trabajo de diseño de Tipografía, diseño y producción física.
 
-**Evidencia:** Guion de tres viñetas con la distribución entre imagen y texto explicada. · [Abrir la clase →](../classes/0226/README.md)
+**Evidencia:** Guion de tres viñetas con la distribución entre imagen y texto explicada. · [Abrir la clase →](../classes/10/09/README.md)
 
 ### 10. Escribir monólogos y stand-up
 
 Trata de escribir humor pensado para decirse en voz alta ante un público. El monólogo se apoya en la voz personal, en la repetición y en la reacción del público. Un ejemplo: un relato sobre una mudanza desastrosa con retornos al mismo detalle absurdo. Lo difícil es que lo escrito suene hablado y que aguante pausas. Se aprende a medir tiempos, a probar frente a gente y a reescribir con lo aprendido. Se conecta con Timing, ritmo y economía cómica y con Oratoria y entrevista.
 
-**Evidencia:** Monólogo de tres minutos con guion y registro de una prueba ante público. · [Abrir la clase →](../classes/0227/README.md)
+**Evidencia:** Monólogo de tres minutos con guion y registro de una prueba ante público. · [Abrir la clase →](../classes/10/10/README.md)
 
 ### 11. Límites, ética y daño en el humor
 
 Plantea hasta dónde puede llegar el humor y a quién puede lastimar. No hay una regla única: depende del contexto, del público, de quién habla y de a quién apunta el chiste. Un ejemplo: una burla sobre el poder y una burla sobre un grupo vulnerable no son equivalentes aunque usen el mismo recurso. Lo difícil es separar la incomodidad útil del daño real. Aquí aprendes a hacerte preguntas antes de publicar. No es asesoría legal. Se conecta con Sátira política y social y con Ética, sostenibilidad y responsabilidad editorial.
 
-**Evidencia:** Lista de verificación ética aplicada a una pieza propia, con decisiones razonadas. · [Abrir la clase →](../classes/0228/README.md)
+**Evidencia:** Lista de verificación ética aplicada a una pieza propia, con decisiones razonadas. · [Abrir la clase →](../classes/10/11/README.md)
 
 ### 12. Humor y traducción
 
 Aborda por qué el humor es de lo más difícil de traducir. Los juegos de palabras, las referencias locales y el ritmo dependen de la lengua. Un ejemplo: un calambur que solo funciona por el sonido de dos palabras en el idioma original. La persona traductora debe decidir entre fidelidad al sentido o fidelidad al efecto, y casi siempre elige el efecto. Aprendes a identificar qué se puede conservar y qué hay que recrear. Se conecta con Localización, traducción e internacionalización y con Editar libros de humor.
 
-**Evidencia:** Traducción comentada de un fragmento cómico, con las decisiones justificadas. · [Abrir la clase →](../classes/0229/README.md)
+**Evidencia:** Traducción comentada de un fragmento cómico, con las decisiones justificadas. · [Abrir la clase →](../classes/10/12/README.md)
 
 ### 13. Editar libros de humor
 
 Explica cómo se edita un libro cuyo objetivo es hacer reír. La persona editora lee con un oído distinto: busca el ritmo, quita explicaciones, detecta chistes repetidos y cuida que el tono se sostenga. Un ejemplo: un libro de columnas cómicas cansa si todas usan el mismo truco; conviene alternar. Cuesta ser honesto cuando algo ya no hace gracia por haberlo leído diez veces. Se aprende a usar lectores de prueba. Se conecta con Corrección y edición profesional y con Humor y traducción.
 
-**Evidencia:** Informe de edición con cortes, reordenamientos y comentarios de dos lectores de prueba. · [Abrir la clase →](../classes/0230/README.md)
+**Evidencia:** Informe de edición con cortes, reordenamientos y comentarios de dos lectores de prueba. · [Abrir la clase →](../classes/10/13/README.md)
 
 ### 14. Proyecto: pieza cómica con análisis de mecanismos
 
 Integra todo el bloque. Entregas una pieza cómica original (texto breve, de unas 600 a 1500 palabras, viñetas o monólogo) y un análisis donde nombras los mecanismos que usa: la teoría, el tipo de humor, el timing y el remate. El criterio de aceptación es que cada mecanismo señalado se pueda ver en el texto y que al menos dos lectores hayan probado la pieza. Debe incluir una nota ética sobre el público y los límites. Reúne lo visto en todas las clases anteriores.
 
-**Evidencia:** Pieza cómica terminada, análisis de mecanismos y resultado de dos lecturas de prueba. · [Abrir la clase →](../classes/0231/README.md)
+**Evidencia:** Pieza cómica terminada, análisis de mecanismos y resultado de dos lecturas de prueba. · [Abrir la clase →](../classes/10/14/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

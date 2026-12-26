@@ -58,8 +58,8 @@ El bloque tiene **36 clases** en **4 fases**. La figura muestra cada fase y el r
 flowchart LR
   F0["Niveles de edición e informes<br/>clases 1–11"]
   F1["Método, herramientas y norma<br/>clases 12–22"]
-  F2["Textos con necesidades propias<br/>clases 23–27"]
-  F3["Relación con el autor, oficio y práctica<br/>clases 28–36"]
+  F2["Textos, pruebas y soportes<br/>clases 23–30"]
+  F3["Relación con el autor, oficio y práctica<br/>clases 31–36"]
   F0 --> F1 --> F2 --> F3
 ```
 
@@ -67,42 +67,42 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0399 · Qué es editar: tipos de edición](../classes/0399/README.md) | Un esquema propio de niveles de edición con ejemplos tomados de un texto real. | ✅ desarrollada |
-| 2 | [0400 · Edición de desarrollo](../classes/0400/README.md) | Una nota de desarrollo de una página con diagnóstico del proyecto y tres propuestas. | ✅ desarrollada |
-| 3 | [0401 · Edición de estructura](../classes/0401/README.md) | Un mapa de capítulos con la propuesta de reordenación justificada. | ✅ desarrollada |
-| 4 | [0402 · Edición de línea](../classes/0402/README.md) | Un fragmento de cinco páginas editado con cambios visibles y criterio anotado. | ✅ desarrollada |
-| 5 | [0403 · Corrección de estilo](../classes/0403/README.md) | Un texto corregido con lista de decisiones de estilo y su justificación. | ✅ desarrollada |
-| 6 | [0404 · Corrección ortotipográfica](../classes/0404/README.md) | Un texto con ortografía y tipografía corregidas y un listado de dudas resueltas con fuente. | ✅ desarrollada |
-| 7 | [0405 · Corrección de pruebas](../classes/0405/README.md) | Una prueba marcada con erratas, cada una con su símbolo y página. | ✅ desarrollada |
-| 8 | [0406 · Cotejo y lectura de confrontación](../classes/0406/README.md) | Un informe de cotejo con las diferencias halladas entre dos versiones de un texto. | ✅ desarrollada |
-| 9 | [0407 · Lectura beta y lectura de dictamen](../classes/0407/README.md) | Una guía de preguntas para lectores beta y un dictamen breve de un texto. | ✅ desarrollada |
-| 10 | [0408 · Informe de lectura editorial](../classes/0408/README.md) | Un informe de lectura de un original con resumen, valoración y recomendación. | ✅ desarrollada |
-| 11 | [0409 · Informe de edición para el autor](../classes/0409/README.md) | Un informe de edición de tres a cinco páginas con problemas priorizados y ejemplos. | ✅ desarrollada |
-| 12 | [0410 · Marcas de corrección y símbolos](../classes/0410/README.md) | Una hoja de símbolos propia y una página corregida usándolos. | ✅ desarrollada |
-| 13 | [0411 · Corrección sobre papel y en pantalla](../classes/0411/README.md) | Una comparación de errores hallados en papel y en pantalla sobre el mismo texto. | ✅ desarrollada |
-| 14 | [0412 · Control de cambios en Word y Google Docs](../classes/0412/README.md) | Un documento con cambios y comentarios, y una versión limpia derivada. | ✅ desarrollada |
-| 15 | [0413 · Consistencia: nombres, cronología, datos](../classes/0413/README.md) | Una tabla de consistencia con personajes, fechas y datos, y las incoherencias halladas. | ✅ desarrollada |
-| 16 | [0414 · Verificación de datos y citas](../classes/0414/README.md) | Una lista de datos verificados con su fuente y los pendientes marcados. | ✅ desarrollada |
-| 17 | [0415 · Uso de la hoja de estilo editorial](../classes/0415/README.md) | Una hoja de estilo de dos páginas aplicada a un texto concreto. | ✅ desarrollada |
-| 18 | [0416 · Diccionarios y recursos de consulta del corrector](../classes/0416/README.md) | Una lista de recursos propios con uso recomendado y tres dudas resueltas con fuente. | ✅ desarrollada |
-| 19 | [0417 · Normas de la RAE y consultas lingüísticas](../classes/0417/README.md) | Un registro de diez consultas lingüísticas con respuesta, fuente y fecha. | ✅ desarrollada |
-| 20 | [0418 · Tipografía para correctores: comillas, rayas, espacios](../classes/0418/README.md) | Una guía personal de signos con ejemplos y una página corregida con ella. | ✅ desarrollada |
-| 21 | [0419 · Corrección de notas, bibliografía e índices](../classes/0419/README.md) | Un cotejo de llamadas, notas y bibliografía de un capítulo con incidencias. | ✅ desarrollada |
-| 22 | [0420 · Corrección de tablas, listas y elementos gráficos](../classes/0420/README.md) | Una revisión de tablas, listas y figuras con referencias cruzadas verificadas. | ✅ desarrollada |
-| 23 | [0421 · Corrección de poesía y teatro](../classes/0421/README.md) | Un poema y una escena teatral corregidos con criterios anotados de qué se respeta. | ✅ desarrollada |
-| 24 | [0422 · Corrección de literatura infantil](../classes/0422/README.md) | Un texto infantil corregido con nota sobre vocabulario, ritmo y relación con imágenes. | ✅ desarrollada |
-| 25 | [0423 · Corrección de textos técnicos](../classes/0423/README.md) | Un glosario de términos y unidades de un texto técnico y su corrección aplicada. | ✅ desarrollada |
-| 26 | [0424 · Corrección de traducciones](../classes/0424/README.md) | Una traducción revisada con calcos señalados y propuestas consultadas con el traductor. | ✅ desarrollada |
-| 27 | [0425 · Corrección en lengua inclusiva y sensible](../classes/0425/README.md) | Una nota de criterios de lenguaje con ejemplos revisados y el acuerdo con el autor. | ✅ desarrollada |
-| 28 | [0426 · Cómo negociar cambios con el autor](../classes/0426/README.md) | Un guion de conversación con el autor y registro de acuerdos sobre cambios discutidos. | ✅ desarrollada |
-| 29 | [0427 · Tarifas, plazos y presupuesto del corrector](../classes/0427/README.md) | Un presupuesto modelo con método de estimación y plazos, a partir de una muestra. | ✅ desarrollada |
-| 30 | [0428 · Contratos y condiciones de trabajo freelance](../classes/0428/README.md) | Un modelo de acuerdo de servicio con cláusulas explicadas, para revisión legal posterior. | ✅ desarrollada |
-| 31 | [0429 · Corrección de pruebas de imprenta](../classes/0429/README.md) | Una lista de comprobación de prueba de imprenta aplicada a un pliego de ejemplo. | ✅ desarrollada |
-| 32 | [0430 · Corrección de ebooks y archivos digitales](../classes/0430/README.md) | Un informe de revisión de un EPUB con enlaces, índice y renderizado comprobados. | ✅ desarrollada |
-| 33 | [0431 · Corrección asistida por herramientas](../classes/0431/README.md) | Una comparación de lo detectado por herramientas y por revisión humana en un mismo texto. | ✅ desarrollada |
-| 34 | [0432 · Errores graves: riesgos legales y de integridad](../classes/0432/README.md) | Un cuadro de riesgos con ejemplos, señales de alerta y a quién consultar en cada caso. | ✅ desarrollada |
-| 35 | [0433 · Simulador: corregir un manuscrito con errores sembrados](../classes/0433/README.md) | Manuscrito corregido, registro de errores clasificados y autoevaluación del porcentaje hallado. | ✅ desarrollada |
-| 36 | [0434 · Proyecto: informe de edición completo](../classes/0434/README.md) | Paquete completo: informe, texto corregido, hoja de estilo y verificación de datos. | ✅ desarrollada |
+| 1 | [19.01 · Qué es editar: tipos de edición](../classes/19/01/README.md) | Un esquema propio de niveles de edición con ejemplos tomados de un texto real. | ✅ desarrollada |
+| 2 | [19.02 · Edición de desarrollo](../classes/19/02/README.md) | Una nota de desarrollo de una página con diagnóstico del proyecto y tres propuestas. | ✅ desarrollada |
+| 3 | [19.03 · Edición de estructura](../classes/19/03/README.md) | Un mapa de capítulos con la propuesta de reordenación justificada. | ✅ desarrollada |
+| 4 | [19.04 · Edición de línea](../classes/19/04/README.md) | Un fragmento de cinco páginas editado con cambios visibles y criterio anotado. | ✅ desarrollada |
+| 5 | [19.05 · Corrección de estilo](../classes/19/05/README.md) | Un texto corregido con lista de decisiones de estilo y su justificación. | ✅ desarrollada |
+| 6 | [19.06 · Corrección ortotipográfica](../classes/19/06/README.md) | Un texto con ortografía y tipografía corregidas y un listado de dudas resueltas con fuente. | ✅ desarrollada |
+| 7 | [19.07 · Corrección de pruebas](../classes/19/07/README.md) | Una prueba marcada con erratas, cada una con su símbolo y página. | ✅ desarrollada |
+| 8 | [19.08 · Cotejo y lectura de confrontación](../classes/19/08/README.md) | Un informe de cotejo con las diferencias halladas entre dos versiones de un texto. | ✅ desarrollada |
+| 9 | [19.09 · Lectura beta y lectura de dictamen](../classes/19/09/README.md) | Una guía de preguntas para lectores beta y un dictamen breve de un texto. | ✅ desarrollada |
+| 10 | [19.10 · Informe de lectura editorial](../classes/19/10/README.md) | Un informe de lectura de un original con resumen, valoración y recomendación. | ✅ desarrollada |
+| 11 | [19.11 · Informe de edición para el autor](../classes/19/11/README.md) | Un informe de edición de tres a cinco páginas con problemas priorizados y ejemplos. | ✅ desarrollada |
+| 12 | [19.12 · Marcas de corrección y símbolos](../classes/19/12/README.md) | Una hoja de símbolos propia y una página corregida usándolos. | ✅ desarrollada |
+| 13 | [19.13 · Corrección sobre papel y en pantalla](../classes/19/13/README.md) | Una comparación de errores hallados en papel y en pantalla sobre el mismo texto. | ✅ desarrollada |
+| 14 | [19.14 · Control de cambios en Word y Google Docs](../classes/19/14/README.md) | Un documento con cambios y comentarios, y una versión limpia derivada. | ✅ desarrollada |
+| 15 | [19.15 · Consistencia: nombres, cronología, datos](../classes/19/15/README.md) | Una tabla de consistencia con personajes, fechas y datos, y las incoherencias halladas. | ✅ desarrollada |
+| 16 | [19.16 · Verificación de datos y citas](../classes/19/16/README.md) | Una lista de datos verificados con su fuente y los pendientes marcados. | ✅ desarrollada |
+| 17 | [19.17 · Uso de la hoja de estilo editorial](../classes/19/17/README.md) | Una hoja de estilo de dos páginas aplicada a un texto concreto. | ✅ desarrollada |
+| 18 | [19.18 · Diccionarios y recursos de consulta del corrector](../classes/19/18/README.md) | Una lista de recursos propios con uso recomendado y tres dudas resueltas con fuente. | ✅ desarrollada |
+| 19 | [19.19 · Normas de la RAE y consultas lingüísticas](../classes/19/19/README.md) | Un registro de diez consultas lingüísticas con respuesta, fuente y fecha. | ✅ desarrollada |
+| 20 | [19.20 · Tipografía para correctores: comillas, rayas, espacios](../classes/19/20/README.md) | Una guía personal de signos con ejemplos y una página corregida con ella. | ✅ desarrollada |
+| 21 | [19.21 · Corrección de notas, bibliografía e índices](../classes/19/21/README.md) | Un cotejo de llamadas, notas y bibliografía de un capítulo con incidencias. | ✅ desarrollada |
+| 22 | [19.22 · Corrección de tablas, listas y elementos gráficos](../classes/19/22/README.md) | Una revisión de tablas, listas y figuras con referencias cruzadas verificadas. | ✅ desarrollada |
+| 23 | [19.23 · Corrección de poesía y teatro](../classes/19/23/README.md) | Un poema y una escena teatral corregidos con criterios anotados de qué se respeta. | ✅ desarrollada |
+| 24 | [19.24 · Corrección de literatura infantil](../classes/19/24/README.md) | Un texto infantil corregido con nota sobre vocabulario, ritmo y relación con imágenes. | ✅ desarrollada |
+| 25 | [19.25 · Corrección de textos técnicos](../classes/19/25/README.md) | Un glosario de términos y unidades de un texto técnico y su corrección aplicada. | ✅ desarrollada |
+| 26 | [19.26 · Corrección de traducciones](../classes/19/26/README.md) | Una traducción revisada con calcos señalados y propuestas consultadas con el traductor. | ✅ desarrollada |
+| 27 | [19.27 · Corrección en lengua inclusiva y sensible](../classes/19/27/README.md) | Una nota de criterios de lenguaje con ejemplos revisados y el acuerdo con el autor. | ✅ desarrollada |
+| 28 | [19.28 · Corrección de pruebas de imprenta](../classes/19/28/README.md) | Una lista de comprobación de prueba de imprenta aplicada a un pliego de ejemplo. | ✅ desarrollada |
+| 29 | [19.29 · Corrección de ebooks y archivos digitales](../classes/19/29/README.md) | Un informe de revisión de un EPUB con enlaces, índice y renderizado comprobados. | ✅ desarrollada |
+| 30 | [19.30 · Corrección asistida por herramientas](../classes/19/30/README.md) | Una comparación de lo detectado por herramientas y por revisión humana en un mismo texto. | ✅ desarrollada |
+| 31 | [19.31 · Cómo negociar cambios con el autor](../classes/19/31/README.md) | Un guion de conversación con el autor y registro de acuerdos sobre cambios discutidos. | ✅ desarrollada |
+| 32 | [19.32 · Tarifas, plazos y presupuesto del corrector](../classes/19/32/README.md) | Un presupuesto modelo con método de estimación y plazos, a partir de una muestra. | ✅ desarrollada |
+| 33 | [19.33 · Contratos y condiciones de trabajo freelance](../classes/19/33/README.md) | Un modelo de acuerdo de servicio con cláusulas explicadas, para revisión legal posterior. | ✅ desarrollada |
+| 34 | [19.34 · Errores graves: riesgos legales y de integridad](../classes/19/34/README.md) | Un cuadro de riesgos con ejemplos, señales de alerta y a quién consultar en cada caso. | ✅ desarrollada |
+| 35 | [19.35 · Simulador: corregir un manuscrito con errores sembrados](../classes/19/35/README.md) | Manuscrito corregido, registro de errores clasificados y autoevaluación del porcentaje hallado. | ✅ desarrollada |
+| 36 | [19.36 · Proyecto: informe de edición completo](../classes/19/36/README.md) | Paquete completo: informe, texto corregido, hoja de estilo y verificación de datos. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
@@ -112,217 +112,217 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ¿Qué significa «editar» y por qué la palabra se usa para tareas tan distintas? La clase ordena el mapa: edición de desarrollo, de estructura, de línea, corrección de estilo, ortotipográfica y de pruebas, y muestra en qué orden suelen aplicarse. Ejemplo: en un libro de crónicas, mover capítulos es estructura, acortar una frase pesada es línea y arreglar una coma es corrección. Cuesta aceptar que no se corrige todo a la vez: mezclar niveles produce trabajo repetido. Prepara todo el bloque y conecta con Edición de desarrollo y con Corrección de pruebas.
 
-**Evidencia:** Un esquema propio de niveles de edición con ejemplos tomados de un texto real. · [Abrir la clase →](../classes/0399/README.md)
+**Evidencia:** Un esquema propio de niveles de edición con ejemplos tomados de un texto real. · [Abrir la clase →](../classes/19/01/README.md)
 
 ### 02. Edición de desarrollo
 
 ¿Tiene este manuscrito un proyecto que funcione? La edición de desarrollo evalúa la idea, el público, el enfoque y lo que falta o sobra antes de tocar una frase. Ejemplo: un ensayo sobre cocina familiar que en realidad es una memoria; el editor ayuda a decidir qué libro es. Lo difícil es proponer sin imponer y hablar de fondo sin herir. Se hace antes que cualquier otra intervención y se conecta con Edición de estructura y con Informe de edición para el autor, donde se documentan las propuestas.
 
-**Evidencia:** Una nota de desarrollo de una página con diagnóstico del proyecto y tres propuestas. · [Abrir la clase →](../classes/0400/README.md)
+**Evidencia:** Una nota de desarrollo de una página con diagnóstico del proyecto y tres propuestas. · [Abrir la clase →](../classes/19/02/README.md)
 
 ### 03. Edición de estructura
 
 ¿El orden de las partes sostiene lo que el libro promete? Esta clase trabaja capítulos, secuencia, ritmo, repeticiones y vacíos. Ejemplo: una novela cuyo giro principal aparece en el capítulo veinte cuando el lector ya lo sospecha desde el cinco; se propone adelantar pistas o reordenar. Cuesta porque exige mirar el libro entero y no la frase. Se apoya en Edición de desarrollo, se relaciona con Estructura de un libro de ficción y Estructura de un libro de no ficción de la parte 20, y precede a la edición de línea.
 
-**Evidencia:** Un mapa de capítulos con la propuesta de reordenación justificada. · [Abrir la clase →](../classes/0401/README.md)
+**Evidencia:** Un mapa de capítulos con la propuesta de reordenación justificada. · [Abrir la clase →](../classes/19/03/README.md)
 
 ### 04. Edición de línea
 
 ¿Cada frase dice lo que quiere con claridad y ritmo? La edición de línea mejora la prosa: precisión, tono, repeticiones, transiciones y voz. Ejemplo: «Fue un hecho que sucedió de manera inesperada» se convierte en «Ocurrió sin aviso», sin cambiar el sentido. El riesgo es sustituir la voz del autor por la del editor. Se trabaja después de cerrar la estructura y antes de la corrección de estilo, y se conecta con Escritura avanzada y voz propia (parte 17).
 
-**Evidencia:** Un fragmento de cinco páginas editado con cambios visibles y criterio anotado. · [Abrir la clase →](../classes/0402/README.md)
+**Evidencia:** Un fragmento de cinco páginas editado con cambios visibles y criterio anotado. · [Abrir la clase →](../classes/19/04/README.md)
 
 ### 05. Corrección de estilo
 
 ¿El texto es correcto, coherente y adecuado a su público? La corrección de estilo ajusta léxico, sintaxis, registro y uniformidad, sin reescribir. Ejemplo: eliminar un gerundio de posterioridad («salió cerrando la puerta» cuando primero cerró y luego salió) o unificar «correo electrónico» y «e-mail». Cuesta decidir qué es error y qué es preferencia. Se apoya en Semántica, pragmática y registro (parte 4) y se enlaza con Uso de la hoja de estilo editorial, que registra las decisiones.
 
-**Evidencia:** Un texto corregido con lista de decisiones de estilo y su justificación. · [Abrir la clase →](../classes/0403/README.md)
+**Evidencia:** Un texto corregido con lista de decisiones de estilo y su justificación. · [Abrir la clase →](../classes/19/05/README.md)
 
 ### 06. Corrección ortotipográfica
 
 ¿La ortografía, la acentuación, la puntuación y la tipografía siguen la norma? Esta pasada trata tildes, mayúsculas, signos, comillas, rayas, espacios y cursivas. Ejemplo: distinguir «sino» de «si no», o usar raya de diálogo en vez de guion. Lo que cuesta es la atención sostenida y conocer los casos dudosos. Se conecta con Normas de la RAE y consultas lingüísticas y con Tipografía para correctores: comillas, rayas, espacios. Es el nivel más cercano a la prueba final.
 
-**Evidencia:** Un texto con ortografía y tipografía corregidas y un listado de dudas resueltas con fuente. · [Abrir la clase →](../classes/0404/README.md)
+**Evidencia:** Un texto con ortografía y tipografía corregidas y un listado de dudas resueltas con fuente. · [Abrir la clase →](../classes/19/06/README.md)
 
 ### 07. Corrección de pruebas
 
 ¿Qué quedó mal después de maquetar? La corrección de pruebas revisa el texto ya compuesto: erratas nuevas, saltos de línea, viudas, títulos, folios y numeración. Ejemplo: un capítulo que empieza en página par cuando la maqueta lo exigía en impar. Se compara con la prueba anterior para detectar lo que cambió sin querer. Cuesta porque es la última barrera. Conecta con Marcas de corrección y símbolos y con Corrección de pruebas de imprenta, que añade la parte física.
 
-**Evidencia:** Una prueba marcada con erratas, cada una con su símbolo y página. · [Abrir la clase →](../classes/0405/README.md)
+**Evidencia:** Una prueba marcada con erratas, cada una con su símbolo y página. · [Abrir la clase →](../classes/19/07/README.md)
 
 ### 08. Cotejo y lectura de confrontación
 
 ¿El texto nuevo reproduce fielmente el original? El cotejo compara dos versiones, por ejemplo el original corregido y la prueba maquetada, y marca toda diferencia. Ejemplo: comprobar que la maquetación no perdió un párrafo. Se puede leer entre dos personas, una dictando y otra siguiendo. Cuesta por lo monótono y por la fatiga. Es clave en ediciones críticas y de textos jurídicos, y conecta con Corrección de pruebas y con Verificación de datos y citas.
 
-**Evidencia:** Un informe de cotejo con las diferencias halladas entre dos versiones de un texto. · [Abrir la clase →](../classes/0406/README.md)
+**Evidencia:** Un informe de cotejo con las diferencias halladas entre dos versiones de un texto. · [Abrir la clase →](../classes/19/08/README.md)
 
 ### 09. Lectura beta y lectura de dictamen
 
 ¿Cómo reacciona un lector real, y cómo decide una editorial si publica? La lectura beta recoge opiniones de lectores previos a la publicación; la lectura de dictamen es una evaluación profesional para aceptar o rechazar un original. Ejemplo: tres lectores beta marcan que el capítulo cuarto aburre; el dictamen lo confirma y propone recorte. Cuesta separar gusto personal de criterio. Prepara el Informe de lectura editorial y conecta con Psicología del lector (parte 34).
 
-**Evidencia:** Una guía de preguntas para lectores beta y un dictamen breve de un texto. · [Abrir la clase →](../classes/0407/README.md)
+**Evidencia:** Una guía de preguntas para lectores beta y un dictamen breve de un texto. · [Abrir la clase →](../classes/19/09/README.md)
 
 ### 10. Informe de lectura editorial
 
 ¿Cómo se comunica a una casa editorial si un original merece publicarse? El informe de lectura resume la obra, evalúa calidad, público y viabilidad, y recomienda. Ejemplo: un informe de dos páginas que concluye «publicar con cambios» y lista cuáles. Debe ser claro, argumentado y respetuoso. Cuesta evitar el resumen sin juicio. Es el documento de entrada del trabajo editorial y se conecta con Editorial tradicional y cargos (parte 21) y con Informe de edición para el autor.
 
-**Evidencia:** Un informe de lectura de un original con resumen, valoración y recomendación. · [Abrir la clase →](../classes/0408/README.md)
+**Evidencia:** Un informe de lectura de un original con resumen, valoración y recomendación. · [Abrir la clase →](../classes/19/10/README.md)
 
 ### 11. Informe de edición para el autor
 
 ¿Cómo se explican los cambios propuestos para que el autor los entienda y los use? El informe de edición ordena problemas por prioridad, da ejemplos y sugiere soluciones, con tono profesional. Ejemplo: «El personaje cambia de motivación entre los capítulos 3 y 9; propongo dos vías». Cuesta equilibrar honestidad y tacto, y no abrumar. Se alimenta de Edición de desarrollo y de estructura y es la base del Proyecto: informe de edición completo.
 
-**Evidencia:** Un informe de edición de tres a cinco páginas con problemas priorizados y ejemplos. · [Abrir la clase →](../classes/0409/README.md)
+**Evidencia:** Un informe de edición de tres a cinco páginas con problemas priorizados y ejemplos. · [Abrir la clase →](../classes/19/11/README.md)
 
 ### 12. Marcas de corrección y símbolos
 
 ¿Cómo se comunican las correcciones de forma que cualquiera las entienda? Las marcas normalizadas indican inserción, supresión, cambio, transposición o conservación mediante signos en el texto y en el margen. Ejemplo: un signo de párrafo nuevo y una llamada al margen con la corrección. Cuesta memorizarlas y marcar con claridad. Es el lenguaje común entre corrector, autor y maquetador, y conecta con Corrección de pruebas y con Corrección sobre papel y en pantalla.
 
-**Evidencia:** Una hoja de símbolos propia y una página corregida usándolos. · [Abrir la clase →](../classes/0410/README.md)
+**Evidencia:** Una hoja de símbolos propia y una página corregida usándolos. · [Abrir la clase →](../classes/19/12/README.md)
 
 ### 13. Corrección sobre papel y en pantalla
 
 ¿Cambia la corrección según el soporte? Sí: en papel se ve mejor el conjunto y se marca a mano; en pantalla se usan herramientas, búsquedas y control de cambios. Ejemplo: errores de espaciado que en papel pasan desapercibidos se detectan con símbolos de formato visibles en pantalla. Cuesta combinar ambos y no depender de uno. Prepara Control de cambios en Word y Google Docs y se relaciona con Marcas de corrección y símbolos.
 
-**Evidencia:** Una comparación de errores hallados en papel y en pantalla sobre el mismo texto. · [Abrir la clase →](../classes/0411/README.md)
+**Evidencia:** Una comparación de errores hallados en papel y en pantalla sobre el mismo texto. · [Abrir la clase →](../classes/19/13/README.md)
 
 ### 14. Control de cambios en Word y Google Docs
 
 ¿Cómo se propone un cambio sin destruir el original? El control de cambios registra cada edición para que el autor la acepte o rechace. Ejemplo: sugerir una supresión en Google Docs con comentario explicativo. Cuesta usar comentarios útiles y no aceptar cambios por error. Conviene guardar versiones y no mezclar copias. Se conecta con Cómo negociar cambios con el autor y con Corrección asistida por herramientas.
 
-**Evidencia:** Un documento con cambios y comentarios, y una versión limpia derivada. · [Abrir la clase →](../classes/0412/README.md)
+**Evidencia:** Un documento con cambios y comentarios, y una versión limpia derivada. · [Abrir la clase →](../classes/19/14/README.md)
 
 ### 15. Consistencia: nombres, cronología, datos
 
 ¿Se mantiene lo mismo de principio a fin? La consistencia revisa nombres, fechas, edades, lugares, cifras y rasgos de personajes. Ejemplo: un personaje que cambia de ojos verdes a castaños, o una fecha que no cuadra con la cronología. Se resuelve con tablas de seguimiento. Cuesta porque los errores están separados por cientos de páginas. Se conecta con Verificación de datos y citas y con Uso de la hoja de estilo editorial.
 
-**Evidencia:** Una tabla de consistencia con personajes, fechas y datos, y las incoherencias halladas. · [Abrir la clase →](../classes/0413/README.md)
+**Evidencia:** Una tabla de consistencia con personajes, fechas y datos, y las incoherencias halladas. · [Abrir la clase →](../classes/19/15/README.md)
 
 ### 16. Verificación de datos y citas
 
 ¿Es verdad lo que el texto afirma y están bien atribuidas las citas? La verificación contrasta datos, nombres, cifras y citas con fuentes fiables. Ejemplo: comprobar que una frase atribuida a un autor realmente aparece en su obra. Cuesta decidir cuándo basta una fuente. Si no se confirma, se consulta al autor o se matiza. Se conecta con Investigación y documentación (parte 33) y con Errores graves: riesgos legales y de integridad.
 
-**Evidencia:** Una lista de datos verificados con su fuente y los pendientes marcados. · [Abrir la clase →](../classes/0414/README.md)
+**Evidencia:** Una lista de datos verificados con su fuente y los pendientes marcados. · [Abrir la clase →](../classes/19/16/README.md)
 
 ### 17. Uso de la hoja de estilo editorial
 
 ¿Cómo se decide una vez y se aplica siempre? La hoja de estilo reúne criterios sobre grafías, mayúsculas, números, siglas, citas y tratamiento de extranjerismos. Ejemplo: decidir «internet» en minúscula y anotarlo para no dudar después. Cuesta mantenerla viva y comunicarla al equipo. Puede ser de la casa o del proyecto. Se conecta con Corrección de estilo, con Consistencia: nombres, cronología, datos y con Proyecto: informe de edición completo.
 
-**Evidencia:** Una hoja de estilo de dos páginas aplicada a un texto concreto. · [Abrir la clase →](../classes/0415/README.md)
+**Evidencia:** Una hoja de estilo de dos páginas aplicada a un texto concreto. · [Abrir la clase →](../classes/19/17/README.md)
 
 ### 18. Diccionarios y recursos de consulta del corrector
 
 ¿Dónde se resuelve una duda con autoridad? Esta clase presenta diccionarios generales, de dudas, de sinónimos, de uso, enciclopedias y bases de datos lingüísticas. Ejemplo: consultar la duda de un plural poco usual en una obra de dudas académica y anotar la fuente. Cuesta jerarquizar fuentes cuando discrepan. Se complementa con Normas de la RAE y consultas lingüísticas y con Verificación de datos y citas.
 
-**Evidencia:** Una lista de recursos propios con uso recomendado y tres dudas resueltas con fuente. · [Abrir la clase →](../classes/0416/README.md)
+**Evidencia:** Una lista de recursos propios con uso recomendado y tres dudas resueltas con fuente. · [Abrir la clase →](../classes/19/18/README.md)
 
 ### 19. Normas de la RAE y consultas lingüísticas
 
 ¿Qué dice la norma y cómo se consulta? La clase explica el papel de la Real Academia Española y la Asociación de Academias, la ortografía vigente y los servicios de consulta. Ejemplo: resolver el uso de «solo» sin tilde o la forma de un extranjerismo. Cuesta distinguir norma de recomendación y saber cuándo hay variantes regionales. Se apoya en Lengua: gramática, ortografía y puntuación (parte 3) y se conecta con Corrección ortotipográfica.
 
-**Evidencia:** Un registro de diez consultas lingüísticas con respuesta, fuente y fecha. · [Abrir la clase →](../classes/0417/README.md)
+**Evidencia:** Un registro de diez consultas lingüísticas con respuesta, fuente y fecha. · [Abrir la clase →](../classes/19/19/README.md)
 
 ### 20. Tipografía para correctores: comillas, rayas, espacios
 
 ¿Qué signo va en cada lugar? La tipografía corregible incluye comillas latinas y altas, raya de diálogo, guion, espacios finos, cursivas y versalitas. Ejemplo: una raya de diálogo pegada al texto y una incisa con raya de cierre. Cuesta porque el procesador de textos a veces cambia signos solo. Se relaciona con Corrección ortotipográfica y con Tipografía, diseño y producción física (parte 25), donde se profundiza el diseño.
 
-**Evidencia:** Una guía personal de signos con ejemplos y una página corregida con ella. · [Abrir la clase →](../classes/0418/README.md)
+**Evidencia:** Una guía personal de signos con ejemplos y una página corregida con ella. · [Abrir la clase →](../classes/19/20/README.md)
 
 ### 21. Corrección de notas, bibliografía e índices
 
 ¿Cómo se revisa el aparato crítico de un libro? Las notas, la bibliografía y los índices tienen sus propias reglas: orden, sistema de cita, enlaces entre llamada y nota, y coherencia con el texto. Ejemplo: una nota cuya llamada apunta a otra página o una referencia sin entrada bibliográfica. Cuesta porque se revisa tras cambios de maquetación. Se conecta con Bibliografía, glosario y apéndices (parte 20) y con Publicación científica y editorial académica (parte 28).
 
-**Evidencia:** Un cotejo de llamadas, notas y bibliografía de un capítulo con incidencias. · [Abrir la clase →](../classes/0419/README.md)
+**Evidencia:** Un cotejo de llamadas, notas y bibliografía de un capítulo con incidencias. · [Abrir la clase →](../classes/19/21/README.md)
 
 ### 22. Corrección de tablas, listas y elementos gráficos
 
 ¿Qué se revisa fuera del párrafo corrido? Tablas, listas, pies de figura, gráficos y recuadros tienen formato, numeración y texto propios. Ejemplo: una figura citada como «Fig. 4» en el texto y rotulada «Figura 5». Cuesta que suelen quedar fuera de la lectura continua. Se hace comprobando referencias cruzadas y alineación. Se conecta con Ilustraciones, figuras y permisos (parte 20) y con Corrección de textos técnicos.
 
-**Evidencia:** Una revisión de tablas, listas y figuras con referencias cruzadas verificadas. · [Abrir la clase →](../classes/0420/README.md)
+**Evidencia:** Una revisión de tablas, listas y figuras con referencias cruzadas verificadas. · [Abrir la clase →](../classes/19/22/README.md)
 
 ### 23. Corrección de poesía y teatro
 
 ¿Qué cambia cuando el texto no es prosa continua? En poesía importan el verso, la mancha, la puntuación deliberada y el blanco; en teatro, las acotaciones, los nombres de personajes y el formato. Ejemplo: un verso cortado en distinta línea cambia el ritmo y el sentido. Se corrige con prudencia: lo raro puede ser intencional. Se conecta con Poesía y antipoesía (parte 9) y con Guion, dramaturgia y escritura audiovisual (parte 45).
 
-**Evidencia:** Un poema y una escena teatral corregidos con criterios anotados de qué se respeta. · [Abrir la clase →](../classes/0421/README.md)
+**Evidencia:** Un poema y una escena teatral corregidos con criterios anotados de qué se respeta. · [Abrir la clase →](../classes/19/23/README.md)
 
 ### 24. Corrección de literatura infantil
 
 ¿Cómo se corrige un texto para niños? Hay que cuidar vocabulario, longitud de frases, claridad, tipografía legible y la relación entre texto e imagen. Ejemplo: en un álbum ilustrado, una línea que se corta mal al pasar de página rompe la sorpresa. Cuesta no empobrecer el lenguaje ni sermonear. Conviene probar con lectores reales. Se conecta con Edición de libros ilustrados y álbumes (parte 47) y con Géneros y tipos de libros (parte 8).
 
-**Evidencia:** Un texto infantil corregido con nota sobre vocabulario, ritmo y relación con imágenes. · [Abrir la clase →](../classes/0422/README.md)
+**Evidencia:** Un texto infantil corregido con nota sobre vocabulario, ritmo y relación con imágenes. · [Abrir la clase →](../classes/19/24/README.md)
 
 ### 25. Corrección de textos técnicos
 
 ¿Cómo se corrige un manual o un texto especializado sin ser experto? Se cuida la terminología, la consistencia de términos, las unidades, las siglas y la claridad de instrucciones. Ejemplo: una unidad escrita de dos formas distintas en un mismo capítulo. Cuesta saber cuándo consultar al especialista. Se trabaja con glosario propio. Se conecta con Edición técnica: manuales y documentación (parte 47) y con Corrección de tablas, listas y elementos gráficos.
 
-**Evidencia:** Un glosario de términos y unidades de un texto técnico y su corrección aplicada. · [Abrir la clase →](../classes/0423/README.md)
+**Evidencia:** Un glosario de términos y unidades de un texto técnico y su corrección aplicada. · [Abrir la clase →](../classes/19/25/README.md)
 
 ### 26. Corrección de traducciones
 
 ¿Cómo se corrige un texto que viene de otra lengua? Hay que detectar calcos, falsos amigos, sintaxis forzada y pérdida de matiz, y decidir cuándo cotejar con el original. Ejemplo: «realizar una decisión» calca el inglés «make a decision»; en español se toma una decisión. Cuesta no reescribir al traductor. Se coordina con él. Se conecta con Revisión de traducción y cotejo (parte 31) y con Cotejo y lectura de confrontación.
 
-**Evidencia:** Una traducción revisada con calcos señalados y propuestas consultadas con el traductor. · [Abrir la clase →](../classes/0424/README.md)
+**Evidencia:** Una traducción revisada con calcos señalados y propuestas consultadas con el traductor. · [Abrir la clase →](../classes/19/26/README.md)
 
 ### 27. Corrección en lengua inclusiva y sensible
 
 ¿Cómo se trata un texto con lenguaje inclusivo o temas delicados? La clase aborda criterios de claridad, respeto y coherencia, sin imponer una postura. Ejemplo: revisar si se usan términos ofensivos o estereotipos sin necesidad, y proponer alternativas. Hay debate en la comunidad hispanohablante y las normas académicas son parte del marco. Cuesta decidir con el autor y respetar la línea de la casa. Se conecta con Ética, sostenibilidad y responsabilidad editorial (parte 48).
 
-**Evidencia:** Una nota de criterios de lenguaje con ejemplos revisados y el acuerdo con el autor. · [Abrir la clase →](../classes/0425/README.md)
+**Evidencia:** Una nota de criterios de lenguaje con ejemplos revisados y el acuerdo con el autor. · [Abrir la clase →](../classes/19/27/README.md)
 
-### 28. Cómo negociar cambios con el autor
-
-¿Cómo se llega a acuerdo cuando el autor no acepta un cambio? Se trata de explicar el porqué, ofrecer alternativas, distinguir errores de preferencias y respetar la decisión final del autor en lo que le corresponde. Ejemplo: proponer dos redacciones y justificar la preferida. Cuesta mantener el tono y no personalizar. Documentar acuerdos evita malentendidos. Se conecta con Informe de edición para el autor y con Control de cambios en Word y Google Docs.
-
-**Evidencia:** Un guion de conversación con el autor y registro de acuerdos sobre cambios discutidos. · [Abrir la clase →](../classes/0426/README.md)
-
-### 29. Tarifas, plazos y presupuesto del corrector
-
-¿Cómo se calcula cuánto cuesta y cuánto tarda una corrección? Se estima por extensión, estado del texto, nivel de intervención y urgencia. Ejemplo: dos textos de igual longitud pueden requerir esfuerzos muy distintos; una muestra ayuda a presupuestar. Las tarifas orientativas cambian según país y mercado: verificar vigencia en fuentes actuales. Cuesta fijar plazos realistas. Se conecta con Contratos y condiciones de trabajo freelance y con Carrera, innovación y proyecto final (parte 50).
-
-**Evidencia:** Un presupuesto modelo con método de estimación y plazos, a partir de una muestra. · [Abrir la clase →](../classes/0427/README.md)
-
-### 30. Contratos y condiciones de trabajo freelance
-
-¿Qué se pone por escrito al trabajar por cuenta propia? Alcance del trabajo, plazos, pagos, número de revisiones, confidencialidad, créditos y qué ocurre si hay retrasos. Ejemplo: aclarar si una segunda ronda de correcciones está incluida. Depende de la ley aplicable; no es asesoría legal. Cuesta negociar sin sentirse incómodo. Se conecta con Tarifas, plazos y presupuesto del corrector y con Propiedad intelectual y derechos (parte 36).
-
-**Evidencia:** Un modelo de acuerdo de servicio con cláusulas explicadas, para revisión legal posterior. · [Abrir la clase →](../classes/0428/README.md)
-
-### 31. Corrección de pruebas de imprenta
+### 28. Corrección de pruebas de imprenta
 
 ¿Qué se revisa en la prueba que va a imprenta y cómo se da el visto bueno? Se comprueban folios, cabeceras, imposición, color, cortes y que se aplicaron las correcciones anteriores. Ejemplo: un cambio pedido en la ronda anterior que no se aplicó. Cuesta porque el visto bueno tiene consecuencias económicas. Se conecta con Corrección de pruebas, con Pruebas de color y ploteado (parte 20) y con Tipografía, diseño y producción física (parte 25).
 
-**Evidencia:** Una lista de comprobación de prueba de imprenta aplicada a un pliego de ejemplo. · [Abrir la clase →](../classes/0429/README.md)
+**Evidencia:** Una lista de comprobación de prueba de imprenta aplicada a un pliego de ejemplo. · [Abrir la clase →](../classes/19/28/README.md)
 
-### 32. Corrección de ebooks y archivos digitales
+### 29. Corrección de ebooks y archivos digitales
 
 ¿Qué cambia al corregir un libro digital? Hay que revisar enlaces, índice navegable, imágenes con texto alternativo, saltos de página y cómo se ve en distintos lectores. Ejemplo: un enlace de nota que lleva a la nota equivocada. Cuesta probar en varios dispositivos. Se conecta con Archivos digitales: EPUB y PDF (parte 20) y con Digital publishing, EPUB y accesibilidad (parte 26).
 
-**Evidencia:** Un informe de revisión de un EPUB con enlaces, índice y renderizado comprobados. · [Abrir la clase →](../classes/0430/README.md)
+**Evidencia:** Un informe de revisión de un EPUB con enlaces, índice y renderizado comprobados. · [Abrir la clase →](../classes/19/29/README.md)
 
-### 33. Corrección asistida por herramientas
+### 30. Corrección asistida por herramientas
 
 ¿Qué pueden hacer los correctores automáticos y qué no? Revisores ortográficos, comparadores y herramientas de IA detectan patrones, pero fallan con contexto, ironía y términos propios. Ejemplo: un corrector que propone cambiar un nombre propio. Se usan como apoyo, nunca como sustituto del criterio. Si se usa IA, se declara. Cuesta no confiarse. Se conecta con IA aplicada al ecosistema editorial (parte 32) y con Control de cambios en Word y Google Docs.
 
-**Evidencia:** Una comparación de lo detectado por herramientas y por revisión humana en un mismo texto. · [Abrir la clase →](../classes/0431/README.md)
+**Evidencia:** Una comparación de lo detectado por herramientas y por revisión humana en un mismo texto. · [Abrir la clase →](../classes/19/30/README.md)
+
+### 31. Cómo negociar cambios con el autor
+
+¿Cómo se llega a acuerdo cuando el autor no acepta un cambio? Se trata de explicar el porqué, ofrecer alternativas, distinguir errores de preferencias y respetar la decisión final del autor en lo que le corresponde. Ejemplo: proponer dos redacciones y justificar la preferida. Cuesta mantener el tono y no personalizar. Documentar acuerdos evita malentendidos. Se conecta con Informe de edición para el autor y con Control de cambios en Word y Google Docs.
+
+**Evidencia:** Un guion de conversación con el autor y registro de acuerdos sobre cambios discutidos. · [Abrir la clase →](../classes/19/31/README.md)
+
+### 32. Tarifas, plazos y presupuesto del corrector
+
+¿Cómo se calcula cuánto cuesta y cuánto tarda una corrección? Se estima por extensión, estado del texto, nivel de intervención y urgencia. Ejemplo: dos textos de igual longitud pueden requerir esfuerzos muy distintos; una muestra ayuda a presupuestar. Las tarifas orientativas cambian según país y mercado: verificar vigencia en fuentes actuales. Cuesta fijar plazos realistas. Se conecta con Contratos y condiciones de trabajo freelance y con Carrera, innovación y proyecto final (parte 50).
+
+**Evidencia:** Un presupuesto modelo con método de estimación y plazos, a partir de una muestra. · [Abrir la clase →](../classes/19/32/README.md)
+
+### 33. Contratos y condiciones de trabajo freelance
+
+¿Qué se pone por escrito al trabajar por cuenta propia? Alcance del trabajo, plazos, pagos, número de revisiones, confidencialidad, créditos y qué ocurre si hay retrasos. Ejemplo: aclarar si una segunda ronda de correcciones está incluida. Depende de la ley aplicable; no es asesoría legal. Cuesta negociar sin sentirse incómodo. Se conecta con Tarifas, plazos y presupuesto del corrector y con Propiedad intelectual y derechos (parte 36).
+
+**Evidencia:** Un modelo de acuerdo de servicio con cláusulas explicadas, para revisión legal posterior. · [Abrir la clase →](../classes/19/33/README.md)
 
 ### 34. Errores graves: riesgos legales y de integridad
 
 ¿Qué errores de corrección tienen consecuencias serias? Atribuciones falsas, citas alteradas, datos de personas, plagio, difamación o cambios no autorizados. Ejemplo: cambiar una cita textual «para mejorarla» altera lo que alguien dijo. Es una introducción; depende de la ley aplicable y no es asesoría legal. Cuesta reconocer el límite entre corregir y alterar. Se conecta con Verificación de datos y citas y con Propiedad intelectual y derechos (parte 36).
 
-**Evidencia:** Un cuadro de riesgos con ejemplos, señales de alerta y a quién consultar en cada caso. · [Abrir la clase →](../classes/0432/README.md)
+**Evidencia:** Un cuadro de riesgos con ejemplos, señales de alerta y a quién consultar en cada caso. · [Abrir la clase →](../classes/19/34/README.md)
 
 ### 35. Simulador: corregir un manuscrito con errores sembrados
 
 ¿Eres capaz de detectar y clasificar errores en un texto realista? Se entrega un manuscrito con errores de distintos niveles: ortografía, estilo, consistencia, datos y estructura. Ejemplo: una fecha contradictoria y un párrafo repetido. El criterio de aceptación es marcar y clasificar la mayoría, con justificación y sin introducir errores nuevos. Reúne Corrección ortotipográfica, Consistencia: nombres, cronología, datos y Marcas de corrección y símbolos.
 
-**Evidencia:** Manuscrito corregido, registro de errores clasificados y autoevaluación del porcentaje hallado. · [Abrir la clase →](../classes/0433/README.md)
+**Evidencia:** Manuscrito corregido, registro de errores clasificados y autoevaluación del porcentaje hallado. · [Abrir la clase →](../classes/19/35/README.md)
 
 ### 36. Proyecto: informe de edición completo
 
 ¿Puedes entregar un trabajo editorial completo sobre un original? Se elige un texto de unas veinte páginas y se entrega: informe de edición priorizado, texto corregido con cambios visibles, hoja de estilo y lista de verificación de datos. El criterio de aceptación es que otra persona pueda continuar el trabajo sin preguntarte nada. Cierra el bloque y reúne Informe de edición para el autor, Uso de la hoja de estilo editorial y Verificación de datos y citas.
 
-**Evidencia:** Paquete completo: informe, texto corregido, hoja de estilo y verificación de datos. · [Abrir la clase →](../classes/0434/README.md)
+**Evidencia:** Paquete completo: informe, texto corregido, hoja de estilo y verificación de datos. · [Abrir la clase →](../classes/19/36/README.md)
 
 ## 🔑 Conceptos clave paso a paso
 

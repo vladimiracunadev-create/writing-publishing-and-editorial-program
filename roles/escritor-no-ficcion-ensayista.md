@@ -45,8 +45,8 @@ Hay variantes de contexto: en editorial grande el/la autor/a suele tener una "pl
 
 ## 📦 Entregables y evidencias
 
-- Propuesta de libro de no ficción: tesis, público, estructura, capítulos, comparables y muestra (ver clase [0267](../classes/0267/README.md)).
-- Dossier de documentación e investigación con fuentes clasificadas (ver clase [0756](../classes/0756/README.md)).
+- Propuesta de libro de no ficción: tesis, público, estructura, capítulos, comparables y muestra (ver clase [12.14](../classes/12/14/README.md)).
+- Dossier de documentación e investigación con fuentes clasificadas (ver clase [33.15](../classes/33/15/README.md)).
 - Manuscrito con aparato crítico: notas, bibliografía, glosario y apéndices.
 - Registro de verificación de datos, cifras y citas textuales.
 - Ensayos y artículos publicados en revistas, suplementos o plataformas.
@@ -88,31 +88,31 @@ Hay variantes de contexto: en editorial grande el/la autor/a suele tener una "pl
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 12 · Artículos, ensayo y no ficción](../classes/0254/README.md)**
-  - [0254 · Qué es un artículo y qué es un ensayo](../classes/0254/README.md)
-  - [0255 · Tesis, argumento y estructura](../classes/0255/README.md)
-  - [0256 · Ensayo personal](../classes/0256/README.md)
-  - [0262 · Texto de no ficción narrativa](../classes/0262/README.md)
-  - [0264 · Citas, referencias y bibliografía](../classes/0264/README.md)
-  - [0267 · Escribir una propuesta de libro de no ficción](../classes/0267/README.md)
-  - [0269 · Proyecto: ensayo de 3.000 palabras con aparato crítico](../classes/0269/README.md)
-- **[Parte 33 · Investigación y documentación](../classes/0742/README.md)**
-  - [0742 · Preguntas de investigación](../classes/0742/README.md)
-  - [0747 · Evaluación de fuentes](../classes/0747/README.md)
-  - [0749 · Zotero y gestores de referencias](../classes/0749/README.md)
-  - [0751 · Verificación de datos y cifras](../classes/0751/README.md)
-  - [0753 · Investigación para no ficción](../classes/0753/README.md)
-  - [0759 · Proyecto: dossier de investigación para un libro](../classes/0759/README.md)
-- **[Parte 06 · Oficio de escribir](../classes/0099/README.md)**
-  - [0099 · Idea, premisa y propuesta](../classes/0099/README.md)
-  - [0100 · Investigación previa a escribir](../classes/0100/README.md)
-  - [0101 · Planificación: esquema, mapa y tratamiento](../classes/0101/README.md)
-  - [0117 · Revisión por capas: estructura, escena, frase](../classes/0117/README.md)
-- **[Parte 17 · Escritura avanzada y voz propia](../classes/0363/README.md)**
-  - [0363 · Qué es la voz y cómo se encuentra](../classes/0363/README.md)
-  - [0367 · Escribir un libro de principio a fin](../classes/0367/README.md)
-  - [0374 · Revisión profunda del manuscrito](../classes/0374/README.md)
-  - [0379 · Escribir carta de presentación y sinopsis](../classes/0379/README.md)
+- **[Parte 12 · Artículos, ensayo y no ficción](../classes/12/01/README.md)**
+  - [12.01 · Qué es un artículo y qué es un ensayo](../classes/12/01/README.md)
+  - [12.02 · Tesis, argumento y estructura](../classes/12/02/README.md)
+  - [12.03 · Ensayo personal](../classes/12/03/README.md)
+  - [12.09 · Texto de no ficción narrativa](../classes/12/09/README.md)
+  - [12.11 · Citas, referencias y bibliografía](../classes/12/11/README.md)
+  - [12.14 · Escribir una propuesta de libro de no ficción](../classes/12/14/README.md)
+  - [12.16 · Proyecto: ensayo de 3.000 palabras con aparato crítico](../classes/12/16/README.md)
+- **[Parte 33 · Investigación y documentación](../classes/33/01/README.md)**
+  - [33.01 · Preguntas de investigación](../classes/33/01/README.md)
+  - [33.06 · Evaluación de fuentes](../classes/33/06/README.md)
+  - [33.08 · Zotero y gestores de referencias](../classes/33/08/README.md)
+  - [33.10 · Verificación de datos y cifras](../classes/33/10/README.md)
+  - [33.12 · Investigación para no ficción](../classes/33/12/README.md)
+  - [33.18 · Proyecto: dossier de investigación para un libro](../classes/33/18/README.md)
+- **[Parte 06 · Oficio de escribir](../classes/06/01/README.md)**
+  - [06.01 · Idea, premisa y propuesta](../classes/06/01/README.md)
+  - [06.02 · Investigación previa a escribir](../classes/06/02/README.md)
+  - [06.03 · Planificación: esquema, mapa y tratamiento](../classes/06/03/README.md)
+  - [06.19 · Revisión por capas: estructura, escena, frase](../classes/06/19/README.md)
+- **[Parte 17 · Escritura avanzada y voz propia](../classes/17/01/README.md)**
+  - [17.01 · Qué es la voz y cómo se encuentra](../classes/17/01/README.md)
+  - [17.05 · Escribir un libro de principio a fin](../classes/17/05/README.md)
+  - [17.12 · Revisión profunda del manuscrito](../classes/17/12/README.md)
+  - [17.17 · Escribir carta de presentación y sinopsis](../classes/17/17/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -127,18 +127,18 @@ Hay variantes de contexto: en editorial grande el/la autor/a suele tener una "pl
 
 - **Modalidades:** trabajo autónomo con períodos intensos de investigación y escritura; viajes de archivo o entrevistas cuando el tema lo exige.
 - **Remuneración:** anticipo contra regalías, regalías por ventas, honorarios por artículos y columnas, becas y fondos de investigación o creación, derechos subsidiarios, charlas y talleres.
-- **Contratación:** contrato de edición firmado sobre la base de una propuesta o de un manuscrito; cláusulas de plazo de entrega, verificación de contenidos y responsabilidad legal por lo afirmado (ver clases [0801](../classes/0801/README.md) y [0815](../classes/0815/README.md)).
+- **Contratación:** contrato de edición firmado sobre la base de una propuesta o de un manuscrito; cláusulas de plazo de entrega, verificación de contenidos y responsabilidad legal por lo afirmado (ver clases [36.06](../classes/36/06/README.md) y [36.20](../classes/36/20/README.md)).
 - **Costos:** investigación, permisos de imágenes y textos, viajes, a veces a cargo del autor según el contrato; conviene aclararlo antes de firmar.
 - **Sin ingresos garantizados:** el flujo de caja depende de anticipos y de la regularidad de otros trabajos.
 
 ## ⚠️ Errores frecuentes, riesgos éticos y legales
 
 - Citar de memoria o de segunda mano sin consultar la fuente original; atribuciones erróneas.
-- Plagio y paráfrasis insuficiente ([0750](../classes/0750/README.md)); uso de material ajeno sin permiso ([0808](../classes/0808/README.md)).
-- Difamación, invasión de la privacidad o exposición de terceros en relatos personales ([0815](../classes/0815/README.md)).
-- Entrevistas sin consentimiento claro o citas descontextualizadas ([0397](../classes/0397/README.md)).
+- Plagio y paráfrasis insuficiente ([33.09](../classes/33/09/README.md)); uso de material ajeno sin permiso ([36.13](../classes/36/13/README.md)).
+- Difamación, invasión de la privacidad o exposición de terceros en relatos personales ([36.20](../classes/36/20/README.md)).
+- Entrevistas sin consentimiento claro o citas descontextualizadas ([18.17](../classes/18/17/README.md)).
 - Presentar conjeturas como hechos; omitir contraevidencia relevante.
-- Uso de IA sin verificación: alucinaciones y fuentes inventadas ([0724](../classes/0724/README.md)).
+- Uso de IA sin verificación: alucinaciones y fuentes inventadas ([32.09](../classes/32/09/README.md)).
 - Prometer un libro sin tiempo ni recursos de investigación realistas.
 - Ignorar derechos de reproducción de imágenes, gráficos y fragmentos extensos.
 
