@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-25%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-24-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-48-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-25%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-24-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-48-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -64,34 +64,34 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [0560 · Anatomía de la letra y familias tipográficas](../classes/0560/README.md) | Esquema rotulado de una letra y tabla de una familia con sus estilos y pesos. | 📝 ficha (por desarrollar) |
-| 2 | [0561 · Clasificación tipográfica](../classes/0561/README.md) | Seis muestras clasificadas con los rasgos que justifican cada categoría. | 📝 ficha (por desarrollar) |
-| 3 | [0562 · Legibilidad y lectura continua](../classes/0562/README.md) | Prueba de lectura con dos composiciones de un mismo texto y tus observaciones. | 📝 ficha (por desarrollar) |
-| 4 | [0563 · Tipografía para texto, títulos y notas](../classes/0563/README.md) | Hoja de estilos tipográficos con familia, cuerpo y uso para cinco elementos del libro. | 📝 ficha (por desarrollar) |
-| 5 | [0564 · Espaciado: interletra, interlínea, justificación](../classes/0564/README.md) | Comparación de un párrafo justificado y en bandera con ajustes de espaciado anotados. | 📝 ficha (por desarrollar) |
-| 6 | [0565 · Retícula, mancha y márgenes](../classes/0565/README.md) | Plantilla de página con medidas de márgenes, mancha y columnas para un formato concreto. | 📝 ficha (por desarrollar) |
-| 7 | [0566 · Jerarquías y estilos de párrafo](../classes/0566/README.md) | Guía de estilos con niveles, parámetros y un capítulo de prueba maquetado con ellos. | 📝 ficha (por desarrollar) |
-| 8 | [0567 · Cubierta: composición, color y lectura](../classes/0567/README.md) | Tres propuestas de cubierta evaluadas en tamaño real y en miniatura con una elección argumentada. | 📝 ficha (por desarrollar) |
-| 9 | [0568 · Color: RGB, CMYK y Pantone](../classes/0568/README.md) | Tabla de un mismo color en RGB, CMYK y directo con observaciones del cambio visual. | 📝 ficha (por desarrollar) |
-| 10 | [0569 · Resolución, formatos de imagen y PDF/X](../classes/0569/README.md) | Lista de verificación de un PDF/X con resolución de imágenes y fuentes incrustadas. | 📝 ficha (por desarrollar) |
-| 11 | [0570 · Papel: tipos, gramaje y volumen](../classes/0570/README.md) | Muestras de tres papeles con tipo, gramaje y volumen, y su cálculo de grosor para un libro. | 📝 ficha (por desarrollar) |
-| 12 | [0571 · Formatos y tamaños de libro](../classes/0571/README.md) | Cuadro comparativo de tres formatos para un mismo título con ventajas y costos aproximados por verificar. | 📝 ficha (por desarrollar) |
-| 13 | [0572 · Encuadernación: rústica, tapa dura, cosido, hot-melt](../classes/0572/README.md) | Tabla de cuatro tipos de encuadernación con ventajas, límites y un caso de uso para cada uno. | 📝 ficha (por desarrollar) |
-| 14 | [0573 · Acabados: laminado, barniz, estampado](../classes/0573/README.md) | Ficha con dos acabados para una cubierta, su efecto, su riesgo y su impacto en costo. | 📝 ficha (por desarrollar) |
-| 15 | [0574 · Offset, digital y tirada corta](../classes/0574/README.md) | Comparación de costos entre offset y digital para tres tiradas con supuestos declarados. | 📝 ficha (por desarrollar) |
-| 16 | [0575 · Impresión bajo demanda](../classes/0575/README.md) | Informe sobre dos servicios de impresión bajo demanda con opciones, límites y condiciones por verificar. | 📝 ficha (por desarrollar) |
-| 17 | [0576 · Preprensa: sangrado, trazado y troquel](../classes/0576/README.md) | Un archivo de cubierta con sangrado y marcas correctas y una lista de revisión de preprensa. | 📝 ficha (por desarrollar) |
-| 18 | [0577 · Pruebas de color y pruebas de máquina](../classes/0577/README.md) | Hoja de aprobación de prueba con lista de puntos revisados y firma o fecha. | 📝 ficha (por desarrollar) |
-| 19 | [0578 · Cálculo de costos de producción](../classes/0578/README.md) | Hoja de cálculo con desglose de costos y tres escenarios de tirada con supuestos. | 📝 ficha (por desarrollar) |
-| 20 | [0579 · Cotización y trato con imprentas](../classes/0579/README.md) | Solicitud de cotización con especificaciones y un cuadro comparativo de dos presupuestos. | 📝 ficha (por desarrollar) |
-| 21 | [0580 · Autopsia de un libro físico defectuoso](../classes/0580/README.md) | Informe de diagnóstico de un libro con defectos, causa probable y medidas preventivas. | 📝 ficha (por desarrollar) |
-| 22 | [0581 · Sostenibilidad: papel, tintas y logística](../classes/0581/README.md) | Lista de cinco decisiones de producción que reducen impacto y la evidencia que las respalda. | 📝 ficha (por desarrollar) |
-| 23 | [0582 · Libros accesibles impresos: braille y letra grande](../classes/0582/README.md) | Especificación de una edición en letra grande con tamaño, contraste y estimación de páginas. | 📝 ficha (por desarrollar) |
-| 24 | [0583 · Proyecto: especificación técnica para imprenta](../classes/0583/README.md) | Documento de especificación técnica con maqueta de muestra y solicitud de cotización completa. | 📝 ficha (por desarrollar) |
+| 1 | [0560 · Anatomía de la letra y familias tipográficas](../classes/0560/README.md) | Esquema rotulado de una letra y tabla de una familia con sus estilos y pesos. | ✅ desarrollada |
+| 2 | [0561 · Clasificación tipográfica](../classes/0561/README.md) | Seis muestras clasificadas con los rasgos que justifican cada categoría. | ✅ desarrollada |
+| 3 | [0562 · Legibilidad y lectura continua](../classes/0562/README.md) | Prueba de lectura con dos composiciones de un mismo texto y tus observaciones. | ✅ desarrollada |
+| 4 | [0563 · Tipografía para texto, títulos y notas](../classes/0563/README.md) | Hoja de estilos tipográficos con familia, cuerpo y uso para cinco elementos del libro. | ✅ desarrollada |
+| 5 | [0564 · Espaciado: interletra, interlínea, justificación](../classes/0564/README.md) | Comparación de un párrafo justificado y en bandera con ajustes de espaciado anotados. | ✅ desarrollada |
+| 6 | [0565 · Retícula, mancha y márgenes](../classes/0565/README.md) | Plantilla de página con medidas de márgenes, mancha y columnas para un formato concreto. | ✅ desarrollada |
+| 7 | [0566 · Jerarquías y estilos de párrafo](../classes/0566/README.md) | Guía de estilos con niveles, parámetros y un capítulo de prueba maquetado con ellos. | ✅ desarrollada |
+| 8 | [0567 · Cubierta: composición, color y lectura](../classes/0567/README.md) | Tres propuestas de cubierta evaluadas en tamaño real y en miniatura con una elección argumentada. | ✅ desarrollada |
+| 9 | [0568 · Color: RGB, CMYK y Pantone](../classes/0568/README.md) | Tabla de un mismo color en RGB, CMYK y directo con observaciones del cambio visual. | ✅ desarrollada |
+| 10 | [0569 · Resolución, formatos de imagen y PDF/X](../classes/0569/README.md) | Lista de verificación de un PDF/X con resolución de imágenes y fuentes incrustadas. | ✅ desarrollada |
+| 11 | [0570 · Papel: tipos, gramaje y volumen](../classes/0570/README.md) | Muestras de tres papeles con tipo, gramaje y volumen, y su cálculo de grosor para un libro. | ✅ desarrollada |
+| 12 | [0571 · Formatos y tamaños de libro](../classes/0571/README.md) | Cuadro comparativo de tres formatos para un mismo título con ventajas y costos aproximados por verificar. | ✅ desarrollada |
+| 13 | [0572 · Encuadernación: rústica, tapa dura, cosido, hot-melt](../classes/0572/README.md) | Tabla de cuatro tipos de encuadernación con ventajas, límites y un caso de uso para cada uno. | ✅ desarrollada |
+| 14 | [0573 · Acabados: laminado, barniz, estampado](../classes/0573/README.md) | Ficha con dos acabados para una cubierta, su efecto, su riesgo y su impacto en costo. | ✅ desarrollada |
+| 15 | [0574 · Offset, digital y tirada corta](../classes/0574/README.md) | Comparación de costos entre offset y digital para tres tiradas con supuestos declarados. | ✅ desarrollada |
+| 16 | [0575 · Impresión bajo demanda](../classes/0575/README.md) | Informe sobre dos servicios de impresión bajo demanda con opciones, límites y condiciones por verificar. | ✅ desarrollada |
+| 17 | [0576 · Preprensa: sangrado, trazado y troquel](../classes/0576/README.md) | Un archivo de cubierta con sangrado y marcas correctas y una lista de revisión de preprensa. | ✅ desarrollada |
+| 18 | [0577 · Pruebas de color y pruebas de máquina](../classes/0577/README.md) | Hoja de aprobación de prueba con lista de puntos revisados y firma o fecha. | ✅ desarrollada |
+| 19 | [0578 · Cálculo de costos de producción](../classes/0578/README.md) | Hoja de cálculo con desglose de costos y tres escenarios de tirada con supuestos. | ✅ desarrollada |
+| 20 | [0579 · Cotización y trato con imprentas](../classes/0579/README.md) | Solicitud de cotización con especificaciones y un cuadro comparativo de dos presupuestos. | ✅ desarrollada |
+| 21 | [0580 · Autopsia de un libro físico defectuoso](../classes/0580/README.md) | Informe de diagnóstico de un libro con defectos, causa probable y medidas preventivas. | ✅ desarrollada |
+| 22 | [0581 · Sostenibilidad: papel, tintas y logística](../classes/0581/README.md) | Lista de cinco decisiones de producción que reducen impacto y la evidencia que las respalda. | ✅ desarrollada |
+| 23 | [0582 · Libros accesibles impresos: braille y letra grande](../classes/0582/README.md) | Especificación de una edición en letra grande con tamaño, contraste y estimación de páginas. | ✅ desarrollada |
+| 24 | [0583 · Proyecto: especificación técnica para imprenta](../classes/0583/README.md) | Documento de especificación técnica con maqueta de muestra y solicitud de cotización completa. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Anatomía de la letra y familias tipográficas
 
