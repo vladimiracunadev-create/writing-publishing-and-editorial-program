@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-33%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-18-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-36-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-33%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-18-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-36-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,28 +65,28 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [33.01 · Preguntas de investigación](../classes/33/01/README.md) | Lista de una pregunta central y cinco subpreguntas, cada una con el tipo de fuente que la respondería. | 📝 ficha (por desarrollar) |
-| 2 | [33.02 · Tipos de fuente: primaria, secundaria, terciaria](../classes/33/02/README.md) | Tabla de diez fuentes de tu tema clasificadas por tipo, con justificación en una línea. | 📝 ficha (por desarrollar) |
-| 3 | [33.03 · Búsqueda en catálogos y bases de datos](../classes/33/03/README.md) | Registro de búsquedas con catálogo consultado, términos usados, resultados y fecha de consulta. | 📝 ficha (por desarrollar) |
-| 4 | [33.04 · Búsqueda avanzada y operadores](../classes/33/04/README.md) | Cuaderno de cinco consultas refinadas, con la cadena exacta usada y cuántos resultados útiles dio cada una. | 📝 ficha (por desarrollar) |
-| 5 | [33.05 · Archivos, hemerotecas y fuentes orales](../classes/33/05/README.md) | Plan de visita o consulta a un archivo, hemeroteca o testigo, con permisos, plazos y qué buscar. | 📝 ficha (por desarrollar) |
-| 6 | [33.06 · Evaluación de fuentes](../classes/33/06/README.md) | Ficha de evaluación de cinco fuentes con criterio, puntuación razonada y decisión de uso o descarte. | 📝 ficha (por desarrollar) |
-| 7 | [33.07 · Gestión de notas y bibliografía](../classes/33/07/README.md) | Archivo de notas de diez fuentes, con ficha, código de fuente, página y distinción cita, paráfrasis y comentario. | 📝 ficha (por desarrollar) |
-| 8 | [33.08 · Zotero y gestores de referencias](../classes/33/08/README.md) | Biblioteca de referencias con veinte entradas revisadas, etiquetadas y exportada en un estilo de cita elegido. | 📝 ficha (por desarrollar) |
-| 9 | [33.09 · Citas, paráfrasis y plagio](../classes/33/09/README.md) | Texto de un párrafo ajeno tratado de tres modos: cita, paráfrasis correcta y versión con plagio señalada. | 📝 ficha (por desarrollar) |
-| 10 | [33.10 · Verificación de datos y cifras](../classes/33/10/README.md) | Hoja de verificación de diez afirmaciones con origen, método, fecha y veredicto de cada una. | 📝 ficha (por desarrollar) |
-| 11 | [33.11 · Documentación para novela histórica](../classes/33/11/README.md) | Cuaderno de época con cronología, glosario de términos, escenarios y lista de licencias creativas declaradas. | 📝 ficha (por desarrollar) |
-| 12 | [33.12 · Investigación para no ficción](../classes/33/12/README.md) | Mapa de evidencia de una tesis, con fuentes a favor, en contra y límites reconocidos. | 📝 ficha (por desarrollar) |
-| 13 | [33.13 · Entrevistas como fuente](../classes/33/13/README.md) | Guion de entrevista, formulario de consentimiento y transcripción anotada de un fragmento con verificaciones. | 📝 ficha (por desarrollar) |
-| 14 | [33.14 · Derechos de uso de fuentes y archivos](../classes/33/14/README.md) | Tabla de materiales de tu libro con titular, condición de uso, permiso solicitado y estado. | 📝 ficha (por desarrollar) |
-| 15 | [33.15 · Dossier de documentación](../classes/33/15/README.md) | Dossier de seis a diez páginas con índice, hallazgos y lista de vacíos pendientes. | 📝 ficha (por desarrollar) |
-| 16 | [33.16 · Trazabilidad: de la nota al texto final](../classes/33/16/README.md) | Tabla de trazabilidad que enlaza veinte afirmaciones del texto con nota, fuente y página. | 📝 ficha (por desarrollar) |
-| 17 | [33.17 · Revisión sistemática y estado del arte](../classes/33/17/README.md) | Protocolo de revisión con pregunta, criterios, cadenas de búsqueda y tabla de estudios incluidos. | 📝 ficha (por desarrollar) |
-| 18 | [33.18 · Proyecto: dossier de investigación para un libro](../classes/33/18/README.md) | Dossier de investigación entregable con fuentes evaluadas, trazabilidad, permisos y declaración de uso de IA. | 📝 ficha (por desarrollar) |
+| 1 | [33.01 · Preguntas de investigación](../classes/33/01/README.md) | Lista de una pregunta central y cinco subpreguntas, cada una con el tipo de fuente que la respondería. | ✅ desarrollada |
+| 2 | [33.02 · Tipos de fuente: primaria, secundaria, terciaria](../classes/33/02/README.md) | Tabla de diez fuentes de tu tema clasificadas por tipo, con justificación en una línea. | ✅ desarrollada |
+| 3 | [33.03 · Búsqueda en catálogos y bases de datos](../classes/33/03/README.md) | Registro de búsquedas con catálogo consultado, términos usados, resultados y fecha de consulta. | ✅ desarrollada |
+| 4 | [33.04 · Búsqueda avanzada y operadores](../classes/33/04/README.md) | Cuaderno de cinco consultas refinadas, con la cadena exacta usada y cuántos resultados útiles dio cada una. | ✅ desarrollada |
+| 5 | [33.05 · Archivos, hemerotecas y fuentes orales](../classes/33/05/README.md) | Plan de visita o consulta a un archivo, hemeroteca o testigo, con permisos, plazos y qué buscar. | ✅ desarrollada |
+| 6 | [33.06 · Evaluación de fuentes](../classes/33/06/README.md) | Ficha de evaluación de cinco fuentes con criterio, puntuación razonada y decisión de uso o descarte. | ✅ desarrollada |
+| 7 | [33.07 · Gestión de notas y bibliografía](../classes/33/07/README.md) | Archivo de notas de diez fuentes, con ficha, código de fuente, página y distinción cita, paráfrasis y comentario. | ✅ desarrollada |
+| 8 | [33.08 · Zotero y gestores de referencias](../classes/33/08/README.md) | Biblioteca de referencias con veinte entradas revisadas, etiquetadas y exportada en un estilo de cita elegido. | ✅ desarrollada |
+| 9 | [33.09 · Citas, paráfrasis y plagio](../classes/33/09/README.md) | Texto de un párrafo ajeno tratado de tres modos: cita, paráfrasis correcta y versión con plagio señalada. | ✅ desarrollada |
+| 10 | [33.10 · Verificación de datos y cifras](../classes/33/10/README.md) | Hoja de verificación de diez afirmaciones con origen, método, fecha y veredicto de cada una. | ✅ desarrollada |
+| 11 | [33.11 · Documentación para novela histórica](../classes/33/11/README.md) | Cuaderno de época con cronología, glosario de términos, escenarios y lista de licencias creativas declaradas. | ✅ desarrollada |
+| 12 | [33.12 · Investigación para no ficción](../classes/33/12/README.md) | Mapa de evidencia de una tesis, con fuentes a favor, en contra y límites reconocidos. | ✅ desarrollada |
+| 13 | [33.13 · Entrevistas como fuente](../classes/33/13/README.md) | Guion de entrevista, formulario de consentimiento y transcripción anotada de un fragmento con verificaciones. | ✅ desarrollada |
+| 14 | [33.14 · Derechos de uso de fuentes y archivos](../classes/33/14/README.md) | Tabla de materiales de tu libro con titular, condición de uso, permiso solicitado y estado. | ✅ desarrollada |
+| 15 | [33.15 · Dossier de documentación](../classes/33/15/README.md) | Dossier de seis a diez páginas con índice, hallazgos y lista de vacíos pendientes. | ✅ desarrollada |
+| 16 | [33.16 · Trazabilidad: de la nota al texto final](../classes/33/16/README.md) | Tabla de trazabilidad que enlaza veinte afirmaciones del texto con nota, fuente y página. | ✅ desarrollada |
+| 17 | [33.17 · Revisión sistemática y estado del arte](../classes/33/17/README.md) | Protocolo de revisión con pregunta, criterios, cadenas de búsqueda y tabla de estudios incluidos. | ✅ desarrollada |
+| 18 | [33.18 · Proyecto: dossier de investigación para un libro](../classes/33/18/README.md) | Dossier de investigación entregable con fuentes evaluadas, trazabilidad, permisos y declaración de uso de IA. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Preguntas de investigación
 
