@@ -114,7 +114,7 @@
   {"ref": "Centro Internacional del ISSN, Manual del ISSN, edición vigente", "uso": "Registro e identificación de publicaciones seriadas", "estado": "oficial"},
   {"ref": "Committee on Publication Ethics (COPE), directrices de ética de publicación", "uso": "Evaluación, conflictos de interés y correcciones en revistas", "estado": "oficial"},
   {"ref": "Directory of Open Access Journals (DOAJ), criterios de inclusión", "uso": "Requisitos de transparencia y calidad de revistas de acceso abierto", "estado": "oficial"},
-  {"ref": "ISO 8:1977, Documentation — Presentation of periodicals", "uso": "Convenciones de presentación de publicaciones periódicas", "estado": "oficial"},
+  {"ref": "ISO 8:2019, Information and documentation — Presentation and identification of periodicals", "uso": "Convenciones de presentación de publicaciones periódicas; sustituye a ISO 8:1977 (ficha comprobada el 2026-12-26, texto no consultado)", "estado": "oficial"},
   {"ref": "Chicago Manual of Style, University of Chicago Press, edición vigente", "uso": "Criterios de edición, citas y referencias en revistas", "estado": "sugerida"},
   {"ref": "Asociación Internacional de Editores Científicos, guías de buenas prácticas editoriales", "uso": "Flujos editoriales de revistas académicas", "estado": "sugerida"},
   {"ref": "Documentación de plataformas de boletines y de gestión de revistas (por ejemplo, Open Journal Systems)", "uso": "Herramientas de recepción, evaluación y publicación (verificar vigencia)", "estado": "sugerida"}

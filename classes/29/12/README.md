@@ -234,12 +234,6 @@ Todo lo anterior puede resumirse en una pregunta: si alguien necesita este texto
 Mientras preparas la solicitud, explica con exactitud la situación a quienes envían textos: qué identificadores tienes, en qué catálogos figuras hoy y qué estás preparando, sin fechas que dependan de otros. Una frase como «la revista tiene ISSN y está en la biblioteca local; prepara su postulación a un directorio» es verificable y no crea falsas expectativas. Si alguien necesita una indexación concreta para una evaluación, conviene que lo sepa antes de enviar y que pueda elegir otro lugar. Perder un texto por decir la verdad es preferible a recibirlo con una promesa que no podrás cumplir y que después habrá que explicar.
 
 ## Ejemplo guiado
-## Ejemplo guiado
-## Ejemplo guiado
-## Ejemplo guiado
-## Ejemplo guiado
-## Ejemplo guiado
-## Ejemplo guiado
 
 Estudios del Puerto; datos inventados.
 
@@ -282,8 +276,6 @@ La lección es que no hay una escalera única de prestigio: los medios sirven a 
 
 Para cerrar el caso, Jimena escribe junto a cada acción del plan cuál de las capas de la primera figura afecta. Publicar el consejo y la política de evaluación pertenece al proceso visible; rehacer los PDF y unificar nombres, a los metadatos; cumplir el número anual, a la regularidad. Descubre que casi todas sus acciones estaban en los niveles de abajo y que ninguna era «postular». Ese orden explica el rechazo anterior mejor que cualquier queja sobre el formulario: había pedido la última capa sin haber construido las primeras, y el índice solo confirmó lo que un lector atento habría visto en el sitio.
 
-## Práctica
-## Práctica
 ## Práctica
 
 **Materiales.** Una revista real con sitio público, las guías vigentes de dos índices.
@@ -437,7 +429,6 @@ Lista de verificación:
 Antes de cerrar la evidencia, comprueba que cada «cumple» de tu tabla se pueda verificar sin pedirte ayuda. Si alguno depende de un correo, de tu memoria o de una intención, cámbialo a parcial y anota qué falta.
 
 ## Límites
-## Límites
 
 No se cubre cómo calcular métricas de citación ni las exigencias de cada base. Los requisitos de índices, costos de identificadores y políticas cambian: verifica su vigencia. Las licencias y derechos dependen de la ley aplicable; no es asesoría legal.
 
@@ -503,12 +494,6 @@ Sí: el personal de una biblioteca universitaria suele conocer estos procesos. P
 
 Las políticas deben estar en un idioma que entiendan quienes envían y quienes evalúan; si añades otro, mantenlos equivalentes.
 
-## Fuentes
-## Fuentes
-## Fuentes
-## Fuentes
-## Fuentes
-## Fuentes
 ## Fuentes
 
 - Directory of Open Access Journals, *Guide to applying*, https://doaj.org/apply/guide. Qué respalda: criterios de inclusión, información obligatoria, revisión, historia previa, licencias y endogamia (oficial, consultada el 2026-12-26).

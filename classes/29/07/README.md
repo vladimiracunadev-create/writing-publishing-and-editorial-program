@@ -226,10 +226,6 @@ La primera maqueta suele nacer con el material más bonito disponible: la fotogr
 Una hoja de estilo que nadie ha leído no cambia nada. Reúne a quienes escriben, editan y maquetan y muestra con ejemplos qué se espera de cada quien: quién entrega el título y la entradilla, con qué extensión, en qué formato llegan las imágenes y qué pasa cuando algo no cabe. Las autoras no necesitan conocer la retícula, pero sí los límites que les afectan, como el número de caracteres de un título o la orientación de las fotografías. Decirlo en la convocatoria o en la carta de aceptación evita discusiones en la primera prueba.
 
 ## Ejemplo guiado
-## Ejemplo guiado
-## Ejemplo guiado
-## Ejemplo guiado
-## Ejemplo guiado
 
 Plano Corto; todos los datos son inventados.
 
@@ -265,7 +261,6 @@ El cuarto número de Plano Corto recibe un ensayo de ocho páginas sin imágenes
 
 **Antes y después.** La primera maqueta parecía un documento escolar; la segunda pertenece a la misma revista que los portafolios. El sistema aguantó un contenido para el que no se diseñó, que es la mejor prueba de que es un sistema.
 
-## Práctica
 ## Práctica
 
 **Materiales.** Dos revistas que admires y una que no, un programa de maquetación o procesador, textos reales y tres imágenes propias o autorizadas.
@@ -450,10 +445,6 @@ Depende de dónde leerá la mayoría y de qué versión es la de referencia. Dec
 
 Las estructuras generales, como columnas y márgenes, son recursos comunes del oficio, pero copiar de manera reconocible la identidad de otra publicación puede confundir a los lectores y traer problemas legales según el lugar. Analízala para entender por qué funciona y construye tu solución a partir de tus propios contenidos.
 
-## Fuentes
-## Fuentes
-## Fuentes
-## Fuentes
 ## Fuentes
 
 - Josef Müller-Brockmann, *Grid Systems in Graphic Design*, Niggli. Qué respalda: la retícula como sistema de ordenación (sugerida, no consultada en esta versión).

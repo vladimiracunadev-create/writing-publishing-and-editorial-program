@@ -312,7 +312,7 @@ Cómo leer el estado: **oficial** = norma, ley u organismo de referencia; **suge
 | Centro Internacional del ISSN, Manual del ISSN, edición vigente | Registro e identificación de publicaciones seriadas | oficial |
 | Committee on Publication Ethics (COPE), directrices de ética de publicación | Evaluación, conflictos de interés y correcciones en revistas | oficial |
 | Directory of Open Access Journals (DOAJ), criterios de inclusión | Requisitos de transparencia y calidad de revistas de acceso abierto | oficial |
-| ISO 8:1977, Documentation — Presentation of periodicals | Convenciones de presentación de publicaciones periódicas | oficial |
+| ISO 8:2019, Information and documentation — Presentation and identification of periodicals | Convenciones de presentación de publicaciones periódicas; sustituye a ISO 8:1977 (ficha comprobada el 2026-12-26, texto no consultado) | oficial |
 | Chicago Manual of Style, University of Chicago Press, edición vigente | Criterios de edición, citas y referencias en revistas | sugerida |
 | Asociación Internacional de Editores Científicos, guías de buenas prácticas editoriales | Flujos editoriales de revistas académicas | sugerida |
 | Documentación de plataformas de boletines y de gestión de revistas (por ejemplo, Open Journal Systems) | Herramientas de recepción, evaluación y publicación (verificar vigencia) | sugerida |

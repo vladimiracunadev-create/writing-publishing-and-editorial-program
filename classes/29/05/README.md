@@ -206,9 +206,6 @@ Antes de abrir la convocatoria, recorre el flujo entero con un texto inventado. 
 La prueba cuesta una tarde y evita que las primeras autoras sean quienes descubran los fallos. Repítela cuando cambies de herramienta, cuando entre una persona nueva o cuando modifiques la ficha, porque cada cambio puede romper un paso que antes funcionaba sin que nadie lo note hasta que un envío se queda sin salida.
 
 ## Ejemplo guiado
-## Ejemplo guiado
-## Ejemplo guiado
-## Ejemplo guiado
 
 Reconstruimos Cuaderno del Faro; los datos son inventados.
 
@@ -244,7 +241,6 @@ La enseñanza es que un rechazo puede informar también a quien convoca. Si much
 
 Fíjate además en lo que Cuaderno del Faro no hizo: no suavizó la razón hasta volverla irreconocible. Escribir que el texto «no terminó de convencer» habría dejado al autor preguntándose si debía reescribirlo y enviarlo otra vez, cuando el obstáculo era el género y ninguna reescritura lo habría salvado. La claridad ahorra trabajo a ambas partes. También evitó comparar el ensayo con otros envíos o explicar cuántos textos competían, información que no ayuda al autor a decidir nada y que puede sonar a excusa.
 
-## Práctica
 ## Práctica
 
 **Materiales.** Cinco textos de prueba, propios o autorizados; tu línea editorial; una hoja de cálculo.
@@ -435,8 +431,6 @@ Se evalúa con las condiciones que estaban anunciadas cuando se envió. Las regl
 
 Consérvala el mismo tiempo que el envío y bórralas juntas. Guardar juicios sobre personas sin necesidad ni plazo crea un riesgo que no aporta nada a la revista; si quieres aprender de ellos, resume los patrones sin nombres.
 
-## Fuentes
-## Fuentes
 ## Fuentes
 
 - Committee on Publication Ethics (COPE), *Core Practices*. Qué respalda: procesos de revisión, conflictos de interés y comunicación de decisiones (sugerida, no consultada en esta versión).

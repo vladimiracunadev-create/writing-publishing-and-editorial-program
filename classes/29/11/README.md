@@ -240,12 +240,6 @@ A veces la mejor decisión financiera es rechazar dinero. Ocurre cuando su gesti
 Rechazar con cortesía mantiene abierta la relación. «No podemos aceptar esa condición, pero nos gustaría contar con vosotros como anunciantes identificados» ofrece una vía que respeta ambas partes. Anota el caso y el motivo, porque volverá a plantearse y conviene responder del mismo modo.
 
 ## Ejemplo guiado
-## Ejemplo guiado
-## Ejemplo guiado
-## Ejemplo guiado
-## Ejemplo guiado
-## Ejemplo guiado
-## Ejemplo guiado
 
 Salitre; todas las cifras son inventadas y en una moneda genérica.
 
@@ -279,7 +273,6 @@ Salitre postula a una ayuda para el segundo año. Se concede, pero la primera pa
 
 El caso muestra que un presupuesto equilibrado en el papel puede romperse por fechas.
 
-## Práctica
 ## Práctica
 
 **Materiales.** Hoja de cálculo, presupuesto real o estimado de una imprenta o copistería, tu calendario.
@@ -433,7 +426,6 @@ Lista de verificación:
 Antes de cerrar la evidencia, pide a una persona ajena que compare el escenario prudente con el texto: si no puede decir de dónde sale cada cifra o qué se hará si el saldo es negativo, el presupuesto todavía no está terminado.
 
 ## Límites
-## Límites
 
 Esta clase no es asesoría contable, fiscal ni legal: impuestos, contratos, publicidad y ayudas dependen de la ley aplicable. Las condiciones de ayudas y plataformas cambian: verifica su vigencia antes de decidir. Las cifras usadas son inventadas y no representan precios del mercado.
 
@@ -471,9 +463,6 @@ Al menos cada trimestre, y siempre antes de un gasto grande como la imprenta. Co
 
 Decídelo antes de tenerlo: fondo de reserva, pago a colaboradoras o mejora del siguiente número, y anota la decisión.
 
-## Fuentes
-## Fuentes
-## Fuentes
 ## Fuentes
 
 - Judith Butcher, Caroline Drake y Maureen Leach, *Butcher's Copy-editing*, Cambridge University Press. Qué respalda: el peso de las correcciones tardías en costos de producción (sugerida, no consultada en esta versión).

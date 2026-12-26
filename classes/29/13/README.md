@@ -238,12 +238,6 @@ Una política de archivo que solo conoce quien la redactó se abandona en el pri
 La asociación de El Faro Vecinal añadió la entrega del paquete de archivo como último punto de su lista de salida. Ese cambio pequeño hizo más por la memoria de la publicación que cualquier disco nuevo.
 
 ## Ejemplo guiado
-## Ejemplo guiado
-## Ejemplo guiado
-## Ejemplo guiado
-## Ejemplo guiado
-## Ejemplo guiado
-## Ejemplo guiado
 
 El Faro Vecinal; todos los datos inventados.
 
@@ -277,8 +271,6 @@ La lección es que la preservación se decide antes de la avería.
 
 Antes de dar por cerrada la primera versión de su política, la asociación la somete a una prueba con fecha: simula que el disco de la sede ha desaparecido y pide a la secretaria que recupere el número de hace tres años con las copias restantes. Encuentra la versión publicada en la nube y la maqueta en el disco de su casa, pero no los permisos, que solo estaban en un correo personal del antiguo diseñador. Lo resuelven guardando desde entonces cada permiso en la carpeta del número en el momento de recibirlo, no al final. La prueba tarda una tarde y revela lo que ninguna lectura de la política habría mostrado: que un plan de copias completo para los archivos visibles puede dejar fuera las piezas pequeñas que hacen posible reutilizarlos.
 
-## Práctica
-## Práctica
 ## Práctica
 
 **Materiales.** Un número (real o simulado), una hoja de cálculo, dos soportes distintos.
@@ -433,7 +425,6 @@ Lista de verificación:
 Antes de dar la evidencia por terminada, pide a alguien ajeno al equipo que siga la política para localizar y abrir un texto concreto de un número antiguo. Si no puede hacerlo sin preguntarte, ajusta los nombres, el índice o las instrucciones.
 
 ## Límites
-## Límites
 
 No se enseñan técnicas avanzadas de preservación ni de conservación del papel, que requieren especialistas. Depósito legal, derechos, datos personales y obras sin autor localizado dependen de la ley aplicable; no es asesoría legal. Las herramientas y servicios cambian: verifica su vigencia.
 
@@ -495,12 +486,6 @@ Inventaría lo que hay, anota los huecos sin suponer su contenido y busca ejempl
 
 Puede ser un apoyo, pero conserva también el original digital con su fecha y remitente, y regístralo en la ficha del número.
 
-## Fuentes
-## Fuentes
-## Fuentes
-## Fuentes
-## Fuentes
-## Fuentes
 ## Fuentes
 
 - ISO 14721, modelo de referencia OAIS para sistemas de información archivística abiertos. Qué respalda: las funciones de ingreso, conservación y acceso de un archivo digital (sugerida, no consultada en esta versión).

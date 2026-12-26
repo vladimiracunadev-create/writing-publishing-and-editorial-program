@@ -222,11 +222,6 @@ Vuelve después a tu línea editorial y comprueba si el análisis te obliga a ca
 El último apartado de tu análisis reúne lo observado en un juicio prudente. Di qué hace bien la revista, con un ejemplo concreto de un número; qué le falta respecto a lo que ella misma declara; y qué no puedes saber con la información disponible, como los envíos rechazados o las razones internas de una decisión. Evita cerrar con un veredicto de valor sin matices. Una frase como «en los dos números leídos la apertura anunciada no se refleja en las firmas, aunque dos entregas son una muestra pequeña» es útil y honesta, y deja a otra persona la posibilidad de verificarla y discutirla.
 
 ## Ejemplo guiado
-## Ejemplo guiado
-## Ejemplo guiado
-## Ejemplo guiado
-## Ejemplo guiado
-## Ejemplo guiado
 
 Hilo Sur, con datos inventados.
 
@@ -260,8 +255,6 @@ El caso muestra que la selección es una composición: aceptar lo mejor de cada 
 
 Compara ahora las dos versiones de la declaración de Hilo Sur. La primera, «publicamos lo mejor que llega», no puede fallar porque no dice qué es lo mejor ni de dónde llega; la segunda nombra géneros, procedencia y una regla sobre vínculos que cualquiera puede comprobar en el índice del número siguiente. Si el número 5 incumple la regla, la comunidad lo verá y la dirección tendrá que explicarlo. Esa exposición es incómoda y es precisamente la garantía que la declaración antigua no ofrecía.
 
-## Práctica
-## Práctica
 ## Práctica
 
 **Materiales.** Una revista literaria real a la que tengas acceso legal, con al menos dos números; hoja de cálculo.
@@ -450,10 +443,6 @@ Sí, y a veces es útil porque puedes ver su recorrido completo. Indica de dónd
 
 Habla de lo publicado y de lo declarado, no de las intenciones de las personas. Escribe cada hallazgo con su prueba, ofrece la explicación más benigna junto a la menos favorable y, si vas a difundirlo, permite a la revista corregir errores de hecho antes.
 
-## Fuentes
-## Fuentes
-## Fuentes
-## Fuentes
 ## Fuentes
 
 - Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*. Qué respalda: los sentidos de revista y crítica (sugerida, no consultada en esta versión).

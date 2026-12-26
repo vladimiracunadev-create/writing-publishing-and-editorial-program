@@ -89,6 +89,17 @@ def validar(n):
     faltan = [s for s in SECCIONES if s not in titulos]
     if faltan:
         errs.append("faltan secciones: " + ", ".join(faltan))
+    # encabezados repetidos entre hermanos (markdownlint MD024)
+    ruta_h, vistos = {}, set()
+    for almohadillas, h in re.findall(r"^(#{2,6}) +(.+?) *$", re.sub(r"^```.*?^```", "", cuerpo, flags=re.M | re.S), re.M):
+        nivel = len(almohadillas)
+        clave = (tuple(ruta_h.get(n) for n in range(2, nivel)), nivel, h)
+        if clave in vistos:
+            errs.append("encabezado repetido: " + h)
+            break
+        vistos.add(clave)
+        ruta_h = {n: v for n, v in ruta_h.items() if n < nivel}
+        ruta_h[nivel] = h
     if re.search(r"^# ", re.sub(r"```.*?```", "", cuerpo, flags=re.S), re.M):
         errs.append("no uses encabezados de nivel 1")
     if re.search(r"\]\((?!https://|#)", cuerpo):

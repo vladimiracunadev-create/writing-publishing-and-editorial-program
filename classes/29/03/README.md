@@ -152,7 +152,6 @@ La periodicidad también define cuánto espera quien escribe. En una revista sem
 Aclara también qué pasa con un texto aceptado cuando el número se llena o cambia de fecha. Algunas publicaciones reservan el texto para el siguiente número con una nueva fecha comunicada; otras fijan un plazo tras el cual la autora recupera libertad. Cualquiera de las dos es legítima si está escrita. Los derechos sobre el texto dependen de lo que se haya pactado y de la ley aplicable.
 
 ## Ejemplo guiado
-## Ejemplo guiado
 
 Volvamos a Tres Orillas; todas las cifras son inventadas.
 
@@ -205,8 +204,6 @@ Guarda también la fecha en que hiciste la prueba y los cambios que produjo; as�
 
 Por último, revisa el esquema cuando cambie alguien del equipo, aunque las fechas sigan siendo las mismas: la persona nueva puede tener menos horas o desconocer las pausas acordadas, y eso se descubre antes leyendo juntos el documento que esperando al primer incumplimiento.
 
-## Práctica
-## Práctica
 ## Práctica
 
 **Materiales.** Tu línea editorial, un calendario del próximo año, una hoja de cálculo.
@@ -389,8 +386,6 @@ Conviene que sí, junto al año o a la fecha. La cubierta es lo primero que mira
 
 Puede conservar su posición en la serie, pero la fecha real de disponibilidad debe quedar registrada y, si el desfase es grande, conviene explicarlo en los datos editoriales. Quien lee no debería suponer que los textos aparecieron meses antes de lo que lo hicieron.
 
-## Fuentes
-## Fuentes
 ## Fuentes
 
 - Centro Internacional del ISSN, página «What is an ISSN?», https://issn.org/?p=698. Qué respalda: la relación entre título seriado, identificación y ubicación del ISSN (oficial, consultada el 2026-12-26).
