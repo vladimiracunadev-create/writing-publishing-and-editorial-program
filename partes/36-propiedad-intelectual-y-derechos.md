@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-36%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-22-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-44-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-36%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-22-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-44-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,32 +67,32 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [36.01 · Derecho de autor: principios](../classes/36/01/README.md) | Resumen propio de principios con cinco ejemplos de lo protegido y lo no protegido | 📝 ficha (por desarrollar) |
-| 2 | [36.02 · Derechos morales y patrimoniales](../classes/36/02/README.md) | Cuadro de derechos morales y patrimoniales con un ejemplo editorial de cada uno | 📝 ficha (por desarrollar) |
-| 3 | [36.03 · Obra, titularidad y obra por encargo](../classes/36/03/README.md) | Matriz de titularidad de los elementos de un libro: texto, portada, ilustraciones y fotos | 📝 ficha (por desarrollar) |
-| 4 | [36.04 · Plazos de protección y dominio público](../classes/36/04/README.md) | Tabla de plazos de tres países para un mismo autor con fuente legal citada | 📝 ficha (por desarrollar) |
-| 5 | [36.05 · Excepciones y límites: cita, parodia, educación](../classes/36/05/README.md) | Análisis de cinco casos de uso con decisión, fundamento y duda pendiente | 📝 ficha (por desarrollar) |
-| 6 | [36.06 · Contrato de edición: cláusulas](../classes/36/06/README.md) | Lista comentada de cláusulas de un contrato con riesgos y preguntas para el autor | 📝 ficha (por desarrollar) |
-| 7 | [36.07 · Cesión, licencia y reversión de derechos](../classes/36/07/README.md) | Redacción de una cláusula de reversión con condiciones y plazos justificados | 📝 ficha (por desarrollar) |
-| 8 | [36.08 · Derechos subsidiarios: traducción, audio, adaptación](../classes/36/08/README.md) | Inventario de derechos subsidiarios de un título con estado, titular y posible comprador | 📝 ficha (por desarrollar) |
-| 9 | [36.09 · Derechos audiovisuales y derivados](../classes/36/09/README.md) | Esquema de contrato de opción con plazos, pagos y derechos reservados por el autor | 📝 ficha (por desarrollar) |
-| 10 | [36.10 · Copyright, copyleft y Creative Commons](../classes/36/10/README.md) | Elección razonada de una licencia para un título con pros, contras y texto de aviso | 📝 ficha (por desarrollar) |
-| 11 | [36.11 · Registros de obra y depósito](../classes/36/11/README.md) | Guía de trámites de registro y depósito de un país con organismos, plazos y costos verificados | 📝 ficha (por desarrollar) |
-| 12 | [36.12 · Gestión colectiva y sociedades de autores](../classes/36/12/README.md) | Ficha comparativa de dos sociedades de gestión con servicios, requisitos y cesiones | 📝 ficha (por desarrollar) |
-| 13 | [36.13 · Permisos de imágenes, textos y música](../classes/36/13/README.md) | Carta de solicitud de permiso y registro de permisos para un libro con material ajeno | 📝 ficha (por desarrollar) |
-| 14 | [36.14 · Plagio, apropiación e inspiración](../classes/36/14/README.md) | Informe comparativo de dos textos con criterios de similitud y conclusión prudente | 📝 ficha (por desarrollar) |
-| 15 | [36.15 · Marcas, títulos y nombres](../classes/36/15/README.md) | Búsqueda previa de un título y nombre de colección con resultados y riesgos | 📝 ficha (por desarrollar) |
-| 16 | [36.16 · Piratería y gestión de infracciones](../classes/36/16/README.md) | Protocolo de respuesta a una infracción con pasos, plantillas y criterios de escalada | 📝 ficha (por desarrollar) |
-| 17 | [36.17 · Derechos y plataformas digitales](../classes/36/17/README.md) | Resumen de los términos de dos plataformas con licencias concedidas y fecha de consulta | 📝 ficha (por desarrollar) |
-| 18 | [36.18 · Derechos e inteligencia artificial](../classes/36/18/README.md) | Cláusula de IA para un contrato con permisos, prohibiciones y declaración de uso | 📝 ficha (por desarrollar) |
-| 19 | [36.19 · Protección de datos de autores y lectores](../classes/36/19/README.md) | Registro de tratamientos de datos de una editorial con finalidad, base y plazo | 📝 ficha (por desarrollar) |
-| 20 | [36.20 · Derecho a la información, difamación y privacidad](../classes/36/20/README.md) | Lista de verificación de riesgo legal para un manuscrito con personas reales | 📝 ficha (por desarrollar) |
-| 21 | [36.21 · Contratos modelo y negociación](../classes/36/21/README.md) | Contrato modelo comentado con puntos negociables y propuesta alternativa | 📝 ficha (por desarrollar) |
-| 22 | [36.22 · Proyecto: matriz de derechos de un título](../classes/36/22/README.md) | Matriz de derechos completa con documentos de respaldo y plan de riesgos | 📝 ficha (por desarrollar) |
+| 1 | [36.01 · Derecho de autor: principios](../classes/36/01/README.md) | Resumen propio de principios con cinco ejemplos de lo protegido y lo no protegido | ✅ desarrollada |
+| 2 | [36.02 · Derechos morales y patrimoniales](../classes/36/02/README.md) | Cuadro de derechos morales y patrimoniales con un ejemplo editorial de cada uno | ✅ desarrollada |
+| 3 | [36.03 · Obra, titularidad y obra por encargo](../classes/36/03/README.md) | Matriz de titularidad de los elementos de un libro: texto, portada, ilustraciones y fotos | ✅ desarrollada |
+| 4 | [36.04 · Plazos de protección y dominio público](../classes/36/04/README.md) | Tabla de plazos de tres países para un mismo autor con fuente legal citada | ✅ desarrollada |
+| 5 | [36.05 · Excepciones y límites: cita, parodia, educación](../classes/36/05/README.md) | Análisis de cinco casos de uso con decisión, fundamento y duda pendiente | ✅ desarrollada |
+| 6 | [36.06 · Contrato de edición: cláusulas](../classes/36/06/README.md) | Lista comentada de cláusulas de un contrato con riesgos y preguntas para el autor | ✅ desarrollada |
+| 7 | [36.07 · Cesión, licencia y reversión de derechos](../classes/36/07/README.md) | Redacción de una cláusula de reversión con condiciones y plazos justificados | ✅ desarrollada |
+| 8 | [36.08 · Derechos subsidiarios: traducción, audio, adaptación](../classes/36/08/README.md) | Inventario de derechos subsidiarios de un título con estado, titular y posible comprador | ✅ desarrollada |
+| 9 | [36.09 · Derechos audiovisuales y derivados](../classes/36/09/README.md) | Esquema de contrato de opción con plazos, pagos y derechos reservados por el autor | ✅ desarrollada |
+| 10 | [36.10 · Copyright, copyleft y Creative Commons](../classes/36/10/README.md) | Elección razonada de una licencia para un título con pros, contras y texto de aviso | ✅ desarrollada |
+| 11 | [36.11 · Registros de obra y depósito](../classes/36/11/README.md) | Guía de trámites de registro y depósito de un país con organismos, plazos y costos verificados | ✅ desarrollada |
+| 12 | [36.12 · Gestión colectiva y sociedades de autores](../classes/36/12/README.md) | Ficha comparativa de dos sociedades de gestión con servicios, requisitos y cesiones | ✅ desarrollada |
+| 13 | [36.13 · Permisos de imágenes, textos y música](../classes/36/13/README.md) | Carta de solicitud de permiso y registro de permisos para un libro con material ajeno | ✅ desarrollada |
+| 14 | [36.14 · Plagio, apropiación e inspiración](../classes/36/14/README.md) | Informe comparativo de dos textos con criterios de similitud y conclusión prudente | ✅ desarrollada |
+| 15 | [36.15 · Marcas, títulos y nombres](../classes/36/15/README.md) | Búsqueda previa de un título y nombre de colección con resultados y riesgos | ✅ desarrollada |
+| 16 | [36.16 · Piratería y gestión de infracciones](../classes/36/16/README.md) | Protocolo de respuesta a una infracción con pasos, plantillas y criterios de escalada | ✅ desarrollada |
+| 17 | [36.17 · Derechos y plataformas digitales](../classes/36/17/README.md) | Resumen de los términos de dos plataformas con licencias concedidas y fecha de consulta | ✅ desarrollada |
+| 18 | [36.18 · Derechos e inteligencia artificial](../classes/36/18/README.md) | Cláusula de IA para un contrato con permisos, prohibiciones y declaración de uso | ✅ desarrollada |
+| 19 | [36.19 · Protección de datos de autores y lectores](../classes/36/19/README.md) | Registro de tratamientos de datos de una editorial con finalidad, base y plazo | ✅ desarrollada |
+| 20 | [36.20 · Derecho a la información, difamación y privacidad](../classes/36/20/README.md) | Lista de verificación de riesgo legal para un manuscrito con personas reales | ✅ desarrollada |
+| 21 | [36.21 · Contratos modelo y negociación](../classes/36/21/README.md) | Contrato modelo comentado con puntos negociables y propuesta alternativa | ✅ desarrollada |
+| 22 | [36.22 · Proyecto: matriz de derechos de un título](../classes/36/22/README.md) | Matriz de derechos completa con documentos de respaldo y plan de riesgos | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Derecho de autor: principios
 
