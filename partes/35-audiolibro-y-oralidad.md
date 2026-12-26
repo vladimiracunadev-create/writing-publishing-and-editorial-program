@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-35%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-18-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-36-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-35%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-18-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-36-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,28 +65,28 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [35.01 · Historia del audiolibro](../classes/35/01/README.md) | Línea de tiempo comentada con diez hitos del audiolibro y la fuente de cada uno. | 📝 ficha (por desarrollar) |
-| 2 | [35.02 · Mercado y plataformas de audiolibros](../classes/35/02/README.md) | Cuadro comparativo de tres plataformas con condiciones, formato exigido y fecha de consulta. | 📝 ficha (por desarrollar) |
-| 3 | [35.03 · Adaptar un texto para el oído](../classes/35/03/README.md) | Versión adaptada de un capítulo con lista de cambios, justificación y aprobación del autor. | 📝 ficha (por desarrollar) |
-| 4 | [35.04 · Narración: voz, interpretación y ritmo](../classes/35/04/README.md) | Grabación de dos minutos de un pasaje con ficha de decisiones de voz y ritmo. | 📝 ficha (por desarrollar) |
-| 5 | [35.05 · Dirigir una narración](../classes/35/05/README.md) | Hoja de dirección de una sesión con tomas, correcciones pedidas y decisiones finales. | 📝 ficha (por desarrollar) |
-| 6 | [35.06 · Guion de grabación y preparación del texto](../classes/35/06/README.md) | Guion marcado de un capítulo con glosario de pronunciación y plan de sesiones. | 📝 ficha (por desarrollar) |
-| 7 | [35.07 · Estudio, equipo y acústica](../classes/35/07/README.md) | Informe de prueba del espacio con nivel de ruido, eco y mejoras aplicadas, con audios antes y después. | 📝 ficha (por desarrollar) |
-| 8 | [35.08 · Grabación, edición y masterización](../classes/35/08/README.md) | Capítulo editado y masterizado con archivo original, archivo final y registro de procesos aplicados. | 📝 ficha (por desarrollar) |
-| 9 | [35.09 · Estándares técnicos de entrega (ACX y otros)](../classes/35/09/README.md) | Informe de verificación técnica de un archivo contra los requisitos de una plataforma, con fecha. | 📝 ficha (por desarrollar) |
-| 10 | [35.10 · Metadatos y archivos de audio](../classes/35/10/README.md) | Hoja de metadatos completa de un audiolibro y estructura de carpetas y nombres de archivo. | 📝 ficha (por desarrollar) |
-| 11 | [35.11 · Podcast narrativo y ficción sonora](../classes/35/11/README.md) | Guion y boceto sonoro de un episodio de tres minutos con lista de sonidos y licencias. | 📝 ficha (por desarrollar) |
-| 12 | [35.12 · Radioteatro y dramatización](../classes/35/12/README.md) | Guion dramatizado de una escena con reparto, indicaciones sonoras y grabación de prueba. | 📝 ficha (por desarrollar) |
-| 13 | [35.13 · Voces sintéticas: ventajas, riesgos y ética](../classes/35/13/README.md) | Política escrita de uso de voz sintética con casos permitidos, aviso al oyente y consentimiento requerido. | 📝 ficha (por desarrollar) |
-| 14 | [35.14 · Derechos de audio y contratos con narradores](../classes/35/14/README.md) | Borrador de contrato con narrador con cláusulas de cesión, pago, plazos y crédito, para revisión profesional. | 📝 ficha (por desarrollar) |
-| 15 | [35.15 · Costos y modelos de negocio](../classes/35/15/README.md) | Presupuesto de producción y proyección de retorno de un título, con supuestos explícitos. | 📝 ficha (por desarrollar) |
-| 16 | [35.16 · Accesibilidad en audio](../classes/35/16/README.md) | Lista de verificación de accesibilidad de un audiolibro con transcripción y navegación probadas. | 📝 ficha (por desarrollar) |
-| 17 | [35.17 · Marketing de audiolibros](../classes/35/17/README.md) | Plan de promoción de un audiolibro con muestra de audio, calendario y medición. | 📝 ficha (por desarrollar) |
-| 18 | [35.18 · Proyecto: capítulo de audiolibro producido](../classes/35/18/README.md) | Capítulo producido con archivo original, final, informe técnico, metadatos y declaración de uso de IA. | 📝 ficha (por desarrollar) |
+| 1 | [35.01 · Historia del audiolibro](../classes/35/01/README.md) | Línea de tiempo comentada con diez hitos del audiolibro y la fuente de cada uno. | ✅ desarrollada |
+| 2 | [35.02 · Mercado y plataformas de audiolibros](../classes/35/02/README.md) | Cuadro comparativo de tres plataformas con condiciones, formato exigido y fecha de consulta. | ✅ desarrollada |
+| 3 | [35.03 · Adaptar un texto para el oído](../classes/35/03/README.md) | Versión adaptada de un capítulo con lista de cambios, justificación y aprobación del autor. | ✅ desarrollada |
+| 4 | [35.04 · Narración: voz, interpretación y ritmo](../classes/35/04/README.md) | Grabación de dos minutos de un pasaje con ficha de decisiones de voz y ritmo. | ✅ desarrollada |
+| 5 | [35.05 · Dirigir una narración](../classes/35/05/README.md) | Hoja de dirección de una sesión con tomas, correcciones pedidas y decisiones finales. | ✅ desarrollada |
+| 6 | [35.06 · Guion de grabación y preparación del texto](../classes/35/06/README.md) | Guion marcado de un capítulo con glosario de pronunciación y plan de sesiones. | ✅ desarrollada |
+| 7 | [35.07 · Estudio, equipo y acústica](../classes/35/07/README.md) | Informe de prueba del espacio con nivel de ruido, eco y mejoras aplicadas, con audios antes y después. | ✅ desarrollada |
+| 8 | [35.08 · Grabación, edición y masterización](../classes/35/08/README.md) | Capítulo editado y masterizado con archivo original, archivo final y registro de procesos aplicados. | ✅ desarrollada |
+| 9 | [35.09 · Estándares técnicos de entrega (ACX y otros)](../classes/35/09/README.md) | Informe de verificación técnica de un archivo contra los requisitos de una plataforma, con fecha. | ✅ desarrollada |
+| 10 | [35.10 · Metadatos y archivos de audio](../classes/35/10/README.md) | Hoja de metadatos completa de un audiolibro y estructura de carpetas y nombres de archivo. | ✅ desarrollada |
+| 11 | [35.11 · Podcast narrativo y ficción sonora](../classes/35/11/README.md) | Guion y boceto sonoro de un episodio de tres minutos con lista de sonidos y licencias. | ✅ desarrollada |
+| 12 | [35.12 · Radioteatro y dramatización](../classes/35/12/README.md) | Guion dramatizado de una escena con reparto, indicaciones sonoras y grabación de prueba. | ✅ desarrollada |
+| 13 | [35.13 · Voces sintéticas: ventajas, riesgos y ética](../classes/35/13/README.md) | Política escrita de uso de voz sintética con casos permitidos, aviso al oyente y consentimiento requerido. | ✅ desarrollada |
+| 14 | [35.14 · Derechos de audio y contratos con narradores](../classes/35/14/README.md) | Borrador de contrato con narrador con cláusulas de cesión, pago, plazos y crédito, para revisión profesional. | ✅ desarrollada |
+| 15 | [35.15 · Costos y modelos de negocio](../classes/35/15/README.md) | Presupuesto de producción y proyección de retorno de un título, con supuestos explícitos. | ✅ desarrollada |
+| 16 | [35.16 · Accesibilidad en audio](../classes/35/16/README.md) | Lista de verificación de accesibilidad de un audiolibro con transcripción y navegación probadas. | ✅ desarrollada |
+| 17 | [35.17 · Marketing de audiolibros](../classes/35/17/README.md) | Plan de promoción de un audiolibro con muestra de audio, calendario y medición. | ✅ desarrollada |
+| 18 | [35.18 · Proyecto: capítulo de audiolibro producido](../classes/35/18/README.md) | Capítulo producido con archivo original, final, informe técnico, metadatos y declaración de uso de IA. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Historia del audiolibro
 
