@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-26%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-22-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-44-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-26%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-22-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-44-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -62,32 +62,32 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [26.01 · Del libro físico al libro digital](../classes/26/01/README.md) | Cuadro comparativo de un mismo capítulo en papel, PDF y EPUB con ventajas y límites. | 📝 ficha (por desarrollar) |
-| 2 | [26.02 · EPUB: estructura y paquete](../classes/26/02/README.md) | Diagrama anotado de un EPUB real con contenedor, manifiesto, spine y navegación. | 📝 ficha (por desarrollar) |
-| 3 | [26.03 · EPUB reflowable y fixed layout](../classes/26/03/README.md) | Criterio de decisión por tipo de libro con ejemplo de cada formato probado. | 📝 ficha (por desarrollar) |
-| 4 | [26.04 · CSS para ebooks y compatibilidad en lectores](../classes/26/04/README.md) | Hoja de estilo para ebook probada en tres lectores con tabla de diferencias. | 📝 ficha (por desarrollar) |
-| 5 | [26.05 · Navegación, tabla de contenido y landmarks](../classes/26/05/README.md) | Documento de navegación con tabla de contenido, landmarks y prueba de enlaces. | 📝 ficha (por desarrollar) |
-| 6 | [26.06 · Imágenes, fuentes y multimedia en EPUB](../classes/26/06/README.md) | EPUB con imágenes optimizadas, fuente incrustada con licencia y ficha de pesos. | 📝 ficha (por desarrollar) |
-| 7 | [26.07 · Validación con EPUBCheck](../classes/26/07/README.md) | Informe de EPUBCheck con errores clasificados, correcciones aplicadas y segunda validación. | 📝 ficha (por desarrollar) |
-| 8 | [26.08 · Ebooks en Kindle y conversión](../classes/26/08/README.md) | Registro de una conversión a Kindle con vista previa, diferencias y correcciones. | 📝 ficha (por desarrollar) |
-| 9 | [26.09 · PDF accesible](../classes/26/09/README.md) | PDF etiquetado con informe de comprobación de accesibilidad y correcciones registradas. | 📝 ficha (por desarrollar) |
-| 10 | [26.10 · Accesibilidad: principios WCAG y EPUB Accessibility](../classes/26/10/README.md) | Lista de comprobación de accesibilidad de un EPUB con criterios y evidencia de cada uno. | 📝 ficha (por desarrollar) |
-| 11 | [26.11 · Texto alternativo y descripciones de imágenes](../classes/26/11/README.md) | Conjunto de descripciones de diez imágenes de distinto tipo con criterio de cada una. | 📝 ficha (por desarrollar) |
-| 12 | [26.12 · Estructura semántica y orden de lectura](../classes/26/12/README.md) | Capítulo con semántica verificada y mapa de encabezados y orden de lectura. | 📝 ficha (por desarrollar) |
-| 13 | [26.13 · Lectores de pantalla y pruebas con usuarios](../classes/26/13/README.md) | Protocolo y resultados de una sesión de prueba con tareas, hallazgos y correcciones. | 📝 ficha (por desarrollar) |
-| 14 | [26.14 · Dislexia, baja visión y otras necesidades](../classes/26/14/README.md) | Guía de decisiones de diseño con necesidades, efecto y ajuste aplicado a un EPUB. | 📝 ficha (por desarrollar) |
-| 15 | [26.15 · Metadatos de accesibilidad](../classes/26/15/README.md) | Bloque de metadatos de accesibilidad completo y respaldado por pruebas. | 📝 ficha (por desarrollar) |
-| 16 | [26.16 · Normativa de accesibilidad: European Accessibility Act y otras](../classes/26/16/README.md) | Resumen de normas aplicables a un caso con fecha de consulta y fuente oficial. | 📝 ficha (por desarrollar) |
-| 17 | [26.17 · Audiolibros accesibles y sincronización](../classes/26/17/README.md) | Plan de un audiolibro accesible con formato, estructura, sincronización y pruebas. | 📝 ficha (por desarrollar) |
-| 18 | [26.18 · Libros interactivos y enriquecidos](../classes/26/18/README.md) | Prototipo de un elemento interactivo con alternativa accesible y pruebas en dos lectores. | 📝 ficha (por desarrollar) |
-| 19 | [26.19 · DRM, marca de agua y protección](../classes/26/19/README.md) | Análisis de pros y contras de tres modelos de protección para un título concreto. | 📝 ficha (por desarrollar) |
-| 20 | [26.20 · Apps de lectura y plataformas de préstamo digital](../classes/26/20/README.md) | Matriz de apps y plataformas con formatos admitidos, condiciones y pruebas realizadas. | 📝 ficha (por desarrollar) |
-| 21 | [26.21 · Proyecto: EPUB3 accesible validado](../classes/26/21/README.md) | EPUB3 validado con informe de pruebas, metadatos de accesibilidad y declaración de IA. | 📝 ficha (por desarrollar) |
-| 22 | [26.22 · Auditoría de accesibilidad de un libro existente](../classes/26/22/README.md) | Informe de auditoría con alcance, método, hallazgos con evidencia y plan priorizado. | 📝 ficha (por desarrollar) |
+| 1 | [26.01 · Del libro físico al libro digital](../classes/26/01/README.md) | Cuadro comparativo de un mismo capítulo en papel, PDF y EPUB con ventajas y límites. | ✅ desarrollada |
+| 2 | [26.02 · EPUB: estructura y paquete](../classes/26/02/README.md) | Diagrama anotado de un EPUB real con contenedor, manifiesto, spine y navegación. | ✅ desarrollada |
+| 3 | [26.03 · EPUB reflowable y fixed layout](../classes/26/03/README.md) | Criterio de decisión por tipo de libro con ejemplo de cada formato probado. | ✅ desarrollada |
+| 4 | [26.04 · CSS para ebooks y compatibilidad en lectores](../classes/26/04/README.md) | Hoja de estilo para ebook probada en tres lectores con tabla de diferencias. | ✅ desarrollada |
+| 5 | [26.05 · Navegación, tabla de contenido y landmarks](../classes/26/05/README.md) | Documento de navegación con tabla de contenido, landmarks y prueba de enlaces. | ✅ desarrollada |
+| 6 | [26.06 · Imágenes, fuentes y multimedia en EPUB](../classes/26/06/README.md) | EPUB con imágenes optimizadas, fuente incrustada con licencia y ficha de pesos. | ✅ desarrollada |
+| 7 | [26.07 · Validación con EPUBCheck](../classes/26/07/README.md) | Informe de EPUBCheck con errores clasificados, correcciones aplicadas y segunda validación. | ✅ desarrollada |
+| 8 | [26.08 · Ebooks en Kindle y conversión](../classes/26/08/README.md) | Registro de una conversión a Kindle con vista previa, diferencias y correcciones. | ✅ desarrollada |
+| 9 | [26.09 · PDF accesible](../classes/26/09/README.md) | PDF etiquetado con informe de comprobación de accesibilidad y correcciones registradas. | ✅ desarrollada |
+| 10 | [26.10 · Accesibilidad: principios WCAG y EPUB Accessibility](../classes/26/10/README.md) | Lista de comprobación de accesibilidad de un EPUB con criterios y evidencia de cada uno. | ✅ desarrollada |
+| 11 | [26.11 · Texto alternativo y descripciones de imágenes](../classes/26/11/README.md) | Conjunto de descripciones de diez imágenes de distinto tipo con criterio de cada una. | ✅ desarrollada |
+| 12 | [26.12 · Estructura semántica y orden de lectura](../classes/26/12/README.md) | Capítulo con semántica verificada y mapa de encabezados y orden de lectura. | ✅ desarrollada |
+| 13 | [26.13 · Lectores de pantalla y pruebas con usuarios](../classes/26/13/README.md) | Protocolo y resultados de una sesión de prueba con tareas, hallazgos y correcciones. | ✅ desarrollada |
+| 14 | [26.14 · Dislexia, baja visión y otras necesidades](../classes/26/14/README.md) | Guía de decisiones de diseño con necesidades, efecto y ajuste aplicado a un EPUB. | ✅ desarrollada |
+| 15 | [26.15 · Metadatos de accesibilidad](../classes/26/15/README.md) | Bloque de metadatos de accesibilidad completo y respaldado por pruebas. | ✅ desarrollada |
+| 16 | [26.16 · Normativa de accesibilidad: European Accessibility Act y otras](../classes/26/16/README.md) | Resumen de normas aplicables a un caso con fecha de consulta y fuente oficial. | ✅ desarrollada |
+| 17 | [26.17 · Audiolibros accesibles y sincronización](../classes/26/17/README.md) | Plan de un audiolibro accesible con formato, estructura, sincronización y pruebas. | ✅ desarrollada |
+| 18 | [26.18 · Libros interactivos y enriquecidos](../classes/26/18/README.md) | Prototipo de un elemento interactivo con alternativa accesible y pruebas en dos lectores. | ✅ desarrollada |
+| 19 | [26.19 · DRM, marca de agua y protección](../classes/26/19/README.md) | Análisis de pros y contras de tres modelos de protección para un título concreto. | ✅ desarrollada |
+| 20 | [26.20 · Apps de lectura y plataformas de préstamo digital](../classes/26/20/README.md) | Matriz de apps y plataformas con formatos admitidos, condiciones y pruebas realizadas. | ✅ desarrollada |
+| 21 | [26.21 · Proyecto: EPUB3 accesible validado](../classes/26/21/README.md) | EPUB3 validado con informe de pruebas, metadatos de accesibilidad y declaración de IA. | ✅ desarrollada |
+| 22 | [26.22 · Auditoría de accesibilidad de un libro existente](../classes/26/22/README.md) | Informe de auditoría con alcance, método, hallazgos con evidencia y plan priorizado. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Del libro físico al libro digital
 
