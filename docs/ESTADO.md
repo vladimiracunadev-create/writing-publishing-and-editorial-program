@@ -8,7 +8,7 @@ Resumen verificable y sin adornos. Última revisión: **2026-12-25** · versión
 | Estructura de cada clase (propósito, taller, errores, ejercicios, evidencia, evaluación) | ✅ en todas |
 | Catálogo de 57 roles con ficha detallada | ✅ redactado; 🟡 pendiente de revisión por profesionales de cada área |
 | 29 rutas (01–29) y ruta de adaptación transmedia, con etapas, clases y proyectos | ✅ redactadas; 🟡 pendientes de revisión experta |
-| Clases desarrolladas (≥5.000 palabras y figuras SVG) | ✅ 627 de 1.097 (bloques 01 a 27); 🟡 revisión experta y verificación de fuentes pendientes; el resto son fichas |
+| Clases desarrolladas (≥5.000 palabras y figuras SVG) | ✅ 657 de 1.097 (bloques 01 a 28); 🟡 revisión experta y verificación de fuentes pendientes; el resto son fichas |
 | 50 bloques con guía propia (`partes/`, SVG, clase por clase, fuentes) | ✅ redactados; 🟡 referencias «sugerida» sin consultar y descripciones de clase por ampliar |
 | 39 guías temáticas en `docs/` | ✅ redactadas; 🟡 referencias marcadas «verificar edición vigente» |
 | Documentación, plantillas y gobierno del repositorio | ✅ |

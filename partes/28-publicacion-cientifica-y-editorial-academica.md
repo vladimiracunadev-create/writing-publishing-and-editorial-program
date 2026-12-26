@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-28%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-30-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-60-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-28%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-30-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-60-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -64,40 +64,40 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [28.01 · Ecosistema de la publicación científica](../classes/28/01/README.md) | Diagrama del ecosistema con actores, funciones y flujos de un artículo concreto. | 📝 ficha (por desarrollar) |
-| 2 | [28.02 · Tipos de revistas, libros y actas](../classes/28/02/README.md) | Cuadro de tipos de publicación con función, público y criterios de evaluación. | 📝 ficha (por desarrollar) |
-| 3 | [28.03 · Revisión por pares: modelos y ética](../classes/28/03/README.md) | Informe de revisión simulado de un artículo con criterios, juicio y declaración de conflictos. | 📝 ficha (por desarrollar) |
-| 4 | [28.04 · Acceso abierto: vías, licencias y políticas](../classes/28/04/README.md) | Análisis de la política de acceso abierto de una revista con vías, licencia y costos por verificar. | 📝 ficha (por desarrollar) |
-| 5 | [28.05 · Editorial universitaria y de investigación](../classes/28/05/README.md) | Ficha de una editorial universitaria con misión, comité, flujo de evaluación y financiación. | 📝 ficha (por desarrollar) |
-| 6 | [28.06 · Estructura de un artículo científico](../classes/28/06/README.md) | Esquema de un artículo real con la función de cada sección y su resumen reescrito. | 📝 ficha (por desarrollar) |
-| 7 | [28.07 · Preparar un manuscrito para revisión](../classes/28/07/README.md) | Paquete de envío con manuscrito, carta de presentación y lista de verificación completa. | 📝 ficha (por desarrollar) |
-| 8 | [28.08 · Cartas de respuesta a revisores](../classes/28/08/README.md) | Carta de respuesta punto por punto con cambios señalados a tres comentarios simulados. | 📝 ficha (por desarrollar) |
-| 9 | [28.09 · Gestión de revisiones y decisiones editoriales](../classes/28/09/README.md) | Registro de decisión editorial con informes resumidos, decisión motivada y comunicación al autor. | 📝 ficha (por desarrollar) |
-| 10 | [28.10 · Plataformas editoriales: OJS y otras](../classes/28/10/README.md) | Instalación o demo configurada con una revista, secciones, roles y un envío de prueba. | 📝 ficha (por desarrollar) |
-| 11 | [28.11 · JATS XML: fundamentos](../classes/28/11/README.md) | Un artículo breve marcado en JATS XML y validado con una herramienta. | 📝 ficha (por desarrollar) |
-| 12 | [28.12 · Flujo de producción con XML](../classes/28/12/README.md) | Diagrama de un flujo XML con entradas, validaciones y salidas y un caso probado. | 📝 ficha (por desarrollar) |
-| 13 | [28.13 · Citas, referencias y gestores bibliográficos](../classes/28/13/README.md) | Biblioteca de veinte referencias en un gestor y un documento con citas generadas. | 📝 ficha (por desarrollar) |
-| 14 | [28.14 · Estilos de referencia y normalización](../classes/28/14/README.md) | La misma lista de diez referencias normalizada en dos estilos con una tabla de diferencias. | 📝 ficha (por desarrollar) |
-| 15 | [28.15 · Figuras, tablas y datos suplementarios](../classes/28/15/README.md) | Tres figuras y dos tablas con títulos y notas autosuficientes y un permiso de uso. | 📝 ficha (por desarrollar) |
-| 16 | [28.16 · Datos abiertos y reproducibilidad](../classes/28/16/README.md) | Plan de gestión de datos de una página con formato, repositorio, licencia y restricciones. | 📝 ficha (por desarrollar) |
-| 17 | [28.17 · Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc](../classes/28/17/README.md) | Tabla de cinco indexadores con criterios, alcance y vigencia por verificar. | 📝 ficha (por desarrollar) |
-| 18 | [28.18 · Indicadores bibliométricos y su crítica](../classes/28/18/README.md) | Análisis de tres indicadores de una revista con sus límites y una nota crítica. | 📝 ficha (por desarrollar) |
-| 19 | [28.19 · Integridad: plagio, fabricación y revistas depredadoras](../classes/28/19/README.md) | Lista de verificación para evaluar una revista y un caso de integridad analizado. | 📝 ficha (por desarrollar) |
-| 20 | [28.20 · Retractaciones y correcciones](../classes/28/20/README.md) | Aviso de corrección y de retractación redactados para dos casos simulados. | 📝 ficha (por desarrollar) |
-| 21 | [28.21 · Derechos de autor y licencias Creative Commons en ciencia](../classes/28/21/README.md) | Cuadro de licencias CC con condiciones y un acuerdo de publicación analizado. | 📝 ficha (por desarrollar) |
-| 22 | [28.22 · Repositorios institucionales](../classes/28/22/README.md) | Un depósito simulado con metadatos completos y política de acceso. | 📝 ficha (por desarrollar) |
-| 23 | [28.23 · Preprints y ciencia abierta](../classes/28/23/README.md) | Nota comparativa de ciclo con y sin preprint y las políticas de dos revistas. | 📝 ficha (por desarrollar) |
-| 24 | [28.24 · Libros académicos: propuesta, evaluación y producción](../classes/28/24/README.md) | Propuesta editorial de un libro académico con público, aporte, estructura y plan de evaluación. | 📝 ficha (por desarrollar) |
-| 25 | [28.25 · Edición de actas y volúmenes colectivos](../classes/28/25/README.md) | Manual de estilo del volumen y calendario de edición de un libro colectivo. | 📝 ficha (por desarrollar) |
-| 26 | [28.26 · Edición crítica y aparato filológico](../classes/28/26/README.md) | Fragmento editado con aparato de variantes y criterios de edición explicitados. | 📝 ficha (por desarrollar) |
-| 27 | [28.27 · Humanidades digitales y edición digital académica](../classes/28/27/README.md) | Ficha de un proyecto de edición digital con estándares, publicación y plan de preservación. | 📝 ficha (por desarrollar) |
-| 28 | [28.28 · Traducción científica](../classes/28/28/README.md) | Glosario de un proyecto de traducción con diez términos y una muestra traducida y revisada. | 📝 ficha (por desarrollar) |
-| 29 | [28.29 · Comunicación científica y divulgación](../classes/28/29/README.md) | Texto de divulgación de 600 palabras a partir de un artículo, con verificación de afirmaciones. | 📝 ficha (por desarrollar) |
-| 30 | [28.30 · Proyecto: dossier editorial de un artículo hasta su publicación](../classes/28/30/README.md) | Dossier completo del recorrido de un artículo con documentos, decisiones y metadatos. | 📝 ficha (por desarrollar) |
+| 1 | [28.01 · Ecosistema de la publicación científica](../classes/28/01/README.md) | Diagrama del ecosistema con actores, funciones y flujos de un artículo concreto. | ✅ desarrollada |
+| 2 | [28.02 · Tipos de revistas, libros y actas](../classes/28/02/README.md) | Cuadro de tipos de publicación con función, público y criterios de evaluación. | ✅ desarrollada |
+| 3 | [28.03 · Revisión por pares: modelos y ética](../classes/28/03/README.md) | Informe de revisión simulado de un artículo con criterios, juicio y declaración de conflictos. | ✅ desarrollada |
+| 4 | [28.04 · Acceso abierto: vías, licencias y políticas](../classes/28/04/README.md) | Análisis de la política de acceso abierto de una revista con vías, licencia y costos por verificar. | ✅ desarrollada |
+| 5 | [28.05 · Editorial universitaria y de investigación](../classes/28/05/README.md) | Ficha de una editorial universitaria con misión, comité, flujo de evaluación y financiación. | ✅ desarrollada |
+| 6 | [28.06 · Estructura de un artículo científico](../classes/28/06/README.md) | Esquema de un artículo real con la función de cada sección y su resumen reescrito. | ✅ desarrollada |
+| 7 | [28.07 · Preparar un manuscrito para revisión](../classes/28/07/README.md) | Paquete de envío con manuscrito, carta de presentación y lista de verificación completa. | ✅ desarrollada |
+| 8 | [28.08 · Cartas de respuesta a revisores](../classes/28/08/README.md) | Carta de respuesta punto por punto con cambios señalados a tres comentarios simulados. | ✅ desarrollada |
+| 9 | [28.09 · Gestión de revisiones y decisiones editoriales](../classes/28/09/README.md) | Registro de decisión editorial con informes resumidos, decisión motivada y comunicación al autor. | ✅ desarrollada |
+| 10 | [28.10 · Plataformas editoriales: OJS y otras](../classes/28/10/README.md) | Instalación o demo configurada con una revista, secciones, roles y un envío de prueba. | ✅ desarrollada |
+| 11 | [28.11 · JATS XML: fundamentos](../classes/28/11/README.md) | Un artículo breve marcado en JATS XML y validado con una herramienta. | ✅ desarrollada |
+| 12 | [28.12 · Flujo de producción con XML](../classes/28/12/README.md) | Diagrama de un flujo XML con entradas, validaciones y salidas y un caso probado. | ✅ desarrollada |
+| 13 | [28.13 · Citas, referencias y gestores bibliográficos](../classes/28/13/README.md) | Biblioteca de veinte referencias en un gestor y un documento con citas generadas. | ✅ desarrollada |
+| 14 | [28.14 · Estilos de referencia y normalización](../classes/28/14/README.md) | La misma lista de diez referencias normalizada en dos estilos con una tabla de diferencias. | ✅ desarrollada |
+| 15 | [28.15 · Figuras, tablas y datos suplementarios](../classes/28/15/README.md) | Tres figuras y dos tablas con títulos y notas autosuficientes y un permiso de uso. | ✅ desarrollada |
+| 16 | [28.16 · Datos abiertos y reproducibilidad](../classes/28/16/README.md) | Plan de gestión de datos de una página con formato, repositorio, licencia y restricciones. | ✅ desarrollada |
+| 17 | [28.17 · Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc](../classes/28/17/README.md) | Tabla de cinco indexadores con criterios, alcance y vigencia por verificar. | ✅ desarrollada |
+| 18 | [28.18 · Indicadores bibliométricos y su crítica](../classes/28/18/README.md) | Análisis de tres indicadores de una revista con sus límites y una nota crítica. | ✅ desarrollada |
+| 19 | [28.19 · Integridad: plagio, fabricación y revistas depredadoras](../classes/28/19/README.md) | Lista de verificación para evaluar una revista y un caso de integridad analizado. | ✅ desarrollada |
+| 20 | [28.20 · Retractaciones y correcciones](../classes/28/20/README.md) | Aviso de corrección y de retractación redactados para dos casos simulados. | ✅ desarrollada |
+| 21 | [28.21 · Derechos de autor y licencias Creative Commons en ciencia](../classes/28/21/README.md) | Cuadro de licencias CC con condiciones y un acuerdo de publicación analizado. | ✅ desarrollada |
+| 22 | [28.22 · Repositorios institucionales](../classes/28/22/README.md) | Un depósito simulado con metadatos completos y política de acceso. | ✅ desarrollada |
+| 23 | [28.23 · Preprints y ciencia abierta](../classes/28/23/README.md) | Nota comparativa de ciclo con y sin preprint y las políticas de dos revistas. | ✅ desarrollada |
+| 24 | [28.24 · Libros académicos: propuesta, evaluación y producción](../classes/28/24/README.md) | Propuesta editorial de un libro académico con público, aporte, estructura y plan de evaluación. | ✅ desarrollada |
+| 25 | [28.25 · Edición de actas y volúmenes colectivos](../classes/28/25/README.md) | Manual de estilo del volumen y calendario de edición de un libro colectivo. | ✅ desarrollada |
+| 26 | [28.26 · Edición crítica y aparato filológico](../classes/28/26/README.md) | Fragmento editado con aparato de variantes y criterios de edición explicitados. | ✅ desarrollada |
+| 27 | [28.27 · Humanidades digitales y edición digital académica](../classes/28/27/README.md) | Ficha de un proyecto de edición digital con estándares, publicación y plan de preservación. | ✅ desarrollada |
+| 28 | [28.28 · Traducción científica](../classes/28/28/README.md) | Glosario de un proyecto de traducción con diez términos y una muestra traducida y revisada. | ✅ desarrollada |
+| 29 | [28.29 · Comunicación científica y divulgación](../classes/28/29/README.md) | Texto de divulgación de 600 palabras a partir de un artículo, con verificación de afirmaciones. | ✅ desarrollada |
+| 30 | [28.30 · Proyecto: dossier editorial de un artículo hasta su publicación](../classes/28/30/README.md) | Dossier completo del recorrido de un artículo con documentos, decisiones y metadatos. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Ecosistema de la publicación científica
 

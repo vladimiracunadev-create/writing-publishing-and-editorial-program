@@ -119,7 +119,7 @@ Cada **bloque** (parte) es una guía navegable: de qué trata, por qué está en
 | **25** | [Tipografía, diseño y producción física](partes/25-tipografia-diseno-y-produccion-fisica.md) | Entender la tipografía, el diseño y la producción física del libro para decidir, especificar y presupuestar un impreso con criterio. | [24](classes/25/01/README.md) | 📘 ✅ clases |
 | **26** | [Digital publishing, EPUB y accesibilidad](partes/26-digital-publishing-epub-y-accesibilidad.md) | Aprendes a producir libros digitales bien construidos y accesibles: EPUB, PDF, Kindle, validación, pruebas con usuarios, metadatos y normativa de accesibilidad. | [22](classes/26/01/README.md) | 📘 ✅ clases |
 | **27** | [Metadatos, identificadores y descubribilidad](partes/27-metadatos-identificadores-y-descubribilidad.md) | Aprendes a describir un libro con datos fiables (ISBN, ONIX, clasificaciones, MARC) para que librerías, bibliotecas y buscadores lo encuentren y lo traten bien. | [22](classes/27/01/README.md) | 📘 ✅ clases |
-| **28** | [Publicación científica y editorial académica](partes/28-publicacion-cientifica-y-editorial-academica.md) | Comprender cómo se evalúa, edita, produce, indexa y conserva la publicación científica y académica, con integridad y acceso abierto. | [30](classes/28/01/README.md) | 📘 |
+| **28** | [Publicación científica y editorial académica](partes/28-publicacion-cientifica-y-editorial-academica.md) | Comprender cómo se evalúa, edita, produce, indexa y conserva la publicación científica y académica, con integridad y acceso abierto. | [30](classes/28/01/README.md) | 📘 ✅ clases |
 | **29** | [Revistas y publicaciones seriadas](partes/29-revistas-y-publicaciones-seriadas.md) | Aprendes a concebir, planificar, producir y sostener una revista, un boletín o un fanzine, desde la línea editorial hasta el archivo de números. | [14](classes/29/01/README.md) | 📘 |
 | **30** | [Bibliotecología, catalogación y preservación](partes/30-bibliotecologia-catalogacion-y-preservacion.md) | Aprendes cómo las bibliotecas y los archivos organizan, describen, conservan y dan acceso a libros y documentos, y qué debe hacer una editorial para encajar en ese sistema. | [24](classes/30/01/README.md) | 📘 |
 | **31** | [Localización, traducción e internacionalización](partes/31-localizacion-traduccion-e-internacionalizacion.md) | Aprendes a llevar un libro a otro idioma y mercado: traducir, revisar, negociar derechos, adaptar el formato y la tipografía, y decidir con criterio el papel de la IA. | [20](classes/31/01/README.md) | 📘 |
@@ -260,7 +260,7 @@ python3 scripts/build_curriculum.py  # regenera clases, partes, datos y document
 - 🚫 asesoría legal, fiscal ni de inversión;
 - 🚫 una promesa de empleo o de ingresos;
 - 🚫 una colección de textos copiados: se estudian **mecanismos**, no voces;
-- 🚫 (todavía) un curso completo: 627 de las 1.097 clases están desarrolladas (bloques 01 a 27); el resto son fichas.
+- 🚫 (todavía) un curso completo: 657 de las 1.097 clases están desarrolladas (bloques 01 a 28); el resto son fichas.
 
 </td>
 </tr>
