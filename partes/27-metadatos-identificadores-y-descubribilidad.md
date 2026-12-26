@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-27%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-22-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-44-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-27%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-22-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-44-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,32 +65,32 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [27.01 · Qué son los metadatos y por qué importan](../classes/27/01/README.md) | Inventario de metadatos de un libro real, clasificado en descriptivos, administrativos y técnicos | 📝 ficha (por desarrollar) |
-| 2 | [27.02 · ISBN: estructura, asignación y errores](../classes/27/02/README.md) | Hoja con ISBN de cada formato de un título y verificación del dígito de control | 📝 ficha (por desarrollar) |
-| 3 | [27.03 · ISSN, DOI, ORCID y otros identificadores](../classes/27/03/README.md) | Tabla que asigna el identificador adecuado a cinco objetos editoriales, con justificación | 📝 ficha (por desarrollar) |
-| 4 | [27.04 · ISNI, GTIN y códigos de barras](../classes/27/04/README.md) | Código de barras generado y comprobado para un ISBN, más nota sobre su zona de silencio | 📝 ficha (por desarrollar) |
-| 5 | [27.05 · Clasificaciones temáticas: BISAC, Thema, CDU, Dewey](../classes/27/05/README.md) | Un mismo libro clasificado en BISAC, Thema y CDU, con una nota sobre diferencias | 📝 ficha (por desarrollar) |
-| 6 | [27.06 · ONIX para libros](../classes/27/06/README.md) | Registro ONIX de un título leído y anotado, con cada bloque identificado | 📝 ficha (por desarrollar) |
-| 7 | [27.07 · Registros MARC](../classes/27/07/README.md) | Registro MARC básico de un libro con campos, indicadores y subcampos explicados | 📝 ficha (por desarrollar) |
-| 8 | [27.08 · BIBFRAME y datos enlazados](../classes/27/08/README.md) | Esquema que representa un libro como obra, instancia y ejemplar, con sus enlaces | 📝 ficha (por desarrollar) |
-| 9 | [27.09 · Dublin Core y esquemas simples](../classes/27/09/README.md) | Tabla de correspondencia entre campos Dublin Core y campos de una ficha ONIX | 📝 ficha (por desarrollar) |
-| 10 | [27.10 · Palabras clave y categorías en tiendas](../classes/27/10/README.md) | Lista justificada de siete palabras clave y dos categorías para un título, con fecha de consulta | 📝 ficha (por desarrollar) |
-| 11 | [27.11 · Sinopsis, texto de ventas y SEO](../classes/27/11/README.md) | Sinopsis larga y corta de un título, con una lista de términos buscables incorporados | 📝 ficha (por desarrollar) |
-| 12 | [27.12 · Metadatos para plataformas de autopublicación](../classes/27/12/README.md) | Ficha maestra y tabla de equivalencias campo a campo para dos plataformas | 📝 ficha (por desarrollar) |
-| 13 | [27.13 · Metadatos para librerías y distribuidores](../classes/27/13/README.md) | Ficha de producto lista para enviar a un distribuidor, con dimensiones, peso, precio y fecha | 📝 ficha (por desarrollar) |
-| 14 | [27.14 · Metadatos para bibliotecas](../classes/27/14/README.md) | Página de créditos revisada con los datos que una biblioteca necesita para catalogar | 📝 ficha (por desarrollar) |
-| 15 | [27.15 · Calidad de metadatos y auditoría](../classes/27/15/README.md) | Informe de auditoría con muestra, criterios, errores hallados y acciones correctivas | 📝 ficha (por desarrollar) |
-| 16 | [27.16 · Metadatos de accesibilidad y de derechos](../classes/27/16/README.md) | Declaración de accesibilidad y de derechos de un título, con la evidencia de cada afirmación | 📝 ficha (por desarrollar) |
-| 17 | [27.17 · Metadatos en EPUB y PDF](../classes/27/17/README.md) | Archivo EPUB y PDF con metadatos internos corregidos y comprobados con un visor | 📝 ficha (por desarrollar) |
-| 18 | [27.18 · Datos de autoridad y control de nombres](../classes/27/18/README.md) | Tabla de autoridad con forma preferida, variantes e identificadores de tres autorías | 📝 ficha (por desarrollar) |
-| 19 | [27.19 · Descubribilidad en buscadores y catálogos](../classes/27/19/README.md) | Prueba de búsqueda con diez consultas, resultados anotados y mejoras propuestas | 📝 ficha (por desarrollar) |
-| 20 | [27.20 · Gestión de metadatos a escala](../classes/27/20/README.md) | Diseño de flujo de metadatos con fuente maestra, validación, responsables y frecuencia | 📝 ficha (por desarrollar) |
-| 21 | [27.21 · Proyecto: ficha de metadatos completa multicanal](../classes/27/21/README.md) | Ficha maestra más cuatro versiones por canal, con lista de verificación firmada | 📝 ficha (por desarrollar) |
-| 22 | [27.22 · Simulador: corregir un feed ONIX defectuoso](../classes/27/22/README.md) | Feed ONIX corregido más informe con cada error, su causa y su corrección | 📝 ficha (por desarrollar) |
+| 1 | [27.01 · Qué son los metadatos y por qué importan](../classes/27/01/README.md) | Inventario de metadatos de un libro real, clasificado en descriptivos, administrativos y técnicos | ✅ desarrollada |
+| 2 | [27.02 · ISBN: estructura, asignación y errores](../classes/27/02/README.md) | Hoja con ISBN de cada formato de un título y verificación del dígito de control | ✅ desarrollada |
+| 3 | [27.03 · ISSN, DOI, ORCID y otros identificadores](../classes/27/03/README.md) | Tabla que asigna el identificador adecuado a cinco objetos editoriales, con justificación | ✅ desarrollada |
+| 4 | [27.04 · ISNI, GTIN y códigos de barras](../classes/27/04/README.md) | Código de barras generado y comprobado para un ISBN, más nota sobre su zona de silencio | ✅ desarrollada |
+| 5 | [27.05 · Clasificaciones temáticas: BISAC, Thema, CDU, Dewey](../classes/27/05/README.md) | Un mismo libro clasificado en BISAC, Thema y CDU, con una nota sobre diferencias | ✅ desarrollada |
+| 6 | [27.06 · ONIX para libros](../classes/27/06/README.md) | Registro ONIX de un título leído y anotado, con cada bloque identificado | ✅ desarrollada |
+| 7 | [27.07 · Registros MARC](../classes/27/07/README.md) | Registro MARC básico de un libro con campos, indicadores y subcampos explicados | ✅ desarrollada |
+| 8 | [27.08 · BIBFRAME y datos enlazados](../classes/27/08/README.md) | Esquema que representa un libro como obra, instancia y ejemplar, con sus enlaces | ✅ desarrollada |
+| 9 | [27.09 · Dublin Core y esquemas simples](../classes/27/09/README.md) | Tabla de correspondencia entre campos Dublin Core y campos de una ficha ONIX | ✅ desarrollada |
+| 10 | [27.10 · Palabras clave y categorías en tiendas](../classes/27/10/README.md) | Lista justificada de siete palabras clave y dos categorías para un título, con fecha de consulta | ✅ desarrollada |
+| 11 | [27.11 · Sinopsis, texto de ventas y SEO](../classes/27/11/README.md) | Sinopsis larga y corta de un título, con una lista de términos buscables incorporados | ✅ desarrollada |
+| 12 | [27.12 · Metadatos para plataformas de autopublicación](../classes/27/12/README.md) | Ficha maestra y tabla de equivalencias campo a campo para dos plataformas | ✅ desarrollada |
+| 13 | [27.13 · Metadatos para librerías y distribuidores](../classes/27/13/README.md) | Ficha de producto lista para enviar a un distribuidor, con dimensiones, peso, precio y fecha | ✅ desarrollada |
+| 14 | [27.14 · Metadatos para bibliotecas](../classes/27/14/README.md) | Página de créditos revisada con los datos que una biblioteca necesita para catalogar | ✅ desarrollada |
+| 15 | [27.15 · Calidad de metadatos y auditoría](../classes/27/15/README.md) | Informe de auditoría con muestra, criterios, errores hallados y acciones correctivas | ✅ desarrollada |
+| 16 | [27.16 · Metadatos de accesibilidad y de derechos](../classes/27/16/README.md) | Declaración de accesibilidad y de derechos de un título, con la evidencia de cada afirmación | ✅ desarrollada |
+| 17 | [27.17 · Metadatos en EPUB y PDF](../classes/27/17/README.md) | Archivo EPUB y PDF con metadatos internos corregidos y comprobados con un visor | ✅ desarrollada |
+| 18 | [27.18 · Datos de autoridad y control de nombres](../classes/27/18/README.md) | Tabla de autoridad con forma preferida, variantes e identificadores de tres autorías | ✅ desarrollada |
+| 19 | [27.19 · Descubribilidad en buscadores y catálogos](../classes/27/19/README.md) | Prueba de búsqueda con diez consultas, resultados anotados y mejoras propuestas | ✅ desarrollada |
+| 20 | [27.20 · Gestión de metadatos a escala](../classes/27/20/README.md) | Diseño de flujo de metadatos con fuente maestra, validación, responsables y frecuencia | ✅ desarrollada |
+| 21 | [27.21 · Proyecto: ficha de metadatos completa multicanal](../classes/27/21/README.md) | Ficha maestra más cuatro versiones por canal, con lista de verificación firmada | ✅ desarrollada |
+| 22 | [27.22 · Simulador: corregir un feed ONIX defectuoso](../classes/27/22/README.md) | Feed ONIX corregido más informe con cada error, su causa y su corrección | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Qué son los metadatos y por qué importan
 
