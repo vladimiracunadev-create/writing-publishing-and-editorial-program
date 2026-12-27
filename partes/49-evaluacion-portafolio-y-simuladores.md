@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-49%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-12-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-24-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-49%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-12-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-24-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -66,22 +66,22 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [49.01 · Evaluación por competencias L0–L10](../classes/49/01/README.md) | Tabla de tus competencias con nivel estimado y evidencia que lo respalda | 📝 ficha (por desarrollar) |
-| 2 | [49.02 · Rúbricas de evidencia](../classes/49/02/README.md) | Rúbrica propia de cinco criterios y tres niveles aplicada a un trabajo | 📝 ficha (por desarrollar) |
-| 3 | [49.03 · Portafolio profesional del editor](../classes/49/03/README.md) | Portafolio de editor con cinco evidencias, reflexión y criterio de selección | 📝 ficha (por desarrollar) |
-| 4 | [49.04 · Portafolio profesional del escritor](../classes/49/04/README.md) | Portafolio de escritor con piezas, versiones y nota de presentación | 📝 ficha (por desarrollar) |
-| 5 | [49.05 · Autoevaluación y coevaluación](../classes/49/05/README.md) | Autoevaluación con rúbrica y una coevaluación con sus comentarios registrados | 📝 ficha (por desarrollar) |
-| 6 | [49.06 · Registro de errores y mejora continua](../classes/49/06/README.md) | Registro de diez errores con causa, corrección y cambio de proceso | 📝 ficha (por desarrollar) |
-| 7 | [49.07 · Simulador: dirigir una editorial por un año](../classes/49/07/README.md) | Plan anual, registro de decisiones y balance final de la editorial simulada | 📝 ficha (por desarrollar) |
-| 8 | [49.08 · Simulador: crisis editorial](../classes/49/08/README.md) | Plan de respuesta, comunicados y informe posterior de una crisis simulada | 📝 ficha (por desarrollar) |
-| 9 | [49.09 · Simulador: manuscrito problemático](../classes/49/09/README.md) | Informe de diagnóstico, recomendación y carta al autor sobre un original simulado | 📝 ficha (por desarrollar) |
-| 10 | [49.10 · Simulador: lanzamiento de un libro](../classes/49/10/README.md) | Cronograma de lanzamiento, ficha de metadatos y plan de comunicación | 📝 ficha (por desarrollar) |
-| 11 | [49.11 · Auditoría de proyecto editorial](../classes/49/11/README.md) | Informe de auditoría con hallazgos, riesgos y acciones priorizadas | 📝 ficha (por desarrollar) |
-| 12 | [49.12 · Certificación interna de competencias](../classes/49/12/README.md) | Informe de certificación con nivel por competencia y evidencia enlazada | 📝 ficha (por desarrollar) |
+| 1 | [49.01 · Evaluación por competencias L0–L10](../classes/49/01/README.md) | Tabla de tus competencias con nivel estimado y evidencia que lo respalda | ✅ desarrollada |
+| 2 | [49.02 · Rúbricas de evidencia](../classes/49/02/README.md) | Rúbrica propia de cinco criterios y tres niveles aplicada a un trabajo | ✅ desarrollada |
+| 3 | [49.03 · Portafolio profesional del editor](../classes/49/03/README.md) | Portafolio de editor con cinco evidencias, reflexión y criterio de selección | ✅ desarrollada |
+| 4 | [49.04 · Portafolio profesional del escritor](../classes/49/04/README.md) | Portafolio de escritor con piezas, versiones y nota de presentación | ✅ desarrollada |
+| 5 | [49.05 · Autoevaluación y coevaluación](../classes/49/05/README.md) | Autoevaluación con rúbrica y una coevaluación con sus comentarios registrados | ✅ desarrollada |
+| 6 | [49.06 · Registro de errores y mejora continua](../classes/49/06/README.md) | Registro de diez errores con causa, corrección y cambio de proceso | ✅ desarrollada |
+| 7 | [49.07 · Simulador: dirigir una editorial por un año](../classes/49/07/README.md) | Plan anual, registro de decisiones y balance final de la editorial simulada | ✅ desarrollada |
+| 8 | [49.08 · Simulador: crisis editorial](../classes/49/08/README.md) | Plan de respuesta, comunicados y informe posterior de una crisis simulada | ✅ desarrollada |
+| 9 | [49.09 · Simulador: manuscrito problemático](../classes/49/09/README.md) | Informe de diagnóstico, recomendación y carta al autor sobre un original simulado | ✅ desarrollada |
+| 10 | [49.10 · Simulador: lanzamiento de un libro](../classes/49/10/README.md) | Cronograma de lanzamiento, ficha de metadatos y plan de comunicación | ✅ desarrollada |
+| 11 | [49.11 · Auditoría de proyecto editorial](../classes/49/11/README.md) | Informe de auditoría con hallazgos, riesgos y acciones priorizadas | ✅ desarrollada |
+| 12 | [49.12 · Certificación interna de competencias](../classes/49/12/README.md) | Informe de certificación con nivel por competencia y evidencia enlazada | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Evaluación por competencias L0–L10
 
