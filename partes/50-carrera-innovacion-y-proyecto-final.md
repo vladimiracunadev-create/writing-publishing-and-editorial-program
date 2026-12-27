@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-50%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-19-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-38-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-50%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-19-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-38-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -64,29 +64,29 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [50.01 · Mapa de carreras del sector del libro](../classes/50/01/README.md) | Mapa de al menos diez funciones del sector con tareas, habilidades y entornos de trabajo. | 📝 ficha (por desarrollar) |
-| 2 | [50.02 · Elegir una ruta de especialización](../classes/50/02/README.md) | Documento de decisión con tres rutas comparadas, evidencia propia y un plan de prueba. | 📝 ficha (por desarrollar) |
-| 3 | [50.03 · Currículum, portafolio y presencia profesional](../classes/50/03/README.md) | Currículum de una página y portafolio con cinco muestras anotadas y permisos de uso. | 📝 ficha (por desarrollar) |
-| 4 | [50.04 · Búsqueda de trabajo y freelance en edición](../classes/50/04/README.md) | Propuesta de servicio modelo con alcance, rondas, plazos y condiciones, sin tarifas inventadas. | 📝 ficha (por desarrollar) |
-| 5 | [50.05 · Redes profesionales y comunidades](../classes/50/05/README.md) | Lista de diez comunidades o asociaciones relevantes con una acción concreta para cada una. | 📝 ficha (por desarrollar) |
-| 6 | [50.06 · Formación continua y certificaciones](../classes/50/06/README.md) | Plan de formación a doce meses con objetivos, recursos evaluados y criterio de éxito. | 📝 ficha (por desarrollar) |
-| 7 | [50.07 · Tendencias: lectura, tecnología y mercados](../classes/50/07/README.md) | Informe de tendencias de tres páginas con fuentes, hipótesis y límites del análisis. | 📝 ficha (por desarrollar) |
-| 8 | [50.08 · Nuevos formatos: suscripción, serialización, audio, interactivo](../classes/50/08/README.md) | Ficha de dos formatos nuevos aplicados a un título con costos, derechos y riesgos. | 📝 ficha (por desarrollar) |
-| 9 | [50.09 · Innovación editorial y experimentación](../classes/50/09/README.md) | Diseño de un experimento con hipótesis, medida, plazo, criterio de decisión y resultados. | 📝 ficha (por desarrollar) |
-| 10 | [50.10 · Emprendimiento editorial](../classes/50/10/README.md) | Plan de negocio de una página con propuesta de valor, costos, ingresos y supuestos de riesgo. | 📝 ficha (por desarrollar) |
-| 11 | [50.11 · Liderazgo y gestión de equipos](../classes/50/11/README.md) | Plan de coordinación de un equipo ficticio con roles, reuniones y reglas de retroalimentación. | 📝 ficha (por desarrollar) |
-| 12 | [50.12 · Capstone: planificación del proyecto](../classes/50/12/README.md) | Plan de proyecto con alcance, cronograma, riesgos, presupuesto inicial y criterios de aceptación. | 📝 ficha (por desarrollar) |
-| 13 | [50.13 · Capstone: manuscrito, versiones y fuentes](../classes/50/13/README.md) | Manuscrito completo, historial de versiones y tabla de fuentes y permisos. | 📝 ficha (por desarrollar) |
-| 14 | [50.14 · Capstone: informe editorial y corrección](../classes/50/14/README.md) | Informe editorial priorizado, manual de estilo del proyecto y texto corregido con cambios. | 📝 ficha (por desarrollar) |
-| 15 | [50.15 · Capstone: cubierta, interior, EPUB y PDF de impresión](../classes/50/15/README.md) | Cubierta, interior, EPUB validado y PDF de impresión con listas de revisión completas. | 📝 ficha (por desarrollar) |
-| 16 | [50.16 · Capstone: metadatos, ISBN modelado y costos](../classes/50/16/README.md) | Ficha de metadatos, ISBN modelado rotulado como ejemplo y hoja de costos con tres escenarios. | 📝 ficha (por desarrollar) |
-| 17 | [50.17 · Capstone: contrato modelo, plan multicanal y marketing](../classes/50/17/README.md) | Contrato modelo anotado, plan de distribución por canales y plan de marketing con indicadores. | 📝 ficha (por desarrollar) |
-| 18 | [50.18 · Capstone: accesibilidad, declaración de IA y derechos](../classes/50/18/README.md) | Informe de accesibilidad, declaración de uso de IA e inventario de derechos y permisos. | 📝 ficha (por desarrollar) |
-| 19 | [50.19 · Capstone: analítica, preservación y presentación final](../classes/50/19/README.md) | Plan de analítica, plan de preservación y presentación final con el expediente completo. | 📝 ficha (por desarrollar) |
+| 1 | [50.01 · Mapa de carreras del sector del libro](../classes/50/01/README.md) | Mapa de al menos diez funciones del sector con tareas, habilidades y entornos de trabajo. | ✅ desarrollada |
+| 2 | [50.02 · Elegir una ruta de especialización](../classes/50/02/README.md) | Documento de decisión con tres rutas comparadas, evidencia propia y un plan de prueba. | ✅ desarrollada |
+| 3 | [50.03 · Currículum, portafolio y presencia profesional](../classes/50/03/README.md) | Currículum de una página y portafolio con cinco muestras anotadas y permisos de uso. | ✅ desarrollada |
+| 4 | [50.04 · Búsqueda de trabajo y freelance en edición](../classes/50/04/README.md) | Propuesta de servicio modelo con alcance, rondas, plazos y condiciones, sin tarifas inventadas. | ✅ desarrollada |
+| 5 | [50.05 · Redes profesionales y comunidades](../classes/50/05/README.md) | Lista de diez comunidades o asociaciones relevantes con una acción concreta para cada una. | ✅ desarrollada |
+| 6 | [50.06 · Formación continua y certificaciones](../classes/50/06/README.md) | Plan de formación a doce meses con objetivos, recursos evaluados y criterio de éxito. | ✅ desarrollada |
+| 7 | [50.07 · Tendencias: lectura, tecnología y mercados](../classes/50/07/README.md) | Informe de tendencias de tres páginas con fuentes, hipótesis y límites del análisis. | ✅ desarrollada |
+| 8 | [50.08 · Nuevos formatos: suscripción, serialización, audio, interactivo](../classes/50/08/README.md) | Ficha de dos formatos nuevos aplicados a un título con costos, derechos y riesgos. | ✅ desarrollada |
+| 9 | [50.09 · Innovación editorial y experimentación](../classes/50/09/README.md) | Diseño de un experimento con hipótesis, medida, plazo, criterio de decisión y resultados. | ✅ desarrollada |
+| 10 | [50.10 · Emprendimiento editorial](../classes/50/10/README.md) | Plan de negocio de una página con propuesta de valor, costos, ingresos y supuestos de riesgo. | ✅ desarrollada |
+| 11 | [50.11 · Liderazgo y gestión de equipos](../classes/50/11/README.md) | Plan de coordinación de un equipo ficticio con roles, reuniones y reglas de retroalimentación. | ✅ desarrollada |
+| 12 | [50.12 · Capstone: planificación del proyecto](../classes/50/12/README.md) | Plan de proyecto con alcance, cronograma, riesgos, presupuesto inicial y criterios de aceptación. | ✅ desarrollada |
+| 13 | [50.13 · Capstone: manuscrito, versiones y fuentes](../classes/50/13/README.md) | Manuscrito completo, historial de versiones y tabla de fuentes y permisos. | ✅ desarrollada |
+| 14 | [50.14 · Capstone: informe editorial y corrección](../classes/50/14/README.md) | Informe editorial priorizado, manual de estilo del proyecto y texto corregido con cambios. | ✅ desarrollada |
+| 15 | [50.15 · Capstone: cubierta, interior, EPUB y PDF de impresión](../classes/50/15/README.md) | Cubierta, interior, EPUB validado y PDF de impresión con listas de revisión completas. | ✅ desarrollada |
+| 16 | [50.16 · Capstone: metadatos, ISBN modelado y costos](../classes/50/16/README.md) | Ficha de metadatos, ISBN modelado rotulado como ejemplo y hoja de costos con tres escenarios. | ✅ desarrollada |
+| 17 | [50.17 · Capstone: contrato modelo, plan multicanal y marketing](../classes/50/17/README.md) | Contrato modelo anotado, plan de distribución por canales y plan de marketing con indicadores. | ✅ desarrollada |
+| 18 | [50.18 · Capstone: accesibilidad, declaración de IA y derechos](../classes/50/18/README.md) | Informe de accesibilidad, declaración de uso de IA e inventario de derechos y permisos. | ✅ desarrollada |
+| 19 | [50.19 · Capstone: analítica, preservación y presentación final](../classes/50/19/README.md) | Plan de analítica, plan de preservación y presentación final con el expediente completo. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Mapa de carreras del sector del libro
 

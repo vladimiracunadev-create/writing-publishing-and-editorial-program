@@ -141,7 +141,7 @@ Cada **bloque** (parte) es una guía navegable: de qué trata, por qué está en
 | **47** | [Edición educativa, técnica y especializada](partes/47-edicion-educativa-tecnica-y-especializada.md) | Aprendes a editar libros educativos, técnicos y especializados, con criterios de exactitud, uso real y público, desde el aula hasta el manual y la cartografía. | [17](classes/47/01/README.md) | 📘 ✅ clases |
 | **48** | [Ética, sostenibilidad y responsabilidad editorial](partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) | Aprendes a decidir y actuar con criterios éticos en edición: autoría, representación, transparencia, IA, sostenibilidad, trabajo justo y corrección de errores. | [14](classes/48/01/README.md) | 📘 ✅ clases |
 | **49** | [Evaluación, portafolio y simuladores](partes/49-evaluacion-portafolio-y-simuladores.md) | Aprendes a evaluar competencias con evidencia, armar portafolios profesionales, mejorar de forma continua y practicar con simuladores y auditorías del oficio editorial. | [12](classes/49/01/README.md) | 📘 ✅ clases |
-| **50** | [Carrera, innovación y proyecto final](partes/50-carrera-innovacion-y-proyecto-final.md) | Planificar tu carrera en el mundo del libro, explorar tendencias y emprender, y cerrar el programa con un proyecto editorial completo. | [19](classes/50/01/README.md) | 📘 |
+| **50** | [Carrera, innovación y proyecto final](partes/50-carrera-innovacion-y-proyecto-final.md) | Planificar tu carrera en el mundo del libro, explorar tendencias y emprender, y cerrar el programa con un proyecto editorial completo. | [19](classes/50/01/README.md) | 📘 ✅ clases |
 <!-- partes:fin -->
 
 ## 👥 Roles profesionales
@@ -260,7 +260,7 @@ python3 scripts/build_curriculum.py  # regenera clases, partes, datos y document
 - 🚫 asesoría legal, fiscal ni de inversión;
 - 🚫 una promesa de empleo o de ingresos;
 - 🚫 una colección de textos copiados: se estudian **mecanismos**, no voces;
-- 🚫 (todavía) un curso completo: 1.078 de las 1.097 clases están desarrolladas (bloques 01 a 49); el resto son fichas.
+- 🚫 (todavía) un curso completo: 1.097 de las 1.097 clases están desarrolladas (bloques 01 a 50); el resto son fichas.
 
 </td>
 </tr>
