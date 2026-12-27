@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-43%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-18-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-36-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-43%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-18-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-36-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,28 +67,28 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [43.01 · Qué es la crítica literaria](../classes/43/01/README.md) | Análisis de una página sobre un texto breve con descripción, interpretación y valoración separadas. | 📝 ficha (por desarrollar) |
-| 2 | [43.02 · Teoría literaria: panorama](../classes/43/02/README.md) | Mapa conceptual con seis enfoques, su pregunta guía, un ejemplo de aplicación y un límite de cada uno. | 📝 ficha (por desarrollar) |
-| 3 | [43.03 · Formalismo y estructuralismo](../classes/43/03/README.md) | Análisis formal de un cuento breve con procedimientos identificados y su efecto en el lector. | 📝 ficha (por desarrollar) |
-| 4 | [43.04 · Narratología](../classes/43/04/README.md) | Ficha narratológica de un capítulo con narrador, focalización, orden temporal y efectos. | 📝 ficha (por desarrollar) |
-| 5 | [43.05 · Estilística y estilometría](../classes/43/05/README.md) | Comparación de dos fragmentos con cinco rasgos estilísticos medidos y una conclusión con sus límites. | 📝 ficha (por desarrollar) |
-| 6 | [43.06 · Hermenéutica y recepción](../classes/43/06/README.md) | Comparación de dos lecturas de una misma obra, de épocas distintas, con las expectativas que explican cada una. | 📝 ficha (por desarrollar) |
-| 7 | [43.07 · Psicoanálisis y literatura](../classes/43/07/README.md) | Lectura psicoanalítica de un personaje en una página, con evidencia textual y una reserva sobre sus límites. | 📝 ficha (por desarrollar) |
-| 8 | [43.08 · Crítica marxista y sociología de la literatura](../classes/43/08/README.md) | Análisis de una obra con tres relaciones entre texto y condiciones sociales, con evidencia textual y fuentes. | 📝 ficha (por desarrollar) |
-| 9 | [43.09 · Feminismo y estudios de género](../classes/43/09/README.md) | Lectura de un texto con atención al género: representación, voz, silencios y una pregunta abierta. | 📝 ficha (por desarrollar) |
-| 10 | [43.10 · Estudios poscoloniales](../classes/43/10/README.md) | Análisis de un texto con la voz narrativa, la representación del otro y el contexto de producción y circulación. | 📝 ficha (por desarrollar) |
-| 11 | [43.11 · Ecocrítica](../classes/43/11/README.md) | Lectura ecocrítica de un texto con la representación del entorno y una nota sobre la forma literaria. | 📝 ficha (por desarrollar) |
-| 12 | [43.12 · Literatura comparada](../classes/43/12/README.md) | Ensayo comparativo breve de dos obras con criterio de comparación, hallazgos y límites. | 📝 ficha (por desarrollar) |
-| 13 | [43.13 · Intertextualidad y teoría del canon](../classes/43/13/README.md) | Informe sobre la presencia de una obra en antologías, programas o catálogos con los criterios que se infieren. | 📝 ficha (por desarrollar) |
-| 14 | [43.14 · Lingüística de corpus](../classes/43/14/README.md) | Mini estudio con un corpus pequeño, preguntas, método y hallazgos con sus límites. | 📝 ficha (por desarrollar) |
-| 15 | [43.15 · Retórica, argumentación y falacias](../classes/43/15/README.md) | Análisis de un texto argumentativo con tesis, premisas, evidencias y dos falacias identificadas y corregidas. | 📝 ficha (por desarrollar) |
-| 16 | [43.16 · Escribir una reseña](../classes/43/16/README.md) | Reseña de unas quinientas palabras con datos, análisis, citas breves y valoración argumentada. | 📝 ficha (por desarrollar) |
-| 17 | [43.17 · Escribir un ensayo crítico](../classes/43/17/README.md) | Ensayo de unas mil quinientas palabras con tesis, citas, bibliografía y lista de verificación de argumentos. | 📝 ficha (por desarrollar) |
-| 18 | [43.18 · Proyecto: lectura crítica de una obra con marco teórico](../classes/43/18/README.md) | Ensayo crítico de dos mil a tres mil palabras con marco teórico, citas verificadas, bibliografía y declaración de IA. | 📝 ficha (por desarrollar) |
+| 1 | [43.01 · Qué es la crítica literaria](../classes/43/01/README.md) | Análisis de una página sobre un texto breve con descripción, interpretación y valoración separadas. | ✅ desarrollada |
+| 2 | [43.02 · Teoría literaria: panorama](../classes/43/02/README.md) | Mapa conceptual con seis enfoques, su pregunta guía, un ejemplo de aplicación y un límite de cada uno. | ✅ desarrollada |
+| 3 | [43.03 · Formalismo y estructuralismo](../classes/43/03/README.md) | Análisis formal de un cuento breve con procedimientos identificados y su efecto en el lector. | ✅ desarrollada |
+| 4 | [43.04 · Narratología](../classes/43/04/README.md) | Ficha narratológica de un capítulo con narrador, focalización, orden temporal y efectos. | ✅ desarrollada |
+| 5 | [43.05 · Estilística y estilometría](../classes/43/05/README.md) | Comparación de dos fragmentos con cinco rasgos estilísticos medidos y una conclusión con sus límites. | ✅ desarrollada |
+| 6 | [43.06 · Hermenéutica y recepción](../classes/43/06/README.md) | Comparación de dos lecturas de una misma obra, de épocas distintas, con las expectativas que explican cada una. | ✅ desarrollada |
+| 7 | [43.07 · Psicoanálisis y literatura](../classes/43/07/README.md) | Lectura psicoanalítica de un personaje en una página, con evidencia textual y una reserva sobre sus límites. | ✅ desarrollada |
+| 8 | [43.08 · Crítica marxista y sociología de la literatura](../classes/43/08/README.md) | Análisis de una obra con tres relaciones entre texto y condiciones sociales, con evidencia textual y fuentes. | ✅ desarrollada |
+| 9 | [43.09 · Feminismo y estudios de género](../classes/43/09/README.md) | Lectura de un texto con atención al género: representación, voz, silencios y una pregunta abierta. | ✅ desarrollada |
+| 10 | [43.10 · Estudios poscoloniales](../classes/43/10/README.md) | Análisis de un texto con la voz narrativa, la representación del otro y el contexto de producción y circulación. | ✅ desarrollada |
+| 11 | [43.11 · Ecocrítica](../classes/43/11/README.md) | Lectura ecocrítica de un texto con la representación del entorno y una nota sobre la forma literaria. | ✅ desarrollada |
+| 12 | [43.12 · Literatura comparada](../classes/43/12/README.md) | Ensayo comparativo breve de dos obras con criterio de comparación, hallazgos y límites. | ✅ desarrollada |
+| 13 | [43.13 · Intertextualidad y teoría del canon](../classes/43/13/README.md) | Informe sobre la presencia de una obra en antologías, programas o catálogos con los criterios que se infieren. | ✅ desarrollada |
+| 14 | [43.14 · Lingüística de corpus](../classes/43/14/README.md) | Mini estudio con un corpus pequeño, preguntas, método y hallazgos con sus límites. | ✅ desarrollada |
+| 15 | [43.15 · Retórica, argumentación y falacias](../classes/43/15/README.md) | Análisis de un texto argumentativo con tesis, premisas, evidencias y dos falacias identificadas y corregidas. | ✅ desarrollada |
+| 16 | [43.16 · Escribir una reseña](../classes/43/16/README.md) | Reseña de unas quinientas palabras con datos, análisis, citas breves y valoración argumentada. | ✅ desarrollada |
+| 17 | [43.17 · Escribir un ensayo crítico](../classes/43/17/README.md) | Ensayo de unas mil quinientas palabras con tesis, citas, bibliografía y lista de verificación de argumentos. | ✅ desarrollada |
+| 18 | [43.18 · Proyecto: lectura crítica de una obra con marco teórico](../classes/43/18/README.md) | Ensayo crítico de dos mil a tres mil palabras con marco teórico, citas verificadas, bibliografía y declaración de IA. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Qué es la crítica literaria
 
