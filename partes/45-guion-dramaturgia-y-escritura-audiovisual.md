@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-45%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-24-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-48-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-45%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-24-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-48-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,34 +67,34 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [45.01 · Lenguaje audiovisual para escritores](../classes/45/01/README.md) | Lista de diez pensamientos de una novela traducidos a acciones filmables | 📝 ficha (por desarrollar) |
-| 2 | [45.02 · Formato de guion cinematográfico](../classes/45/02/README.md) | Primeras diez páginas de un guion con formato correcto en software de guion | 📝 ficha (por desarrollar) |
-| 3 | [45.03 · Estructura del largometraje](../classes/45/03/README.md) | Escaleta de largometraje de una página con giros y minutos aproximados | 📝 ficha (por desarrollar) |
-| 4 | [45.04 · Escena, secuencia y transiciones visuales](../classes/45/04/README.md) | Tabla de diez escenas con objetivo, obstáculo y cambio de cada una | 📝 ficha (por desarrollar) |
-| 5 | [45.05 · Diálogo cinematográfico y subtexto](../classes/45/05/README.md) | Escena de dos páginas con subtexto y anotación de lo que no se dice | 📝 ficha (por desarrollar) |
-| 6 | [45.06 · Personaje y casting en el guion](../classes/45/06/README.md) | Fichas de tres personajes con deseo, contradicción y primera aparición escrita | 📝 ficha (por desarrollar) |
-| 7 | [45.07 · Guion de cortometraje](../classes/45/07/README.md) | Guion de corto de hasta diez páginas con lista de locaciones y personajes | 📝 ficha (por desarrollar) |
-| 8 | [45.08 · Guion de series: biblia y arco de temporada](../classes/45/08/README.md) | Biblia de serie de cuatro páginas con premisa, personajes y arco de temporada | 📝 ficha (por desarrollar) |
-| 9 | [45.09 · Sala de guionistas y trabajo colaborativo](../classes/45/09/README.md) | Acta de una sesión de sala con decisiones, responsables y escaleta resultante | 📝 ficha (por desarrollar) |
-| 10 | [45.10 · Showrunner: rol y responsabilidades](../classes/45/10/README.md) | Organigrama de una serie ficticia con decisiones de cada rol y límites de cada uno | 📝 ficha (por desarrollar) |
-| 11 | [45.11 · Guion de animación](../classes/45/11/README.md) | Guion de tres páginas con storyboard esquemático de la secuencia principal | 📝 ficha (por desarrollar) |
-| 12 | [45.12 · Guion documental](../classes/45/12/README.md) | Tratamiento documental con pregunta central, personajes reales, fuentes y plan de acceso | 📝 ficha (por desarrollar) |
-| 13 | [45.13 · Guion publicitario y de contenido corporativo](../classes/45/13/README.md) | Guion de spot de 30 segundos con briefing, mensaje único y versión de 15 | 📝 ficha (por desarrollar) |
-| 14 | [45.14 · Dramaturgia teatral: estructura y espacio](../classes/45/14/README.md) | Primer acto de una obra breve con acotaciones y plano del espacio escénico | 📝 ficha (por desarrollar) |
-| 15 | [45.15 · Dramaturgia para el hecho escénico contemporáneo](../classes/45/15/README.md) | Partitura dramatúrgica de una pieza con materiales, orden y rol del texto | 📝 ficha (por desarrollar) |
-| 16 | [45.16 · Guion radiofónico y audiodrama](../classes/45/16/README.md) | Guion de audiodrama de cinco minutos con indicaciones de sonido y música | 📝 ficha (por desarrollar) |
-| 17 | [45.17 · Guion de podcast narrativo](../classes/45/17/README.md) | Guion de episodio piloto con estructura, fuentes y señales sonoras | 📝 ficha (por desarrollar) |
-| 18 | [45.18 · Guion de cómic y novela gráfica](../classes/45/18/README.md) | Guion de cuatro páginas de cómic con descripción de viñetas y textos | 📝 ficha (por desarrollar) |
-| 19 | [45.19 · Diseño narrativo de videojuegos](../classes/45/19/README.md) | Documento de diseño narrativo de dos páginas con misión, personajes y mecánica | 📝 ficha (por desarrollar) |
-| 20 | [45.20 · Narrativa interactiva: ramificación, estados y agencia](../classes/45/20/README.md) | Diagrama de ramificación con tres decisiones, estados y finales posibles | 📝 ficha (por desarrollar) |
-| 21 | [45.21 · Reescrituras, notas de producción y desarrollo](../classes/45/21/README.md) | Registro de diez notas con diagnóstico, decisión tomada y versión resultante | 📝 ficha (por desarrollar) |
-| 22 | [45.22 · Registro y protección del guion](../classes/45/22/README.md) | Ficha de registro de un guion con versión, fecha, titulares y vía elegida | 📝 ficha (por desarrollar) |
-| 23 | [45.23 · Pitch, logline y dossier de guion](../classes/45/23/README.md) | Dossier de guion con logline, sinopsis, personajes y nota de intención | 📝 ficha (por desarrollar) |
-| 24 | [45.24 · Proyecto: guion de un cortometraje con carpeta de desarrollo](../classes/45/24/README.md) | Guion de corto más carpeta de desarrollo y respuesta a notas de lectura | 📝 ficha (por desarrollar) |
+| 1 | [45.01 · Lenguaje audiovisual para escritores](../classes/45/01/README.md) | Lista de diez pensamientos de una novela traducidos a acciones filmables | ✅ desarrollada |
+| 2 | [45.02 · Formato de guion cinematográfico](../classes/45/02/README.md) | Primeras diez páginas de un guion con formato correcto en software de guion | ✅ desarrollada |
+| 3 | [45.03 · Estructura del largometraje](../classes/45/03/README.md) | Escaleta de largometraje de una página con giros y minutos aproximados | ✅ desarrollada |
+| 4 | [45.04 · Escena, secuencia y transiciones visuales](../classes/45/04/README.md) | Tabla de diez escenas con objetivo, obstáculo y cambio de cada una | ✅ desarrollada |
+| 5 | [45.05 · Diálogo cinematográfico y subtexto](../classes/45/05/README.md) | Escena de dos páginas con subtexto y anotación de lo que no se dice | ✅ desarrollada |
+| 6 | [45.06 · Personaje y casting en el guion](../classes/45/06/README.md) | Fichas de tres personajes con deseo, contradicción y primera aparición escrita | ✅ desarrollada |
+| 7 | [45.07 · Guion de cortometraje](../classes/45/07/README.md) | Guion de corto de hasta diez páginas con lista de locaciones y personajes | ✅ desarrollada |
+| 8 | [45.08 · Guion de series: biblia y arco de temporada](../classes/45/08/README.md) | Biblia de serie de cuatro páginas con premisa, personajes y arco de temporada | ✅ desarrollada |
+| 9 | [45.09 · Sala de guionistas y trabajo colaborativo](../classes/45/09/README.md) | Acta de una sesión de sala con decisiones, responsables y escaleta resultante | ✅ desarrollada |
+| 10 | [45.10 · Showrunner: rol y responsabilidades](../classes/45/10/README.md) | Organigrama de una serie ficticia con decisiones de cada rol y límites de cada uno | ✅ desarrollada |
+| 11 | [45.11 · Guion de animación](../classes/45/11/README.md) | Guion de tres páginas con storyboard esquemático de la secuencia principal | ✅ desarrollada |
+| 12 | [45.12 · Guion documental](../classes/45/12/README.md) | Tratamiento documental con pregunta central, personajes reales, fuentes y plan de acceso | ✅ desarrollada |
+| 13 | [45.13 · Guion publicitario y de contenido corporativo](../classes/45/13/README.md) | Guion de spot de 30 segundos con briefing, mensaje único y versión de 15 | ✅ desarrollada |
+| 14 | [45.14 · Dramaturgia teatral: estructura y espacio](../classes/45/14/README.md) | Primer acto de una obra breve con acotaciones y plano del espacio escénico | ✅ desarrollada |
+| 15 | [45.15 · Dramaturgia para el hecho escénico contemporáneo](../classes/45/15/README.md) | Partitura dramatúrgica de una pieza con materiales, orden y rol del texto | ✅ desarrollada |
+| 16 | [45.16 · Guion radiofónico y audiodrama](../classes/45/16/README.md) | Guion de audiodrama de cinco minutos con indicaciones de sonido y música | ✅ desarrollada |
+| 17 | [45.17 · Guion de podcast narrativo](../classes/45/17/README.md) | Guion de episodio piloto con estructura, fuentes y señales sonoras | ✅ desarrollada |
+| 18 | [45.18 · Guion de cómic y novela gráfica](../classes/45/18/README.md) | Guion de cuatro páginas de cómic con descripción de viñetas y textos | ✅ desarrollada |
+| 19 | [45.19 · Diseño narrativo de videojuegos](../classes/45/19/README.md) | Documento de diseño narrativo de dos páginas con misión, personajes y mecánica | ✅ desarrollada |
+| 20 | [45.20 · Narrativa interactiva: ramificación, estados y agencia](../classes/45/20/README.md) | Diagrama de ramificación con tres decisiones, estados y finales posibles | ✅ desarrollada |
+| 21 | [45.21 · Reescrituras, notas de producción y desarrollo](../classes/45/21/README.md) | Registro de diez notas con diagnóstico, decisión tomada y versión resultante | ✅ desarrollada |
+| 22 | [45.22 · Registro y protección del guion](../classes/45/22/README.md) | Ficha de registro de un guion con versión, fecha, titulares y vía elegida | ✅ desarrollada |
+| 23 | [45.23 · Pitch, logline y dossier de guion](../classes/45/23/README.md) | Dossier de guion con logline, sinopsis, personajes y nota de intención | ✅ desarrollada |
+| 24 | [45.24 · Proyecto: guion de un cortometraje con carpeta de desarrollo](../classes/45/24/README.md) | Guion de corto más carpeta de desarrollo y respuesta a notas de lectura | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Lenguaje audiovisual para escritores
 
