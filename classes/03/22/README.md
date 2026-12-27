@@ -460,11 +460,11 @@ Tampoco se cubre la terminología formal, que tiene métodos y normas propios pa
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española* (2010). Respalda la escritura de prefijos, compuestos, siglas y extranjerismos. (oficial)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española* (2009-2011). Respalda los procedimientos de formación de palabras. (oficial)
-- Real Academia Española, corpus CREA, CORDE y CORPES XXI. Apoyo para observar usos y distribución. (oficial)
-- M. Teresa Cabré, *La terminología: teoría, metodología, aplicaciones*. Apoyo sobre creación de léxico especializado. (sugerida, no consultada en esta versión)
-- Manuel Alvar Ezquerra, *La formación de palabras en español*. Apoyo sobre derivación y composición. (sugerida, no consultada en esta versión)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española* (2010). Qué respalda: la escritura de prefijos, compuestos, siglas y extranjerismos. (oficial; verificada: https://www.rae.es/ortograf%C3%ADa/la-escritura-de-palabras-con-prefijos y https://www.rae.es/ortograf%C3%ADa/la-ortograf%C3%ADa-de-extranjerismos-y-latinismos; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española* (2009-2011). Qué respalda: los procedimientos de formación de palabras. (oficial; verificada: https://www.rae.es/gram%C3%A1tica/morfolog%C3%ADa/introducci%C3%B3n-aspectos-generales-de-la-derivaci%C3%B3n-nominal y https://www.rae.es/gram%C3%A1tica/morfolog%C3%ADa/el-concepto-de-prefijaci%C3%B3n-sus-l%C3%ADmites y https://www.rae.es/gram%C3%A1tica/morfolog%C3%ADa/el-concepto-de-composici%C3%B3n-clases-de-compuestos-sus-l%C3%ADmites-con-las-estructuras-no-compositivas; consultada el 2026-12-27)
+- Real Academia Española, corpus CREA, CORDE y CORPES XXI. Qué respalda: apoyo para observar usos y distribución. (oficial; verificada: https://www.rae.es/banco-de-datos/crea y https://www.rae.es/banco-de-datos/corde y https://www.rae.es/banco-de-datos/corpes-xxi; consultada el 2026-12-27)
+- M. Teresa Cabré, *La terminología: teoría, metodología, aplicaciones* (1993). Qué respalda: apoyo sobre creación de léxico especializado. (ficha confirmada: https://openlibrary.org/works/OL28942160W.json; consultada el 2026-12-27; contenido no consultado)
+- Manuel Alvar Ezquerra, *La formación de palabras en español*. Qué respalda: apoyo sobre derivación y composición. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb45534529q; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

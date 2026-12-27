@@ -427,11 +427,11 @@ Los correctores automáticos detectan muchas discordancias, pero aceptan constru
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*. Qué respalda: género, significado y formas de cada sustantivo y adjetivo. (oficial)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas*. Qué respalda: artículo ante a tónica, plurales y femeninos de profesiones. (oficial)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española* (2009–2011). Qué respalda: descripción del género, el número y la posición del adjetivo. (sugerida, no consultada en esta versión)
-- Ignacio Bosque y Violeta Demonte (dirs.), *Gramática descriptiva de la lengua española* (1999). Qué respalda: análisis detallado de adjetivos y determinantes. (sugerida, no consultada en esta versión)
-- Emilio Alarcos Llorach, *Gramática de la lengua española* (1994). Qué respalda: exposición de las clases de palabras. (sugerida, no consultada en esta versión)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, 24.ª edición (2026), en línea. Qué respalda: género, significado y formas de cada sustantivo y adjetivo. (oficial; verificada: https://dle.rae.es/%C3%A1rbitro y https://dle.rae.es/solo; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas* (2005; 2.ª edición en línea). Qué respalda: artículo ante a tónica, plurales y femeninos de profesiones. (oficial; verificada: https://www.rae.es/dpd/el y https://www.rae.es/dpd/g%C3%A9nero y https://www.rae.es/dpd/plural; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española* (2009-2011). Qué respalda: descripción del género, el número y la posición del adjetivo. (oficial; verificada: https://www.rae.es/gram%C3%A1tica/morfolog%C3%ADa/el-g%C3%A9nero-no-marcado-empleo-gen%C3%A9rico-del-masculino y https://www.rae.es/gram%C3%A1tica/morfolog%C3%ADa/introducci%C3%B3n-manifestaciones-gramaticales-del-n%C3%BAmero y https://www.rae.es/gram%C3%A1tica/sintaxis/posici%C3%B3n-del-adjetivo-en-el-grupo-nominal-ii-aspectos-l%C3%A9xicos-otros-factores; consultada el 2026-12-27)
+- Ignacio Bosque y Violeta Demonte (dirs.), *Gramática descriptiva de la lengua española* (1999). Qué respalda: análisis detallado de adjetivos y determinantes. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb377561291; consultada el 2026-12-27; contenido no consultado)
+- Emilio Alarcos Llorach, *Gramática de la lengua española* (1994). Qué respalda: exposición de las clases de palabras. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb375298318; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

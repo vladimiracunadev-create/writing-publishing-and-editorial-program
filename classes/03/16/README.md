@@ -423,11 +423,11 @@ Las herramientas de IA tienden a proponer un orden regular y a borrar la voz del
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española* (2009-2011). Respalda el orden de palabras, la focalización y las dislocaciones. (oficial)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española* (2010). Respalda el uso de la coma en elementos antepuestos. (oficial)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas*. Respalda casos como el «que» galicado. (oficial)
-- Leonardo Gómez Torrego, *Gramática didáctica del español*. Apoyo didáctico. (sugerida, no consultada en esta versión)
-- Valentín García Yebra, *Teoría y práctica de la traducción*. Apoyo sobre calcos en traducción. (sugerida, no consultada en esta versión)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española* (2009-2011). Qué respalda: el orden de palabras, la focalización y las dislocaciones. (oficial; verificada: https://www.rae.es/gram%C3%A1tica/sintaxis/el-concepto-de-t%C3%B3pico-i-estructura-y-posici%C3%B3n-de-los-t%C3%B3picos y https://www.rae.es/gram%C3%A1tica/sintaxis/el-concepto-de-foco-los-focos-antepuestos; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española* (2010). Qué respalda: el uso de la coma en elementos antepuestos. (oficial; verificada: https://www.rae.es/ortograf%C3%ADa/usos-de-la-coma-contextos-de-duda-m%C3%A1s-frecuentes; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas* (2005; 2.ª edición en línea). Qué respalda: casos como el «que» galicado. (oficial; verificada: https://www.rae.es/dpd/que; consultada el 2026-12-27)
+- Leonardo Gómez Torrego, *Gramática didáctica del español*. Qué respalda: apoyo didáctico. (ficha confirmada: https://openlibrary.org/works/OL935566W.json; consultada el 2026-12-27; contenido no consultado)
+- Valentín García Yebra, *Teoría y práctica de la traducción*. Qué respalda: apoyo sobre calcos en traducción. (ficha confirmada: https://openlibrary.org/works/OL3187862W.json; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

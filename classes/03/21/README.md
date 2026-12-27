@@ -432,12 +432,12 @@ Sobre accesibilidad: una palabra extranjera puede ser leída de forma incorrecta
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española* (2010). Respalda el tratamiento gráfico de extranjerismos y latinismos. (oficial)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas*. Respalda las alternativas y adaptaciones de voces concretas. (oficial)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*. Respalda significados y registro de voces. (oficial)
-- FundéuRAE, recomendaciones de uso. Apoyo para voces recientes en los medios. (sugerida, no consultada en esta versión)
-- José Martínez de Sousa, *Diccionario de usos y dudas del español actual*. Apoyo editorial sobre extranjerismos. (sugerida, no consultada en esta versión)
-- Emilio Lorenzo, *Anglicismos hispánicos*. Apoyo histórico sobre la influencia del inglés. (sugerida, no consultada en esta versión)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española* (2010). Qué respalda: el tratamiento gráfico de extranjerismos y latinismos. (oficial; verificada: https://www.rae.es/ortograf%C3%ADa/la-ortograf%C3%ADa-de-extranjerismos-y-latinismos y https://www.rae.es/ortograf%C3%ADa/extranjerismos-adaptados; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas* (2005; 2.ª edición en línea). Qué respalda: las alternativas y adaptaciones de voces concretas. (oficial; verificada: https://www.rae.es/dpd/software; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, 24.ª edición (2026), en línea. Qué respalda: significados y registro de voces. (oficial; verificada: https://dle.rae.es/software; consultada el 2026-12-27)
+- FundéuRAE, recomendaciones de uso. Qué respalda: apoyo para voces recientes en los medios. (verificada: https://www.fundeu.es/; consultada el 2026-12-27)
+- José Martínez de Sousa, *Diccionario de usos y dudas del español actual* (1996). Qué respalda: apoyo editorial sobre extranjerismos. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37671237z; consultada el 2026-12-27; contenido no consultado)
+- Emilio Lorenzo, *Anglicismos hispánicos* (1996). Qué respalda: apoyo histórico sobre la influencia del inglés. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37185665m; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

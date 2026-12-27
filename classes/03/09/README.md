@@ -426,11 +426,11 @@ Hay zonas donde la norma deja margen y conviene decirlo. Una oración puede leer
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española* (2010). Qué respalda: uso de signos de interrogación, exclamación y suspensivos y su combinación. (oficial)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas*. Qué respalda: casos de combinación con otros signos y tilde en interrogativos. (oficial)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española* (2009–2011). Qué respalda: la distinción entre interrogativas directas e indirectas y relativos. (sugerida, no consultada en esta versión)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Libro de estilo de la lengua española* (2018). Qué respalda: recomendaciones de registro en textos actuales. (sugerida, no consultada en esta versión)
-- Leonardo Gómez Torrego, *Gramática didáctica del español*. Qué respalda: explicación didáctica de interrogativas, exclamativas y relativos. (sugerida, no consultada en esta versión)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española* (2010). Qué respalda: uso de signos de interrogación, exclamación y suspensivos y su combinación. (oficial; verificada: https://www.rae.es/ortograf%C3%ADa/los-signos-de-interrogaci%C3%B3n-y-exclamaci%C3%B3n y https://www.rae.es/ortograf%C3%ADa/los-puntos-suspensivos; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas* (2005; 2.ª edición en línea). Qué respalda: casos de combinación con otros signos y tilde en interrogativos. (oficial; verificada: https://www.rae.es/dpd/tilde; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española* (2009-2011). Qué respalda: la distinción entre interrogativas directas e indirectas y relativos. (oficial; verificada: https://www.rae.es/gram%C3%A1tica/sintaxis/introducci%C3%B3n-caracter%C3%ADsticas-fundamentales-de-relativos-interrogativos-y-exclamativos; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Libro de estilo de la lengua española* (2018). Qué respalda: recomendaciones de registro en textos actuales. (oficial; verificada: https://www.rae.es/libro-estilo-lengua-espa%C3%B1ola/puntuaci%C3%B3n; consultada el 2026-12-27)
+- Leonardo Gómez Torrego, *Gramática didáctica del español*. Qué respalda: explicación didáctica de interrogativas, exclamativas y relativos. (ficha confirmada: https://openlibrary.org/works/OL935566W.json; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

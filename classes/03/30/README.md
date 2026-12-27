@@ -415,11 +415,11 @@ No uses asistentes automáticos en la parte sin consulta. Si usas inteligencia a
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Qué respalda: tildes, mayúsculas, puntuación y rayas. (oficial)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española*, 2009-2011. Qué respalda: concordancia, pasiva refleja, pronombres y gerundio. (oficial)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas*, 2005 y revisiones. Qué respalda: régimen, «en base a» y concordancia con colectivos. (oficial)
-- Real Academia Española, *Diccionario de la lengua española* (en línea). Qué respalda: usos como «recién» y variantes. (oficial)
-- Paul Black y Dylan Wiliam, «Inside the Black Box», *Phi Delta Kappan*, 1998. Qué respalda: el valor de la evaluación que orienta el aprendizaje. (sugerida, no consultada en esta versión)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española* (2010). Qué respalda: tildes, mayúsculas, puntuación y rayas. (oficial; verificada: https://www.rae.es/ortograf%C3%ADa/las-reglas-de-acentuaci%C3%B3n-gr%C3%A1fica y https://www.rae.es/ortograf%C3%ADa/la-raya y https://www.rae.es/ortograf%C3%ADa/funciones-y-usos-de-la-may%C3%BAscula; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española* (2009-2011). Qué respalda: concordancia, pasiva refleja, pronombres y gerundio. (oficial; verificada: https://www.rae.es/gram%C3%A1tica/sintaxis/la-concordancia-sujetoverbo-i-distinciones-b%C3%A1sicas-aspectos-fundamentales-de-la-concordancia-de-persona y https://www.rae.es/gram%C3%A1tica/sintaxis/la-pasiva-refleja-i-caracter%C3%ADsticas-fundamentales y https://www.rae.es/gram%C3%A1tica/sintaxis/variaci%C3%B3n-en-los-pronombres-%C3%A1tonos-de-tercera-persona-i-le%C3%ADsmo-la%C3%ADsmo-y-lo%C3%ADsmo-caracter%C3%ADsticas-del-le%C3%ADsmo y https://www.rae.es/gram%C3%A1tica/sintaxis/el-gerundio-entre-las-formas-no-personales-del-verbo-construcciones-con-gerundio; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas* (2005; 2.ª edición en línea). Qué respalda: régimen, «en base a» y concordancia con colectivos. (oficial; verificada: https://www.rae.es/dpd/base y https://www.rae.es/dpd/concordancia; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, 24.ª edición (2026), en línea. Qué respalda: usos como «recién» y variantes. (oficial; verificada: https://dle.rae.es/reci%C3%A9n; consultada el 2026-12-27)
+- Paul Black y Dylan Wiliam, «Inside the Black Box», *Phi Delta Kappan*, 1998. Qué respalda: el valor de la evaluación que orienta el aprendizaje. (verificada: https://kappanonline.org/inside-the-black-box-raising-standards-through-classroom-assessment/; consultada el 2026-12-27)
 
 ## Conexiones y siguiente paso
 

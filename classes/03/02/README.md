@@ -403,11 +403,11 @@ Lo dicho sobre «solo» y los demostrativos puede afinarse en futuras ediciones.
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Qué respalda: reglas generales, hiatos, monosílabos, diacríticas y casos especiales. (oficial; no consultada en esta versión)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas*, 2005. Qué respalda: casos dudosos y variantes. (oficial; no consultada en esta versión)
-- Real Academia Española, *Diccionario de la lengua española*, versión en línea. Qué respalda: grafía y acentuación de palabras concretas. (oficial; no consultada en esta versión)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Libro de estilo de la lengua española*, 2018. Qué respalda: criterios de aplicación en textos. (oficial; no consultada en esta versión)
-- José Martínez de Sousa, *Ortografía y ortotipografía del español actual*. Qué respalda: criterios editoriales de aplicación. (sugerida, no consultada en esta versión)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española* (2010). Qué respalda: reglas generales, hiatos, monosílabos, diacríticas y casos especiales. (oficial; verificada: https://www.rae.es/ortograf%C3%ADa/las-reglas-de-acentuaci%C3%B3n-gr%C3%A1fica y https://www.rae.es/ortograf%C3%ADa/la-tilde-diacr%C3%ADtica-en-el-adverbio-solo--y-en-los-pronombres-demostrativos y https://www.rae.es/ortograf%C3%ADa/la-tilde-diacr%C3%ADtica; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas* (2005; 2.ª edición en línea). Qué respalda: casos dudosos y variantes. (oficial; verificada: https://www.rae.es/dpd/tilde; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, 24.ª edición (2026), en línea. Qué respalda: grafía y acentuación de palabras concretas. (oficial; verificada: https://dle.rae.es/solo y https://dle.rae.es/tilde; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Libro de estilo de la lengua española* (2018). Qué respalda: criterios de aplicación en textos. (oficial; verificada: https://www.rae.es/libro-estilo-lengua-espa%C3%B1ola/acentuaci%C3%B3n; consultada el 2026-12-27)
+- José Martínez de Sousa, *Ortografía y ortotipografía del español actual*. Qué respalda: criterios editoriales de aplicación. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb45631720m; consultada el 2026-12-27; contenido no consultado (3.ª edición, 2014))
 
 ## Conexiones y siguiente paso
 

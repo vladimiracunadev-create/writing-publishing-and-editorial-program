@@ -425,11 +425,11 @@ En textos para públicos con dificultades de comprensión, las oraciones cortas 
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española* (2009-2011). Respalda la clasificación de oraciones compuestas, relativos y condicionales. (oficial)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española* (2010). Respalda el uso de la coma, el punto y coma y los dos puntos entre cláusulas. (oficial)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas*. Respalda «sino» y «si no», «que galicado» y relativos. (oficial)
-- Leonardo Gómez Torrego, *Gramática didáctica del español*. Apoyo didáctico. (sugerida, no consultada en esta versión)
-- Daniel Cassany, *La cocina de la escritura*. Apoyo sobre frases largas y revisión. (sugerida, no consultada en esta versión)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española* (2009-2011). Qué respalda: la clasificación de oraciones compuestas, relativos y condicionales. (oficial; verificada: https://www.rae.es/gram%C3%A1tica/sintaxis/introducci%C3%B3n-clases-de-oraciones-de-relativo-sus-caracter%C3%ADsticas-fundamentales y https://www.rae.es/gram%C3%A1tica/sintaxis/caracter%C3%ADsticas-generales-de-las-construcciones-condicionales-y-concesivas-primeras-similitudes-y-diferencias-entre-ellas; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española* (2010). Qué respalda: el uso de la coma, el punto y coma y los dos puntos entre cláusulas. (oficial; verificada: https://www.rae.es/ortograf%C3%ADa/la-coma y https://www.rae.es/ortograf%C3%ADa/el-punto-y-coma y https://www.rae.es/ortograf%C3%ADa/los-dos-puntos; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas* (2005; 2.ª edición en línea). Qué respalda: «sino» y «si no», «que galicado» y relativos. (oficial; verificada: https://www.rae.es/dpd/sino y https://www.rae.es/dpd/que; consultada el 2026-12-27)
+- Leonardo Gómez Torrego, *Gramática didáctica del español*. Qué respalda: apoyo didáctico. (ficha confirmada: https://openlibrary.org/works/OL935566W.json; consultada el 2026-12-27; contenido no consultado)
+- Daniel Cassany, *La cocina de la escritura*. Qué respalda: apoyo sobre frases largas y revisión. (ficha confirmada: https://www.anagrama-ed.es/libro/argumentos/la-cocina-de-la-escritura/9788433913920/A_164; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

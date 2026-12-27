@@ -398,11 +398,11 @@ En parte. Las búsquedas y ciertos scripts ahorran tiempo en formatos y variante
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Qué respalda: mayúsculas, cifras, comillas y grafías. (oficial)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Libro de estilo de la lengua española*, 2018. Qué respalda: criterios de números y estructura. (sugerida, no consultada en esta versión)
-- Real Academia Española, *Diccionario de la lengua española* (en línea). Qué respalda: variantes admitidas como «setiembre». (oficial)
-- José Martínez de Sousa, *Ortografía y ortotipografía del español actual*. Qué respalda: jerarquía de comillas y criterios de edición. (sugerida, no consultada en esta versión)
-- The University of Chicago Press, *The Chicago Manual of Style*. Qué respalda: la práctica de la hoja de estilo por proyecto en edición (convenciones del inglés). (sugerida, no consultada en esta versión)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española* (2010). Qué respalda: mayúsculas, cifras, comillas y grafías. (oficial; verificada: https://www.rae.es/ortograf%C3%ADa/uso-distintivo-de-min%C3%BAsculas-y-may%C3%BAsculas y https://www.rae.es/ortograf%C3%ADa/las-comillas; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Libro de estilo de la lengua española* (2018). Qué respalda: criterios de números y estructura. (oficial; verificada: https://www.rae.es/libro-estilo-lengua-espa%C3%B1ola/expresiones-num%C3%A9ricas y https://www.rae.es/libro-estilo-lengua-espa%C3%B1ola/elementos-de-titulaci%C3%B3n; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, 24.ª edición (2026), en línea. Qué respalda: variantes admitidas como «setiembre». (oficial; verificada: https://dle.rae.es/septiembre; consultada el 2026-12-27)
+- José Martínez de Sousa, *Ortografía y ortotipografía del español actual*. Qué respalda: jerarquía de comillas y criterios de edición. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb45631720m; consultada el 2026-12-27; contenido no consultado (3.ª edición, 2014))
+- The University of Chicago Press, *The Chicago Manual of Style*, 18.ª edición (2024). Qué respalda: la práctica de la hoja de estilo por proyecto en edición (convenciones del inglés). (verificada: https://www.chicagomanualofstyle.org/book/ed18/part1/ch02/toc.html; consultada el 2026-12-27; índice del capítulo 2, apartado 2.61, sobre la hoja de estilo)
 
 ## Conexiones y siguiente paso
 

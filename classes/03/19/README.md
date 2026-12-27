@@ -404,11 +404,11 @@ Hay también un límite ético. Estos usos se asocian a veces con procedencia o 
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española* (2009-2011). Respalda el régimen, las subordinadas sustantivas y el sistema de pronombres átonos. (oficial)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas*. Respalda las entradas sobre dequeísmo, queísmo, leísmo, laísmo y loísmo y la construcción de verbos concretos. (oficial)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*. Respalda el significado y la construcción de cada verbo consultado. (oficial)
-- Leonardo Gómez Torrego, *Gramática didáctica del español*. Apoyo para las pruebas de reconocimiento de complementos. (sugerida, no consultada en esta versión)
-- Manuel Seco, *Nuevo diccionario de dudas y dificultades de la lengua española*. Apoyo para casos de régimen. (sugerida, no consultada en esta versión)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española* (2009-2011). Qué respalda: el régimen, las subordinadas sustantivas y el sistema de pronombres átonos. (oficial; verificada: https://www.rae.es/gram%C3%A1tica/sintaxis/definici%C3%B3n-caracter%C3%ADsticas-fundamentales y https://www.rae.es/gram%C3%A1tica/sintaxis/las-subordinadas-sustantivas-declarativas-como-t%C3%A9rmino-de-preposici%C3%B3n y https://www.rae.es/gram%C3%A1tica/sintaxis/variaci%C3%B3n-en-los-pronombres-%C3%A1tonos-de-tercera-persona-i-le%C3%ADsmo-la%C3%ADsmo-y-lo%C3%ADsmo-caracter%C3%ADsticas-del-le%C3%ADsmo; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas* (2005; 2.ª edición en línea). Qué respalda: las entradas sobre dequeísmo, queísmo, leísmo, laísmo y loísmo y la construcción de verbos concretos. (oficial; verificada: https://www.rae.es/dpd/deque%C3%ADsmo y https://www.rae.es/dpd/que%C3%ADsmo y https://www.rae.es/dpd/le%C3%ADsmo y https://www.rae.es/dpd/la%C3%ADsmo y https://www.rae.es/dpd/lo%C3%ADsmo; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, 24.ª edición (2026), en línea. Qué respalda: el significado y la construcción de cada verbo consultado. (oficial; verificada: https://dle.rae.es/confiar; consultada el 2026-12-27)
+- Leonardo Gómez Torrego, *Gramática didáctica del español*. Qué respalda: apoyo para las pruebas de reconocimiento de complementos. (ficha confirmada: https://openlibrary.org/works/OL935566W.json; consultada el 2026-12-27; contenido no consultado)
+- Manuel Seco, *Nuevo diccionario de dudas y dificultades de la lengua española* (2011). Qué respalda: apoyo para casos de régimen. (ficha confirmada: https://openlibrary.org/works/OL16616864W.json; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

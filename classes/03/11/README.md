@@ -440,11 +440,11 @@ Si usas herramientas automáticas o inteligencia artificial para revisar tiempos
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, con sus conjugaciones. Qué respalda: paradigmas de cada verbo. (oficial)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas*. Qué respalda: haber impersonal, deber de, voseo e irregulares dudosos. (oficial)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española* (2009–2011). Qué respalda: tiempos, modos, aspecto y condicionales. (sugerida, no consultada en esta versión)
-- Ignacio Bosque y Violeta Demonte (dirs.), *Gramática descriptiva de la lengua española* (1999). Qué respalda: análisis de modo y aspecto. (sugerida, no consultada en esta versión)
-- Leonardo Gómez Torrego, *Gramática didáctica del español*. Qué respalda: exposición pedagógica de la conjugación. (sugerida, no consultada en esta versión)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, 24.ª edición (2026), en línea, con sus conjugaciones. Qué respalda: paradigmas de cada verbo. (oficial; verificada: https://dle.rae.es/contar; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas* (2005; 2.ª edición en línea). Qué respalda: haber impersonal, deber de, voseo e irregulares dudosos. (oficial; verificada: https://www.rae.es/dpd/haber y https://www.rae.es/dpd/deber y https://www.rae.es/dpd/voseo; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española* (2009-2011). Qué respalda: tiempos, modos, aspecto y condicionales. (oficial; verificada: https://www.rae.es/gram%C3%A1tica/sintaxis/introducci%C3%B3n-el-concepto-de-tiempo-verbal-clasificaci%C3%B3n-de-los-tiempos y https://www.rae.es/gram%C3%A1tica/sintaxis/introducci%C3%B3n-el-concepto-de-modo-modo-y-modalidad y https://www.rae.es/gram%C3%A1tica/sintaxis/caracter%C3%ADsticas-generales-de-las-construcciones-condicionales-y-concesivas-primeras-similitudes-y-diferencias-entre-ellas; consultada el 2026-12-27)
+- Ignacio Bosque y Violeta Demonte (dirs.), *Gramática descriptiva de la lengua española* (1999). Qué respalda: análisis de modo y aspecto. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb377561291; consultada el 2026-12-27; contenido no consultado)
+- Leonardo Gómez Torrego, *Gramática didáctica del español*. Qué respalda: exposición pedagógica de la conjugación. (ficha confirmada: https://openlibrary.org/works/OL935566W.json; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

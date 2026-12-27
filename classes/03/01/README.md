@@ -384,12 +384,12 @@ Las reglas de división a final de línea y algunos detalles sobre prefijos tien
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Qué respalda: relación entre fonemas y letras, dígrafos, secuencias vocálicas y convenciones sobre diptongos. (oficial; no consultada en esta versión)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española. Fonética y fonología*, 2011. Qué respalda: descripción de sonidos, sílaba, acento y variación. (oficial; no consultada en esta versión)
-- Real Academia Española, *Diccionario de la lengua española*, versión en línea. Qué respalda: la grafía de las palabras concretas y sus variantes. (oficial; no consultada en esta versión)
-- Antonio Quilis, *Principios de fonología y fonética españolas*. Qué respalda: la distinción entre fonética y fonología y el concepto de fonema. (sugerida, no consultada en esta versión)
-- Tomás Navarro Tomás, *Manual de pronunciación española*. Qué respalda: descripción clásica de la pronunciación y de la sílaba. (sugerida, no consultada en esta versión)
-- José Ignacio Hualde, *The Sounds of Spanish*, Cambridge University Press. Qué respalda: panorama actual de sonidos y variedades. (sugerida, no consultada en esta versión)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española* (2010). Qué respalda: relación entre fonemas y letras, dígrafos, secuencias vocálicas y convenciones sobre diptongos. (oficial; verificada: https://www.rae.es/ortograf%C3%ADa/correspondencias-entre-fonemas-y-grafemas-en-espa%C3%B1ol y https://www.rae.es/ortograf%C3%ADa/composici%C3%B3n-del-abecedario-espa%C3%B1ol; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española. Fonética y fonología*, 2011. Qué respalda: descripción de sonidos, sílaba, acento y variación. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb426092386; consultada el 2026-12-27; contenido no consultado)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, 24.ª edición (2026), en línea. Qué respalda: la grafía de las palabras concretas y sus variantes. (oficial; verificada: https://dle.rae.es/guion; consultada el 2026-12-27)
+- Antonio Quilis, *Principios de fonología y fonética españolas*. Qué respalda: la distinción entre fonética y fonología y el concepto de fonema. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb43783347z; consultada el 2026-12-27; contenido no consultado (Arco/Libros, 11.ª edición, 2012))
+- Tomás Navarro Tomás, *Manual de pronunciación española*. Qué respalda: descripción clásica de la pronunciación y de la sílaba. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb374664929; consultada el 2026-12-27; contenido no consultado (CSIC, 25.ª edición, 1991))
+- José Ignacio Hualde, *The Sounds of Spanish*, Cambridge University Press (2005). Qué respalda: panorama actual de sonidos y variedades. (ficha confirmada: https://openlibrary.org/works/OL2356816W.json; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

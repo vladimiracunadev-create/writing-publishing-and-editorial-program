@@ -404,11 +404,11 @@ Las pasadas, el audio del texto y las herramientas de ayuda son recursos legíti
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Qué respalda: tildes, grafías y puntuación. (oficial)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española*, 2009-2011. Qué respalda: concordancia, pronombres y gerundio. (oficial)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas*, 2005. Qué respalda: recomendaciones sobre casos frecuentes. (oficial)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Libro de estilo de la lengua española*, 2018. Qué respalda: criterios de redacción. (sugerida, no consultada en esta versión)
-- José Martínez de Sousa, *Manual de estilo de la lengua española*. Qué respalda: criterios de revisión editorial. (sugerida, no consultada en esta versión)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española* (2010). Qué respalda: tildes, grafías y puntuación. (oficial; verificada: https://www.rae.es/ortograf%C3%ADa/las-reglas-de-acentuaci%C3%B3n-gr%C3%A1fica y https://www.rae.es/ortograf%C3%ADa/signos-de-puntuaci%C3%B3n; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española* (2009-2011). Qué respalda: concordancia, pronombres y gerundio. (oficial; verificada: https://www.rae.es/gram%C3%A1tica/sintaxis/la-concordancia-sujetoverbo-i-distinciones-b%C3%A1sicas-aspectos-fundamentales-de-la-concordancia-de-persona y https://www.rae.es/gram%C3%A1tica/sintaxis/variaci%C3%B3n-en-los-pronombres-%C3%A1tonos-de-tercera-persona-i-le%C3%ADsmo-la%C3%ADsmo-y-lo%C3%ADsmo-caracter%C3%ADsticas-del-le%C3%ADsmo y https://www.rae.es/gram%C3%A1tica/sintaxis/el-gerundio-entre-las-formas-no-personales-del-verbo-construcciones-con-gerundio; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas* (2005; 2.ª edición en línea). Qué respalda: recomendaciones sobre casos frecuentes. (oficial; verificada: https://www.rae.es/dpd/concordancia y https://www.rae.es/dpd/m%C3%A1s; consultada el 2026-12-27)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Libro de estilo de la lengua española* (2018). Qué respalda: criterios de redacción. (oficial; verificada: https://www.rae.es/libro-estilo-lengua-espa%C3%B1ola/concordancia-de-sujeto-y-verbo y https://www.rae.es/libro-estilo-lengua-espa%C3%B1ola/puntuaci%C3%B3n; consultada el 2026-12-27)
+- José Martínez de Sousa, *Manual de estilo de la lengua española*. Qué respalda: criterios de revisión editorial. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb456316790; consultada el 2026-12-27; contenido no consultado (5.ª edición, 2015))
 
 ## Conexiones y siguiente paso
 
