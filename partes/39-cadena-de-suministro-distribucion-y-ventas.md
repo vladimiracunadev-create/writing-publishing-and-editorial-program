@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-39%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-16-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-32-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-39%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-16-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-32-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,26 +67,26 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [39.01 · Cadena del libro: autor a lector](../classes/39/01/README.md) | Diagrama propio de la cadena de un título con actores, flujos de dinero y de libros | 📝 ficha (por desarrollar) |
-| 2 | [39.02 · Distribuidores y mayoristas](../classes/39/02/README.md) | Comparación de dos ofertas de distribución con condiciones, costos y riesgos señalados | 📝 ficha (por desarrollar) |
-| 3 | [39.03 · Librerías: independientes, cadenas y online](../classes/39/03/README.md) | Ficha de tres librerías con política de compra, descuento esperado y materiales requeridos | 📝 ficha (por desarrollar) |
-| 4 | [39.04 · Consignación, devolución y descuentos](../classes/39/04/README.md) | Simulación de ingresos de una tirada con tres escenarios de devolución y descuento | 📝 ficha (por desarrollar) |
-| 5 | [39.05 · Logística y almacenaje](../classes/39/05/README.md) | Cálculo de costo logístico por ejemplar para dos tipos de pedido | 📝 ficha (por desarrollar) |
-| 6 | [39.06 · Ventas directas y suscripciones](../classes/39/06/README.md) | Propuesta de oferta directa o suscripción con precios, costos y plan operativo | 📝 ficha (por desarrollar) |
-| 7 | [39.07 · Ventas institucionales y compras públicas](../classes/39/07/README.md) | Ficha de un proceso de compra pública con requisitos, plazos y documentos | 📝 ficha (por desarrollar) |
-| 8 | [39.08 · Ferias del libro y eventos](../classes/39/08/README.md) | Presupuesto y plan de participación en una feria con metas de venta y contactos | 📝 ficha (por desarrollar) |
-| 9 | [39.09 · Exportación e importación de libros](../classes/39/09/README.md) | Simulación del costo de llegada de un envío internacional con documentos requeridos | 📝 ficha (por desarrollar) |
-| 10 | [39.10 · Ebooks y distribución digital](../classes/39/10/README.md) | Plan de distribución digital de un título con canales, formatos y metadatos | 📝 ficha (por desarrollar) |
-| 11 | [39.11 · Comercio electrónico y marketplace](../classes/39/11/README.md) | Análisis de dos marketplaces con comisiones, requisitos y riesgos para un título | 📝 ficha (por desarrollar) |
-| 12 | [39.12 · Precios fijos y políticas de descuento](../classes/39/12/README.md) | Política de precios y descuentos de un título con límites y justificación | 📝 ficha (por desarrollar) |
-| 13 | [39.13 · Gestión de stock y reimpresiones](../classes/39/13/README.md) | Tabla de control de stock de un título con punto de reimpresión y justificación | 📝 ficha (por desarrollar) |
-| 14 | [39.14 · Datos de ventas: fuentes y uso](../classes/39/14/README.md) | Reporte unificado de ventas por canal para un título con notas de calidad de datos | 📝 ficha (por desarrollar) |
-| 15 | [39.15 · Trazabilidad y sostenibilidad logística](../classes/39/15/README.md) | Propuesta de mejoras logísticas con indicadores de impacto y trazabilidad | 📝 ficha (por desarrollar) |
-| 16 | [39.16 · Proyecto: plan de distribución de un título](../classes/39/16/README.md) | Plan de distribución completo con simulación de ingresos y calendario de lanzamiento | 📝 ficha (por desarrollar) |
+| 1 | [39.01 · Cadena del libro: autor a lector](../classes/39/01/README.md) | Diagrama propio de la cadena de un título con actores, flujos de dinero y de libros | ✅ desarrollada |
+| 2 | [39.02 · Distribuidores y mayoristas](../classes/39/02/README.md) | Comparación de dos ofertas de distribución con condiciones, costos y riesgos señalados | ✅ desarrollada |
+| 3 | [39.03 · Librerías: independientes, cadenas y online](../classes/39/03/README.md) | Ficha de tres librerías con política de compra, descuento esperado y materiales requeridos | ✅ desarrollada |
+| 4 | [39.04 · Consignación, devolución y descuentos](../classes/39/04/README.md) | Simulación de ingresos de una tirada con tres escenarios de devolución y descuento | ✅ desarrollada |
+| 5 | [39.05 · Logística y almacenaje](../classes/39/05/README.md) | Cálculo de costo logístico por ejemplar para dos tipos de pedido | ✅ desarrollada |
+| 6 | [39.06 · Ventas directas y suscripciones](../classes/39/06/README.md) | Propuesta de oferta directa o suscripción con precios, costos y plan operativo | ✅ desarrollada |
+| 7 | [39.07 · Ventas institucionales y compras públicas](../classes/39/07/README.md) | Ficha de un proceso de compra pública con requisitos, plazos y documentos | ✅ desarrollada |
+| 8 | [39.08 · Ferias del libro y eventos](../classes/39/08/README.md) | Presupuesto y plan de participación en una feria con metas de venta y contactos | ✅ desarrollada |
+| 9 | [39.09 · Exportación e importación de libros](../classes/39/09/README.md) | Simulación del costo de llegada de un envío internacional con documentos requeridos | ✅ desarrollada |
+| 10 | [39.10 · Ebooks y distribución digital](../classes/39/10/README.md) | Plan de distribución digital de un título con canales, formatos y metadatos | ✅ desarrollada |
+| 11 | [39.11 · Comercio electrónico y marketplace](../classes/39/11/README.md) | Análisis de dos marketplaces con comisiones, requisitos y riesgos para un título | ✅ desarrollada |
+| 12 | [39.12 · Precios fijos y políticas de descuento](../classes/39/12/README.md) | Política de precios y descuentos de un título con límites y justificación | ✅ desarrollada |
+| 13 | [39.13 · Gestión de stock y reimpresiones](../classes/39/13/README.md) | Tabla de control de stock de un título con punto de reimpresión y justificación | ✅ desarrollada |
+| 14 | [39.14 · Datos de ventas: fuentes y uso](../classes/39/14/README.md) | Reporte unificado de ventas por canal para un título con notas de calidad de datos | ✅ desarrollada |
+| 15 | [39.15 · Trazabilidad y sostenibilidad logística](../classes/39/15/README.md) | Propuesta de mejoras logísticas con indicadores de impacto y trazabilidad | ✅ desarrollada |
+| 16 | [39.16 · Proyecto: plan de distribución de un título](../classes/39/16/README.md) | Plan de distribución completo con simulación de ingresos y calendario de lanzamiento | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Cadena del libro: autor a lector
 
