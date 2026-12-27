@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-46%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-28-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-56-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-46%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-28-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-56-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,38 +67,38 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [46.01 · Del texto a la puesta en escena](../classes/46/01/README.md) | Análisis de un texto con tres decisiones de puesta y su justificación | 📝 ficha (por desarrollar) |
-| 2 | [46.02 · Dirección teatral: concepto, ensayo y montaje](../classes/46/02/README.md) | Cuaderno de dirección con concepto, calendario de ensayos y plano de espacio | 📝 ficha (por desarrollar) |
-| 3 | [46.03 · Dirección de actores](../classes/46/03/README.md) | Hoja de notas de una escena con objetivos, acciones y ajustes | 📝 ficha (por desarrollar) |
-| 4 | [46.04 · Actuación para teatro: voz, cuerpo y texto](../classes/46/04/README.md) | Grabación y bitácora de un monólogo trabajado durante tres sesiones | 📝 ficha (por desarrollar) |
-| 5 | [46.05 · Actuación para cámara](../classes/46/05/README.md) | Dos tomas de la misma escena en planos distintos con análisis de escala | 📝 ficha (por desarrollar) |
-| 6 | [46.06 · Actuación de voz y doblaje](../classes/46/06/README.md) | Sesión de doblaje de una escena breve con registro de ajustes de sincronía | 📝 ficha (por desarrollar) |
-| 7 | [46.07 · Lectura dramatizada y recital](../classes/46/07/README.md) | Programa de lectura con orden, tiempos y guion de presentación | 📝 ficha (por desarrollar) |
-| 8 | [46.08 · Casting y audiciones](../classes/46/08/README.md) | Convocatoria, ficha de rol, plantilla de evaluación y acta de decisión | 📝 ficha (por desarrollar) |
-| 9 | [46.09 · Dirección cinematográfica: decupaje y puesta en cámara](../classes/46/09/README.md) | Lista de planos y storyboard de una secuencia con plano de planta | 📝 ficha (por desarrollar) |
-| 10 | [46.10 · Dirección de fotografía y arte para adaptaciones](../classes/46/10/README.md) | Documento de referencias visuales con paleta, texturas y decisiones justificadas | 📝 ficha (por desarrollar) |
-| 11 | [46.11 · Montaje y postproducción](../classes/46/11/README.md) | Primer corte comentado con lista de cambios y razón de cada uno | 📝 ficha (por desarrollar) |
-| 12 | [46.12 · Música, sonido y diseño sonoro](../classes/46/12/README.md) | Plano sonoro de una escena con capas, momentos de silencio y música | 📝 ficha (por desarrollar) |
-| 13 | [46.13 · Dirección de producción y plan de rodaje](../classes/46/13/README.md) | Desglose de guion, plan de rodaje por días y hoja de llamado | 📝 ficha (por desarrollar) |
-| 14 | [46.14 · Producción ejecutiva y financiamiento](../classes/46/14/README.md) | Plan de financiamiento con fuentes, montos supuestos y calendario de entrada | 📝 ficha (por desarrollar) |
-| 15 | [46.15 · Presupuestos audiovisuales y escénicos](../classes/46/15/README.md) | Presupuesto con capítulos, supuestos declarados, contingencia y fuente de cada cotización | 📝 ficha (por desarrollar) |
-| 16 | [46.16 · Fondos concursables, coproducción e incentivos](../classes/46/16/README.md) | Expediente de postulación con checklist de bases y calendario de plazos | 📝 ficha (por desarrollar) |
-| 17 | [46.17 · Contratos de actores, directores y equipo técnico](../classes/46/17/README.md) | Lista comentada de cláusulas de un contrato modelo con dudas para consulta legal | 📝 ficha (por desarrollar) |
-| 18 | [46.18 · Derechos musicales y de imagen en producción](../classes/46/18/README.md) | Matriz de licencias de música, imágenes y locaciones con titular y estado | 📝 ficha (por desarrollar) |
-| 19 | [46.19 · Seguros, seguridad y gestión de riesgos en rodaje y escena](../classes/46/19/README.md) | Matriz de riesgos con prevención, responsable y plan de emergencia | 📝 ficha (por desarrollar) |
-| 20 | [46.20 · Producción de teatro: sala, gira y público](../classes/46/20/README.md) | Dossier de producción con ficha técnica, calendario de funciones y plan de difusión | 📝 ficha (por desarrollar) |
-| 21 | [46.21 · Producción de podcast y audiodrama](../classes/46/21/README.md) | Plan de producción de una temporada con flujo de episodio y calendario | 📝 ficha (por desarrollar) |
-| 22 | [46.22 · Producción de audiolibro dirigida](../classes/46/22/README.md) | Hoja de producción con guía de pronunciación, control de calidad y entrega | 📝 ficha (por desarrollar) |
-| 23 | [46.23 · Festivales, mercados y distribución audiovisual](../classes/46/23/README.md) | Plan de festivales con criterios de selección, calendario y material de prensa | 📝 ficha (por desarrollar) |
-| 24 | [46.24 · Plataformas de streaming y ventas de formato](../classes/46/24/README.md) | Cuadro comparativo de tres modelos de venta con derechos cedidos y plazos | 📝 ficha (por desarrollar) |
-| 25 | [46.25 · Producción transmedia: coordinación de medios](../classes/46/25/README.md) | Plan transmedia con mapa de medios, calendario y responsables | 📝 ficha (por desarrollar) |
-| 26 | [46.26 · Accesibilidad en escena y pantalla: subtítulos y audiodescripción](../classes/46/26/README.md) | Plan de accesibilidad con medios, responsables y coste estimado | 📝 ficha (por desarrollar) |
-| 27 | [46.27 · Ética en el set y la sala de ensayo](../classes/46/27/README.md) | Protocolo de trabajo seguro con roles, canal de queja y medidas ante incumplimiento | 📝 ficha (por desarrollar) |
-| 28 | [46.28 · Proyecto: carpeta de producción de una adaptación](../classes/46/28/README.md) | Carpeta de producción completa con plan, presupuesto, riesgos y derechos | 📝 ficha (por desarrollar) |
+| 1 | [46.01 · Del texto a la puesta en escena](../classes/46/01/README.md) | Análisis de un texto con tres decisiones de puesta y su justificación | ✅ desarrollada |
+| 2 | [46.02 · Dirección teatral: concepto, ensayo y montaje](../classes/46/02/README.md) | Cuaderno de dirección con concepto, calendario de ensayos y plano de espacio | ✅ desarrollada |
+| 3 | [46.03 · Dirección de actores](../classes/46/03/README.md) | Hoja de notas de una escena con objetivos, acciones y ajustes | ✅ desarrollada |
+| 4 | [46.04 · Actuación para teatro: voz, cuerpo y texto](../classes/46/04/README.md) | Grabación y bitácora de un monólogo trabajado durante tres sesiones | ✅ desarrollada |
+| 5 | [46.05 · Actuación para cámara](../classes/46/05/README.md) | Dos tomas de la misma escena en planos distintos con análisis de escala | ✅ desarrollada |
+| 6 | [46.06 · Actuación de voz y doblaje](../classes/46/06/README.md) | Sesión de doblaje de una escena breve con registro de ajustes de sincronía | ✅ desarrollada |
+| 7 | [46.07 · Lectura dramatizada y recital](../classes/46/07/README.md) | Programa de lectura con orden, tiempos y guion de presentación | ✅ desarrollada |
+| 8 | [46.08 · Casting y audiciones](../classes/46/08/README.md) | Convocatoria, ficha de rol, plantilla de evaluación y acta de decisión | ✅ desarrollada |
+| 9 | [46.09 · Dirección cinematográfica: decupaje y puesta en cámara](../classes/46/09/README.md) | Lista de planos y storyboard de una secuencia con plano de planta | ✅ desarrollada |
+| 10 | [46.10 · Dirección de fotografía y arte para adaptaciones](../classes/46/10/README.md) | Documento de referencias visuales con paleta, texturas y decisiones justificadas | ✅ desarrollada |
+| 11 | [46.11 · Montaje y postproducción](../classes/46/11/README.md) | Primer corte comentado con lista de cambios y razón de cada uno | ✅ desarrollada |
+| 12 | [46.12 · Música, sonido y diseño sonoro](../classes/46/12/README.md) | Plano sonoro de una escena con capas, momentos de silencio y música | ✅ desarrollada |
+| 13 | [46.13 · Dirección de producción y plan de rodaje](../classes/46/13/README.md) | Desglose de guion, plan de rodaje por días y hoja de llamado | ✅ desarrollada |
+| 14 | [46.14 · Producción ejecutiva y financiamiento](../classes/46/14/README.md) | Plan de financiamiento con fuentes, montos supuestos y calendario de entrada | ✅ desarrollada |
+| 15 | [46.15 · Presupuestos audiovisuales y escénicos](../classes/46/15/README.md) | Presupuesto con capítulos, supuestos declarados, contingencia y fuente de cada cotización | ✅ desarrollada |
+| 16 | [46.16 · Fondos concursables, coproducción e incentivos](../classes/46/16/README.md) | Expediente de postulación con checklist de bases y calendario de plazos | ✅ desarrollada |
+| 17 | [46.17 · Contratos de actores, directores y equipo técnico](../classes/46/17/README.md) | Lista comentada de cláusulas de un contrato modelo con dudas para consulta legal | ✅ desarrollada |
+| 18 | [46.18 · Derechos musicales y de imagen en producción](../classes/46/18/README.md) | Matriz de licencias de música, imágenes y locaciones con titular y estado | ✅ desarrollada |
+| 19 | [46.19 · Seguros, seguridad y gestión de riesgos en rodaje y escena](../classes/46/19/README.md) | Matriz de riesgos con prevención, responsable y plan de emergencia | ✅ desarrollada |
+| 20 | [46.20 · Producción de teatro: sala, gira y público](../classes/46/20/README.md) | Dossier de producción con ficha técnica, calendario de funciones y plan de difusión | ✅ desarrollada |
+| 21 | [46.21 · Producción de podcast y audiodrama](../classes/46/21/README.md) | Plan de producción de una temporada con flujo de episodio y calendario | ✅ desarrollada |
+| 22 | [46.22 · Producción de audiolibro dirigida](../classes/46/22/README.md) | Hoja de producción con guía de pronunciación, control de calidad y entrega | ✅ desarrollada |
+| 23 | [46.23 · Festivales, mercados y distribución audiovisual](../classes/46/23/README.md) | Plan de festivales con criterios de selección, calendario y material de prensa | ✅ desarrollada |
+| 24 | [46.24 · Plataformas de streaming y ventas de formato](../classes/46/24/README.md) | Cuadro comparativo de tres modelos de venta con derechos cedidos y plazos | ✅ desarrollada |
+| 25 | [46.25 · Producción transmedia: coordinación de medios](../classes/46/25/README.md) | Plan transmedia con mapa de medios, calendario y responsables | ✅ desarrollada |
+| 26 | [46.26 · Accesibilidad en escena y pantalla: subtítulos y audiodescripción](../classes/46/26/README.md) | Plan de accesibilidad con medios, responsables y coste estimado | ✅ desarrollada |
+| 27 | [46.27 · Ética en el set y la sala de ensayo](../classes/46/27/README.md) | Protocolo de trabajo seguro con roles, canal de queja y medidas ante incumplimiento | ✅ desarrollada |
+| 28 | [46.28 · Proyecto: carpeta de producción de una adaptación](../classes/46/28/README.md) | Carpeta de producción completa con plan, presupuesto, riesgos y derechos | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Del texto a la puesta en escena
 
