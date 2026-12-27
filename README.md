@@ -133,7 +133,7 @@ Cada **bloque** (parte) es una guía navegable: de qué trata, por qué está en
 | **39** | [Cadena de suministro, distribución y ventas](partes/39-cadena-de-suministro-distribucion-y-ventas.md) | Entender el recorrido del libro desde el autor hasta el lector y diseñar un plan de distribución con canales, condiciones, logística y datos. | [16](classes/39/01/README.md) | 📘 ✅ clases |
 | **40** | [Marketing del libro y comunidad](partes/40-marketing-del-libro-y-comunidad.md) | Aprendes a dar a conocer un libro con honestidad: definir público, preparar textos de venta, planificar el lanzamiento, usar canales, formar comunidad y medir resultados. | [26](classes/40/01/README.md) | 📘 ✅ clases |
 | **41** | [Historia del libro y de la edición](partes/41-historia-del-libro-y-de-la-edicion.md) | Aprenderás cómo el libro cambió de soporte, técnica y negocio, desde las tablillas hasta lo digital, y qué enseña esa historia sobre las decisiones editoriales de hoy. | [22](classes/41/01/README.md) | 📘 ✅ clases |
-| **42** | [Datos, analítica y economía editorial](partes/42-datos-analitica-y-economia-editorial.md) | Aprenderás a reunir, leer y presentar datos del libro, y a usarlos con prudencia para decidir sobre catálogo, precio, tirada y carrera de autor. | [18](classes/42/01/README.md) | 📘 |
+| **42** | [Datos, analítica y economía editorial](partes/42-datos-analitica-y-economia-editorial.md) | Aprenderás a reunir, leer y presentar datos del libro, y a usarlos con prudencia para decidir sobre catálogo, precio, tirada y carrera de autor. | [18](classes/42/01/README.md) | 📘 ✅ clases |
 | **43** | [Crítica y teoría literaria](partes/43-critica-y-teoria-literaria.md) | Aprenderás a leer una obra con herramientas teóricas, a argumentar con rigor y a escribir reseñas y ensayos críticos fundamentados. | [18](classes/43/01/README.md) | 📘 ✅ clases |
 | **44** | [Adaptación, transmedia y narrativa multiformato](partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) | Aprendes a llevar una obra a otros medios, cine, serie, teatro, cómic, juego, podcast, y a construir universos transmedia con sus derechos, pitch y documentos. | [20](classes/44/01/README.md) | 📘 |
 | **45** | [Guion, dramaturgia y escritura audiovisual](partes/45-guion-dramaturgia-y-escritura-audiovisual.md) | Aprendes a escribir guiones y textos para cine, series, teatro, audio, cómic y videojuegos, y a presentarlos, protegerlos y desarrollarlos. | [24](classes/45/01/README.md) | 📘 |
@@ -260,7 +260,7 @@ python3 scripts/build_curriculum.py  # regenera clases, partes, datos y document
 - 🚫 asesoría legal, fiscal ni de inversión;
 - 🚫 una promesa de empleo o de ingresos;
 - 🚫 una colección de textos copiados: se estudian **mecanismos**, no voces;
-- 🚫 (todavía) un curso completo: 945 de las 1.097 clases están desarrolladas (bloques 01 a 41, 43); el resto son fichas.
+- 🚫 (todavía) un curso completo: 963 de las 1.097 clases están desarrolladas (bloques 01 a 43); el resto son fichas.
 
 </td>
 </tr>

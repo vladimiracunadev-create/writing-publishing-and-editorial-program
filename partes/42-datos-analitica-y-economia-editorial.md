@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-42%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-18-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-36-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-42%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-18-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-36-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,28 +67,28 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [42.01 · Fuentes de datos editoriales](../classes/42/01/README.md) | Inventario de diez fuentes con tipo, cobertura, fecha, costo, limitaciones y uso posible. | 📝 ficha (por desarrollar) |
-| 2 | [42.02 · Indicadores de ventas y rotación](../classes/42/02/README.md) | Tabla de indicadores para tres títulos con fórmulas, valores y una lectura de cada diferencia. | 📝 ficha (por desarrollar) |
-| 3 | [42.03 · Análisis de mercado del libro](../classes/42/03/README.md) | Informe de una página sobre un segmento con tamaño estimado, competidores, canales y fuentes citadas. | 📝 ficha (por desarrollar) |
-| 4 | [42.04 · Estudios de lectura y hábitos](../classes/42/04/README.md) | Ficha crítica de un estudio de lectura con metodología, hallazgos, límites y uso editorial posible. | 📝 ficha (por desarrollar) |
-| 5 | [42.05 · Panel de control editorial](../classes/42/05/README.md) | Panel de una hoja con ocho indicadores, definiciones, fuente, frecuencia y una decisión que cada uno apoya. | 📝 ficha (por desarrollar) |
-| 6 | [42.06 · Analítica de plataformas de autopublicación](../classes/42/06/README.md) | Informe comparativo de los datos disponibles en tres plataformas con definiciones y fecha de consulta. | 📝 ficha (por desarrollar) |
-| 7 | [42.07 · Analítica web y de campañas](../classes/42/07/README.md) | Plan de medición de una campaña con objetivo, métricas, fuente de datos y criterio de éxito. | 📝 ficha (por desarrollar) |
-| 8 | [42.08 · Hojas de cálculo para editores](../classes/42/08/README.md) | Libro de cálculo con datos limpios, cinco fórmulas explicadas, una tabla dinámica y una hoja de documentación. | 📝 ficha (por desarrollar) |
-| 9 | [42.09 · Visualización de datos editoriales](../classes/42/09/README.md) | Tres gráficos de un mismo conjunto con título, escala, lectura y una versión corregida de un gráfico engañoso. | 📝 ficha (por desarrollar) |
-| 10 | [42.10 · Estadística básica para decisiones editoriales](../classes/42/10/README.md) | Cuaderno de ejercicios con cinco casos resueltos y una explicación de en qué caso no se debe concluir. | 📝 ficha (por desarrollar) |
-| 11 | [42.11 · Pronóstico de ventas y de tirada](../classes/42/11/README.md) | Hoja de pronóstico con tres escenarios, supuestos escritos, tirada recomendada y riesgo de cada decisión. | 📝 ficha (por desarrollar) |
-| 12 | [42.12 · Elasticidad de precios](../classes/42/12/README.md) | Análisis de un cambio de precio con unidades, ingresos antes y después y una conclusión con límites. | 📝 ficha (por desarrollar) |
-| 13 | [42.13 · Análisis de catálogo y portafolio](../classes/42/13/README.md) | Matriz de catálogo con clasificación de veinte títulos y una acción propuesta y justificada para cada grupo. | 📝 ficha (por desarrollar) |
-| 14 | [42.14 · Economía de la industria del libro](../classes/42/14/README.md) | Diagrama de reparto del precio de un libro con supuestos explícitos y fuente de cada porcentaje. | 📝 ficha (por desarrollar) |
-| 15 | [42.15 · Economía del autor](../classes/42/15/README.md) | Modelo de punto de equilibrio de un libro con costos, precio, margen y ejemplares necesarios. | 📝 ficha (por desarrollar) |
-| 16 | [42.16 · Economía de plataformas y algoritmos](../classes/42/16/README.md) | Análisis de dependencia de plataformas de un catálogo con riesgos, alternativas y fecha de consulta. | 📝 ficha (por desarrollar) |
-| 17 | [42.17 · Ética y privacidad de datos](../classes/42/17/README.md) | Política de datos de una página con qué se recopila, para qué, cuánto tiempo y cómo se protege. | 📝 ficha (por desarrollar) |
-| 18 | [42.18 · Proyecto: informe de analítica de un catálogo](../classes/42/18/README.md) | Informe de ocho a diez páginas con libro de cálculo, gráficos, recomendaciones y declaración de IA. | 📝 ficha (por desarrollar) |
+| 1 | [42.01 · Fuentes de datos editoriales](../classes/42/01/README.md) | Inventario de diez fuentes con tipo, cobertura, fecha, costo, limitaciones y uso posible. | ✅ desarrollada |
+| 2 | [42.02 · Indicadores de ventas y rotación](../classes/42/02/README.md) | Tabla de indicadores para tres títulos con fórmulas, valores y una lectura de cada diferencia. | ✅ desarrollada |
+| 3 | [42.03 · Análisis de mercado del libro](../classes/42/03/README.md) | Informe de una página sobre un segmento con tamaño estimado, competidores, canales y fuentes citadas. | ✅ desarrollada |
+| 4 | [42.04 · Estudios de lectura y hábitos](../classes/42/04/README.md) | Ficha crítica de un estudio de lectura con metodología, hallazgos, límites y uso editorial posible. | ✅ desarrollada |
+| 5 | [42.05 · Panel de control editorial](../classes/42/05/README.md) | Panel de una hoja con ocho indicadores, definiciones, fuente, frecuencia y una decisión que cada uno apoya. | ✅ desarrollada |
+| 6 | [42.06 · Analítica de plataformas de autopublicación](../classes/42/06/README.md) | Informe comparativo de los datos disponibles en tres plataformas con definiciones y fecha de consulta. | ✅ desarrollada |
+| 7 | [42.07 · Analítica web y de campañas](../classes/42/07/README.md) | Plan de medición de una campaña con objetivo, métricas, fuente de datos y criterio de éxito. | ✅ desarrollada |
+| 8 | [42.08 · Hojas de cálculo para editores](../classes/42/08/README.md) | Libro de cálculo con datos limpios, cinco fórmulas explicadas, una tabla dinámica y una hoja de documentación. | ✅ desarrollada |
+| 9 | [42.09 · Visualización de datos editoriales](../classes/42/09/README.md) | Tres gráficos de un mismo conjunto con título, escala, lectura y una versión corregida de un gráfico engañoso. | ✅ desarrollada |
+| 10 | [42.10 · Estadística básica para decisiones editoriales](../classes/42/10/README.md) | Cuaderno de ejercicios con cinco casos resueltos y una explicación de en qué caso no se debe concluir. | ✅ desarrollada |
+| 11 | [42.11 · Pronóstico de ventas y de tirada](../classes/42/11/README.md) | Hoja de pronóstico con tres escenarios, supuestos escritos, tirada recomendada y riesgo de cada decisión. | ✅ desarrollada |
+| 12 | [42.12 · Elasticidad de precios](../classes/42/12/README.md) | Análisis de un cambio de precio con unidades, ingresos antes y después y una conclusión con límites. | ✅ desarrollada |
+| 13 | [42.13 · Análisis de catálogo y portafolio](../classes/42/13/README.md) | Matriz de catálogo con clasificación de veinte títulos y una acción propuesta y justificada para cada grupo. | ✅ desarrollada |
+| 14 | [42.14 · Economía de la industria del libro](../classes/42/14/README.md) | Diagrama de reparto del precio de un libro con supuestos explícitos y fuente de cada porcentaje. | ✅ desarrollada |
+| 15 | [42.15 · Economía del autor](../classes/42/15/README.md) | Modelo de punto de equilibrio de un libro con costos, precio, margen y ejemplares necesarios. | ✅ desarrollada |
+| 16 | [42.16 · Economía de plataformas y algoritmos](../classes/42/16/README.md) | Análisis de dependencia de plataformas de un catálogo con riesgos, alternativas y fecha de consulta. | ✅ desarrollada |
+| 17 | [42.17 · Ética y privacidad de datos](../classes/42/17/README.md) | Política de datos de una página con qué se recopila, para qué, cuánto tiempo y cómo se protege. | ✅ desarrollada |
+| 18 | [42.18 · Proyecto: informe de analítica de un catálogo](../classes/42/18/README.md) | Informe de ocho a diez páginas con libro de cálculo, gráficos, recomendaciones y declaración de IA. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Fuentes de datos editoriales
 
