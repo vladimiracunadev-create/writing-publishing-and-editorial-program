@@ -333,7 +333,7 @@ Caso: una editorial quiere publicar un ensayo en octubre. 1) Se fija la fecha de
 | **descatalogar** | to take out of print | Retirar un título del catálogo activo de la editorial. |
 | **reversión de derechos** | reversion of rights | Devolución al autor de los derechos cedidos, en las condiciones previstas en el contrato. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 21](../docs/glosarios/bloque-21.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

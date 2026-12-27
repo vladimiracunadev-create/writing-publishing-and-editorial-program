@@ -273,7 +273,7 @@ Un informe muestra una barra que sube con una escala que empieza en noventa. 1) 
 | **panel de control** | dashboard | Vista que reúne pocos indicadores clave para seguir un negocio. |
 | **minimización de datos** | data minimization | Principio de recoger solo los datos personales necesarios para un fin definido. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 42](../docs/glosarios/bloque-42.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

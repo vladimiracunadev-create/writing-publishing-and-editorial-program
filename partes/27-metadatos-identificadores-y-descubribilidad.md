@@ -296,7 +296,7 @@ Una distribuidora sospecha que sus fichas tienen errores. Pasos: 1) define crite
 | **mapeo** | mapping | Tabla que indica qué campo de un esquema corresponde a qué campo de otro. |
 | **feed** | feed | Archivo de datos que se envía de forma periódica de un sistema a otro. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 27](../docs/glosarios/bloque-27.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

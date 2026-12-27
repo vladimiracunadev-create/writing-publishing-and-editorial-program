@@ -13,6 +13,7 @@
 |---|---|---|
 | Una clase nueva o el orden | `scripts/curriculum_source.py` y `data/partes/NN.json` | `python3 scripts/renumerar.py` y luego `python3 scripts/build_curriculum.py` |
 | El contenido de una clase | `data/clases/BB/CC.md` | `python3 scripts/check_clase.py BB CC` y `python3 scripts/build_curriculum.py` |
+| Los glosarios | La tabla «Glosario» de la clase o `data/glosario/*.json` | `python3 scripts/build_curriculum.py` |
 | Un rol (ficha) | `roles/<slug>.md`; catálogo en `data/roles.json` | `python3 scripts/audit.py` |
 | Las partes que recorre una ruta | `data/paths.json` | `python3 scripts/build_curriculum.py` |
 | Una pregunta de autoevaluación | `autoevaluaciones/preguntas.json` | `python3 scripts/audit.py` |

@@ -1,0 +1,2587 @@
+[
+ {
+  "termino": "decodificar",
+  "simple": "Reconocer las letras y juntarlas hasta saber qué palabra está escrita.",
+  "profesional": "Conversión de grafías en formas orales o mentales reconocibles. Es condición previa de la comprensión; cuando falla o no está automatizada, conviene diagnosticarla aparte antes de atribuir el problema al contenido del texto."
+ },
+ {
+  "termino": "comprensión lectora",
+  "simple": "Entender de qué habla un texto, tanto lo que dice claramente como lo que solo deja ver.",
+  "profesional": "Construcción de una representación del texto que integra información literal, inferencias y conocimiento del lector. Se comprueba pidiendo reformular, relacionar y justificar con pasajes concretos, no solo recordar datos sueltos."
+ },
+ {
+  "termino": "interpretación",
+  "simple": "Explicar qué crees que quiere decir un texto y por qué lo crees.",
+  "profesional": "Hipótesis sobre el sentido y el propósito de un texto, apoyada en evidencia textual y contextual. Admite varias lecturas, pero no cualquiera: se descartan las que contradicen pasajes o ignoran el género."
+ },
+ {
+  "termino": "prosodia",
+  "simple": "La música de la voz al leer: dónde subes, dónde paras y qué palabras marcas.",
+  "profesional": "Conjunto de rasgos suprasegmentales, como entonación, acento, duración y pausa, que organizan el habla. Al editar o narrar, sirve para detectar frases que no se sostienen en voz alta o puntuación que induce una lectura equivocada."
+ },
+ {
+  "termino": "relectura",
+  "simple": "Leer otra vez algo para entenderlo mejor o notar detalles nuevos.",
+  "profesional": "Segunda o posterior lectura con un propósito definido, como seguir la estructura, comprobar una hipótesis o rastrear un motivo. Rinde más cuando se decide de antemano qué buscar que cuando solo se repite el recorrido."
+ },
+ {
+  "termino": "ficha de obra",
+  "simple": "Una hoja donde anotas los datos de un libro y lo que te pareció importante.",
+  "profesional": "Registro normalizado con datos bibliográficos, argumento, estructura, rasgos formales y observaciones propias. Permite comparar obras y recuperar información tiempo después; debe distinguir los datos verificados de las apreciaciones personales."
+ },
+ {
+  "termino": "bitácora de lectura",
+  "simple": "Un cuaderno donde apuntas qué lees, cuándo y qué se te ocurre.",
+  "profesional": "Registro fechado y secuencial de lecturas, reacciones, dudas y conexiones. A diferencia de una ficha estable, conserva el proceso: muestra cómo cambia la opinión y proporciona material para reseñas, informes o proyectos propios."
+ },
+ {
+  "termino": "atención sostenida",
+  "simple": "Poder concentrarte un buen rato en lo que haces.",
+  "profesional": "Capacidad de conservar el foco en una actividad durante un intervalo prolongado. En lectura y corrección condiciona la calidad del trabajo, por lo que conviene planificar tramos, pausas y entornos sin interrupciones según la tarea."
+ },
+ {
+  "termino": "conocimiento previo",
+  "simple": "Lo que traes aprendido antes de leer y te ayuda a entender.",
+  "profesional": "Saberes, experiencias y esquemas que el lector activa para interpretar información nueva. Al escribir o editar, se estima según el público para decidir qué explicar, qué definir y qué puede darse por sabido."
+ },
+ {
+  "termino": "marcas de lectura",
+  "simple": "Subrayados, notas y símbolos que haces mientras lees para no perder ideas.",
+  "profesional": "Sistema de anotaciones, en el margen o en un documento aparte, que señala estructura, dudas, hallazgos y desacuerdos. Funciona cuando los signos son consistentes y selectivos; subrayar casi todo anula su utilidad."
+ },
+ {
+  "termino": "borrador",
+  "simple": "Tu primer intento completo de escribir algo, que todavía vas a arreglar.",
+  "profesional": "Versión inicial organizada que permite evaluar enfoque, estructura y contenido antes de pulir la superficie. En el trabajo editorial no se corrige como texto definitivo: primero se deciden los cambios de fondo."
+ },
+ {
+  "termino": "escritura libre",
+  "simple": "Escribir sin parar ni corregir, solo para soltar ideas.",
+  "profesional": "Técnica de generación en la que se produce texto durante un lapso acordado sin evaluar ni editar. Se usa para vencer el bloqueo y descubrir materiales; su resultado es materia prima, no un borrador estructurado."
+ },
+ {
+  "termino": "versión",
+  "simple": "Una copia guardada del texto en un momento concreto, para compararla después.",
+  "profesional": "Estado identificado de un documento, con fecha o número, que se conserva sin modificaciones. Permite comparar cambios, recuperar decisiones anteriores y saber sobre qué archivo trabaja cada persona; requiere una convención de nombres clara."
+ },
+ {
+  "termino": "registro",
+  "simple": "Hablar o escribir más formal o más informal según con quién y para qué.",
+  "profesional": "Selección de léxico, sintaxis y fórmulas de tratamiento determinada por la situación comunicativa, el canal y la relación entre interlocutores. Los cambios de nivel no justificados dentro de un texto suelen señalarse en la edición."
+ },
+ {
+  "termino": "tono",
+  "simple": "La actitud que se nota en un texto: amable, seria, burlona.",
+  "profesional": "Posición afectiva y valorativa del enunciador ante el tema y el lector, construida mediante elecciones verbales. Debe ser coherente con el propósito y el público; se ajusta cambiando léxico, ritmo y modo de dirigirse."
+ },
+ {
+  "termino": "concisión",
+  "simple": "Decir lo que hace falta sin dar vueltas.",
+  "profesional": "Economía expresiva que elimina redundancias, rodeos y muletillas sin perder información ni matices necesarios. No equivale a brevedad: un texto extenso puede ser conciso si cada parte cumple una función."
+ },
+ {
+  "termino": "reescritura",
+  "simple": "Rehacer un texto cambiando lo que dice o cómo está armado, no solo arreglar errores.",
+  "profesional": "Intervención sobre contenido, estructura, punto de vista o voz a partir de un diagnóstico. Precede a la corrección, porque pulir frases que luego desaparecerán desperdicia trabajo; conviene guardar la versión previa."
+ },
+ {
+  "termino": "retroalimentación",
+  "simple": "Comentarios de quien leyó, para que sepas qué funciona y qué no.",
+  "profesional": "Información sobre los efectos del texto en un lector, vinculada a pasajes concretos y a la intención del autor. Resulta útil si describe problemas antes de proponer soluciones y permite al autor decidir."
+ },
+ {
+  "termino": "paráfrasis",
+  "simple": "Contar con tus palabras lo que otro dijo, diciendo quién lo dijo.",
+  "profesional": "Reformulación fiel de un contenido ajeno con léxico y estructura propios, acompañada de su atribución. Cambiar unas pocas palabras no basta; debe conservar el sentido original sin añadir afirmaciones que la fuente no sostiene."
+ },
+ {
+  "termino": "plagio",
+  "simple": "Copiar algo de otra persona y hacerlo pasar por tuyo.",
+  "profesional": "Apropiación de texto, ideas o estructura ajenos sin atribución, presentada como creación propia. Es una falta ética que puede además infringir derechos; citar la fuente no autoriza por sí solo reproducir fragmentos extensos."
+ },
+ {
+  "termino": "portafolio",
+  "simple": "Una colección de tus mejores trabajos, con una breve explicación de cada uno.",
+  "profesional": "Muestra curada de trabajos que evidencia competencias y evolución, con contexto, función desempeñada y decisiones tomadas. Se adapta al encargo buscado y solo incluye material que se tiene permiso de mostrar."
+ },
+ {
+  "termino": "destinatario",
+  "simple": "La persona para quien escribes.",
+  "profesional": "Lector o grupo previsto cuyas necesidades, conocimientos y expectativas orientan contenido, registro y formato. Definirlo con precisión permite justificar qué se incluye y qué se omite; escribir para cualquiera suele diluir el texto."
+ },
+ {
+  "termino": "ortografía",
+  "simple": "Las reglas para escribir bien las palabras y usar los signos.",
+  "profesional": "Sistema normativo que regula grafías, acentuación gráfica, puntuación, mayúsculas y otros usos de la lengua escrita. En la práctica editorial se aplica con las obras académicas de referencia y las excepciones documentadas en la hoja de estilo."
+ },
+ {
+  "termino": "tilde diacrítica",
+  "simple": "Una tilde que sirve para no confundir dos palabras que se escriben igual.",
+  "profesional": "Acento gráfico que diferencia formas idénticas en la escritura con distinta categoría o función, generalmente monosílabas. Se aplica a una lista cerrada de casos, no a criterio del autor para aclarar cualquier ambigüedad."
+ },
+ {
+  "termino": "sílaba tónica",
+  "simple": "La parte de la palabra que suena más fuerte.",
+  "profesional": "Sílaba sobre la que recae el acento prosódico. Su posición determina la clasificación de las palabras según el acento y, con ella, la aplicación de las reglas generales de tildación."
+ },
+ {
+  "termino": "hiato",
+  "simple": "Cuando dos vocales van juntas pero se dicen en golpes de voz separados.",
+  "profesional": "Secuencia vocálica repartida entre dos sílabas, por unión de dos vocales abiertas, de dos vocales iguales o de abierta átona con cerrada tónica. En este último caso la vocal cerrada lleva tilde."
+ },
+ {
+  "termino": "concordancia",
+  "simple": "Que las palabras de una frase vayan de acuerdo, como «las casas blancas».",
+  "profesional": "Correspondencia obligatoria de rasgos gramaticales entre determinante, nombre y adjetivo, o entre sujeto y verbo. Los fallos frecuentes aparecen con sujetos alejados del verbo, colectivos y construcciones impersonales, que conviene revisar expresamente."
+ },
+ {
+  "termino": "régimen preposicional",
+  "simple": "La palabrita que algunos verbos piden después, como «depender de».",
+  "profesional": "Exigencia léxica de una preposición determinada por parte de un verbo, nombre o adjetivo para introducir su complemento. Se verifica en diccionarios de uso cuando hay duda, porque cambiarla puede alterar el significado o resultar incorrecto."
+ },
+ {
+  "termino": "oración subordinada",
+  "simple": "Una parte de la frase que no se entiende sola y necesita a la principal.",
+  "profesional": "Oración integrada en otra, donde desempeña una función como sujeto, complemento o modificador. Controlar su número y posición es decisivo para la legibilidad: encadenar demasiadas obliga al lector a retener relaciones pendientes."
+ },
+ {
+  "termino": "dequeísmo",
+  "simple": "Poner un «de que» donde solo va «que», como «pienso de que».",
+  "profesional": "Anteposición indebida de la preposición a una subordinada introducida por «que» cuando el elemento regente no la pide. Se detecta sustituyendo la subordinada por «eso» y comprobando si la preposición sigue siendo necesaria."
+ },
+ {
+  "termino": "calco",
+  "simple": "Copiar de otro idioma una forma de decir sin adaptarla.",
+  "profesional": "Reproducción en la lengua de llegada de una estructura, un significado o una expresión de otra. Algunos están asentados; en traducción y corrección se cuestionan los que resultan opacos o desplazan recursos propios sin ganancia."
+ },
+ {
+  "termino": "neologismo",
+  "simple": "Una palabra nueva o un significado nuevo que la gente empieza a usar.",
+  "profesional": "Unidad léxica o acepción de reciente creación o adopción, formada por derivación, composición, préstamo u otros procedimientos. Antes de usarlo se valora su difusión, necesidad, comprensión por el público y criterio de la casa."
+ },
+ {
+  "termino": "corpus",
+  "simple": "Muchísimos textos reales reunidos para ver cómo se usan las palabras.",
+  "profesional": "Conjunto estructurado y documentado de muestras de lengua, seleccionado con criterios explícitos y consultable informáticamente. Permite observar frecuencias y contextos; sus conclusiones dependen de qué textos, épocas y géneros incluye."
+ },
+ {
+  "termino": "manual de estilo",
+  "simple": "Una guía que dice cómo escribir y presentar las cosas en un lugar.",
+  "profesional": "Obra o documento de referencia que establece decisiones sobre redacción, ortografía, citas y formato para lograr uniformidad. Complementa la norma general en los casos opcionales y debe mantenerse actualizado y accesible para el equipo."
+ },
+ {
+  "termino": "variedad lingüística",
+  "simple": "Las distintas maneras de usar un mismo idioma según el lugar o el grupo.",
+  "profesional": "Modalidad de una lengua asociada a factores geográficos, sociales o situacionales, con rasgos sistemáticos. Al editar se respeta la variedad del autor o del público y no se corrige como error lo que es uso legítimo."
+ },
+ {
+  "termino": "normalización",
+  "simple": "Dejar un texto parejo, escribiendo lo mismo siempre de la misma manera.",
+  "profesional": "Unificación de grafías, tratamientos, abreviaturas, cifras y formato conforme a criterios previamente fijados. Se realiza antes de maquetar y se apoya en la hoja de estilo para que las decisiones no varíen entre capítulos."
+ },
+ {
+  "termino": "significado",
+  "simple": "Lo que una palabra quiere decir en general, como lo explica el diccionario.",
+  "profesional": "Contenido conceptual relativamente estable asociado a una unidad lingüística, independiente de un uso particular. Es el punto de partida del análisis, pero no basta para decidir qué comunica una palabra en un contexto determinado."
+ },
+ {
+  "termino": "sentido",
+  "simple": "Lo que una palabra quiere decir justo aquí, en esta frase.",
+  "profesional": "Valor que adquiere una unidad al actualizarse en un enunciado y una situación específicos. Es lo que el corrector o traductor debe identificar antes de sustituir un término, ya que los sinónimos rara vez funcionan en todos los contextos."
+ },
+ {
+  "termino": "referencia",
+  "simple": "La cosa o persona real de la que estás hablando.",
+  "profesional": "Entidad, evento o situación que una expresión identifica en un contexto dado. Expresiones con significados distintos pueden apuntar a lo mismo; los pronombres sin antecedente claro producen referencias ambiguas que deben resolverse."
+ },
+ {
+  "termino": "polisemia",
+  "simple": "Cuando una palabra tiene varios significados parecidos o conectados.",
+  "profesional": "Coexistencia en una misma unidad léxica de acepciones vinculadas históricamente o por semejanza. Se diferencia de la homonimia, donde la coincidencia de forma es casual; al definir o traducir obliga a precisar la acepción pertinente."
+ },
+ {
+  "termino": "campo semántico",
+  "simple": "Un grupo de palabras que hablan del mismo tema.",
+  "profesional": "Conjunto de unidades léxicas organizadas en torno a un área conceptual, con relaciones de inclusión, oposición o proximidad. Sirve para enriquecer el vocabulario, mantener la coherencia temática y analizar qué imaginario privilegia un texto."
+ },
+ {
+  "termino": "connotación",
+  "simple": "La sensación o el juicio que una palabra trae pegado.",
+  "profesional": "Significado asociado, afectivo o valorativo, que se suma a la denotación y varía según comunidades y épocas. Elegir entre términos equivalentes en referencia implica asumir sus valoraciones, algo que se vigila en textos informativos."
+ },
+ {
+  "termino": "implicatura",
+  "simple": "Lo que se entiende aunque nadie lo haya dicho.",
+  "profesional": "Contenido no explícito que el oyente deduce al suponer que el hablante coopera y es pertinente. A diferencia de lo afirmado literalmente, puede cancelarse sin contradicción, lo que importa al valorar citas y atribuciones."
+ },
+ {
+  "termino": "acto de habla",
+  "simple": "Hacer algo con las palabras: prometer, pedir, amenazar o disculparse.",
+  "profesional": "Enunciado considerado por la acción que realiza y sus efectos, más allá de lo que describe. Identificar la fuerza de cada acto ayuda a escribir diálogos, interpretar indirectas y ajustar peticiones al destinatario."
+ },
+ {
+  "termino": "marcador discursivo",
+  "simple": "Palabras como «además» o «sin embargo», que muestran cómo se unen las ideas.",
+  "profesional": "Unidad invariable o locución que orienta la interpretación al señalar adición, contraste, causa, reformulación u orden. Debe corresponder a una relación real entre ideas; usado como relleno, promete una lógica que el texto no cumple."
+ },
+ {
+  "termino": "cohesión",
+  "simple": "Los enganches entre frases que hacen que el texto no quede suelto.",
+  "profesional": "Red de recursos lingüísticos, como pronombres, repeticiones léxicas, elipsis y conectores, que relaciona las partes de un texto. Es necesaria para seguir el hilo, pero no garantiza que las ideas tengan sentido conjunto."
+ },
+ {
+  "termino": "coherencia",
+  "simple": "Que el texto tenga sentido de principio a fin y no se contradiga.",
+  "profesional": "Unidad temática y lógica que permite al lector construir un sentido global, con progresión de información y ausencia de contradicciones. Se revisa en el nivel de la estructura, por ejemplo resumiendo cada párrafo en una frase."
+ },
+ {
+  "termino": "deixis",
+  "simple": "Palabras que solo entiendes si sabes quién habla, dónde y cuándo.",
+  "profesional": "Referencia dependiente de la situación de enunciación: persona, lugar, tiempo y discurso. En textos que se leerán en otro momento o soporte, conviene sustituir indicaciones como «ayer» o «aquí arriba» por datos estables."
+ },
+ {
+  "termino": "género discursivo",
+  "simple": "Un tipo de texto que reconoces por para qué sirve y cómo está armado.",
+  "profesional": "Forma comunicativa relativamente estable, ligada a una práctica social, con propósito, estructura y estilo característicos. Orienta las expectativas del lector y del editor; se evalúa un texto según lo que su género exige."
+ },
+ {
+  "termino": "tesis",
+  "simple": "La idea principal que quieres defender.",
+  "profesional": "Proposición discutible y delimitada que organiza la argumentación y que las razones y pruebas deben sostener. Debe poder formularse en una o dos frases; un tema, como «la lectura», todavía no es una posición."
+ },
+ {
+  "termino": "inferencia",
+  "simple": "Algo que deduces de lo que lees, aunque no esté escrito.",
+  "profesional": "Conclusión obtenida al combinar información del texto con premisas o conocimientos. Su solidez depende de la evidencia disponible; en informes y reportajes debe distinguirse claramente de lo que la fuente afirma de forma expresa."
+ },
+ {
+  "termino": "supuesto implícito",
+  "simple": "Algo que el autor da por hecho sin decirlo.",
+  "profesional": "Premisa no formulada que es necesaria para que las razones conduzcan a la conclusión. Hacerla explícita permite evaluarla: muchas discrepancias no recaen sobre lo dicho, sino sobre lo que se asumió sin justificar."
+ },
+ {
+  "termino": "falacia",
+  "simple": "Un razonamiento que suena bien pero está mal hecho.",
+  "profesional": "Argumento cuya estructura o contenido no sostiene la conclusión aunque resulte persuasivo. Al detectarla se explica el fallo específico en ese contexto; etiquetarla no refuta, y la conclusión podría ser cierta por otras razones."
+ },
+ {
+  "termino": "sesgo",
+  "simple": "Una inclinación, a veces sin darte cuenta, que tuerce cómo ves o cuentas algo.",
+  "profesional": "Desviación sistemática en la selección, presentación o interpretación de información, originada en intereses, expectativas o métodos. No implica necesariamente mala fe; se mitiga declarando criterios, diversificando fuentes y buscando evidencia contraria."
+ },
+ {
+  "termino": "fuente primaria",
+  "simple": "El material original: el documento, el dato o el testigo directo.",
+  "profesional": "Testimonio, registro, documento u objeto producido en el contexto del hecho estudiado o por sus protagonistas. Se prefiere para verificar, aunque también exige evaluar autenticidad, intención y alcance; depende de la pregunta de investigación."
+ },
+ {
+  "termino": "desinformación",
+  "simple": "Mentiras o engaños difundidos a propósito para confundir.",
+  "profesional": "Contenido falso o manipulado que se crea o propaga con intención de engañar y obtener un efecto. Se distingue del error difundido de buena fe; probar la intención requiere evidencia propia, no solo demostrar la falsedad."
+ },
+ {
+  "termino": "paratexto",
+  "simple": "Lo que acompaña al texto de un libro: portada, prólogo, notas y demás.",
+  "profesional": "Conjunto de elementos verbales y gráficos que presentan, enmarcan y orientan la lectura, dentro del volumen o fuera de él. Condiciona expectativas y posicionamiento, por lo que su edición forma parte del proyecto."
+ },
+ {
+  "termino": "síntesis",
+  "simple": "Unir ideas de varios lugares y armar tu propia explicación.",
+  "profesional": "Composición que selecciona, relaciona y contrasta aportes de distintas fuentes en torno a una pregunta, con atribución. No es una sucesión de resúmenes: muestra coincidencias, desacuerdos y vacíos desde una organización propia."
+ },
+ {
+  "termino": "reseña",
+  "simple": "Un texto corto que cuenta de qué va una obra y qué tan buena te parece.",
+  "profesional": "Texto publicable que describe y valora una obra con criterios explícitos y ejemplos, dirigido a posibles lectores. Informa sin revelar lo esencial y declara vínculos que puedan condicionar el juicio."
+ },
+ {
+  "termino": "informe de lectura",
+  "simple": "La opinión escrita de un profesional sobre un manuscrito y qué hacer con él.",
+  "profesional": "Documento interno que resume el original, analiza virtudes y problemas, considera su encaje en el catálogo y recomienda aceptar, pedir cambios o rechazar. Se redacta para decidir, con juicios sustentados en el texto."
+ },
+ {
+  "termino": "verificación",
+  "simple": "Revisar si algo es verdad antes de darlo por bueno.",
+  "profesional": "Contraste de una afirmación con fuentes pertinentes, idealmente primarias e independientes, dejando constancia del procedimiento y del resultado. Cuando la evidencia no alcanza, se declara como no comprobado en lugar de confirmarlo."
+ },
+ {
+  "termino": "premisa",
+  "simple": "Tu historia en una frase: quién quiere algo y qué se lo impide.",
+  "profesional": "Formulación mínima del motor narrativo, con protagonista, deseo y obstáculo. Sirve para evaluar si hay conflicto suficiente, orientar la reescritura y presentar el proyecto; no sustituye a la sinopsis ni describe el tema."
+ },
+ {
+  "termino": "tratamiento",
+  "simple": "La historia completa contada seguida, escena por escena, como un relato resumido.",
+  "profesional": "Documento en prosa que narra la totalidad de la obra en orden, con sus escenas, giros y final, antes o después de escribirla. Permite detectar problemas de causalidad y ritmo cuando corregirlos aún es barato."
+ },
+ {
+  "termino": "escena",
+  "simple": "Un trozo de historia en un lugar y momento, donde algo cambia.",
+  "profesional": "Unidad dramática con continuidad de tiempo y espacio, en la que una acción modifica la situación de al menos un personaje. Si al terminar nada ha cambiado, se revisa su función, se fusiona o se elimina."
+ },
+ {
+  "termino": "punto de vista",
+  "simple": "Desde dónde se cuenta la historia y qué puede saber quien lee.",
+  "profesional": "Posición narrativa que determina el acceso a percepciones, pensamientos e información. Debe establecerse con reglas reconocibles; los saltos no intencionados entre conciencias desorientan y suelen marcarse en la edición de línea."
+ },
+ {
+  "termino": "distancia narrativa",
+  "simple": "Qué tan metido está el narrador en la cabeza del personaje.",
+  "profesional": "Grado de proximidad entre la voz narrativa y la experiencia del personaje, desde el relato externo y sumario hasta el pensamiento casi sin mediación. Se modula según el efecto buscado, evitando oscilaciones bruscas involuntarias."
+ },
+ {
+  "termino": "subtexto",
+  "simple": "Lo que un personaje quiere decir por debajo de lo que dice.",
+  "profesional": "Capa de intención, emoción o conflicto que se infiere de diálogos, gestos y situación sin formularse. Se construye dando al lector información suficiente; cuando los personajes explican todo lo que sienten, desaparece."
+ },
+ {
+  "termino": "voz",
+  "simple": "La forma de contar que hace que un texto suene a alguien en particular.",
+  "profesional": "Efecto de identidad producido por la combinación constante de léxico, sintaxis, ritmo, mirada y tono. Puede pertenecer al autor, al narrador o a un personaje, y la edición debe preservarla al intervenir."
+ },
+ {
+  "termino": "cliché",
+  "simple": "Una frase o idea tan usada que ya no dice nada.",
+  "profesional": "Expresión, imagen o situación previsible por repetición, que el lector procesa sin atención. Se sustituye por un detalle específico de la historia, salvo que se emplee con intención paródica o caracterizadora evidente."
+ },
+ {
+  "termino": "edición en frío",
+  "simple": "Dejar descansar tu texto y revisarlo después, como si fuera de otro.",
+  "profesional": "Práctica de revisar un manuscrito tras un intervalo sin trabajar en él, para juzgar lo que está en la página y no lo que se quiso escribir. El plazo depende de la extensión y del calendario."
+ },
+ {
+  "termino": "restricción formal",
+  "simple": "Ponerte una regla a propósito, como no usar cierta letra, para inventar distinto.",
+  "profesional": "Condición autoimpuesta sobre forma, léxico, extensión o estructura que limita las soluciones habituales y obliga a explorar otras. Es un instrumento generativo: se conserva en el resultado solo si aporta al texto."
+ },
+ {
+  "termino": "trama",
+  "simple": "Lo que pasa en una historia, donde una cosa provoca la siguiente.",
+  "profesional": "Disposición causal de los acontecimientos que genera expectativas y conduce a consecuencias. Se distingue de la simple cronología; al editar se comprueba que cada giro tenga preparación y que las decisiones muevan la acción."
+ },
+ {
+  "termino": "subtrama",
+  "simple": "Una historia secundaria que se mezcla con la principal.",
+  "profesional": "Línea de acción subordinada, con su propio desarrollo, que complica, refleja o contrasta el conflicto central. Debe justificar su espacio e influir en la línea principal; si puede retirarse sin consecuencias, conviene replantearla."
+ },
+ {
+  "termino": "arco",
+  "simple": "Cómo cambia un personaje desde que empieza hasta que termina la historia.",
+  "profesional": "Trayectoria de transformación, o de resistencia significativa al cambio, en creencias, deseos o conducta. Se sostiene mediante decisiones bajo presión; un cambio enunciado sin escenas que lo provoquen resulta poco creíble."
+ },
+ {
+  "termino": "monomito",
+  "simple": "El viaje del héroe: sale, pasa pruebas y vuelve cambiado.",
+  "profesional": "Modelo comparativo de relatos míticos, difundido por Campbell, que ordena separación, iniciación y retorno. Útil como herramienta de análisis o planificación, no como ley universal; ha recibido críticas por generalizar tradiciones muy distintas."
+ },
+ {
+  "termino": "kishōtenketsu",
+  "simple": "Forma de contar en cuatro pasos: presentar, desarrollar, dar un vuelco y unir.",
+  "profesional": "Esquema de introducción, desarrollo, giro y conclusión, originado en la poesía china y usado en Japón y Corea. El tercer movimiento aporta un elemento inesperado que la conclusión relaciona, sin requerir enfrentamiento entre fuerzas."
+ },
+ {
+  "termino": "punto de giro",
+  "simple": "El momento en que todo cambia y la historia toma otro rumbo.",
+  "profesional": "Acontecimiento o revelación que altera los objetivos, las condiciones o la comprensión de la situación y abre una fase distinta. Funciona mejor cuando es a la vez sorprendente y coherente con lo sembrado antes."
+ },
+ {
+  "termino": "suspenso",
+  "simple": "Los nervios de saber algo que el personaje no sabe.",
+  "profesional": "Expectativa ansiosa ante un desenlace incierto, intensificada cuando el lector conoce una amenaza que el personaje ignora. Requiere que haya algo en juego y dosificar la información; la ocultación arbitraria produce confusión."
+ },
+ {
+  "termino": "narrador no fiable",
+  "simple": "Un narrador en el que no puedes confiar del todo.",
+  "profesional": "Instancia narrativa cuya versión queda puesta en duda por ignorancia, interés, autoengaño o mentira. El texto debe ofrecer indicios, como contradicciones o reacciones ajenas, para que el lector reconstruya otra lectura."
+ },
+ {
+  "termino": "flashback",
+  "simple": "Un salto atrás para contar algo que pasó antes.",
+  "profesional": "Analepsis dramatizada que interrumpe la secuencia principal para mostrar un hecho anterior. Se justifica cuando modifica la lectura del presente; su entrada y salida deben ser claras mediante tiempos verbales y señales de situación."
+ },
+ {
+  "termino": "motivo",
+  "simple": "Algo que vuelve a aparecer en la historia y va ganando importancia.",
+  "profesional": "Imagen, objeto, frase o situación recurrente que adquiere valor estructural o temático por acumulación y variación. Su eficacia depende de que cada reaparición añada un matiz y no solo recuerde la anterior."
+ },
+ {
+  "termino": "worldbuilding",
+  "simple": "Inventar cómo funciona un mundo de ficción: sus lugares, reglas y costumbres.",
+  "profesional": "Construcción sistemática de geografía, historia, instituciones, culturas y leyes de un universo ficticio. Se registra para mantener la coherencia y se muestra en la medida en que afecta a personajes y acciones."
+ },
+ {
+  "termino": "escaleta",
+  "simple": "La lista de escenas en orden, con lo que logra cada una.",
+  "profesional": "Instrumento de planificación o revisión que enumera las escenas con su lugar, participantes, cambio producido y función. Facilita detectar repeticiones, huecos de causalidad y desequilibrios antes de intervenir en la prosa."
+ },
+ {
+  "termino": "género",
+  "simple": "El tipo de obra, como policial o romance, que ya te anticipa qué vas a encontrar.",
+  "profesional": "Categoría que agrupa obras por rasgos, convenciones y promesa de experiencia compartidos. Orienta la escritura, la clasificación comercial y las expectativas; sus límites son históricos y permiten mezclas deliberadas."
+ },
+ {
+  "termino": "subgénero",
+  "simple": "Un grupo más específico dentro de un género.",
+  "profesional": "Categoría subordinada que precisa ambientación, conflicto, tono o público dentro de un género mayor. Permite elegir comparables y categorías de venta con más exactitud; un etiquetado erróneo atrae a lectores que buscan otra cosa."
+ },
+ {
+  "termino": "convención",
+  "simple": "Eso que esperas que aparezca en cierto tipo de historia.",
+  "profesional": "Rasgo, situación o regla que autor y lector reconocen como propios de un género. Puede cumplirse, variarse o subvertirse, pero romperlo sin ofrecer algo a cambio suele percibirse como promesa incumplida."
+ },
+ {
+  "termino": "ficción",
+  "simple": "Una historia inventada.",
+  "profesional": "Obra cuyos personajes, sucesos o mundo se proponen como invención, aunque incorporen elementos reales. El pacto de lectura no exige veracidad factual, pero sí coherencia; las personas reales representadas pueden plantear problemas jurídicos."
+ },
+ {
+  "termino": "no ficción",
+  "simple": "Un libro sobre cosas reales: hechos, ideas o experiencias.",
+  "profesional": "Obra cuyo pacto de lectura implica que sus afirmaciones remiten a la realidad y pueden contrastarse. Incluye ensayo, historia, divulgación y memorias, entre otras; exige documentación, atribución y cuidado con las personas mencionadas."
+ },
+ {
+  "termino": "novela gráfica",
+  "simple": "Una historia larga contada en viñetas, como un libro completo.",
+  "profesional": "Narración en arte secuencial concebida con extensión y unidad de libro, de ficción o no ficción. Su edición coordina guion, dibujo, color y rotulación; es un formato del cómic, no un género temático."
+ },
+ {
+  "termino": "álbum ilustrado",
+  "simple": "Un libro para niños donde los dibujos cuentan tanto como las palabras.",
+  "profesional": "Obra en la que texto, imagen y diseño construyen conjuntamente el sentido, a menudo con paso de página expresivo. Se distingue del libro ilustrado, donde las imágenes acompañan un texto que se sostiene solo."
+ },
+ {
+  "termino": "divulgación",
+  "simple": "Explicar temas difíciles para que cualquiera los entienda.",
+  "profesional": "Comunicación de conocimiento especializado a públicos no expertos mediante selección, ejemplos y lenguaje accesible sin falsear. Requiere fuentes solventes, indicar el grado de certeza y revisión por alguien que domine la materia."
+ },
+ {
+  "termino": "antología",
+  "simple": "Un libro que junta textos cortos escogidos de uno o varios autores.",
+  "profesional": "Compilación de piezas seleccionadas y ordenadas según un criterio explícito, como tema, época o autoría. Exige justificar la selección, fijar las versiones utilizadas y obtener autorización para los textos protegidos."
+ },
+ {
+  "termino": "obra derivada",
+  "simple": "Una obra hecha a partir de otra que ya existía.",
+  "profesional": "Creación que transforma una obra preexistente, mediante traducción, adaptación, continuación u otra elaboración. Cuando la original está protegida, explotar la nueva suele requerir permiso, con excepciones que dependen de cada legislación."
+ },
+ {
+  "termino": "libro por encargo",
+  "simple": "Un libro que alguien pide y paga para que se haga.",
+  "profesional": "Proyecto editorial iniciado por un cliente que define objetivos, público, alcance y plazos mediante un encargo. El contrato debe fijar entregas, revisiones, pago, créditos y titularidad o licencia de los derechos."
+ },
+ {
+  "termino": "híbrido",
+  "simple": "Un libro que mezcla varios tipos de escritura.",
+  "profesional": "Obra que combina deliberadamente convenciones de géneros o formas distintas, como ensayo y memoria o poesía y narración. Plantea decisiones de clasificación, diseño y comunicación, porque el canal comercial suele pedir una categoría principal."
+ },
+ {
+  "termino": "Verso",
+  "simple": "Cada renglón de un poema.",
+  "profesional": "Unidad rítmica y visual del poema delimitada por la pausa versal, sometida o no a una medida. En edición debe respetarse su corte; si no cabe en la caja, se marca claramente la continuación."
+ },
+ {
+  "termino": "Estrofa",
+  "simple": "Un grupo de versos separado de otros dentro del poema.",
+  "profesional": "Agrupación de versos que constituye una unidad formal y de sentido, definida por número, medida, rima o separación gráfica. Al maquetar se cuida que el salto de página no genere ni borre divisiones."
+ },
+ {
+  "termino": "Sinalefa",
+  "simple": "Cuando al recitar dos vocales de palabras vecinas suenan en una sola sílaba.",
+  "profesional": "Fenómeno métrico por el que la vocal que cierra una palabra y la que abre la siguiente se computan en una misma sílaba. Se considera al contar versos, junto con la acentuación de la última palabra."
+ },
+ {
+  "termino": "Rima consonante",
+  "simple": "Cuando los finales de dos versos suenan igual por completo.",
+  "profesional": "Identidad de vocales y consonantes entre los finales de verso a partir de la última vocal tónica. Se juzga por el sonido y no por la grafía, algo decisivo en variedades con seseo o yeísmo."
+ },
+ {
+  "termino": "Rima asonante",
+  "simple": "Cuando los finales de dos versos repiten las vocales, aunque cambien las consonantes.",
+  "profesional": "Correspondencia exclusiva de los sonidos vocálicos desde la última vocal tónica del verso, con consonantes libres. Es propia del romance y de buena parte de la lírica popular en lengua española."
+ },
+ {
+  "termino": "Verso libre",
+  "simple": "Un verso sin número fijo de sílabas y sin rimas obligadas.",
+  "profesional": "Verso que prescinde de patrones regulares de medida y rima y organiza el ritmo mediante sintaxis, repeticiones, imágenes y disposición. No es prosa cortada al azar: cada corte debe poder justificarse por su efecto."
+ },
+ {
+  "termino": "Metáfora",
+  "simple": "Decir que una cosa es otra para que la veas distinto.",
+  "profesional": "Figura que traslada rasgos de un ámbito a otro por identificación, sin nexo comparativo. Su valor depende de la relación que descubre; acumular imágenes incompatibles en un mismo pasaje suele debilitar el sentido."
+ },
+ {
+  "termino": "Soneto",
+  "simple": "Un poema de catorce versos con un esquema fijo de rimas.",
+  "profesional": "Composición de dos cuartetos y dos tercetos endecasílabos con rima consonante, de origen italiano y asentada en la poesía en español desde el Renacimiento. Su forma favorece plantear, desarrollar y cerrar una idea."
+ },
+ {
+  "termino": "Décima",
+  "simple": "Una estrofa de diez versos cortos que riman, muy usada para improvisar.",
+  "profesional": "Estrofa de diez octosílabos con rima consonante, cuya variante llamada espinela tiene un esquema fijo. Sigue viva en payas, repentismo y poesía popular, donde la improvisación y el pie forzado son prácticas habituales."
+ },
+ {
+  "termino": "Antipoesía",
+  "simple": "Poesía que se burla de lo solemne y habla como la gente en la calle.",
+  "profesional": "Propuesta poética asociada sobre todo a Nicanor Parra, que cuestiona el yo lírico elevado e incorpora habla coloquial, prosaísmo, ironía y parodia. Se estudia como reacción ante tradiciones retóricas dominantes de su época."
+ },
+ {
+  "termino": "Caligrama",
+  "simple": "Un poema cuyas letras forman un dibujo en la página.",
+  "profesional": "Texto poético cuya distribución tipográfica compone una figura vinculada con su sentido. Exige reproducción fiel en maquetación, previsión para formatos digitales reflowables y una descripción alternativa que transmita texto y forma."
+ },
+ {
+  "termino": "Poemario",
+  "simple": "Un libro de poemas ordenados con intención.",
+  "profesional": "Volumen poético concebido como conjunto, donde selección, orden, secciones y blancos construyen un recorrido. La edición evalúa la unidad del libro además de cada pieza, y cuida una composición que respete los cortes."
+ },
+ {
+  "termino": "Incongruencia",
+  "simple": "Cuando pasa algo que no encaja con lo esperado, y eso puede dar risa.",
+  "profesional": "Discrepancia entre el marco que el receptor activa y el elemento que aparece. Varias teorías la consideran base del humor, siempre que pueda resolverse o aceptarse en clave lúdica; sin eso produce solo desconcierto."
+ },
+ {
+  "termino": "Remate",
+  "simple": "El golpe final del chiste que te cambia la idea.",
+  "profesional": "Elemento de cierre que obliga a reinterpretar la preparación y libera el efecto cómico. Se coloca lo más al final posible y con las palabras justas; cualquier explicación posterior suele diluirlo."
+ },
+ {
+  "termino": "Preparación",
+  "simple": "La primera parte del chiste, que te hace esperar una cosa.",
+  "profesional": "Planteamiento que establece situación, datos y expectativas sobre las que actuará el desenlace. Debe contener solo la información necesaria y no delatar el giro; si falta un dato, el efecto se pierde."
+ },
+ {
+  "termino": "Ironía",
+  "simple": "Decir una cosa queriendo decir otra, muchas veces la contraria.",
+  "profesional": "Procedimiento en que el sentido pretendido contrasta con el literal y depende de contexto compartido y señales de distancia. En medios escritos o públicos diversos se valora el riesgo de que se lea al pie de la letra."
+ },
+ {
+  "termino": "Parodia",
+  "simple": "Imitar una obra exagerándola para reírse o comentarla.",
+  "profesional": "Transformación imitativa que hace reconocibles los rasgos de un modelo y los desplaza con efecto cómico o crítico. Su tratamiento legal varía según el país, así que no conviene presumir que siempre está permitida."
+ },
+ {
+  "termino": "Pastiche",
+  "simple": "Escribir imitando el estilo de otro, sin intención de burlarse.",
+  "profesional": "Imitación deliberada de los rasgos estilísticos de un autor, obra o época, como ejercicio, homenaje o juego. Se distingue del plagio porque no copia el texto ni oculta el modelo que evoca."
+ },
+ {
+  "termino": "Sátira",
+  "simple": "Burlarse de algo o alguien real para criticarlo.",
+  "profesional": "Modalidad crítica que usa exageración, ironía o ridículo contra conductas, instituciones o figuras reconocibles. Antes de publicar se evalúa que la deformación sea identificable como tal y no pase por afirmación de hechos."
+ },
+ {
+  "termino": "Absurdo",
+  "simple": "Humor donde pasan cosas sin sentido, pero con sus propias reglas.",
+  "profesional": "Modalidad que suspende la lógica ordinaria y desarrolla con rigor una premisa disparatada. Su eficacia requiere consistencia interna: si cualquier cosa puede ocurrir en todo momento, se pierde la expectativa y con ella el efecto."
+ },
+ {
+  "termino": "Timing",
+  "simple": "Saber cuándo y a qué ritmo soltar la gracia.",
+  "profesional": "Gestión del momento, las pausas y el orden de la información en función del efecto cómico. En el texto escrito se controla con puntuación, longitud de frase, corte de párrafo, paso de página o secuencia de viñetas."
+ },
+ {
+  "termino": "Viñeta",
+  "simple": "Un cuadro dibujado que muestra un momento de una historia o un chiste.",
+  "profesional": "Unidad de representación gráfica delimitada o no, que en el cómic articula la secuencia y en el humor gráfico puede constituir una pieza autónoma. Se compone atendiendo a jerarquía visual, orden de lectura y texto."
+ },
+ {
+  "termino": "Calambur",
+  "simple": "Un juego donde las mismas sílabas, cortadas de otro modo, dicen otra cosa.",
+  "profesional": "Figura basada en la reagrupación de sonidos o sílabas de una secuencia para producir un segundo significado. Funciona sobre todo al oído, depende de la variedad de pronunciación y rara vez admite traducción literal."
+ },
+ {
+  "termino": "Pie de viñeta",
+  "simple": "La frasecita que va bajo un dibujo y cambia cómo lo entiendes.",
+  "profesional": "Leyenda asociada a una imagen que ancla, complementa o contradice su lectura. Se redacta pensando en lo que la imagen ya muestra, para no duplicarlo, y se verifica que quede junto al dibujo correcto."
+ },
+ {
+  "termino": "valor noticioso",
+  "simple": "Lo que hace que un hecho merezca salir en las noticias.",
+  "profesional": "Criterios como actualidad, relevancia, proximidad, impacto, conflicto o novedad con los que una redacción jerarquiza hechos. Se ponderan según público y línea del medio; no sustituyen la verificación ni el juicio ético."
+ },
+ {
+  "termino": "pirámide invertida",
+  "simple": "Contar primero lo más importante y dejar los detalles para después.",
+  "profesional": "Organización informativa en orden decreciente de relevancia, de modo que la entradilla responda lo esencial y el texto pueda cortarse por el final. Es adecuada para noticias de actualidad, menos para relatos con desarrollo."
+ },
+ {
+  "termino": "fuente",
+  "simple": "Quien te da la información: una persona o un documento.",
+  "profesional": "Origen identificable de un dato o testimonio, evaluado por su cercanía al hecho, competencia, interés y fiabilidad comprobada. Se atribuye siempre que sea posible y se contrasta, sobre todo ante afirmaciones graves o interesadas."
+ },
+ {
+  "termino": "off the record",
+  "simple": "Algo que te cuentan en confianza y no puedes publicar diciendo quién fue.",
+  "profesional": "Condición pactada antes de recibir la información que restringe su uso o atribución. Su alcance varía entre medios y países, por lo que debe aclararse expresamente con la fuente; respetarlo sostiene la confianza profesional."
+ },
+ {
+  "termino": "crónica",
+  "simple": "Contar un hecho como fue pasando, con la mirada de quien estuvo allí.",
+  "profesional": "Género que combina información verificada y narración, con orden temporal y una voz que observa e interpreta. Admite recursos literarios, pero no inventar escenas, diálogos ni detalles que el autor no pueda sostener."
+ },
+ {
+  "termino": "reportaje",
+  "simple": "Un trabajo largo que investiga un tema a fondo con varias voces.",
+  "profesional": "Pieza informativa extensa que examina causas, contexto y consecuencias a partir de documentación, entrevistas y observación. Requiere una pregunta delimitada, contraste entre fuentes y una estructura que sostenga el interés sin deformar los hechos."
+ },
+ {
+  "termino": "línea editorial",
+  "simple": "La forma de ver y tratar los temas que tiene un medio.",
+  "profesional": "Conjunto de principios, prioridades y posiciones que orientan la selección, el enfoque y la opinión de una publicación. Puede expresarse en documentos o en la práctica, y no autoriza a alterar ni ocultar hechos comprobados."
+ },
+ {
+  "termino": "verificación de hechos",
+  "simple": "Comprobar que algo sea cierto antes o después de publicarlo.",
+  "profesional": "Procedimiento periodístico que aísla afirmaciones comprobables, las contrasta con evidencia y comunica el veredicto con sus fuentes. Se aplica internamente antes de publicar o sobre declaraciones ajenas; las opiniones no se califican como hechos."
+ },
+ {
+  "termino": "copete",
+  "simple": "El textito bajo el titular que adelanta de qué va la noticia.",
+  "profesional": "Elemento de titulación que complementa el titular con contexto o datos clave. No debe repetirlo ni prometer lo que el cuerpo no sostiene; su nombre varía entre países, como bajada o entradilla."
+ },
+ {
+  "termino": "rectificación",
+  "simple": "Corregir en público algo que se publicó mal.",
+  "profesional": "Aclaración que identifica el error difundido y ofrece la información correcta, con visibilidad proporcionada. Forma parte de la responsabilidad editorial y, en muchos ordenamientos, existe además un derecho regulado de la persona afectada."
+ },
+ {
+  "termino": "periodismo de datos",
+  "simple": "Hacer noticias a partir de números y bases de datos.",
+  "profesional": "Práctica que obtiene, depura, analiza y visualiza conjuntos de datos para encontrar y explicar hechos de interés. Exige documentar el origen y el método, conocer las limitaciones y no presentar correlaciones como causas."
+ },
+ {
+  "termino": "Ensayo",
+  "simple": "Un texto donde alguien piensa en voz propia sobre una idea.",
+  "profesional": "Género de prosa argumentativa que explora una cuestión desde una perspectiva personal, con razones, ejemplos y lecturas. Admite digresión y duda, pero sus afirmaciones de hecho requieren el mismo rigor que cualquier texto informativo."
+ },
+ {
+  "termino": "IMRyD",
+  "simple": "El orden típico de un artículo científico: qué se preguntó, cómo, qué salió y qué significa.",
+  "profesional": "Organización convencional de los trabajos empíricos que separa planteamiento, procedimiento, hallazgos e interpretación. Facilita la evaluación y la localización de información; cada revista y disciplina fija variantes en sus instrucciones para autores."
+ },
+ {
+  "termino": "Aparato crítico",
+  "simple": "Las notas, la bibliografía y los índices que te dejan comprobar lo que dice un libro.",
+  "profesional": "Sistema de elementos que documenta fuentes, amplía explicaciones y permite localizar contenidos, incluidas las variantes en ediciones críticas. Debe seguir un estilo de citación uniforme y revisarse contra los originales antes de publicar."
+ },
+ {
+  "termino": "Fuente secundaria",
+  "simple": "Un texto que habla sobre los materiales originales.",
+  "profesional": "Trabajo que analiza, sintetiza o comenta fuentes primarias, como un estudio histórico o una crítica. Orienta y contextualiza; cuando sea posible, los datos y citas decisivos se comprueban en el material original."
+ },
+ {
+  "termino": "Fotoensayo",
+  "simple": "Un ensayo contado sobre todo con fotos, acompañadas de poco texto.",
+  "profesional": "Serie fotográfica seleccionada y ordenada para construir un argumento o relato con unidad. El sentido nace de la secuencia, el diseño y los pies; requiere atender a derechos de autor y de imagen."
+ },
+ {
+  "termino": "Comparables",
+  "simple": "Libros parecidos al tuyo que sirven para mostrar dónde encaja.",
+  "profesional": "Selección razonada de títulos recientes y localizables que comparten público o enfoque, incluida en una propuesta. Cada uno se acompaña de coincidencias y diferencias; elegir solo superventas resta credibilidad a la estimación."
+ },
+ {
+  "termino": "Verificación de datos",
+  "simple": "Revisar que datos, citas y nombres estén correctos antes de publicar.",
+  "profesional": "Fase editorial que comprueba afirmaciones, cifras, fechas, grafías, citas textuales y atribuciones contra fuentes documentadas. Se planifica con tiempo y responsables propios; la corrección de estilo no la reemplaza."
+ },
+ {
+  "termino": "canon",
+  "simple": "Las obras que se consideran las más importantes y se siguen enseñando.",
+  "profesional": "Repertorio de obras legitimadas por instituciones, crítica, enseñanza y edición como referentes. Es histórico y discutible: conviene preguntar quién selecciona, con qué criterios y qué autorías o tradiciones quedan fuera."
+ },
+ {
+  "termino": "movimiento literario",
+  "simple": "Un grupo de escritores y obras de una época que comparten ideas.",
+  "profesional": "Categoría historiográfica que reúne autores y textos con poéticas, propósitos o contextos afines, a veces declarados en manifiestos. Es útil para comparar, sin suponer que cada autor cumple todos sus rasgos."
+ },
+ {
+  "termino": "vanguardia",
+  "simple": "Un grupo que rompe con lo de antes para probar formas nuevas.",
+  "profesional": "Movimiento de ruptura que experimenta con lenguaje y formas y suele cuestionar las instituciones artísticas; el término alude sobre todo a corrientes de comienzos del siglo veinte. Se analiza frente a la tradición que impugna."
+ },
+ {
+  "termino": "realismo mágico",
+  "simple": "Historias realistas donde pasan cosas mágicas y a nadie le extraña.",
+  "profesional": "Modo narrativo que integra lo extraordinario en un entorno cotidiano sin tratarlo como anomalía, mediante un tono de naturalidad. Se distingue de la literatura fantástica, donde la irrupción genera duda o sobresalto."
+ },
+ {
+  "termino": "creacionismo",
+  "simple": "La idea de que un poema inventa su propio mundo en vez de copiar el real.",
+  "profesional": "Poética de vanguardia vinculada a Vicente Huidobro, que concibe el poema como creación autónoma y privilegia imágenes sin referente previo. Se estudia en relación con las vanguardias europeas e hispanoamericanas de su tiempo."
+ },
+ {
+  "termino": "Boom latinoamericano",
+  "simple": "El momento en que novelas de Latinoamérica se hicieron famosas en todo el mundo.",
+  "profesional": "Auge de difusión internacional de narradores latinoamericanos, asociado a innovaciones formales y a circuitos editoriales, sobre todo desde España. No agota la narrativa de la región y suele criticarse por su selección restringida."
+ },
+ {
+  "termino": "ficha de autor",
+  "simple": "Una hoja con lo comprobado sobre un autor y su forma de escribir.",
+  "profesional": "Registro que sintetiza biografía, obras, contexto, procedimientos y recepción de un autor, con fuentes para cada dato. Sirve para comparar y preparar materiales, separando información verificada de valoración crítica."
+ },
+ {
+  "termino": "recepción",
+  "simple": "Cómo la gente y los críticos reciben una obra, ahora y con los años.",
+  "profesional": "Proceso histórico por el que lectores, crítica e instituciones interpretan y valoran una obra. Se documenta con reseñas, ediciones, traducciones y usos; puede cambiar mucho y no equivale a la intención del autor."
+ },
+ {
+  "termino": "traducción",
+  "simple": "Pasar una obra a otro idioma, decidiendo cómo decir cada cosa.",
+  "profesional": "Reformulación de un texto en otra lengua que negocia sentido, forma, registro y contexto cultural según su finalidad. Constituye una creación con derechos propios, sin perjuicio de los del texto original."
+ },
+ {
+  "termino": "influencia",
+  "simple": "Cuando un autor toma cosas de otro y las transforma a su manera.",
+  "profesional": "Relación documentable en la que rasgos, temas o procedimientos de una obra o autor son adoptados o reelaborados por otros. La mera semejanza no la demuestra: se buscan lecturas, contactos o declaraciones."
+ },
+ {
+  "termino": "epopeya",
+  "simple": "Un poema larguísimo sobre héroes y sus hazañas.",
+  "profesional": "Narración en verso de gran extensión y tono elevado sobre acciones heroicas vinculadas a la identidad de un pueblo. Varias proceden de composición oral, lo que explica fórmulas repetidas y problemas de atribución y fijación textual."
+ },
+ {
+  "termino": "tradición oral",
+  "simple": "Historias y poemas que pasan de boca en boca entre generaciones.",
+  "profesional": "Conjunto de prácticas de composición, memorización y transmisión verbal en comunidades. Cada ejecución puede variar; al transcribirlas se documenta quién, dónde y cuándo, y se considera el consentimiento y los derechos comunitarios."
+ },
+ {
+  "termino": "edición crítica",
+  "simple": "Una edición que compara copias antiguas para reconstruir el texto y anota las diferencias.",
+  "profesional": "Edición que fija un texto mediante el cotejo de sus testimonios, con criterios declarados y un aparato que registra variantes y decisiones. Permite al especialista evaluar la lectura propuesta y revisar otras posibles."
+ },
+ {
+  "termino": "tragedia",
+  "simple": "Obra de teatro sobre un conflicto serio que acaba mal.",
+  "profesional": "Género teatral de origen griego que presenta un conflicto de gran peso, en el que los personajes enfrentan fuerzas, deberes o errores que conducen al sufrimiento. Sus convenciones han variado mucho entre épocas y culturas."
+ },
+ {
+  "termino": "haiku",
+  "simple": "Un poema japonés muy corto que atrapa un momento.",
+  "profesional": "Forma poética japonesa tradicionalmente organizada en tres segmentos de cinco, siete y cinco unidades sonoras, con referencia estacional y un corte. En otras lenguas la métrica se adapta y muchos autores priorizan la concisión."
+ },
+ {
+  "termino": "humanismo",
+  "simple": "Movimiento del Renacimiento que puso en el centro a la persona y a los autores antiguos.",
+  "profesional": "Corriente intelectual que impulsó el estudio de las letras grecolatinas, la filología y la formación humana. Para la historia del libro importa por su trabajo de recuperación y depuración de textos en los inicios de la imprenta."
+ },
+ {
+  "termino": "poscolonial",
+  "simple": "Lo que estudia las huellas que dejó el colonialismo en las culturas.",
+  "profesional": "Calificativo de enfoques y obras que analizan las relaciones de poder heredadas de la dominación colonial en lengua, representación e identidad. El prefijo no implica que esas relaciones hayan terminado, punto debatido dentro del campo."
+ },
+ {
+  "termino": "diáspora",
+  "simple": "Gente de un pueblo que vive dispersa lejos de su lugar de origen.",
+  "profesional": "Comunidad formada por migración o desplazamiento que mantiene vínculos culturales o simbólicos con un origen común. En estudios literarios designa además obras que elaboran pertenencia, memoria y lengua entre varios lugares."
+ },
+ {
+  "termino": "hipertexto",
+  "simple": "Un texto con enlaces, que puedes leer saltando en distintos órdenes.",
+  "profesional": "Estructura de nodos textuales conectados por vínculos que admite recorridos múltiples. Exige diseñar navegación y orientación; en publicación digital se comprueba que cada enlace funcione y que exista un orden comprensible para tecnologías de apoyo."
+ },
+ {
+  "termino": "literatura mundial",
+  "simple": "Las obras que viajan y se leen lejos de donde nacieron.",
+  "profesional": "Enfoque sobre la circulación, traducción y recepción de textos fuera de su contexto lingüístico y nacional. No es la suma de todas las literaturas: atiende a mediaciones y desigualdades que deciden qué viaja."
+ },
+ {
+  "termino": "eurocentrismo",
+  "simple": "Mirar el mundo como si Europa fuera la medida de todo.",
+  "profesional": "Perspectiva que universaliza periodizaciones, valores o géneros europeos y sitúa otras tradiciones como periféricas o derivadas. Al diseñar cánones, colecciones o programas se revisa en la selección y en las categorías empleadas."
+ },
+ {
+  "termino": "deuterocanónico",
+  "simple": "Un libro que unas iglesias incluyen en la Biblia y otras no.",
+  "profesional": "Denominación, usada principalmente en el ámbito católico, para libros del Antiguo Testamento ausentes del canon hebreo. Las tradiciones protestantes suelen llamarlos apócrifos; al editar conviene precisar el canon de referencia sin presentarlo como único."
+ },
+ {
+  "termino": "manuscrito",
+  "simple": "Un texto escrito a mano.",
+  "profesional": "Documento o libro copiado o redactado a mano; en el ámbito editorial actual también designa el original entregado por el autor, aunque sea digital. El contexto determina el sentido y conviene evitar la ambigüedad."
+ },
+ {
+  "termino": "códice",
+  "simple": "Un libro antiguo de hojas unidas por un costado, como los de ahora.",
+  "profesional": "Formato de libro compuesto por cuadernos u hojas cosidas en un lado, que fue desplazando al rollo en la Antigüedad tardía. Permite escribir ambas caras y acceder a cualquier pasaje; el término suele aplicarse a ejemplares manuscritos."
+ },
+ {
+  "termino": "variante",
+  "simple": "Una diferencia entre dos copias del mismo texto.",
+  "profesional": "Lectura divergente de un pasaje entre testimonios de una obra, por error de copia, corrección o intervención deliberada. Se registra en el aparato crítico y sirve para establecer relaciones entre copias y fijar el texto."
+ },
+ {
+  "termino": "crítica textual",
+  "simple": "Comparar copias para averiguar qué decía probablemente el texto.",
+  "profesional": "Disciplina filológica que examina testimonios, variantes e historia de transmisión para establecer el texto más justificable. Combina evidencia externa e interna; sus resultados son argumentados y revisables, no certezas sobre el original."
+ },
+ {
+  "termino": "Septuaginta",
+  "simple": "Una antigua traducción al griego de las escrituras hebreas.",
+  "profesional": "Conjunto de traducciones griegas de textos hebreos, iniciado en el judaísmo de la Antigüedad y usado ampliamente por el cristianismo primitivo. Incluye libros ausentes del canon hebreo y es testimonio relevante para la crítica textual."
+ },
+ {
+  "termino": "Vulgata",
+  "simple": "Una traducción de la Biblia al latín, muy usada durante siglos.",
+  "profesional": "Versión latina vinculada en buena parte a la labor de Jerónimo, que la Iglesia católica adoptó como texto de referencia. Su historia textual es compleja, con revisiones posteriores; conviene indicar qué edición se cita."
+ },
+ {
+  "termino": "texto de base",
+  "simple": "El texto del que se parte para traducir o editar.",
+  "profesional": "Edición o testimonio elegido como punto de partida de una traducción o una nueva edición. Debe identificarse con precisión en los créditos o la introducción, porque las diferencias entre versiones afectan el resultado."
+ },
+ {
+  "termino": "incunable",
+  "simple": "Un libro impreso en los primeros tiempos de la imprenta europea, antes de 1501.",
+  "profesional": "Impreso europeo producido con tipos móviles desde los inicios de la imprenta hasta finales del siglo quince. Se estudia ejemplar por ejemplar, porque puede presentar diferencias de composición, decoración manual, anotaciones y procedencia."
+ },
+ {
+  "termino": "edición de estudio",
+  "simple": "Un libro con explicaciones y notas para estudiarlo mejor.",
+  "profesional": "Edición anotada que añade introducción, contexto, glosas, cronología o actividades a un texto, pensada para aprendizaje. No implica por sí misma una fijación crítica del texto; debe declarar qué versión reproduce."
+ },
+ {
+  "termino": "familia lingüística",
+  "simple": "Un grupo de idiomas que vienen de un mismo idioma antiguo.",
+  "profesional": "Conjunto de lenguas cuyo parentesco se demuestra mediante correspondencias sistemáticas que remiten a un antecesor común, documentado o reconstruido. La semejanza por préstamo o contacto no basta para incluir una lengua en ella."
+ },
+ {
+  "termino": "lengua romance",
+  "simple": "Un idioma que nació del latín que hablaba la gente.",
+  "profesional": "Lengua surgida de la evolución del latín hablado en distintos territorios, como español, portugués, francés, italiano o rumano. Compartir origen explica parecidos, pero también trampas de traducción entre palabras de apariencia similar."
+ },
+ {
+  "termino": "pictograma",
+  "simple": "Un dibujo que representa la cosa que se ve.",
+  "profesional": "Signo gráfico que remite a un objeto o acción por semejanza visual. Los sistemas de escritura plena requieren además otros recursos; en diseño editorial actual se usan como apoyo, comprobando que el público los interprete."
+ },
+ {
+  "termino": "ideograma",
+  "simple": "Un signo que representa una idea, no un sonido.",
+  "profesional": "Signo que evoca un concepto sin codificar directamente la pronunciación. El término se usa a veces de forma imprecisa para escrituras como la china, cuyos caracteres combinan información de significado y de sonido."
+ },
+ {
+  "termino": "logograma",
+  "simple": "Un signo que vale por una palabra o una parte con significado.",
+  "profesional": "Grafema que representa una palabra o un morfema, unidad lingüística con pronunciación asociada. Es la denominación más precisa para buena parte de los caracteres chinos y para signos como el de porcentaje o la cifra."
+ },
+ {
+  "termino": "alfabeto",
+  "simple": "Un conjunto de letras que representan sonidos.",
+  "profesional": "Sistema de escritura cuyas unidades representan principalmente consonantes y vocales. La correspondencia entre letra y sonido es más o menos regular según la lengua, lo que afecta la ortografía, el aprendizaje de la lectura y la transliteración."
+ },
+ {
+  "termino": "silabario",
+  "simple": "Un conjunto de signos donde cada uno representa una sílaba.",
+  "profesional": "Sistema cuyos grafemas codifican sílabas completas, como los dos kana japoneses, que convive en su caso con caracteres de origen chino. Componerlo exige fuentes adecuadas y reglas propias de corte de línea."
+ },
+ {
+  "termino": "papiro",
+  "simple": "Un material para escribir hecho con una planta que crecía junto al Nilo.",
+  "profesional": "Soporte obtenido superponiendo láminas del tallo de la planta homónima, usado sobre todo en rollos en el Mediterráneo antiguo. Su sensibilidad a la humedad explica que se conserve principalmente en climas secos."
+ },
+ {
+  "termino": "pergamino",
+  "simple": "Piel de animal preparada para escribir encima.",
+  "profesional": "Soporte elaborado a partir de piel tensada, limpiada y alisada, sin curtido, más resistente que el papiro y apto para escribir por ambas caras. Su coste favoreció la reutilización mediante raspado, origen de los palimpsestos."
+ },
+ {
+  "termino": "scriptorium",
+  "simple": "El lugar donde se copiaban libros a mano.",
+  "profesional": "Espacio u organización, frecuente en monasterios medievales, dedicado a la copia, corrección y decoración de manuscritos. Su funcionamiento ayuda a explicar errores, variantes y estilos de escritura; no todos tuvieron una sala específica."
+ },
+ {
+  "termino": "voseo",
+  "simple": "Decir «vos» en lugar de «tú».",
+  "profesional": "Empleo de «vos» para dirigirse a un interlocutor, con formas verbales y pronominales propias que varían según la región. En edición se respeta cuando caracteriza la variedad del texto y se aplica de manera consistente."
+ },
+ {
+  "termino": "Unicode",
+  "simple": "Un sistema que da un número a cada letra o símbolo para que todos los aparatos lo lean.",
+  "profesional": "Estándar de codificación de caracteres que asigna puntos de código independientes de plataforma y fuente. Usarlo correctamente evita textos corruptos; no garantiza que la tipografía elegida contenga el dibujo de cada carácter."
+ },
+ {
+  "termino": "estilo",
+  "simple": "Tu manera particular de escribir.",
+  "profesional": "Conjunto reconocible y relativamente consistente de decisiones verbales, rítmicas y compositivas. Se describe con rasgos observables, no con adjetivos vagos, y al editar se distingue lo que es elección deliberada de lo que es descuido."
+ },
+ {
+  "termino": "sintaxis",
+  "simple": "El orden en que juntas las palabras para formar frases.",
+  "profesional": "Parte de la gramática que estudia cómo se combinan las palabras en sintagmas y oraciones, y la propia disposición resultante. En revisión se examinan longitud, subordinación, orden y ambigüedades que dificultan la lectura."
+ },
+ {
+  "termino": "obsesión temática",
+  "simple": "Ese tema al que siempre vuelves cuando escribes.",
+  "profesional": "Núcleo de preocupación recurrente que reaparece en distintos textos bajo formas diversas. Identificarlo ayuda a articular un proyecto y a elegir materiales, siempre que se busquen variaciones y no la repetición de una solución."
+ },
+ {
+  "termino": "proyecto de obra",
+  "simple": "Un plan para que varios textos formen un conjunto con sentido.",
+  "profesional": "Definición de una línea de trabajo con propósito, piezas previstas, decisiones formales, prioridades y calendario. Permite evaluar avances y decir no a lo que dispersa; se revisa conforme la escritura descubre nuevas necesidades."
+ },
+ {
+  "termino": "autoficción",
+  "simple": "Una historia que usa la vida del autor mezclada con invención.",
+  "profesional": "Modalidad en que autor, narrador y protagonista se identifican total o parcialmente mientras el texto se presenta como ficción o ambiguo. Requiere decidir qué se altera y considerar los efectos sobre personas reconocibles."
+ },
+ {
+  "termino": "coescritura",
+  "simple": "Escribir un mismo texto entre dos o más personas.",
+  "profesional": "Creación conjunta en la que varias personas aportan expresión a una obra común. Conviene acordar por escrito funciones, toma de decisiones, créditos, reparto de ingresos y qué ocurre si alguien abandona el proyecto."
+ },
+ {
+  "termino": "biblia de serie",
+  "simple": "Un cuaderno maestro con personajes, fechas y reglas de una saga.",
+  "profesional": "Referencia viva que registra personajes, relaciones, cronología, lugares y normas de un universo narrativo. La consultan autores y editores para evitar contradicciones, y debe actualizarse cada vez que un texto publicado fija algo nuevo."
+ },
+ {
+  "termino": "intertextualidad",
+  "simple": "Cuando un texto conversa con otros que ya existían.",
+  "profesional": "Presencia o transformación de textos previos en otro mediante cita, alusión, imitación o reescritura. Enriquece la lectura si no depende por completo de reconocer la referencia; reproducir fragmentos protegidos puede exigir permiso."
+ },
+ {
+  "termino": "devolución editorial",
+  "simple": "Las observaciones de un profesional para mejorar tu manuscrito.",
+  "profesional": "Informe o anotaciones dirigidas al autor que diagnostican fortalezas y problemas del manuscrito, priorizan asuntos y proponen vías de solución. Distingue lo necesario de la preferencia personal y deja las decisiones creativas al autor."
+ },
+ {
+  "termino": "sinopsis",
+  "simple": "El resumen de toda la historia, contando también el final.",
+  "profesional": "Exposición breve de conflicto, personajes principales, desarrollo y desenlace, escrita para evaluar el proyecto. Se diferencia del texto de contracubierta, que busca intrigar y oculta la resolución; respeta la extensión pedida."
+ },
+ {
+  "termino": "convocatoria",
+  "simple": "Un llamado a enviar textos, con sus reglas y plazos.",
+  "profesional": "Anuncio público de un concurso, antología, revista o programa con bases de participación. Antes de enviar se revisan requisitos, plazos, derechos que se ceden, remuneración, costes y condiciones sobre envíos simultáneos."
+ },
+ {
+  "termino": "carpeta de revisión",
+  "simple": "Una carpeta con las versiones y notas que muestran cómo corregiste tu texto.",
+  "profesional": "Expediente ordenado con versiones fechadas, informes recibidos, respuestas y justificación de cambios. Permite reconstruir decisiones, evitar reabrir problemas resueltos y acreditar el proceso de trabajo ante editores o evaluadores."
+ },
+ {
+  "termino": "Oratoria",
+  "simple": "Saber hablar en público para que te entiendan y te sigan.",
+  "profesional": "Disciplina de la expresión oral ante un auditorio que integra preparación del contenido, estructura, voz, cuerpo y adaptación al público. Se entrena con ensayo y observación, y se evalúa por el propósito logrado."
+ },
+ {
+  "termino": "Retórica",
+  "simple": "El estudio de cómo decir las cosas para convencer.",
+  "profesional": "Disciplina que analiza y enseña la construcción de discursos persuasivos, considerando argumentos, credibilidad del orador, emociones y situación. Aplicada con honestidad sirve para comunicar mejor; también permite detectar manipulación en discursos ajenos."
+ },
+ {
+  "termino": "Inventio",
+  "simple": "El momento de buscar qué vas a decir.",
+  "profesional": "Operación retórica de descubrir y seleccionar tesis, argumentos, ejemplos y pruebas según la causa y el auditorio. En la práctica corresponde a la investigación previa: sin material suficiente, el orden y el estilo no compensan."
+ },
+ {
+  "termino": "Dispositio",
+  "simple": "Decidir en qué orden vas a decir las cosas.",
+  "profesional": "Operación retórica que distribuye el material en partes, como apertura, exposición, argumentación y cierre, y gradúa su fuerza. Se adapta al tiempo disponible y a la disposición previa del público hacia la tesis."
+ },
+ {
+  "termino": "Elocutio",
+  "simple": "Elegir las palabras y los adornos con que lo dirás.",
+  "profesional": "Operación retórica que da forma verbal a las ideas ordenadas, atendiendo a corrección, claridad, adecuación y ornato. En textos para ser dichos favorece frases seguibles al oído y repeticiones que orienten."
+ },
+ {
+  "termino": "Dicción",
+  "simple": "Pronunciar bien para que se entienda cada palabra.",
+  "profesional": "Articulación clara de los sonidos de la lengua al hablar o narrar. Se trabaja sin borrar el acento propio; en oralidad y grabación importan las consonantes finales, los nombres difíciles y la velocidad."
+ },
+ {
+  "termino": "Refutación",
+  "simple": "Contestar con razones a quien no está de acuerdo.",
+  "profesional": "Parte o movimiento argumentativo que examina una objeción y muestra por qué no invalida la tesis, o la limita. Exige presentar la postura contraria en su versión más fuerte y conceder lo que sea cierto."
+ },
+ {
+  "termino": "Moderador",
+  "simple": "Quien dirige la charla y reparte los turnos.",
+  "profesional": "Responsable de conducir un diálogo público: presenta, formula preguntas, equilibra intervenciones, controla el tiempo y gestiona tensiones. Prepara a los participantes y al tema sin convertir su propia opinión en el centro."
+ },
+ {
+  "termino": "Entrevista",
+  "simple": "Una conversación con preguntas para averiguar algo.",
+  "profesional": "Intercambio planificado con un objetivo informativo, documental o editorial, que requiere preparación, escucha y registro. Antes se pactan condiciones de uso; al publicarla se edita sin alterar el sentido de lo dicho."
+ },
+ {
+  "termino": "Repregunta",
+  "simple": "Una pregunta nueva que nace de la respuesta que te acaban de dar.",
+  "profesional": "Pregunta de seguimiento que pide precisión, ejemplo, explicación o aclara una evasiva. Depende de la escucha activa y no de un cuestionario rígido; suele ser donde aparece la información que distingue una entrevista."
+ },
+ {
+  "termino": "Transcripción",
+  "simple": "Pasar a texto lo que se dijo en una grabación.",
+  "profesional": "Reproducción escrita de un audio según un criterio declarado, literal o adaptado. Se indican fragmentos inaudibles y hablantes; las herramientas automáticas requieren revisión contra la grabación antes de citar."
+ },
+ {
+  "termino": "Consentimiento informado",
+  "simple": "Decir que sí a participar sabiendo para qué se usará lo que digas.",
+  "profesional": "Autorización libre, específica y comprensible otorgada tras explicar finalidad, usos, difusión, riesgos y posibilidad de retirarse. Se documenta de forma verificable y requiere cuidados adicionales con menores o personas en situación vulnerable."
+ },
+ {
+  "termino": "edición de desarrollo",
+  "simple": "La revisión grande: si la idea y el armado del libro funcionan.",
+  "profesional": "Intervención sobre concepto, público, argumento, estructura, personajes o cobertura temática, previa a cualquier pulido. Suele entregarse como informe y anotaciones; puede implicar reorganizar, añadir o eliminar partes enteras."
+ },
+ {
+  "termino": "edición de línea",
+  "simple": "Revisar frase por frase para que se lea claro y fluido.",
+  "profesional": "Trabajo sobre párrafos y oraciones para mejorar precisión, ritmo, voz y claridad, en diálogo con el autor. Se sitúa después de cerrar la estructura y antes de la corrección normativa."
+ },
+ {
+  "termino": "corrección de estilo",
+  "simple": "Arreglar palabras y frases para que el texto quede correcto y parejo, sin reescribirlo.",
+  "profesional": "Fase que revisa gramática, léxico, redundancias, coherencia terminológica y criterios de la casa respetando la voz del autor. Las dudas de contenido se consultan; no se resuelven alterando el sentido."
+ },
+ {
+  "termino": "corrección ortotipográfica",
+  "simple": "Revisar tildes, puntos, comas y detalles de las letras.",
+  "profesional": "Aplicación de las normas ortográficas y tipográficas: acentuación, puntuación, mayúsculas, cursivas, comillas, rayas, cifras y abreviaturas. Se coordina con la hoja de estilo para que las opciones permitidas se resuelvan igual en todo el texto."
+ },
+ {
+  "termino": "corrección de pruebas",
+  "simple": "La última revisión, ya con las páginas armadas.",
+  "profesional": "Control del texto compuesto en busca de erratas, fallos de maquetación, cortes de palabra, folios, índices y correcciones mal aplicadas. No es momento de reescribir: cada cambio puede mover líneas y generar errores nuevos."
+ },
+ {
+  "termino": "cotejo",
+  "simple": "Comparar dos versiones para ver qué cambió.",
+  "profesional": "Confrontación sistemática de dos estados de un texto para comprobar que las modificaciones previstas se aplicaron y que no hubo otras. Puede apoyarse en herramientas de comparación, con revisión humana de las diferencias señaladas."
+ },
+ {
+  "termino": "lectura beta",
+  "simple": "Cuando alguien lee tu texto antes de publicarlo y te cuenta qué le pareció.",
+  "profesional": "Ronda de lectura por personas cercanas al público previsto, con preguntas concretas sobre comprensión, interés y puntos de abandono. Aporta reacciones, no sustituye la edición ni la corrección profesional."
+ },
+ {
+  "termino": "dictamen",
+  "simple": "El informe que dice si un original conviene publicarlo.",
+  "profesional": "Juicio razonado sobre calidad, interés, viabilidad y adecuación al catálogo de una obra presentada, con recomendación de decisión. Suele ser confidencial y lo emite alguien sin conflicto de interés con el autor."
+ },
+ {
+  "termino": "hoja de estilo",
+  "simple": "Una lista de cómo se decidió escribir cada cosa en ese libro.",
+  "profesional": "Registro de criterios ortográficos, léxicos, tipográficos y excepciones de una obra o sello, con nombres y términos acordados. Se crea al comenzar la corrección, se actualiza y se entrega a todo el equipo."
+ },
+ {
+  "termino": "erratas",
+  "simple": "Errores que se cuelan al escribir o imprimir.",
+  "profesional": "Equivocaciones materiales en la composición o reproducción de un texto, como letras cambiadas, omisiones o duplicaciones. Las detectadas tras publicar se registran para la siguiente reimpresión o se comunican en una fe de erratas."
+ },
+ {
+  "termino": "control de cambios",
+  "simple": "La opción que muestra lo que cambiaste para aceptarlo o no.",
+  "profesional": "Herramienta que marca inserciones, eliminaciones y formato con su autoría, permitiendo revisar cada intervención. Mantiene al autor en control de las decisiones; antes de maquetar se resuelven los cambios y comentarios pendientes."
+ },
+ {
+  "termino": "viuda y huérfana",
+  "simple": "Una línea sola de un párrafo que queda separada al cambiar de página.",
+  "profesional": "Líneas de un párrafo aisladas por un salto de página o columna, consideradas defectos de composición. La asignación de cada nombre varía según el manual; se corrigen ajustando espaciado, texto o reglas de partición."
+ },
+ {
+  "termino": "mancha",
+  "simple": "La parte de la página donde va el texto.",
+  "profesional": "Área definida por los márgenes que contiene la composición principal. Sus proporciones, junto con cuerpo e interlineado, determinan líneas por página, extensión del libro y comodidad de lectura."
+ },
+ {
+  "termino": "retícula",
+  "simple": "Líneas invisibles que ayudan a poner todo en su sitio en la página.",
+  "profesional": "Estructura de columnas, módulos y línea base que organiza los elementos y da consistencia entre páginas. Se define según contenido y formato antes de maquetar; romperla es válido cuando responde a una intención."
+ },
+ {
+  "termino": "sangrado",
+  "simple": "Alargar la imagen un poco más allá del borde para que no quede una raya blanca.",
+  "profesional": "Prolongación de fondos e imágenes fuera del formato final para absorber la tolerancia del guillotinado. Su medida la fija la imprenta o plataforma, cuyas especificaciones vigentes deben consultarse antes de exportar."
+ },
+ {
+  "termino": "medianil",
+  "simple": "El espacio del centro, donde se dobla el libro.",
+  "profesional": "Margen interior entre páginas enfrentadas, afectado por el tipo y grosor de la encuadernación; en composición en columnas designa también el espacio entre ellas. Debe preverse para que el texto no quede atrapado."
+ },
+ {
+  "termino": "colofón",
+  "simple": "La nota del final que cuenta cómo y cuándo se imprimió el libro.",
+  "profesional": "Texto de cierre que registra datos de producción, como imprenta, fecha, tipografía, papel o tirada. Su contenido obligatorio depende del país y de la casa; los datos se confirman con producción antes de cerrar."
+ },
+ {
+  "termino": "PDF/X",
+  "simple": "Un tipo de PDF pensado para imprimir sin sorpresas.",
+  "profesional": "Subconjuntos normalizados del formato PDF que exigen condiciones, como fuentes incrustadas y color definido, para un intercambio fiable en artes gráficas. La variante adecuada la indica la imprenta; cumplirla no garantiza un buen diseño."
+ },
+ {
+  "termino": "ISBN",
+  "simple": "El número que identifica una edición concreta de un libro.",
+  "profesional": "Identificador internacional asignado a cada edición y formato de una obra monográfica para su comercio y gestión. Una nueva edición sustancial o un formato distinto requieren otro; no acredita ni registra derechos de autor."
+ },
+ {
+  "termino": "depósito legal",
+  "simple": "En algunos países, la entrega obligatoria de ejemplares a una biblioteca u otra institución.",
+  "profesional": "Deber legal que preserva el patrimonio bibliográfico mediante la remisión de publicaciones a entidades designadas. Antes de publicar se consultan responsable, plazo, número de ejemplares y formatos en la normativa vigente del país."
+ },
+ {
+  "termino": "preflight",
+  "simple": "Revisar un archivo antes de mandarlo a imprimir o publicar.",
+  "profesional": "Comprobación técnica, normalmente automatizada con un perfil, de fuentes, resolución, color, sangrado, transparencias y cumplimiento de formato. Los avisos se interpretan según el destino, y no sustituye la revisión visual de pruebas."
+ },
+ {
+  "termino": "interlineado",
+  "simple": "El espacio de arriba abajo entre las líneas.",
+  "profesional": "Parámetro de composición medido habitualmente de línea base a línea base. Se ajusta según tipografía, cuerpo y longitud de línea; influye en la legibilidad y en el número total de páginas."
+ },
+ {
+  "termino": "EPUB",
+  "simple": "Un tipo de libro digital donde la letra se acomoda a tu pantalla.",
+  "profesional": "Formato abierto basado en tecnologías web que empaqueta contenido, metadatos y navegación. Suele ser adaptable, aunque admite diseño fijo; se valida y se prueba en varios lectores antes de distribuir."
+ },
+ {
+  "termino": "sello editorial",
+  "simple": "El nombre o marca con que se publica un libro.",
+  "profesional": "Marca editorial con identidad, catálogo y criterios propios, que puede ser una empresa o una línea dentro de ella. No siempre coincide con la razón social que firma contratos, dato que conviene verificar."
+ },
+ {
+  "termino": "colección",
+  "simple": "Libros que van juntos porque comparten tema o estilo.",
+  "profesional": "Serie editorial abierta o cerrada con criterio de selección, identidad gráfica y público definidos, a menudo numerada y dirigida por un responsable. Ayuda al lector a reconocer una propuesta y condiciona las decisiones de diseño."
+ },
+ {
+  "termino": "anticipo",
+  "simple": "Dinero que la editorial paga al autor antes de vender.",
+  "profesional": "Cantidad abonada a cuenta de regalías futuras, que se descuenta de ellas antes de generar nuevos pagos. El contrato fija plazos de entrega y si es recuperable o reembolsable en caso de incumplimiento."
+ },
+ {
+  "termino": "regalía",
+  "simple": "La parte que le toca al autor por los ejemplares vendidos.",
+  "profesional": "Remuneración pactada por la explotación de la obra, normalmente un porcentaje sobre una base definida. Importa tanto el porcentaje como la base, sea precio de venta o ingreso neto, y sus escalados y excepciones."
+ },
+ {
+  "termino": "liquidación",
+  "simple": "El informe de ventas y de lo que se le debe pagar al autor.",
+  "profesional": "Rendición de cuentas periódica con ejemplares vendidos, devueltos, reservas, anticipo pendiente de recuperar e importe resultante por canal y formato. El contrato debe fijar su frecuencia y el derecho a verificarla."
+ },
+ {
+  "termino": "agente literario",
+  "simple": "La persona que ofrece tu libro a editoriales y negocia por ti.",
+  "profesional": "Intermediario que representa los intereses del autor, selecciona destinatarios, presenta proyectos, negocia condiciones y hace seguimiento, a cambio habitualmente de una comisión. El acuerdo debe precisar alcance, duración y causas de término."
+ },
+ {
+  "termino": "comité de lectura",
+  "simple": "El grupo que lee originales y opina si conviene publicarlos.",
+  "profesional": "Órgano de evaluación que informa sobre manuscritos según criterios literarios, temáticos y de catálogo. Puede ser consultivo o decisorio; sus integrantes declaran conflictos de interés y dejan informes que justifican la recomendación."
+ },
+ {
+  "termino": "fondo editorial",
+  "simple": "Los libros ya publicados que se siguen vendiendo.",
+  "profesional": "Catálogo de títulos anteriores que permanece disponible y aporta ventas sostenidas. Se gestiona con reimpresiones, actualización de metadatos y campañas, y suele dar estabilidad frente al riesgo de las novedades."
+ },
+ {
+  "termino": "novedad",
+  "simple": "Un libro que acaba de salir o está por salir.",
+  "profesional": "Título en su periodo de lanzamiento, con prioridad promocional y de colocación en librerías. La duración de esa condición depende del mercado; después pasa a gestionarse como parte del fondo."
+ },
+ {
+  "termino": "coedición",
+  "simple": "Cuando dos o más editoriales publican juntas un libro.",
+  "profesional": "Acuerdo para producir o publicar una obra repartiendo inversión, tareas, tiradas, territorios e ingresos. El contrato precisa quién decide, quién tiene los derechos, cómo figuran las marcas y cómo se liquida."
+ },
+ {
+  "termino": "descatalogar",
+  "simple": "Sacar un libro de la lista de los que la editorial vende.",
+  "profesional": "Decisión de dar de baja un título, sin reimpresión ni oferta activa. Exige revisar el contrato con el autor, el destino de las existencias y la actualización de metadatos en distribuidores y tiendas."
+ },
+ {
+  "termino": "reversión de derechos",
+  "simple": "Cuando el autor recupera los derechos que había cedido.",
+  "profesional": "Retorno al autor de facultades de explotación por vencimiento, falta de disponibilidad, incumplimiento u otra causa prevista. Conviene que el contrato defina las condiciones de forma medible y el procedimiento de notificación."
+ },
+ {
+  "termino": "marca de autor",
+  "simple": "La imagen que la gente tiene de un autor por lo que escribe y muestra.",
+  "profesional": "Identidad pública coherente derivada de la obra, los temas, la voz y la presencia del autor. Orienta decisiones de comunicación y colaboración; no requiere inventar un personaje ni exponer la vida privada."
+ },
+ {
+  "termino": "plataforma de autor",
+  "simple": "Los medios propios de un autor para hablar con sus lectores.",
+  "profesional": "Conjunto de audiencias y canales con los que un autor puede llegar a personas interesadas, especialmente los que controla, como sitio y lista de correo. Las editoriales valoran su alcance real más que las cifras de seguidores."
+ },
+ {
+  "termino": "propuesta de libro",
+  "simple": "El documento para convencer a una editorial de que publique tu libro.",
+  "profesional": "Dosier que expone concepto, público, autoría, índice, muestra, obras comparables y plan de entrega. Es habitual en no ficción antes de completar el manuscrito; se ajusta a las indicaciones de cada editorial."
+ },
+ {
+  "termino": "obra comparable",
+  "simple": "Un libro parecido al tuyo que usas como referencia.",
+  "profesional": "Título publicado que comparte público, enfoque o experiencia de lectura y permite estimar posicionamiento, formato y precio. Se prefiere reciente y de alcance realista, explicando qué aporta el proyecto propio frente a él."
+ },
+ {
+  "termino": "cesión de derechos",
+  "simple": "Permiso por contrato para que otro use tu obra de cierta forma.",
+  "profesional": "Contrato por el que el titular transfiere o autoriza determinadas facultades de explotación, con modalidades, territorio, plazo, idioma, remuneración y exclusividad. Lo no incluido expresamente se interpreta según la ley aplicable."
+ },
+ {
+  "termino": "derechos subsidiarios",
+  "simple": "Otros usos de tu libro, como traducirlo o hacerlo audiolibro.",
+  "profesional": "Facultades de explotación distintas de la edición principal, que la editorial puede ejercer o sublicenciar si se le conceden. Conviene negociar cada una con reparto de ingresos, plazo y reversión si no se explota."
+ },
+ {
+  "termino": "flujo de caja",
+  "simple": "Llevar la cuenta de la plata que entra y la que sale.",
+  "profesional": "Previsión y registro de cobros y pagos por periodo, distinto del resultado contable. En proyectos editoriales es clave porque los gastos de producción preceden con mucha antelación a los ingresos por ventas."
+ },
+ {
+  "termino": "seudónimo",
+  "simple": "Un nombre inventado para firmar lo que publicas.",
+  "profesional": "Nombre literario elegido para la firma pública de una obra. No elimina los derechos ni las responsabilidades del autor; el contrato identifica a la persona real y puede pactar la confidencialidad."
+ },
+ {
+  "termino": "crowdfunding",
+  "simple": "Juntar dinero de mucha gente para hacer un proyecto.",
+  "profesional": "Financiación colectiva mediante campañas en las que aportantes apoyan a cambio de recompensas, donación u otra modalidad. Requiere presupuestar comisiones, impuestos, producción y envíos, además de cumplir lo prometido en plazo."
+ },
+ {
+  "termino": "autor híbrido",
+  "simple": "Un autor que publica con editoriales y también por su cuenta.",
+  "profesional": "Profesional que combina edición tradicional y autopublicación según cada proyecto, derecho o mercado. Exige revisar cláusulas de exclusividad, opción y competencia para que un contrato no impida el otro camino."
+ },
+ {
+  "termino": "opción sobre obra futura",
+  "simple": "La editorial pide ser la primera en ver tu próximo libro.",
+  "profesional": "Cláusula que otorga preferencia sobre una obra futura. Debe delimitarse por tipo de obra, plazo de respuesta y condiciones; una redacción amplia o sin vencimiento puede bloquear al autor, por lo que se negocia."
+ },
+ {
+  "termino": "retención",
+  "simple": "Una parte del pago que se guarda para impuestos antes de entregártelo.",
+  "profesional": "Importe que el pagador descuenta e ingresa a la administración tributaria a cuenta del impuesto del perceptor. La tasa y la posibilidad de recuperarlo dependen de la jurisdicción y convenios; se pide el certificado correspondiente."
+ },
+ {
+  "termino": "autopublicación",
+  "simple": "Publicar tu libro tú mismo.",
+  "profesional": "Modalidad en que el autor actúa como editor: financia o realiza edición y diseño, decide precio y canales, y asume riesgos y obligaciones. Contratar servicios no la convierte en edición tradicional si conserva ese papel."
+ },
+ {
+  "termino": "impresión bajo demanda",
+  "simple": "Imprimir cada libro solo cuando alguien lo pide.",
+  "profesional": "Modelo de producción digital por unidades o tiradas mínimas activadas por pedido, que evita mantener existencias. Su costo por ejemplar suele ser mayor que en tiradas largas y las opciones de acabado, más limitadas."
+ },
+ {
+  "termino": "ASIN",
+  "simple": "El código que Amazon pone a cada producto de su tienda.",
+  "profesional": "Identificador propio de Amazon para los artículos de su catálogo. No reemplaza al ISBN ni sirve fuera de esa plataforma; las condiciones de asignación a cada formato se consultan en su documentación vigente."
+ },
+ {
+  "termino": "metadatos",
+  "simple": "La información sobre un libro: título, autor, descripción y demás.",
+  "profesional": "Conjunto estructurado de datos bibliográficos, comerciales y de descubrimiento que acompaña una publicación. Su exactitud y coherencia entre canales afectan la visibilidad y la venta, por lo que se mantienen durante toda la vida del título."
+ },
+ {
+  "termino": "agregador",
+  "simple": "Un servicio que lleva tu libro digital a muchas tiendas.",
+  "profesional": "Intermediario que recibe archivo y metadatos, los distribuye a varios puntos de venta o bibliotecas y consolida los ingresos. Se comparan comisiones, canales cubiertos, plazos de actualización y condiciones de salida."
+ },
+ {
+  "termino": "exclusividad",
+  "simple": "Comprometerte a vender tu libro solo en un sitio por un tiempo.",
+  "profesional": "Condición que reserva la distribución de una edición a una plataforma a cambio de beneficios. Antes de aceptarla se revisan alcance, duración, renovación automática y formatos afectados según los términos vigentes."
+ },
+ {
+  "termino": "lomo",
+  "simple": "El canto del libro donde va el título.",
+  "profesional": "Lado encuadernado que une las páginas y conecta portada y contraportada. Su ancho depende del número de páginas y del papel, así que la cubierta se diseña con la medida confirmada por el impresor."
+ },
+ {
+  "termino": "retención de impuestos",
+  "simple": "El impuesto que te descuentan antes de pagarte.",
+  "profesional": "Descuento fiscal que una plataforma o pagador aplica sobre regalías en origen, frecuente en pagos internacionales. La tasa depende de la residencia, los convenios y el formulario presentado; requiere consultar la situación vigente."
+ },
+ {
+  "termino": "distribución multicanal",
+  "simple": "Vender tu libro en varios sitios a la vez.",
+  "profesional": "Estrategia de ofrecer un título en múltiples puntos de venta, directos o intermediados. Amplía alcance y reduce dependencia, pero exige mantener precios, archivos y metadatos consistentes y vigilar cláusulas de exclusividad."
+ },
+ {
+  "termino": "flujo de trabajo",
+  "simple": "Los pasos en orden que sigue un texto hasta publicarse.",
+  "profesional": "Definición de etapas, responsables, entradas, salidas, herramientas y criterios de paso de un proyecto. Hacerlo explícito permite estimar plazos, detectar bloqueos y evitar que se trabaje sobre archivos equivocados."
+ },
+ {
+  "termino": "Markdown",
+  "simple": "Una forma sencilla de dar formato al texto escribiendo símbolos.",
+  "profesional": "Sintaxis de marcado en texto plano para expresar encabezados, énfasis, listas y enlaces, convertible a otros formatos. Tiene variantes con funciones distintas, así que el equipo debe fijar cuál usa y con qué conversor."
+ },
+ {
+  "termino": "conversión de formatos",
+  "simple": "Pasar un archivo de un tipo a otro, a veces perdiendo cosas.",
+  "profesional": "Transformación de un documento entre formatos con modelos de estructura y presentación diferentes. Funciona mejor desde un original con estilos semánticos, y el resultado se revisa: notas, tablas, fuentes y enlaces suelen fallar."
+ },
+ {
+  "termino": "control de versiones",
+  "simple": "Guardar el historial de cambios para poder volver atrás.",
+  "profesional": "Registro sistemático de estados de archivos con autor, fecha y descripción, que permite comparar, ramificar y recuperar. Es especialmente eficaz con texto plano; no sustituye las copias de seguridad."
+ },
+ {
+  "termino": "página maestra",
+  "simple": "Una plantilla que repite lo mismo en muchas páginas.",
+  "profesional": "Elemento del programa de maquetación que define componentes comunes, como folios, cabeceras y guías, heredados por las páginas asignadas. Cambiarla actualiza el conjunto y evita ajustes manuales que terminan divergiendo."
+ },
+ {
+  "termino": "gráfico vectorial",
+  "simple": "Un dibujo que se puede agrandar sin que se vea borroso.",
+  "profesional": "Gráfico descrito mediante puntos, curvas y rellenos calculados, independiente de la resolución. Es idóneo para logotipos, diagramas y esquemas; al exportar se comprueban fuentes, grosores mínimos y efectos incrustados."
+ },
+ {
+  "termino": "imagen rasterizada",
+  "simple": "Una imagen hecha de puntitos, que si la agrandas mucho se ve mal.",
+  "profesional": "Imagen compuesta por una matriz de píxeles, como fotografías y escaneos. Su calidad en impresión depende de los píxeles disponibles respecto del tamaño final; ampliar artificialmente no recupera detalle que no se capturó."
+ },
+ {
+  "termino": "gestión de activos digitales",
+  "simple": "Un sistema para guardar y encontrar imágenes y archivos.",
+  "profesional": "Plataforma que organiza archivos digitales con metadatos, versiones, permisos y estado de derechos. Permite reutilizar material con seguridad, siempre que se mantengan vocabularios, responsables y la información de licencias de cada activo."
+ },
+ {
+  "termino": "macro",
+  "simple": "Una serie de pasos grabados para repetirlos con un clic.",
+  "profesional": "Automatización dentro de una aplicación que ejecuta operaciones encadenadas. Ahorra tiempo en limpieza y marcado, pero puede propagar errores en bloque: se prueba sobre copias, y no se ejecutan las de origen desconocido."
+ },
+ {
+  "termino": "fuente única de contenido",
+  "simple": "Un solo archivo original del que salen todas las versiones.",
+  "profesional": "Práctica de mantener un contenido maestro estructurado desde el que se generan impreso, digital y otros formatos. Las correcciones se hacen en el origen; editar solo una salida rompe la correspondencia."
+ },
+ {
+  "termino": "familia tipográfica",
+  "simple": "Todas las variantes de un mismo tipo de letra.",
+  "profesional": "Grupo de fuentes con diseño común en distintos pesos, anchos y estilos, como redonda, cursiva y negrita. Se elige considerando cobertura de caracteres, legibilidad en el soporte y condiciones de la licencia."
+ },
+ {
+  "termino": "remate o serifa",
+  "simple": "Las patitas que tienen algunas letras en las puntas.",
+  "profesional": "Terminal transversal en los extremos de los trazos de ciertos diseños tipográficos, que da nombre a las letras con serifa. La legibilidad comparada depende de muchos factores, por lo que no se decide solo por ese rasgo."
+ },
+ {
+  "termino": "interlínea",
+  "simple": "El espacio que hay de una línea de texto a la otra.",
+  "profesional": "Medida vertical de avance entre líneas, expresada normalmente en puntos junto al cuerpo de letra. Conviene mantenerla en una rejilla base para alinear páginas enfrentadas y ajustarla según el diseño de la fuente."
+ },
+ {
+  "termino": "cuatricromía",
+  "simple": "Imprimir en color mezclando cuatro tintas.",
+  "profesional": "Proceso de reproducción a partir de cian, magenta, amarillo y negro mediante tramas superpuestas. Las imágenes se convierten con el perfil de color indicado por el impresor, y se controlan pruebas porque la pantalla no coincide."
+ },
+ {
+  "termino": "gramaje",
+  "simple": "Cuánto pesa el papel, lo que da idea de su grosor.",
+  "profesional": "Masa del papel expresada en gramos por metro cuadrado. Afecta opacidad, tacto, peso y costo, pero el grosor depende además del volumen del papel; el lomo se calcula con datos del fabricante o impresor."
+ },
+ {
+  "termino": "pliego",
+  "simple": "Una hoja grande que al doblarla se convierte en varias páginas.",
+  "profesional": "Unidad de impresión y plegado que reúne un número de páginas determinado por formato y máquina. Ajustar la extensión a múltiplos de pliego reduce páginas en blanco y desperdicio en la producción convencional."
+ },
+ {
+  "termino": "tirada",
+  "simple": "Cuántos ejemplares se imprimen de una vez.",
+  "profesional": "Cantidad de unidades producidas en una impresión. Se decide según demanda prevista, costo unitario, almacenamiento y riesgo de devolución; una cifra alta abarata cada ejemplar pero inmoviliza capital."
+ },
+ {
+  "termino": "troquel",
+  "simple": "Un molde que corta el papel con una forma especial.",
+  "profesional": "Matriz con cuchillas o hendidores que corta o marca cubiertas y piezas con contornos no rectos. Añade costo y plazo; el diseño se entrega con el trazado en una capa aparte según las especificaciones del taller."
+ },
+ {
+  "termino": "imposición",
+  "simple": "Acomodar las páginas en la hoja grande para que queden en orden al doblarla.",
+  "profesional": "Disposición calculada de páginas en la plancha o pliego según plegado, encuadernación y máquina. Normalmente la realiza la imprenta con programas específicos, por lo que se le entregan páginas sueltas salvo indicación contraria."
+ },
+ {
+  "termino": "reflowable",
+  "simple": "Un libro digital cuyo texto se acomoda a la pantalla y a tus ajustes.",
+  "profesional": "Contenido sin paginación fija que se redistribuye según dispositivo y preferencias de fuente, tamaño y márgenes. Exige maquetar por estructura y estilos relativos, sin depender de saltos o posiciones absolutas."
+ },
+ {
+  "termino": "diseño fijo",
+  "simple": "Un libro digital donde todo se queda en el mismo lugar de la página.",
+  "profesional": "Presentación con dimensiones y posiciones predeterminadas, adecuada para álbumes, cómics y obras donde la composición es esencial. Limita la adaptación a pantallas pequeñas y la accesibilidad, costes que se valoran antes de elegirlo."
+ },
+ {
+  "termino": "EPUBCheck",
+  "simple": "Un programa que revisa si tu libro digital está bien armado.",
+  "profesional": "Validador oficial que examina paquete, documentos y metadatos de una publicación electrónica frente al estándar. Sus errores se corrigen antes de distribuir; superarlo no asegura buena presentación ni accesibilidad."
+ },
+ {
+  "termino": "spine",
+  "simple": "La lista que dice en qué orden se leen las partes del libro digital.",
+  "profesional": "Elemento del documento de paquete que referencia los contenidos en su secuencia lineal predeterminada. Un recurso omitido o mal ordenado altera la lectura continua, aunque el índice de navegación parezca correcto."
+ },
+ {
+  "termino": "landmark",
+  "simple": "Una señal que lleva directo a una parte importante del libro.",
+  "profesional": "Referencia semántica en la navegación de una publicación que identifica regiones como portada, índice o inicio del cuerpo. Permite a sistemas y usuarios de tecnologías de apoyo saltar directamente; debe apuntar al destino correcto."
+ },
+ {
+  "termino": "WCAG",
+  "simple": "Las reglas para que la web la pueda usar más gente, incluidas personas con discapacidad.",
+  "profesional": "Pautas del consorcio de la web organizadas en principios de contenido perceptible, operable, comprensible y robusto, con criterios verificables por niveles de conformidad. Se indica la versión y el nivel que se declara cumplir."
+ },
+ {
+  "termino": "texto alternativo",
+  "simple": "Palabras que describen una imagen para quien no la ve.",
+  "profesional": "Alternativa textual asociada a una imagen que transmite su función o información en ese contexto. Las imágenes decorativas se marcan para ser ignoradas y las complejas requieren además una descripción extensa."
+ },
+ {
+  "termino": "lector de pantalla",
+  "simple": "Un programa que te lee en voz alta lo que hay en la pantalla.",
+  "profesional": "Tecnología que interpreta la estructura y el texto de una interfaz o documento y los presenta por voz sintetizada o línea braille. Depende de un marcado correcto: encabezados, orden, idioma y alternativas."
+ },
+ {
+  "termino": "tecnología de apoyo",
+  "simple": "Cualquier herramienta que ayuda a una persona con discapacidad a usar algo.",
+  "profesional": "Dispositivo o software, como ampliadores, lectores de pantalla o pulsadores, que permite percibir, navegar u operar contenidos. Las publicaciones se prueban con algunas de ellas, porque la conformidad formal no garantiza una experiencia usable."
+ },
+ {
+  "termino": "DRM",
+  "simple": "Un candado digital que limita lo que puedes hacer con un archivo.",
+  "profesional": "Mecanismos técnicos que controlan copia, acceso o uso de contenidos digitales, habitualmente mediante cifrado y licencias. Su aplicación equilibra protección e inconvenientes para el lector, incluida la interoperabilidad y la accesibilidad."
+ },
+ {
+  "termino": "PDF etiquetado",
+  "simple": "Un PDF que por dentro sabe qué es título, qué es párrafo y qué es imagen.",
+  "profesional": "Documento con árbol de estructura que define la semántica y el orden lógico de lectura. Es requisito de accesibilidad, junto con idioma, alternativas textuales y título; las etiquetas automáticas necesitan revisión manual."
+ },
+ {
+  "termino": "metadato",
+  "simple": "Un dato que describe otra cosa, como el precio o el título de un libro.",
+  "profesional": "Elemento individual de descripción de un recurso, con un campo definido y un valor conforme a un esquema. Precisar qué describe, si obra, edición o ejemplar, evita mezclar información incompatible entre sistemas."
+ },
+ {
+  "termino": "ISSN",
+  "simple": "El número que identifica a una revista u otra publicación que sale por entregas.",
+  "profesional": "Identificador internacional de publicaciones seriadas y recursos continuados, asignado por título y soporte. Identifica la serie completa y no cada entrega ni artículo; un cambio de título relevante suele requerir uno nuevo."
+ },
+ {
+  "termino": "DOI",
+  "simple": "Un código fijo para encontrar un documento digital aunque cambie de dirección.",
+  "profesional": "Identificador persistente registrado en una agencia, asociado a metadatos y a una dirección actualizable. La persistencia depende de que quien publica mantenga el registro; no certifica calidad ni revisión del contenido."
+ },
+ {
+  "termino": "ORCID",
+  "simple": "Un número propio para cada investigador, para no confundirlo con otro.",
+  "profesional": "Identificador persistente gestionado por una organización sin fines de lucro, que desambigua personas y enlaza sus trabajos y afiliaciones. Lo controla su titular y se incorpora a envíos y metadatos de publicaciones."
+ },
+ {
+  "termino": "GTIN",
+  "simple": "El número del código de barras de un producto.",
+  "profesional": "Identificador comercial internacional de artículos, base de los códigos de barras usados en venta y logística. En libros, el ISBN de trece dígitos se representa como un número de este sistema."
+ },
+ {
+  "termino": "ONIX",
+  "simple": "Un formato para enviar los datos de los libros entre empresas.",
+  "profesional": "Estándar internacional de mensajes XML, mantenido por EDItEUR, para comunicar información bibliográfica, comercial y de disponibilidad entre editores, distribuidores y vendedores. Usa listas de códigos; cada destinatario puede exigir campos específicos."
+ },
+ {
+  "termino": "MARC",
+  "simple": "El formato con que las bibliotecas anotan los datos de cada obra.",
+  "profesional": "Familia de formatos legibles por máquina para registros bibliográficos, de autoridad y fondos, con etiquetas, indicadores y subcampos. MARC 21 está muy extendido; el contenido se redacta según normas de catalogación aparte."
+ },
+ {
+  "termino": "BISAC",
+  "simple": "Códigos para decir de qué trata un libro, usados en Norteamérica.",
+  "profesional": "Sistema de encabezamientos temáticos mantenido por una asociación de la industria del libro estadounidense, usado para clasificar y ubicar títulos comercialmente. Se eligen los códigos más específicos que correspondan al contenido real."
+ },
+ {
+  "termino": "Thema",
+  "simple": "Un sistema internacional para clasificar libros por tema.",
+  "profesional": "Clasificación temática multilingüe para el comercio del libro, con categorías y calificadores de lugar, lengua, periodo, público y otros. Facilita el intercambio entre mercados; se asigna una materia principal y las complementarias pertinentes."
+ },
+ {
+  "termino": "vocabulario controlado",
+  "simple": "Una lista cerrada de palabras permitidas para rellenar un dato.",
+  "profesional": "Conjunto gestionado de términos o códigos con definiciones, del que se elige el valor de un campo. Reduce sinónimos y errores y facilita búsquedas e intercambio; requiere versiones y responsables de actualización."
+ },
+ {
+  "termino": "control de autoridad",
+  "simple": "Elegir una sola forma de escribir cada nombre y unir las demás a ella.",
+  "profesional": "Proceso de establecer puntos de acceso normalizados para personas, entidades, obras o temas, con sus variantes y relaciones documentadas. Permite reunir en una búsqueda todo lo asociado y distinguir homónimos."
+ },
+ {
+  "termino": "mapeo",
+  "simple": "Una tabla que dice qué dato de un sistema va en qué casilla de otro.",
+  "profesional": "Correspondencia documentada entre elementos de dos esquemas, con reglas de transformación y pérdidas previstas. Se prueba con registros reales, porque los campos rara vez equivalen exactamente uno a uno."
+ },
+ {
+  "termino": "feed",
+  "simple": "Un archivo con datos que un sistema manda a otro cada cierto tiempo.",
+  "profesional": "Flujo automatizado de registros, completo o de cambios, que alimenta catálogos, tiendas o agregadores con un formato acordado. Se vigilan errores de entrega, rechazos y que las actualizaciones lleguen efectivamente al destino."
+ },
+ {
+  "termino": "revisión por pares",
+  "simple": "Otros expertos revisan un trabajo antes de que se publique.",
+  "profesional": "Evaluación por especialistas sin conflicto de interés sobre validez, métodos, originalidad y claridad, que informa la decisión editorial. Puede ser anónima o abierta; mejora los trabajos, pero no garantiza que sean correctos."
+ },
+ {
+  "termino": "acceso abierto",
+  "simple": "Artículos que cualquiera puede leer en internet sin pagar.",
+  "profesional": "Modalidad de difusión sin barreras de pago y, en su sentido pleno, con licencia que permite reutilizar. Sus vías y modelos de financiación varían, incluidos cargos a autores o apoyo institucional."
+ },
+ {
+  "termino": "preprint",
+  "simple": "Un borrador de un estudio que se comparte antes de que lo revisen expertos.",
+  "profesional": "Manuscrito depositado públicamente en un servidor antes de la evaluación editorial. Acelera la difusión y fija fecha, pero debe citarse como no revisado; cada revista establece si admite trabajos previamente depositados."
+ },
+ {
+  "termino": "JATS",
+  "simple": "Un formato para marcar las partes de un artículo y que las máquinas lo entiendan.",
+  "profesional": "Conjunto de etiquetas XML normalizado para describir metadatos, cuerpo y referencias de artículos académicos. Facilita intercambio con archivos e índices y generar varias salidas; requiere validación contra el esquema elegido."
+ },
+ {
+  "termino": "indexación",
+  "simple": "Que una revista aparezca en una base de datos donde otros la buscan.",
+  "profesional": "Incorporación de publicaciones a índices o bases bibliográficas tras cumplir criterios de calidad, periodicidad o cobertura. Aumenta la visibilidad y suele influir en la evaluación académica; cada base tiene requisitos propios."
+ },
+ {
+  "termino": "factor de impacto",
+  "simple": "Un número que indica cuánto se cita, en promedio, lo que publica una revista.",
+  "profesional": "Métrica que relaciona citas recibidas en un año con los trabajos publicados en los anteriores, según una base determinada. Depende de la disciplina y no sirve para juzgar un artículo o una persona."
+ },
+ {
+  "termino": "retractación",
+  "simple": "El aviso de que un artículo publicado ya no es válido.",
+  "profesional": "Notificación enlazada al trabajo que lo invalida por error grave, fabricación, plagio u otra falta. El artículo suele conservarse marcado, para mantener el registro; una corrección menor no la justifica."
+ },
+ {
+  "termino": "revista depredadora",
+  "simple": "Una revista que cobra por publicar y casi no revisa nada.",
+  "profesional": "Publicación que antepone el cobro a la integridad: simula evaluación, oculta costes, falsea indexaciones o consejo. Se detecta verificando estos datos en fuentes independientes, ya que ningún indicio aislado basta."
+ },
+ {
+  "termino": "repositorio institucional",
+  "simple": "El archivo en línea donde una universidad guarda sus trabajos.",
+  "profesional": "Plataforma que preserva y ofrece la producción académica de una institución con identificadores y metadatos interoperables. Antes de depositar se verifican versión permitida, embargo y licencia según el contrato con la editorial."
+ },
+ {
+  "termino": "licencia Creative Commons",
+  "simple": "Un permiso estándar que dice cómo se puede reutilizar una obra.",
+  "profesional": "Licencia pública que combina condiciones como atribución, compartir igual, uso no comercial o sin obras derivadas. Se elige conscientemente porque, en general, no puede revocarse para quien ya recibió la obra bajo ella."
+ },
+ {
+  "termino": "reproducibilidad",
+  "simple": "Que otra persona pueda repetir el análisis y obtener lo mismo.",
+  "profesional": "Capacidad de recalcular los resultados a partir de los datos, código y procedimientos originales. Se favorece documentando versiones y materiales; se distingue a menudo de la replicación, que recoge datos nuevos."
+ },
+ {
+  "termino": "publicación seriada",
+  "simple": "Algo que sale por entregas, como una revista, sin fecha de fin.",
+  "profesional": "Recurso continuado editado en partes sucesivas, normalmente numeradas, con intención de proseguir indefinidamente. Implica compromisos de calendario, identificación propia y gestión de suscripciones o archivo, distintos de los de un libro."
+ },
+ {
+  "termino": "número",
+  "simple": "Cada una de las entregas de una revista.",
+  "profesional": "Fascículo individual identificado por numeración o fecha dentro de una publicación periódica. Tiene sumario y calendario de cierre propios; la numeración debe ser continua y coherente para la citación y la catalogación."
+ },
+ {
+  "termino": "volumen",
+  "simple": "El conjunto de números de una revista, por lo general de un año.",
+  "profesional": "Nivel de numeración que agrupa las entregas publicadas en un periodo definido por la publicación. Forma parte de la referencia bibliográfica; en revistas de publicación continua puede contener artículos sin entregas intermedias."
+ },
+ {
+  "termino": "periodicidad",
+  "simple": "Cada cuánto sale una publicación.",
+  "profesional": "Frecuencia anunciada de aparición de una publicación seriada. Cumplirla afecta la confianza de lectores, anunciantes e índices, por lo que se define según la capacidad real de contenido, equipo y presupuesto."
+ },
+ {
+  "termino": "consejo editorial",
+  "simple": "El grupo que aconseja y respalda una publicación.",
+  "profesional": "Órgano que asesora sobre línea, calidad y desarrollo, y en algunas publicaciones participa en la selección. Sus funciones deben estar escritas y sus miembros haber aceptado figurar; no es un adorno de prestigio."
+ },
+ {
+  "termino": "fanzine",
+  "simple": "Una revistita hecha por aficionados, con pocos recursos.",
+  "profesional": "Publicación independiente de tirada corta, producida y distribuida por sus autores o una comunidad al margen de circuitos comerciales. Permite experimentar; los materiales ajenos que incluya siguen sujetos a derechos."
+ },
+ {
+  "termino": "boletín",
+  "simple": "Un correo o folleto que llega cada tanto a quienes se apuntaron.",
+  "profesional": "Comunicación periódica dirigida a suscriptores, con contenido informativo o editorial. Requiere consentimiento, una forma sencilla de baja y tratamiento correcto de los datos, además de una frecuencia que se pueda sostener."
+ },
+ {
+  "termino": "catalogación",
+  "simple": "Anotar los datos de un libro u objeto para poder encontrarlo.",
+  "profesional": "Creación de registros normalizados que describen un recurso y establecen puntos de acceso, según reglas y formatos. Incluye identificar obra y edición, controlar autoridades y vincular materias y clasificación."
+ },
+ {
+  "termino": "clasificación",
+  "simple": "Ordenar las obras por temas usando códigos.",
+  "profesional": "Asignación de notaciones de un sistema, como el decimal de Dewey o la CDU, que agrupan materias y suelen determinar la ubicación física. Se aplica con la política local para mantener la consistencia."
+ },
+ {
+  "termino": "encabezamiento de materia",
+  "simple": "La palabra oficial que se usa para decir de qué trata un libro.",
+  "profesional": "Punto de acceso temático tomado de una lista normalizada, que puede incluir subdivisiones de lugar, tiempo o forma. Permite reunir obras sobre un asunto aunque sus títulos usen palabras distintas."
+ },
+ {
+  "termino": "tesauro",
+  "simple": "Un diccionario de palabras de un tema, conectadas entre sí.",
+  "profesional": "Sistema de términos preferentes y no preferentes con relaciones jerárquicas, asociativas y de equivalencia, usado para indizar y buscar. A diferencia de una lista simple, permite ampliar o precisar una consulta."
+ },
+ {
+  "termino": "RDA",
+  "simple": "Las reglas modernas que usan las bibliotecas para describir sus obras.",
+  "profesional": "Estándar de catalogación sucesor de las reglas angloamericanas, fundado en un modelo de entidades y relaciones como obra, expresión, manifestación e ítem. Se aplica con perfiles y políticas; no es un formato de registro."
+ },
+ {
+  "termino": "ISBD",
+  "simple": "La norma que dice en qué orden y con qué signos se describe un libro.",
+  "profesional": "Norma internacional de la federación de bibliotecas que estructura la descripción en áreas y elementos con puntuación prescrita. Favorece que registros de distintos países se entiendan y sigue presente en muchos catálogos."
+ },
+ {
+  "termino": "registro de autoridad",
+  "simple": "La ficha que dice cómo se escribe oficialmente un nombre.",
+  "profesional": "Registro que documenta el punto de acceso preferido, variantes, relaciones y fuentes consultadas para una persona, entidad, obra o materia. Los registros bibliográficos se enlazan con él para mantener la consistencia."
+ },
+ {
+  "termino": "OPAC",
+  "simple": "El buscador del catálogo de una biblioteca.",
+  "profesional": "Interfaz pública de consulta en línea que permite localizar recursos, ver disponibilidad y con frecuencia reservar o renovar. La calidad de sus resultados depende de los registros y de la normalización que haya detrás."
+ },
+ {
+  "termino": "expurgo",
+  "simple": "Sacar de la biblioteca lo que ya no sirve.",
+  "profesional": "Evaluación y retirada de fondos por obsolescencia, deterioro, duplicidad o falta de uso, según una política escrita. Protege los materiales de valor patrimonial y deja registro del destino de lo retirado."
+ },
+ {
+  "termino": "OAIS",
+  "simple": "Un modelo para guardar archivos digitales que sigan sirviendo en el futuro.",
+  "profesional": "Modelo de referencia normalizado para sistemas de archivo de información abiertos: define funciones, paquetes de información y responsabilidades desde el ingreso hasta el acceso. Orienta el diseño, sin imponer tecnologías concretas."
+ },
+ {
+  "termino": "URN",
+  "simple": "Un nombre fijo para algo digital, aunque cambie de sitio.",
+  "profesional": "Identificador uniforme que nombra un recurso dentro de un espacio de nombres sin indicar dónde está. Necesita un sistema de resolución para llegar al recurso y una institución que mantenga el compromiso de persistencia."
+ },
+ {
+  "termino": "índice analítico",
+  "simple": "La lista al final del libro que dice en qué página se habla de cada cosa.",
+  "profesional": "Relación ordenada de conceptos, nombres y obras con localizadores y remisiones, elaborada con criterio de selección. No es una concordancia automática; se cierra sobre páginas definitivas o con marcas que se actualizan."
+ },
+ {
+  "termino": "localización",
+  "simple": "Adaptar algo a otro país: idioma, medidas, fechas y costumbres.",
+  "profesional": "Adecuación de un contenido o producto a un mercado concreto, que abarca traducción, referencias culturales, formatos, imágenes, requisitos legales y metadatos. Exige más que competencia lingüística y prever cambios de extensión."
+ },
+ {
+  "termino": "glifo",
+  "simple": "La forma dibujada de una letra en una tipografía.",
+  "profesional": "Representación gráfica de uno o varios caracteres en una fuente; un mismo carácter puede tener alternativas, y varios, unirse en una ligadura. La falta del dibujo necesario aparece como cuadro vacío o sustitución."
+ },
+ {
+  "termino": "RTL",
+  "simple": "Idiomas que se escriben de derecha a izquierda.",
+  "profesional": "Sigla inglesa que designa la direccionalidad de escrituras como árabe y hebrea. Afecta paginación, encuadernación, alineación y elementos gráficos; los textos mixtos requieren marcar la dirección para que cifras y fragmentos no se desordenen."
+ },
+ {
+  "termino": "CJK",
+  "simple": "Chino, japonés y coreano, que tienen formas de escribir muy distintas a la nuestra.",
+  "profesional": "Sigla que agrupa las necesidades técnicas de esas lenguas: grandes repertorios de caracteres, fuentes específicas, reglas de corte de línea y, a veces, composición vertical. Cada una se trata y revisa por separado."
+ },
+ {
+  "termino": "transliteración",
+  "simple": "Escribir palabras de un alfabeto usando las letras de otro.",
+  "profesional": "Conversión sistemática de grafemas entre sistemas de escritura según una norma o convención, distinta de la transcripción, que representa sonidos. Se fija un criterio único para nombres y términos en toda la obra."
+ },
+ {
+  "termino": "memoria de traducción",
+  "simple": "Un archivo que recuerda frases ya traducidas para reutilizarlas.",
+  "profesional": "Base de pares de segmentos en lengua de origen y destino que sugiere coincidencias totales o parciales. Mejora la consistencia, pero cada sugerencia se revisa en contexto, y su uso puede afectar tarifas y confidencialidad."
+ },
+ {
+  "termino": "TAO",
+  "simple": "Usar programas que ayudan a una persona a traducir.",
+  "profesional": "Entorno de trabajo que integra segmentación, memorias, glosarios y controles de calidad bajo decisión humana. No equivale a traducción automática, aunque puede incorporarla como sugerencia que se posedita."
+ },
+ {
+  "termino": "territorio",
+  "simple": "El lugar del mundo donde tienes permiso para vender.",
+  "profesional": "Ámbito geográfico delimitado en un contrato para ejercer derechos de explotación, con o sin exclusividad. Se refleja en los metadatos y ajustes de venta para que un canal no ofrezca el título donde no corresponde."
+ },
+ {
+  "termino": "feria de derechos",
+  "simple": "Un encuentro donde editoriales compran y venden permisos para publicar libros.",
+  "profesional": "Evento profesional en el que editores, agentes y otros titulares presentan catálogos y negocian traducciones y demás licencias. Se prepara con agenda previa, fichas de derechos disponibles y seguimiento posterior de cada contacto."
+ },
+ {
+  "termino": "inteligencia artificial generativa",
+  "simple": "Programas que crean texto, dibujos o sonido cuando se lo pides.",
+  "profesional": "Modelos que generan contenido nuevo a partir de patrones aprendidos en grandes volúmenes de datos. En edición se usan con reglas sobre confidencialidad, derechos, revisión humana y declaración, porque la salida puede ser errónea."
+ },
+ {
+  "termino": "modelo de lenguaje",
+  "simple": "Un programa que aprendió a continuar y escribir textos.",
+  "profesional": "Sistema estadístico entrenado con texto para estimar la continuación de una secuencia, capaz de resumir, traducir o redactar. La fluidez no implica veracidad ni comprensión, por lo que sus salidas se verifican."
+ },
+ {
+  "termino": "instrucción",
+  "simple": "Lo que le escribes a la IA para pedirle algo.",
+  "profesional": "Entrada que especifica tarea, contexto, restricciones, formato y criterios de éxito para un modelo. Se itera evaluando resultados con casos de prueba; no se incluyen en ella datos confidenciales sin autorización."
+ },
+ {
+  "termino": "alucinación",
+  "simple": "Cuando la IA se inventa algo y lo dice como si fuera verdad.",
+  "profesional": "Salida plausible pero falsa o sin sustento, como citas, referencias o datos inexistentes. Es un riesgo propio de la generación probabilística; se controla exigiendo fuentes y comprobándolas una por una."
+ },
+ {
+  "termino": "datos de entrenamiento",
+  "simple": "Los ejemplos con que aprendió un programa de IA.",
+  "profesional": "Corpus utilizado para ajustar los parámetros de un modelo. Su composición condiciona capacidades y sesgos, y su obtención plantea cuestiones de derechos, consentimiento y datos personales que siguen en debate."
+ },
+ {
+  "termino": "procedencia",
+  "simple": "La historia de dónde salió algo y cómo se cambió.",
+  "profesional": "Registro verificable del origen, autoría, herramientas y transformaciones de una obra o archivo. Se apoya en versiones, documentación y, cuando existen, credenciales digitales; ayuda a sostener autenticidad y atribución."
+ },
+ {
+  "termino": "agente",
+  "simple": "Un programa de IA que hace varias tareas seguidas usando herramientas.",
+  "profesional": "Sistema, habitualmente basado en un modelo, que planifica acciones, invoca herramientas y ajusta pasos según los resultados. Requiere permisos mínimos, registro de acciones y aprobación humana antes de operaciones sensibles o irreversibles."
+ },
+ {
+  "termino": "humano en el circuito",
+  "simple": "Que una persona revise y decida en puntos clave del proceso.",
+  "profesional": "Arquitectura de trabajo donde una persona competente valida, corrige o autoriza salidas automáticas en momentos definidos. Solo protege si tiene información, tiempo y autoridad para rechazar; aprobar en bloque no es revisar."
+ },
+ {
+  "termino": "falso positivo",
+  "simple": "Una alarma que salta aunque no haya problema.",
+  "profesional": "Resultado en que una prueba o detector señala una condición que en realidad no existe. Importa especialmente en detectores de plagio o de texto generado: un indicador nunca basta para acusar a alguien."
+ },
+ {
+  "termino": "voz sintética",
+  "simple": "Una voz que suena a persona pero la hace una máquina.",
+  "profesional": "Habla generada por síntesis a partir de texto u otra entrada. En audiolibros se revisan pronunciación y expresividad, se informa su uso según las normas del canal y se comprueban los derechos."
+ },
+ {
+  "termino": "declaración de uso de IA",
+  "simple": "Un papel que cuenta qué IA usaste, para qué y cómo revisaste.",
+  "profesional": "Registro transparente de herramientas, versiones, tareas asistidas, material introducido y controles humanos aplicados a una obra. Sirve ante editores, plataformas y lectores; no traslada a la herramienta la responsabilidad de la autoría."
+ },
+ {
+  "termino": "Fuente terciaria",
+  "simple": "Una obra que junta resúmenes de otras, como una enciclopedia.",
+  "profesional": "Compilación que organiza conocimiento tomado de fuentes primarias y secundarias, como enciclopedias y manuales. Sirve para orientarse y hallar pistas; los datos decisivos se rastrean hasta fuentes más cercanas."
+ },
+ {
+  "termino": "Operador de búsqueda",
+  "simple": "Un signo o palabra para afinar una búsqueda en internet o en un catálogo.",
+  "profesional": "Instrucción, como comillas, operadores booleanos o filtros de campo, que restringe o amplía los resultados. La sintaxis varía entre motores y bases, así que se consulta su ayuda y se anota la consulta usada."
+ },
+ {
+  "termino": "Hemeroteca",
+  "simple": "Un lugar donde se guardan periódicos y revistas antiguos para consultarlos.",
+  "profesional": "Fondo organizado de publicaciones periódicas, físico o digital. Permite contrastar cómo se informó un hecho en su momento; conviene citar título, fecha y página, y recordar que la prensa también puede errar."
+ },
+ {
+  "termino": "Fondo de archivo",
+  "simple": "Los papeles que reunió una persona o institución, guardados juntos.",
+  "profesional": "Conjunto orgánico de documentos producidos o acumulados por una entidad o persona en sus actividades, que se conserva respetando su procedencia. Se consulta mediante instrumentos de descripción y se cita con su signatura."
+ },
+ {
+  "termino": "Trazabilidad",
+  "simple": "Poder seguir un dato hasta saber de dónde salió.",
+  "profesional": "Vínculo documentado entre cada afirmación publicada y la evidencia que la sostiene, incluyendo ubicación exacta y fecha de consulta. Facilita la verificación, las correcciones y la respuesta ante reclamaciones."
+ },
+ {
+  "termino": "Dossier",
+  "simple": "La carpeta con todo lo investigado para un libro.",
+  "profesional": "Expediente organizado con preguntas, fuentes, notas, hallazgos, contradicciones y asuntos pendientes. Permite a otra persona auditar la investigación y distingue lo comprobado de lo probable o desconocido."
+ },
+ {
+  "termino": "Estado del arte",
+  "simple": "Un repaso de lo que ya se publicó sobre un tema.",
+  "profesional": "Revisión organizada de la literatura relevante que expone enfoques, resultados, desacuerdos y vacíos, con criterios de búsqueda declarados. Justifica la aportación de un proyecto; no es una lista de resúmenes."
+ },
+ {
+  "termino": "Anacronismo",
+  "simple": "Algo que aparece en una época donde todavía no existía.",
+  "profesional": "Atribución a un periodo de objetos, palabras, ideas o conductas que no le corresponden. En ficción histórica se detecta verificando detalles y mentalidades; puede usarse de forma deliberada si se percibe como tal."
+ },
+ {
+  "termino": "Dominio público",
+  "simple": "Cuando una obra ya se puede usar sin pedir permiso de explotación.",
+  "profesional": "Estado de una obra no sujeta a derechos patrimoniales, por vencimiento del plazo u otra causa. Varía entre países y no alcanza necesariamente a traducciones, notas o ediciones nuevas; subsisten derechos morales en muchos sistemas."
+ },
+ {
+  "termino": "memoria de trabajo",
+  "simple": "Lo poco que puedes tener en la cabeza mientras lo usas.",
+  "profesional": "Sistema de capacidad limitada que mantiene y manipula información durante una tarea. Explica por qué demasiados personajes, incisos o términos nuevos a la vez dificultan la comprensión, y orienta a dosificar."
+ },
+ {
+  "termino": "carga cognitiva",
+  "simple": "Cuánto esfuerzo le cuesta a tu cabeza una tarea.",
+  "profesional": "Demanda que una actividad impone a la memoria de trabajo, por la dificultad propia del contenido y por su presentación. En materiales didácticos se reduce la innecesaria con orden, ejemplos y diseño claro."
+ },
+ {
+  "termino": "empatía",
+  "simple": "Entender cómo se siente otra persona.",
+  "profesional": "Capacidad de reconocer y comprender estados ajenos, con componentes cognitivos y afectivos. La ficción puede ejercitar la toma de perspectiva, pero no conviene afirmar que leer vuelva mejor a alguien sin matices."
+ },
+ {
+  "termino": "motivación intrínseca",
+  "simple": "Hacer algo porque te gusta, sin esperar premio.",
+  "profesional": "Impulso a realizar una actividad por el interés o satisfacción que ella misma ofrece. En formación lectora se favorece con elección, sensación de competencia y vínculo; las recompensas externas mal usadas pueden debilitarlo."
+ },
+ {
+  "termino": "dislexia",
+  "simple": "Una dificultad específica para leer palabras con soltura.",
+  "profesional": "Dificultad específica del aprendizaje de origen neurobiológico que afecta la precisión o fluidez lectora y la ortografía, sin relación con la inteligencia. Su diagnóstico corresponde a profesionales; el diseño puede ofrecer ajustes personalizables."
+ },
+ {
+  "termino": "neurodiversidad",
+  "simple": "La idea de que los cerebros funcionan de formas distintas y eso no siempre es un fallo.",
+  "profesional": "Concepto que entiende como variación humana condiciones como autismo, déficit de atención o dislexia, sin negar las necesidades de apoyo. Orienta a diseñar con flexibilidad y consultar a las personas implicadas."
+ },
+ {
+  "termino": "mediación lectora",
+  "simple": "Ayudar a otras personas a encontrarse con libros que les interesen.",
+  "profesional": "Práctica de quien crea condiciones para la lectura: conoce a las personas, propone, lee en voz alta y conversa sin imponer interpretaciones. Se planifica en bibliotecas, escuelas y comunidades según sus intereses."
+ },
+ {
+  "termino": "persona objetivo",
+  "simple": "Un retrato inventado, con datos reales, de tu lector típico.",
+  "profesional": "Perfil sintético que representa necesidades, hábitos y contextos de un segmento, construido a partir de investigación. Guía decisiones de contenido y comunicación; sin datos se convierte en un estereotipo del equipo."
+ },
+ {
+  "termino": "grupo de enfoque",
+  "simple": "Una charla guiada con pocas personas para saber qué opinan.",
+  "profesional": "Técnica cualitativa en la que un moderador explora percepciones y motivos en la interacción de participantes seleccionados. Genera hipótesis y lenguaje del público, pero no permite estimar proporciones de la población."
+ },
+ {
+  "termino": "lector beta",
+  "simple": "Alguien que lee tu texto antes de publicarlo y te dice qué le pasó.",
+  "profesional": "Persona cercana al público previsto que lee una versión avanzada y responde sobre claridad, interés y problemas. Se le dan instrucciones y plazo; sus observaciones se ponderan buscando patrones entre varios."
+ },
+ {
+  "termino": "muestra",
+  "simple": "El grupo de personas que estudias para saber algo de un grupo más grande.",
+  "profesional": "Subconjunto de una población seleccionado para investigarla. Su tamaño y método de selección determinan hasta dónde pueden generalizarse los resultados; las voluntarias de una comunidad propia rara vez representan al mercado."
+ },
+ {
+  "termino": "Audiolibro",
+  "simple": "Un libro grabado para escucharlo.",
+  "profesional": "Edición sonora de una obra mediante narración grabada o sintetizada, con estructura navegable. Constituye un formato con derechos, identificador y especificaciones técnicas propios que cada distribuidor define."
+ },
+ {
+  "termino": "Narrador",
+  "simple": "La voz que lee el libro en la grabación.",
+  "profesional": "Profesional que interpreta el texto para el audio manteniendo coherencia en voces, pronunciación y ritmo. No debe confundirse con el narrador del relato; el contrato define remuneración, usos de la grabación y de la voz."
+ },
+ {
+  "termino": "Masterización",
+  "simple": "El último ajuste del sonido antes de entregarlo.",
+  "profesional": "Procesamiento final que iguala niveles, tono y picos entre capítulos para cumplir las especificaciones del destino. No repara una mala captura, y los valores exigidos se consultan en la documentación vigente del distribuidor."
+ },
+ {
+  "termino": "Relación señal-ruido",
+  "simple": "Cuánto más fuerte suena la voz que el ruido de fondo.",
+  "profesional": "Diferencia en decibelios entre el nivel de la señal útil y el del ruido. Un valor alto indica grabación limpia; se mejora sobre todo con sala, colocación del micrófono y ganancia correctas."
+ },
+ {
+  "termino": "Acústica",
+  "simple": "Cómo rebota y suena el sonido en una habitación.",
+  "profesional": "Propiedades de un recinto que determinan reflexiones, reverberación y resonancias captadas por el micrófono. Se trata con materiales absorbentes y ubicación; aislar del ruido exterior es un problema distinto."
+ },
+ {
+  "termino": "Pico",
+  "simple": "El punto más fuerte que alcanza un sonido grabado.",
+  "profesional": "Amplitud máxima instantánea de una señal. Si supera el límite del sistema digital se produce saturación difícil de reparar, por lo que se graba con margen y se controla en la masterización."
+ },
+ {
+  "termino": "Interfaz de audio",
+  "simple": "El aparato que conecta el micrófono con la computadora.",
+  "profesional": "Equipo que preamplifica la señal y la convierte entre los dominios analógico y digital, con control de ganancia y monitorización. Se elige según conexiones del micrófono, alimentación necesaria y compatibilidad."
+ },
+ {
+  "termino": "Ficción sonora",
+  "simple": "Una historia contada solo con sonidos, voces y música.",
+  "profesional": "Narración concebida para la escucha que construye acción y espacio con diálogo, narración, música y efectos. El guion debe orientar sin imágenes; la música y los efectos ajenos requieren licencia."
+ },
+ {
+  "termino": "Radioteatro",
+  "simple": "Teatro para escuchar, por radio o grabado.",
+  "profesional": "Dramatización radiofónica interpretada por actores, con efectos y música, heredera de la tradición de emisiones seriadas. Comparte recursos con otras producciones sonoras actuales, distinguiéndose por su raíz teatral y su emisión."
+ },
+ {
+  "termino": "Clonación de voz",
+  "simple": "Imitar con una máquina la voz de una persona real.",
+  "profesional": "Síntesis entrenada o condicionada con grabaciones de alguien para producir habla con sus rasgos. Exige consentimiento expreso y acotado, con usos, duración y pago definidos; la voz puede estar protegida legalmente."
+ },
+ {
+  "termino": "derecho de autor",
+  "simple": "Los derechos que tiene quien crea una obra.",
+  "profesional": "Rama jurídica que protege expresiones originales, no las ideas en sí, desde su creación en los países del sistema internacional habitual. El registro sirve sobre todo como prueba; el alcance depende de la ley aplicable."
+ },
+ {
+  "termino": "derechos morales",
+  "simple": "Derechos a que te reconozcan como autor y a que no deformen tu obra.",
+  "profesional": "Facultades vinculadas a la persona del autor, como paternidad e integridad, distintas de la explotación económica. En muchas legislaciones son irrenunciables e intransferibles; su alcance varía notablemente entre tradiciones jurídicas."
+ },
+ {
+  "termino": "derechos patrimoniales",
+  "simple": "Los derechos a usar la obra y ganar dinero con ella.",
+  "profesional": "Facultades exclusivas de reproducción, distribución, comunicación pública y transformación, transferibles o licenciables y limitadas en el tiempo. Cada uso se autoriza expresamente y está sujeto a las excepciones legales."
+ },
+ {
+  "termino": "cesión",
+  "simple": "Pasarle tus derechos a otra persona.",
+  "profesional": "Transmisión al cesionario de facultades de explotación, en las modalidades, plazo y territorio pactados. Algunas leyes exigen forma escrita y distinguen exclusiva de no exclusiva; el término se usa con sentidos distintos según el país."
+ },
+ {
+  "termino": "licencia",
+  "simple": "Un permiso para usar una obra con ciertas condiciones.",
+  "profesional": "Autorización de uso que no transfiere la titularidad, con alcance, duración, territorio, exclusividad y precio definidos. Se archiva junto al material y se controla su vencimiento antes de reimprimir o reutilizar."
+ },
+ {
+  "termino": "obra por encargo",
+  "simple": "Una obra que haces porque alguien te la pidió.",
+  "profesional": "Creación realizada por comisión, cuyo régimen de autoría y explotación no se deduce del pago. Algunas jurisdicciones atribuyen derechos al comitente en ciertos casos; debe pactarse por escrito antes de empezar."
+ },
+ {
+  "termino": "copyleft",
+  "simple": "Puedes usarlo y cambiarlo, pero debes compartir tus cambios igual.",
+  "profesional": "Estrategia de licenciamiento basada en el derecho de autor que exige que las obras derivadas distribuidas conserven las mismas libertades. No equivale a dominio público: incumplir la condición deja sin autorización al usuario."
+ },
+ {
+  "termino": "Creative Commons",
+  "simple": "Permisos ya redactados para compartir tus obras.",
+  "profesional": "Organización y conjunto de instrumentos públicos, seis licencias principales y una dedicación al dominio público, con textos legales y símbolos normalizados. Solo puede aplicarlos quien tiene los derechos sobre el material."
+ },
+ {
+  "termino": "gestión colectiva",
+  "simple": "Una entidad que cobra por muchos autores y reparte el dinero.",
+  "profesional": "Sistema por el que sociedades autorizadas administran derechos de numerosos titulares, conceden licencias, recaudan y distribuyen según reglas. Cubre usos difíciles de gestionar uno a uno; afiliación y alcance se revisan por país."
+ },
+ {
+  "termino": "datos personales",
+  "simple": "Información que sirve para saber quién es una persona.",
+  "profesional": "Cualquier información sobre una persona identificada o identificable, directa o indirectamente. Su tratamiento requiere base legítima, finalidad definida, seguridad y atención a los derechos del titular, según la normativa aplicable."
+ },
+ {
+  "termino": "difamación",
+  "simple": "Decir algo falso que mancha la reputación de alguien.",
+  "profesional": "Comunicación a terceros que lesiona el honor de una persona identificable mediante imputaciones. Sus elementos y sanciones, y si se exige falsedad, varían entre países; los pasajes de riesgo requieren revisión legal."
+ },
+ {
+  "termino": "Costo fijo",
+  "simple": "Un gasto que es igual imprimas pocos o muchos libros.",
+  "profesional": "Coste que no varía con las unidades dentro de un rango, como edición, diseño o maquetación de un título. Se recupera con las ventas, por lo que pesa más en tiradas cortas."
+ },
+ {
+  "termino": "Costo variable",
+  "simple": "Un gasto que sube con cada libro que produces.",
+  "profesional": "Coste proporcional a las unidades, como papel, impresión por ejemplar o regalías por venta. Junto con el precio y el descuento determina el margen que cada unidad aporta a cubrir los fijos."
+ },
+ {
+  "termino": "Precio de tapa",
+  "simple": "El precio que aparece para quien compra el libro.",
+  "profesional": "Precio de venta al público sugerido o fijado por el editor, sobre el que suelen calcularse descuentos comerciales y a veces regalías. Si es vinculante depende de la legislación de cada mercado."
+ },
+ {
+  "termino": "Punto de equilibrio",
+  "simple": "Cuántos libros hay que vender para no perder dinero.",
+  "profesional": "Volumen en que los ingresos netos cubren costes fijos y variables; se calcula dividiendo los fijos entre el margen unitario. Es un umbral, no un objetivo, y depende de los supuestos de precio y descuento."
+ },
+ {
+  "termino": "Consignación",
+  "simple": "Dejar libros en una tienda y cobrar solo los que venda.",
+  "profesional": "Entrega de mercancía cuya propiedad conserva el proveedor hasta la venta, con liquidaciones periódicas. Requiere control de existencias, plazos, responsabilidad por daños y devoluciones pactados por escrito."
+ },
+ {
+  "termino": "KPI",
+  "simple": "Un número que muestra cómo va algo importante del trabajo.",
+  "profesional": "Indicador clave de desempeño ligado a un objetivo, con definición, fuente, frecuencia, meta y responsable. Solo merece ese nombre si orienta decisiones; acumular métricas sin acción dispersa la atención."
+ },
+ {
+  "termino": "Fe de erratas",
+  "simple": "La lista de errores corregidos de un libro ya publicado.",
+  "profesional": "Nota que identifica página, texto erróneo y lectura correcta, insertada, publicada en línea o incorporada en reimpresiones. Se usa según la gravedad del error; algunos exigen además retirar o reemplazar ejemplares."
+ },
+ {
+  "termino": "Rotación de inventario",
+  "simple": "Cada cuánto se vende y se repone lo que hay en bodega.",
+  "profesional": "Relación entre las ventas o su coste y el inventario medio de un periodo. Una rotación baja señala capital inmovilizado; se compara dentro de líneas semejantes y sin confundir novedades con fondo."
+ },
+ {
+  "termino": "Mandato",
+  "simple": "Lo que se espera que logre alguien en su puesto.",
+  "profesional": "Definición escrita de propósito, responsabilidades, resultados esperados, autoridad de decisión y límites de un cargo. Permite evaluar con justicia y evitar solapamientos; se revisa cuando cambian las funciones o la organización."
+ },
+ {
+  "termino": "Comité editorial",
+  "simple": "El grupo que decide qué libros publicar.",
+  "profesional": "Órgano que evalúa propuestas con informes, presupuesto y encaje de catálogo y resuelve sobre su contratación. Funciona con criterios, quórum, registro de decisiones y declaración de conflictos de interés."
+ },
+ {
+  "termino": "Control de gestión",
+  "simple": "Comparar lo planeado con lo que pasó para corregir a tiempo.",
+  "profesional": "Ciclo de planificación, medición, análisis de diferencias y acciones correctivas sobre recursos y resultados. En una editorial se sigue por título, colección y periodo, con responsables para cada ajuste."
+ },
+ {
+  "termino": "Desviación",
+  "simple": "La diferencia entre lo que se esperaba y lo que ocurrió.",
+  "profesional": "Brecha cuantificada entre presupuesto, plazo o meta y su valor observado. Se analiza por causa, como precio, volumen o proceso, y se actúa cuando supera el umbral acordado, sea favorable o desfavorable."
+ },
+ {
+  "termino": "Capacidad",
+  "simple": "Cuánto trabajo puede hacer un equipo en cierto tiempo.",
+  "profesional": "Volumen realizable con las personas, horas, competencias y herramientas disponibles, descontando ausencias, coordinación e imprevistos. Se contrasta con la cartera antes de comprometer fechas, en lugar de suponer dedicación completa."
+ },
+ {
+  "termino": "Cuello de botella",
+  "simple": "El paso que va más lento y frena a todos.",
+  "profesional": "Recurso o fase cuya capacidad es inferior a la demanda y determina el rendimiento del conjunto. Mejorar otras etapas solo acumula pendientes; primero se protege y amplía la restricción."
+ },
+ {
+  "termino": "Onboarding",
+  "simple": "Ayudar a una persona nueva a adaptarse al equipo.",
+  "profesional": "Plan de integración con accesos, contexto, procesos, expectativas, acompañamiento y revisiones en los primeros meses. Reduce errores y tiempo hasta la autonomía; no se limita a trámites del primer día."
+ },
+ {
+  "termino": "Tablero directivo",
+  "simple": "Una pantalla u hoja con pocos números para que la dirección decida.",
+  "profesional": "Cuadro sintético de indicadores ligados a objetivos, con tendencia, meta y comentario de desviaciones. Se diseña para las decisiones de quien lo usa y remite al detalle cuando hace falta."
+ },
+ {
+  "termino": "Gobernanza de datos",
+  "simple": "Reglas sobre quién cuida los datos y quién puede verlos.",
+  "profesional": "Marco de responsabilidades, definiciones, calidad, seguridad, acceso, conservación y cambios de los datos de una organización. Asigna un responsable a cada conjunto y alinea los usos con las obligaciones legales."
+ },
+ {
+  "termino": "Continuidad",
+  "simple": "Que el trabajo siga aunque falte alguien importante.",
+  "profesional": "Preparación para mantener funciones críticas ante ausencias o incidentes, mediante documentación, suplencias, accesos compartidos de forma segura y pruebas. El riesgo mayor aparece cuando solo una persona sabe hacer algo."
+ },
+ {
+  "termino": "distribuidor",
+  "simple": "La empresa que lleva los libros de las editoriales a las librerías.",
+  "profesional": "Intermediario que asume almacenaje, fuerza comercial, facturación, envíos y devoluciones de sellos a cambio de un descuento o comisión. El contrato define territorio, exclusividad, plazos de pago e informes."
+ },
+ {
+  "termino": "mayorista",
+  "simple": "Una empresa que compra muchos libros y los revende a tiendas.",
+  "profesional": "Intermediario que adquiere existencias por cuenta propia y suministra a minoristas o instituciones, a menudo con servicio rápido. Se diferencia de quien representa comercialmente un fondo sin comprarlo, aunque los roles varían por mercado."
+ },
+ {
+  "termino": "devolución",
+  "simple": "Libros no vendidos que regresan a la editorial.",
+  "profesional": "Retorno de ejemplares según condiciones comerciales pactadas, que reduce las ventas netas y afecta regalías y caja. Se presupuesta una reserva y se revisa el estado físico antes de reintegrarlos al inventario."
+ },
+ {
+  "termino": "descuento comercial",
+  "simple": "La rebaja que se le hace a quien vende el libro.",
+  "profesional": "Porcentaje sobre el precio de venta al público que retiene el canal o distribuidor como margen. Varía según cliente, volumen y condición de devolución; determina el ingreso neto del editor."
+ },
+ {
+  "termino": "precio fijo",
+  "simple": "Cuando el precio de un libro es el mismo en todas partes por norma.",
+  "profesional": "Sistema legal o acuerdo autorizado por el que el editor o importador establece el precio al público con márgenes de rebaja limitados. Existe en algunos países y no en otros; se consulta la norma vigente."
+ },
+ {
+  "termino": "cobertura de stock",
+  "simple": "Para cuánto tiempo alcanzan los libros que quedan.",
+  "profesional": "Relación entre existencias disponibles y ritmo de venta previsto, expresada en semanas o meses. Se compara con el plazo de reimpresión para decidir a tiempo, considerando estacionalidad y campañas."
+ },
+ {
+  "termino": "reimpresión",
+  "simple": "Volver a imprimir un libro porque se acabaron los ejemplares.",
+  "profesional": "Producción adicional de una edición existente, con posibles correcciones menores que no cambian su identidad. Se decide según demanda, existencias, devoluciones esperadas y coste unitario, y se deja constancia en los créditos."
+ },
+ {
+  "termino": "marketplace",
+  "simple": "Una tienda en internet donde venden muchos vendedores.",
+  "profesional": "Plataforma que intermedia entre vendedores y compradores, gestiona el catálogo y cobra comisiones o tarifas. El vendedor revisa condiciones, responsabilidades de envío y atención, control del precio y propiedad de los datos."
+ },
+ {
+  "termino": "compra pública",
+  "simple": "Cuando el Estado compra cosas siguiendo reglas fijas.",
+  "profesional": "Contratación de bienes o servicios por entidades públicas mediante procedimientos regulados, como licitaciones o convenios marco. Exige requisitos, plazos y documentación formales; en libros suele involucrar bibliotecas y programas educativos."
+ },
+ {
+  "termino": "venta firme",
+  "simple": "Vender libros que no se pueden devolver.",
+  "profesional": "Condición en la que la propiedad y el riesgo pasan al comprador, sin derecho a retorno salvo defecto u otra excepción pactada. Suele compensarse con mayor descuento y reduce la incertidumbre del editor."
+ },
+ {
+  "termino": "Posicionamiento",
+  "simple": "Cómo quieres que el lector vea tu libro frente a otros.",
+  "profesional": "Definición del público, la categoría, la propuesta diferencial y los referentes de un título. Alinea cubierta, descripción, precio y canales; debe sostenerse en el contenido y no en promesas que decepcionen."
+ },
+ {
+  "termino": "Dossier de prensa",
+  "simple": "Una carpeta con todo lo que un periodista necesita sobre tu libro.",
+  "profesional": "Paquete con nota, ficha técnica, biografía, imágenes con créditos, fragmentos autorizados y contacto. Facilita la cobertura y evita errores; se mantiene actualizado y accesible en una dirección estable."
+ },
+ {
+  "termino": "Nota de prensa",
+  "simple": "Un texto corto para avisar a los medios de que sale un libro.",
+  "profesional": "Comunicación de interés periodístico con titular, datos esenciales, contexto, cita atribuible y contacto. Se envía a periodistas pertinentes; el tono informativo y la comprobación de fechas y precios son imprescindibles."
+ },
+ {
+  "termino": "Lector previo",
+  "simple": "Alguien que recibe el libro antes de que salga y opina.",
+  "profesional": "Destinatario de un ejemplar adelantado para generar opiniones, frases de apoyo o conversación en el lanzamiento. Las reseñas deben ser libres y declarar que se recibió el ejemplar cuando las normas lo exijan."
+ },
+ {
+  "termino": "ARC",
+  "simple": "Una copia adelantada del libro, antes de publicarlo.",
+  "profesional": "Sigla de la expresión inglesa para copia de lectura anticipada, normalmente sin corrección final, distribuida a prensa, libreros y reseñistas. Se rotula como provisional y se planifica con antelación suficiente para leer."
+ },
+ {
+  "termino": "SEO",
+  "simple": "Trucos legítimos para que tu página aparezca cuando alguien busca.",
+  "profesional": "Optimización del contenido, la estructura técnica y los enlaces para mejorar la visibilidad orgánica en buscadores. Parte de responder bien lo que el público consulta; ninguna práctica garantiza posiciones, pues los criterios cambian."
+ },
+ {
+  "termino": "Boletín por correo",
+  "simple": "Un correo que mandas cada tanto a quienes quisieron recibirlo.",
+  "profesional": "Canal propio de comunicación por correo electrónico con lista consentida, baja visible y contenidos de valor. Se evalúa por respuestas, clics y bajas; las aperturas son una señal poco fiable."
+ },
+ {
+  "termino": "Preventa",
+  "simple": "Vender un libro antes de que salga.",
+  "profesional": "Periodo en que se admiten pedidos anticipados, útil para medir interés y concentrar ventas del lanzamiento. Exige metadatos completos, fecha realista y capacidad de entregar; retrasos repetidos tienen costes en canales y lectores."
+ },
+ {
+  "termino": "Segmentación",
+  "simple": "Elegir a qué personas les muestras un anuncio.",
+  "profesional": "División de la audiencia en grupos según intereses, comportamiento, ubicación u otros criterios para dirigir mensajes. Se respetan privacidad y políticas de cada plataforma, evitando categorías sensibles, y se comparan resultados."
+ },
+ {
+  "termino": "Costo por venta",
+  "simple": "Cuánto gastas en publicidad por cada libro vendido.",
+  "profesional": "Inversión publicitaria dividida entre ventas atribuidas según un modelo de medición. Se compara con el margen por ejemplar, no con el precio; la atribución es imperfecta y puede contar ventas que habrían ocurrido igual."
+ },
+ {
+  "termino": "Marketing de fondo",
+  "simple": "Hacer que se sigan vendiendo los libros que ya tienen tiempo.",
+  "profesional": "Programa de reactivación del catálogo mediante actualización de metadatos, efemérides, precios, nuevas cubiertas o vínculos entre títulos. Requiere elegir cuáles tienen potencial y medir el efecto sobre ventas y existencias."
+ },
+ {
+  "termino": "Mediador",
+  "simple": "Quien recomienda libros a otros, como un docente o un librero.",
+  "profesional": "Figura que selecciona, prescribe o facilita el acceso entre obra y lector: docentes, bibliotecarios, libreros, familias. Se le ofrecen materiales útiles para su contexto, respetando su criterio y sus tiempos."
+ },
+ {
+  "termino": "tipo móvil",
+  "simple": "Las letras de metal que se ordenaban para imprimir.",
+  "profesional": "Carácter fundido individualmente que se compone, imprime y vuelve a distribuir para otro trabajo. Su uso, desarrollado antes en Asia y extendido en Europa con Gutenberg, abarató la reproducción y favoreció la uniformidad textual."
+ },
+ {
+  "termino": "colección editorial",
+  "simple": "Una familia de libros con el mismo aire y el mismo nombre.",
+  "profesional": "Programa de publicación bajo un título común con criterio intelectual y diseño reconocibles. En historia del libro explica la formación de públicos y cánones: qué se incluyó, a qué precio y para quién."
+ },
+ {
+  "termino": "folletín",
+  "simple": "Una novela que salía por capítulos en el periódico.",
+  "profesional": "Narración publicada por entregas, habitualmente al pie de la página de los diarios desde el siglo diecinueve. La serialidad condicionó la estructura, con intriga al final de cada entrega y respuesta a los lectores."
+ },
+ {
+  "termino": "índice de libros prohibidos",
+  "simple": "Una lista de libros que la Iglesia prohibía leer.",
+  "profesional": "Catálogo de obras y autores vetados por la autoridad eclesiástica católica, publicado y actualizado durante siglos hasta su supresión en el siglo veinte. Es fuente clave para estudiar censura y circulación clandestina."
+ },
+ {
+  "termino": "privilegio de impresión",
+  "simple": "Un permiso oficial para ser el único que imprimía un libro por un tiempo.",
+  "profesional": "Concesión temporal de la autoridad a un impresor, librero o autor para imprimir o vender una obra en su jurisdicción. Antecede al derecho de autor moderno, aunque protegía sobre todo la inversión y el control."
+ },
+ {
+  "termino": "bolsillo",
+  "simple": "Libros pequeños y baratos, fáciles de llevar.",
+  "profesional": "Edición de formato reducido, materiales económicos y tiradas amplias, a menudo de obras ya publicadas en otro formato. Su historia se vincula con la ampliación del público y con nuevos puntos de venta."
+ },
+ {
+  "termino": "indicador",
+  "simple": "Un número que sirve para seguir cómo va algo.",
+  "profesional": "Medida calculada con una fórmula, fuente y periodo definidos para describir o comparar un aspecto. Antes de usarlo se acuerda qué incluye; dos equipos con definiciones distintas obtienen cifras incomparables."
+ },
+ {
+  "termino": "venta neta",
+  "simple": "Lo vendido menos lo que devolvieron.",
+  "profesional": "Importe o unidades vendidos descontando devoluciones y, según la política, rebajas y anulaciones. Es la base habitual para analizar ingresos y liquidar regalías, por lo que el contrato debe precisar su cálculo."
+ },
+ {
+  "termino": "elasticidad de precio",
+  "simple": "Cuánto cambia lo que se vende cuando subes o bajas el precio.",
+  "profesional": "Variación porcentual de la cantidad demandada ante una variación porcentual del precio. Estimarla requiere datos que aíslen otros factores como campañas o temporada; no es una constante del libro ni del mercado."
+ },
+ {
+  "termino": "correlación",
+  "simple": "Dos cosas que cambian a la vez, sin que una cause la otra necesariamente.",
+  "profesional": "Asociación estadística entre variables, medible en dirección e intensidad. Puede deberse a azar, causalidad inversa o un tercer factor; atribuir causa exige diseño experimental u otra estrategia de identificación."
+ },
+ {
+  "termino": "prueba A/B",
+  "simple": "Probar dos versiones para ver cuál funciona mejor.",
+  "profesional": "Experimento que asigna al azar usuarios comparables a dos variantes que difieren en un aspecto, con métrica y tamaño de muestra decididos antes. Detenerlo al ver un resultado favorable distorsiona las conclusiones."
+ },
+ {
+  "termino": "panel de control",
+  "simple": "Una pantalla con los números más importantes juntos.",
+  "profesional": "Interfaz que visualiza indicadores seleccionados, con contexto, periodo, comparación y fecha de actualización. Se valida contra las fuentes y se diseña según decisiones concretas; más gráficos no implican mejor control."
+ },
+ {
+  "termino": "minimización de datos",
+  "simple": "Pedir solo los datos personales que de verdad necesitas.",
+  "profesional": "Principio de protección de datos que limita recogida, acceso y conservación a lo adecuado y necesario para una finalidad declarada. Se aplica al diseñar formularios y análisis, y reduce el daño ante una filtración."
+ },
+ {
+  "termino": "crítica literaria",
+  "simple": "Analizar una obra y decir con razones qué vale.",
+  "profesional": "Actividad que examina un texto en su forma, sentido y contexto y formula juicios argumentados. Se ejerce en la academia y la prensa; el gusto personal es punto de partida, no argumento suficiente."
+ },
+ {
+  "termino": "teoría literaria",
+  "simple": "Las ideas y escuelas que proponen formas de estudiar la literatura.",
+  "profesional": "Reflexión sobre qué es la literatura, cómo significa y cómo analizarla, organizada en corrientes con supuestos propios. Funciona como caja de herramientas: cada enfoque ilumina unas preguntas y deja otras fuera."
+ },
+ {
+  "termino": "formalismo",
+  "simple": "Estudiar cómo está hecho el texto para entender su efecto.",
+  "profesional": "Corriente surgida sobre todo en Rusia a comienzos del siglo veinte que centra el análisis en los procedimientos que vuelven literario un texto, como el extrañamiento, antes que en biografía o contexto."
+ },
+ {
+  "termino": "estructuralismo",
+  "simple": "Buscar el esqueleto de relaciones que organiza los textos.",
+  "profesional": "Enfoque inspirado en la lingüística que explica los textos como sistemas de elementos definidos por sus relaciones y oposiciones. Permite comparar relatos y géneros; se le critica descuidar historia y lector."
+ },
+ {
+  "termino": "narratología",
+  "simple": "El estudio de cómo están armadas las historias.",
+  "profesional": "Disciplina que analiza las categorías del relato, distinguiendo entre la historia contada y el discurso que la cuenta: orden, duración, frecuencia, voz y perspectiva. Aporta un vocabulario preciso para diagnosticar manuscritos."
+ },
+ {
+  "termino": "focalización",
+  "simple": "Desde los ojos de quién se ve lo que se cuenta.",
+  "profesional": "Regulación de la información narrativa según la perspectiva que percibe, distinta de la voz que narra. Puede ser externa, interna a un personaje o sin restricción; sus cambios deben ser controlados."
+ },
+ {
+  "termino": "estilometría",
+  "simple": "Contar rasgos del lenguaje para comparar cómo escriben distintos autores.",
+  "profesional": "Método cuantitativo que mide frecuencias de palabras, estructuras u otros rasgos para describir estilos o apoyar atribuciones. Sus resultados son probabilísticos y dependen del corpus de comparación, del género y de la extensión."
+ },
+ {
+  "termino": "hermenéutica",
+  "simple": "El estudio de cómo interpretamos los textos.",
+  "profesional": "Tradición filosófica y metodológica sobre las condiciones de la comprensión, desde la exégesis de textos sagrados y jurídicos. Subraya que se interpreta desde un horizonte histórico y en un movimiento entre partes y todo."
+ },
+ {
+  "termino": "adaptación",
+  "simple": "Llevar una historia a otra forma, como de libro a película.",
+  "profesional": "Reelaboración de una obra en un medio, género o público distinto, que selecciona y transforma según las posibilidades del destino. Si la fuente está protegida, requiere autorización del titular antes de explotarla."
+ },
+ {
+  "termino": "núcleo dramático",
+  "simple": "El problema central sin el cual la historia ya no sería la misma.",
+  "profesional": "Conjunto mínimo de conflicto, deseo y relaciones que define la identidad de un relato. Al adaptar, se determina primero para decidir qué puede cortarse, fusionarse o cambiarse sin perder la historia."
+ },
+ {
+  "termino": "biblia",
+  "simple": "El documento maestro de una serie: mundo, personajes y reglas.",
+  "profesional": "Documento de referencia y presentación que describe premisa, universo, personajes, tono, arcos y episodios posibles. Sirve para vender el proyecto y para mantener la coherencia entre guionistas y temporadas."
+ },
+ {
+  "termino": "piloto",
+  "simple": "El primer capítulo de una serie, que muestra de qué va.",
+  "profesional": "Episodio inaugural, escrito o producido, que presenta mundo, personajes, conflicto y motor de la serie. Se usa para evaluar su viabilidad antes de encargar más; debe prometer continuidad, no solo resolver."
+ },
+ {
+  "termino": "transmedia",
+  "simple": "Una historia repartida en varios medios, cada uno con su parte.",
+  "profesional": "Estrategia narrativa en que distintas plataformas aportan contenidos complementarios a un mismo universo, con entradas comprensibles por sí mismas. Se distingue de adaptar la misma historia; exige coordinar continuidad y derechos."
+ },
+ {
+  "termino": "opción",
+  "simple": "Pagar para tener un tiempo el derecho a desarrollar una obra antes de comprarla.",
+  "profesional": "Contrato que reserva en exclusiva, durante un plazo y a cambio de una prima, la facultad de adquirir derechos de adaptación en condiciones preestablecidas. Si no se ejerce, los derechos quedan libres según lo pactado."
+ },
+ {
+  "termino": "novelización",
+  "simple": "Un libro hecho a partir de una película, serie o juego.",
+  "profesional": "Narración en prosa que adapta una obra audiovisual, lúdica u otra, bajo licencia del titular. Suele escribirse por encargo con materiales previos, aprobaciones y plazos ligados al lanzamiento de la fuente."
+ },
+ {
+  "termino": "logline",
+  "simple": "La historia contada en una o dos frases.",
+  "profesional": "Formulación breve para presentar un proyecto, con protagonista, detonante, objetivo, obstáculo y aquello que lo singulariza. Vende el conflicto sin explicar la trama; se distingue del lema publicitario."
+ },
+ {
+  "termino": "storyboard",
+  "simple": "Dibujos en orden que muestran cómo se filmará una escena.",
+  "profesional": "Representación visual secuencial de encuadres, movimientos y continuidad, usada en preproducción de cine, animación y videojuegos. Permite coordinar equipos y detectar problemas antes de rodar; no requiere acabado artístico."
+ },
+ {
+  "termino": "Guion",
+  "simple": "El texto que dice qué se ve y se oye para filmar o representar.",
+  "profesional": "Documento que organiza escenas, acciones y diálogos en un formato convencional que permite planificar y producir. Se escribe lo perceptible; está sujeto a revisiones que se identifican para que todos usen la vigente."
+ },
+ {
+  "termino": "Showrunner",
+  "simple": "La persona que manda en lo creativo y la producción de una serie.",
+  "profesional": "Responsable máximo de una serie, habitualmente guionista y productor ejecutivo, que dirige la sala de guion y vela por la coherencia creativa hasta la entrega. Su alcance depende del contrato y la industria."
+ },
+ {
+  "termino": "Acotación",
+  "simple": "Lo que el guion indica que se hace o se oye, fuera del diálogo.",
+  "profesional": "Indicación didascálica sobre acción, gesto, tono, movimiento o sonido, diferenciada tipográficamente del parlamento. Se redacta breve y filmable o representable, sin imponer innecesariamente decisiones de dirección e interpretación."
+ },
+ {
+  "termino": "Agencia",
+  "simple": "Cuánto cambian de verdad las cosas según lo que tú decides al jugar.",
+  "profesional": "Capacidad percibida y efectiva de actuar con intención y ver consecuencias significativas en una obra interactiva. No depende del número de opciones, sino de que sean comprensibles y sus efectos, apreciables."
+ },
+ {
+  "termino": "Diseño narrativo",
+  "simple": "Juntar la historia con las reglas y el juego.",
+  "profesional": "Disciplina que planifica cómo la experiencia interactiva transmite historia mediante mecánicas, espacios, diálogos, misiones y decisiones. Coordina guion y diseño de juego, y prevé ramificaciones, estados y producción."
+ },
+ {
+  "termino": "Puesta en escena",
+  "simple": "Cómo se organiza todo lo que se ve y oye en una escena.",
+  "profesional": "Disposición de intérpretes, escenografía, vestuario, luz, sonido y movimiento bajo una concepción de dirección. Traduce el texto en experiencia espacial y temporal, en teatro y en el audiovisual."
+ },
+ {
+  "termino": "Decupaje",
+  "simple": "Dividir una escena en las tomas que se van a filmar.",
+  "profesional": "Planificación por planos de cada escena, con encuadre, ángulo, óptica, movimiento y orden previsto. Orienta el plan de rodaje y el montaje, y se ajusta a localización y tiempo disponibles."
+ },
+ {
+  "termino": "Desglose",
+  "simple": "La lista de todo lo que hace falta para filmar cada escena.",
+  "profesional": "Análisis del guion que identifica por escena intérpretes, locaciones, utilería, vestuario, efectos, vehículos y otros requisitos. Es la base del plan de rodaje y del presupuesto, y se actualiza con cada revisión."
+ },
+ {
+  "termino": "Hoja de llamado",
+  "simple": "La hoja diaria que dice a qué hora y dónde va cada persona.",
+  "profesional": "Documento operativo de cada jornada con escenas, horarios de citación, locación, contactos, traslados, meteorología e indicaciones de seguridad. Se distribuye con antelación y protege los datos personales que incluye."
+ },
+ {
+  "termino": "Producción ejecutiva",
+  "simple": "Quien consigue el dinero y responde por el proyecto.",
+  "profesional": "Función de alto nivel que aporta o articula financiación, alianzas y supervisión estratégica de una producción. El crédito tiene alcances muy distintos según país y formato, por lo que las responsabilidades se pactan."
+ },
+ {
+  "termino": "Coproducción",
+  "simple": "Varias productoras que hacen juntas una obra y comparten costos y derechos.",
+  "profesional": "Asociación contractual que distribuye aportes, gastos, control, propiedad, territorios e ingresos. Entre países puede acogerse a acuerdos oficiales que dan acceso a beneficios, sujetos a requisitos que deben verificarse."
+ },
+ {
+  "termino": "Contingencia",
+  "simple": "Dinero apartado para imprevistos.",
+  "profesional": "Partida presupuestaria destinada a riesgos no asignables de antemano, calculada según la incertidumbre del proyecto. Su uso requiere aprobación y registro; no sirve para encubrir ampliaciones de alcance ya conocidas."
+ },
+ {
+  "termino": "Sincronización",
+  "simple": "El permiso para poner una canción en un video o película.",
+  "profesional": "Autorización para fijar una obra musical en relación temporal con imágenes, negociada con los titulares de la composición. Usar una grabación existente exige además permiso sobre esa fijación sonora."
+ },
+ {
+  "termino": "Audiodescripción",
+  "simple": "Una voz que cuenta lo que se ve para quien no puede verlo.",
+  "profesional": "Servicio de accesibilidad que inserta en los silencios descripciones de acciones, personajes, escenarios y textos visibles relevantes. Requiere guion propio, locución y mezcla, y conviene consultar a usuarios ciegos."
+ },
+ {
+  "termino": "Bloqueo de imagen",
+  "simple": "Cuando ya no se cambia el montaje de la imagen.",
+  "profesional": "Hito de posproducción en que la duración y los cortes quedan aprobados para que sonido, música, color y efectos trabajen sobre una referencia estable. Reabrirlo implica reconformar materiales y suele tener coste."
+ },
+ {
+  "termino": "Currículo",
+  "simple": "El plan de lo que se enseña y cómo se comprueba que se aprendió.",
+  "profesional": "Propuesta formativa que articula objetivos, contenidos, metodología y evaluación de una etapa o programa, a menudo regulada. En edición educativa determina alcance y secuencia; se trabaja con la versión oficial vigente."
+ },
+ {
+  "termino": "Alineación curricular",
+  "simple": "Que lo que se quiere enseñar, lo que se hace y lo que se evalúa coincidan.",
+  "profesional": "Principio de diseño por el que cada objetivo tiene contenidos y actividades que permiten lograrlo y una evaluación que lo mide. Se comprueba con una matriz que revela objetivos sin práctica o ítems sin propósito."
+ },
+ {
+  "termino": "Guía docente",
+  "simple": "El libro o guía que ayuda al profesor a usar el material.",
+  "profesional": "Documento para docentes con intenciones, secuencia, orientaciones, soluciones, adaptaciones y criterios de evaluación. Debe corresponder exactamente con la versión del material del alumnado y apoyar, sin sustituir, el juicio profesional."
+ },
+ {
+  "termino": "Lectura fácil",
+  "simple": "Textos escritos muy claros para que más gente los entienda.",
+  "profesional": "Metodología de redacción, diseño y validación dirigida a personas con dificultades de comprensión, con pautas específicas. A diferencia del lenguaje claro general, incluye comprobación con lectores del público destinatario."
+ },
+ {
+  "termino": "Dato crítico",
+  "simple": "Un dato que, si está mal, puede hacer daño o arruinar el libro.",
+  "profesional": "Información de alto riesgo, como dosis, procedimientos de seguridad, cifras legales o identidades, cuya inexactitud tiene consecuencias graves. Se marca y recibe verificación independiente por alguien competente, con registro."
+ },
+ {
+  "termino": "Edición consolidada",
+  "simple": "Una ley con todos sus cambios ya puestos en un solo texto.",
+  "profesional": "Versión que incorpora en el articulado las modificaciones y derogaciones hasta una fecha. Suele tener valor informativo y no sustituir a la publicación oficial; se indica la fecha de actualización y la fuente."
+ },
+ {
+  "termino": "Toponimia",
+  "simple": "Los nombres de los lugares y su estudio.",
+  "profesional": "Disciplina onomástica y repertorio de topónimos de una zona. En edición se fija la forma usada de cada lugar según fuentes oficiales y uso asentado en la lengua, con coherencia en texto, mapas e índices."
+ },
+ {
+  "termino": "Microestructura",
+  "simple": "Cómo está armada cada entrada de un diccionario o enciclopedia.",
+  "profesional": "Estructura interna normalizada de los artículos de una obra de referencia: lema, datos gramaticales o identificativos, definiciones, ejemplos y remisiones. Se especifica en una plantilla que garantiza consistencia entre redactores."
+ },
+ {
+  "termino": "Macroestructura",
+  "simple": "Cómo se organiza toda la obra de consulta.",
+  "profesional": "Arquitectura general de un diccionario o enciclopedia: criterios de selección y orden de entradas, partes preliminares, anexos y sistema de remisiones. Se decide antes de redactar y gobierna el alcance del proyecto."
+ },
+ {
+  "termino": "Diseño universal",
+  "simple": "Diseñar pensando en que lo use la mayor cantidad de personas.",
+  "profesional": "Enfoque que incorpora desde el inicio la diversidad de capacidades y contextos mediante principios de uso equitativo y flexible. No elimina la necesidad de tecnologías de apoyo ni de ajustes individuales."
+ },
+ {
+  "termino": "Fecha de corte",
+  "simple": "La fecha hasta la que la información está al día.",
+  "profesional": "Momento límite de incorporación de datos y cambios, declarado en la obra. Permite al lector juzgar la vigencia y al equipo cerrar la verificación; es esencial en materias normativas, técnicas o comerciales."
+ },
+ {
+  "termino": "Ética editorial",
+  "simple": "Publicar con responsabilidad, cuidando a las personas afectadas.",
+  "profesional": "Criterios y procedimientos para decidir sobre veracidad, atribución, consentimiento, representación, conflictos y correcciones. Se aplica con casos concretos y responsables definidos, y va más allá del mero cumplimiento legal."
+ },
+ {
+  "termino": "Conflicto de interés",
+  "simple": "Cuando algo que te conviene puede torcer tu juicio.",
+  "profesional": "Situación en que vínculos económicos, personales o profesionales pueden influir, o parecer influir, en una decisión. No implica mala conducta por sí misma; se declara y se gestiona, incluso apartándose."
+ },
+ {
+  "termino": "Autoría fantasma",
+  "simple": "Escribir un libro que firmará otra persona.",
+  "profesional": "Redacción por encargo sin crédito público de autoría, habitual en memorias y libros profesionales. El contrato fija confidencialidad, derechos y aprobación; en trabajos científicos, ocultar autores se considera una falta."
+ },
+ {
+  "termino": "Lector sensible",
+  "simple": "Alguien que revisa si el texto trata mal o de forma falsa a un grupo.",
+  "profesional": "Asesor con conocimiento vivido o experto que señala estereotipos, errores y efectos de la representación. Ofrece observaciones, no veto ni certificación; una sola persona no habla por todo un colectivo."
+ },
+ {
+  "termino": "Autocensura",
+  "simple": "Callarte algo por miedo y no porque creas que debe quitarse.",
+  "profesional": "Restricción que autor o editor se imponen ante presiones previstas, legales, comerciales, políticas o sociales. Se distingue de la decisión editorial razonada porque no resiste explicar abiertamente sus motivos."
+ },
+ {
+  "termino": "Bibliodiversidad",
+  "simple": "Que haya muchos tipos de libros, voces y editoriales.",
+  "profesional": "Diversidad efectiva de autorías, títulos, lenguas, sellos y puntos de acceso en un ecosistema del libro. No basta contar novedades: importa qué circula, se ve y permanece disponible."
+ },
+ {
+  "termino": "Extractivismo cultural",
+  "simple": "Tomar cosas de la cultura de una comunidad sin reconocerla ni compartir beneficios.",
+  "profesional": "Apropiación de conocimientos, relatos o diseños colectivos en relación desigual, sin consentimiento, atribución ni retorno. Puede ser problemática aunque sea legal; se previene con acuerdos con la comunidad y participación real."
+ },
+ {
+  "termino": "Política institucional",
+  "simple": "El documento con las reglas de una organización y quién responde.",
+  "profesional": "Norma interna aprobada que declara alcance, principios, procedimientos, responsables, vías de reclamo y fecha de revisión. Sirve si se conoce y se aplica de forma consistente, no solo si existe."
+ },
+ {
+  "termino": "competencia",
+  "simple": "Saber hacer algo bien y poder demostrarlo.",
+  "profesional": "Integración observable de conocimientos, habilidades y criterio para resolver tareas en contexto con un nivel definido de calidad y autonomía. Se infiere a partir de desempeños y productos, no de declaraciones."
+ },
+ {
+  "termino": "rúbrica",
+  "simple": "Una tabla que dice qué se evalúa y qué es hacerlo bien.",
+  "profesional": "Instrumento con criterios, niveles de desempeño y descripciones observables para valorar un trabajo de forma consistente. Se comparte antes de la tarea y se calibra entre evaluadores con ejemplos."
+ },
+ {
+  "termino": "evidencia",
+  "simple": "Algo que muestra que de verdad sabes hacer lo que dices.",
+  "profesional": "Producto, registro u observación pertinente, auténtico y fechado que sustenta un juicio sobre una competencia. Indica contexto y contribución propia; un certificado de asistencia no demuestra desempeño."
+ },
+ {
+  "termino": "autoevaluación",
+  "simple": "Revisar tu propio trabajo y ver cómo te fue.",
+  "profesional": "Juicio del aprendiz sobre su desempeño a partir de criterios explícitos y evidencia, con decisiones de mejora. Gana fiabilidad al contrastarse con la valoración de otros y con ejemplos de referencia."
+ },
+ {
+  "termino": "coevaluación",
+  "simple": "Cuando compañeros evalúan los trabajos entre sí.",
+  "profesional": "Valoración recíproca entre pares mediante criterios acordados, con comentarios específicos y respetuosos. Desarrolla el juicio de quien evalúa y de quien recibe; requiere entrenamiento y no sustituye siempre la evaluación experta."
+ },
+ {
+  "termino": "descriptor",
+  "simple": "La frase que explica qué se ve cuando alguien está en cierto nivel.",
+  "profesional": "Enunciado que especifica, con acciones y rasgos verificables, el desempeño propio de un nivel en un criterio. Debe distinguir niveles contiguos sin depender de adjetivos vagos como bueno o regular."
+ },
+ {
+  "termino": "mejora continua",
+  "simple": "Aprender de cada vez para hacerlo mejor la siguiente.",
+  "profesional": "Ciclo sistemático de planificar, ejecutar, comprobar y ajustar procesos a partir de evidencia. Los cambios se prueban en pequeño, se asignan responsables y se verifica su efecto antes de estandarizarlos."
+ },
+ {
+  "termino": "simulador",
+  "simple": "Un ejercicio de práctica con situaciones inventadas.",
+  "profesional": "Entorno o caso controlado con datos ficticios que exige decidir y muestra consecuencias sin riesgo real. Su valor depende del realismo de las restricciones y de la reflexión posterior."
+ },
+ {
+  "termino": "auditoría",
+  "simple": "Revisar un proyecto punto por punto con reglas claras.",
+  "profesional": "Examen planificado e independiente en lo posible que contrasta evidencia con criterios definidos y produce hallazgos y recomendaciones. Declara alcance y limitaciones; no garantiza la ausencia de problemas fuera de la muestra."
+ },
+ {
+  "termino": "hallazgo",
+  "simple": "Algo que anotas al revisar: si algo cumple o no.",
+  "profesional": "Resultado de comparar evidencia con un criterio, registrado con descripción, ubicación, gravedad y acción propuesta. Se redacta de modo verificable, separando el hecho observado de su posible causa."
+ },
+ {
+  "termino": "certificación interna",
+  "simple": "Un reconocimiento del propio programa, que no es un título oficial.",
+  "profesional": "Constancia de que se cumplieron los criterios de un nivel definidos por el programa, respaldada por evidencias. No equivale a acreditación académica ni profesional y debe comunicarse así a terceros."
+ },
+ {
+  "termino": "freelance",
+  "simple": "Trabajar por tu cuenta, proyecto a proyecto.",
+  "profesional": "Profesional independiente que presta servicios a varios clientes mediante encargos. Gestiona tarifas, contratos, impuestos, cobertura social y flujo de caja según el país; una dependencia encubierta puede tener otra calificación legal."
+ },
+ {
+  "termino": "especialización",
+  "simple": "Dedicarte sobre todo a una cosa concreta.",
+  "profesional": "Desarrollo profundo de competencias en un área, género, formato o sector que permite diferenciarse. Conviene validar la demanda y conservar habilidades transferibles para no depender de un único nicho o cliente."
+ },
+ {
+  "termino": "tendencia",
+  "simple": "Un cambio que se mantiene y se ve en varios sitios.",
+  "profesional": "Dirección persistente observada en datos o fuentes independientes durante un periodo suficiente. Se distingue de modas, estacionalidad y anuncios de proveedores; se documenta con fecha, alcance geográfico e incertidumbre."
+ },
+ {
+  "termino": "serialización",
+  "simple": "Publicar una obra por partes, una tras otra.",
+  "profesional": "Distribución periódica de capítulos o episodios en prensa, plataformas o suscripciones. Exige planificar reservas, ritmo y ganchos, y revisar condiciones de la plataforma sobre derechos, exclusividad y publicación posterior en libro."
+ },
+ {
+  "termino": "emprendimiento",
+  "simple": "Crear tu propio proyecto y lograr que se sostenga.",
+  "profesional": "Puesta en marcha de una actividad que identifica un problema o público, ofrece una propuesta y organiza ingresos, costes y riesgos. Se valida con pruebas pequeñas antes de comprometer recursos mayores."
+ },
+ {
+  "termino": "capstone",
+  "simple": "El trabajo final donde juntas todo lo que aprendiste.",
+  "profesional": "Proyecto integrador con alcance, entregables y criterios definidos que demuestra competencias en una situación cercana a la profesional. Se acompaña de la justificación de decisiones, evidencias y reflexión sobre limitaciones."
+ },
+ {
+  "termino": "hito",
+  "simple": "Un punto del camino donde hay que entregar algo en cierta fecha.",
+  "profesional": "Evento de control en el plan que marca la finalización verificable de una fase y habilita decisiones. Tiene entregable, fecha, responsable y criterio de cierre; no es una actividad con duración."
+ },
+ {
+  "termino": "criterio de aceptación",
+  "simple": "Lo que debe cumplirse para aprobar un trabajo entregado.",
+  "profesional": "Requisito comprobable acordado antes de la entrega que permite aceptar, pedir cambios o rechazar. Se formula sin ambigüedad e indica cómo se verifica y quién decide."
+ }
+]

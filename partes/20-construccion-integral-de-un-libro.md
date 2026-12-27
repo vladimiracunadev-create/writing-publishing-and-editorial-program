@@ -299,7 +299,7 @@ Caso: un libro de ensayo con diez imágenes y cubierta a color. 1) Se exporta el
 | **interlineado** | leading | Distancia vertical entre una línea de texto y la siguiente. |
 | **EPUB** | EPUB | Formato de libro digital cuyo contenido se adapta al tamaño de la pantalla de lectura. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 20](../docs/glosarios/bloque-20.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

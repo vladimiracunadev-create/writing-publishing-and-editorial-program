@@ -170,6 +170,12 @@ Cada ruta ordena las partes que debes recorrer. [Ver todas →](paths/README.md)
 | **V5** | 23–29 | Periodismo · Artículos/no ficción · Marketing del libro · Humor/comedia · Poesía/antipoesía · Historia del lenguaje/escritura · Oratoria/entrevista |
 | **Destacada** | — | **Libro → cine → serie → teatro → cómic → audio → videojuego → transmedia**, con camino inverso de novelización: [ruta](paths/ADAPTACION-AUDIOVISUAL-ESCENICA-TRANSMEDIA.md) |
 
+## 📖 Glosarios
+
+[![Los glosarios del programa](assets/glosarios.svg)](docs/GLOSARIO.md)
+
+Los [glosarios](docs/GLOSARIO.md) reúnen los términos que definen las clases: simple y profesional, vocabulario del oficio, conceptos frente a frente, inglés–español, siglas, por letra y por bloque.
+
 ## 🔬 Qué contiene cada clase
 
 Cada clase tiene al menos 5000 palabras, dos o tres figuras SVG y estas secciones:

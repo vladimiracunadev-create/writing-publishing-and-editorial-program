@@ -1,68 +1,106 @@
-# 📖 Glosario global
+# 📖 Glosarios
 
-Términos usados en el programa, con definición breve, el bloque donde se desarrollan y sus clases asociadas (bloque.clase). Se amplía con cada clase. Orden alfabético.
+[🏠 README principal](../README.md) · [👋 Empieza aquí](EMPIEZA-AQUI.md)
 
-| Término | Definición | Bloque | Clases asociadas |
-|---|---|---|---|
-| **Acceso abierto (OA)** | Publicación científica de lectura libre, con licencias que permiten reutilizar | [28](../partes/28-publicacion-cientifica-y-editorial-academica.md) | [28.04](../classes/28/04/README.md) |
-| **Acta / actas** | Volumen que reúne las comunicaciones de un congreso | [28](../partes/28-publicacion-cientifica-y-editorial-academica.md) | [28.25](../classes/28/25/README.md) · [28.02](../classes/28/02/README.md) |
-| **Adaptación** | Transformación de una obra a otro medio sin asumir que adaptar es copiar | [44](../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) | [44.01](../classes/44/01/README.md) |
-| **Agente literario** | Profesional que representa a autores ante editoriales y negocia derechos | [21](../partes/21-editorial-tradicional-y-cargos.md) · [22](../partes/22-autor-profesional-y-negocio.md) | [21.10](../classes/21/10/README.md) · [22.05](../classes/22/05/README.md) |
-| **Anticipo** | Pago adelantado al autor a cuenta de regalías futuras | [22](../partes/22-autor-profesional-y-negocio.md) · [37](../partes/37-la-editorial-como-empresa.md) | [22.10](../classes/22/10/README.md) · [37.08](../classes/37/08/README.md) |
-| **Aparato crítico** | Notas, variantes y comentarios de una edición erudita | [12](../partes/12-articulos-ensayo-y-no-ficcion.md) · [28](../partes/28-publicacion-cientifica-y-editorial-academica.md) | [28.26](../classes/28/26/README.md) · [12.13](../classes/12/13/README.md) |
-| **Arco de transformación** | Cambio de un personaje a lo largo de la historia | [07](../partes/07-narrativa-storytelling-y-personajes.md) | [07.10](../classes/07/10/README.md) |
-| **ASIN** | Identificador de producto de Amazon, distinto del ISBN | [23](../partes/23-autopublicacion-y-plataformas-online.md) | [23.06](../classes/23/06/README.md) |
-| **Biblia de serie** | Documento que fija mundo, personajes y arcos de una serie | [45](../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) | [45.08](../classes/45/08/README.md) |
-| **BISAC** | Clasificación temática de libros usada en Norteamérica | [27](../partes/27-metadatos-identificadores-y-descubribilidad.md) | [27.05](../classes/27/05/README.md) |
-| **Cadena de suministro** | Recorrido del libro de la imprenta o archivo al lector | [39](../partes/39-cadena-de-suministro-distribucion-y-ventas.md) | [39.01](../classes/39/01/README.md) |
-| **Capstone** | Proyecto final que integra las competencias del programa | [50](../partes/50-carrera-innovacion-y-proyecto-final.md) | [50.12](../classes/50/12/README.md) |
-| **Catalogación** | Descripción normalizada de recursos para su recuperación | [30](../partes/30-bibliotecologia-catalogacion-y-preservacion.md) | [30.05](../classes/30/05/README.md) |
-| **Colofón** | Nota final con datos de impresión y producción | [20](../partes/20-construccion-integral-de-un-libro.md) | [20.01](../classes/20/01/README.md) |
-| **Copyediting / corrección de estilo** | Revisión de lengua, coherencia y estilo sobre un texto ya estructurado | [19](../partes/19-correccion-y-edicion-profesional.md) | [19.05](../classes/19/05/README.md) |
-| **Copyleft** | Licencias que exigen mantener la libertad de las obras derivadas | [36](../partes/36-propiedad-intelectual-y-derechos.md) | [36.10](../classes/36/10/README.md) |
-| **Cotejo** | Comparación de un texto con su original o con una versión previa | [19](../partes/19-correccion-y-edicion-profesional.md) | [19.08](../classes/19/08/README.md) |
-| **Crítica textual** | Disciplina que fija el texto de una obra a partir de sus testimonios | [15](../partes/15-la-biblia-y-los-textos-sagrados-como-objeto-historico-litera.md) · [28](../partes/28-publicacion-cientifica-y-editorial-academica.md) | [15.03](../classes/15/03/README.md) · [28.26](../classes/28/26/README.md) |
-| **Derechos morales** | Derechos personales del autor (paternidad, integridad), normalmente inalienables | [36](../partes/36-propiedad-intelectual-y-derechos.md) | [36.02](../classes/36/02/README.md) |
-| **Derechos patrimoniales** | Derechos económicos de explotación de la obra | [36](../partes/36-propiedad-intelectual-y-derechos.md) | [36.02](../classes/36/02/README.md) |
-| **Dictamen / informe de lectura** | Evaluación escrita de un manuscrito para decidir su publicación | [19](../partes/19-correccion-y-edicion-profesional.md) · [21](../partes/21-editorial-tradicional-y-cargos.md) | [19.10](../classes/19/10/README.md) · [21.21](../classes/21/21/README.md) |
-| **Distribuidor** | Empresa que lleva los libros a puntos de venta | [39](../partes/39-cadena-de-suministro-distribucion-y-ventas.md) | [39.02](../classes/39/02/README.md) |
-| **DOI** | Identificador persistente de objetos digitales, común en artículos | [27](../partes/27-metadatos-identificadores-y-descubribilidad.md) · [28](../partes/28-publicacion-cientifica-y-editorial-academica.md) | [27.03](../classes/27/03/README.md) |
-| **Dominio público** | Obras cuyos derechos patrimoniales han expirado o no existen | [36](../partes/36-propiedad-intelectual-y-derechos.md) | [36.04](../classes/36/04/README.md) |
-| **EPUB** | Formato abierto de libro electrónico basado en HTML/CSS | [26](../partes/26-digital-publishing-epub-y-accesibilidad.md) | [26.02](../classes/26/02/README.md) |
-| **EPUBCheck** | Herramienta de validación de archivos EPUB | [26](../partes/26-digital-publishing-epub-y-accesibilidad.md) | [26.07](../classes/26/07/README.md) |
-| **Fe de erratas** | Lista de errores detectados tras la impresión y sus correcciones | [19](../partes/19-correccion-y-edicion-profesional.md) · [37](../partes/37-la-editorial-como-empresa.md) | [37.19](../classes/37/19/README.md) |
-| **Fixed layout** | EPUB de maquetación fija, útil en libros ilustrados | [26](../partes/26-digital-publishing-epub-y-accesibilidad.md) | [26.03](../classes/26/03/README.md) |
-| **Galeradas / pruebas** | Primeras pruebas de composición para corrección | [19](../partes/19-correccion-y-edicion-profesional.md) · [25](../partes/25-tipografia-diseno-y-produccion-fisica.md) | [19.07](../classes/19/07/README.md) · [25.18](../classes/25/18/README.md) |
-| **Ghostwriter** | Persona que escribe un texto que firma otra | [06](../partes/06-oficio-de-escribir.md) · [22](../partes/22-autor-profesional-y-negocio.md) | [06.22](../classes/06/22/README.md) |
-| **Hoja de estilo** | Documento con decisiones de estilo y grafías de un proyecto | [03](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md) · [19](../partes/19-correccion-y-edicion-profesional.md) | [19.17](../classes/19/17/README.md) · [03.29](../classes/03/29/README.md) |
-| **IMRyD** | Estructura de artículo: Introducción, Métodos, Resultados y Discusión | [12](../partes/12-articulos-ensayo-y-no-ficcion.md) · [28](../partes/28-publicacion-cientifica-y-editorial-academica.md) | [12.07](../classes/12/07/README.md) · [28.06](../classes/28/06/README.md) |
-| **Incunable** | Libro impreso antes de 1501 | [41](../partes/41-historia-del-libro-y-de-la-edicion.md) | [41.06](../classes/41/06/README.md) |
-| **ISBN** | Número internacional normalizado de libro | [27](../partes/27-metadatos-identificadores-y-descubribilidad.md) | [27.02](../classes/27/02/README.md) |
-| **ISSN** | Número internacional normalizado de publicaciones seriadas | [27](../partes/27-metadatos-identificadores-y-descubribilidad.md) | [27.03](../classes/27/03/README.md) |
-| **JATS** | Esquema XML para artículos científicos | [28](../partes/28-publicacion-cientifica-y-editorial-academica.md) | [28.11](../classes/28/11/README.md) |
-| **Lector beta** | Lector voluntario que comenta un manuscrito antes de publicarlo | [19](../partes/19-correccion-y-edicion-profesional.md) | [19.09](../classes/19/09/README.md) |
-| **Lector de sensibilidad** | Persona que revisa representaciones de comunidades para evitar estereotipos | [48](../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) | [48.04](../classes/48/04/README.md) |
-| **Logline** | Resumen de una frase de una historia | [45](../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) | [45.23](../classes/45/23/README.md) |
-| **Maquetación** | Composición de texto e imagen en la página | [20](../partes/20-construccion-integral-de-un-libro.md) · [25](../partes/25-tipografia-diseno-y-produccion-fisica.md) | [20.11](../classes/20/11/README.md) · [25.06](../classes/25/06/README.md) |
-| **MARC 21** | Formato de registro bibliográfico legible por máquina | [27](../partes/27-metadatos-identificadores-y-descubribilidad.md) · [30](../partes/30-bibliotecologia-catalogacion-y-preservacion.md) | [27.07](../classes/27/07/README.md) · [30.06](../classes/30/06/README.md) |
-| **Metadatos** | Datos que describen una obra para su venta, búsqueda y preservación | [27](../partes/27-metadatos-identificadores-y-descubribilidad.md) | [27.01](../classes/27/01/README.md) |
-| **Monomito (viaje del héroe)** | Modelo narrativo de partida, prueba y retorno | [07](../partes/07-narrativa-storytelling-y-personajes.md) | [07.03](../classes/07/03/README.md) |
-| **ONIX** | Estándar XML para intercambiar metadatos de libros | [27](../partes/27-metadatos-identificadores-y-descubribilidad.md) | [27.06](../classes/27/06/README.md) |
-| **OPAC** | Catálogo público de una biblioteca en línea | [30](../partes/30-bibliotecologia-catalogacion-y-preservacion.md) | [30.08](../classes/30/08/README.md) |
-| **Paratexto** | Elementos que rodean al texto: prólogo, notas, epígrafes, portada | [05](../partes/05-lectura-critica-y-comprension.md) · [20](../partes/20-construccion-integral-de-un-libro.md) | [05.13](../classes/05/13/README.md) · [20.01](../classes/20/01/README.md) |
-| **PDF/X** | Subconjunto del PDF para intercambio de originales de imprenta | [25](../partes/25-tipografia-diseno-y-produccion-fisica.md) | [25.10](../classes/25/10/README.md) |
-| **POD (impresión bajo demanda)** | Impresión de ejemplares según se piden | [23](../partes/23-autopublicacion-y-plataformas-online.md) · [25](../partes/25-tipografia-diseno-y-produccion-fisica.md) | [25.16](../classes/25/16/README.md) · [23.04](../classes/23/04/README.md) |
-| **Preprensa** | Preparación de archivos antes de imprimir | [25](../partes/25-tipografia-diseno-y-produccion-fisica.md) | [25.17](../classes/25/17/README.md) |
-| **Publisher** | Responsable de la estrategia y el negocio de una editorial o línea | [21](../partes/21-editorial-tradicional-y-cargos.md) · [37](../partes/37-la-editorial-como-empresa.md) · [38](../partes/38-direccion-y-gerencia-editorial.md) | [38.01](../classes/38/01/README.md) |
-| **Regalías** | Porcentaje que recibe el autor sobre las ventas | [22](../partes/22-autor-profesional-y-negocio.md) · [37](../partes/37-la-editorial-como-empresa.md) | [22.08](../classes/22/08/README.md) · [37.08](../classes/37/08/README.md) |
-| **Revisión por pares** | Evaluación de un trabajo por especialistas independientes | [28](../partes/28-publicacion-cientifica-y-editorial-academica.md) | [28.03](../classes/28/03/README.md) |
-| **Showrunner** | Responsable creativo y operativo de una serie | [45](../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) | [45.10](../classes/45/10/README.md) |
-| **Subtexto** | Significado implícito bajo lo que dicen los personajes | [06](../partes/06-oficio-de-escribir.md) | [06.14](../classes/06/14/README.md) |
-| **Thema** | Clasificación temática internacional de libros (EDItEUR) | [27](../partes/27-metadatos-identificadores-y-descubribilidad.md) | [27.05](../classes/27/05/README.md) |
-| **Tirada** | Número de ejemplares de una impresión | [25](../partes/25-tipografia-diseno-y-produccion-fisica.md) · [37](../partes/37-la-editorial-como-empresa.md) | [37.06](../classes/37/06/README.md) · [25.15](../classes/25/15/README.md) |
-| **Transmedia** | Narrativa que se despliega en varios medios, cada uno aportando al universo | [44](../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) | [44.11](../classes/44/11/README.md) |
-| **Tratamiento** | Versión narrada del argumento previa al guion | [44](../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [45](../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) | [44.03](../classes/44/03/README.md) |
-| **Uso de IA declarado** | Registro de qué herramienta de IA se usó, para qué y con qué verificación | [32](../partes/32-ia-aplicada-al-ecosistema-editorial.md) | [32.25](../classes/32/25/README.md) |
-| **WCAG** | Pautas de accesibilidad del contenido web | [26](../partes/26-digital-publishing-epub-y-accesibilidad.md) | [26.10](../classes/26/10/README.md) |
+![Los glosarios del programa](../assets/glosarios.svg)
 
-[🏠 Programa](../README.md) · [📖 Documentación](README.md)
+El mundo del libro habla varios lenguajes: el de la escritura, el del taller, el de la imprenta, el de los contratos y el inglés del sector. Las clases definen **5001 términos**. Elige según lo que buscas.
+
+## Empezar
+
+| Glosario | Para quién | Entradas |
+|---|---|---|
+| [📘 Glosario simple](glosarios/simple.md) | Quien empieza | 517 |
+| [📕 Glosario profesional](glosarios/profesional.md) | Quien ya trabaja en el oficio | 517 |
+| [⭐ Glosario esencial](glosarios/esencial.md) | Repaso rápido de lo central | 60 |
+
+## Oficio
+
+| Glosario | Para quién | Entradas |
+|---|---|---|
+| [🗣️ Vocabulario del oficio](glosarios/oficio.md) | Quien entra a una editorial o imprenta | 294 |
+| [🔀 Conceptos frente a frente](glosarios/pares.md) | Quien repasa para evaluarse | 248 |
+| [⚖️ Se suelen confundir](glosarios/se-confunden.md) | Quien duda de un término | 465 |
+| [👥 Quién es quién](glosarios/actores.md) | Quien no conoce los cargos | 57 |
+
+## Idiomas y siglas
+
+| Glosario | Para quién | Entradas |
+|---|---|---|
+| [🌐 Inglés – español](glosarios/ingles.md) | Quien lee en inglés | 4772 |
+| [🌍 Voces en inglés](glosarios/anglicismos.md) | Jerga internacional | 224 |
+| [🔤 Siglas y abreviaturas](glosarios/siglas.md) | Consulta rápida | 83 |
+
+## 🔎 Diccionario por letra
+
+[A](glosarios/letra-a.md) · [B](glosarios/letra-b.md) · [C](glosarios/letra-c.md) · [D](glosarios/letra-d.md) · [E](glosarios/letra-e.md) · [F](glosarios/letra-f.md) · [G](glosarios/letra-g.md) · [H](glosarios/letra-h.md) · [I](glosarios/letra-i.md) · [J](glosarios/letra-j.md) · [K](glosarios/letra-k.md) · [L](glosarios/letra-l.md) · [M](glosarios/letra-m.md) · [N](glosarios/letra-n.md) · [O](glosarios/letra-o.md) · [P](glosarios/letra-p.md) · [Q](glosarios/letra-q.md) · [R](glosarios/letra-r.md) · [S](glosarios/letra-s.md) · [T](glosarios/letra-t.md) · [U](glosarios/letra-u.md) · [V](glosarios/letra-v.md) · [W](glosarios/letra-w.md) · [X](glosarios/letra-x.md) · [Y](glosarios/letra-y.md) · [Z](glosarios/letra-z.md)
+
+## 🧱 Por bloque
+
+El mismo término puede cambiar de sentido según el área.
+
+| Bloque | Términos |
+|---|---|
+| [01 · Fundamentos de lectura y escucha](glosarios/bloque-01.md) | 115 |
+| [02 · Fundamentos de escritura](glosarios/bloque-02.md) | 126 |
+| [03 · Lengua: gramática, ortografía y puntuación](glosarios/bloque-03.md) | 237 |
+| [04 · Semántica, pragmática y registro](glosarios/bloque-04.md) | 155 |
+| [05 · Lectura crítica y comprensión](glosarios/bloque-05.md) | 167 |
+| [06 · Oficio de escribir](glosarios/bloque-06.md) | 200 |
+| [07 · Narrativa, storytelling y personajes](glosarios/bloque-07.md) | 258 |
+| [08 · Géneros y tipos de libros](glosarios/bloque-08.md) | 321 |
+| [09 · Poesía y antipoesía](glosarios/bloque-09.md) | 175 |
+| [10 · Humor y comedia](glosarios/bloque-10.md) | 108 |
+| [11 · Periodismo](glosarios/bloque-11.md) | 164 |
+| [12 · Artículos, ensayo y no ficción](glosarios/bloque-12.md) | 126 |
+| [13 · Autores, obras y escuelas](glosarios/bloque-13.md) | 231 |
+| [14 · Literatura mundial y tradiciones](glosarios/bloque-14.md) | 291 |
+| [15 · La Biblia y los textos sagrados como objeto histórico-literario](glosarios/bloque-15.md) | 117 |
+| [16 · Historia del lenguaje y de la escritura](glosarios/bloque-16.md) | 137 |
+| [17 · Escritura avanzada y voz propia](glosarios/bloque-17.md) | 126 |
+| [18 · Oratoria y entrevista](glosarios/bloque-18.md) | 139 |
+| [19 · Corrección y edición profesional](glosarios/bloque-19.md) | 246 |
+| [20 · Construcción integral de un libro](glosarios/bloque-20.md) | 186 |
+| [21 · Editorial tradicional y cargos](glosarios/bloque-21.md) | 224 |
+| [22 · Autor profesional y negocio](glosarios/bloque-22.md) | 157 |
+| [23 · Autopublicación y plataformas online](glosarios/bloque-23.md) | 165 |
+| [24 · Software y producción editorial](glosarios/bloque-24.md) | 233 |
+| [25 · Tipografía, diseño y producción física](glosarios/bloque-25.md) | 237 |
+| [26 · Digital publishing, EPUB y accesibilidad](glosarios/bloque-26.md) | 167 |
+| [27 · Metadatos, identificadores y descubribilidad](glosarios/bloque-27.md) | 154 |
+| [28 · Publicación científica y editorial académica](glosarios/bloque-28.md) | 240 |
+| [29 · Revistas y publicaciones seriadas](glosarios/bloque-29.md) | 106 |
+| [30 · Bibliotecología, catalogación y preservación](glosarios/bloque-30.md) | 191 |
+| [31 · Localización, traducción e internacionalización](glosarios/bloque-31.md) | 174 |
+| [32 · IA aplicada al ecosistema editorial](glosarios/bloque-32.md) | 228 |
+| [33 · Investigación y documentación](glosarios/bloque-33.md) | 139 |
+| [34 · Psicología del lector](glosarios/bloque-34.md) | 173 |
+| [35 · Audiolibro y oralidad](glosarios/bloque-35.md) | 119 |
+| [36 · Propiedad intelectual y derechos](glosarios/bloque-36.md) | 162 |
+| [37 · La editorial como empresa](glosarios/bloque-37.md) | 192 |
+| [38 · Dirección y gerencia editorial](glosarios/bloque-38.md) | 176 |
+| [39 · Cadena de suministro, distribución y ventas](glosarios/bloque-39.md) | 109 |
+| [40 · Marketing del libro y comunidad](glosarios/bloque-40.md) | 184 |
+| [41 · Historia del libro y de la edición](glosarios/bloque-41.md) | 180 |
+| [42 · Datos, analítica y economía editorial](glosarios/bloque-42.md) | 143 |
+| [43 · Crítica y teoría literaria](glosarios/bloque-43.md) | 172 |
+| [44 · Adaptación, transmedia y narrativa multiformato](glosarios/bloque-44.md) | 139 |
+| [45 · Guion, dramaturgia y escritura audiovisual](glosarios/bloque-45.md) | 194 |
+| [46 · Escena, pantalla y producción de obras](glosarios/bloque-46.md) | 243 |
+| [47 · Edición educativa, técnica y especializada](glosarios/bloque-47.md) | 124 |
+| [48 · Ética, sostenibilidad y responsabilidad editorial](glosarios/bloque-48.md) | 107 |
+| [49 · Evaluación, portafolio y simuladores](glosarios/bloque-49.md) | 92 |
+| [50 · Carrera, innovación y proyecto final](glosarios/bloque-50.md) | 138 |
+
+> ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
+
+## Cómo estudiar con los glosarios
+
+1. Tapa la definición profesional y reconstrúyela desde la simple.
+2. Escribe un ejemplo ficticio y un caso que quede fuera.
+3. Repasa los conceptos frente a frente.
+4. Vuelve a los 7 y a los 30 días.
+
+## Cómo se mantienen
+
+Se **generan** con `python3 scripts/build_curriculum.py` desde el glosario de cada clase y [`data/glosario/`](../data/glosario/); solo [esencial.md](glosarios/esencial.md) se edita a mano.

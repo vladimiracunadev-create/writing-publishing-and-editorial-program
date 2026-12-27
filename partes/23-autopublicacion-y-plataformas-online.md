@@ -318,7 +318,7 @@ Un autor tiene su libro listo. Pasos: 1) Imprime una prueba y lee con lápiz. 2)
 | **retención de impuestos** | tax withholding | Parte del pago que se descuenta como impuesto antes de llegar al autor. |
 | **distribución multicanal** | wide distribution | Venta de un libro por varios canales a la vez. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 23](../docs/glosarios/bloque-23.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

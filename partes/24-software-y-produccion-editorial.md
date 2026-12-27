@@ -340,7 +340,7 @@ Caso: un autor guarda su manuscrito solo en el ordenador. 1) Define la carpeta d
 | **macro** | macro | Secuencia de acciones grabada o programada para repetir una tarea en un programa. |
 | **fuente única de contenido** | single source of truth | Archivo principal del que se generan todas las versiones del libro, para evitar discrepancias. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 24](../docs/glosarios/bloque-24.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

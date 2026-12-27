@@ -240,7 +240,7 @@ Se detecta que un libro atribuye una cita a la persona equivocada. 1) Verifica c
 | **Extractivismo cultural** | Cultural extractivism | Uso de saberes o expresiones de una comunidad sin reconocimiento ni beneficio para ella. |
 | **Política institucional** | Institutional policy | Documento que fija reglas y procedimientos de una organización y quién responde por ellos. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 48](../docs/glosarios/bloque-48.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

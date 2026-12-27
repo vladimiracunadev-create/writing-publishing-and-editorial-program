@@ -274,7 +274,7 @@ Tomás quiere presentar un libro de cuentos a una convocatoria de obra inédita.
 | **convocatoria** | call for submissions | Invitación pública a enviar textos con bases sobre plazos, formato y condiciones. |
 | **carpeta de revisión** | revision folder | Conjunto ordenado de versiones, notas y decisiones que documenta cómo se revisó un manuscrito. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 17](../docs/glosarios/bloque-17.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

@@ -11,6 +11,7 @@ Resumen verificable y sin adornos. Última revisión: **2026-12-27** · versión
 | Clases desarrolladas (≥5.000 palabras y figuras SVG) | ✅ 1097 de 1097; 🟡 revisión experta y verificación de fuentes pendientes |
 | 50 bloques con guía propia (`partes/`, SVG, clase por clase, fuentes) | ✅ redactados; 🟡 referencias «sugerida» sin consultar y descripciones de clase por ampliar |
 | 39 guías temáticas en `docs/` | ✅ redactadas; 🟡 referencias marcadas «verificar edición vigente» |
+| Glosarios (simple, profesional, del oficio, frente a frente, inglés–español, siglas, por letra y por bloque) | ✅ generados; 🟡 sin revisión experta |
 | Documentación, plantillas y gobierno del repositorio | ✅ |
 | Atlas de autores, obras y movimientos | 🟡 fichas-resumen; fichas completas pendientes |
 | Laboratorios y simuladores | 🟡 definidos, no implementados |

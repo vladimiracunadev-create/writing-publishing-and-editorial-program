@@ -224,7 +224,7 @@ Caso: en un simulador se publicó una fecha equivocada en los metadatos. 1) Anot
 | **hallazgo** | finding | Observación documentada sobre un aspecto que cumple o no lo esperado. |
 | **certificación interna** | internal certification | Reconocimiento de nivel emitido por el propio programa, sin valor de título oficial. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 49](../docs/glosarios/bloque-49.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

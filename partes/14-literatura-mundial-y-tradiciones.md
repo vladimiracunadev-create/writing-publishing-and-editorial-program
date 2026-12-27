@@ -366,7 +366,7 @@ Tomamos un pasaje breve de un clásico con dos traducciones. 1) Anotamos traduct
 | **eurocentrismo** | Eurocentrism | Tendencia a tomar la historia y las categorías de Europa como medida universal |
 | **pastiche** | pastiche | Obra que imita o combina estilos de otras obras |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 14](../docs/glosarios/bloque-14.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

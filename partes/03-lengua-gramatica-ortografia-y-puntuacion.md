@@ -354,7 +354,7 @@ Duda: ¿se escribe «a nivel de» o hay alternativa más clara? Pasos: 1) Busca 
 | **variedad lingüística** | language variety | Forma en que una lengua se habla o escribe según región, grupo o situación. |
 | **normalización** | normalization | Proceso de llevar un texto a criterios uniformes de ortografía, formato y estilo. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 03](../docs/glosarios/bloque-03.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

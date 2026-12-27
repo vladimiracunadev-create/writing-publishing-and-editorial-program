@@ -261,7 +261,7 @@ Un atlas debe nombrar un lugar con más de un nombre en uso. 1) Identifica las v
 | **Diseño universal** | Universal design | Enfoque que diseña productos y espacios para que sean usables por la mayor cantidad posible de personas. |
 | **Fecha de corte** | Cut-off date | Momento hasta el cual el contenido de una obra se considera actualizado. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 47](../docs/glosarios/bloque-47.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

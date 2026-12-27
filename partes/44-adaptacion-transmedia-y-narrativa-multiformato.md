@@ -281,7 +281,7 @@ Caso: un universo sobre una ciudad flotante. 1) Escribe la premisa y las tres re
 | **storyboard** | storyboard | Secuencia de dibujos que planifica los planos de una escena. |
 | **dominio público** | public domain | Estado de una obra cuyo plazo de protección ha vencido, según la ley de cada país. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 44](../docs/glosarios/bloque-44.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

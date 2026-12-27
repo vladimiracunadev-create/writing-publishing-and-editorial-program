@@ -3,7 +3,7 @@
 Punto de entrada a las guías del programa. Volver al [README principal](../README.md).
 
 ## Núcleo
-- [Empieza aquí](EMPIEZA-AQUI.md) · [Programa maestro](PROGRAMA-MAESTRO.md) · [Estado](ESTADO.md)
+- [Empieza aquí](EMPIEZA-AQUI.md) · [Programa maestro](PROGRAMA-MAESTRO.md) · [Estado](ESTADO.md) · [Glosarios](GLOSARIO.md)
 - [Rutas](../paths/README.md) · [Roles](../roles/README.md) · [Fuentes](../sources/FUENTES.md) · [Estándares V4](../sources/ESTANDARES-V4.md) · [Laboratorios](../labs/README.md)
 
 ## Atlas

@@ -298,7 +298,7 @@ Un título tiene texto, traducción de poemas, tres fotos de archivo y una porta
 | **datos personales** | personal data | Información que identifica o permite identificar a una persona. |
 | **difamación** | defamation | Afirmación falsa que daña la reputación de una persona. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 36](../docs/glosarios/bloque-36.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

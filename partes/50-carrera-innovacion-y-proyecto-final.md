@@ -271,7 +271,7 @@ Caso: llegas a la última semana del proyecto final. 1) Haz una tabla con todos 
 | **ISBN** | ISBN | Número internacional que identifica una edición de un libro. |
 | **declaración de uso de IA** | AI use statement | Registro de qué herramientas de IA se usaron, para qué y qué se verificó. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 50](../docs/glosarios/bloque-50.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

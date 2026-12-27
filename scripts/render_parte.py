@@ -216,7 +216,7 @@ flowchart LR''')
     o.append("| Término | Inglés | Definición |\n|---|---|---|")
     for g in data["glosario"]:
         o.append(f"| **{g['es']}** | {g.get('en') or '—'} | {g['def']} |")
-    o.append("\nGlosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).\n")
+    o.append(f"\nTodos los términos de sus clases: [glosario del bloque {n:02d}](../docs/glosarios/bloque-{n:02d}.md) · [todos los glosarios](../docs/GLOSARIO.md).\n")
     o.append("## ✅ Al terminar podrás\n\n" + _bul(data["al_terminar"]) + "\n")
     o.append("## 🧵 El hilo entre las clases\n\n" + "\n\n".join(data["hilo"]) + "\n")
     o.append("## 💬 Debates abiertos y límites\n\n" + "\n\n".join(data["debates"]) + "\n")

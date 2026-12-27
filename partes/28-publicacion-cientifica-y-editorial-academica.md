@@ -350,7 +350,7 @@ Caso: una referencia con autor, año, título, revista y páginas. 1) Identifica
 | **aparato crítico** | critical apparatus | Conjunto de notas que registra variantes y decisiones de una edición crítica. |
 | **reproducibilidad** | reproducibility | Posibilidad de obtener los mismos resultados con los mismos datos y métodos. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 28](../docs/glosarios/bloque-28.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

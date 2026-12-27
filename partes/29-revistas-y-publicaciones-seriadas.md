@@ -237,7 +237,7 @@ Una persona quiere lanzar un boletín mensual por suscripción. Pasos: 1) lista 
 | **ISSN** | ISSN | Número que identifica una publicación seriada. |
 | **pliego** | signature | Hoja impresa que, plegada, forma un grupo de páginas del ejemplar. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 29](../docs/glosarios/bloque-29.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

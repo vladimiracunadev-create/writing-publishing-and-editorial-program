@@ -394,7 +394,7 @@ Recibes un ensayo de ochenta páginas. 1) Lee completo sin corregir. 2) Anota en
 | **control de cambios** | track changes | Función que registra cada modificación para aceptarla o rechazarla. |
 | **viuda y huérfana** | widow and orphan | Línea suelta de un párrafo al inicio o al final de una página. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 19](../docs/glosarios/bloque-19.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

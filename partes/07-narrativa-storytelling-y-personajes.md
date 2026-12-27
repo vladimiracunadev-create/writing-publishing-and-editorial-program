@@ -380,7 +380,7 @@ Queremos que el lector descubra que el mentor traicionó al protagonista. 1) Dec
 | **worldbuilding** | worldbuilding | Diseño de las reglas, lugares y costumbres de un mundo ficticio |
 | **escaleta** | beat sheet | Lista ordenada de escenas con su propósito dentro de la historia |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 07](../docs/glosarios/bloque-07.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

@@ -255,7 +255,7 @@ Una editorial pequeña publica un libro de poesía. Pasos: 1) Define el público
 | **trazabilidad** | traceability | Posibilidad de seguir el recorrido de un lote o pedido. |
 | **venta firme** | firm sale | Compra en la que el comprador paga los ejemplares aunque no los venda. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 39](../docs/glosarios/bloque-39.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

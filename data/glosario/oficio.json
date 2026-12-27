@@ -1,0 +1,1766 @@
+[
+ {
+  "expresion": "entrar en máquinas",
+  "tipo": "imprenta y producción",
+  "significado": "Empezar a imprimirse un trabajo; desde ese momento los cambios son caros o imposibles.",
+  "uso": "El libro entra en máquinas el lunes, no admite más correcciones."
+ },
+ {
+  "expresion": "salir de imprenta",
+  "tipo": "imprenta y producción",
+  "significado": "Terminar de imprimirse una obra y quedar disponible.",
+  "uso": "La segunda edición sale de imprenta a fin de mes."
+ },
+ {
+  "expresion": "pliego",
+  "tipo": "imprenta y producción",
+  "significado": "Hoja grande impresa por ambas caras que, doblada, forma un grupo de páginas.",
+  "uso": "Falta un pliego entero en este ejemplar."
+ },
+ {
+  "expresion": "cuadernillo",
+  "tipo": "imprenta y producción",
+  "significado": "Pliego doblado o conjunto de hojas que se cosen o pegan como una unidad.",
+  "uso": "El tercer cuadernillo quedó montado al revés."
+ },
+ {
+  "expresion": "imposición",
+  "tipo": "imprenta y producción",
+  "significado": "Disposición de las páginas en la plancha para que queden en orden tras plegar y cortar.",
+  "uso": "Revisa la imposición antes de sacar planchas."
+ },
+ {
+  "expresion": "casado",
+  "tipo": "imprenta y producción",
+  "significado": "Colocación de las páginas en el pliego de impresión; sinónimo corriente de imposición, sobre todo en España.",
+  "uso": "El casado está mal: la página 8 cae junto a la 3."
+ },
+ {
+  "expresion": "plancha",
+  "tipo": "imprenta y producción",
+  "significado": "Matriz, normalmente de aluminio en offset, que transfiere la imagen que se imprime.",
+  "uso": "Si cambias esa errata, hay que rehacer la plancha."
+ },
+ {
+  "expresion": "CTP",
+  "tipo": "imprenta y producción",
+  "significado": "Siglas de computer to plate, grabado directo de las planchas desde el archivo digital.",
+  "uso": "Ya no hacemos películas, va todo por CTP."
+ },
+ {
+  "expresion": "ferro",
+  "tipo": "imprenta y producción",
+  "significado": "Prueba de imposición para revisar el montaje antes de imprimir; el nombre viene del ferroprusiato.",
+  "uso": "Mañana llega el ferro para el visto bueno."
+ },
+ {
+  "expresion": "prueba de color",
+  "tipo": "imprenta y producción",
+  "significado": "Muestra que anticipa cómo se verán los colores impresos.",
+  "uso": "No apruebo la cubierta sin prueba de color."
+ },
+ {
+  "expresion": "pie de máquina",
+  "tipo": "imprenta y producción",
+  "significado": "Revisión y aprobación del impreso junto a la máquina durante la tirada.",
+  "uso": "El diseñador va a pie de máquina para ajustar el azul."
+ },
+ {
+  "expresion": "sangre",
+  "tipo": "imprenta y producción",
+  "significado": "Zona de imagen que sobrepasa el corte para que no queden filetes blancos.",
+  "uso": "Exporta la cubierta con tres milímetros de sangre."
+ },
+ {
+  "expresion": "marcas de corte",
+  "tipo": "imprenta y producción",
+  "significado": "Líneas que indican dónde cortar el pliego.",
+  "uso": "El PDF llegó sin marcas de corte."
+ },
+ {
+  "expresion": "mancha",
+  "tipo": "imprenta y producción",
+  "significado": "Área de la página ocupada por el texto y las imágenes, sin contar los márgenes.",
+  "uso": "Si agrandas la mancha, bajan las páginas."
+ },
+ {
+  "expresion": "calle",
+  "tipo": "imprenta y producción",
+  "significado": "Espacio entre columnas o entre elementos.",
+  "uso": "Abre un poco la calle entre columnas."
+ },
+ {
+  "expresion": "medianil",
+  "tipo": "imprenta y producción",
+  "significado": "Espacio entre las columnas o los márgenes interiores de dos páginas enfrentadas.",
+  "uso": "El texto se pierde en el medianil."
+ },
+ {
+  "expresion": "lomo",
+  "tipo": "imprenta y producción",
+  "significado": "Parte del libro donde se unen las hojas y que queda visible en la estantería.",
+  "uso": "El título en el lomo va de arriba abajo."
+ },
+ {
+  "expresion": "solapa",
+  "tipo": "imprenta y producción",
+  "significado": "Prolongación de la cubierta o sobrecubierta que se dobla hacia dentro.",
+  "uso": "La biografía del autor va en la solapa."
+ },
+ {
+  "expresion": "faja",
+  "tipo": "imprenta y producción",
+  "significado": "Tira de papel que abraza el libro con un reclamo publicitario.",
+  "uso": "Pongamos una faja con la mención del premio."
+ },
+ {
+  "expresion": "sobrecubierta",
+  "tipo": "imprenta y producción",
+  "significado": "Funda de papel que envuelve las tapas de un libro.",
+  "uso": "La tapa dura lleva sobrecubierta mate."
+ },
+ {
+  "expresion": "tripa",
+  "tipo": "imprenta y producción",
+  "significado": "Conjunto de las páginas interiores, sin la cubierta.",
+  "uso": "La tripa va a una tinta y la cubierta a color."
+ },
+ {
+  "expresion": "guardas",
+  "tipo": "imprenta y producción",
+  "significado": "Hojas que unen la tripa con las tapas en la encuadernación en tapa dura.",
+  "uso": "Las guardas llevarán un mapa."
+ },
+ {
+  "expresion": "tapa dura",
+  "tipo": "imprenta y producción",
+  "significado": "Encuadernación con tapas rígidas.",
+  "uso": "Primero sale en tapa dura y luego en rústica."
+ },
+ {
+  "expresion": "rústica",
+  "tipo": "imprenta y producción",
+  "significado": "Encuadernación con cubierta flexible, normalmente encolada.",
+  "uso": "La edición en rústica cuesta menos."
+ },
+ {
+  "expresion": "fresado",
+  "tipo": "imprenta y producción",
+  "significado": "Encuadernación en la que se desbasta el lomo y se encola sin coser.",
+  "uso": "Con ese grosor, el fresado puede soltar hojas."
+ },
+ {
+  "expresion": "cosido con hilo",
+  "tipo": "imprenta y producción",
+  "significado": "Encuadernación que cose los cuadernillos antes de encolarlos; resiste más que el fresado.",
+  "uso": "El catálogo de arte irá cosido con hilo."
+ },
+ {
+  "expresion": "PUR",
+  "tipo": "imprenta y producción",
+  "significado": "Adhesivo de poliuretano reactivo usado en encuadernación, más flexible y resistente que la cola caliente común.",
+  "uso": "Pide PUR, que el papel estucado se despega."
+ },
+ {
+  "expresion": "grapado a caballete",
+  "tipo": "imprenta y producción",
+  "significado": "Encuadernación de hojas dobladas unidas con grapas en el pliegue.",
+  "uso": "El folleto va grapado a caballete."
+ },
+ {
+  "expresion": "gramaje",
+  "tipo": "imprenta y producción",
+  "significado": "Peso del papel en gramos por metro cuadrado.",
+  "uso": "Sube el gramaje, que se trasluce."
+ },
+ {
+  "expresion": "mano del papel",
+  "tipo": "imprenta y producción",
+  "significado": "Relación entre el grosor y el gramaje; un papel con más mano abulta más con el mismo peso.",
+  "uso": "Con más mano, el libro parecerá más gordo."
+ },
+ {
+  "expresion": "papel ahuesado",
+  "tipo": "imprenta y producción",
+  "significado": "Papel de tono crema, habitual en narrativa.",
+  "uso": "La novela va en ahuesado."
+ },
+ {
+  "expresion": "estucado",
+  "tipo": "imprenta y producción",
+  "significado": "Papel con una capa superficial que mejora la reproducción de imágenes.",
+  "uso": "Las fotos piden estucado."
+ },
+ {
+  "expresion": "plastificado",
+  "tipo": "imprenta y producción",
+  "significado": "Lámina que protege la cubierta, en acabado brillo o mate.",
+  "uso": "El plastificado mate marca las huellas."
+ },
+ {
+  "expresion": "barniz UVI",
+  "tipo": "imprenta y producción",
+  "significado": "Barniz secado con luz ultravioleta, a menudo aplicado solo en zonas.",
+  "uso": "El título llevará barniz UVI selectivo."
+ },
+ {
+  "expresion": "troquel",
+  "tipo": "imprenta y producción",
+  "significado": "Molde de corte que da formas o perforaciones especiales; también el corte resultante.",
+  "uso": "La cubierta lleva un troquel redondo."
+ },
+ {
+  "expresion": "golpe en seco",
+  "tipo": "imprenta y producción",
+  "significado": "Relieve sin tinta marcado por presión.",
+  "uso": "El sello de la colección va en golpe en seco."
+ },
+ {
+  "expresion": "estampación",
+  "tipo": "imprenta y producción",
+  "significado": "Aplicación por calor o presión de película metálica o color sobre la cubierta.",
+  "uso": "Estampación dorada solo en el título."
+ },
+ {
+  "expresion": "cuatricromía",
+  "tipo": "imprenta y producción",
+  "significado": "Impresión en color con cian, magenta, amarillo y negro.",
+  "uso": "El interior va en cuatricromía."
+ },
+ {
+  "expresion": "tinta directa",
+  "tipo": "imprenta y producción",
+  "significado": "Tinta ya mezclada a un tono concreto, aparte de la cuatricromía.",
+  "uso": "El naranja corporativo va en tinta directa."
+ },
+ {
+  "expresion": "repinte",
+  "tipo": "imprenta y producción",
+  "significado": "Traspaso de tinta fresca de un pliego a otro.",
+  "uso": "Hay repinte en las páginas pares."
+ },
+ {
+  "expresion": "registro",
+  "tipo": "imprenta y producción",
+  "significado": "Coincidencia exacta de las distintas tintas al imprimir.",
+  "uso": "La foto se ve borrosa: está fuera de registro."
+ },
+ {
+  "expresion": "arreglo",
+  "tipo": "imprenta y producción",
+  "significado": "Preparación de la máquina antes de la tirada, que consume tiempo y papel; también llamado puesta a punto.",
+  "uso": "En tiradas cortas el arreglo encarece mucho."
+ },
+ {
+  "expresion": "maculatura",
+  "tipo": "imprenta y producción",
+  "significado": "Papel desechado durante el ajuste o por defectos de impresión.",
+  "uso": "Cuenta la maculatura al pedir el papel."
+ },
+ {
+  "expresion": "tirada",
+  "tipo": "imprenta y producción",
+  "significado": "Número de ejemplares impresos de una vez.",
+  "uso": "La tirada inicial es de mil quinientos."
+ },
+ {
+  "expresion": "reimpresión",
+  "tipo": "imprenta y producción",
+  "significado": "Nueva tirada sin cambios sustanciales.",
+  "uso": "Se agotó y pedimos reimpresión."
+ },
+ {
+  "expresion": "impresión bajo demanda",
+  "tipo": "imprenta y producción",
+  "significado": "Fabricación de ejemplares a medida que se piden, sin almacenar; en inglés print on demand o POD.",
+  "uso": "Para el fondo usamos impresión bajo demanda."
+ },
+ {
+  "expresion": "justificar la tirada",
+  "tipo": "imprenta y producción",
+  "significado": "Dejar constancia del número de ejemplares impresos y, a veces, numerarlos.",
+  "uso": "En la edición de bibliófilo se justifica la tirada."
+ },
+ {
+  "expresion": "maqueta",
+  "tipo": "imprenta y producción",
+  "significado": "Diseño de las páginas; también el modelo físico que anticipa el libro terminado.",
+  "uso": "Aprueba la maqueta antes de componer todo."
+ },
+ {
+  "expresion": "maquetar",
+  "tipo": "imprenta y producción",
+  "significado": "Distribuir texto e imágenes en las páginas según el diseño.",
+  "uso": "Se maqueta cuando el texto esté cerrado."
+ },
+ {
+  "expresion": "preprensa",
+  "tipo": "imprenta y producción",
+  "significado": "Fase de preparación técnica de archivos antes de imprimir.",
+  "uso": "Preprensa rechazó las imágenes por baja resolución."
+ },
+ {
+  "expresion": "galeradas",
+  "tipo": "edición y corrección",
+  "significado": "Pruebas de composición que se corrigen antes de la paginación definitiva o de imprimir.",
+  "uso": "Te mando las galeradas el viernes."
+ },
+ {
+  "expresion": "primeras pruebas",
+  "tipo": "edición y corrección",
+  "significado": "Primera versión compuesta del texto, destinada a corrección.",
+  "uso": "En primeras pruebas aún aceptamos cambios pequeños."
+ },
+ {
+  "expresion": "compaginadas",
+  "tipo": "edición y corrección",
+  "significado": "Pruebas ya paginadas.",
+  "uso": "Las compaginadas traen el índice descuadrado."
+ },
+ {
+  "expresion": "contraprueba",
+  "tipo": "edición y corrección",
+  "significado": "Comprobación de que las correcciones marcadas se introdujeron.",
+  "uso": "Falta hacer la contraprueba de la segunda ronda."
+ },
+ {
+  "expresion": "cotejo",
+  "tipo": "edición y corrección",
+  "significado": "Comparación de dos versiones de un texto línea por línea.",
+  "uso": "Hagan un cotejo con el original firmado."
+ },
+ {
+  "expresion": "mesa de edición",
+  "tipo": "edición y corrección",
+  "significado": "Trabajo de preparar y mejorar el texto antes de componerlo.",
+  "uso": "Esta novela necesita mucha mesa."
+ },
+ {
+  "expresion": "editing",
+  "tipo": "edición y corrección",
+  "significado": "Anglicismo para el trabajo de edición del texto, de fondo o de línea.",
+  "uso": "El editing de la memoria tomó dos meses."
+ },
+ {
+  "expresion": "editor de mesa",
+  "tipo": "edición y corrección",
+  "significado": "Persona que sigue el día a día del libro: texto, pruebas y plazos.",
+  "uso": "El editor de mesa coordina al corrector."
+ },
+ {
+  "expresion": "lectura editorial",
+  "tipo": "edición y corrección",
+  "significado": "Evaluación de un original para decidir si se publica.",
+  "uso": "Pedimos una lectura editorial externa."
+ },
+ {
+  "expresion": "informe de lectura",
+  "tipo": "edición y corrección",
+  "significado": "Documento que resume y valora un original evaluado.",
+  "uso": "El informe de lectura recomienda rechazarlo."
+ },
+ {
+  "expresion": "pila de originales",
+  "tipo": "edición y corrección",
+  "significado": "Originales no solicitados pendientes de lectura; en inglés slush pile.",
+  "uso": "La encontramos en la pila de originales."
+ },
+ {
+  "expresion": "editor de adquisiciones",
+  "tipo": "edición y corrección",
+  "significado": "Profesional que busca y contrata obras para el catálogo.",
+  "uso": "El editor de adquisiciones quiere la opción."
+ },
+ {
+  "expresion": "macroedición",
+  "tipo": "edición y corrección",
+  "significado": "Intervención sobre la estructura y el planteamiento de la obra.",
+  "uso": "La macroedición movió dos capítulos."
+ },
+ {
+  "expresion": "corrección de estilo",
+  "tipo": "edición y corrección",
+  "significado": "Revisión de claridad, coherencia, gramática y léxico sobre el original, respetando la voz.",
+  "uso": "La corrección de estilo eliminó las repeticiones."
+ },
+ {
+  "expresion": "corrección ortotipográfica",
+  "tipo": "edición y corrección",
+  "significado": "Revisión de ortografía y de las normas de composición, a menudo sobre pruebas.",
+  "uso": "La ortotipográfica unificó las comillas."
+ },
+ {
+  "expresion": "visto bueno",
+  "tipo": "edición y corrección",
+  "significado": "Aprobación formal para avanzar; a menudo se escribe V.º B.º.",
+  "uso": "Sin visto bueno del autor no cerramos."
+ },
+ {
+  "expresion": "dar el imprimátur",
+  "tipo": "edición y corrección",
+  "significado": "Autorizar que algo se imprima; hoy se usa en sentido figurado.",
+  "uso": "La directora dio el imprimátur a la cubierta."
+ },
+ {
+  "expresion": "dar el tírese",
+  "tipo": "edición y corrección",
+  "significado": "Firmar la prueba autorizando la impresión.",
+  "uso": "El autor ya dio el tírese."
+ },
+ {
+  "expresion": "cerrar el libro",
+  "tipo": "edición y corrección",
+  "significado": "Dar por terminadas las correcciones y enviar a producción.",
+  "uso": "Cerramos el libro el jueves."
+ },
+ {
+  "expresion": "errata",
+  "tipo": "edición y corrección",
+  "significado": "Error que aparece en el impreso, sobre todo de composición o tecleo.",
+  "uso": "Se coló una errata en la primera página."
+ },
+ {
+  "expresion": "fe de erratas",
+  "tipo": "edición y corrección",
+  "significado": "Lista de errores detectados tras la impresión, con su corrección.",
+  "uso": "Incluiremos una fe de erratas suelta."
+ },
+ {
+  "expresion": "gazapo",
+  "tipo": "edición y corrección",
+  "significado": "Error llamativo que se escapa en un texto publicado.",
+  "uso": "El gazapo del titular dio que hablar."
+ },
+ {
+  "expresion": "línea viuda",
+  "tipo": "edición y corrección",
+  "significado": "Línea final de un párrafo que queda sola al inicio de una página o columna; el uso de viuda y huérfana se invierte según el manual.",
+  "uso": "Quita esa viuda ajustando el párrafo."
+ },
+ {
+  "expresion": "línea huérfana",
+  "tipo": "edición y corrección",
+  "significado": "Primera línea de un párrafo que queda sola al pie de una página o columna; la terminología varía según el manual.",
+  "uso": "La huérfana está al final de la página 40."
+ },
+ {
+  "expresion": "río",
+  "tipo": "edición y corrección",
+  "significado": "Otro nombre para la calle de espacios alineados en un texto justificado.",
+  "uso": "Parte esa palabra y desaparece el río."
+ },
+ {
+  "expresion": "recorrido",
+  "tipo": "edición y corrección",
+  "significado": "Desplazamiento de texto entre líneas o páginas causado por un cambio.",
+  "uso": "Esa frase nueva provoca recorrido hasta el final."
+ },
+ {
+  "expresion": "recorrer líneas",
+  "tipo": "edición y corrección",
+  "significado": "Mover palabras o líneas para ajustar la composición.",
+  "uso": "Hay que recorrer líneas para evitar la viuda."
+ },
+ {
+  "expresion": "folio",
+  "tipo": "edición y corrección",
+  "significado": "En edición, el número de página impreso.",
+  "uso": "El folio no aparece en la apertura de capítulo."
+ },
+ {
+  "expresion": "folio explicativo",
+  "tipo": "edición y corrección",
+  "significado": "Línea en cabeza o pie que acompaña al número con el título de la obra o del capítulo.",
+  "uso": "El folio explicativo dice otro capítulo."
+ },
+ {
+  "expresion": "cornisa",
+  "tipo": "edición y corrección",
+  "significado": "Texto repetido en la cabeza de página; en muchos sitios, sinónimo de folio explicativo.",
+  "uso": "Acorta la cornisa, que no cabe."
+ },
+ {
+  "expresion": "portadilla",
+  "tipo": "edición y corrección",
+  "significado": "Página que solo lleva el título, antes de la portada o al inicio de una parte.",
+  "uso": "Falta la portadilla de la segunda parte."
+ },
+ {
+  "expresion": "portada",
+  "tipo": "edición y corrección",
+  "significado": "Página interior con título, autor y editorial; no es la cubierta, aunque en el habla común se confundan.",
+  "uso": "El subtítulo va en portada, no solo en cubierta."
+ },
+ {
+  "expresion": "página de créditos",
+  "tipo": "edición y corrección",
+  "significado": "Página con los datos legales y de producción de la obra.",
+  "uso": "Añade al traductor en la página de créditos."
+ },
+ {
+  "expresion": "colofón",
+  "tipo": "edición y corrección",
+  "significado": "Nota final sobre la impresión del libro.",
+  "uso": "El colofón dice que se terminó de imprimir en abril."
+ },
+ {
+  "expresion": "preliminares",
+  "tipo": "edición y corrección",
+  "significado": "Páginas anteriores al cuerpo del texto.",
+  "uso": "Los preliminares van en romanos."
+ },
+ {
+  "expresion": "índice analítico",
+  "tipo": "edición y corrección",
+  "significado": "Lista alfabética de temas y nombres con sus páginas.",
+  "uso": "El índice analítico se hace sobre compaginadas."
+ },
+ {
+  "expresion": "hoja de estilo",
+  "tipo": "edición y corrección",
+  "significado": "Documento que fija las decisiones de escritura y composición de una obra o casa; también los estilos de un programa.",
+  "uso": "Consulta la hoja de estilo antes de poner mayúsculas."
+ },
+ {
+  "expresion": "libro de estilo",
+  "tipo": "edición y corrección",
+  "significado": "Manual de normas de redacción de un medio o editorial.",
+  "uso": "El libro de estilo desaconseja ese anglicismo."
+ },
+ {
+  "expresion": "control de cambios",
+  "tipo": "edición y corrección",
+  "significado": "Registro visible de las modificaciones en un procesador de textos.",
+  "uso": "Devuélvemelo con control de cambios."
+ },
+ {
+  "expresion": "query",
+  "tipo": "edición y corrección",
+  "significado": "Anglicismo para la consulta que el corrector o editor deja al autor.",
+  "uso": "Te quedan doce queries sin responder."
+ },
+ {
+  "expresion": "llamada",
+  "tipo": "edición y corrección",
+  "significado": "Signo o número que remite a una nota.",
+  "uso": "La llamada va después del signo de puntuación según nuestra hoja."
+ },
+ {
+  "expresion": "caja alta",
+  "tipo": "edición y corrección",
+  "significado": "Mayúsculas.",
+  "uso": "El antetítulo va en caja alta."
+ },
+ {
+  "expresion": "caja baja",
+  "tipo": "edición y corrección",
+  "significado": "Minúsculas.",
+  "uso": "Ponlo en caja baja."
+ },
+ {
+  "expresion": "versalitas",
+  "tipo": "edición y corrección",
+  "significado": "Letras con forma de mayúscula y altura cercana a la minúscula.",
+  "uso": "Los siglos van en versalitas."
+ },
+ {
+  "expresion": "refrito",
+  "tipo": "edición y corrección",
+  "significado": "Texto hecho reciclando materiales ya publicados; suele decirse con desprecio.",
+  "uso": "Ese prólogo es un refrito de su columna."
+ },
+ {
+  "expresion": "negro editorial",
+  "tipo": "edición y corrección",
+  "significado": "Forma coloquial, cada vez más evitada, de llamar a quien escribe sin firmar; se prefiere escritor fantasma.",
+  "uso": "Ya no decimos negro editorial: es escritor fantasma."
+ },
+ {
+  "expresion": "peritaje",
+  "tipo": "edición y corrección",
+  "significado": "Evaluación de un trabajo por especialistas antes de publicarlo; extendido como revisión por pares.",
+  "uso": "El artículo está en peritaje."
+ },
+ {
+  "expresion": "anticipo",
+  "tipo": "derechos y contratos",
+  "significado": "Pago adelantado al autor que luego se descuenta de sus regalías.",
+  "uso": "Ofrecen un anticipo a la firma y otro a la entrega."
+ },
+ {
+  "expresion": "regalías",
+  "tipo": "derechos y contratos",
+  "significado": "Porcentaje que cobra el autor por las ventas u otras explotaciones.",
+  "uso": "Las regalías del digital se calculan sobre neto."
+ },
+ {
+  "expresion": "royalties",
+  "tipo": "derechos y contratos",
+  "significado": "Anglicismo por regalías, muy usado en el gremio.",
+  "uso": "Este semestre no hubo royalties."
+ },
+ {
+  "expresion": "cubrir el anticipo",
+  "tipo": "derechos y contratos",
+  "significado": "Generar regalías suficientes para igualar lo adelantado; a partir de ahí se cobra más.",
+  "uso": "El libro cubrió el anticipo en un año."
+ },
+ {
+  "expresion": "liquidación",
+  "tipo": "derechos y contratos",
+  "significado": "Informe periódico de ventas y regalías que la editorial envía al autor.",
+  "uso": "La liquidación anual llega en marzo."
+ },
+ {
+  "expresion": "reserva por devoluciones",
+  "tipo": "derechos y contratos",
+  "significado": "Parte de las regalías que se retiene ante posibles devoluciones de librerías.",
+  "uso": "La reserva por devoluciones reduce este pago."
+ },
+ {
+  "expresion": "escalado",
+  "tipo": "derechos y contratos",
+  "significado": "Porcentaje de regalías que sube al superar ciertas ventas.",
+  "uso": "Negoció un escalado a partir de cinco mil ejemplares."
+ },
+ {
+  "expresion": "sobre PVP",
+  "tipo": "derechos y contratos",
+  "significado": "Base de cálculo de regalías a partir del precio de venta al público.",
+  "uso": "El diez por ciento es sobre PVP sin impuestos."
+ },
+ {
+  "expresion": "sobre neto",
+  "tipo": "derechos y contratos",
+  "significado": "Base de cálculo a partir de lo que la editorial ingresa tras descuentos.",
+  "uso": "Ojo: ofrecen quince, pero sobre neto."
+ },
+ {
+  "expresion": "cesión de derechos",
+  "tipo": "derechos y contratos",
+  "significado": "Acto por el que el titular transfiere facultades de explotación en las condiciones pactadas.",
+  "uso": "La cesión es por siete años."
+ },
+ {
+  "expresion": "licencia",
+  "tipo": "derechos y contratos",
+  "significado": "Permiso para usar una obra en condiciones determinadas sin perder la titularidad.",
+  "uso": "Es una licencia no exclusiva."
+ },
+ {
+  "expresion": "exclusiva",
+  "tipo": "derechos y contratos",
+  "significado": "Condición por la que solo el cesionario puede explotar lo pactado.",
+  "uso": "Piden exclusiva mundial en castellano."
+ },
+ {
+  "expresion": "derechos subsidiarios",
+  "tipo": "derechos y contratos",
+  "significado": "Explotaciones secundarias como traducción, audio o adaptación.",
+  "uso": "Los derechos subsidiarios se reparten aparte."
+ },
+ {
+  "expresion": "derechos morales",
+  "tipo": "derechos y contratos",
+  "significado": "Facultades personales del autor, como la autoría y la integridad de la obra; su alcance varía según el país.",
+  "uso": "Cambiar el final sin permiso toca derechos morales."
+ },
+ {
+  "expresion": "derechos patrimoniales",
+  "tipo": "derechos y contratos",
+  "significado": "Facultades de explotación económica de la obra.",
+  "uso": "Los derechos patrimoniales se pueden ceder."
+ },
+ {
+  "expresion": "opción",
+  "tipo": "derechos y contratos",
+  "significado": "Derecho pagado o pactado para decidir más adelante, con plazo, si se adquieren derechos.",
+  "uso": "Una productora tomó una opción sobre la novela."
+ },
+ {
+  "expresion": "opción preferente",
+  "tipo": "derechos y contratos",
+  "significado": "Cláusula que obliga a ofrecer primero la siguiente obra a la misma editorial.",
+  "uso": "No firmes una opción preferente sin plazo."
+ },
+ {
+  "expresion": "derecho de tanteo",
+  "tipo": "derechos y contratos",
+  "significado": "Facultad de igualar una oferta de un tercero antes que este.",
+  "uso": "La editorial conserva el derecho de tanteo."
+ },
+ {
+  "expresion": "reversión de derechos",
+  "tipo": "derechos y contratos",
+  "significado": "Vuelta de los derechos al autor cuando se cumplen las condiciones previstas.",
+  "uso": "Con la obra descatalogada pedimos la reversión."
+ },
+ {
+  "expresion": "cláusula de agotamiento",
+  "tipo": "derechos y contratos",
+  "significado": "Previsión sobre qué ocurre cuando no quedan ejemplares y no se reimprime.",
+  "uso": "La cláusula de agotamiento da seis meses para reeditar."
+ },
+ {
+  "expresion": "saldo",
+  "tipo": "derechos y contratos",
+  "significado": "Liquidación de existencias a precio muy bajo.",
+  "uso": "Antes del saldo deben ofrecérselos al autor."
+ },
+ {
+  "expresion": "guillotinar",
+  "tipo": "derechos y contratos",
+  "significado": "Destruir ejemplares sobrantes; en el habla del gremio, mandar a la guillotina o a pasta.",
+  "uso": "Van a guillotinar el excedente."
+ },
+ {
+  "expresion": "Creative Commons",
+  "tipo": "derechos y contratos",
+  "significado": "Conjunto de licencias estándar que autorizan ciertos usos por adelantado.",
+  "uso": "El manual sale con licencia Creative Commons."
+ },
+ {
+  "expresion": "obra huérfana",
+  "tipo": "derechos y contratos",
+  "significado": "Obra protegida cuyo titular no se puede identificar o localizar.",
+  "uso": "La foto parece obra huérfana; no la usemos sin asesoría."
+ },
+ {
+  "expresion": "obra por encargo",
+  "tipo": "derechos y contratos",
+  "significado": "Obra creada a petición de otro; la titularidad depende del contrato y del país.",
+  "uso": "El glosario fue obra por encargo."
+ },
+ {
+  "expresion": "work for hire",
+  "tipo": "derechos y contratos",
+  "significado": "Figura anglosajona, propia sobre todo de Estados Unidos, en la que quien encarga se considera autor a efectos de derechos.",
+  "uso": "El contrato estadounidense lo trata como work for hire."
+ },
+ {
+  "expresion": "tanto alzado",
+  "tipo": "derechos y contratos",
+  "significado": "Pago único y cerrado en lugar de porcentaje.",
+  "uso": "El prólogo se paga a tanto alzado."
+ },
+ {
+  "expresion": "coedición",
+  "tipo": "derechos y contratos",
+  "significado": "Publicación compartida por dos o más entidades que reparten costes o mercados.",
+  "uso": "La coedición abarata las láminas."
+ },
+ {
+  "expresion": "autoedición",
+  "tipo": "derechos y contratos",
+  "significado": "Publicación en la que el autor asume las decisiones y, en general, los costes.",
+  "uso": "Optó por la autoedición."
+ },
+ {
+  "expresion": "edición pagada por el autor",
+  "tipo": "derechos y contratos",
+  "significado": "Modelo en que una empresa cobra al autor por publicar; en inglés, despectivamente, vanity press.",
+  "uso": "Desconfía: es edición pagada por el autor."
+ },
+ {
+  "expresion": "representación",
+  "tipo": "derechos y contratos",
+  "significado": "Encargo a un agente para que negocie en nombre del autor.",
+  "uso": "Firmó representación con una agencia."
+ },
+ {
+  "expresion": "comisión de agencia",
+  "tipo": "derechos y contratos",
+  "significado": "Porcentaje que retiene el agente sobre lo que consigue.",
+  "uso": "La comisión de agencia sube en ventas extranjeras."
+ },
+ {
+  "expresion": "rights guide",
+  "tipo": "derechos y contratos",
+  "significado": "Catálogo de derechos disponibles que se lleva a las ferias.",
+  "uso": "Metan la novela en el rights guide."
+ },
+ {
+  "expresion": "foreign rights",
+  "tipo": "derechos y contratos",
+  "significado": "Expresión inglesa para los derechos de traducción y venta en otros países.",
+  "uso": "La persona de foreign rights está en Fráncfort."
+ },
+ {
+  "expresion": "pre-empt",
+  "tipo": "derechos y contratos",
+  "significado": "Anglicismo para la oferta alta y con plazo corto que busca evitar una subasta de derechos.",
+  "uso": "Hicieron un pre-empt esa misma tarde."
+ },
+ {
+  "expresion": "subasta de derechos",
+  "tipo": "derechos y contratos",
+  "significado": "Proceso en que varias editoriales pujan por una obra.",
+  "uso": "La biografía salió a subasta."
+ },
+ {
+  "expresion": "entrega y aceptación",
+  "tipo": "derechos y contratos",
+  "significado": "Cláusula que condiciona pagos a que el texto se entregue y la editorial lo apruebe.",
+  "uso": "El segundo pago va contra entrega y aceptación."
+ },
+ {
+  "expresion": "novedad",
+  "tipo": "comercial y distribución",
+  "significado": "Libro recién lanzado, con trato comercial propio durante sus primeras semanas.",
+  "uso": "Las novedades de marzo ya están en mesa."
+ },
+ {
+  "expresion": "mesa de novedades",
+  "tipo": "comercial y distribución",
+  "significado": "Espacio destacado de la librería para lanzamientos.",
+  "uso": "Duró dos semanas en la mesa de novedades."
+ },
+ {
+  "expresion": "fondo",
+  "tipo": "comercial y distribución",
+  "significado": "Conjunto de títulos de catálogo que ya no son novedad pero se siguen vendiendo.",
+  "uso": "El fondo sostiene las cuentas del año."
+ },
+ {
+  "expresion": "catálogo vivo",
+  "tipo": "comercial y distribución",
+  "significado": "Títulos disponibles a la venta en un momento dado.",
+  "uso": "Tenemos trescientas referencias en catálogo vivo."
+ },
+ {
+  "expresion": "longseller",
+  "tipo": "comercial y distribución",
+  "significado": "Libro que vende de forma sostenida durante mucho tiempo.",
+  "uso": "No fue un éxito rápido, es un longseller."
+ },
+ {
+  "expresion": "PVP",
+  "tipo": "comercial y distribución",
+  "significado": "Precio de venta al público.",
+  "uso": "Subimos el PVP en la nueva edición."
+ },
+ {
+  "expresion": "precio fijo",
+  "tipo": "comercial y distribución",
+  "significado": "Régimen, vigente en algunos países, por el que el precio de un libro lo marca el editor y apenas admite descuento.",
+  "uso": "Con precio fijo no podemos rebajarlo así."
+ },
+ {
+  "expresion": "descuento librero",
+  "tipo": "comercial y distribución",
+  "significado": "Porcentaje sobre el PVP que recibe la librería como margen.",
+  "uso": "El distribuidor pide más descuento librero."
+ },
+ {
+  "expresion": "depósito",
+  "tipo": "comercial y distribución",
+  "significado": "Entrega de libros que se pagan solo si se venden.",
+  "uso": "Los dejamos en depósito en la librería del barrio."
+ },
+ {
+  "expresion": "consignación",
+  "tipo": "comercial y distribución",
+  "significado": "Otra forma de llamar la venta en depósito.",
+  "uso": "Aceptan autores locales en consignación."
+ },
+ {
+  "expresion": "en firme",
+  "tipo": "comercial y distribución",
+  "significado": "Compra que en principio no admite devolución.",
+  "uso": "La escuela pidió cien ejemplares en firme."
+ },
+ {
+  "expresion": "devoluciones",
+  "tipo": "comercial y distribución",
+  "significado": "Ejemplares no vendidos que regresan al distribuidor o editor.",
+  "uso": "Las devoluciones de enero fueron altas."
+ },
+ {
+  "expresion": "pedido de reposición",
+  "tipo": "comercial y distribución",
+  "significado": "Encargo para sustituir lo vendido.",
+  "uso": "Llegó un pedido de reposición de veinte."
+ },
+ {
+  "expresion": "implantación",
+  "tipo": "comercial y distribución",
+  "significado": "Cantidad de ejemplares colocados en librerías al lanzar un título.",
+  "uso": "La implantación fue floja en el sur."
+ },
+ {
+  "expresion": "colocación",
+  "tipo": "comercial y distribución",
+  "significado": "Lugar y visibilidad que un libro consigue en el punto de venta.",
+  "uso": "Se paga colocación en algunas cadenas."
+ },
+ {
+  "expresion": "sell-in",
+  "tipo": "comercial y distribución",
+  "significado": "Ejemplares que la editorial coloca en el canal.",
+  "uso": "El sell-in fue de dos mil."
+ },
+ {
+  "expresion": "sell-out",
+  "tipo": "comercial y distribución",
+  "significado": "Ejemplares que el canal vende efectivamente al público.",
+  "uso": "El sell-out apenas llega a la mitad."
+ },
+ {
+  "expresion": "rotación",
+  "tipo": "comercial y distribución",
+  "significado": "Velocidad con que se venden y reponen los ejemplares.",
+  "uso": "Un título sin rotación vuelve pronto."
+ },
+ {
+  "expresion": "rotura de stock",
+  "tipo": "comercial y distribución",
+  "significado": "Falta de existencias cuando hay demanda.",
+  "uso": "La entrevista provocó rotura de stock."
+ },
+ {
+  "expresion": "agotado",
+  "tipo": "comercial y distribución",
+  "significado": "Sin existencias disponibles, a la espera o no de reimpresión.",
+  "uso": "El primer tomo está agotado."
+ },
+ {
+  "expresion": "descatalogado",
+  "tipo": "comercial y distribución",
+  "significado": "Retirado del catálogo, sin intención de volver a ofrecerlo.",
+  "uso": "Lo descatalogaron el año pasado."
+ },
+ {
+  "expresion": "on sale date",
+  "tipo": "comercial y distribución",
+  "significado": "Expresión inglesa para la fecha desde la que se puede vender un título.",
+  "uso": "No lo exhiban antes del on sale date."
+ },
+ {
+  "expresion": "embargo",
+  "tipo": "comercial y distribución",
+  "significado": "Prohibición de difundir o vender algo antes de una fecha acordada.",
+  "uso": "La reseña está bajo embargo hasta el martes."
+ },
+ {
+  "expresion": "argumentario",
+  "tipo": "comercial y distribución",
+  "significado": "Texto con las razones de venta para comerciales y libreros.",
+  "uso": "El argumentario compara el libro con dos éxitos."
+ },
+ {
+  "expresion": "hoja de venta",
+  "tipo": "comercial y distribución",
+  "significado": "Ficha de una página para presentar un título; en inglés sell sheet.",
+  "uso": "Manda la hoja de venta a las librerías."
+ },
+ {
+  "expresion": "ARC",
+  "tipo": "comercial y distribución",
+  "significado": "Siglas de advance reading copy, ejemplar anticipado para reseñistas o libreros.",
+  "uso": "Enviamos ARC a veinte reseñistas."
+ },
+ {
+  "expresion": "ejemplar de cortesía",
+  "tipo": "comercial y distribución",
+  "significado": "Copia gratuita que se regala o se envía como atención.",
+  "uso": "Aparta ejemplares de cortesía para el autor."
+ },
+ {
+  "expresion": "blurb",
+  "tipo": "comercial y distribución",
+  "significado": "Frase elogiosa breve que se imprime en cubierta o promoción.",
+  "uso": "Conseguimos un blurb de una novelista conocida."
+ },
+ {
+  "expresion": "contracubierta",
+  "tipo": "comercial y distribución",
+  "significado": "Parte posterior de la cubierta, donde suele ir el texto de presentación.",
+  "uso": "El resumen de contracubierta revela demasiado."
+ },
+ {
+  "expresion": "texto de contra",
+  "tipo": "comercial y distribución",
+  "significado": "Forma hablada del texto promocional de la contracubierta.",
+  "uso": "Me falta escribir el texto de contra."
+ },
+ {
+  "expresion": "comp titles",
+  "tipo": "comercial y distribución",
+  "significado": "Títulos comparables usados para situar una obra y estimar ventas.",
+  "uso": "La propuesta incluye tres comp titles."
+ },
+ {
+  "expresion": "P&L",
+  "tipo": "comercial y distribución",
+  "significado": "Siglas inglesas de cuenta de resultados previsional de un título.",
+  "uso": "El P&L no sale con esa tirada."
+ },
+ {
+  "expresion": "escandallo",
+  "tipo": "comercial y distribución",
+  "significado": "Desglose de costes para calcular precio y rentabilidad.",
+  "uso": "Con el nuevo papel, rehaz el escandallo."
+ },
+ {
+  "expresion": "punto de equilibrio",
+  "tipo": "comercial y distribución",
+  "significado": "Ventas necesarias para recuperar los costes.",
+  "uso": "El punto de equilibrio está en ochocientos ejemplares."
+ },
+ {
+  "expresion": "comercial",
+  "tipo": "comercial y distribución",
+  "significado": "En España y en buena parte de América, la persona de ventas que visita librerías.",
+  "uso": "El comercial presenta las novedades en mayo."
+ },
+ {
+  "expresion": "PLV",
+  "tipo": "comercial y distribución",
+  "significado": "Siglas de publicidad en el lugar de venta: expositores, carteles y similares.",
+  "uso": "La campaña incluye PLV."
+ },
+ {
+  "expresion": "ISBN",
+  "tipo": "digital y metadatos",
+  "significado": "Identificador internacional de una edición concreta de un libro.",
+  "uso": "Cada formato lleva su ISBN."
+ },
+ {
+  "expresion": "DOI",
+  "tipo": "digital y metadatos",
+  "significado": "Identificador persistente de objetos digitales, habitual en artículos académicos.",
+  "uso": "Pon el DOI en la referencia."
+ },
+ {
+  "expresion": "ORCID",
+  "tipo": "digital y metadatos",
+  "significado": "Identificador persistente que distingue a cada investigador.",
+  "uso": "El formulario pide tu ORCID."
+ },
+ {
+  "expresion": "ASIN",
+  "tipo": "digital y metadatos",
+  "significado": "Identificador interno de producto de Amazon; no sustituye al ISBN.",
+  "uso": "El ebook solo tiene ASIN."
+ },
+ {
+  "expresion": "EAN",
+  "tipo": "digital y metadatos",
+  "significado": "Código de barras numérico que, en libros, codifica el ISBN.",
+  "uso": "El EAN de la contra no se lee."
+ },
+ {
+  "expresion": "ONIX",
+  "tipo": "digital y metadatos",
+  "significado": "Estándar en XML para intercambiar metadatos comerciales de libros.",
+  "uso": "Manda el ONIX actualizado a la distribuidora."
+ },
+ {
+  "expresion": "BISAC",
+  "tipo": "digital y metadatos",
+  "significado": "Sistema de materias comerciales usado sobre todo en Norteamérica.",
+  "uso": "Elige dos códigos BISAC."
+ },
+ {
+  "expresion": "Thema",
+  "tipo": "digital y metadatos",
+  "significado": "Clasificación temática internacional para el comercio del libro.",
+  "uso": "Convierte las materias a Thema."
+ },
+ {
+  "expresion": "CDU",
+  "tipo": "digital y metadatos",
+  "significado": "Clasificación Decimal Universal, usada en muchas bibliotecas.",
+  "uso": "La signatura sigue la CDU."
+ },
+ {
+  "expresion": "MARC",
+  "tipo": "digital y metadatos",
+  "significado": "Formato de registro bibliográfico usado por bibliotecas.",
+  "uso": "Exporta el registro en MARC."
+ },
+ {
+  "expresion": "palabras clave",
+  "tipo": "digital y metadatos",
+  "significado": "Términos con los que se espera que un lector busque el libro.",
+  "uso": "Revisa las palabras clave de la ficha."
+ },
+ {
+  "expresion": "keywords",
+  "tipo": "digital y metadatos",
+  "significado": "Anglicismo por palabras clave.",
+  "uso": "Las keywords no deben mencionar marcas ajenas."
+ },
+ {
+  "expresion": "ficha del libro",
+  "tipo": "digital y metadatos",
+  "significado": "Registro o página con los datos comerciales y descriptivos de un título.",
+  "uso": "La ficha del libro tiene mal el número de páginas."
+ },
+ {
+  "expresion": "descubribilidad",
+  "tipo": "digital y metadatos",
+  "significado": "Facilidad con que un lector encuentra una obra entre muchas.",
+  "uso": "La serie mejora la descubribilidad."
+ },
+ {
+  "expresion": "SEO",
+  "tipo": "digital y metadatos",
+  "significado": "Optimización para aparecer mejor en buscadores.",
+  "uso": "El título del artículo pide SEO."
+ },
+ {
+  "expresion": "EPUB",
+  "tipo": "digital y metadatos",
+  "significado": "Formato abierto de libro electrónico.",
+  "uso": "Entrega el EPUB validado."
+ },
+ {
+  "expresion": "reflowable",
+  "tipo": "digital y metadatos",
+  "significado": "Diseño de ebook cuyo texto se adapta a la pantalla; en español, fluido o refluible.",
+  "uso": "La novela va en reflowable."
+ },
+ {
+  "expresion": "maquetación fija",
+  "tipo": "digital y metadatos",
+  "significado": "Ebook que conserva la posición de cada elemento; en inglés fixed layout.",
+  "uso": "El álbum infantil pide maquetación fija."
+ },
+ {
+  "expresion": "DRM",
+  "tipo": "digital y metadatos",
+  "significado": "Sistema técnico que restringe la copia o el uso de un archivo.",
+  "uso": "Se vende sin DRM."
+ },
+ {
+  "expresion": "marca de agua digital",
+  "tipo": "digital y metadatos",
+  "significado": "Datos incrustados para rastrear el origen de una copia.",
+  "uso": "Usamos marca de agua digital en vez de DRM."
+ },
+ {
+  "expresion": "texto alternativo",
+  "tipo": "digital y metadatos",
+  "significado": "Descripción de una imagen para quien no puede verla.",
+  "uso": "Faltan textos alternativos en el EPUB."
+ },
+ {
+  "expresion": "accesibilidad nativa",
+  "tipo": "digital y metadatos",
+  "significado": "Accesibilidad prevista desde la producción, no añadida después; en inglés born accessible.",
+  "uso": "Pidieron accesibilidad nativa en el pliego."
+ },
+ {
+  "expresion": "XML-first",
+  "tipo": "digital y metadatos",
+  "significado": "Flujo en que el contenido se estructura en XML antes de generar los formatos.",
+  "uso": "La colección pasó a XML-first."
+ },
+ {
+  "expresion": "single source",
+  "tipo": "digital y metadatos",
+  "significado": "Fuente única de la que salen impreso, digital y web.",
+  "uso": "Con single source corriges una sola vez."
+ },
+ {
+  "expresion": "EPUBCheck",
+  "tipo": "digital y metadatos",
+  "significado": "Herramienta oficial de validación de archivos EPUB.",
+  "uso": "EPUBCheck marca dos errores."
+ },
+ {
+  "expresion": "PDF/X",
+  "tipo": "digital y metadatos",
+  "significado": "Familia de normas de PDF pensadas para intercambio en imprenta.",
+  "uso": "La imprenta exige PDF/X."
+ },
+ {
+  "expresion": "preflight",
+  "tipo": "digital y metadatos",
+  "significado": "Revisión automática de un archivo antes de imprimir o publicar.",
+  "uso": "El preflight detectó una fuente sin incrustar."
+ },
+ {
+  "expresion": "incrustar fuentes",
+  "tipo": "digital y metadatos",
+  "significado": "Incluir las tipografías dentro del archivo.",
+  "uso": "Hay que incrustar fuentes en el PDF."
+ },
+ {
+  "expresion": "síntesis de voz",
+  "tipo": "digital y metadatos",
+  "significado": "Lectura generada por software; en inglés text to speech.",
+  "uso": "Probaron síntesis de voz para el boletín."
+ },
+ {
+  "expresion": "AI narration",
+  "tipo": "digital y metadatos",
+  "significado": "Expresión inglesa para narración con voz sintética; las plataformas suelen exigir declararla.",
+  "uso": "La ficha indica AI narration."
+ },
+ {
+  "expresion": "paywall",
+  "tipo": "digital y metadatos",
+  "significado": "Barrera que exige pago o suscripción para acceder a un contenido.",
+  "uso": "El reportaje quedó tras el paywall."
+ },
+ {
+  "expresion": "clickbait",
+  "tipo": "digital y metadatos",
+  "significado": "Titular o gancho que promete de más para lograr clics.",
+  "uso": "No titulen con clickbait."
+ },
+ {
+  "expresion": "preprint",
+  "tipo": "digital y metadatos",
+  "significado": "Versión de un artículo difundida antes de la revisión por pares.",
+  "uso": "Subió el preprint a un repositorio."
+ },
+ {
+  "expresion": "postprint",
+  "tipo": "digital y metadatos",
+  "significado": "Versión aceptada tras la revisión, previa a la maquetación de la revista.",
+  "uso": "La revista permite archivar el postprint."
+ },
+ {
+  "expresion": "APC",
+  "tipo": "digital y metadatos",
+  "significado": "Siglas de article processing charge, cargo por publicar en acceso abierto.",
+  "uso": "La APC la paga el proyecto."
+ },
+ {
+  "expresion": "ahead of print",
+  "tipo": "digital y metadatos",
+  "significado": "Publicado en línea antes de asignarse a un número.",
+  "uso": "El artículo está ahead of print."
+ },
+ {
+  "expresion": "escritor de mapa",
+  "tipo": "escritura y escena",
+  "significado": "Quien planifica la trama antes de escribir; en inglés plotter.",
+  "uso": "Soy de mapa: sin escaleta no empiezo."
+ },
+ {
+  "expresion": "escritor de brújula",
+  "tipo": "escritura y escena",
+  "significado": "Quien descubre la historia mientras escribe; en inglés pantser.",
+  "uso": "Como escritora de brújula, reescribo mucho."
+ },
+ {
+  "expresion": "info dump",
+  "tipo": "escritura y escena",
+  "significado": "Bloque de información soltado de golpe que frena el relato.",
+  "uso": "El primer capítulo es un info dump."
+ },
+ {
+  "expresion": "show, don't tell",
+  "tipo": "escritura y escena",
+  "significado": "Consigna de mostrar con acciones y detalles en lugar de resumir; no es una regla absoluta.",
+  "uso": "Aquí aplica show, don't tell."
+ },
+ {
+  "expresion": "in medias res",
+  "tipo": "escritura y escena",
+  "significado": "Comienzo del relato en plena acción.",
+  "uso": "La novela arranca in medias res."
+ },
+ {
+  "expresion": "cliffhanger",
+  "tipo": "escritura y escena",
+  "significado": "Final en suspenso que empuja a seguir.",
+  "uso": "Cierra el episodio con un cliffhanger."
+ },
+ {
+  "expresion": "deus ex machina",
+  "tipo": "escritura y escena",
+  "significado": "Solución caída del cielo, no preparada por la trama.",
+  "uso": "Ese heredero es un deus ex machina."
+ },
+ {
+  "expresion": "MacGuffin",
+  "tipo": "escritura y escena",
+  "significado": "Objeto o meta que mueve la trama aunque su contenido importe poco.",
+  "uso": "El maletín es un MacGuffin."
+ },
+ {
+  "expresion": "arma de Chéjov",
+  "tipo": "escritura y escena",
+  "significado": "Principio de que lo que se destaca debe tener función después.",
+  "uso": "La pistola del salón es un arma de Chéjov."
+ },
+ {
+  "expresion": "plot twist",
+  "tipo": "escritura y escena",
+  "significado": "Giro inesperado de la trama.",
+  "uso": "El plot twist se ve venir."
+ },
+ {
+  "expresion": "agujero de guion",
+  "tipo": "escritura y escena",
+  "significado": "Contradicción o vacío lógico en la historia.",
+  "uso": "Hay un agujero de guion con las llaves."
+ },
+ {
+  "expresion": "arco del personaje",
+  "tipo": "escritura y escena",
+  "significado": "Transformación que sufre un personaje.",
+  "uso": "El antagonista no tiene arco."
+ },
+ {
+  "expresion": "narrador no fiable",
+  "tipo": "escritura y escena",
+  "significado": "Narrador cuyo relato el lector aprende a poner en duda.",
+  "uso": "Juega con un narrador no fiable."
+ },
+ {
+  "expresion": "beta reader",
+  "tipo": "escritura y escena",
+  "significado": "Lector que prueba el manuscrito antes de publicarlo; lector cero.",
+  "uso": "Tres beta readers coinciden en el final."
+ },
+ {
+  "expresion": "lector cero",
+  "tipo": "escritura y escena",
+  "significado": "Primera persona que lee y comenta un manuscrito.",
+  "uso": "Mi hermana es mi lectora cero."
+ },
+ {
+  "expresion": "lector de sensibilidad",
+  "tipo": "escritura y escena",
+  "significado": "Revisor que señala representaciones problemáticas desde un conocimiento específico.",
+  "uso": "Contrataron un lector de sensibilidad."
+ },
+ {
+  "expresion": "escaleta",
+  "tipo": "escritura y escena",
+  "significado": "Lista ordenada de escenas o bloques de un guion o programa.",
+  "uso": "Pásame la escaleta del segundo acto."
+ },
+ {
+  "expresion": "logline",
+  "tipo": "escritura y escena",
+  "significado": "Frase o dos que condensan protagonista, conflicto y apuesta.",
+  "uso": "Dame la logline sin adjetivos."
+ },
+ {
+  "expresion": "tratamiento",
+  "tipo": "escritura y escena",
+  "significado": "Relato en prosa del desarrollo de una película o serie antes del guion.",
+  "uso": "El tratamiento tiene doce páginas."
+ },
+ {
+  "expresion": "pitch",
+  "tipo": "escritura y escena",
+  "significado": "Presentación breve para vender un proyecto.",
+  "uso": "Tengo cinco minutos para el pitch."
+ },
+ {
+  "expresion": "elevator pitch",
+  "tipo": "escritura y escena",
+  "significado": "Presentación que cabe en el tiempo de un viaje en ascensor.",
+  "uso": "Prepara tu elevator pitch para la feria."
+ },
+ {
+  "expresion": "biblia",
+  "tipo": "escritura y escena",
+  "significado": "Documento que fija mundo, personajes y reglas de una serie o saga.",
+  "uso": "Eso contradice la biblia."
+ },
+ {
+  "expresion": "piloto",
+  "tipo": "escritura y escena",
+  "significado": "Primer episodio que presenta y prueba una serie.",
+  "uso": "Están reescribiendo el piloto."
+ },
+ {
+  "expresion": "teaser",
+  "tipo": "escritura y escena",
+  "significado": "Secuencia inicial antes de la cabecera, o adelanto promocional.",
+  "uso": "El teaser dura dos minutos."
+ },
+ {
+  "expresion": "cold open",
+  "tipo": "escritura y escena",
+  "significado": "Apertura en escena antes de los créditos.",
+  "uso": "El cold open es la persecución."
+ },
+ {
+  "expresion": "showrunner",
+  "tipo": "escritura y escena",
+  "significado": "Responsable creativo y de producción de una serie.",
+  "uso": "El showrunner aprueba cada guion."
+ },
+ {
+  "expresion": "writers room",
+  "tipo": "escritura y escena",
+  "significado": "Equipo y espacio donde se escribe una serie en conjunto; en español, sala de guionistas.",
+  "uso": "La idea salió en la writers room."
+ },
+ {
+  "expresion": "script doctor",
+  "tipo": "escritura y escena",
+  "significado": "Especialista que diagnostica y arregla guiones ajenos.",
+  "uso": "Llamaron a un script doctor."
+ },
+ {
+  "expresion": "punch-up",
+  "tipo": "escritura y escena",
+  "significado": "Pasada para mejorar chistes o fuerza de un guion.",
+  "uso": "Falta un punch-up de los diálogos."
+ },
+ {
+  "expresion": "beat",
+  "tipo": "escritura y escena",
+  "significado": "Unidad mínima de acción o cambio en una escena; también pausa breve indicada.",
+  "uso": "En ese beat ella decide mentir."
+ },
+ {
+  "expresion": "acotación",
+  "tipo": "escritura y escena",
+  "significado": "Indicación del texto teatral o de guion que no se dice.",
+  "uso": "La acotación pide que salga por la izquierda."
+ },
+ {
+  "expresion": "didascalia",
+  "tipo": "escritura y escena",
+  "significado": "Otro nombre de la acotación, más académico.",
+  "uso": "Las didascalias son mínimas."
+ },
+ {
+  "expresion": "mutis",
+  "tipo": "escritura y escena",
+  "significado": "Salida de un personaje de escena.",
+  "uso": "Hace mutis por el foro."
+ },
+ {
+  "expresion": "hacer mutis por el foro",
+  "tipo": "escritura y escena",
+  "significado": "Salir por el fondo del escenario; en sentido figurado, irse discretamente.",
+  "uso": "Cuando pidieron voluntarios, hizo mutis por el foro."
+ },
+ {
+  "expresion": "aparte",
+  "tipo": "escritura y escena",
+  "significado": "Parlamento que se supone que los demás personajes no oyen.",
+  "uso": "El criado suelta un aparte."
+ },
+ {
+  "expresion": "bolo",
+  "tipo": "escritura y escena",
+  "significado": "Función suelta contratada fuera de temporada o de gira; uso coloquial extendido en España y otros países.",
+  "uso": "Este sábado tenemos un bolo en un pueblo."
+ },
+ {
+  "expresion": "pasar letra",
+  "tipo": "escritura y escena",
+  "significado": "Repasar el texto memorizado.",
+  "uso": "Vamos a pasar letra antes del ensayo."
+ },
+ {
+  "expresion": "pie",
+  "tipo": "escritura y escena",
+  "significado": "Última palabra o señal que indica a un actor que le toca.",
+  "uso": "Me diste mal el pie."
+ },
+ {
+  "expresion": "morcilla",
+  "tipo": "escritura y escena",
+  "significado": "Frase que un actor añade por su cuenta.",
+  "uso": "Metió una morcilla y todos rieron."
+ },
+ {
+  "expresion": "italiana",
+  "tipo": "escritura y escena",
+  "significado": "Ensayo diciendo el texto rápido y sin interpretar.",
+  "uso": "Hagamos una italiana."
+ },
+ {
+  "expresion": "mucha mierda",
+  "tipo": "escritura y escena",
+  "significado": "Fórmula teatral para desear suerte antes de la función.",
+  "uso": "Mucha mierda esta noche."
+ },
+ {
+  "expresion": "quedarse en blanco",
+  "tipo": "escritura y escena",
+  "significado": "Olvidar el texto en plena actuación.",
+  "uso": "Me quedé en blanco en el monólogo."
+ },
+ {
+  "expresion": "cuarta pared",
+  "tipo": "escritura y escena",
+  "significado": "Límite imaginario entre escena y público; se rompe al dirigirse a él.",
+  "uso": "El protagonista rompe la cuarta pared."
+ },
+ {
+  "expresion": "voz en off",
+  "tipo": "escritura y escena",
+  "significado": "Voz que se oye sin que quien habla aparezca en imagen.",
+  "uso": "El arranque va con voz en off."
+ },
+ {
+  "expresion": "V.O.",
+  "tipo": "escritura y escena",
+  "significado": "En guion anglosajón, voice over, voz superpuesta; en exhibición, también versión original.",
+  "uso": "Marca ese parlamento como V.O."
+ },
+ {
+  "expresion": "O.S.",
+  "tipo": "escritura y escena",
+  "significado": "En guion anglosajón, off screen: el personaje está en la escena pero fuera de cuadro.",
+  "uso": "Ella grita O.S. desde la cocina."
+ },
+ {
+  "expresion": "raccord",
+  "tipo": "escritura y escena",
+  "significado": "Continuidad entre planos; en muchos países de América se dice continuidad.",
+  "uso": "Hay un fallo de raccord con el vaso."
+ },
+ {
+  "expresion": "sic",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Así; advierte que se reproduce tal cual algo que parece erróneo.",
+  "uso": "La carta decía «haiga» (sic)."
+ },
+ {
+  "expresion": "ibídem",
+  "tipo": "latinismo y abreviatura",
+  "significado": "En el mismo lugar; remite a la obra citada inmediatamente antes. Se abrevia ibid. o ib.",
+  "uso": "Pon ibid. y la página."
+ },
+ {
+  "expresion": "ídem",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Lo mismo; evita repetir el autor u otro dato. Se abrevia íd.",
+  "uso": "La segunda nota va con íd."
+ },
+ {
+  "expresion": "op. cit.",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Obra citada; remite a un título ya mencionado. Muchos manuales actuales lo desaconsejan.",
+  "uso": "Cambia op. cit. por el título abreviado."
+ },
+ {
+  "expresion": "loc. cit.",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Lugar citado; remite al mismo pasaje ya indicado.",
+  "uso": "El loc. cit. confunde al lector."
+ },
+ {
+  "expresion": "cf.",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Del latín confer: compárese.",
+  "uso": "Cf. el capítulo tercero."
+ },
+ {
+  "expresion": "cfr.",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Variante de cf., frecuente en textos en español.",
+  "uso": "Cfr. la nota anterior."
+ },
+ {
+  "expresion": "vid.",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Del latín vide: véase.",
+  "uso": "Vid. anexo."
+ },
+ {
+  "expresion": "v. gr.",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Verbigracia, por ejemplo.",
+  "uso": "Hay recursos sonoros, v. gr., la aliteración."
+ },
+ {
+  "expresion": "i. e.",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Del latín id est: es decir.",
+  "uso": "El texto base, i. e., el manuscrito."
+ },
+ {
+  "expresion": "e. g.",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Del latín exempli gratia: por ejemplo; más propio de textos en inglés.",
+  "uso": "En el original inglés pone e. g."
+ },
+ {
+  "expresion": "et al.",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Y otros; abrevia la lista de autores.",
+  "uso": "Citar como Rivas et al."
+ },
+ {
+  "expresion": "passim",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Aquí y allá; el tema aparece disperso en la obra.",
+  "uso": "El motivo del agua, passim."
+ },
+ {
+  "expresion": "supra",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Arriba; remite a algo anterior en el texto.",
+  "uso": "Véase supra."
+ },
+ {
+  "expresion": "infra",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Abajo; remite a algo posterior.",
+  "uso": "Lo trato infra."
+ },
+ {
+  "expresion": "apud",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Tomado de, citado en una obra intermedia.",
+  "uso": "Pérez, apud Soto."
+ },
+ {
+  "expresion": "ca.",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Del latín circa: hacia, aproximadamente; también c.",
+  "uso": "Nacido ca. 1500."
+ },
+ {
+  "expresion": "s. a.",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Sin año; también sine anno.",
+  "uso": "El folleto figura s. a."
+ },
+ {
+  "expresion": "s. f.",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Sin fecha.",
+  "uso": "La fuente es s. f., anótalo."
+ },
+ {
+  "expresion": "s. l.",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Sin lugar de publicación.",
+  "uso": "La ficha dice s. l."
+ },
+ {
+  "expresion": "s. n.",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Sin nombre de editor; también sine nomine.",
+  "uso": "Impreso s. n."
+ },
+ {
+  "expresion": "N. del T.",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Nota del traductor.",
+  "uso": "El juego de palabras pide una N. del T."
+ },
+ {
+  "expresion": "N. del E.",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Nota del editor.",
+  "uso": "La aclaración va como N. del E."
+ },
+ {
+  "expresion": "N. del A.",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Nota del autor.",
+  "uso": "Marca esa como N. del A."
+ },
+ {
+  "expresion": "P. D.",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Posdata.",
+  "uso": "El correo traía una P. D. urgente."
+ },
+ {
+  "expresion": "ms.",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Manuscrito.",
+  "uso": "Se conserva el ms. original."
+ },
+ {
+  "expresion": "p. y pp.",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Página y páginas.",
+  "uso": "Pon pp. cuando sea un intervalo."
+ },
+ {
+  "expresion": "ss.",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Siguientes, tras un número de página.",
+  "uso": "Véase p. 20 y ss."
+ },
+ {
+  "expresion": "vol.",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Volumen.",
+  "uso": "Está en el vol. segundo."
+ },
+ {
+  "expresion": "ed.",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Según el contexto, edición o editor.",
+  "uso": "Aclara si ed. es la persona o la edición."
+ },
+ {
+  "expresion": "coord.",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Coordinador o coordinadora de una obra colectiva.",
+  "uso": "Figura como coord., no como autora."
+ },
+ {
+  "expresion": "ex libris",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Marca o etiqueta que indica a quién pertenece un ejemplar.",
+  "uso": "El ejemplar lleva un ex libris grabado."
+ },
+ {
+  "expresion": "in extenso",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Por entero, con toda la extensión.",
+  "uso": "Reproducen la carta in extenso."
+ },
+ {
+  "expresion": "motu proprio",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Por propia iniciativa; se escribe así, sin la preposición de.",
+  "uso": "El autor revisó motu proprio las notas."
+ },
+ {
+  "expresion": "opera prima",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Primera obra de un autor o cineasta; en español se escribe también ópera prima.",
+  "uso": "Es su ópera prima."
+ },
+ {
+  "expresion": "lapsus calami",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Error involuntario al escribir.",
+  "uso": "Fue un lapsus calami."
+ },
+ {
+  "expresion": "corrigenda",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Cosas que deben corregirse; lista de correcciones.",
+  "uso": "La revista publicó una corrigenda."
+ },
+ {
+  "expresion": "verbatim",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Palabra por palabra.",
+  "uso": "Transcríbelo verbatim."
+ },
+ {
+  "expresion": "ad libitum",
+  "tipo": "latinismo y abreviatura",
+  "significado": "A voluntad; en escena y música, con libertad de ejecución.",
+  "uso": "El actor improvisa ad libitum."
+ },
+ {
+  "expresion": "TBC",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Del inglés to be confirmed: por confirmar; frecuente en calendarios editoriales.",
+  "uso": "Fecha de salida: TBC."
+ },
+ {
+  "expresion": "TK",
+  "tipo": "latinismo y abreviatura",
+  "significado": "Marca anglosajona de texto pendiente (to come), usada en redacciones y editoriales.",
+  "uso": "La cifra va como TK."
+ }
+]

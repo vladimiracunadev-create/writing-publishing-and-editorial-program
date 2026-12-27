@@ -338,7 +338,7 @@ Se prepara la adaptación de una novela a obra de teatro. 1) Identifica la obra 
 | **Bloqueo de imagen** | Picture lock | Momento en que el montaje de imagen queda cerrado y pasa a sonido y color. |
 | **Transmedia** | Transmedia | Forma de contar un universo repartiendo partes de la historia en varios medios coordinados. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 46](../docs/glosarios/bloque-46.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

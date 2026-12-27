@@ -224,7 +224,7 @@ Caso: una editorial quiere preparar una presentación comparada de tres textos f
 | **incunable** | incunabulum | Libro impreso en Europa antes de 1501. |
 | **edición de estudio** | study edition | Edición con introducción, notas y herramientas para analizar el texto. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 15](../docs/glosarios/bloque-15.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

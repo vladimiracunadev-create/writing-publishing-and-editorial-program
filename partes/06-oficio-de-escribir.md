@@ -324,7 +324,7 @@ Texto original, tercera persona cercana: «Marta miró la mesa; sabía que Pedro
 | **restricción formal** | constraint | Regla impuesta a la escritura para forzar soluciones nuevas |
 | **retroalimentación** | feedback | Comentarios sobre lo que un texto hace, ofrecidos para mejorarlo |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 06](../docs/glosarios/bloque-06.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

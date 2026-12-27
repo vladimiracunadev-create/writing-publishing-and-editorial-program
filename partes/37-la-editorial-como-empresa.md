@@ -309,7 +309,7 @@ Un lector avisa de que una fotografía de un libro recién publicado pertenece a
 | **Fe de erratas** | errata | Lista o aviso que corrige errores detectados en un libro ya publicado. |
 | **Rotación de inventario** | inventory turnover | Frecuencia con que se vende y repone el stock en un periodo. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 37](../docs/glosarios/bloque-37.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

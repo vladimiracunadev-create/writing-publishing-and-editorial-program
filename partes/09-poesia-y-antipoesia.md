@@ -281,7 +281,7 @@ Partamos de la frase hecha «el tiempo vuela». 1) Anota qué sensación quieres
 | **Caligrama** | calligram | Poema cuya disposición en la página dibuja un objeto relacionado con su tema. |
 | **Poemario** | poetry collection | Libro que reúne poemas ordenados con un criterio editorial. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 09](../docs/glosarios/bloque-09.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

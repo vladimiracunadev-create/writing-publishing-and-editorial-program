@@ -296,7 +296,7 @@ Caso: recibes una novela de 200 páginas de un autor desconocido. 1) Léela ente
 | **informe de lectura** | reader's report | Documento en que un lector profesional analiza un original y recomienda qué hacer con él. |
 | **verificación** | fact-checking | Proceso de comprobar si un dato o una afirmación es cierta mediante fuentes. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 05](../docs/glosarios/bloque-05.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

@@ -234,7 +234,7 @@ Caso: una columna de seiscientas palabras. 1) Numera los párrafos. 2) Junto a c
 | **conocimiento previo** | prior knowledge | Lo que ya sabes y te permite entender algo nuevo. |
 | **marcas de lectura** | annotation | Señales que dejas en el texto o aparte para recordar y pensar lo leído. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 01](../docs/glosarios/bloque-01.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

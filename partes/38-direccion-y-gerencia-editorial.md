@@ -295,7 +295,7 @@ En el calendario maestro, tres libros llegan a corrección en el mismo mes. 1) S
 | **Gobernanza de datos** | data governance | Reglas sobre quién es responsable de los datos, cómo se cuidan y quién accede. |
 | **Continuidad** | continuity | Capacidad de una organización de seguir funcionando ante la ausencia de personas clave. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 38](../docs/glosarios/bloque-38.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

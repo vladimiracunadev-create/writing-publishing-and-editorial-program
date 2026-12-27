@@ -252,7 +252,7 @@ Caso: terminaste un texto de una página. 1) Eliges a una persona que no conoce 
 | **portafolio** | portfolio | Selección comentada de tus trabajos que muestra tu nivel y tu progreso. |
 | **destinatario** | addressee | Persona o grupo a quien se dirige el texto. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 02](../docs/glosarios/bloque-02.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

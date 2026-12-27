@@ -255,7 +255,7 @@ Imaginemos una obra medieval conservada en tres manuscritos. 1) Anotamos cuándo
 | **voseo** | voseo | Uso de vos como pronombre de segunda persona en muchas variedades americanas |
 | **Unicode** | Unicode | Estándar que asigna un código a los caracteres de casi todas las escrituras del mundo |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 16](../docs/glosarios/bloque-16.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

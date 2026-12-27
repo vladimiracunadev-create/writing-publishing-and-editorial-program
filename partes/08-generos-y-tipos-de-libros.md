@@ -415,7 +415,7 @@ Caso: un libro combina recetas, memoria familiar y fotografías. 1) Lista sus co
 | **libro por encargo** | commissioned book | Libro que se hace a pedido de un cliente o institución, con un brief. |
 | **híbrido** | hybrid | Libro que mezcla formas de más de un género. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 08](../docs/glosarios/bloque-08.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

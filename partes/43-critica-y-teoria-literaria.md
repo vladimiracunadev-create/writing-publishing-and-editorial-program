@@ -273,7 +273,7 @@ Un estudiante revisa su ensayo antes de entregarlo. 1) Subraya la tesis y compru
 | **falacia** | fallacy | Razonamiento que parece válido pero no lo es. |
 | **reseña** | review | Texto breve que informa sobre una obra y la valora con argumentos. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 43](../docs/glosarios/bloque-43.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

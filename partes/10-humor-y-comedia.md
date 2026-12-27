@@ -235,7 +235,7 @@ Tienes una escena cómica de una página. 1) Elige dos lectores que no te conozc
 | **Calambur** | pun by regrouping | Juego de palabras que cambia de sentido al agrupar las sílabas de otra manera. |
 | **Pie de viñeta** | caption | Texto breve que acompaña un dibujo y completa o contradice su sentido. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 10](../docs/glosarios/bloque-10.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

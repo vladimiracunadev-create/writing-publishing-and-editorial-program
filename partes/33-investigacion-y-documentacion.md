@@ -267,7 +267,7 @@ Luis prepara un libro sobre una fábrica cerrada. 1) Elige a tres exobreros de d
 | **Anacronismo** | anachronism | Elemento colocado en una época a la que no corresponde. |
 | **Dominio público** | public domain | Situación de una obra cuyos derechos patrimoniales ya no están vigentes, según la ley aplicable. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 33](../docs/glosarios/bloque-33.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

@@ -310,7 +310,7 @@ En una aventura breve, el jugador puede confiar o no en un guía. 1) Define una 
 | **Diseño narrativo** | Narrative design | Trabajo que integra historia, mundo y mecánicas de un videojuego. |
 | **Dossier** | Pitch deck / dossier | Carpeta de presentación de un proyecto con sinopsis, personajes, intención y datos de contacto. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 45](../docs/glosarios/bloque-45.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

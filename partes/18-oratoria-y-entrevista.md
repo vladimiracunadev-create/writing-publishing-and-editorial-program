@@ -266,7 +266,7 @@ Tienes una hora de audio con una editora. 1) Transcribes completa, con minutos, 
 | **Transcripción** | Transcript | Texto escrito que reproduce lo dicho en una grabación. |
 | **Consentimiento informado** | Informed consent | Aceptación de participar tras conocer para qué y dónde se usará lo que se diga. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 18](../docs/glosarios/bloque-18.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

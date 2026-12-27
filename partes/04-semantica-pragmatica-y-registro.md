@@ -256,7 +256,7 @@ Quieres comunicar a una autora que su manuscrito llega con retraso al comité. 1
 | **deixis** | deixis | Uso de palabras que señalan según quién habla, dónde y cuándo, como «yo», «aquí» o «ahora». |
 | **género discursivo** | genre | Forma de texto reconocible por su propósito y estructura, como la reseña o la carta. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 04](../docs/glosarios/bloque-04.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

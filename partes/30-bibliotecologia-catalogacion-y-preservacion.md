@@ -309,7 +309,7 @@ Un repositorio tiene doscientos documentos con enlaces externos. Pasos: 1) toma 
 | **URN** | URN | Nombre persistente de un recurso, independiente de su ubicación actual. |
 | **índice analítico** | back-of-book index | Lista alfabética de temas y nombres de un libro con sus páginas. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 30](../docs/glosarios/bloque-30.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

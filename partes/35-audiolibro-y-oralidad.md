@@ -262,7 +262,7 @@ Una editorial pequeña quiere publicar en audio una guía técnica y una novela.
 | **Clonación de voz** | voice cloning | Creación de una voz artificial que imita la de una persona concreta. |
 | **Metadatos** | metadata | Datos que describen un archivo o una obra, como título, autoría y duración. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 35](../docs/glosarios/bloque-35.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

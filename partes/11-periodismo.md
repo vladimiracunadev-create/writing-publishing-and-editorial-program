@@ -293,7 +293,7 @@ Caso: el titular dice «Prohíben los libros en las escuelas», pero el texto ha
 | **rectificación** | correction | Corrección pública de un error que ya fue publicado. |
 | **periodismo de datos** | data journalism | Periodismo que usa bases de datos y estadísticas como fuente principal. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 11](../docs/glosarios/bloque-11.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

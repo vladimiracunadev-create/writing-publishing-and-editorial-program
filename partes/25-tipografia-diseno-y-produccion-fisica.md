@@ -307,7 +307,7 @@ Caso: llegan dos cotizaciones para 1.000 ejemplares. 1) Pasa ambas a una tabla c
 | **imposición** | imposition | Ordenamiento de las páginas en el pliego para que queden bien al plegar. |
 | **impresión bajo demanda** | print on demand | Producción de uno o pocos ejemplares solo cuando se piden. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 25](../docs/glosarios/bloque-25.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

@@ -269,7 +269,7 @@ Varios lectores de prueba dejan una novela en el capítulo tres. Pasos: 1) Pide 
 | **muestra** | sample | Grupo de personas que participa en un estudio y representa, con límites, a un conjunto mayor. |
 | **consentimiento informado** | informed consent | Aceptación voluntaria de participar en un estudio tras conocer su propósito y sus riesgos. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 34](../docs/glosarios/bloque-34.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

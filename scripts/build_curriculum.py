@@ -183,6 +183,10 @@ for p in parts:
     pm.append(f"{p['n']:02d}. **{p['title']}** — clases {rango(p)} ({p['count']})")
 (ROOT / "docs/PROGRAMA-MAESTRO.md").write_text("\n".join(pm) + "\n\n" + TAIL, encoding="utf-8")
 
+# --- glosarios
+import glosarios  # noqa: E402
+glosarios.generar(parts)
+
 # --- README: tabla de partes y cifras
 rows = ["| Bloque | Tema | Qué se aprende | Clases | Guía |", "|--:|---|---|--:|---|"]
 for p in parts:

@@ -323,7 +323,7 @@ Un autor recibe una oferta: pagar a un blog por una reseña positiva sin indicar
 | **Marketing de fondo** | backlist marketing | Acciones para mantener la venta de libros publicados hace tiempo. |
 | **Mediador** | gatekeeper | Persona que decide o recomienda qué libros llegan a otro lector, como docente o librero. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 40](../docs/glosarios/bloque-40.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

@@ -251,7 +251,7 @@ Recibes un capítulo sobre la historia de una colección editorial. 1) Subrayas 
 | **Comparables** | Comp titles | Libros existentes similares que se mencionan en una propuesta para situar el nuevo proyecto en el mercado. |
 | **Verificación de datos** | Fact-checking | Comprobación sistemática de datos, citas y atribuciones contra sus fuentes antes de publicar. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 12](../docs/glosarios/bloque-12.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

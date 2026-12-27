@@ -323,7 +323,7 @@ Se quiere saber cómo corregir mejor un capítulo de 3000 palabras. Pasos: 1) de
 | **voz sintética** | synthetic voice | Audio de habla producido por un sistema y no grabado por una persona. |
 | **declaración de uso de IA** | AI use statement | Documento que informa qué herramientas de IA se usaron, para qué y con qué revisión. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 32](../docs/glosarios/bloque-32.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

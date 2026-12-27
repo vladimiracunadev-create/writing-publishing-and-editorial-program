@@ -281,7 +281,7 @@ Recibes un borrador de un capítulo traducido con IA. Pasos: 1) lee el original 
 | **territorio** | territory | Zona geográfica para la que se concede o se tiene un derecho de venta. |
 | **feria de derechos** | rights fair | Encuentro profesional donde se negocian licencias entre editoriales y agencias. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 31](../docs/glosarios/bloque-31.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

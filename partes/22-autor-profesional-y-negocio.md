@@ -277,7 +277,7 @@ Caso: llega una oferta de edición. 1) Se lee el contrato completo y se subrayan
 | **opción sobre obra futura** | option clause | Cláusula que da a la editorial prioridad para leer o publicar la siguiente obra del autor. |
 | **retención** | withholding | Parte de un pago que se descuenta por adelantado para el pago de impuestos, según la ley aplicable. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 22](../docs/glosarios/bloque-22.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

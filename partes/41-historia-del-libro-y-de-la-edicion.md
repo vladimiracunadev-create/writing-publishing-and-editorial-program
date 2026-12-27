@@ -302,7 +302,7 @@ Un equipo editorial quiere pensar cómo será su catálogo en diez años. 1) Eli
 | **impresión bajo demanda** | print on demand | Sistema en que cada ejemplar se imprime cuando alguien lo compra. |
 | **derecho de autor** | copyright | Conjunto de derechos que la ley reconoce a quien crea una obra sobre su uso y explotación. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 41](../docs/glosarios/bloque-41.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

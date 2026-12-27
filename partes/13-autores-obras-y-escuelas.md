@@ -373,7 +373,7 @@ Comparamos a Rulfo y García Márquez en cómo tratan lo extraordinario. 1) Eleg
 | **traducción** | translation | Versión de una obra a otra lengua que implica interpretación |
 | **influencia** | influence | Efecto de una obra o autor sobre otros que adoptan o transforman sus recursos |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 13](../docs/glosarios/bloque-13.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 

@@ -291,7 +291,7 @@ Caso: se audita un capítulo de un libro con licencia abierta. 1) Se define el a
 | **DRM** | DRM | Sistema de gestión de derechos digitales que restringe el uso de un archivo mediante cifrado. |
 | **PDF etiquetado** | tagged PDF | PDF con estructura interna que identifica títulos, párrafos, tablas e imágenes para tecnologías de apoyo. |
 
-Glosario general: [docs/GLOSARIO.md](../docs/GLOSARIO.md).
+Todos los términos de sus clases: [glosario del bloque 26](../docs/glosarios/bloque-26.md) · [todos los glosarios](../docs/GLOSARIO.md).
 
 ## ✅ Al terminar podrás
 
