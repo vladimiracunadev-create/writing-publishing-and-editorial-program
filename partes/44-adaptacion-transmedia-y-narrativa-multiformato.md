@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-44%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-20-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-40-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-44%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-20-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-40-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,30 +67,30 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [44.01 · Adaptar no es copiar: fidelidad, transformación y medio](../classes/44/01/README.md) | Ensayo breve con criterios de fidelidad aplicados a una adaptación conocida | 📝 ficha (por desarrollar) |
-| 2 | [44.02 · Del libro al cine: lenguaje audiovisual y núcleo dramático](../classes/44/02/README.md) | Documento de una página con el núcleo dramático y lo que se sacrifica | 📝 ficha (por desarrollar) |
-| 3 | [44.03 · Novela a largometraje: tratamiento, secuencias y guion](../classes/44/03/README.md) | Tratamiento de 5 a 8 páginas y escaleta de secuencias de una novela breve | 📝 ficha (por desarrollar) |
-| 4 | [44.04 · Libro a serie: biblia, piloto, episodios y temporadas](../classes/44/04/README.md) | Biblia de serie con premisa, personajes, arco de temporada y episodio piloto esbozado | 📝 ficha (por desarrollar) |
-| 5 | [44.05 · Libro a teatro: dramaturgia, actos, escena y espacio](../classes/44/05/README.md) | Adaptación de una escena a texto teatral con acotaciones y espacio definido | 📝 ficha (por desarrollar) |
-| 6 | [44.06 · Libro a musical, animación y formatos híbridos](../classes/44/06/README.md) | Propuesta de adaptación híbrida con momentos clave y justificación del lenguaje | 📝 ficha (por desarrollar) |
-| 7 | [44.07 · Libro a cómic y novela gráfica](../classes/44/07/README.md) | Guion de cómic de cuatro páginas adaptadas de un capítulo, con layout | 📝 ficha (por desarrollar) |
-| 8 | [44.08 · Libro a videojuego: narrativa interactiva y agencia](../classes/44/08/README.md) | Mapa de decisiones de una escena con ramas, consecuencias y objetivo | 📝 ficha (por desarrollar) |
-| 9 | [44.09 · Libro a podcast y ficción sonora](../classes/44/09/README.md) | Guion sonoro de un episodio con diálogos, efectos y música indicados | 📝 ficha (por desarrollar) |
-| 10 | [44.10 · Novelización: cine, serie, juego o podcast hacia libro](../classes/44/10/README.md) | Capítulo de novelización de una escena con interioridad y descripción añadidas | 📝 ficha (por desarrollar) |
-| 11 | [44.11 · Transmedia: un universo, múltiples medios](../classes/44/11/README.md) | Mapa de un universo con piezas por medio, aporte propio y reglas comunes | 📝 ficha (por desarrollar) |
-| 12 | [44.12 · Derechos audiovisuales, opción, adaptación y derivados](../classes/44/12/README.md) | Tabla de derechos de una obra con cedidos, reservados y plazos de ejemplo | 📝 ficha (por desarrollar) |
-| 13 | [44.13 · Industria y cargos de cine, TV, teatro y transmedia](../classes/44/13/README.md) | Organigrama de una producción de un medio elegido con funciones explicadas | 📝 ficha (por desarrollar) |
-| 14 | [44.14 · Guion: formato, escena y diálogo](../classes/44/14/README.md) | Tres páginas de guion en formato estándar de una escena adaptada | 📝 ficha (por desarrollar) |
-| 15 | [44.15 · Storyboard y lenguaje visual](../classes/44/15/README.md) | Storyboard de una escena en ocho viñetas con planos y notas de intención | 📝 ficha (por desarrollar) |
-| 16 | [44.16 · Adaptación y lengua: subtítulos y doblaje](../classes/44/16/README.md) | Subtitulado de una escena de 40 segundos con comentario de decisiones | 📝 ficha (por desarrollar) |
-| 17 | [44.17 · Adaptar un clásico: dominio público y reescrituras](../classes/44/17/README.md) | Ficha de un clásico con situación de dominio público verificada y concepto de reescritura | 📝 ficha (por desarrollar) |
-| 18 | [44.18 · Pitch de adaptación, dossier, tratamiento y paquete](../classes/44/18/README.md) | Pitch de tres minutos y dossier de cuatro páginas de una adaptación propuesta | 📝 ficha (por desarrollar) |
-| 19 | [44.19 · Simulador: adaptar una misma obra a tres medios](../classes/44/19/README.md) | Tres piezas adaptadas con un documento comparativo de decisiones | 📝 ficha (por desarrollar) |
-| 20 | [44.20 · Proyecto: biblia transmedia de un universo](../classes/44/20/README.md) | Biblia transmedia de 12 a 20 páginas con mapa de medios y plan de derechos | 📝 ficha (por desarrollar) |
+| 1 | [44.01 · Adaptar no es copiar: fidelidad, transformación y medio](../classes/44/01/README.md) | Ensayo breve con criterios de fidelidad aplicados a una adaptación conocida | ✅ desarrollada |
+| 2 | [44.02 · Del libro al cine: lenguaje audiovisual y núcleo dramático](../classes/44/02/README.md) | Documento de una página con el núcleo dramático y lo que se sacrifica | ✅ desarrollada |
+| 3 | [44.03 · Novela a largometraje: tratamiento, secuencias y guion](../classes/44/03/README.md) | Tratamiento de 5 a 8 páginas y escaleta de secuencias de una novela breve | ✅ desarrollada |
+| 4 | [44.04 · Libro a serie: biblia, piloto, episodios y temporadas](../classes/44/04/README.md) | Biblia de serie con premisa, personajes, arco de temporada y episodio piloto esbozado | ✅ desarrollada |
+| 5 | [44.05 · Libro a teatro: dramaturgia, actos, escena y espacio](../classes/44/05/README.md) | Adaptación de una escena a texto teatral con acotaciones y espacio definido | ✅ desarrollada |
+| 6 | [44.06 · Libro a musical, animación y formatos híbridos](../classes/44/06/README.md) | Propuesta de adaptación híbrida con momentos clave y justificación del lenguaje | ✅ desarrollada |
+| 7 | [44.07 · Libro a cómic y novela gráfica](../classes/44/07/README.md) | Guion de cómic de cuatro páginas adaptadas de un capítulo, con layout | ✅ desarrollada |
+| 8 | [44.08 · Libro a videojuego: narrativa interactiva y agencia](../classes/44/08/README.md) | Mapa de decisiones de una escena con ramas, consecuencias y objetivo | ✅ desarrollada |
+| 9 | [44.09 · Libro a podcast y ficción sonora](../classes/44/09/README.md) | Guion sonoro de un episodio con diálogos, efectos y música indicados | ✅ desarrollada |
+| 10 | [44.10 · Novelización: cine, serie, juego o podcast hacia libro](../classes/44/10/README.md) | Capítulo de novelización de una escena con interioridad y descripción añadidas | ✅ desarrollada |
+| 11 | [44.11 · Transmedia: un universo, múltiples medios](../classes/44/11/README.md) | Mapa de un universo con piezas por medio, aporte propio y reglas comunes | ✅ desarrollada |
+| 12 | [44.12 · Derechos audiovisuales, opción, adaptación y derivados](../classes/44/12/README.md) | Tabla de derechos de una obra con cedidos, reservados y plazos de ejemplo | ✅ desarrollada |
+| 13 | [44.13 · Industria y cargos de cine, TV, teatro y transmedia](../classes/44/13/README.md) | Organigrama de una producción de un medio elegido con funciones explicadas | ✅ desarrollada |
+| 14 | [44.14 · Guion: formato, escena y diálogo](../classes/44/14/README.md) | Tres páginas de guion en formato estándar de una escena adaptada | ✅ desarrollada |
+| 15 | [44.15 · Storyboard y lenguaje visual](../classes/44/15/README.md) | Storyboard de una escena en ocho viñetas con planos y notas de intención | ✅ desarrollada |
+| 16 | [44.16 · Adaptación y lengua: subtítulos y doblaje](../classes/44/16/README.md) | Subtitulado de una escena de 40 segundos con comentario de decisiones | ✅ desarrollada |
+| 17 | [44.17 · Adaptar un clásico: dominio público y reescrituras](../classes/44/17/README.md) | Ficha de un clásico con situación de dominio público verificada y concepto de reescritura | ✅ desarrollada |
+| 18 | [44.18 · Pitch de adaptación, dossier, tratamiento y paquete](../classes/44/18/README.md) | Pitch de tres minutos y dossier de cuatro páginas de una adaptación propuesta | ✅ desarrollada |
+| 19 | [44.19 · Simulador: adaptar una misma obra a tres medios](../classes/44/19/README.md) | Tres piezas adaptadas con un documento comparativo de decisiones | ✅ desarrollada |
+| 20 | [44.20 · Proyecto: biblia transmedia de un universo](../classes/44/20/README.md) | Biblia transmedia de 12 a 20 páginas con mapa de medios y plan de derechos | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Adaptar no es copiar: fidelidad, transformación y medio
 

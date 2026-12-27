@@ -135,7 +135,7 @@ Cada **bloque** (parte) es una guía navegable: de qué trata, por qué está en
 | **41** | [Historia del libro y de la edición](partes/41-historia-del-libro-y-de-la-edicion.md) | Aprenderás cómo el libro cambió de soporte, técnica y negocio, desde las tablillas hasta lo digital, y qué enseña esa historia sobre las decisiones editoriales de hoy. | [22](classes/41/01/README.md) | 📘 ✅ clases |
 | **42** | [Datos, analítica y economía editorial](partes/42-datos-analitica-y-economia-editorial.md) | Aprenderás a reunir, leer y presentar datos del libro, y a usarlos con prudencia para decidir sobre catálogo, precio, tirada y carrera de autor. | [18](classes/42/01/README.md) | 📘 ✅ clases |
 | **43** | [Crítica y teoría literaria](partes/43-critica-y-teoria-literaria.md) | Aprenderás a leer una obra con herramientas teóricas, a argumentar con rigor y a escribir reseñas y ensayos críticos fundamentados. | [18](classes/43/01/README.md) | 📘 ✅ clases |
-| **44** | [Adaptación, transmedia y narrativa multiformato](partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) | Aprendes a llevar una obra a otros medios, cine, serie, teatro, cómic, juego, podcast, y a construir universos transmedia con sus derechos, pitch y documentos. | [20](classes/44/01/README.md) | 📘 |
+| **44** | [Adaptación, transmedia y narrativa multiformato](partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) | Aprendes a llevar una obra a otros medios, cine, serie, teatro, cómic, juego, podcast, y a construir universos transmedia con sus derechos, pitch y documentos. | [20](classes/44/01/README.md) | 📘 ✅ clases |
 | **45** | [Guion, dramaturgia y escritura audiovisual](partes/45-guion-dramaturgia-y-escritura-audiovisual.md) | Aprendes a escribir guiones y textos para cine, series, teatro, audio, cómic y videojuegos, y a presentarlos, protegerlos y desarrollarlos. | [24](classes/45/01/README.md) | 📘 |
 | **46** | [Escena, pantalla y producción de obras](partes/46-escena-pantalla-y-produccion-de-obras.md) | Aprendes a dirigir, actuar y producir una obra escénica, audiovisual o sonora: del texto al ensayo, al rodaje, al presupuesto y a la distribución. | [28](classes/46/01/README.md) | 📘 |
 | **47** | [Edición educativa, técnica y especializada](partes/47-edicion-educativa-tecnica-y-especializada.md) | Aprendes a editar libros educativos, técnicos y especializados, con criterios de exactitud, uso real y público, desde el aula hasta el manual y la cartografía. | [17](classes/47/01/README.md) | 📘 |
@@ -260,7 +260,7 @@ python3 scripts/build_curriculum.py  # regenera clases, partes, datos y document
 - 🚫 asesoría legal, fiscal ni de inversión;
 - 🚫 una promesa de empleo o de ingresos;
 - 🚫 una colección de textos copiados: se estudian **mecanismos**, no voces;
-- 🚫 (todavía) un curso completo: 963 de las 1.097 clases están desarrolladas (bloques 01 a 43); el resto son fichas.
+- 🚫 (todavía) un curso completo: 983 de las 1.097 clases están desarrolladas (bloques 01 a 44); el resto son fichas.
 
 </td>
 </tr>
