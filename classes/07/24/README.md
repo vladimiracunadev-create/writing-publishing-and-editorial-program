@@ -468,12 +468,12 @@ Algunos giros se apoyan en tópicos dañinos: revelar como sorpresa que el villa
 
 ## Fuentes
 
-- Aristóteles, *Poética*. Qué respalda: peripecia, anagnórisis y la preferencia por cambios que nacen de la trama. (sugerida, no consultada en esta versión)
-- Horacio, *Arte poética*. Qué respalda: la advertencia contra resolver con intervención divina sin necesidad. (sugerida, no consultada en esta versión)
-- Ronald Knox, decálogo de la novela de detectives, 1929. Qué respalda: la noción de juego limpio en el género policial. (sugerida, no consultada en esta versión)
-- Raymond Chandler, *El simple arte de matar*. Qué respalda: la crítica a las soluciones artificiosas en la novela policial. (sugerida, no consultada en esta versión)
-- David Lodge, *The Art of Fiction*, 1992. Qué respalda: la relación entre sorpresa, suspense y preparación. (sugerida, no consultada en esta versión)
-- Robert McKee, *Story*, 1997. Qué respalda: la distancia entre expectativa y resultado como motor de la escena. (sugerida, no consultada en esta versión)
+- Aristóteles, *Poética*. Qué respalda: peripecia, anagnórisis y la preferencia por cambios que nacen de la trama. (verificada: https://www.gutenberg.org/cache/epub/1974/pg1974.txt; consultada el 2026-12-27; traducción inglesa de S. H. Butcher)
+- Horacio, *Arte poética*. Qué respalda: la advertencia contra resolver con intervención divina sin necesidad. (verificada: https://www.poetryintranslation.com/PITBR/Latin/HoraceArsPoetica.php; consultada el 2026-12-27; traducción inglesa)
+- Ronald Knox, decálogo de la novela de detectives, 1929. Qué respalda: la noción de juego limpio en el género policial. (ficha confirmada: https://en.wikipedia.org/wiki/Ronald_Knox; consultada el 2026-12-27; contenido no consultado; las reglas se leyeron reproducidas en esa página, fuente secundaria)
+- Raymond Chandler, *El simple arte de matar*. Qué respalda: la crítica a las soluciones artificiosas en la novela policial. (ficha confirmada: https://openlibrary.org/works/OL3295504W; consultada el 2026-12-27; contenido no consultado; ficha del original inglés)
+- David Lodge, *The Art of Fiction*, 1992. Qué respalda: la relación entre sorpresa, suspense y preparación. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35682720s; consultada el 2026-12-27; contenido no consultado; se confirma la edición inglesa)
+- Robert McKee, *Story*, 1997. Qué respalda: la distancia entre expectativa y resultado como motor de la escena. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb38830385h; consultada el 2026-12-27; contenido no consultado; ficha de la traducción francesa de *Story*)
 
 ## Conexiones y siguiente paso
 

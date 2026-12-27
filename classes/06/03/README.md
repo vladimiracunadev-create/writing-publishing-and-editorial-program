@@ -381,11 +381,11 @@ En cuanto a accesibilidad, un mapa dibujado debe acompañarse de una descripció
 
 ## Fuentes
 
-- Aristóteles, *Poética*. Qué respalda: la preferencia por hechos que se siguen unos de otros frente a la mera sucesión de episodios. (sugerida, no consultada en esta versión)
-- E. M. Forster, *Aspects of the Novel*, 1927. Qué respalda: la diferencia entre secuencia temporal y causalidad. (sugerida, no consultada en esta versión)
-- Robert McKee, *Story*, 1997. Qué respalda: el tratamiento y la escaleta como instrumentos del guion y la escalada del conflicto. (sugerida, no consultada en esta versión)
-- Daniel Cassany, *La cocina de la escritura*, Anagrama. Qué respalda: mapas y esquemas como fase recurrente, no lineal, de la composición. (sugerida, no consultada en esta versión)
-- John Gardner, *The Art of Fiction*, 1983. Qué respalda: la planificación de la trama a partir de la motivación de los personajes. (sugerida, no consultada en esta versión)
+- Aristóteles, *Poética*. Qué respalda: la preferencia por hechos que se siguen unos de otros frente a la mera sucesión de episodios. (verificada: https://www.gutenberg.org/cache/epub/1974/pg1974.txt; consultada el 2026-12-27; traducción inglesa de S. H. Butcher)
+- E. M. Forster, *Aspects of the Novel*, 1927. Qué respalda: la diferencia entre secuencia temporal y causalidad. (verificada: https://www.gutenberg.org/cache/epub/70492/pg70492.txt; consultada el 2026-12-27)
+- Robert McKee, *Story*, 1997. Qué respalda: el tratamiento y la escaleta como instrumentos del guion y la escalada del conflicto. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb38830385h; consultada el 2026-12-27; contenido no consultado; ficha de la traducción francesa de *Story*)
+- Daniel Cassany, *La cocina de la escritura*, Anagrama. Qué respalda: mapas y esquemas como fase recurrente, no lineal, de la composición. (ficha confirmada: https://openlibrary.org/works/OL3590968W; consultada el 2026-12-27; contenido no consultado)
+- John Gardner, *The Art of Fiction*, 1983. Qué respalda: la planificación de la trama a partir de la motivación de los personajes. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb34924736s; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

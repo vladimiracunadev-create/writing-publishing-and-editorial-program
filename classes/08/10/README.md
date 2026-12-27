@@ -390,11 +390,11 @@ Cita obras ajenas con brevedad y según la ley aplicable; no copies su voz como 
 
 ## Fuentes
 
-- Tzvetan Todorov, *Introducción a la literatura fantástica*. Qué respalda: la vacilación y la distinción entre extraño, fantástico y maravilloso. (sugerida, no consultada en esta versión)
-- Alejo Carpentier, prólogo a *El reino de este mundo*. Qué respalda: la noción de lo real maravilloso americano. (sugerida, no consultada en esta versión)
-- Ángel Flores, «Magical Realism in Spanish American Fiction», *Hispania*, 1955. Qué respalda: la aplicación crítica del término a la ficción hispanoamericana. (sugerida, no consultada en esta versión)
-- Lois Parkinson Zamora y Wendy B. Faris (eds.), *Magical Realism: Theory, History, Community*, Duke University Press. Qué respalda: historia y debates del concepto, incluidos textos sobre Roh. (sugerida, no consultada en esta versión)
-- David Roas, *Tras los límites de lo real*. Qué respalda: una teoría de lo fantástico en español que discute la relación con la realidad. (sugerida, no consultada en esta versión)
+- Tzvetan Todorov, *Introducción a la literatura fantástica*. Qué respalda: la vacilación y la distinción entre extraño, fantástico y maravilloso. (ficha confirmada: https://openlibrary.org/works/OL466654W; consultada el 2026-12-27; contenido no consultado).
+- Alejo Carpentier, prólogo a *El reino de este mundo*. Qué respalda: la noción de lo real maravilloso americano. (ficha confirmada: https://openlibrary.org/works/OL580014W , https://revistas.ucm.es/index.php/ALHI/article/view/ALHI0808110035A; consultada el 2026-12-27; contenido no consultado).
+- Ángel Flores, «Magical Realism in Spanish American Fiction», *Hispania*, 1955. Qué respalda: la aplicación crítica del término a la ficción hispanoamericana. (ficha confirmada: https://doi.org/10.2307/335812; consultada el 2026-12-27; contenido no consultado).
+- Lois Parkinson Zamora y Wendy B. Faris (eds.), *Magical Realism: Theory, History, Community*, Duke University Press. Qué respalda: historia y debates del concepto, incluidos textos sobre Roh. (ficha confirmada: https://openlibrary.org/works/OL19668682W; consultada el 2026-12-27; contenido no consultado).
+- David Roas, *Tras los límites de lo real*. Qué respalda: una teoría de lo fantástico en español que discute la relación con la realidad. (ficha confirmada: https://openlibrary.org/works/OL16635904W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

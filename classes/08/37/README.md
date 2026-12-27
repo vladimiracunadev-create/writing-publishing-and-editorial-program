@@ -422,12 +422,12 @@ No. La obra original puede estar en dominio público en tu país y, a la vez, un
 
 ## Fuentes
 
-- ISO 536, papel y cartón, determinación del gramaje, International Organization for Standardization. Qué respalda: la definición y medición del gramaje. (oficial)
-- ISO 12647, control de procesos de reproducción e impresión, International Organization for Standardization. Qué respalda: la existencia de referencias técnicas para pruebas y color. (oficial)
-- Forest Stewardship Council (FSC), normas de certificación y uso de marcas. Qué respalda: las condiciones para declarar papel certificado. (oficial)
-- Andrew Haslam, *Book Design*, Laurence King, edición vigente. Qué respalda: formato, materiales y producción del libro. (sugerida, no consultada en esta versión)
-- Robert Bringhurst, *The Elements of Typographic Style*, ediciones diversas. Qué respalda: proporciones de página y composición. (sugerida, no consultada en esta versión)
-- Jorge de Buen Unna, *Manual de diseño editorial*, ediciones diversas. Qué respalda: formatos, papel y producción en español. (sugerida, no consultada en esta versión)
+- ISO 536, papel y cartón, determinación del gramaje, International Organization for Standardization. Qué respalda: la definición y medición del gramaje. (oficial; ficha confirmada: https://doi.org/10.3403/30379997; consultada el 2026-12-27; contenido no consultado).
+- ISO 12647, control de procesos de reproducción e impresión, International Organization for Standardization. Qué respalda: la existencia de referencias técnicas para pruebas y color. (oficial; ficha confirmada: https://doi.org/10.3403/bsiso12647; consultada el 2026-12-27; contenido no consultado).
+- Forest Stewardship Council (FSC), normas de certificación y uso de marcas. Qué respalda: las condiciones para declarar papel certificado. (oficial; verificada: https://www.fsc-deutschland.de/wp-content/uploads/FSC-STD-50-001-V3-0-EN_DEU-Use-of-the-FSC-Trademarks-by-Certificate-Holders.pdf; consultada el 2026-12-27).
+- Andrew Haslam, *Book Design*, Laurence King, edición vigente. Qué respalda: formato, materiales y producción del libro. (ficha confirmada: https://lccn.loc.gov/2005035900; consultada el 2026-12-27; contenido no consultado).
+- Robert Bringhurst, *The Elements of Typographic Style*, ediciones diversas. Qué respalda: proporciones de página y composición. (ficha confirmada: https://openlibrary.org/works/OL854086W; consultada el 2026-12-27; contenido no consultado).
+- Jorge de Buen Unna, *Manual de diseño editorial*, ediciones diversas. Qué respalda: formatos, papel y producción en español. (ficha confirmada: https://openlibrary.org/works/OL19885576W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

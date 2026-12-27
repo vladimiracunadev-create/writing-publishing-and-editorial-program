@@ -457,11 +457,11 @@ Sustituye escena por sección, conflicto por pregunta y punto de vista por posic
 
 ## Fuentes
 
-- Renni Browne y Dave King, *Self-Editing for Fiction Writers*. Respalda técnicas de autoedición sobre escena, punto de vista y diálogo. (sugerida, no consultada en esta versión)
-- Ursula K. Le Guin, *Steering the Craft*. Respalda el trabajo con la frase, el punto de vista y el ritmo. (sugerida, no consultada en esta versión)
-- Susan Bell, *The Artful Edit*. Respalda la revisión en niveles de conjunto y de detalle. (sugerida, no consultada en esta versión)
-- Real Academia Española y ASALE, *Ortografía de la lengua española*. Respalda las normas de ortografía y puntuación. (oficial)
-- John Gardner, *The Art of Fiction*. Respalda la atención a la continuidad de la experiencia del lector. (sugerida, no consultada en esta versión)
+- Renni Browne y Dave King, *Self-Editing for Fiction Writers*. Qué respalda: técnicas de autoedición sobre escena, punto de vista y diálogo. (ficha confirmada: https://openlibrary.org/works/OL15839764W; consultada el 2026-12-27; contenido no consultado)
+- Ursula K. Le Guin, *Steering the Craft*. Qué respalda: el trabajo con la frase, el punto de vista y el ritmo. (ficha confirmada: https://openlibrary.org/works/OL59830W; consultada el 2026-12-27; contenido no consultado)
+- Susan Bell, *The Artful Edit*. Qué respalda: la revisión en niveles de conjunto y de detalle. (ficha confirmada: https://wwnorton.com/books/9780393332179; consultada el 2026-12-27; contenido no consultado)
+- Real Academia Española y ASALE, *Ortografía de la lengua española*. Qué respalda: las normas de ortografía y puntuación. (oficial; ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-27; contenido no consultado)
+- John Gardner, *The Art of Fiction*. Qué respalda: la atención a la continuidad de la experiencia del lector. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb34924736s; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

@@ -387,11 +387,11 @@ Una premisa sobre armas, enfermedades o vigilancia no requiere instrucciones ope
 
 ## Fuentes
 
-- Darko Suvin, *Metamorphoses of Science Fiction* (hay edición en español como *Metamorfosis de la ciencia ficción*). Qué respalda: los conceptos de extrañamiento cognitivo y novum. (sugerida, no consultada en esta versión)
-- Ursula K. Le Guin, introducción a *La mano izquierda de la oscuridad*. Qué respalda: la ciencia ficción como experimento mental que describe más que predice. (sugerida, no consultada en esta versión)
-- John Clute, Peter Nicholls y colaboradores, *The Encyclopedia of Science Fiction*. Qué respalda: definiciones, subgéneros y términos. (sugerida, no consultada en esta versión)
-- Edward James y Farah Mendlesohn (eds.), *The Cambridge Companion to Science Fiction*. Qué respalda: panorama crítico del género. (sugerida, no consultada en esta versión)
-- Brooks Landon, *Science Fiction after 1900*. Qué respalda: evolución del género en el siglo XX. (sugerida, no consultada en esta versión)
+- Darko Suvin, *Metamorphoses of Science Fiction* (hay edición en español como *Metamorfosis de la ciencia ficción*). Qué respalda: los conceptos de extrañamiento cognitivo y novum. (ficha confirmada: https://openlibrary.org/works/OL4239435W; consultada el 2026-12-27; contenido no consultado).
+- Ursula K. Le Guin, introducción a *La mano izquierda de la oscuridad*. Qué respalda: la ciencia ficción como experimento mental que describe más que predice. (ficha confirmada: https://openlibrary.org/works/OL59800W; consultada el 2026-12-27; contenido no consultado).
+- John Clute, Peter Nicholls y colaboradores, *The Encyclopedia of Science Fiction*. Qué respalda: definiciones, subgéneros y términos. (ficha confirmada: https://openlibrary.org/works/OL16458928W; consultada el 2026-12-27; contenido no consultado).
+- Edward James y Farah Mendlesohn (eds.), *The Cambridge Companion to Science Fiction*. Qué respalda: panorama crítico del género. (ficha confirmada: https://openlibrary.org/works/OL16920306W; consultada el 2026-12-27; contenido no consultado).
+- Brooks Landon, *Science Fiction after 1900*. Qué respalda: evolución del género en el siglo XX. (ficha confirmada: https://openlibrary.org/works/OL3345225W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

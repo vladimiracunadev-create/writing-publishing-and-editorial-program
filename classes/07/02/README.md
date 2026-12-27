@@ -448,12 +448,12 @@ Si prefieres trabajar de manera visual, usa tarjetas en una mesa; si trabajas co
 
 ## Fuentes
 
-- Aristóteles, *Poética*. Qué respalda: la idea de una acción completa con principio, medio y fin. (sugerida, no consultada en esta versión)
-- Syd Field, *Screenplay: The Foundations of Screenwriting* (1979). Qué respalda: la formulación para guion de tres actos con puntos de giro. (sugerida, no consultada en esta versión)
-- Robert McKee, *Story* (1997). Qué respalda: el diseño de actos como secuencias de cambios crecientes. (sugerida, no consultada en esta versión)
-- Kristin Thompson, *Storytelling in the New Hollywood* (1999). Qué respalda: una crítica del esquema de tres actos a partir del análisis de películas. (sugerida, no consultada en esta versión)
-- Charles Perrault, *Histoires ou contes du temps passé* (1697). Qué respalda: la versión de «La Cenicienta» usada en el ejemplo. (sugerida, no consultada en esta versión)
-- Lajos Egri, *The Art of Dramatic Writing* (1946). Qué respalda: la atención al conflicto ascendente en el teatro. (sugerida, no consultada en esta versión)
+- Aristóteles, *Poética*. Qué respalda: la idea de una acción completa con principio, medio y fin. (verificada: https://www.gutenberg.org/cache/epub/1974/pg1974.txt; consultada el 2026-12-27; traducción inglesa de S. H. Butcher)
+- Syd Field, *Screenplay: The Foundations of Screenwriting* (1979). Qué respalda: la formulación para guion de tres actos con puntos de giro. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35776459x; consultada el 2026-12-27; contenido no consultado; ficha de una edición revisada de 1982)
+- Robert McKee, *Story* (1997). Qué respalda: el diseño de actos como secuencias de cambios crecientes. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb38830385h; consultada el 2026-12-27; contenido no consultado; ficha de la traducción francesa de *Story*)
+- Kristin Thompson, *Storytelling in the New Hollywood* (1999). Qué respalda: una crítica del esquema de tres actos a partir del análisis de películas. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37755835n; consultada el 2026-12-27; contenido no consultado)
+- Charles Perrault, *Histoires ou contes du temps passé* (1697). Qué respalda: la versión de «La Cenicienta» usada en el ejemplo. (verificada: https://fr.wikisource.org/wiki/Cendrillon_(Perrault); consultada el 2026-12-27)
+- Lajos Egri, *The Art of Dramatic Writing* (1946). Qué respalda: la atención al conflicto ascendente en el teatro. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35739335j; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

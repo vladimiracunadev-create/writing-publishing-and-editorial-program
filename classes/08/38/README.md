@@ -407,11 +407,11 @@ No por sí mismo. Puede ser una práctica valiosa. Conviene alternarla con proye
 
 ## Fuentes
 
-- Gérard Genette, *Palimpsestos: la literatura en segundo grado*, ediciones diversas. Qué respalda: las relaciones entre un texto y el que deriva de él. (sugerida, no consultada en esta versión)
-- Linda Hutcheon, *A Theory of Adaptation*, Routledge. Qué respalda: la adaptación como creación con relación declarada a una fuente. (sugerida, no consultada en esta versión)
-- Henry Jenkins, *Textual Poachers*, Routledge. Qué respalda: el estudio de las comunidades de aficionados y su producción. (sugerida, no consultada en esta versión)
-- Convenio de Berna para la Protección de las Obras Literarias y Artísticas, Organización Mundial de la Propiedad Intelectual. Qué respalda: la existencia de derechos sobre adaptaciones y de derechos morales en los países adheridos. (oficial)
-- Licencias Creative Commons, textos legales de Creative Commons. Qué respalda: las condiciones de adaptación, atribución y uso comercial. (oficial)
+- Gérard Genette, *Palimpsestos: la literatura en segundo grado*, ediciones diversas. Qué respalda: las relaciones entre un texto y el que deriva de él. (ficha confirmada: https://openlibrary.org/works/OL2880740W; consultada el 2026-12-27; contenido no consultado).
+- Linda Hutcheon, *A Theory of Adaptation*, Routledge. Qué respalda: la adaptación como creación con relación declarada a una fuente. (ficha confirmada: https://openlibrary.org/works/OL16572772W; consultada el 2026-12-27; contenido no consultado).
+- Henry Jenkins, *Textual Poachers*, Routledge. Qué respalda: el estudio de las comunidades de aficionados y su producción. (ficha confirmada: https://openlibrary.org/works/OL4292065W; consultada el 2026-12-27; contenido no consultado).
+- Convenio de Berna para la Protección de las Obras Literarias y Artísticas, Organización Mundial de la Propiedad Intelectual. Qué respalda: la existencia de derechos sobre adaptaciones y de derechos morales en los países adheridos. (oficial; verificada: https://www.wipo.int/wipolex/en/text/283698; consultada el 2026-12-27).
+- Licencias Creative Commons, textos legales de Creative Commons. Qué respalda: las condiciones de adaptación, atribución y uso comercial. (oficial; verificada: https://creativecommons.org/share-your-work/cclicenses/; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

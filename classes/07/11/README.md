@@ -453,12 +453,12 @@ Una herramienta de IA puede proponer repartos, pero tiende a arquetipos repetido
 
 ## Fuentes
 
-- Aristóteles, «Poética». Qué respalda: la subordinación del carácter a la acción y la coherencia de quien actúa. (sugerida, no consultada en esta versión)
-- E. M. Forster, «Aspectos de la novela». Qué respalda: la distinción entre personajes planos y redondos y el uso legítimo de ambos. (sugerida, no consultada en esta versión)
-- Vladímir Propp, «Morfología del cuento». Qué respalda: el análisis de personajes por las funciones que desempeñan en un corpus de cuentos rusos. (sugerida, no consultada en esta versión)
-- Alex Woloch, «The One vs. the Many». Qué respalda: el estudio del reparto de atención entre protagonista y figuras menores en la novela. (sugerida, no consultada en esta versión)
-- John Truby, «Anatomía del guion». Qué respalda: la construcción del reparto como red de contrastes alrededor de un problema común. (sugerida, no consultada en esta versión)
-- Lajos Egri, «El arte de la escritura dramática». Qué respalda: la necesidad de fuerzas opuestas de peso comparable en el drama. (sugerida, no consultada en esta versión)
+- Aristóteles, «Poética». Qué respalda: la subordinación del carácter a la acción y la coherencia de quien actúa. (verificada: https://www.gutenberg.org/cache/epub/1974/pg1974.txt; consultada el 2026-12-27; traducción inglesa de S. H. Butcher)
+- E. M. Forster, «Aspectos de la novela». Qué respalda: la distinción entre personajes planos y redondos y el uso legítimo de ambos. (verificada: https://www.gutenberg.org/cache/epub/70492/pg70492.txt; consultada el 2026-12-27)
+- Vladímir Propp, «Morfología del cuento». Qué respalda: el análisis de personajes por las funciones que desempeñan en un corpus de cuentos rusos. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35433594n; consultada el 2026-12-27; contenido no consultado; ficha de la traducción francesa)
+- Alex Woloch, «The One vs. the Many». Qué respalda: el estudio del reparto de atención entre protagonista y figuras menores en la novela. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb39109525p; consultada el 2026-12-27; contenido no consultado)
+- John Truby, «Anatomía del guion». Qué respalda: la construcción del reparto como red de contrastes alrededor de un problema común. (ficha confirmada: https://openlibrary.org/works/OL13656706W; consultada el 2026-12-27; contenido no consultado)
+- Lajos Egri, «El arte de la escritura dramática». Qué respalda: la necesidad de fuerzas opuestas de peso comparable en el drama. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35739335j; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

@@ -399,11 +399,11 @@ Revisa tus marcas de tres escenas y mira cuál falta. Practica ese en la siguien
 
 ## Fuentes
 
-- Cassany, Daniel, *La cocina de la escritura*, Anagrama. Qué respalda: el trabajo por borradores y revisión de la prosa (sugerida, no consultada en esta versión).
-- Scarry, Elaine, *Dreaming by the Book*, 1999. Qué respalda: la reflexión sobre cómo el texto dirige la imaginación del lector (sugerida, no consultada en esta versión).
-- Gotham Writers' Workshop, *Writing Fiction*, 2003. Qué respalda: ejercicios de descripción con los sentidos (sugerida, no consultada en esta versión).
-- Prose, Francine, *Reading Like a Writer*, 2006. Qué respalda: la lectura atenta de detalles como método de aprendizaje (sugerida, no consultada en esta versión).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*. Qué respalda: la consulta de términos para nombrar cualidades sensibles (oficial).
+- Cassany, Daniel, *La cocina de la escritura*, Anagrama. Qué respalda: el trabajo por borradores y revisión de la prosa (ficha confirmada: https://openlibrary.org/works/OL3590968W; consultada el 2026-12-27; contenido no consultado).
+- Scarry, Elaine, *Dreaming by the Book*, 1999. Qué respalda: la reflexión sobre cómo el texto dirige la imaginación del lector (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb454690964; consultada el 2026-12-27; contenido no consultado).
+- Gotham Writers' Workshop, *Writing Fiction*, 2003. Qué respalda: ejercicios de descripción con los sentidos (ficha confirmada: https://openlibrary.org/works/OL8944975W; consultada el 2026-12-27; contenido no consultado).
+- Prose, Francine, *Reading Like a Writer*, 2006. Qué respalda: la lectura atenta de detalles como método de aprendizaje (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb40203030g; consultada el 2026-12-27; contenido no consultado).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*. Qué respalda: la consulta de términos para nombrar cualidades sensibles (oficial; verificada: https://dle.rae.es/poema; consultada el 2026-12-27; consulta del diccionario en línea).
 
 ## Conexiones y siguiente paso
 

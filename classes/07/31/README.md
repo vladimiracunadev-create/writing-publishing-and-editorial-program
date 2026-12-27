@@ -435,13 +435,13 @@ No pidas a una herramienta de IA que «invente un mito de un pueblo» real: prod
 
 ## Fuentes
 
-- Walter J. Ong, «Oralidad y escritura: tecnologías de la palabra». Qué respalda: la comparación entre culturas orales y escritas, con sus debates. (sugerida, no consultada en esta versión)
-- Albert B. Lord, «The Singer of Tales». Qué respalda: la composición oral con fórmulas. (sugerida, no consultada en esta versión)
-- Jan Vansina, «Oral Tradition as History». Qué respalda: la crítica de fuentes orales y el valor de las variantes. (sugerida, no consultada en esta versión)
-- Vladímir Propp, «Morfología del cuento». Qué respalda: funciones estables en un corpus de cuentos maravillosos. (sugerida, no consultada en esta versión)
-- Ruth Finnegan, «Oral Literature in Africa». Qué respalda: la oralidad como literatura compleja y situada en su actuación. (sugerida, no consultada en esta versión)
-- Axel Olrik, «Epische Gesetze der Volksdichtung» (leyes épicas de la narrativa popular). Qué respalda: tendencias como la repetición triple. (sugerida, no consultada en esta versión)
-- UNESCO, Convención para la Salvaguardia del Patrimonio Cultural Inmaterial (2003). Qué respalda: el reconocimiento de tradiciones y expresiones orales. (oficial)
+- Walter J. Ong, «Oralidad y escritura: tecnologías de la palabra». Qué respalda: la comparación entre culturas orales y escritas, con sus debates. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb34824079z; consultada el 2026-12-27; contenido no consultado; ficha del original inglés)
+- Albert B. Lord, «The Singer of Tales». Qué respalda: la composición oral con fórmulas. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb33082687g; consultada el 2026-12-27; contenido no consultado)
+- Jan Vansina, «Oral Tradition as History». Qué respalda: la crítica de fuentes orales y el valor de las variantes. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb34980933k; consultada el 2026-12-27; contenido no consultado)
+- Vladímir Propp, «Morfología del cuento». Qué respalda: funciones estables en un corpus de cuentos maravillosos. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35433594n; consultada el 2026-12-27; contenido no consultado; ficha de la traducción francesa)
+- Ruth Finnegan, «Oral Literature in Africa». Qué respalda: la oralidad como literatura compleja y situada en su actuación. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb354333885; consultada el 2026-12-27; contenido no consultado)
+- Axel Olrik, «Epische Gesetze der Volksdichtung» (leyes épicas de la narrativa popular). Qué respalda: tendencias como la repetición triple. (ficha confirmada: https://openlibrary.org/works/OL4652168W; consultada el 2026-12-27; contenido no consultado; ficha de la edición inglesa de su obra sobre narración oral; el artículo citado no se abrió)
+- UNESCO, Convención para la Salvaguardia del Patrimonio Cultural Inmaterial (2003). Qué respalda: el reconocimiento de tradiciones y expresiones orales. (oficial; verificada: https://ich.unesco.org/en/convention; consultada el 2026-12-27)
 
 ## Conexiones y siguiente paso
 

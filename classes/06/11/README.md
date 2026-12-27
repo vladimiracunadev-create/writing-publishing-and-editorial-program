@@ -438,11 +438,11 @@ Si tu apertura usa un suceso real con víctimas, pregúntate si la intriga explo
 
 ## Fuentes
 
-- Gérard Genette, *Seuils* (1987). Qué respalda: el papel de títulos, epígrafes y otros paratextos como umbrales del texto. (sugerida, no consultada en esta versión)
-- David Lodge, *The Art of Fiction* (1992). Qué respalda: comentarios sobre comienzos y finales de novelas. (sugerida, no consultada en esta versión)
-- Frank Kermode, *The Sense of an Ending* (1967). Qué respalda: la función del final en la organización del sentido de un relato. (sugerida, no consultada en esta versión)
-- Horacio, *Arte poética*. Qué respalda: el origen de la expresión sobre entrar en medio de los hechos. (sugerida, no consultada en esta versión)
-- Franz Kafka, *La metamorfosis* (1915); Juan Rulfo, *Pedro Páramo* (1955); Gabriel García Márquez, *Cien años de soledad* (1967). Qué respaldan: ejemplos de procedimientos de apertura citados de forma resumida. (sugerida, no consultada en esta versión)
+- Gérard Genette, *Seuils* (1987). Qué respalda: el papel de títulos, epígrafes y otros paratextos como umbrales del texto. (verificada: https://doi.org/10.1017/CBO9780511549373; consultada el 2026-12-27; presentación e índice de la traducción inglesa: peritexto y epitexto)
+- David Lodge, *The Art of Fiction* (1992). Qué respalda: comentarios sobre comienzos y finales de novelas. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35682720s; consultada el 2026-12-27; contenido no consultado; se confirma la edición inglesa)
+- Frank Kermode, *The Sense of an Ending* (1967). Qué respalda: la función del final en la organización del sentido de un relato. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb33062058t; consultada el 2026-12-27; contenido no consultado)
+- Horacio, *Arte poética*. Qué respalda: el origen de la expresión sobre entrar en medio de los hechos. (verificada: https://www.poetryintranslation.com/PITBR/Latin/HoraceArsPoetica.php; consultada el 2026-12-27; traducción inglesa)
+- Franz Kafka, *La metamorfosis* (1915); Juan Rulfo, *Pedro Páramo* (1955); Gabriel García Márquez, *Cien años de soledad* (1967). Qué respaldan: ejemplos de procedimientos de apertura citados de forma resumida. (ficha confirmada: https://openlibrary.org/works/OL498556W , https://openlibrary.org/works/OL1731119W y https://openlibrary.org/works/OL274505W; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

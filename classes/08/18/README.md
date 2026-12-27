@@ -395,11 +395,11 @@ En una antología de varios suele ser útil. En un libro propio solo si aporta a
 
 ## Fuentes
 
-- Edgar Allan Poe, reseña de *Twice-Told Tales* de Nathaniel Hawthorne (1842). Qué respalda: la idea de unidad de efecto (sugerida, no consultada en esta versión).
-- Julio Cortázar, «Algunos aspectos del cuento». Qué respalda: la poética de la intensidad y la comparación con la novela (sugerida, no consultada en esta versión).
-- Ricardo Piglia, «Tesis sobre el cuento», en *Formas breves*. Qué respalda: la noción de dos historias (sugerida, no consultada en esta versión).
-- Horacio Quiroga, «Decálogo del perfecto cuentista» (1927). Qué respalda: una poética prescriptiva del género como testimonio de autor (sugerida, no consultada en esta versión).
-- Convenio de Berna para la Protección de las Obras Literarias y Artísticas (OMPI). Qué respalda: el derecho de autor sobre obras literarias, sujeto a la ley nacional (oficial).
+- Edgar Allan Poe, reseña de *Twice-Told Tales* de Nathaniel Hawthorne (1842). Qué respalda: la idea de unidad de efecto. (verificada: https://www.eapoe.org/works/criticsm/gm542hn1.htm; consultada el 2026-12-27).
+- Julio Cortázar, «Algunos aspectos del cuento». Qué respalda: la poética de la intensidad y la comparación con la novela. (verificada: https://www.literatura.us/cortazar/aspectos.html; consultada el 2026-12-27).
+- Ricardo Piglia, «Tesis sobre el cuento», en *Formas breves*. Qué respalda: la noción de dos historias. (verificada: https://ciudadseva.com/texto/tesis-sobre-el-cuento/; consultada el 2026-12-27).
+- Horacio Quiroga, «Decálogo del perfecto cuentista» (1927). Qué respalda: una poética prescriptiva del género como testimonio de autor. (verificada: https://es.wikisource.org/wiki/Dec%C3%A1logo_del_perfecto_cuentista; consultada el 2026-12-27).
+- Convenio de Berna para la Protección de las Obras Literarias y Artísticas (OMPI). Qué respalda: el derecho de autor sobre obras literarias, sujeto a la ley nacional. (oficial; verificada: https://www.wipo.int/wipolex/en/text/283698; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

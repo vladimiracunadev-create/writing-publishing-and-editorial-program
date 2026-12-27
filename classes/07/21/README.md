@@ -428,12 +428,12 @@ Si narras hechos reales con nombres identificables, las consecuencias sobre hono
 
 ## Fuentes
 
-- Wayne C. Booth, *The Rhetoric of Fiction*, 1961. Qué respalda: la formulación clásica de narrador fiable y no fiable. (sugerida, no consultada en esta versión)
-- James Phelan, *Living to Tell About It*, 2005. Qué respalda: el análisis retórico de la falta de fiabilidad en distintos ejes. (sugerida, no consultada en esta versión)
-- Greta Olson, «Reconsidering Unreliability: Fallible and Untrustworthy Narrators», revista *Narrative*, 2003. Qué respalda: la distinción entre narrador falible e indigno de confianza. (sugerida, no consultada en esta versión)
-- Gérard Genette, *Figuras III*, 1972. Qué respalda: el vocabulario de voz y focalización. (sugerida, no consultada en esta versión)
-- Henry James, *Otra vuelta de tuerca*, 1898. Qué respalda: ejemplo de narración que admite lecturas opuestas. (sugerida, no consultada en esta versión)
-- David Lodge, *The Art of Fiction*, 1992. Qué respalda: una introducción al recurso a partir de fragmentos. (sugerida, no consultada en esta versión)
+- Wayne C. Booth, *The Rhetoric of Fiction*, 1961. Qué respalda: la formulación clásica de narrador fiable y no fiable. (ficha confirmada: https://openlibrary.org/works/OL1974015W; consultada el 2026-12-27; contenido no consultado)
+- James Phelan, *Living to Tell About It*, 2005. Qué respalda: el análisis retórico de la falta de fiabilidad en distintos ejes. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb39259052d; consultada el 2026-12-27; contenido no consultado)
+- Greta Olson, «Reconsidering Unreliability: Fallible and Untrustworthy Narrators», revista *Narrative*, 2003. Qué respalda: la distinción entre narrador falible e indigno de confianza. (ficha confirmada: https://doi.org/10.1353/nar.2003.0001; consultada el 2026-12-27; contenido no consultado)
+- Gérard Genette, *Figuras III*, 1972. Qué respalda: el vocabulario de voz y focalización. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb453381920; consultada el 2026-12-27; contenido no consultado; se confirma la edición francesa de 1972)
+- Henry James, *Otra vuelta de tuerca*, 1898. Qué respalda: ejemplo de narración que admite lecturas opuestas. (verificada: https://www.gutenberg.org/cache/epub/209/pg209.txt; consultada el 2026-12-27; texto original inglés)
+- David Lodge, *The Art of Fiction*, 1992. Qué respalda: una introducción al recurso a partir de fragmentos. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35682720s; consultada el 2026-12-27; contenido no consultado; se confirma la edición inglesa)
 
 ## Conexiones y siguiente paso
 

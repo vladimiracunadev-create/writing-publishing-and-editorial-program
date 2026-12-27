@@ -403,11 +403,11 @@ Sí, pocas, con función y comprensibles por contexto.
 
 ## Fuentes
 
-- Lukács, G., *La novela histórica*, edición vigente. Qué respalda: una interpretación clásica del género y su relación con la conciencia histórica. (sugerida, no consultada en esta versión)
-- Manzoni, A., ensayo sobre la novela histórica y las composiciones mixtas de historia e invención, en ediciones de sus escritos. Qué respalda: la tensión entre historia e invención como problema antiguo del género. (sugerida, no consultada en esta versión)
-- Febvre, L. y Martin, H.-J., *La aparición del libro*, edición vigente. Qué respalda: contexto sobre la imprenta temprana y el mundo del libro. (sugerida, no consultada en esta versión)
-- Eisenstein, E., *La revolución de la imprenta en la Edad Moderna europea*, edición vigente. Qué respalda: efectos culturales de la imprenta, con tesis discutidas por otros historiadores. (sugerida, no consultada en esta versión)
-- Gaskell, P., *A New Introduction to Bibliography*, edición vigente. Qué respalda: procedimientos de la impresión manual. (sugerida, no consultada en esta versión)
+- Lukács, G., *La novela histórica*, edición vigente. Qué respalda: una interpretación clásica del género y su relación con la conciencia histórica. (ficha confirmada: https://openlibrary.org/works/OL8137118W; consultada el 2026-12-27; contenido no consultado).
+- Manzoni, A., ensayo sobre la novela histórica y las composiciones mixtas de historia e invención, en ediciones de sus escritos. Qué respalda: la tensión entre historia e invención como problema antiguo del género. (ficha confirmada: https://it.wikisource.org/wiki/Del_romanzo_storico; consultada el 2026-12-27; contenido no consultado).
+- Febvre, L. y Martin, H.-J., *La aparición del libro*, edición vigente. Qué respalda: contexto sobre la imprenta temprana y el mundo del libro. (ficha confirmada: https://openlibrary.org/works/OL834989W; consultada el 2026-12-27; contenido no consultado).
+- Eisenstein, E., *La revolución de la imprenta en la Edad Moderna europea*, edición vigente. Qué respalda: efectos culturales de la imprenta, con tesis discutidas por otros historiadores. (ficha confirmada: https://openlibrary.org/works/OL3610190W; consultada el 2026-12-27; contenido no consultado).
+- Gaskell, P., *A New Introduction to Bibliography*, edición vigente. Qué respalda: procedimientos de la impresión manual. (ficha confirmada: https://openlibrary.org/works/OL14852340W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

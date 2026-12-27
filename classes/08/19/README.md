@@ -417,12 +417,12 @@ El teatro que usa testimonios de personas reales exige consentimiento informado 
 
 ## Fuentes
 
-- Aristóteles, *Poética*. Qué respalda: la reflexión clásica sobre la acción y la composición trágica, de la que partieron preceptivas posteriores. (sugerida, no consultada en esta versión)
-- Patrice Pavis, *Diccionario del teatro*. Qué respalda: la terminología sobre didascalias, texto y puesta en escena. (sugerida, no consultada en esta versión)
-- José-Luis García Barrientos, *Cómo se comenta una obra de teatro*. Qué respalda: el análisis de tiempo, espacio, personaje y acotaciones en español. (sugerida, no consultada en esta versión)
-- David Ball, *Backwards and Forwards: A Technical Manual for Reading Plays*. Qué respalda: la lectura de una obra como cadena de acciones. (sugerida, no consultada en esta versión)
-- Jeffrey Hatcher, *The Art and Craft of Playwriting*. Qué respalda: principios de oficio sobre espacio, tiempo y conflicto escénico. (sugerida, no consultada en esta versión)
-- Organización Mundial de la Propiedad Intelectual, Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Qué respalda: la protección de las obras dramáticas y el derecho de representación como derecho específico. (oficial)
+- Aristóteles, *Poética*. Qué respalda: la reflexión clásica sobre la acción y la composición trágica, de la que partieron preceptivas posteriores. (verificada: https://classics.mit.edu/Aristotle/poetics.1.1.html; consultada el 2026-12-27).
+- Patrice Pavis, *Diccionario del teatro*. Qué respalda: la terminología sobre didascalias, texto y puesta en escena. (ficha confirmada: https://openlibrary.org/works/OL676454W; consultada el 2026-12-27; contenido no consultado).
+- José-Luis García Barrientos, *Cómo se comenta una obra de teatro*. Qué respalda: el análisis de tiempo, espacio, personaje y acotaciones en español. (ficha confirmada: https://openlibrary.org/works/OL2490095W; consultada el 2026-12-27; contenido no consultado).
+- David Ball, *Backwards and Forwards: A Technical Manual for Reading Plays*. Qué respalda: la lectura de una obra como cadena de acciones. (ficha confirmada: https://openlibrary.org/works/OL2879782W; consultada el 2026-12-27; contenido no consultado).
+- Jeffrey Hatcher, *The Art and Craft of Playwriting*. Qué respalda: principios de oficio sobre espacio, tiempo y conflicto escénico. (ficha confirmada: https://openlibrary.org/works/OL13572457W; consultada el 2026-12-27; contenido no consultado).
+- Organización Mundial de la Propiedad Intelectual, Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Qué respalda: la protección de las obras dramáticas y el derecho de representación como derecho específico. (oficial; verificada: https://www.wipo.int/wipolex/en/text/283698; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

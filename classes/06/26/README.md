@@ -465,11 +465,11 @@ Argumenta con el texto. Es exactamente la capacidad que se busca.
 
 ## Fuentes
 
-- Gérard Genette, *Figures III*. Respalda el concepto de focalización y la distinción entre quién narra y quién percibe. (sugerida, no consultada en esta versión)
-- Wayne C. Booth, *The Rhetoric of Fiction*. Respalda que mostrar y contar son recursos y no una jerarquía fija. (sugerida, no consultada en esta versión)
-- Paul Black y Dylan Wiliam, *Inside the Black Box*. Respalda el uso formativo de la evaluación. (sugerida, no consultada en esta versión)
-- Lorin W. Anderson y David R. Krathwohl (eds.), *A Taxonomy for Learning, Teaching, and Assessing*. Respalda la distinción entre niveles como recordar, comprender y aplicar. (sugerida, no consultada en esta versión)
-- Henry L. Roediger III y Jeffrey D. Karpicke, «Test-Enhanced Learning», *Psychological Science*. Respalda que recuperar lo estudiado mediante pruebas favorece la retención. (sugerida, no consultada en esta versión)
+- Gérard Genette, *Figures III*. Qué respalda: el concepto de focalización y la distinción entre quién narra y quién percibe. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb453381920; consultada el 2026-12-27; contenido no consultado; se confirma la edición francesa de 1972)
+- Wayne C. Booth, *The Rhetoric of Fiction*. Qué respalda: que mostrar y contar son recursos y no una jerarquía fija. (ficha confirmada: https://openlibrary.org/works/OL1974015W; consultada el 2026-12-27; contenido no consultado)
+- Paul Black y Dylan Wiliam, *Inside the Black Box*. Qué respalda: el uso formativo de la evaluación. (ficha confirmada: https://openlibrary.org/works/OL6365704W; consultada el 2026-12-27; contenido no consultado)
+- Lorin W. Anderson y David R. Krathwohl (eds.), *A Taxonomy for Learning, Teaching, and Assessing*. Qué respalda: la distinción entre niveles como recordar, comprender y aplicar. (ficha confirmada: https://openlibrary.org/works/OL16641840W; consultada el 2026-12-27; contenido no consultado)
+- Henry L. Roediger III y Jeffrey D. Karpicke, «Test-Enhanced Learning», *Psychological Science*. Qué respalda: que recuperar lo estudiado mediante pruebas favorece la retención. (verificada: https://api.crossref.org/works/10.1111/j.1467-9280.2006.01693.x; consultada el 2026-12-27; resumen del artículo)
 
 ## Conexiones y siguiente paso
 

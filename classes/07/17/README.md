@@ -463,12 +463,12 @@ Una herramienta de IA es útil para buscar objeciones a tus reglas, y con facili
 
 ## Fuentes
 
-- Darko Suvin, «Metamorfosis de la ciencia ficción». Qué respalda: el concepto de novum y la ciencia ficción como extrañamiento cognitivo. (sugerida, no consultada en esta versión)
-- J. R. R. Tolkien, «Sobre los cuentos de hadas». Qué respalda: la idea de mundo secundario y su coherencia. (sugerida, no consultada en esta versión)
-- Tzvetan Todorov, «Introducción a la literatura fantástica». Qué respalda: la distinción entre lo fantástico, lo extraño y lo maravilloso. (sugerida, no consultada en esta versión)
-- Brandon Sanderson, ensayos sobre las leyes de la magia, en su sitio oficial. Qué respalda: la relación entre comprensión del lector y resolución de conflictos, y la importancia de los límites. (sugerida, no consultada en esta versión)
-- Ursula K. Le Guin, «The Language of the Night». Qué respalda: reflexión sobre la fantasía, su lenguaje y su seriedad. (sugerida, no consultada en esta versión)
-- Orson Scott Card, «How to Write Science Fiction and Fantasy». Qué respalda: reglas, costes y entrega de información en mundos inventados. (sugerida, no consultada en esta versión)
+- Darko Suvin, «Metamorfosis de la ciencia ficción». Qué respalda: el concepto de novum y la ciencia ficción como extrañamiento cognitivo. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb356629427; consultada el 2026-12-27; contenido no consultado)
+- J. R. R. Tolkien, «Sobre los cuentos de hadas». Qué respalda: la idea de mundo secundario y su coherencia. (ficha confirmada: https://openlibrary.org/works/OL13421438W; consultada el 2026-12-27; contenido no consultado; ficha del original inglés)
+- Tzvetan Todorov, «Introducción a la literatura fantástica». Qué respalda: la distinción entre lo fantástico, lo extraño y lo maravilloso. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35436546h; consultada el 2026-12-27; contenido no consultado; ficha del original francés)
+- Brandon Sanderson, ensayos sobre las leyes de la magia, en su sitio oficial. Qué respalda: la relación entre comprensión del lector y resolución de conflictos, y la importancia de los límites. (verificada: https://www.brandonsanderson.com/blogs/blog/sandersons-first-law; consultada el 2026-12-27; primera ley; la segunda, sobre límites y costes, en https://www.brandonsanderson.com/blogs/blog/sandersons-second-law)
+- Ursula K. Le Guin, «The Language of the Night». Qué respalda: reflexión sobre la fantasía, su lenguaje y su seriedad. (ficha confirmada: https://openlibrary.org/works/OL59849W; consultada el 2026-12-27; contenido no consultado)
+- Orson Scott Card, «How to Write Science Fiction and Fantasy». Qué respalda: reglas, costes y entrega de información en mundos inventados. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb402100559; consultada el 2026-12-27; contenido no consultado; ficha de la traducción francesa)
 
 ## Conexiones y siguiente paso
 

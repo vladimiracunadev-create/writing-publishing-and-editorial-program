@@ -434,11 +434,11 @@ El que todos puedan leer con atención antes de la sesión. Mejor pocas páginas
 
 ## Fuentes
 
-- Liz Lerman y John Borstel, *Liz Lerman's Critical Response Process*. Respalda un método alternativo con orden de respuestas y preguntas. (sugerida, no consultada en esta versión)
-- Matthew Salesses, *Craft in the Real World*. Respalda la crítica a los supuestos del taller tradicional y propone alternativas. (sugerida, no consultada en esta versión)
-- Carol Bly, *Beyond the Writers' Workshop*. Respalda cuestionamientos al modelo de crítica grupal. (sugerida, no consultada en esta versión)
-- Mark McGurl, *The Program Era*. Respalda el contexto histórico de los programas y talleres de escritura. (sugerida, no consultada en esta versión)
-- Peter Elbow, *Writing Without Teachers*. Respalda describir la experiencia de lectura en grupos entre pares. (sugerida, no consultada en esta versión)
+- Liz Lerman y John Borstel, *Liz Lerman's Critical Response Process*. Qué respalda: un método alternativo con orden de respuestas y preguntas. (ficha confirmada: https://openlibrary.org/works/OL5591747W; consultada el 2026-12-27; contenido no consultado)
+- Matthew Salesses, *Craft in the Real World*. Qué respalda: la crítica a los supuestos del taller tradicional y propone alternativas. (ficha confirmada: https://openlibrary.org/works/OL24149996W; consultada el 2026-12-27; contenido no consultado)
+- Carol Bly, *Beyond the Writers' Workshop*. Qué respalda: cuestionamientos al modelo de crítica grupal. (ficha confirmada: https://openlibrary.org/works/OL451185W; consultada el 2026-12-27; contenido no consultado)
+- Mark McGurl, *The Program Era*. Qué respalda: el contexto histórico de los programas y talleres de escritura. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb41451409s; consultada el 2026-12-27; contenido no consultado)
+- Peter Elbow, *Writing Without Teachers*. Qué respalda: describir la experiencia de lectura en grupos entre pares. (ficha confirmada: https://openlibrary.org/works/OL14144W; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

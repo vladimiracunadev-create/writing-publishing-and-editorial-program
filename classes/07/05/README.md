@@ -453,12 +453,12 @@ Para analizar obras protegidas, resume con tus palabras. Una herramienta de IA p
 
 ## Fuentes
 
-- Aristóteles, *Poética*. Qué respalda: la primacía de la acción trabada y la crítica de la trama episódica. (sugerida, no consultada en esta versión)
-- E. M. Forster, *Aspects of the Novel* (1927). Qué respalda: la distinción entre historia y trama. (sugerida, no consultada en esta versión)
-- Robert McKee, *Story* (1997). Qué respalda: la función de las subtramas respecto de la línea central. (sugerida, no consultada en esta versión)
-- Jane Austen, *Pride and Prejudice* (1813). Qué respalda: la obra usada en el ejemplo. (sugerida, no consultada en esta versión)
-- Peter Brooks, *Reading for the Plot* (1984). Qué respalda: el papel del deseo y la expectativa en la lectura de la trama. (sugerida, no consultada en esta versión)
-- John Gardner, *The Art of Fiction* (1984). Qué respalda: consideraciones de oficio sobre la construcción de la trama. (sugerida, no consultada en esta versión)
+- Aristóteles, *Poética*. Qué respalda: la primacía de la acción trabada y la crítica de la trama episódica. (verificada: https://www.gutenberg.org/cache/epub/1974/pg1974.txt; consultada el 2026-12-27; traducción inglesa de S. H. Butcher)
+- E. M. Forster, *Aspects of the Novel* (1927). Qué respalda: la distinción entre historia y trama. (verificada: https://www.gutenberg.org/cache/epub/70492/pg70492.txt; consultada el 2026-12-27)
+- Robert McKee, *Story* (1997). Qué respalda: la función de las subtramas respecto de la línea central. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb38830385h; consultada el 2026-12-27; contenido no consultado; ficha de la traducción francesa de *Story*)
+- Jane Austen, *Pride and Prejudice* (1813). Qué respalda: la obra usada en el ejemplo. (verificada: https://www.gutenberg.org/cache/epub/1342/pg1342.txt; consultada el 2026-12-27)
+- Peter Brooks, *Reading for the Plot* (1984). Qué respalda: el papel del deseo y la expectativa en la lectura de la trama. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb34824489c; consultada el 2026-12-27; contenido no consultado)
+- John Gardner, *The Art of Fiction* (1984). Qué respalda: consideraciones de oficio sobre la construcción de la trama. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb34924736s; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

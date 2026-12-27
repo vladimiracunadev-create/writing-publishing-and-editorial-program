@@ -463,12 +463,12 @@ Una herramienta de IA puede resumir mal una obra, inventar escenas o citas que n
 
 ## Fuentes
 
-- Aristóteles, «Poética». Qué respalda: el examen de la trama, el carácter y el efecto como partes de una obra. (sugerida, no consultada en esta versión)
-- E. M. Forster, «Aspectos de la novela». Qué respalda: categorías para mirar historia, personajes y trama. (sugerida, no consultada en esta versión)
-- Gérard Genette, «Figuras III». Qué respalda: vocabulario sobre orden, voz y modo narrativo. (sugerida, no consultada en esta versión)
-- Wayne C. Booth, «La retórica de la ficción». Qué respalda: el estudio del narrador y su fiabilidad. (sugerida, no consultada en esta versión)
-- Umberto Eco, «Interpretación y sobreinterpretación». Qué respalda: los límites de la interpretación. (sugerida, no consultada en esta versión)
-- Vladimir Nabokov, «Curso de literatura europea». Qué respalda: la atención al detalle en la lectura de obras completas. (sugerida, no consultada en esta versión)
+- Aristóteles, «Poética». Qué respalda: el examen de la trama, el carácter y el efecto como partes de una obra. (verificada: https://www.gutenberg.org/cache/epub/1974/pg1974.txt; consultada el 2026-12-27; traducción inglesa de S. H. Butcher)
+- E. M. Forster, «Aspectos de la novela». Qué respalda: categorías para mirar historia, personajes y trama. (verificada: https://www.gutenberg.org/cache/epub/70492/pg70492.txt; consultada el 2026-12-27)
+- Gérard Genette, «Figuras III». Qué respalda: vocabulario sobre orden, voz y modo narrativo. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb453381920; consultada el 2026-12-27; contenido no consultado; se confirma la edición francesa de 1972)
+- Wayne C. Booth, «La retórica de la ficción». Qué respalda: el estudio del narrador y su fiabilidad. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb329287443; consultada el 2026-12-27; contenido no consultado)
+- Umberto Eco, «Interpretación y sobreinterpretación». Qué respalda: los límites de la interpretación. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37479979d; consultada el 2026-12-27; contenido no consultado; ficha de la edición inglesa)
+- Vladimir Nabokov, «Curso de literatura europea». Qué respalda: la atención al detalle en la lectura de obras completas. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb356520954; consultada el 2026-12-27; contenido no consultado; ficha de *Lectures on Literature*)
 
 ## Conexiones y siguiente paso
 

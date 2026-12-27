@@ -471,12 +471,12 @@ Un asistente de IA tiende a igualar las voces o a diferenciarlas con tópicos; s
 
 ## Fuentes
 
-- Mijaíl Bajtín, «Problemas de la poética de Dostoievski». Qué respalda: la idea de voces con perspectiva propia dentro de una novela. (sugerida, no consultada en esta versión)
-- David Lodge, «El arte de la ficción». Qué respalda: la voz narrativa, el estilo indirecto libre y ejemplos de habla. (sugerida, no consultada en esta versión)
-- James Wood, «Los mecanismos de la ficción». Qué respalda: el funcionamiento del estilo indirecto libre y el contagio entre narrador y personaje. (sugerida, no consultada en esta versión)
-- Robert McKee, «El diálogo». Qué respalda: el habla como acción y la individualización de personajes. (sugerida, no consultada en esta versión)
-- Ursula K. Le Guin, «Steering the Craft». Qué respalda: ejercicios sobre sonido, punto de vista y voz. (sugerida, no consultada en esta versión)
-- Real Academia Española y ASALE, «Nueva gramática de la lengua española». Qué respalda: las variantes de tratamiento en el mundo hispanohablante. (oficial)
+- Mijaíl Bajtín, «Problemas de la poética de Dostoievski». Qué respalda: la idea de voces con perspectiva propia dentro de una novela. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35325208h; consultada el 2026-12-27; contenido no consultado; ficha de la traducción francesa)
+- David Lodge, «El arte de la ficción». Qué respalda: la voz narrativa, el estilo indirecto libre y ejemplos de habla. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35682720s; consultada el 2026-12-27; contenido no consultado; se confirma la edición inglesa)
+- James Wood, «Los mecanismos de la ficción». Qué respalda: el funcionamiento del estilo indirecto libre y el contagio entre narrador y personaje. (ficha confirmada: https://openlibrary.org/works/OL26385873W; consultada el 2026-12-27; contenido no consultado)
+- Robert McKee, «El diálogo». Qué respalda: el habla como acción y la individualización de personajes. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb45296807f; consultada el 2026-12-27; contenido no consultado; ficha de la traducción francesa)
+- Ursula K. Le Guin, «Steering the Craft». Qué respalda: ejercicios sobre sonido, punto de vista y voz. (ficha confirmada: https://openlibrary.org/works/OL59830W; consultada el 2026-12-27; contenido no consultado)
+- Real Academia Española y ASALE, «Nueva gramática de la lengua española». Qué respalda: las variantes de tratamiento en el mundo hispanohablante. (oficial; ficha confirmada: https://www.rae.es/obras-academicas/gramatica/nueva-gramatica/nueva-gramatica-de-la-lengua-espanola; consultada el 2026-12-27; contenido no consultado; la página describe la edición revisada de 2025)
 
 ## Conexiones y siguiente paso
 

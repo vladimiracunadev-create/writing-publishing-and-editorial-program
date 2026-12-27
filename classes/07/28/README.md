@@ -445,11 +445,11 @@ Sí, si el mapa registra qué sabe cada personaje en cada momento. Sin ese regis
 
 ## Fuentes
 
-- Forster, E. M., *Aspects of the Novel*, 1927. Qué respalda: la distinción entre historia y trama y el análisis de personajes en la novela. (sugerida, no consultada en esta versión)
-- Leibowitz, Judith, *Narrative Purpose in the Novella*, 1974. Qué respalda: el estudio de los rasgos estructurales de la novela corta. (sugerida, no consultada en esta versión)
-- Genette, Gérard, *Figuras III*, 1972. Qué respalda: el vocabulario sobre orden, duración y frecuencia del tiempo narrado. (sugerida, no consultada en esta versión)
-- Bajtín, Mijaíl, *Teoría y estética de la novela*. Qué respalda: la reflexión sobre la amplitud y la pluralidad de voces del género. (sugerida, no consultada en esta versión)
-- McKee, Robert, *Story*, 1997. Qué respalda: una perspectiva sobre escenas, progresión y tramo medio desde el guion. (sugerida, no consultada en esta versión)
+- Forster, E. M., *Aspects of the Novel*, 1927. Qué respalda: la distinción entre historia y trama y el análisis de personajes en la novela. (verificada: https://www.gutenberg.org/cache/epub/70492/pg70492.txt; consultada el 2026-12-27)
+- Leibowitz, Judith, *Narrative Purpose in the Novella*, 1974. Qué respalda: el estudio de los rasgos estructurales de la novela corta. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35403446w; consultada el 2026-12-27; contenido no consultado)
+- Genette, Gérard, *Figuras III*, 1972. Qué respalda: el vocabulario sobre orden, duración y frecuencia del tiempo narrado. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb453381920; consultada el 2026-12-27; contenido no consultado; se confirma la edición francesa de 1972)
+- Bajtín, Mijaíl, *Teoría y estética de la novela*. Qué respalda: la reflexión sobre la amplitud y la pluralidad de voces del género. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb346098141; consultada el 2026-12-27; contenido no consultado; ficha de la traducción francesa)
+- McKee, Robert, *Story*, 1997. Qué respalda: una perspectiva sobre escenas, progresión y tramo medio desde el guion. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb38830385h; consultada el 2026-12-27; contenido no consultado; ficha de la traducción francesa de *Story*)
 
 ## Conexiones y siguiente paso
 

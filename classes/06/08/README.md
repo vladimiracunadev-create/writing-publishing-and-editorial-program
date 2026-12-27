@@ -428,12 +428,12 @@ Si usas una herramienta de IA para revisar saltos, verifica cada señalamiento: 
 
 ## Fuentes
 
-- Gérard Genette, *Figures III* (1972), en especial «Discours du récit». Qué respalda: la distinción entre quién narra y quién percibe, y el concepto de focalización. (sugerida, no consultada en esta versión)
-- Wayne C. Booth, *The Rhetoric of Fiction* (1961). Qué respalda: la distancia entre narrador, personajes y lector. (sugerida, no consultada en esta versión)
-- Dorrit Cohn, *Transparent Minds* (1978). Qué respalda: las formas de representar la conciencia, incluido el monólogo narrado. (sugerida, no consultada en esta versión)
-- Mieke Bal, *Narratology* (ediciones sucesivas). Qué respalda: la terminología de focalización. (sugerida, no consultada en esta versión)
-- David Lodge, *The Art of Fiction* (1992). Qué respalda: comentarios accesibles sobre punto de vista y flujo de conciencia. (sugerida, no consultada en esta versión)
-- Enrique Anderson Imbert, *Teoría y técnica del cuento* (1979). Qué respalda: clasificación de puntos de vista en el relato breve. (sugerida, no consultada en esta versión)
+- Gérard Genette, *Figures III* (1972), en especial «Discours du récit». Qué respalda: la distinción entre quién narra y quién percibe, y el concepto de focalización. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb453381920; consultada el 2026-12-27; contenido no consultado; se confirma la edición francesa de 1972)
+- Wayne C. Booth, *The Rhetoric of Fiction* (1961). Qué respalda: la distancia entre narrador, personajes y lector. (ficha confirmada: https://openlibrary.org/works/OL1974015W; consultada el 2026-12-27; contenido no consultado)
+- Dorrit Cohn, *Transparent Minds* (1978). Qué respalda: las formas de representar la conciencia, incluido el monólogo narrado. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb36207738v; consultada el 2026-12-27; contenido no consultado)
+- Mieke Bal, *Narratology* (ediciones sucesivas). Qué respalda: la terminología de focalización. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37538324k; consultada el 2026-12-27; contenido no consultado)
+- David Lodge, *The Art of Fiction* (1992). Qué respalda: comentarios accesibles sobre punto de vista y flujo de conciencia. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35682720s; consultada el 2026-12-27; contenido no consultado; se confirma la edición inglesa)
+- Enrique Anderson Imbert, *Teoría y técnica del cuento* (1979). Qué respalda: clasificación de puntos de vista en el relato breve. (ficha confirmada: https://openlibrary.org/works/OL711070W; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

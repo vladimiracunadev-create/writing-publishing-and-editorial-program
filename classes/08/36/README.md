@@ -402,11 +402,11 @@ Lo que puedas hacer depende del contrato y de la ley. La prevención es mejor: h
 
 ## Fuentes
 
-- Monica Seeber y Richard Balkwill, *Managing Intellectual Property in the Book Publishing Industry*, Organización Mundial de la Propiedad Intelectual. Respalda el tratamiento de derechos y contratos editoriales (sugerida, no consultada en esta versión).
-- Convenio de Berna para la Protección de las Obras Literarias y Artísticas, OMPI. Respalda el marco internacional de los derechos de autor (oficial).
-- Ley 17.336 sobre Propiedad Intelectual, Chile. Respalda la referencia al régimen chileno; revisar texto vigente (oficial).
-- Oral History Association, *Principles and Best Practices*. Respalda el consentimiento informado y el cuidado de testimonios (sugerida, no consultada en esta versión).
-- *The Chicago Manual of Style*, University of Chicago Press. Respalda convenciones editoriales sobre etapas, permisos y preliminares (sugerida, no consultada en esta versión).
+- Monica Seeber y Richard Balkwill, *Managing Intellectual Property in the Book Publishing Industry*, Organización Mundial de la Propiedad Intelectual. Qué respalda: el tratamiento de derechos y contratos editoriales. (verificada: https://tind.wipo.int/record/28646/files/wipo_pub_868.pdf , https://www.wipo.int/publications/en/details.jsp?id=255; consultada el 2026-12-27).
+- Convenio de Berna para la Protección de las Obras Literarias y Artísticas, OMPI. Qué respalda: el marco internacional de los derechos de autor. (oficial; verificada: https://www.wipo.int/wipolex/en/text/283698; consultada el 2026-12-27).
+- Ley 17.336 sobre Propiedad Intelectual, Chile. Qué respalda: la referencia al régimen chileno; revisar texto vigente. (oficial; verificada: https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=28933&agr=1&r=1; consultada el 2026-12-27).
+- Oral History Association, *Principles and Best Practices*. Qué respalda: el consentimiento informado y el cuidado de testimonios. (verificada: https://oralhistory.org/oha-statement-on-ethics/; consultada el 2026-12-27).
+- *The Chicago Manual of Style*, University of Chicago Press. Qué respalda: convenciones editoriales sobre etapas, permisos y preliminares. (verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

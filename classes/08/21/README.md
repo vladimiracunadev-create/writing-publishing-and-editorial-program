@@ -407,13 +407,13 @@ No expongas a quien no puede medir las consecuencias ni captes imágenes donde h
 
 ## Fuentes
 
-- Gabriel García Márquez, *Noticia de un secuestro*. Qué respalda: la reconstrucción narrativa extensa a partir de testimonios. (sugerida, no consultada en esta versión)
-- Rodolfo Walsh, *Operación Masacre*. Qué respalda: la investigación periodística con forma narrativa. (sugerida, no consultada en esta versión)
-- Elena Poniatowska, *La noche de Tlatelolco*. Qué respalda: la composición a partir de voces y testimonios. (sugerida, no consultada en esta versión)
-- Bill Kovach y Tom Rosenstiel, *Los elementos del periodismo*. Qué respalda: la verificación como disciplina central. (sugerida, no consultada en esta versión)
-- Mark Kramer y Wendy Call (eds.), *Telling True Stories*. Qué respalda: oficio de la no ficción narrativa. (sugerida, no consultada en esta versión)
-- Sociedad de Periodistas Profesionales (SPJ), Código de Ética. Qué respalda: contraste, minimización del daño y rendición de cuentas. (oficial)
-- Fundación Gabo, materiales sobre periodismo y ética. Qué respalda: la tradición de la crónica iberoamericana. (oficial)
+- Gabriel García Márquez, *Noticia de un secuestro*. Qué respalda: la reconstrucción narrativa extensa a partir de testimonios. (ficha confirmada: https://openlibrary.org/works/OL10342028W; consultada el 2026-12-27; contenido no consultado).
+- Rodolfo Walsh, *Operación Masacre*. Qué respalda: la investigación periodística con forma narrativa. (ficha confirmada: https://openlibrary.org/works/OL952656W; consultada el 2026-12-27; contenido no consultado).
+- Elena Poniatowska, *La noche de Tlatelolco*. Qué respalda: la composición a partir de voces y testimonios. (ficha confirmada: https://openlibrary.org/works/OL1871247W; consultada el 2026-12-27; contenido no consultado).
+- Bill Kovach y Tom Rosenstiel, *Los elementos del periodismo*. Qué respalda: la verificación como disciplina central. (ficha confirmada: https://openlibrary.org/works/OL24531712W; consultada el 2026-12-27; contenido no consultado).
+- Mark Kramer y Wendy Call (eds.), *Telling True Stories*. Qué respalda: oficio de la no ficción narrativa. (ficha confirmada: https://openlibrary.org/works/OL18205625W; consultada el 2026-12-27; contenido no consultado).
+- Sociedad de Periodistas Profesionales (SPJ), Código de Ética. Qué respalda: contraste, minimización del daño y rendición de cuentas. (oficial; verificada: https://www.spj.org/spj-code-of-ethics/; consultada el 2026-12-27).
+- Fundación Gabo, materiales sobre periodismo y ética. Qué respalda: talleres de crónica periodística con periodistas latinoamericanos, como muestra de esa práctica en la región. (oficial; verificada: https://fundaciongabo.org/es/recursos/relatorias/relatoria-del-taller-de-cronica-periodistica-con-alberto-salcedo-ramos; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

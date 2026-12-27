@@ -385,12 +385,12 @@ No por sí mismo. La pregunta es si el sonido apoya la interacción o la sustitu
 
 ## Fuentes
 
-- Stanislas Dehaene, *El cerebro lector* (original *Les neurones de la lecture*). Qué respalda: que la lectura requiere aprendizaje explícito de correspondencias y adaptación cerebral (sugerida, no consultada en esta versión).
-- G. J. Whitehurst y colaboradores, «Accelerating language development through picture book reading», *Developmental Psychology*, 1988. Qué respalda: la lectura dialógica (sugerida, no consultada en esta versión).
-- IBBY Italia, colección internacional de libros sin palabras para Lampedusa. Qué respalda: el uso de libros sin texto entre lenguas distintas (sugerida, no consultada en esta versión).
-- Comité Europeo de Normalización, serie EN 71 de seguridad de los juguetes. Qué respalda: la existencia de ensayos normalizados cuando un libro es juguete (sugerida, no consultada en esta versión).
-- Unión Europea, normativa de seguridad de los juguetes. Qué respalda: que ciertos artículos infantiles tienen requisitos legales; verificar la versión vigente (oficial).
-- W3C, Web Content Accessibility Guidelines. Qué respalda: criterios de contraste y alternativas textuales en la versión digital (oficial).
+- Stanislas Dehaene, *El cerebro lector* (original *Les neurones de la lecture*). Qué respalda: que la lectura requiere aprendizaje explícito de correspondencias y adaptación cerebral. (ficha confirmada: https://openlibrary.org/works/OL2862975W; consultada el 2026-12-27; contenido no consultado).
+- G. J. Whitehurst y colaboradores, «Accelerating language development through picture book reading», *Developmental Psychology*, 1988. Qué respalda: la lectura dialógica. (verificada: https://api.ies.ed.gov/eric/?search=id%3AEJ375345&format=json&fields=id,title,description; consultada el 2026-12-27).
+- IBBY Italia, colección internacional de libros sin palabras para Lampedusa. Qué respalda: el uso de libros sin texto entre lenguas distintas. (verificada: https://www.ibby.org/awards-activities/activities/silent-books; consultada el 2026-12-27).
+- Comité Europeo de Normalización, serie EN 71 de seguridad de los juguetes. Qué respalda: la existencia de ensayos normalizados cuando un libro es juguete. (ficha confirmada: https://doi.org/10.3403/30404545; consultada el 2026-12-27; contenido no consultado).
+- Unión Europea, normativa de seguridad de los juguetes. Qué respalda: que la Unión Europea regula la seguridad de los juguetes; el Reglamento (UE) 2025/2509 deroga la Directiva 2009/48/CE y se aplica en general desde el 1 de agosto de 2030 (verificar qué norma rige en cada fecha). (oficial; verificada: https://single-market-economy.ec.europa.eu/sectors/toys/toy-safety_en , https://eur-lex.europa.eu/eli/reg/2025/2509/oj; consultada el 2026-12-27).
+- W3C, Web Content Accessibility Guidelines. Qué respalda: criterios de contraste y alternativas textuales en la versión digital. (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

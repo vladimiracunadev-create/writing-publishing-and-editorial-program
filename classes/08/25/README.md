@@ -423,12 +423,12 @@ Trabaja con el autor desde lo que sí tiene. Pídele que narre qué ha visto pas
 
 ## Fuentes
 
-- Smiles, Samuel, *Self-Help*, 1859. Qué respalda: antecedente del nombre y de la tradición moderna del género (sugerida, no consultada en esta versión).
-- Salerno, Steve, *SHAM: How the Self-Help Movement Made America Helpless*, edición vigente. Qué respalda: una crítica de las promesas de la industria, con la que se puede discrepar (sugerida, no consultada en esta versión).
-- Norcross, John C. y colaboradores, *Self-Help That Works*, Oxford University Press, edición vigente. Qué respalda: la valoración profesional de recursos de autoayuda psicológica (sugerida, no consultada en esta versión).
-- Kahneman, Daniel, *Pensar rápido, pensar despacio*, edición vigente. Qué respalda: la regresión al promedio y errores de juicio (sugerida, no consultada en esta versión).
-- U.S. Federal Trade Commission, *Guides Concerning the Use of Endorsements and Testimonials in Advertising*. Qué respalda: que los testimonios comerciales tienen reglas en al menos una jurisdicción (sugerida, no consultada en esta versión).
-- Organización Mundial de la Salud, materiales de autoayuda guiada para el manejo del estrés. Qué respalda: que existen materiales prácticos diseñados y evaluados para usos definidos (sugerida, no consultada en esta versión).
+- Smiles, Samuel, *Self-Help*, 1859. Qué respalda: antecedente del nombre y de la tradición moderna del género. (verificada: https://www.gutenberg.org/cache/epub/935/pg935.txt; consultada el 2026-12-27).
+- Salerno, Steve, *SHAM: How the Self-Help Movement Made America Helpless*, edición vigente. Qué respalda: una crítica de las promesas de la industria, con la que se puede discrepar. (ficha confirmada: https://openlibrary.org/works/OL4972140W; consultada el 2026-12-27; contenido no consultado).
+- Norcross, John C. y colaboradores, *Self-Help That Works*, Oxford University Press, edición vigente. Qué respalda: la valoración profesional de recursos de autoayuda psicológica. (ficha confirmada: https://openlibrary.org/works/OL16704735W; consultada el 2026-12-27; contenido no consultado).
+- Kahneman, Daniel, *Pensar rápido, pensar despacio*, edición vigente. Qué respalda: la regresión al promedio y errores de juicio. (ficha confirmada: https://openlibrary.org/works/OL15992072W; consultada el 2026-12-27; contenido no consultado).
+- U.S. Federal Trade Commission, *Guides Concerning the Use of Endorsements and Testimonials in Advertising*. Qué respalda: que los testimonios comerciales tienen reglas en al menos una jurisdicción. (verificada: https://www.govinfo.gov/content/pkg/CFR-2024-title16-vol1/xml/CFR-2024-title16-vol1-part255.xml; consultada el 2026-12-27).
+- Organización Mundial de la Salud, materiales de autoayuda guiada para el manejo del estrés. Qué respalda: que existen materiales prácticos diseñados y evaluados para usos definidos. (verificada: https://www.who.int/publications/i/item/9789240003927; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

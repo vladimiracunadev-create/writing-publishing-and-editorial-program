@@ -452,12 +452,12 @@ Una herramienta de IA tiende a proponer reconciliaciones pronto; úsala con crit
 
 ## Fuentes
 
-- Aristóteles, «Poética». Qué respalda: que los conflictos entre personas unidas por lazos cercanos producen efectos intensos. (sugerida, no consultada en esta versión)
-- E. M. Forster, «Aspectos de la novela». Qué respalda: la consideración de las personas de una novela y sus relaciones. (sugerida, no consultada en esta versión)
-- Lajos Egri, «El arte de la escritura dramática». Qué respalda: la oposición entre voluntades y la unión de personajes ligados entre sí. (sugerida, no consultada en esta versión)
-- John Truby, «Anatomía del guion». Qué respalda: el diseño del reparto como red en la que cada personaje se define frente a otros. (sugerida, no consultada en esta versión)
-- Keith Johnstone, «Impro». Qué respalda: la observación del estatus en las interacciones y sus cambios. (sugerida, no consultada en esta versión)
-- Algirdas J. Greimas, «Semántica estructural». Qué respalda: un modelo de funciones relacionales entre actantes. (sugerida, no consultada en esta versión)
+- Aristóteles, «Poética». Qué respalda: que los conflictos entre personas unidas por lazos cercanos producen efectos intensos. (verificada: https://www.gutenberg.org/cache/epub/1974/pg1974.txt; consultada el 2026-12-27; traducción inglesa de S. H. Butcher)
+- E. M. Forster, «Aspectos de la novela». Qué respalda: la consideración de las personas de una novela y sus relaciones. (verificada: https://www.gutenberg.org/cache/epub/70492/pg70492.txt; consultada el 2026-12-27)
+- Lajos Egri, «El arte de la escritura dramática». Qué respalda: la oposición entre voluntades y la unión de personajes ligados entre sí. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35739335j; consultada el 2026-12-27; contenido no consultado)
+- John Truby, «Anatomía del guion». Qué respalda: el diseño del reparto como red en la que cada personaje se define frente a otros. (ficha confirmada: https://openlibrary.org/works/OL13656706W; consultada el 2026-12-27; contenido no consultado)
+- Keith Johnstone, «Impro». Qué respalda: la observación del estatus en las interacciones y sus cambios. (ficha confirmada: https://openlibrary.org/works/OL29969W; consultada el 2026-12-27; contenido no consultado)
+- Algirdas J. Greimas, «Semántica estructural». Qué respalda: un modelo de funciones relacionales entre actantes. (ficha confirmada: https://openlibrary.org/works/OL2386848W; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

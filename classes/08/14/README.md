@@ -404,12 +404,12 @@ No uses historias reconocibles de alumnos, hijos o pacientes sin consentimiento,
 
 ## Fuentes
 
-- Michael Cart, *Young Adult Literature: From Romance to Realism*, American Library Association. Qué respalda: la historia y delimitación de la literatura juvenil. (sugerida, no consultada en esta versión)
-- Roberta Seelinger Trites, *Disturbing the Universe: Power and Repression in Adolescent Literature*, University of Iowa Press. Qué respalda: el papel del poder en la narrativa adolescente. (sugerida, no consultada en esta versión)
-- Teresa Colomer, *Introducción a la literatura infantil y juvenil*. Qué respalda: panorama y mediación lectora en español. (sugerida, no consultada en esta versión)
-- Rudine Sims Bishop, «Mirrors, Windows, and Sliding Glass Doors», 1990. Qué respalda: la imagen de los libros como espejos y ventanas. (sugerida, no consultada en esta versión)
-- Organización Mundial de la Salud, orientaciones para profesionales de los medios sobre prevención del suicidio. Qué respalda: criterios de representación responsable. (oficial)
-- Young Adult Library Services Association, premio Michael L. Printz. Qué respalda: la existencia de reconocimiento específico a obras juveniles. (oficial)
+- Michael Cart, *Young Adult Literature: From Romance to Realism*, American Library Association. Qué respalda: la historia y delimitación de la literatura juvenil. (ficha confirmada: https://openlibrary.org/works/OL15507280W; consultada el 2026-12-27; contenido no consultado).
+- Roberta Seelinger Trites, *Disturbing the Universe: Power and Repression in Adolescent Literature*, University of Iowa Press. Qué respalda: el papel del poder en la narrativa adolescente. (ficha confirmada: https://openlibrary.org/works/OL3360481W; consultada el 2026-12-27; contenido no consultado).
+- Teresa Colomer, *Introducción a la literatura infantil y juvenil*. Qué respalda: panorama y mediación lectora en español. (ficha confirmada: https://openlibrary.org/works/OL10283961W; consultada el 2026-12-27; contenido no consultado).
+- Rudine Sims Bishop, «Mirrors, Windows, and Sliding Glass Doors», 1990. Qué respalda: la imagen de los libros como espejos y ventanas. (verificada: https://www.ala.org/sites/default/files/alsc/content/Dr.%20Bishop%20Selected%20Bibliography.pdf; consultada el 2026-12-27).
+- Organización Mundial de la Salud, orientaciones para profesionales de los medios sobre prevención del suicidio. Qué respalda: criterios de representación responsable. (oficial; verificada: https://www.who.int/publications/i/item/9789240076846; consultada el 2026-12-27).
+- Young Adult Library Services Association, premio Michael L. Printz. Qué respalda: la existencia de reconocimiento específico a obras juveniles. (oficial; verificada: https://www.ala.org/yalsa/printz-award; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

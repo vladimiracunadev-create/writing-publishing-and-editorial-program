@@ -422,11 +422,11 @@ Al unir episodios reales, la yuxtaposición puede sugerir una causa que no exist
 
 ## Fuentes
 
-- Gérard Genette, *Figures III* (1972). Qué respalda: la organización del tiempo del relato, elipsis y anacronías. (sugerida, no consultada en esta versión)
-- David Lodge, *The Art of Fiction* (1992). Qué respalda: comentarios sobre saltos de tiempo y montaje en la novela. (sugerida, no consultada en esta versión)
-- Renni Browne y Dave King, *Self-Editing for Fiction Writers* (ediciones sucesivas). Qué respalda: la práctica de revisar escenas, resúmenes y traslados. (sugerida, no consultada en esta versión)
-- M. A. K. Halliday y Ruqaiya Hasan, *Cohesion in English* (1976). Qué respalda: el papel de los conectores y la cohesión entre partes de un texto. (sugerida, no consultada en esta versión)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española* (2009). Qué respalda: descripción de adverbios y conectores discursivos. (oficial)
+- Gérard Genette, *Figures III* (1972). Qué respalda: la organización del tiempo del relato, elipsis y anacronías. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb453381920; consultada el 2026-12-27; contenido no consultado; se confirma la edición francesa de 1972)
+- David Lodge, *The Art of Fiction* (1992). Qué respalda: comentarios sobre saltos de tiempo y montaje en la novela. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35682720s; consultada el 2026-12-27; contenido no consultado; se confirma la edición inglesa)
+- Renni Browne y Dave King, *Self-Editing for Fiction Writers* (ediciones sucesivas). Qué respalda: la práctica de revisar escenas, resúmenes y traslados. (ficha confirmada: https://openlibrary.org/works/OL15839764W; consultada el 2026-12-27; contenido no consultado)
+- M. A. K. Halliday y Ruqaiya Hasan, *Cohesion in English* (1976). Qué respalda: el papel de los conectores y la cohesión entre partes de un texto. (verificada: https://www.routledge.com/Cohesion-in-English/Halliday-Hasan/p/book/9780582550414; consultada el 2026-12-27; presentación e índice editorial)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española* (2009). Qué respalda: descripción de adverbios y conectores discursivos. (oficial; ficha confirmada: https://www.rae.es/obras-academicas/gramatica/nueva-gramatica/nueva-gramatica-de-la-lengua-espanola; consultada el 2026-12-27; contenido no consultado; la página describe la edición revisada de 2025)
 
 ## Conexiones y siguiente paso
 

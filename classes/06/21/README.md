@@ -403,12 +403,12 @@ Se puede acordar ahora. Hagan el ejercicio de «es» y «no es», inventaríen l
 
 ## Fuentes
 
-- Lisa Ede y Andrea Lunsford, *Singular Texts/Plural Authors: Perspectives on Collaborative Writing*. Respalda la existencia de distintas formas de organizar la escritura en colaboración. (sugerida, no consultada en esta versión)
-- Scott Chacon y Ben Straub, *Pro Git*. Respalda el funcionamiento del control de versiones. (sugerida, no consultada en esta versión)
-- Roger Fisher y William Ury, *Getting to Yes*. Respalda separar posiciones de intereses al resolver desacuerdos. (sugerida, no consultada en esta versión)
-- Convenio de Berna para la Protección de las Obras Literarias y Artísticas, administrado por la OMPI. Respalda la existencia de reglas internacionales, incluidas las obras de autoría conjunta. (sugerida, no consultada en esta versión)
-- Organización Mundial de la Propiedad Intelectual (OMPI), materiales sobre derecho de autor. Respalda conceptos generales de titularidad y licencias. (sugerida, no consultada en esta versión)
-- The Chicago Manual of Style. Respalda la práctica editorial de llevar una hoja de estilo. (sugerida, no consultada en esta versión)
+- Lisa Ede y Andrea Lunsford, *Singular Texts/Plural Authors: Perspectives on Collaborative Writing*. Qué respalda: la existencia de distintas formas de organizar la escritura en colaboración. (ficha confirmada: https://openlibrary.org/works/OL2761339W; consultada el 2026-12-27; contenido no consultado)
+- Scott Chacon y Ben Straub, *Pro Git*. Qué respalda: el funcionamiento del control de versiones. (verificada: https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control; consultada el 2026-12-27)
+- Roger Fisher y William Ury, *Getting to Yes*. Qué respalda: separar posiciones de intereses al resolver desacuerdos. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35573428k; consultada el 2026-12-27; contenido no consultado)
+- Convenio de Berna para la Protección de las Obras Literarias y Artísticas, administrado por la OMPI. Qué respalda: la existencia de reglas internacionales, incluidas las obras de autoría conjunta. (verificada: https://www.wipo.int/wipolex/en/text/283698; consultada el 2026-12-27)
+- Organización Mundial de la Propiedad Intelectual (OMPI), materiales sobre derecho de autor. Qué respalda: conceptos generales de titularidad y licencias. (verificada: https://www.wipo.int/en/web/copyright/faq-copyright; consultada el 2026-12-27)
+- The Chicago Manual of Style. Qué respalda: la práctica editorial de llevar una hoja de estilo. (ficha confirmada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

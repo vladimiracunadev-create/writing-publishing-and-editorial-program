@@ -403,11 +403,11 @@ No lo sabes solo. Dos o tres lecturas sin explicación previa te lo mostrarán. 
 
 ## Fuentes
 
-- Grice, H. Paul, «Logic and Conversation», 1975. Qué respalda: el concepto de implicatura conversacional (sugerida, no consultada en esta versión).
-- Stanislavski, Konstantín, *Un actor se prepara* (publicado en inglés como *An Actor Prepares*, 1936). Qué respalda: el trabajo con objetivos que sostienen lo que se dice (sugerida, no consultada en esta versión).
-- Hemingway, Ernest, *Death in the Afternoon*, 1932. Qué respalda: la formulación de la omisión como iceberg (sugerida, no consultada en esta versión).
-- Lodge, David, *The Art of Fiction*, 1992. Qué respalda: análisis de recursos narrativos en pasajes concretos (sugerida, no consultada en esta versión).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Qué respalda: puntuación del diálogo con raya (oficial).
+- Grice, H. Paul, «Logic and Conversation», 1975. Qué respalda: el concepto de implicatura conversacional (ficha confirmada: https://doi.org/10.1163/9789004368811_003; consultada el 2026-12-27; contenido no consultado).
+- Stanislavski, Konstantín, *Un actor se prepara* (publicado en inglés como *An Actor Prepares*, 1936). Qué respalda: el trabajo con objetivos que sostienen lo que se dice (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb41943042n; consultada el 2026-12-27; contenido no consultado).
+- Hemingway, Ernest, *Death in the Afternoon*, 1932. Qué respalda: la formulación de la omisión como iceberg (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb32235159r; consultada el 2026-12-27; contenido no consultado; el pasaje del iceberg se leyó citado en https://en.wikipedia.org/wiki/Iceberg_theory, fuente secundaria).
+- Lodge, David, *The Art of Fiction*, 1992. Qué respalda: análisis de recursos narrativos en pasajes concretos (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35682720s; consultada el 2026-12-27; contenido no consultado; se confirma la edición inglesa).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Qué respalda: puntuación del diálogo con raya (oficial; ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

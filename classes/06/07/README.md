@@ -431,12 +431,12 @@ En accesibilidad, recuerda que una ironía apoyada solo en cursivas, mayúsculas
 
 ## Fuentes
 
-- Wayne C. Booth, *The Rhetoric of Fiction* (1961). Qué respalda: la relación entre narrador, autor implícito, distancia e ironía. (sugerida, no consultada en esta versión)
-- Ursula K. Le Guin, *Steering the Craft* (1998; edición revisada 2015). Qué respalda: la práctica del sonido, la frase y la voz mediante ejercicios. (sugerida, no consultada en esta versión)
-- Francine Prose, *Reading Like a Writer* (2006). Qué respalda: la lectura atenta de decisiones de otros autores como método de aprendizaje. (sugerida, no consultada en esta versión)
-- Raymond Queneau, *Exercices de style* (1947). Qué respalda: que un mismo suceso puede contarse de muchas maneras con efectos distintos. (sugerida, no consultada en esta versión)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española* (2009). Qué respalda: descripción de recursos sintácticos y de variación. (oficial)
-- David Lodge, *The Art of Fiction* (1992). Qué respalda: comentarios sobre voz, ironía y registro en narrativa. (sugerida, no consultada en esta versión)
+- Wayne C. Booth, *The Rhetoric of Fiction* (1961). Qué respalda: la relación entre narrador, autor implícito, distancia e ironía. (ficha confirmada: https://openlibrary.org/works/OL1974015W; consultada el 2026-12-27; contenido no consultado)
+- Ursula K. Le Guin, *Steering the Craft* (1998; edición revisada 2015). Qué respalda: la práctica del sonido, la frase y la voz mediante ejercicios. (ficha confirmada: https://openlibrary.org/works/OL59830W; consultada el 2026-12-27; contenido no consultado)
+- Francine Prose, *Reading Like a Writer* (2006). Qué respalda: la lectura atenta de decisiones de otros autores como método de aprendizaje. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb40203030g; consultada el 2026-12-27; contenido no consultado)
+- Raymond Queneau, *Exercices de style* (1947). Qué respalda: que un mismo suceso puede contarse de muchas maneras con efectos distintos. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb43445574j; consultada el 2026-12-27; contenido no consultado)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española* (2009). Qué respalda: descripción de recursos sintácticos y de variación. (oficial; ficha confirmada: https://www.rae.es/obras-academicas/gramatica/nueva-gramatica/nueva-gramatica-de-la-lengua-espanola; consultada el 2026-12-27; contenido no consultado; la página describe la edición revisada de 2025)
+- David Lodge, *The Art of Fiction* (1992). Qué respalda: comentarios sobre voz, ironía y registro en narrativa. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35682720s; consultada el 2026-12-27; contenido no consultado; se confirma la edición inglesa)
 
 ## Conexiones y siguiente paso
 

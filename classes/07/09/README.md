@@ -438,12 +438,12 @@ Una herramienta de IA tiende a proponer motivaciones previsibles; úsala como pu
 
 ## Fuentes
 
-- Aristóteles, «Poética». Qué respalda: el carácter se manifiesta en las decisiones que toma quien actúa. (sugerida, no consultada en esta versión)
-- E. M. Forster, «Aspectos de la novela». Qué respalda: la distinción entre personajes planos y redondos. (sugerida, no consultada en esta versión)
-- Lajos Egri, «El arte de la escritura dramática». Qué respalda: construcción del personaje a partir de sus dimensiones y de su voluntad en conflicto. (sugerida, no consultada en esta versión)
-- Constantin Stanislavski, «La preparación del actor». Qué respalda: el trabajo con objetivos concretos como motor de la acción. (sugerida, no consultada en esta versión)
-- John Truby, «Anatomía del guion». Qué respalda: la relación entre carencia, necesidad y deseo en la construcción de una historia. (sugerida, no consultada en esta versión)
-- James Wood, «Los mecanismos de la ficción». Qué respalda: la crítica de fórmulas sobre el personaje y el valor del detalle y la interioridad. (sugerida, no consultada en esta versión)
+- Aristóteles, «Poética». Qué respalda: el carácter se manifiesta en las decisiones que toma quien actúa. (verificada: https://www.gutenberg.org/cache/epub/1974/pg1974.txt; consultada el 2026-12-27; traducción inglesa de S. H. Butcher)
+- E. M. Forster, «Aspectos de la novela». Qué respalda: la distinción entre personajes planos y redondos. (verificada: https://www.gutenberg.org/cache/epub/70492/pg70492.txt; consultada el 2026-12-27)
+- Lajos Egri, «El arte de la escritura dramática». Qué respalda: construcción del personaje a partir de sus dimensiones y de su voluntad en conflicto. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35739335j; consultada el 2026-12-27; contenido no consultado)
+- Constantin Stanislavski, «La preparación del actor». Qué respalda: el trabajo con objetivos concretos como motor de la acción. (ficha confirmada: https://openlibrary.org/works/OL35168094W; consultada el 2026-12-27; contenido no consultado; el registro lleva el título *Un actor se prepara*)
+- John Truby, «Anatomía del guion». Qué respalda: la relación entre carencia, necesidad y deseo en la construcción de una historia. (ficha confirmada: https://openlibrary.org/works/OL13656706W; consultada el 2026-12-27; contenido no consultado)
+- James Wood, «Los mecanismos de la ficción». Qué respalda: la crítica de fórmulas sobre el personaje y el valor del detalle y la interioridad. (ficha confirmada: https://openlibrary.org/works/OL26385873W; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

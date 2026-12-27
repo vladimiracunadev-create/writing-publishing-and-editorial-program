@@ -446,12 +446,12 @@ Las herramientas de IA tienden a suavizar las faltas y a explicar de más; si la
 
 ## Fuentes
 
-- E. M. Forster, «Aspectos de la novela». Qué respalda: la distinción entre personajes planos y redondos y el criterio de la sorpresa convincente. (sugerida, no consultada en esta versión)
-- Aristóteles, «Poética». Qué respalda: la idea de un personaje trágico que no es del todo virtuoso ni del todo malvado y cuyo error tiene consecuencias. (sugerida, no consultada en esta versión)
-- Wayne C. Booth, «La retórica de la ficción». Qué respalda: cómo la distancia narrativa orienta la simpatía y el juicio moral del lector. (sugerida, no consultada en esta versión)
-- James Wood, «Los mecanismos de la ficción». Qué respalda: la discusión de la complejidad del personaje más allá de la división entre plano y redondo. (sugerida, no consultada en esta versión)
-- Martha C. Nussbaum, «Justicia poética». Qué respalda: el argumento de que la lectura de novelas permite imaginar la situación moral de otras personas. (sugerida, no consultada en esta versión)
-- Mijaíl Bajtín, «Problemas de la poética de Dostoievski». Qué respalda: el análisis de personajes con voz propia no reducidos al juicio del autor. (sugerida, no consultada en esta versión)
+- E. M. Forster, «Aspectos de la novela». Qué respalda: la distinción entre personajes planos y redondos y el criterio de la sorpresa convincente. (verificada: https://www.gutenberg.org/cache/epub/70492/pg70492.txt; consultada el 2026-12-27)
+- Aristóteles, «Poética». Qué respalda: la idea de un personaje trágico que no es del todo virtuoso ni del todo malvado y cuyo error tiene consecuencias. (verificada: https://www.gutenberg.org/cache/epub/1974/pg1974.txt; consultada el 2026-12-27; traducción inglesa de S. H. Butcher)
+- Wayne C. Booth, «La retórica de la ficción». Qué respalda: cómo la distancia narrativa orienta la simpatía y el juicio moral del lector. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb329287443; consultada el 2026-12-27; contenido no consultado)
+- James Wood, «Los mecanismos de la ficción». Qué respalda: la discusión de la complejidad del personaje más allá de la división entre plano y redondo. (ficha confirmada: https://openlibrary.org/works/OL26385873W; consultada el 2026-12-27; contenido no consultado)
+- Martha C. Nussbaum, «Justicia poética». Qué respalda: el argumento de que la lectura de novelas permite imaginar la situación moral de otras personas. (ficha confirmada: https://openlibrary.org/works/OL2112561W; consultada el 2026-12-27; contenido no consultado; ficha del original inglés)
+- Mijaíl Bajtín, «Problemas de la poética de Dostoievski». Qué respalda: el análisis de personajes con voz propia no reducidos al juicio del autor. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35325208h; consultada el 2026-12-27; contenido no consultado; ficha de la traducción francesa)
 
 ## Conexiones y siguiente paso
 

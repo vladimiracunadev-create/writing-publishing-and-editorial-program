@@ -446,12 +446,12 @@ Si escribes voces de grupos a los que no perteneces, investiga y busca lectores 
 
 ## Fuentes
 
-- Gérard Genette, *Figuras III*, 1972. Qué respalda: la distinción entre focalización fija, variable y múltiple. (sugerida, no consultada en esta versión)
-- Mijaíl Bajtín, *Problemas de la poética de Dostoievski*. Qué respalda: la noción de polifonía como voces con conciencia propia. (sugerida, no consultada en esta versión)
-- Wayne C. Booth, *The Rhetoric of Fiction*, 1961. Qué respalda: cómo la selección y orden de miradas orienta el juicio. (sugerida, no consultada en esta versión)
-- Ryunosuke Akutagawa, «En el bosque», 1922. Qué respalda: ejemplo de testimonios incompatibles sobre un mismo hecho. (sugerida, no consultada en esta versión)
-- William Faulkner, *Mientras agonizo*, 1930. Qué respalda: ejemplo de novela repartida entre muchas voces breves. (sugerida, no consultada en esta versión)
-- Svetlana Alexiévich, *Voces de Chernóbil*. Qué respalda: ejemplo de composición coral a partir de testimonios en no ficción. (sugerida, no consultada en esta versión)
+- Gérard Genette, *Figuras III*, 1972. Qué respalda: la distinción entre focalización fija, variable y múltiple. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb453381920; consultada el 2026-12-27; contenido no consultado; se confirma la edición francesa de 1972)
+- Mijaíl Bajtín, *Problemas de la poética de Dostoievski*. Qué respalda: la noción de polifonía como voces con conciencia propia. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35325208h; consultada el 2026-12-27; contenido no consultado; ficha de la traducción francesa)
+- Wayne C. Booth, *The Rhetoric of Fiction*, 1961. Qué respalda: cómo la selección y orden de miradas orienta el juicio. (ficha confirmada: https://openlibrary.org/works/OL1974015W; consultada el 2026-12-27; contenido no consultado)
+- Ryunosuke Akutagawa, «En el bosque», 1922. Qué respalda: ejemplo de testimonios incompatibles sobre un mismo hecho. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb31705305g; consultada el 2026-12-27; contenido no consultado; ficha de una antología en inglés)
+- William Faulkner, *Mientras agonizo*, 1930. Qué respalda: ejemplo de novela repartida entre muchas voces breves. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb32094306c; consultada el 2026-12-27; contenido no consultado; ficha del original inglés)
+- Svetlana Alexiévich, *Voces de Chernóbil*. Qué respalda: ejemplo de composición coral a partir de testimonios en no ficción. (ficha confirmada: https://openlibrary.org/works/OL17769927W; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

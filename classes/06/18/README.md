@@ -447,11 +447,11 @@ Las que el texto y el plazo permitan. Cuando las marcas pasan de ser estructural
 
 ## Fuentes
 
-- Cassany, Daniel, *La cocina de la escritura*, Anagrama. Qué respalda: la revisión como fase diferenciada del proceso de escritura (sugerida, no consultada en esta versión).
-- King, Stephen, *On Writing*, 2000 (en español, *Mientras escribo*). Qué respalda: la práctica de dejar reposar el manuscrito antes de revisarlo (sugerida, no consultada en esta versión).
-- Browne, Renni y King, Dave, *Self-Editing for Fiction Writers*. Qué respalda: la autoedición de ficción mediante preguntas concretas (sugerida, no consultada en esta versión).
-- Zinsser, William, *On Writing Well*. Qué respalda: la reescritura como parte central del oficio en no ficción (sugerida, no consultada en esta versión).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Qué respalda: las dudas de puntuación que se marcan para una pasada posterior (oficial).
+- Cassany, Daniel, *La cocina de la escritura*, Anagrama. Qué respalda: la revisión como fase diferenciada del proceso de escritura (ficha confirmada: https://openlibrary.org/works/OL3590968W; consultada el 2026-12-27; contenido no consultado).
+- King, Stephen, *On Writing*, 2000 (en español, *Mientras escribo*). Qué respalda: la práctica de dejar reposar el manuscrito antes de revisarlo (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb38824184c; consultada el 2026-12-27; contenido no consultado).
+- Browne, Renni y King, Dave, *Self-Editing for Fiction Writers*. Qué respalda: la autoedición de ficción mediante preguntas concretas (ficha confirmada: https://openlibrary.org/works/OL15839764W; consultada el 2026-12-27; contenido no consultado).
+- Zinsser, William, *On Writing Well*. Qué respalda: la reescritura como parte central del oficio en no ficción (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35230007f; consultada el 2026-12-27; contenido no consultado).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Qué respalda: las dudas de puntuación que se marcan para una pasada posterior (oficial; ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

@@ -432,12 +432,12 @@ Las historias con amenazas pueden tocar experiencias dolorosas. Informa del cont
 
 ## Fuentes
 
-- François Truffaut, «El cine según Hitchcock» (primera edición francesa de 1966). Qué respalda: la distinción entre suspenso y sorpresa mediante el ejemplo de la bomba. (sugerida, no consultada en esta versión)
-- Aristóteles, «Poética». Qué respalda: la importancia del cambio de fortuna y del reconocimiento en la construcción de la trama. (sugerida, no consultada en esta versión)
-- David Lodge, «El arte de la ficción». Qué respalda: tratamiento del suspenso, la sorpresa y el misterio como recursos narrativos con ejemplos de novela. (sugerida, no consultada en esta versión)
-- E. M. Forster, «Aspectos de la novela». Qué respalda: la relación entre curiosidad, causalidad y trama. (sugerida, no consultada en esta versión)
-- Patricia Highsmith, «Suspense». Qué respalda: la perspectiva de una autora sobre cómo planear y sostener una novela de suspenso. (sugerida, no consultada en esta versión)
-- Robert McKee, «El guion». Qué respalda: la comparación entre misterio, suspenso e ironía dramática según el saber del público. (sugerida, no consultada en esta versión)
+- François Truffaut, «El cine según Hitchcock» (primera edición francesa de 1966). Qué respalda: la distinción entre suspenso y sorpresa mediante el ejemplo de la bomba. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35395581v; consultada el 2026-12-27; contenido no consultado)
+- Aristóteles, «Poética». Qué respalda: la importancia del cambio de fortuna y del reconocimiento en la construcción de la trama. (verificada: https://www.gutenberg.org/cache/epub/1974/pg1974.txt; consultada el 2026-12-27; traducción inglesa de S. H. Butcher)
+- David Lodge, «El arte de la ficción». Qué respalda: tratamiento del suspenso, la sorpresa y el misterio como recursos narrativos con ejemplos de novela. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35682720s; consultada el 2026-12-27; contenido no consultado; se confirma la edición inglesa)
+- E. M. Forster, «Aspectos de la novela». Qué respalda: la relación entre curiosidad, causalidad y trama. (verificada: https://www.gutenberg.org/cache/epub/70492/pg70492.txt; consultada el 2026-12-27)
+- Patricia Highsmith, «Suspense». Qué respalda: la perspectiva de una autora sobre cómo planear y sostener una novela de suspenso. (ficha confirmada: https://openlibrary.org/works/OL59484W; consultada el 2026-12-27; contenido no consultado; el registro lleva el título *Plotting and Writing Suspense Fiction*)
+- Robert McKee, «El guion». Qué respalda: la comparación entre misterio, suspenso e ironía dramática según el saber del público. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb38830385h; consultada el 2026-12-27; contenido no consultado; ficha de la traducción francesa de *Story*)
 
 ## Conexiones y siguiente paso
 

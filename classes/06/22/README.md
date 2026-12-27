@@ -429,11 +429,11 @@ Igual conviene el resumen. La gratuidad no elimina los malentendidos, y a menudo
 
 ## Fuentes
 
-- ISO 24495-1, *Plain language — Part 1: Governing principles and guidelines*. Respalda los principios de lenguaje claro. (sugerida, no consultada en esta versión)
-- Daniel Cassany, *La cocina de la escritura*. Respalda pautas de claridad y adecuación al lector. (sugerida, no consultada en esta versión)
-- Janice (Ginny) Redish, *Letting Go of the Words*. Respalda la escritura orientada a lo que el lector necesita hacer. (sugerida, no consultada en esta versión)
-- Joseph M. Williams, *Style: Toward Clarity and Grace*. Respalda la revisión de frases en función del lector. (sugerida, no consultada en esta versión)
-- Convenio de Berna para la Protección de las Obras Literarias y Artísticas (OMPI). Respalda que existen derechos morales y patrimoniales sobre las obras; su alcance varía por país. (sugerida, no consultada en esta versión)
+- ISO 24495-1, *Plain language — Part 1: Governing principles and guidelines*. Qué respalda: los principios de lenguaje claro. (ficha confirmada: https://en.wikipedia.org/wiki/Plain_language; consultada el 2026-12-27; contenido no consultado; la página solo confirma que la norma se publicó en 2023)
+- Daniel Cassany, *La cocina de la escritura*. Qué respalda: pautas de claridad y adecuación al lector. (ficha confirmada: https://openlibrary.org/works/OL3590968W; consultada el 2026-12-27; contenido no consultado)
+- Janice (Ginny) Redish, *Letting Go of the Words*. Qué respalda: la escritura orientada a lo que el lector necesita hacer. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb44633410t; consultada el 2026-12-27; contenido no consultado)
+- Joseph M. Williams, *Style: Toward Clarity and Grace*. Qué respalda: la revisión de frases en función del lector. (ficha confirmada: https://api.crossref.org/works/10.1177/027046769301300256; consultada el 2026-12-27; contenido no consultado; registro de una reseña de la edición de 1990 de University of Chicago Press)
+- Convenio de Berna para la Protección de las Obras Literarias y Artísticas (OMPI). Qué respalda: que existen derechos morales y patrimoniales sobre las obras; su alcance varía por país. (verificada: https://www.wipo.int/wipolex/en/text/283698; consultada el 2026-12-27)
 
 ## Conexiones y siguiente paso
 

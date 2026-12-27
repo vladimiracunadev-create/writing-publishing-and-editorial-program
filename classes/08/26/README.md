@@ -387,13 +387,13 @@ Protege a excolegas y clientes, que no eligieron ser ejemplo de nada. Ofrece fig
 
 ## Fuentes
 
-- Phil Rosenzweig, *The Halo Effect*. Qué respalda: la crítica a explicar el éxito empresarial a partir del propio resultado. (sugerida, no consultada en esta versión)
-- Amy C. Edmondson, *The Fearless Organization*. Qué respalda: el concepto de seguridad psicológica en equipos. (sugerida, no consultada en esta versión)
-- Jeffrey Pfeffer y Robert I. Sutton, *Hard Facts, Dangerous Half-Truths, and Total Nonsense*. Qué respalda: la gestión basada en evidencia. (sugerida, no consultada en esta versión)
-- Robert K. Yin, *Case Study Research*. Qué respalda: el uso metódico de casos como investigación. (sugerida, no consultada en esta versión)
-- Daniel Kahneman, *Pensar rápido, pensar despacio*. Qué respalda: sesgos de juicio y explicaciones a posteriori. (sugerida, no consultada en esta versión)
-- David J. Anderson, *Kanban*. Qué respalda: la visualización del flujo y el límite al trabajo en curso. (sugerida, no consultada en esta versión)
-- Organización Mundial de la Propiedad Intelectual, información sobre derecho de autor. Qué respalda: la protección de textos y figuras. (oficial)
+- Phil Rosenzweig, *The Halo Effect*. Qué respalda: la crítica a explicar el éxito empresarial a partir del propio resultado. (ficha confirmada: https://openlibrary.org/works/OL8454093W; consultada el 2026-12-27; contenido no consultado).
+- Amy C. Edmondson, *The Fearless Organization*. Qué respalda: el concepto de seguridad psicológica en equipos. (ficha confirmada: https://openlibrary.org/works/OL20185510W; consultada el 2026-12-27; contenido no consultado).
+- Jeffrey Pfeffer y Robert I. Sutton, *Hard Facts, Dangerous Half-Truths, and Total Nonsense*. Qué respalda: la gestión basada en evidencia. (ficha confirmada: https://openlibrary.org/works/OL2694255W; consultada el 2026-12-27; contenido no consultado).
+- Robert K. Yin, *Case Study Research*. Qué respalda: el uso metódico de casos como investigación. (ficha confirmada: https://openlibrary.org/works/OL3918803W; consultada el 2026-12-27; contenido no consultado).
+- Daniel Kahneman, *Pensar rápido, pensar despacio*. Qué respalda: sesgos de juicio y explicaciones a posteriori. (ficha confirmada: https://openlibrary.org/works/OL15992072W; consultada el 2026-12-27; contenido no consultado).
+- David J. Anderson, *Kanban*. Qué respalda: la visualización del flujo y el límite al trabajo en curso. (ficha confirmada: https://archive.org/details/kanbansuccessful0000ande; consultada el 2026-12-27; contenido no consultado).
+- Organización Mundial de la Propiedad Intelectual, información sobre derecho de autor. Qué respalda: la protección de textos y figuras. (oficial; verificada: https://www.wipo.int/en/web/copyright; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

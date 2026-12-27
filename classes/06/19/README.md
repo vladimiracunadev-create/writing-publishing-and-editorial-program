@@ -447,11 +447,11 @@ Son el mínimo del ejercicio. Un libro puede necesitar varias de cada capa. Impo
 
 ## Fuentes
 
-- Cassany, Daniel, *La cocina de la escritura*, Anagrama. Qué respalda: la escritura como proceso con borradores y revisión (sugerida, no consultada en esta versión).
-- Browne, Renni y King, Dave, *Self-Editing for Fiction Writers*. Qué respalda: revisión de escenas, diálogo y prosa por parte del autor (sugerida, no consultada en esta versión).
-- Zinsser, William, *On Writing Well*. Qué respalda: la reescritura y el recorte en no ficción (sugerida, no consultada en esta versión).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Qué respalda: la pasada de norma, puntuación incluida (oficial).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas*. Qué respalda: dudas de concordancia y uso en la capa de frase (oficial).
+- Cassany, Daniel, *La cocina de la escritura*, Anagrama. Qué respalda: la escritura como proceso con borradores y revisión (ficha confirmada: https://openlibrary.org/works/OL3590968W; consultada el 2026-12-27; contenido no consultado).
+- Browne, Renni y King, Dave, *Self-Editing for Fiction Writers*. Qué respalda: revisión de escenas, diálogo y prosa por parte del autor (ficha confirmada: https://openlibrary.org/works/OL15839764W; consultada el 2026-12-27; contenido no consultado).
+- Zinsser, William, *On Writing Well*. Qué respalda: la reescritura y el recorte en no ficción (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35230007f; consultada el 2026-12-27; contenido no consultado).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Qué respalda: la pasada de norma, puntuación incluida (oficial; ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-27; contenido no consultado).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas*. Qué respalda: dudas de concordancia y uso en la capa de frase (oficial; verificada: https://www.rae.es/dpd/; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

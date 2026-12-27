@@ -451,12 +451,12 @@ Una herramienta de IA puede sugerir indicios, y suele proponer los más vistos; 
 
 ## Fuentes
 
-- Aristóteles, «Poética». Qué respalda: que el carácter se manifiesta en las elecciones de quien actúa. (sugerida, no consultada en esta versión)
-- E. M. Forster, «Aspectos de la novela». Qué respalda: la distinción entre personajes planos y redondos y sus usos. (sugerida, no consultada en esta versión)
-- Wayne C. Booth, «La retórica de la ficción». Qué respalda: la crítica de la preferencia absoluta por mostrar y el papel legítimo de la voz que afirma. (sugerida, no consultada en esta versión)
-- James Wood, «Los mecanismos de la ficción». Qué respalda: el detalle, el punto de vista y la mezcla de voces en la percepción de un personaje. (sugerida, no consultada en esta versión)
-- David Lodge, «El arte de la ficción». Qué respalda: técnicas de presentación de personajes comentadas sobre ejemplos. (sugerida, no consultada en esta versión)
-- Seymour Chatman, «Historia y discurso». Qué respalda: el análisis narratológico del rasgo y del existente. (sugerida, no consultada en esta versión)
+- Aristóteles, «Poética». Qué respalda: que el carácter se manifiesta en las elecciones de quien actúa. (verificada: https://www.gutenberg.org/cache/epub/1974/pg1974.txt; consultada el 2026-12-27; traducción inglesa de S. H. Butcher)
+- E. M. Forster, «Aspectos de la novela». Qué respalda: la distinción entre personajes planos y redondos y sus usos. (verificada: https://www.gutenberg.org/cache/epub/70492/pg70492.txt; consultada el 2026-12-27)
+- Wayne C. Booth, «La retórica de la ficción». Qué respalda: la crítica de la preferencia absoluta por mostrar y el papel legítimo de la voz que afirma. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb329287443; consultada el 2026-12-27; contenido no consultado)
+- James Wood, «Los mecanismos de la ficción». Qué respalda: el detalle, el punto de vista y la mezcla de voces en la percepción de un personaje. (ficha confirmada: https://openlibrary.org/works/OL26385873W; consultada el 2026-12-27; contenido no consultado)
+- David Lodge, «El arte de la ficción». Qué respalda: técnicas de presentación de personajes comentadas sobre ejemplos. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35682720s; consultada el 2026-12-27; contenido no consultado; se confirma la edición inglesa)
+- Seymour Chatman, «Historia y discurso». Qué respalda: el análisis narratológico del rasgo y del existente. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35444634h; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

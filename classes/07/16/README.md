@@ -464,12 +464,12 @@ Una herramienta de IA puede proponer reglas y plantear objeciones; no la uses co
 
 ## Fuentes
 
-- J. R. R. Tolkien, «Sobre los cuentos de hadas». Qué respalda: la coherencia interna de un mundo secundario como condición de la creencia del lector. (sugerida, no consultada en esta versión)
-- Ursula K. Le Guin, «Steering the Craft». Qué respalda: la integración de la información en el relato frente a la exposición. (sugerida, no consultada en esta versión)
-- Mijaíl Bajtín, «Teoría y estética de la novela». Qué respalda: la relación entre espacio, tiempo y acción en la novela. (sugerida, no consultada en esta versión)
-- Umberto Eco, «Seis paseos por los bosques narrativos». Qué respalda: que el lector completa el mundo ficticio con lo que sabe del real. (sugerida, no consultada en esta versión)
-- Orson Scott Card, «How to Write Science Fiction and Fantasy». Qué respalda: la definición de reglas y sus costes. (sugerida, no consultada en esta versión)
-- David Lodge, «El arte de la ficción». Qué respalda: el sentido del lugar y la entrega de información. (sugerida, no consultada en esta versión)
+- J. R. R. Tolkien, «Sobre los cuentos de hadas». Qué respalda: la coherencia interna de un mundo secundario como condición de la creencia del lector. (ficha confirmada: https://openlibrary.org/works/OL13421438W; consultada el 2026-12-27; contenido no consultado; ficha del original inglés)
+- Ursula K. Le Guin, «Steering the Craft». Qué respalda: la integración de la información en el relato frente a la exposición. (ficha confirmada: https://openlibrary.org/works/OL59830W; consultada el 2026-12-27; contenido no consultado)
+- Mijaíl Bajtín, «Teoría y estética de la novela». Qué respalda: la relación entre espacio, tiempo y acción en la novela. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb346098141; consultada el 2026-12-27; contenido no consultado; ficha de la traducción francesa)
+- Umberto Eco, «Seis paseos por los bosques narrativos». Qué respalda: que el lector completa el mundo ficticio con lo que sabe del real. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37436255x; consultada el 2026-12-27; contenido no consultado; ficha de la edición inglesa)
+- Orson Scott Card, «How to Write Science Fiction and Fantasy». Qué respalda: la definición de reglas y sus costes. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb402100559; consultada el 2026-12-27; contenido no consultado; ficha de la traducción francesa)
+- David Lodge, «El arte de la ficción». Qué respalda: el sentido del lugar y la entrega de información. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35682720s; consultada el 2026-12-27; contenido no consultado; se confirma la edición inglesa)
 
 ## Conexiones y siguiente paso
 

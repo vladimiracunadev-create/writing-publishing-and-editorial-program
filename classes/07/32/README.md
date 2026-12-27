@@ -455,12 +455,12 @@ Una herramienta de IA puede resumir escenas y señalar posibles incoherencias, p
 
 ## Fuentes
 
-- Aristóteles, «Poética». Qué respalda: la preferencia por sucesos que se siguen unos de otros por necesidad o verosimilitud y la crítica de soluciones externas. (sugerida, no consultada en esta versión)
-- E. M. Forster, «Aspectos de la novela». Qué respalda: la distinción entre una sucesión de hechos y una trama causal. (sugerida, no consultada en esta versión)
-- Robert McKee, «El guion» (Story). Qué respalda: el análisis de escena, cambio y coincidencia. (sugerida, no consultada en esta versión)
-- Umberto Eco, «Lector in fabula». Qué respalda: el papel del lector al completar lo que el texto no dice. (sugerida, no consultada en esta versión)
-- Renni Browne y Dave King, «Self-Editing for Fiction Writers». Qué respalda: estrategias de autorrevisión de ficción. (sugerida, no consultada en esta versión)
-- David Trottier, «The Screenwriter's Bible». Qué respalda: listas de comprobación de guion. (sugerida, no consultada en esta versión)
+- Aristóteles, «Poética». Qué respalda: la preferencia por sucesos que se siguen unos de otros por necesidad o verosimilitud y la crítica de soluciones externas. (verificada: https://www.gutenberg.org/cache/epub/1974/pg1974.txt; consultada el 2026-12-27; traducción inglesa de S. H. Butcher)
+- E. M. Forster, «Aspectos de la novela». Qué respalda: la distinción entre una sucesión de hechos y una trama causal. (verificada: https://www.gutenberg.org/cache/epub/70492/pg70492.txt; consultada el 2026-12-27)
+- Robert McKee, «El guion» (Story). Qué respalda: el análisis de escena, cambio y coincidencia. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb38830385h; consultada el 2026-12-27; contenido no consultado; ficha de la traducción francesa de *Story*)
+- Umberto Eco, «Lector in fabula». Qué respalda: el papel del lector al completar lo que el texto no dice. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35633769b; consultada el 2026-12-27; contenido no consultado; ficha del original italiano)
+- Renni Browne y Dave King, «Self-Editing for Fiction Writers». Qué respalda: estrategias de autorrevisión de ficción. (ficha confirmada: https://openlibrary.org/works/OL15839764W; consultada el 2026-12-27; contenido no consultado)
+- David Trottier, «The Screenwriter's Bible». Qué respalda: listas de comprobación de guion. (ficha confirmada: https://openlibrary.org/works/OL1832372W; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

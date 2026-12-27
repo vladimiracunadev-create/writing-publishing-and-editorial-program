@@ -410,11 +410,11 @@ Evita detallar métodos de daño que no necesita la historia. No representes a g
 
 ## Fuentes
 
-- Tomás Moro, *Utopía*. Qué respalda: el origen del término y el modelo de descripción de una sociedad. (sugerida, no consultada en esta versión)
-- Lyman Tower Sargent, «The Three Faces of Utopianism Revisited», *Utopian Studies*, 1994. Qué respalda: definiciones de utopismo, utopía y distopía. (sugerida, no consultada en esta versión)
-- Krishan Kumar, *Utopia and Anti-Utopia in Modern Times*. Qué respalda: la relación entre utopía y antiutopía. (sugerida, no consultada en esta versión)
-- Tom Moylan y Raffaella Baccolini (eds.), *Dark Horizons: Science Fiction and the Dystopian Imagination*, Routledge. Qué respalda: la noción de distopía crítica. (sugerida, no consultada en esta versión)
-- Ruth Levitas, *The Concept of Utopia*. Qué respalda: los debates sobre cómo definir la utopía. (sugerida, no consultada en esta versión)
+- Tomás Moro, *Utopía*. Qué respalda: el origen del término y el modelo de descripción de una sociedad. (verificada: https://www.gutenberg.org/cache/epub/2130/pg2130.txt; consultada el 2026-12-27).
+- Lyman Tower Sargent, «The Three Faces of Utopianism Revisited», *Utopian Studies*, 1994. Qué respalda: definiciones de utopismo, utopía y distopía. (ficha confirmada: https://cetapsrepository.letras.up.pt/id/cetaps/94357; consultada el 2026-12-27; contenido no consultado).
+- Krishan Kumar, *Utopia and Anti-Utopia in Modern Times*. Qué respalda: la relación entre utopía y antiutopía. (ficha confirmada: https://openlibrary.org/works/OL2951695W; consultada el 2026-12-27; contenido no consultado).
+- Tom Moylan y Raffaella Baccolini (eds.), *Dark Horizons: Science Fiction and the Dystopian Imagination*, Routledge. Qué respalda: la noción de distopía crítica. (ficha confirmada: https://openlibrary.org/works/OL19270048W; consultada el 2026-12-27; contenido no consultado).
+- Ruth Levitas, *The Concept of Utopia*. Qué respalda: los debates sobre cómo definir la utopía. (ficha confirmada: https://openlibrary.org/works/OL4448269W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

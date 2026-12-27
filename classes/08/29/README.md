@@ -382,13 +382,13 @@ Haber hecho la toma no resuelve los derechos sobre la obra fotografiada ni las c
 
 ## Fuentes
 
-- Convenio de Berna para la Protección de las Obras Literarias y Artísticas, administrado por la OMPI. Qué respalda: la protección internacional de las obras artísticas y fotográficas y sus plazos mínimos, con variaciones nacionales. (oficial)
-- Directiva (UE) 2019/790 sobre derechos de autor en el mercado único digital, artículo 14. Qué respalda: el tratamiento de las reproducciones de obras visuales en dominio público. (oficial)
-- ISO 12647, control de proceso en la producción de separaciones de color, pruebas e impresos. Qué respalda: la existencia de condiciones de impresión normalizadas. (sugerida, no consultada en esta versión)
-- ISO 3664, condiciones de observación en tecnología gráfica y fotografía. Qué respalda: la revisión de pruebas con iluminación normalizada. (sugerida, no consultada en esta versión)
-- Especificación de perfiles del International Color Consortium (ICC). Qué respalda: la descripción del color entre dispositivos. (sugerida, no consultada en esta versión)
-- The Chicago Manual of Style, University of Chicago Press, edición vigente. Qué respalda: pies, créditos y permisos de ilustraciones. (sugerida, no consultada en esta versión)
-- W3C, Web Content Accessibility Guidelines (WCAG) 2.2. Qué respalda: texto alternativo y contraste en versiones digitales. (oficial)
+- Convenio de Berna para la Protección de las Obras Literarias y Artísticas, administrado por la OMPI. Qué respalda: la protección internacional de las obras artísticas y fotográficas y sus plazos mínimos, con variaciones nacionales. (oficial; verificada: https://www.wipo.int/wipolex/en/text/283698; consultada el 2026-12-27).
+- Directiva (UE) 2019/790 sobre derechos de autor en el mercado único digital, artículo 14. Qué respalda: el tratamiento de las reproducciones de obras visuales en dominio público. (oficial; verificada: http://publications.europa.eu/resource/celex/32019L0790; consultada el 2026-12-27).
+- ISO 12647, control de proceso en la producción de separaciones de color, pruebas e impresos. Qué respalda: la existencia de condiciones de impresión normalizadas. (ficha confirmada: https://doi.org/10.3403/bsiso12647; consultada el 2026-12-27; contenido no consultado).
+- ISO 3664, condiciones de observación en tecnología gráfica y fotografía. Qué respalda: la revisión de pruebas con iluminación normalizada. (ficha confirmada: https://doi.org/10.3403/30456524; consultada el 2026-12-27; contenido no consultado).
+- Especificación de perfiles del International Color Consortium (ICC). Qué respalda: la descripción del color entre dispositivos. (verificada: https://www.color.org/icc_specs2/; consultada el 2026-12-27).
+- The Chicago Manual of Style, University of Chicago Press, edición vigente. Qué respalda: pies, créditos y permisos de ilustraciones. (verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-27).
+- W3C, Web Content Accessibility Guidelines (WCAG) 2.2. Qué respalda: texto alternativo y contraste en versiones digitales. (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

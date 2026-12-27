@@ -394,12 +394,12 @@ Conviene numerar por página de historia y confirmar después con la maqueta qu�
 
 ## Fuentes
 
-- Will Eisner, *Comics and Sequential Art* (en español, *El cómic y el arte secuencial*). Qué respalda: la noción de arte secuencial y el control del tiempo con viñetas (sugerida, no consultada en esta versión).
-- Scott McCloud, *Understanding Comics* (en español, *Entender el cómic*). Qué respalda: la clausura y los tipos de transición (sugerida, no consultada en esta versión).
-- Thierry Groensteen, *Système de la bande dessinée*. Qué respalda: la página y la relación entre viñetas como sistema (sugerida, no consultada en esta versión).
-- Neil Cohn, *The Visual Language of Comics*. Qué respalda: el estudio de cómo se comprenden secuencias de imágenes (sugerida, no consultada en esta versión).
-- W3C, Web Content Accessibility Guidelines. Qué respalda: alternativas textuales y orden de lectura en ediciones digitales (oficial).
-- Convenio de Berna para la Protección de las Obras Literarias y Artísticas (OMPI). Qué respalda: la protección internacional de obras, incluidas las gráficas, sujeta a la ley de cada país (oficial).
+- Will Eisner, *Comics and Sequential Art* (en español, *El cómic y el arte secuencial*). Qué respalda: la noción de arte secuencial y el control del tiempo con viñetas. (ficha confirmada: https://openlibrary.org/works/OL21784730W; consultada el 2026-12-27; contenido no consultado).
+- Scott McCloud, *Understanding Comics* (en español, *Entender el cómic*). Qué respalda: la clausura y los tipos de transición. (ficha confirmada: https://openlibrary.org/works/OL276032W; consultada el 2026-12-27; contenido no consultado).
+- Thierry Groensteen, *Système de la bande dessinée*. Qué respalda: la página y la relación entre viñetas como sistema. (ficha confirmada: https://openlibrary.org/works/OL4058059W; consultada el 2026-12-27; contenido no consultado).
+- Neil Cohn, *The Visual Language of Comics*. Qué respalda: el estudio de cómo se comprenden secuencias de imágenes. (ficha confirmada: https://openlibrary.org/works/OL17461226W; consultada el 2026-12-27; contenido no consultado).
+- W3C, Web Content Accessibility Guidelines. Qué respalda: alternativas textuales y orden de lectura en ediciones digitales. (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-27).
+- Convenio de Berna para la Protección de las Obras Literarias y Artísticas (OMPI). Qué respalda: la protección internacional de obras, incluidas las gráficas, sujeta a la ley de cada país. (oficial; verificada: https://www.wipo.int/wipolex/en/text/283698; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

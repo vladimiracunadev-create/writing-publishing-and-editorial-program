@@ -370,12 +370,12 @@ Las ideas generales del género, como la escuela de magia o el objeto que corrom
 
 ## Fuentes
 
-- J. R. R. Tolkien, «Sobre los cuentos de hadas» (ensayo, incluido en ediciones de *Árbol y hoja*). Qué respalda: la noción de mundo secundario y la creencia dentro del relato. (sugerida, no consultada en esta versión)
-- Farah Mendlesohn, *Rhetorics of Fantasy*, Wesleyan University Press. Qué respalda: la tipología de portal, inmersiva, intrusión y liminal. (sugerida, no consultada en esta versión)
-- Ursula K. Le Guin, *The Language of the Night* (ensayos sobre fantasía y ciencia ficción). Qué respalda: la reflexión sobre lenguaje y sentido en la fantasía. (sugerida, no consultada en esta versión)
-- John Clute y John Grant (eds.), *The Encyclopedia of Fantasy*. Qué respalda: vocabulario crítico y subgéneros. (sugerida, no consultada en esta versión)
-- Brandon Sanderson, ensayos sobre las «leyes» de la magia, publicados en su sitio de autor. Qué respalda: la heurística que relaciona comprensión de la magia y resolución de conflictos. (sugerida, no consultada en esta versión)
-- Edward James y Farah Mendlesohn (eds.), *The Cambridge Companion to Fantasy Literature*. Qué respalda: panorama del género y sus debates. (sugerida, no consultada en esta versión)
+- J. R. R. Tolkien, «Sobre los cuentos de hadas» (ensayo, incluido en ediciones de *Árbol y hoja*). Qué respalda: la noción de mundo secundario y la creencia dentro del relato. (ficha confirmada: https://openlibrary.org/works/OL27512W; consultada el 2026-12-27; contenido no consultado).
+- Farah Mendlesohn, *Rhetorics of Fantasy*, Wesleyan University Press. Qué respalda: la tipología de portal, inmersiva, intrusión y liminal. (ficha confirmada: https://openlibrary.org/works/OL6213652W; consultada el 2026-12-27; contenido no consultado).
+- Ursula K. Le Guin, *The Language of the Night* (ensayos sobre fantasía y ciencia ficción). Qué respalda: la reflexión sobre lenguaje y sentido en la fantasía. (ficha confirmada: https://openlibrary.org/works/OL59849W; consultada el 2026-12-27; contenido no consultado).
+- John Clute y John Grant (eds.), *The Encyclopedia of Fantasy*. Qué respalda: vocabulario crítico y subgéneros. (ficha confirmada: https://openlibrary.org/works/OL15160081W; consultada el 2026-12-27; contenido no consultado).
+- Brandon Sanderson, ensayos sobre las «leyes» de la magia, publicados en su sitio de autor. Qué respalda: la heurística que relaciona comprensión de la magia y resolución de conflictos. (verificada: https://www.brandonsanderson.com/blogs/blog/sandersons-first-law; consultada el 2026-12-27).
+- Edward James y Farah Mendlesohn (eds.), *The Cambridge Companion to Fantasy Literature*. Qué respalda: panorama del género y sus debates. (ficha confirmada: https://openlibrary.org/works/OL16142560W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

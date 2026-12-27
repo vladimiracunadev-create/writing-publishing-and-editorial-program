@@ -451,13 +451,13 @@ Una herramienta de IA puede proponer ramas, pero tiende a multiplicarlas sin con
 
 ## Fuentes
 
-- Janet H. Murray, «Hamlet en la holocubierta». Qué respalda: la noción de agencia y las posibilidades narrativas de los medios digitales. (sugerida, no consultada en esta versión)
-- Espen J. Aarseth, «Cybertext: Perspectives on Ergodic Literature». Qué respalda: la idea de cibertexto y del recorrido como esfuerzo del lector. (sugerida, no consultada en esta versión)
-- Marie-Laure Ryan, «Narrative as Virtual Reality». Qué respalda: la tensión entre inmersión e interactividad en el relato. (sugerida, no consultada en esta versión)
-- Sam Kabo Ashwell, «Standard Patterns in Choice-Based Games», artículo de su blog These Heterogenous Tasks. Qué respalda: los patrones de ramificación citados. (sugerida, no consultada en esta versión)
-- Julio Cortázar, «Rayuela». Qué respalda: un ejemplo de libro que propone más de un orden de lectura. (sugerida, no consultada en esta versión)
-- Documentación de Twine y de Ink (inkle). Qué respalda: funciones de enlaces, variables y condiciones; verificar la versión vigente. (sugerida, no consultada en esta versión)
-- W3C, Pautas de Accesibilidad para el Contenido Web (WCAG). Qué respalda: enlaces comprensibles, alternativas al color y control de límites de tiempo. (oficial)
+- Janet H. Murray, «Hamlet en la holocubierta». Qué respalda: la noción de agencia y las posibilidades narrativas de los medios digitales. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37714657b; consultada el 2026-12-27; contenido no consultado; ficha del original inglés)
+- Espen J. Aarseth, «Cybertext: Perspectives on Ergodic Literature». Qué respalda: la idea de cibertexto y del recorrido como esfuerzo del lector. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb44308754b; consultada el 2026-12-27; contenido no consultado)
+- Marie-Laure Ryan, «Narrative as Virtual Reality». Qué respalda: la tensión entre inmersión e interactividad en el relato. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb401787944; consultada el 2026-12-27; contenido no consultado)
+- Sam Kabo Ashwell, «Standard Patterns in Choice-Based Games», artículo de su blog These Heterogenous Tasks. Qué respalda: los patrones de ramificación citados. (verificada: https://heterogenoustasks.wordpress.com/2015/01/26/standard-patterns-in-choice-based-games/; consultada el 2026-12-27)
+- Julio Cortázar, «Rayuela». Qué respalda: un ejemplo de libro que propone más de un orden de lectura. (ficha confirmada: https://openlibrary.org/works/OL14860424W; consultada el 2026-12-27; contenido no consultado)
+- Documentación de Twine y de Ink (inkle). Qué respalda: funciones de enlaces, variables y condiciones; verificar la versión vigente. (verificada: https://twine2.neocities.org/; consultada el 2026-12-27; manual de Harlowe: variables, condiciones y enlaces; para Ink, https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md)
+- W3C, Pautas de Accesibilidad para el Contenido Web (WCAG). Qué respalda: enlaces comprensibles, alternativas al color y control de límites de tiempo. (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-27; WCAG 2.2: propósito de los enlaces, uso del color y tiempo ajustable)
 
 ## Conexiones y siguiente paso
 

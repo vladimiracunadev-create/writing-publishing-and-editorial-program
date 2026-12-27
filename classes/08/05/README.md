@@ -443,11 +443,11 @@ Se espera que la amenaza central se resuelva, bien o mal. Dejarla intacta sin av
 
 ## Fuentes
 
-- Highsmith, P., *Suspense: cómo se escribe una novela de intriga* (*Plotting and Writing Suspense Fiction*), edición vigente. Qué respalda: la práctica del suspense desde una novelista. (sugerida, no consultada en esta versión)
-- Truffaut, F., *El cine según Hitchcock*, edición vigente. Qué respalda: la distinción entre sorpresa y suspense. (sugerida, no consultada en esta versión)
-- Todorov, T., «Tipología de la novela policial», en *Poética de la prosa*, edición vigente. Qué respalda: la relación entre el relato de enigma, la novela negra y el de suspense. (sugerida, no consultada en esta versión)
-- Baroni, R., *La Tension narrative*, edición vigente. Qué respalda: un estudio teórico de suspense, curiosidad y sorpresa. (sugerida, no consultada en esta versión)
-- McKee, R., *El guion (Story)*, edición vigente. Qué respalda: escalada, giros y progresión en el relato. (sugerida, no consultada en esta versión)
+- Highsmith, P., *Suspense: cómo se escribe una novela de intriga* (*Plotting and Writing Suspense Fiction*), edición vigente. Qué respalda: la práctica del suspense desde una novelista. (ficha confirmada: https://openlibrary.org/works/OL59484W; consultada el 2026-12-27; contenido no consultado).
+- Truffaut, F., *El cine según Hitchcock*, edición vigente. Qué respalda: la distinción entre sorpresa y suspense. (ficha confirmada: https://openlibrary.org/works/OL3477651W; consultada el 2026-12-27; contenido no consultado).
+- Todorov, T., «Tipología de la novela policial», en *Poética de la prosa*, edición vigente. Qué respalda: la relación entre el relato de enigma, la novela negra y el de suspense. (ficha confirmada: https://openlibrary.org/works/OL466713W; consultada el 2026-12-27; contenido no consultado).
+- Baroni, R., *La Tension narrative*, edición vigente. Qué respalda: un estudio teórico de suspense, curiosidad y sorpresa. (ficha confirmada: https://openlibrary.org/works/OL11753829W; consultada el 2026-12-27; contenido no consultado).
+- McKee, R., *El guion (Story)*, edición vigente. Qué respalda: escalada, giros y progresión en el relato. (ficha confirmada: https://openlibrary.org/works/OL273896W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

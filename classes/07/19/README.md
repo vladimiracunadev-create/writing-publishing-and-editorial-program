@@ -425,12 +425,12 @@ Con asistentes de IA, puedes pedir objeciones a tu inclinación o que te señale
 
 ## Fuentes
 
-- Aristóteles, *Poética*. Qué respalda: la relación entre acciones, carácter y sentido de la obra. (sugerida, no consultada en esta versión)
-- E. M. Forster, *Aspects of the Novel*, 1927. Qué respalda: la distinción entre sucesión de hechos y causalidad, base para leer consecuencias. (sugerida, no consultada en esta versión)
-- Wayne C. Booth, *The Rhetoric of Fiction*, 1961. Qué respalda: la idea de que toda narración orienta los juicios del lector, también sin comentario. (sugerida, no consultada en esta versión)
-- Lajos Egri, *The Art of Dramatic Writing*, 1946. Qué respalda: la tradición de organizar la obra alrededor de una premisa que las acciones ponen a prueba. (sugerida, no consultada en esta versión)
-- Flannery O'Connor, *Mystery and Manners*, ensayos reunidos en 1969. Qué respalda: la reflexión sobre el sentido de un relato como algo inseparable del relato mismo. (sugerida, no consultada en esta versión)
-- Robert McKee, *Story*, 1997. Qué respalda: la perspectiva de guion sobre idea dominante y contraargumento. (sugerida, no consultada en esta versión)
+- Aristóteles, *Poética*. Qué respalda: la relación entre acciones, carácter y sentido de la obra. (verificada: https://www.gutenberg.org/cache/epub/1974/pg1974.txt; consultada el 2026-12-27; traducción inglesa de S. H. Butcher)
+- E. M. Forster, *Aspects of the Novel*, 1927. Qué respalda: la distinción entre sucesión de hechos y causalidad, base para leer consecuencias. (verificada: https://www.gutenberg.org/cache/epub/70492/pg70492.txt; consultada el 2026-12-27)
+- Wayne C. Booth, *The Rhetoric of Fiction*, 1961. Qué respalda: la idea de que toda narración orienta los juicios del lector, también sin comentario. (ficha confirmada: https://openlibrary.org/works/OL1974015W; consultada el 2026-12-27; contenido no consultado)
+- Lajos Egri, *The Art of Dramatic Writing*, 1946. Qué respalda: la tradición de organizar la obra alrededor de una premisa que las acciones ponen a prueba. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35739335j; consultada el 2026-12-27; contenido no consultado)
+- Flannery O'Connor, *Mystery and Manners*, ensayos reunidos en 1969. Qué respalda: la reflexión sobre el sentido de un relato como algo inseparable del relato mismo. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35226187f; consultada el 2026-12-27; contenido no consultado)
+- Robert McKee, *Story*, 1997. Qué respalda: la perspectiva de guion sobre idea dominante y contraargumento. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb38830385h; consultada el 2026-12-27; contenido no consultado; ficha de la traducción francesa de *Story*)
 
 ## Conexiones y siguiente paso
 

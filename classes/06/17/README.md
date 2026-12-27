@@ -424,11 +424,11 @@ Leyendo con lápiz, anotando palabras en su frase y usándolas pronto. Las lista
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, edición vigente. Qué respalda: acepciones y marcas de uso (oficial).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas*. Qué respalda: parónimos, régimen e impropiedades frecuentes (oficial).
-- Moliner, María, *Diccionario de uso del español*, Gredos. Qué respalda: sinónimos y expresiones afines con orientación de uso (sugerida, no consultada en esta versión).
-- Bosque, Ignacio (dir.), *REDES. Diccionario combinatorio del español contemporáneo*, SM, 2004. Qué respalda: las combinaciones habituales entre palabras (sugerida, no consultada en esta versión).
-- Cassany, Daniel, *La cocina de la escritura*, Anagrama. Qué respalda: la revisión del léxico dentro del proceso de redacción (sugerida, no consultada en esta versión).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, edición vigente. Qué respalda: acepciones y marcas de uso (oficial; verificada: https://dle.rae.es/poema; consultada el 2026-12-27; consulta del diccionario en línea).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas*. Qué respalda: parónimos, régimen e impropiedades frecuentes (oficial; verificada: https://www.rae.es/dpd/; consultada el 2026-12-27).
+- Moliner, María, *Diccionario de uso del español*, Gredos. Qué respalda: sinónimos y expresiones afines con orientación de uso (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35359382s; consultada el 2026-12-27; contenido no consultado).
+- Bosque, Ignacio (dir.), *REDES. Diccionario combinatorio del español contemporáneo*, SM, 2004. Qué respalda: las combinaciones habituales entre palabras (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb39269293r; consultada el 2026-12-27; contenido no consultado).
+- Cassany, Daniel, *La cocina de la escritura*, Anagrama. Qué respalda: la revisión del léxico dentro del proceso de redacción (ficha confirmada: https://openlibrary.org/works/OL3590968W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

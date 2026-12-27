@@ -406,11 +406,11 @@ Cuida la accesibilidad de tu cuaderno si vas a compartirlo: encabezados claros, 
 
 ## Fuentes
 
-- Umberto Eco, *Cómo se hace una tesis*, 1977 (hay ediciones en español). Qué respalda: el método de fichas y la distinción entre fuentes de primera y segunda mano. (sugerida, no consultada en esta versión)
-- William Zinsser, *On Writing Well*. Qué respalda: la entrevista y la selección de material en la escritura de no ficción. (sugerida, no consultada en esta versión)
-- Daniel Cassany, *La cocina de la escritura*, Anagrama. Qué respalda: recoger y ordenar ideas dentro del proceso de composición. (sugerida, no consultada en esta versión)
-- Janet Burroway, *Writing Fiction: A Guide to Narrative Craft*. Qué respalda: el papel del detalle concreto en la credibilidad de la ficción. (sugerida, no consultada en esta versión)
-- Stephen King, *On Writing*, 2000. Qué respalda: la idea de que la documentación debe quedar al servicio del relato. (sugerida, no consultada en esta versión)
+- Umberto Eco, *Cómo se hace una tesis*, 1977 (hay ediciones en español). Qué respalda: el método de fichas y la distinción entre fuentes de primera y segunda mano. (ficha confirmada: https://openlibrary.org/works/OL14853066W; consultada el 2026-12-27; contenido no consultado)
+- William Zinsser, *On Writing Well*. Qué respalda: la entrevista y la selección de material en la escritura de no ficción. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35230007f; consultada el 2026-12-27; contenido no consultado)
+- Daniel Cassany, *La cocina de la escritura*, Anagrama. Qué respalda: recoger y ordenar ideas dentro del proceso de composición. (ficha confirmada: https://openlibrary.org/works/OL3590968W; consultada el 2026-12-27; contenido no consultado)
+- Janet Burroway, *Writing Fiction: A Guide to Narrative Craft*. Qué respalda: el papel del detalle concreto en la credibilidad de la ficción. (ficha confirmada: https://openlibrary.org/works/OL20283W; consultada el 2026-12-27; contenido no consultado)
+- Stephen King, *On Writing*, 2000. Qué respalda: la idea de que la documentación debe quedar al servicio del relato. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb38824184c; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

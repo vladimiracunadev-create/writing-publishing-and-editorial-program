@@ -405,12 +405,12 @@ Puede funcionar si las rachas ocurren con regularidad suficiente y tu plazo lo a
 
 ## Fuentes
 
-- Paul J. Silvia, *How to Write a Lot* (American Psychological Association). Respalda el uso de horarios fijos y registro en escritura académica. (sugerida, no consultada en esta versión)
-- Robert Boice, *Professors as Writers*. Respalda la preferencia por sesiones breves y regulares frente a atracones de trabajo. (sugerida, no consultada en esta versión)
-- Roger Buehler, Dale Griffin y Michael Ross, «Exploring the planning fallacy: Why people underestimate their task completion times», *Journal of Personality and Social Psychology*. Respalda la tendencia a subestimar el tiempo propio. (sugerida, no consultada en esta versión)
-- Edwin A. Locke y Gary P. Latham, *A Theory of Goal Setting and Task Performance*. Respalda la relación entre metas específicas, seguimiento y desempeño. (sugerida, no consultada en esta versión)
-- Anthony Trollope, *An Autobiography*. Testimonio de un novelista sobre cuotas y registro de trabajo; es experiencia personal, no prueba general. (sugerida, no consultada en esta versión)
-- Anne Lamott, *Bird by Bird*. Respalda el valor del primer borrador imperfecto y de las tareas pequeñas. (sugerida, no consultada en esta versión)
+- Paul J. Silvia, *How to Write a Lot* (American Psychological Association). Qué respalda: el uso de horarios fijos y registro en escritura académica. (ficha confirmada: https://openlibrary.org/works/OL5826958W; consultada el 2026-12-27; contenido no consultado)
+- Robert Boice, *Professors as Writers*. Qué respalda: la preferencia por sesiones breves y regulares frente a atracones de trabajo. (ficha confirmada: https://openlibrary.org/works/OL2809826W; consultada el 2026-12-27; contenido no consultado)
+- Roger Buehler, Dale Griffin y Michael Ross, «Exploring the planning fallacy: Why people underestimate their task completion times», *Journal of Personality and Social Psychology*. Qué respalda: la tendencia a subestimar el tiempo propio. (ficha confirmada: https://doi.org/10.1037/0022-3514.67.3.366; consultada el 2026-12-27; contenido no consultado)
+- Edwin A. Locke y Gary P. Latham, *A Theory of Goal Setting and Task Performance*. Qué respalda: la relación entre metas específicas, seguimiento y desempeño. (ficha confirmada: https://openlibrary.org/works/OL1886514W; consultada el 2026-12-27; contenido no consultado)
+- Anthony Trollope, *An Autobiography*. Testimonio de un novelista sobre cuotas y registro de trabajo; es experiencia personal, no prueba general. (verificada: https://www.gutenberg.org/cache/epub/5978/pg5978.txt; consultada el 2026-12-27)
+- Anne Lamott, *Bird by Bird*. Qué respalda: el valor del primer borrador imperfecto y de las tareas pequeñas. (ficha confirmada: https://openlibrary.org/works/OL489421W; consultada el 2026-12-27; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

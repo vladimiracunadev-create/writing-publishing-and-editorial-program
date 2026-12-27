@@ -408,12 +408,12 @@ Ocurrirá, antes o después. Escribe las afirmaciones sensibles de modo que se s
 
 ## Fuentes
 
-- National Academies of Sciences, Engineering, and Medicine, *Communicating Science Effectively: A Research Agenda*, 2017. Qué respalda: la comunicación científica depende del público y del contexto, no solo de aportar datos (sugerida, no consultada en esta versión).
-- Cochrane, *Cochrane Handbook for Systematic Reviews of Interventions*, edición vigente. Qué respalda: la idea de síntesis y de certeza de la evidencia en salud (sugerida, no consultada en esta versión).
-- Committee on Publication Ethics (COPE), guías sobre retractaciones. Qué respalda: la corrección y retirada de trabajos publicados (sugerida, no consultada en esta versión).
-- Gigerenzer, Gerd, *Calculated Risks*, edición vigente. Qué respalda: la comunicación de riesgos con frecuencias y valores absolutos (sugerida, no consultada en esta versión).
-- Lakoff, George y Johnson, Mark, *Metáforas de la vida cotidiana*, edición vigente. Qué respalda: la capacidad de las metáforas para orientar lo que se infiere (sugerida, no consultada en esta versión).
-- Janzer, Anne, *Writing to Be Understood*, edición vigente. Qué respalda: la escritura clara pensando en lo que el lector ya sabe (sugerida, no consultada en esta versión).
+- National Academies of Sciences, Engineering, and Medicine, *Communicating Science Effectively: A Research Agenda*, 2017. Qué respalda: la comunicación científica depende del público y del contexto, no solo de aportar datos. (ficha confirmada: https://openlibrary.org/works/OL21606275W; consultada el 2026-12-27; contenido no consultado).
+- Cochrane, *Cochrane Handbook for Systematic Reviews of Interventions*, edición vigente. Qué respalda: la idea de síntesis y de certeza de la evidencia en salud. (verificada: https://training.cochrane.org/handbook/current; consultada el 2026-12-27).
+- Committee on Publication Ethics (COPE), guías sobre retractaciones. Qué respalda: la corrección y retirada de trabajos publicados. (ficha confirmada: https://api.crossref.org/works/10.24318/cope.2019.1.4; consultada el 2026-12-27; contenido no consultado).
+- Gigerenzer, Gerd, *Calculated Risks*, edición vigente. Qué respalda: la comunicación de riesgos con frecuencias y valores absolutos. (ficha confirmada: https://openlibrary.org/works/OL2001985W; consultada el 2026-12-27; contenido no consultado).
+- Lakoff, George y Johnson, Mark, *Metáforas de la vida cotidiana*, edición vigente. Qué respalda: la capacidad de las metáforas para orientar lo que se infiere. (ficha confirmada: https://openlibrary.org/works/OL34801069W; consultada el 2026-12-27; contenido no consultado).
+- Janzer, Anne, *Writing to Be Understood*, edición vigente. Qué respalda: la escritura clara pensando en lo que el lector ya sabe. (ficha confirmada: https://openlibrary.org/works/OL20590150W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

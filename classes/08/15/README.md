@@ -372,12 +372,12 @@ Sí, hay álbumes que se leen a cualquier edad. Lo importante es declararlo y de
 
 ## Fuentes
 
-- Maria Nikolajeva y Carole Scott, *How Picturebooks Work*. Qué respalda: análisis de las relaciones entre texto e imagen en el álbum (sugerida, no consultada en esta versión).
-- Perry Nodelman, *Words about Pictures: The Narrative Art of Children's Picture Books*. Qué respalda: cómo las imágenes narran y dirigen la mirada (sugerida, no consultada en esta versión).
-- Uri Shulevitz, *Writing with Pictures*. Qué respalda: la diferencia entre álbum y libro de cuentos y la planificación por páginas (sugerida, no consultada en esta versión).
-- Sophie Van der Linden, *Álbum[es]*. Qué respalda: el álbum como forma que integra texto, imagen y soporte (sugerida, no consultada en esta versión).
-- IBBY, Organización Internacional para el Libro Juvenil. Qué respalda: promoción internacional del libro infantil y sus reconocimientos (sugerida, no consultada en esta versión).
-- Naciones Unidas, Convención sobre los Derechos del Niño, artículo 17. Qué respalda: el fomento de la producción y difusión de libros para niños (oficial).
+- Maria Nikolajeva y Carole Scott, *How Picturebooks Work*. Qué respalda: análisis de las relaciones entre texto e imagen en el álbum. (ficha confirmada: https://openlibrary.org/works/OL1733694W; consultada el 2026-12-27; contenido no consultado).
+- Perry Nodelman, *Words about Pictures: The Narrative Art of Children's Picture Books*. Qué respalda: cómo las imágenes narran y dirigen la mirada. (ficha confirmada: https://openlibrary.org/works/OL2699976W; consultada el 2026-12-27; contenido no consultado).
+- Uri Shulevitz, *Writing with Pictures*. Qué respalda: la diferencia entre álbum y libro de cuentos y la planificación por páginas. (ficha confirmada: https://openlibrary.org/works/OL27265W; consultada el 2026-12-27; contenido no consultado).
+- Sophie Van der Linden, *Álbum[es]*. Qué respalda: el álbum como forma que integra texto, imagen y soporte. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb43726900f; consultada el 2026-12-27; contenido no consultado).
+- IBBY, Organización Internacional para el Libro Juvenil. Qué respalda: promoción internacional del libro infantil y sus reconocimientos. (verificada: https://www.ibby.org/about; consultada el 2026-12-27).
+- Naciones Unidas, Convención sobre los Derechos del Niño, artículo 17. Qué respalda: el fomento de la producción y difusión de libros para niños. (oficial; verificada: https://www.unicef.org/child-rights-convention/convention-text; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

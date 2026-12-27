@@ -401,12 +401,12 @@ Pide permiso, devuelve algo cuando puedas, como compartir el texto, y no publiqu
 
 ## Fuentes
 
-- Tim Youngs, *The Cambridge Introduction to Travel Writing*, Cambridge University Press. Qué respalda: formas y problemas de la literatura de viajes. (sugerida, no consultada en esta versión)
-- Peter Hulme y Tim Youngs (eds.), *The Cambridge Companion to Travel Writing*, Cambridge University Press. Qué respalda: historia y variedad del género. (sugerida, no consultada en esta versión)
-- Mary Louise Pratt, *Imperial Eyes: Travel Writing and Transculturation*. Qué respalda: el análisis de la mirada colonial en relatos de viaje. (sugerida, no consultada en esta versión)
-- Don George, *Lonely Planet's Guide to Travel Writing*. Qué respalda: oficio y mercado del escritor de viajes. (sugerida, no consultada en esta versión)
-- Organización Mundial del Turismo (ONU Turismo), Código Ético Mundial para el Turismo. Qué respalda: el respeto a comunidades y entornos visitados. (oficial)
-- OpenStreetMap, información sobre derechos y licencia de sus datos. Qué respalda: la obligación de atribución al usar datos abiertos de mapas. (oficial)
+- Tim Youngs, *The Cambridge Introduction to Travel Writing*, Cambridge University Press. Qué respalda: formas y problemas de la literatura de viajes. (ficha confirmada: https://openlibrary.org/works/OL3473650W; consultada el 2026-12-27; contenido no consultado).
+- Peter Hulme y Tim Youngs (eds.), *The Cambridge Companion to Travel Writing*, Cambridge University Press. Qué respalda: historia y variedad del género. (ficha confirmada: https://openlibrary.org/works/OL16650915W; consultada el 2026-12-27; contenido no consultado).
+- Mary Louise Pratt, *Imperial Eyes: Travel Writing and Transculturation*. Qué respalda: el análisis de la mirada colonial en relatos de viaje. (ficha confirmada: https://openlibrary.org/works/OL4095821W; consultada el 2026-12-27; contenido no consultado).
+- Don George, *Lonely Planet's Guide to Travel Writing*. Qué respalda: oficio y mercado del escritor de viajes. (ficha confirmada: https://openlibrary.org/works/OL19968884W; consultada el 2026-12-27; contenido no consultado).
+- Organización Mundial del Turismo (ONU Turismo), Código Ético Mundial para el Turismo. Qué respalda: el respeto a comunidades y entornos visitados. (oficial; verificada: https://www.unwto.org/global-code-of-ethics-for-tourism; consultada el 2026-12-27).
+- OpenStreetMap, información sobre derechos y licencia de sus datos. Qué respalda: la obligación de atribución al usar datos abiertos de mapas. (oficial; verificada: https://www.openstreetmap.org/copyright; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

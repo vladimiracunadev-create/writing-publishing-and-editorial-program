@@ -409,13 +409,13 @@ Protege las grabaciones y documentos, pide permiso antes de difundirlos y consid
 
 ## Fuentes
 
-- Philippe Lejeune, *El pacto autobiográfico*. Qué respalda: la noción de pacto de identidad entre autor, narrador y personaje. (sugerida, no consultada en esta versión)
-- Vivian Gornick, *The Situation and the Story*. Qué respalda: la distinción entre los hechos y la historia que construye quien narra. (sugerida, no consultada en esta versión)
-- Mary Karr, *The Art of Memoir*. Qué respalda: problemas de voz, verdad y terceros en la memoria. (sugerida, no consultada en esta versión)
-- Hermione Lee, *Biography: A Very Short Introduction*, Oxford University Press. Qué respalda: rasgos y dilemas de la biografía. (sugerida, no consultada en esta versión)
-- Frederic C. Bartlett, *Remembering*, Cambridge University Press. Qué respalda: la idea de la memoria como reconstrucción. (sugerida, no consultada en esta versión)
-- Elizabeth F. Loftus, *Eyewitness Testimony*, Harvard University Press. Qué respalda: la influencia de información posterior en los recuerdos. (sugerida, no consultada en esta versión)
-- Oral History Association, principios y buenas prácticas. Qué respalda: consentimiento y cuidado en las entrevistas. (oficial)
+- Philippe Lejeune, *El pacto autobiográfico*. Qué respalda: la noción de pacto de identidad entre autor, narrador y personaje. (ficha confirmada: https://openlibrary.org/works/OL8969509W; consultada el 2026-12-27; contenido no consultado).
+- Vivian Gornick, *The Situation and the Story*. Qué respalda: la distinción entre los hechos y la historia que construye quien narra. (ficha confirmada: https://openlibrary.org/works/OL2648128W; consultada el 2026-12-27; contenido no consultado).
+- Mary Karr, *The Art of Memoir*. Qué respalda: problemas de voz, verdad y terceros en la memoria. (ficha confirmada: https://openlibrary.org/works/OL17304530W; consultada el 2026-12-27; contenido no consultado).
+- Hermione Lee, *Biography: A Very Short Introduction*, Oxford University Press. Qué respalda: rasgos y dilemas de la biografía. (ficha confirmada: https://openlibrary.org/works/OL2564530W; consultada el 2026-12-27; contenido no consultado).
+- Frederic C. Bartlett, *Remembering*, Cambridge University Press. Qué respalda: la idea de la memoria como reconstrucción. (ficha confirmada: https://openlibrary.org/works/OL3748418W; consultada el 2026-12-27; contenido no consultado).
+- Elizabeth F. Loftus, *Eyewitness Testimony*, Harvard University Press. Qué respalda: la influencia de información posterior en los recuerdos. (ficha confirmada: https://openlibrary.org/works/OL2773725W; consultada el 2026-12-27; contenido no consultado).
+- Oral History Association, principios y buenas prácticas. Qué respalda: consentimiento y cuidado en las entrevistas. (oficial; verificada: https://oralhistory.org/oha-statement-on-ethics/; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 
