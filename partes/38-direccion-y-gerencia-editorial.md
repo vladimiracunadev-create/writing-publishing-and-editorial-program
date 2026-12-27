@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-38%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-22-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-44-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-38%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-22-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-44-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,32 +65,32 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [38.01 · El rol del gerente editorial: mandato y alcance](../classes/38/01/README.md) | Documento de mandato con responsabilidades, autoridad, límites de decisión y medidas de éxito del puesto. | 📝 ficha (por desarrollar) |
-| 2 | [38.02 · Estrategia editorial de tres a cinco años](../classes/38/02/README.md) | Documento de estrategia con diagnóstico, posicionamiento, tres objetivos medibles y lista de renuncias. | 📝 ficha (por desarrollar) |
-| 3 | [38.03 · Gestión de portafolio de títulos y colecciones](../classes/38/03/README.md) | Matriz de portafolio con clasificación de cada título, decisión propuesta y criterio aplicado. | 📝 ficha (por desarrollar) |
-| 4 | [38.04 · Comité editorial: diseño, reglas y decisiones](../classes/38/04/README.md) | Reglamento del comité con composición, criterios, procedimiento de voto y modelo de acta. | 📝 ficha (por desarrollar) |
-| 5 | [38.05 · Gestión de presupuestos y control de gestión](../classes/38/05/README.md) | Informe de control con presupuesto, real, desviaciones explicadas y decisiones tomadas para un trimestre. | 📝 ficha (por desarrollar) |
-| 6 | [38.06 · Liderazgo de equipos editoriales](../classes/38/06/README.md) | Plan de liderazgo con rituales de equipo, reglas de retroalimentación y manejo de conflictos. | 📝 ficha (por desarrollar) |
-| 7 | [38.07 · Contratación, onboarding y desarrollo de talento](../classes/38/07/README.md) | Perfil de puesto, prueba de selección y plan de incorporación de treinta días para un cargo. | 📝 ficha (por desarrollar) |
-| 8 | [38.08 · Gestión de autores clave y relaciones de largo plazo](../classes/38/08/README.md) | Plan de relación con tres autores clave con calendario de contacto, compromisos y riesgos. | 📝 ficha (por desarrollar) |
-| 9 | [38.09 · Negociación con autores, agentes y distribuidores](../classes/38/09/README.md) | Hoja de preparación de una negociación con intereses, alternativas, límites y concesiones previstas. | 📝 ficha (por desarrollar) |
-| 10 | [38.10 · Gestión de proveedores: imprentas, diseño, traducción](../classes/38/10/README.md) | Registro de proveedores con evaluación, condiciones pactadas y alternativa para cada servicio crítico. | 📝 ficha (por desarrollar) |
-| 11 | [38.11 · Calendario maestro y gestión de capacidad](../classes/38/11/README.md) | Calendario maestro anual con carga por área, cuellos de botella detectados y ajustes propuestos. | 📝 ficha (por desarrollar) |
-| 12 | [38.12 · Gestión de riesgos editoriales y legales](../classes/38/12/README.md) | Procedimiento de revisión previa a publicación con lista de verificación y responsable de cada control. | 📝 ficha (por desarrollar) |
-| 13 | [38.13 · Indicadores de gestión y tablero directivo](../classes/38/13/README.md) | Tablero de seis indicadores con definición, fuente, umbral y lectura de una tendencia de tres meses. | 📝 ficha (por desarrollar) |
-| 14 | [38.14 · Transformación digital de la editorial](../classes/38/14/README.md) | Hoja de ruta de transformación con procesos priorizados, herramienta, costo, riesgo y responsable. | 📝 ficha (por desarrollar) |
-| 15 | [38.15 · Gestión del cambio y comunicación interna](../classes/38/15/README.md) | Plan de comunicación de un cambio con mensajes, canales, calendario y forma de recoger objeciones. | 📝 ficha (por desarrollar) |
-| 16 | [38.16 · Gestión de crisis y reputación](../classes/38/16/README.md) | Protocolo de crisis directivo con roles, árbol de decisión, comunicados modelo y registro. | 📝 ficha (por desarrollar) |
-| 17 | [38.17 · Política de calidad editorial y procesos](../classes/38/17/README.md) | Manual de calidad de una página por etapa con criterios de aceptación y lista de verificación. | 📝 ficha (por desarrollar) |
-| 18 | [38.18 · Gobernanza de datos y metadatos en la organización](../classes/38/18/README.md) | Política de datos con responsables, registro maestro de títulos, reglas de acceso y plan de respaldo. | 📝 ficha (por desarrollar) |
-| 19 | [38.19 · Alianzas, coediciones y fusiones](../classes/38/19/README.md) | Evaluación de una alianza o adquisición con análisis de compatibilidad, riesgos y plan de integración. | 📝 ficha (por desarrollar) |
-| 20 | [38.20 · Sucesión, continuidad y gestión del conocimiento](../classes/38/20/README.md) | Plan de continuidad con puestos críticos, relevos, documentación esencial y respaldo de accesos. | 📝 ficha (por desarrollar) |
-| 21 | [38.21 · Ética directiva y cumplimiento](../classes/38/21/README.md) | Código de conducta directivo con casos de conflicto de interés y canal de denuncia. | 📝 ficha (por desarrollar) |
-| 22 | [38.22 · Proyecto: plan de dirección editorial a 12 meses](../classes/38/22/README.md) | Plan de dirección con objetivos, indicadores, calendario, riesgos, tablero y declaración de uso de IA. | 📝 ficha (por desarrollar) |
+| 1 | [38.01 · El rol del gerente editorial: mandato y alcance](../classes/38/01/README.md) | Documento de mandato con responsabilidades, autoridad, límites de decisión y medidas de éxito del puesto. | ✅ desarrollada |
+| 2 | [38.02 · Estrategia editorial de tres a cinco años](../classes/38/02/README.md) | Documento de estrategia con diagnóstico, posicionamiento, tres objetivos medibles y lista de renuncias. | ✅ desarrollada |
+| 3 | [38.03 · Gestión de portafolio de títulos y colecciones](../classes/38/03/README.md) | Matriz de portafolio con clasificación de cada título, decisión propuesta y criterio aplicado. | ✅ desarrollada |
+| 4 | [38.04 · Comité editorial: diseño, reglas y decisiones](../classes/38/04/README.md) | Reglamento del comité con composición, criterios, procedimiento de voto y modelo de acta. | ✅ desarrollada |
+| 5 | [38.05 · Gestión de presupuestos y control de gestión](../classes/38/05/README.md) | Informe de control con presupuesto, real, desviaciones explicadas y decisiones tomadas para un trimestre. | ✅ desarrollada |
+| 6 | [38.06 · Liderazgo de equipos editoriales](../classes/38/06/README.md) | Plan de liderazgo con rituales de equipo, reglas de retroalimentación y manejo de conflictos. | ✅ desarrollada |
+| 7 | [38.07 · Contratación, onboarding y desarrollo de talento](../classes/38/07/README.md) | Perfil de puesto, prueba de selección y plan de incorporación de treinta días para un cargo. | ✅ desarrollada |
+| 8 | [38.08 · Gestión de autores clave y relaciones de largo plazo](../classes/38/08/README.md) | Plan de relación con tres autores clave con calendario de contacto, compromisos y riesgos. | ✅ desarrollada |
+| 9 | [38.09 · Negociación con autores, agentes y distribuidores](../classes/38/09/README.md) | Hoja de preparación de una negociación con intereses, alternativas, límites y concesiones previstas. | ✅ desarrollada |
+| 10 | [38.10 · Gestión de proveedores: imprentas, diseño, traducción](../classes/38/10/README.md) | Registro de proveedores con evaluación, condiciones pactadas y alternativa para cada servicio crítico. | ✅ desarrollada |
+| 11 | [38.11 · Calendario maestro y gestión de capacidad](../classes/38/11/README.md) | Calendario maestro anual con carga por área, cuellos de botella detectados y ajustes propuestos. | ✅ desarrollada |
+| 12 | [38.12 · Gestión de riesgos editoriales y legales](../classes/38/12/README.md) | Procedimiento de revisión previa a publicación con lista de verificación y responsable de cada control. | ✅ desarrollada |
+| 13 | [38.13 · Indicadores de gestión y tablero directivo](../classes/38/13/README.md) | Tablero de seis indicadores con definición, fuente, umbral y lectura de una tendencia de tres meses. | ✅ desarrollada |
+| 14 | [38.14 · Transformación digital de la editorial](../classes/38/14/README.md) | Hoja de ruta de transformación con procesos priorizados, herramienta, costo, riesgo y responsable. | ✅ desarrollada |
+| 15 | [38.15 · Gestión del cambio y comunicación interna](../classes/38/15/README.md) | Plan de comunicación de un cambio con mensajes, canales, calendario y forma de recoger objeciones. | ✅ desarrollada |
+| 16 | [38.16 · Gestión de crisis y reputación](../classes/38/16/README.md) | Protocolo de crisis directivo con roles, árbol de decisión, comunicados modelo y registro. | ✅ desarrollada |
+| 17 | [38.17 · Política de calidad editorial y procesos](../classes/38/17/README.md) | Manual de calidad de una página por etapa con criterios de aceptación y lista de verificación. | ✅ desarrollada |
+| 18 | [38.18 · Gobernanza de datos y metadatos en la organización](../classes/38/18/README.md) | Política de datos con responsables, registro maestro de títulos, reglas de acceso y plan de respaldo. | ✅ desarrollada |
+| 19 | [38.19 · Alianzas, coediciones y fusiones](../classes/38/19/README.md) | Evaluación de una alianza o adquisición con análisis de compatibilidad, riesgos y plan de integración. | ✅ desarrollada |
+| 20 | [38.20 · Sucesión, continuidad y gestión del conocimiento](../classes/38/20/README.md) | Plan de continuidad con puestos críticos, relevos, documentación esencial y respaldo de accesos. | ✅ desarrollada |
+| 21 | [38.21 · Ética directiva y cumplimiento](../classes/38/21/README.md) | Código de conducta directivo con casos de conflicto de interés y canal de denuncia. | ✅ desarrollada |
+| 22 | [38.22 · Proyecto: plan de dirección editorial a 12 meses](../classes/38/22/README.md) | Plan de dirección con objetivos, indicadores, calendario, riesgos, tablero y declaración de uso de IA. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. El rol del gerente editorial: mandato y alcance
 
