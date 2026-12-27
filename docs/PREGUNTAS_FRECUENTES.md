@@ -4,7 +4,7 @@
 
 **¿Por qué las partes tienen tamaños distintos?** Porque el alcance de cada tema es distinto. El currículo no tiene un número cerrado de clases: crece añadiendo líneas en `scripts/curriculum_source.py`.
 
-**¿Las clases ya están completamente escritas?** No. Es la versión **0.1.0**: la estructura, los títulos, los roles, las rutas y la documentación están completos; cada clase es hoy una ficha de estudio con propósito, taller, ejercicios y evaluación. El desarrollo de contenido propio avanza por etapas ([ROADMAP](../ROADMAP.md), [ESTADO](ESTADO.md)).
+**¿Las clases ya están completamente escritas?** Sí: las 1.097 tienen contenido propio, práctica, ejercicios, evidencia, fuentes y figuras. Es la versión **0.1.0**: falta verificar buena parte de las fuentes y hacer una revisión por especialistas, así que contrasta los datos que vayas a usar en una decisión real.
 
 **¿Debo hacerlo todo?** No. Elige una [ruta](../paths/README.md) o un [rol](../roles/README.md). El [syllabus](syllabus.md) da horas y plan.
 

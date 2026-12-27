@@ -46,7 +46,7 @@
 ---
 
 > [!IMPORTANT]
-> **Versión 0.1.0 (inicial).** El temario, los roles, las rutas y la documentación están completos y auditados; **cada clase es hoy una ficha de estudio** (propósito, taller, laboratorio de errores, ejercicios, evidencia y evaluación) con título, posición y roles propios. El **contenido específico** de cada clase y la **revisión por especialistas** aún no están hechos. Consulta el [estado honesto](docs/ESTADO.md) y el [roadmap](ROADMAP.md).
+> **Versión 0.1.0 (inicial).** El temario, los roles, las rutas y la documentación están completos y auditados, y **las 1.097 clases están desarrolladas** (mínimo 5.000 palabras cada una, con figuras SVG). Faltan la **verificación de las fuentes** y la **revisión por especialistas**: muchas referencias figuran como sugeridas y no consultadas. Consulta el [estado honesto](docs/ESTADO.md) y el [roadmap](ROADMAP.md).
 
 > [!NOTE]
 > **Aviso:** es material educativo. No es asesoría legal ni garantiza empleo o ingresos. Las plantillas de derechos y contratos son didácticas. Lee [ética e integridad](ETICA_E_INTEGRIDAD.md).
@@ -260,7 +260,7 @@ python3 scripts/build_curriculum.py  # regenera clases, partes, datos y document
 - 🚫 asesoría legal, fiscal ni de inversión;
 - 🚫 una promesa de empleo o de ingresos;
 - 🚫 una colección de textos copiados: se estudian **mecanismos**, no voces;
-- 🚫 (todavía) un curso completo: 1.097 de las 1.097 clases están desarrolladas (bloques 01 a 50); el resto son fichas.
+- 🚫 (todavía) un curso revisado por especialistas: las 1.097 clases están redactadas, pero sus fuentes están sin verificar en buena parte.
 
 </td>
 </tr>

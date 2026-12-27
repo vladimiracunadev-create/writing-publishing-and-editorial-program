@@ -15,7 +15,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y 
 - Fichas y clases de Affinity Publisher y Sigil actualizadas (consulta del 2026-12-25).
 
 ### Pendiente
-- Las fuentes de las clases se citaron sin consultarlas; falta verificarlas y hacer una revisión experta.
+- Buena parte de las fuentes de las clases está marcada como sugerida y no consultada; falta verificarlas y hacer una revisión experta y de estilo.
 
 ## [0.1.0] — 2026-12-20
 Primera versión pública del programa.
