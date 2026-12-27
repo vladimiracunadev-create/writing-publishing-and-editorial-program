@@ -409,7 +409,7 @@ Demuéstralo: explica qué hace y por qué funciona. Para cumplir el criterio de
 - Penelope Brown y Stephen C. Levinson, *Politeness: Some Universals in Language Usage*, 1987. Qué respalda: las estrategias de cortesía y atenuación (ficha confirmada: https://doi.org/10.1017/CBO9780511813085; consultada el 2026-12-27; contenido no consultado).
 - M. A. K. Halliday y Ruqaiya Hasan, *Cohesion in English*, 1976. Qué respalda: la revisión de los enlaces que unen un texto (verificada: https://www.routledge.com/Cohesion-in-English/Halliday-Hasan/p/book/9780582550414; consultada el 2026-12-27; presentación e índice editorial).
 - M. Victoria Escandell Vidal, *Introducción a la pragmática*. Qué respalda: el marco general del análisis pragmático en español (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb356699062; consultada el 2026-12-27; contenido no consultado; la ficha corresponde a la edición de Anthropos, 1993).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, edición en línea. Qué respalda: la comprobación de significados y marcas de uso (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb44270516k; consultada el 2026-12-27; contenido no consultado; la ficha corresponde a la 23.ª edición, 2014).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, edición en línea. Qué respalda: la comprobación de significados y marcas de uso (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb44270516k; consultada el 2026-12-27; contenido no consultado; la ficha corresponde a la 23.ª edición, 2014; la vigente es la 24.ª, de 2026).
 
 ## Conexiones y siguiente paso
 

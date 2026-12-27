@@ -452,7 +452,7 @@ Si pides a una inteligencia artificial que defina términos o resuma, contrasta 
 - Solé, I., *Estrategias de lectura*, Graó. Qué respalda: las estrategias antes, durante y después de leer (ficha confirmada: https://openlibrary.org/works/OL10284435W; consultada el 2026-12-27; contenido no consultado).
 - Kintsch, W., *Comprehension: A Paradigm for Cognition*, Cambridge University Press. Qué respalda: la diferencia entre recordar el texto y construir una representación de la situación que describe (ficha confirmada: https://openlibrary.org/works/OL2691723W; consultada el 2026-12-27; contenido no consultado).
 - Adler, M. J. y Van Doren, C., *How to Read a Book*, Simon & Schuster. Qué respalda: la lectura analítica, los términos clave y la exploración previa (ficha confirmada: https://openlibrary.org/works/OL27739278W; consultada el 2026-12-27; contenido no consultado).
-- Real Academia Española, *Diccionario de la lengua española*. Qué respalda: la consulta de acepciones, incluidas las especializadas que recoge (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb44270516k; consultada el 2026-12-27; contenido no consultado; la ficha corresponde a la 23.ª edición, 2014).
+- Real Academia Española, *Diccionario de la lengua española*. Qué respalda: la consulta de acepciones, incluidas las especializadas que recoge (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb44270516k; consultada el 2026-12-27; contenido no consultado; la ficha corresponde a la 23.ª edición, 2014; la vigente es la 24.ª, de 2026).
 
 ## Conexiones y siguiente paso
 

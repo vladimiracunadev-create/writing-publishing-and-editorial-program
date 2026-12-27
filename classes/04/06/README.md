@@ -441,7 +441,7 @@ No. La mayoría son transparentes y eliminarlas produciría frases larguísimas.
 - I. A. Richards, *The Philosophy of Rhetoric*, Oxford University Press, 1936. **Qué respalda:** la distinción entre tenor y vehículo (ficha confirmada: https://openlibrary.org/works/OL4786805W; consultada el 2026-12-27; contenido no consultado).
 - Aristóteles, *Poética*. **Qué respalda:** la consideración clásica de la metáfora como traslado de un nombre (verificada: https://classics.mit.edu/Aristotle/poetics.3.3.html; consultada el 2026-12-27; traducción inglesa).
 - Stephen Ullmann, *Semantics: An Introduction to the Science of Meaning*, 1962. **Qué respalda:** la metáfora y la metonimia como vías de cambio de significado (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb33198322w; consultada el 2026-12-27; contenido no consultado).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, edición en línea. **Qué respalda:** los sentidos figurados ya lexicalizados (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb44270516k; consultada el 2026-12-27; contenido no consultado; la ficha corresponde a la 23.ª edición, 2014).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, edición en línea. **Qué respalda:** los sentidos figurados ya lexicalizados (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb44270516k; consultada el 2026-12-27; contenido no consultado; la ficha corresponde a la 23.ª edición, 2014; la vigente es la 24.ª, de 2026).
 
 ## Conexiones y siguiente paso
 
