@@ -437,11 +437,11 @@ En lo ético, verificar da poder sobre reputaciones. Limita los datos personales
 
 ## Fuentes
 
-- Wardle, C. y Derakhshan, H., *Information Disorder*, Consejo de Europa, 2017. Qué respalda: la distinción entre información errónea, desinformación e información dañina (sugerida, no consultada en esta versión).
-- UNESCO, *Journalism, 'Fake News' & Disinformation*, 2018. Qué respalda: contexto y módulos de verificación para formación (sugerida, no consultada en esta versión).
-- Silverman, C. (ed.), *Verification Handbook*, European Journalism Centre. Qué respalda: procedimientos de rastreo de contenidos e imágenes (sugerida, no consultada en esta versión).
-- International Fact-Checking Network, Poynter Institute, *Code of Principles*. Qué respalda: transparencia de fuentes, método y correcciones (sugerida, no consultada en esta versión).
-- International Federation of Library Associations and Institutions (IFLA), infografía sobre cómo detectar noticias falsas. Qué respalda: preguntas de primer filtro (sugerida, no consultada en esta versión).
+- Wardle, C. y Derakhshan, H., *Information Disorder*, Consejo de Europa, 2017. Qué respalda: la distinción entre información errónea, desinformación e información dañina (verificada: https://rm.coe.int/information-disorder-toward-an-interdisciplinary-framework-for-researc/168076277c; consultada el 2026-12-27).
+- UNESCO, *Journalism, 'Fake News' & Disinformation*, 2018. Qué respalda: contexto y módulos de verificación para formación (ficha confirmada: https://doi.org/10.58338/vaxa8903; consultada el 2026-12-27; contenido no consultado; el registro abierto es el de la edición japonesa, de Ireton y Posetti; el original en inglés no se abrió).
+- Silverman, C. (ed.), *Verification Handbook*, European Journalism Centre. Qué respalda: procedimientos de rastreo de contenidos e imágenes (verificada: https://datajournalism.com/read/handbook/verification-1; consultada el 2026-12-27; índice del manual).
+- International Fact-Checking Network, Poynter Institute, *Code of Principles*. Qué respalda: transparencia de fuentes, método y correcciones (verificada: https://ifcncodeofprinciples.poynter.org/the-commitments; consultada el 2026-12-27).
+- International Federation of Library Associations and Institutions (IFLA), infografía sobre cómo detectar noticias falsas. Qué respalda: preguntas de primer filtro (ficha confirmada: https://repository.ifla.org/handle/20.500.14598/167; consultada el 2026-12-27; contenido no consultado; registro de «How to Spot Fake News», 2017; el contenido de la infografía no se leyó).
 
 ## Conexiones y siguiente paso
 

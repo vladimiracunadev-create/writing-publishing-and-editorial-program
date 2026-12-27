@@ -412,11 +412,11 @@ Sí, en muchos géneros es un recurso legítimo de ritmo y continuidad. Lo discu
 
 ## Fuentes
 
-- José Portolés, *Marcadores del discurso*, Ariel. Qué respalda: caracterización y clasificación de los marcadores. (sugerida, no consultada en esta versión)
-- María Antonia Martín Zorraquino y José Portolés, «Los marcadores del discurso», en Ignacio Bosque y Violeta Demonte (dirs.), *Gramática descriptiva de la lengua española*, Espasa, 1999. Qué respalda: tipología de referencia en español. (sugerida, no consultada en esta versión)
-- Real Academia Española y ASALE, *Ortografía de la lengua española*, 2010. Qué respalda: puntuación de incisos y conectores. (oficial)
-- Real Academia Española y ASALE, *Diccionario panhispánico de dudas*. Qué respalda: usos de «sino», «si no», «de ahí que» y otros. (oficial)
-- Real Academia Española y ASALE, *Nueva gramática de la lengua española*, 2009. Qué respalda: conjunciones y adverbios conectivos. (oficial)
+- José Portolés, *Marcadores del discurso*, Ariel. Qué respalda: caracterización y clasificación de los marcadores (ficha confirmada: https://openlibrary.org/works/OL2300476W; consultada el 2026-12-27; contenido no consultado).
+- María Antonia Martín Zorraquino y José Portolés, «Los marcadores del discurso», en Ignacio Bosque y Violeta Demonte (dirs.), *Gramática descriptiva de la lengua española*, Espasa, 1999. Qué respalda: tipología de referencia en español (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb377561291; consultada el 2026-12-27; contenido no consultado; la ficha es de la obra colectiva, no del capítulo).
+- Real Academia Española y ASALE, *Ortografía de la lengua española*, 2010. Qué respalda: puntuación de incisos y conectores (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-27; contenido no consultado; el uso de la coma en incisos se comprobó en https://www.rae.es/dpd/coma).
+- Real Academia Española y ASALE, *Diccionario panhispánico de dudas*. Qué respalda: usos de «sino» y «si no» (verificada: https://www.rae.es/dpd/sino; consultada el 2026-12-27).
+- Real Academia Española y ASALE, *Nueva gramática de la lengua española*, 2009. Qué respalda: conjunciones y adverbios conectivos (ficha confirmada: https://www.rae.es/obras-academicas/gramatica/nueva-gramatica/nueva-gramatica-de-la-lengua-espanola; consultada el 2026-12-27; contenido no consultado; la página describe la edición revisada de 2025, con partes de morfología y sintaxis).
 
 ## Conexiones y siguiente paso
 

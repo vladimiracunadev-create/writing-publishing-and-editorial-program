@@ -432,11 +432,11 @@ Si usas inteligencia artificial para generar un mapa, verifica que los tramos ex
 
 ## Fuentes
 
-- Meyer, B. J. F., *The Organization of Prose and Its Effects on Memory*, North-Holland. Qué respalda: la relación entre los patrones de organización y el recuerdo de lo leído (sugerida, no consultada en esta versión).
-- Adam, J.-M., *Les textes: types et prototypes*, Nathan. Qué respalda: la descripción de secuencias textuales y su combinación en un mismo texto (sugerida, no consultada en esta versión).
-- Solé, I., *Estrategias de lectura*, Graó. Qué respalda: el uso de la estructura del texto como estrategia de comprensión (sugerida, no consultada en esta versión).
-- Halliday, M. A. K. y Hasan, R., *Cohesion in English*, Longman. Qué respalda: el estudio de los recursos que enlazan las partes de un texto (sugerida, no consultada en esta versión).
-- Cassany, D., *La cocina de la escritura*, Anagrama. Qué respalda: la organización de párrafos, marcadores y señales al lector desde la escritura (sugerida, no consultada en esta versión).
+- Meyer, B. J. F., *The Organization of Prose and Its Effects on Memory*, North-Holland. Qué respalda: la relación entre los patrones de organización y el recuerdo de lo leído (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35405294p; consultada el 2026-12-27; contenido no consultado).
+- Adam, J.-M., *Les textes: types et prototypes*, Nathan. Qué respalda: la descripción de secuencias textuales y su combinación en un mismo texto (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb355575617; consultada el 2026-12-27; contenido no consultado).
+- Solé, I., *Estrategias de lectura*, Graó. Qué respalda: el uso de la estructura del texto como estrategia de comprensión (ficha confirmada: https://openlibrary.org/works/OL10284435W; consultada el 2026-12-27; contenido no consultado).
+- Halliday, M. A. K. y Hasan, R., *Cohesion in English*, Longman. Qué respalda: el estudio de los recursos que enlazan las partes de un texto (verificada: https://www.routledge.com/Cohesion-in-English/Halliday-Hasan/p/book/9780582550414; consultada el 2026-12-27; presentación e índice editorial).
+- Cassany, D., *La cocina de la escritura*, Anagrama. Qué respalda: la organización de párrafos, marcadores y señales al lector desde la escritura (ficha confirmada: https://openlibrary.org/works/OL3590968W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

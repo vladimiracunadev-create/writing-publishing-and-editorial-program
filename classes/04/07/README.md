@@ -392,11 +392,11 @@ Sí. Es la base de muchas medias verdades. «El autor ha publicado en varias edi
 
 ## Fuentes
 
-- H. P. Grice, «Logic and Conversation», 1975. Qué respalda: el principio de cooperación, las máximas, la implicatura y su cancelación. (sugerida, no consultada en esta versión)
-- H. P. Grice, *Studies in the Way of Words*, Harvard University Press, 1989. Qué respalda: reunión de sus trabajos sobre significado e implicatura. (sugerida, no consultada en esta versión)
-- Dan Sperber y Deirdre Wilson, *Relevance: Communication and Cognition*, 1986. Qué respalda: la teoría de la pertinencia y la relación entre efecto y esfuerzo. (sugerida, no consultada en esta versión)
-- Stephen C. Levinson, *Pragmatics*, Cambridge University Press, 1983. Qué respalda: presentación general de implicatura y presuposición. (sugerida, no consultada en esta versión)
-- M. Victoria Escandell Vidal, *Introducción a la pragmática*, Ariel. Qué respalda: exposición en español de estos conceptos. (sugerida, no consultada en esta versión)
+- H. P. Grice, «Logic and Conversation», 1975. Qué respalda: el principio de cooperación, las máximas, la implicatura y su cancelación (ficha confirmada: https://doi.org/10.1163/9789004368811_003; consultada el 2026-12-27; contenido no consultado).
+- H. P. Grice, *Studies in the Way of Words*, Harvard University Press, 1989. Qué respalda: reunión de sus trabajos sobre significado e implicatura (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35085777f; consultada el 2026-12-27; contenido no consultado).
+- Dan Sperber y Deirdre Wilson, *Relevance: Communication and Cognition*, 1986. Qué respalda: la teoría de la pertinencia y la relación entre efecto y esfuerzo (ficha confirmada: https://www.wiley.com/en-us/Relevance%3A+Communication+and+Cognition%2C+2nd+Edition-p-9780631198789; consultada el 2026-12-27; contenido no consultado; página de la 2.ª edición).
+- Stephen C. Levinson, *Pragmatics*, Cambridge University Press, 1983. Qué respalda: presentación general de implicatura y presuposición (verificada: https://doi.org/10.1017/CBO9780511813313; consultada el 2026-12-27; presentación editorial, que nombra deixis, implicatura y presuposición).
+- M. Victoria Escandell Vidal, *Introducción a la pragmática*, Ariel. Qué respalda: exposición en español de estos conceptos (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb356699062; consultada el 2026-12-27; contenido no consultado; la ficha corresponde a la edición de Anthropos, 1993).
 
 ## Conexiones y siguiente paso
 

@@ -395,10 +395,10 @@ Si usas inteligencia artificial para sugerir criterios, decide tú cuáles sirve
 
 ## Fuentes
 
-- Mortimer J. Adler y Charles Van Doren, *How to Read a Book*, Simon & Schuster. Qué respalda: la lectura de varias obras en torno a una misma cuestión. Estado: (sugerida, no consultada en esta versión).
-- Claudio Guillén, *Entre lo uno y lo diverso: introducción a la literatura comparada*, Crítica. Qué respalda: los fundamentos de la comparación literaria. Estado: (sugerida, no consultada en esta versión).
-- Daniel Cassany, *Tras las líneas*, Anagrama. Qué respalda: la lectura crítica atenta a lo que cada texto presupone. Estado: (sugerida, no consultada en esta versión).
-- Wayne C. Booth, *The Rhetoric of Fiction*, University of Chicago Press. Qué respalda: la relación entre punto de vista y efecto en narrativa. Estado: (sugerida, no consultada en esta versión).
+- Mortimer J. Adler y Charles Van Doren, *How to Read a Book*, Simon & Schuster. Qué respalda: la lectura de varias obras en torno a una misma cuestión (ficha confirmada: https://openlibrary.org/works/OL27739278W; consultada el 2026-12-27; contenido no consultado).
+- Claudio Guillén, *Entre lo uno y lo diverso: introducción a la literatura comparada*, Crítica. Qué respalda: los fundamentos de la comparación literaria (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb348882086; consultada el 2026-12-27; contenido no consultado).
+- Daniel Cassany, *Tras las líneas*, Anagrama. Qué respalda: la lectura crítica atenta a lo que cada texto presupone (ficha confirmada: https://openlibrary.org/works/OL3590972W; consultada el 2026-12-27; contenido no consultado).
+- Wayne C. Booth, *The Rhetoric of Fiction*, University of Chicago Press. Qué respalda: la relación entre punto de vista y efecto en narrativa (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb348991416; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

@@ -437,11 +437,11 @@ Una herramienta de inteligencia artificial puede clasificar argumentos con soltu
 
 ## Fuentes
 
-- Weston, A., *Las claves de la argumentación*, Ariel. Qué respalda: las preguntas de control para argumentos por ejemplos, analogía, autoridad y causas (sugerida, no consultada en esta versión).
-- Perelman, C. y Olbrechts-Tyteca, L., *Tratado de la argumentación*, Gredos. Qué respalda: la relación entre argumentación, público y valores (sugerida, no consultada en esta versión).
-- Toulmin, S. E., *The Uses of Argument*, Cambridge University Press. Qué respalda: el papel de datos, garantías y matizadores en una conclusión (sugerida, no consultada en esta versión).
-- Walton, D. N., *Appeal to Expert Opinion: Arguments from Authority*, Pennsylvania State University Press. Qué respalda: las condiciones para evaluar el recurso a especialistas (sugerida, no consultada en esta versión).
-- Aristóteles, *Retórica*, edición de Gredos. Qué respalda: la distinción clásica entre persuadir por el carácter, la emoción y el razonamiento (sugerida, no consultada en esta versión).
+- Weston, A., *Las claves de la argumentación*, Ariel. Qué respalda: las preguntas de control para argumentos por ejemplos, analogía, autoridad y causas (ficha confirmada: https://openlibrary.org/works/OL2590185W; consultada el 2026-12-27; contenido no consultado).
+- Perelman, C. y Olbrechts-Tyteca, L., *Tratado de la argumentación*, Gredos. Qué respalda: la relación entre argumentación, público y valores (ficha confirmada: https://openlibrary.org/works/OL34886303W; consultada el 2026-12-27; contenido no consultado).
+- Toulmin, S. E., *The Uses of Argument*, Cambridge University Press. Qué respalda: el papel de datos, garantías y matizadores en una conclusión (verificada: https://doi.org/10.1017/CBO9780511840005; consultada el 2026-12-27; presentación editorial: justificación racional de las afirmaciones).
+- Walton, D. N., *Appeal to Expert Opinion: Arguments from Authority*, Pennsylvania State University Press. Qué respalda: las condiciones para evaluar el recurso a especialistas (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb369879535; consultada el 2026-12-27; contenido no consultado).
+- Aristóteles, *Retórica*, edición de Gredos. Qué respalda: la distinción clásica entre persuadir por el carácter, la emoción y el razonamiento (verificada: https://classics.mit.edu/Aristotle/rhetoric.1.i.html; consultada el 2026-12-27; en traducción inglesa, no en la edición de Gredos).
 
 ## Conexiones y siguiente paso
 

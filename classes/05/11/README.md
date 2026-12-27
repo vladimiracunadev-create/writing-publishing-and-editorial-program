@@ -422,12 +422,12 @@ Las hojas de ventas pueden contener datos comerciales reservados y datos persona
 
 ## Fuentes
 
-- Cairo, A., *The Functional Art*, New Riders. Qué respalda: la relación entre forma gráfica y tarea de lectura (sugerida, no consultada en esta versión).
-- Cairo, A., *How Charts Lie*, W. W. Norton, 2019. Qué respalda: ejes, ventanas y conclusiones que un gráfico no autoriza (sugerida, no consultada en esta versión).
-- Huff, D., *How to Lie with Statistics*, 1954. Qué respalda: la tradición de análisis de promedios y gráficos engañosos (sugerida, no consultada en esta versión).
-- Tufte, E. R., *The Visual Display of Quantitative Information*, Graphics Press. Qué respalda: proporción entre representación y cantidad (sugerida, no consultada en esta versión).
-- Spiegelhalter, D., *The Art of Statistics*, Pelican. Qué respalda: incertidumbre, muestras y causalidad (sugerida, no consultada en esta versión).
-- W3C Web Accessibility Initiative, tutorial sobre imágenes (https://www.w3.org/WAI/tutorials/images/). Qué respalda: texto alternativo para imágenes complejas como gráficos (oficial).
+- Cairo, A., *The Functional Art*, New Riders. Qué respalda: la relación entre forma gráfica y tarea de lectura (ficha confirmada: https://openlibrary.org/works/OL17504089W; consultada el 2026-12-27; contenido no consultado).
+- Cairo, A., *How Charts Lie*, W. W. Norton, 2019. Qué respalda: ejes, ventanas y conclusiones que un gráfico no autoriza (ficha confirmada: https://wwnorton.com/books/9781324001560; consultada el 2026-12-27; contenido no consultado).
+- Huff, D., *How to Lie with Statistics*, 1954. Qué respalda: la tradición de análisis de promedios y gráficos engañosos (ficha confirmada: https://openlibrary.org/works/OL2975846W; consultada el 2026-12-27; contenido no consultado).
+- Tufte, E. R., *The Visual Display of Quantitative Information*, Graphics Press. Qué respalda: proporción entre representación y cantidad (verificada: https://www.edwardtufte.com/book/the-visual-display-of-quantitative-information/; consultada el 2026-12-27; presentación del autor, que incluye la detección del engaño gráfico).
+- Spiegelhalter, D., *The Art of Statistics*, Pelican. Qué respalda: incertidumbre, muestras y causalidad (ficha confirmada: https://openlibrary.org/works/OL20659633W; consultada el 2026-12-27; contenido no consultado).
+- W3C Web Accessibility Initiative, tutorial sobre imágenes (https://www.w3.org/WAI/tutorials/images/). Qué respalda: texto alternativo para imágenes complejas como gráficos (verificada: https://www.w3.org/WAI/tutorials/images/; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

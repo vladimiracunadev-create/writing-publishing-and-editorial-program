@@ -423,11 +423,11 @@ Uno basta. Si necesitas dos para un párrafo, esa es la señal que buscabas.
 
 ## Fuentes
 
-- M. A. K. Halliday y Ruqaiya Hasan, *Cohesion in English*, Longman, 1976. Qué respalda: los mecanismos de cohesión. (sugerida, no consultada en esta versión)
-- Robert de Beaugrande y Wolfgang Dressler, *Introduction to Text Linguistics*, Longman, 1981. Qué respalda: coherencia, cohesión y otros criterios de textualidad. (sugerida, no consultada en esta versión)
-- Teun A. van Dijk, *La ciencia del texto*, Paidós. Qué respalda: la noción de macroestructura. (sugerida, no consultada en esta versión)
-- Helena Calsamiglia y Amparo Tusón, *Las cosas del decir. Manual de análisis del discurso*, Ariel. Qué respalda: exposición en español de textualidad y progresión. (sugerida, no consultada en esta versión)
-- Real Academia Española y ASALE, *Nueva gramática de la lengua española*, 2009. Qué respalda: elipsis, concordancia y referencia. (oficial)
+- M. A. K. Halliday y Ruqaiya Hasan, *Cohesion in English*, Longman, 1976. Qué respalda: los mecanismos de cohesión (verificada: https://www.routledge.com/Cohesion-in-English/Halliday-Hasan/p/book/9780582550414; consultada el 2026-12-27; presentación e índice editorial).
+- Robert de Beaugrande y Wolfgang Dressler, *Introduction to Text Linguistics*, Longman, 1981. Qué respalda: coherencia, cohesión y otros criterios de textualidad (verificada: https://www.routledge.com/Introduction-to-Text-Linguistics/De-Beaugrande-Dressler/p/book/9780582554856; consultada el 2026-12-27; índice editorial).
+- Teun A. van Dijk, *La ciencia del texto*, Paidós. Qué respalda: la noción de macroestructura (ficha confirmada: https://openlibrary.org/works/OL9054667W; consultada el 2026-12-27; contenido no consultado).
+- Helena Calsamiglia y Amparo Tusón, *Las cosas del decir. Manual de análisis del discurso*, Ariel. Qué respalda: exposición en español de textualidad y progresión (ficha confirmada: https://openlibrary.org/works/OL944178W; consultada el 2026-12-27; contenido no consultado).
+- Real Academia Española y ASALE, *Nueva gramática de la lengua española*, 2009. Qué respalda: elipsis, concordancia y referencia (ficha confirmada: https://www.rae.es/obras-academicas/gramatica/nueva-gramatica/nueva-gramatica-de-la-lengua-espanola; consultada el 2026-12-27; contenido no consultado; la página describe la edición revisada de 2025, con partes de morfología y sintaxis).
 
 ## Conexiones y siguiente paso
 

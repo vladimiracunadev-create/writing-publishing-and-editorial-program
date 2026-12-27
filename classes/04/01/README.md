@@ -410,12 +410,12 @@ No. Usa el análisis cuando algo te haga dudar, cuando el texto tenga consecuenc
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, edición en línea. **Qué respalda:** los valores establecidos de las palabras y sus marcas de uso; verificar la versión consultada. (oficial)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española*, 2009-2011. **Qué respalda:** el funcionamiento de las expresiones referenciales, los determinantes y los pronombres. (oficial)
-- Gottlob Frege, «Über Sinn und Bedeutung», 1892. **Qué respalda:** la distinción entre sentido y referencia y el ejemplo astronómico. (sugerida, no consultada en esta versión)
-- C. K. Ogden e I. A. Richards, *The Meaning of Meaning*, 1923. **Qué respalda:** la representación de la relación entre símbolo, pensamiento y referente. (sugerida, no consultada en esta versión)
-- John Lyons, *Semantics*, Cambridge University Press, 1977. **Qué respalda:** las distinciones entre significado, sentido, denotación y referencia, y sus diferentes usos terminológicos. (sugerida, no consultada en esta versión)
-- M. Victoria Escandell Vidal, *Introducción a la pragmática*, Ariel. **Qué respalda:** el papel del contexto en la interpretación de enunciados. (sugerida, no consultada en esta versión)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, edición en línea. **Qué respalda:** los valores establecidos de las palabras y sus marcas de uso; verificar la versión consultada (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb44270516k; consultada el 2026-12-27; contenido no consultado; la ficha corresponde a la 23.ª edición, 2014).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española*, 2009-2011. **Qué respalda:** el funcionamiento de las expresiones referenciales, los determinantes y los pronombres (ficha confirmada: https://www.rae.es/obras-academicas/gramatica/nueva-gramatica/nueva-gramatica-de-la-lengua-espanola; consultada el 2026-12-27; contenido no consultado; la página describe la edición revisada de 2025, con partes de morfología y sintaxis).
+- Gottlob Frege, «Über Sinn und Bedeutung», 1892. **Qué respalda:** la distinción entre sentido y referencia y el ejemplo astronómico (verificada: https://en.wikisource.org/wiki/On_Sense_and_Reference; consultada el 2026-12-27; traducción inglesa de Max Black).
+- C. K. Ogden e I. A. Richards, *The Meaning of Meaning*, 1923. **Qué respalda:** la representación de la relación entre símbolo, pensamiento y referente (verificada: https://archive.org/details/meaningofmeaning0000ckog_g6o4; consultada el 2026-12-27).
+- John Lyons, *Semantics*, Cambridge University Press, 1977. **Qué respalda:** las distinciones entre significado, sentido, denotación y referencia, y sus diferentes usos terminológicos (verificada: https://doi.org/10.1017/CBO9781139165693; consultada el 2026-12-27; presentación y reseña editorial del volumen 1).
+- M. Victoria Escandell Vidal, *Introducción a la pragmática*, Ariel. **Qué respalda:** el papel del contexto en la interpretación de enunciados (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb356699062; consultada el 2026-12-27; contenido no consultado; la ficha corresponde a la edición de Anthropos, 1993).
 
 ## Conexiones y siguiente paso
 

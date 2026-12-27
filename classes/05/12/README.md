@@ -416,12 +416,12 @@ Muestra imágenes ajenas solo en la medida que lo permitan la licencia o las exc
 
 ## Fuentes
 
-- Berger, J., *Ways of Seeing* (en español, *Modos de ver*). Qué respalda: la mirada como algo situado y la relación entre imágenes y palabras (sugerida, no consultada en esta versión).
-- Dondis, D. A., *A Primer of Visual Literacy* (en español, *La sintaxis de la imagen*). Qué respalda: elementos de composición, contraste y equilibrio (sugerida, no consultada en esta versión).
-- Kress, G. y van Leeuwen, T., *Reading Images: The Grammar of Visual Design*, Routledge. Qué respalda: un marco para analizar composición y representación (sugerida, no consultada en esta versión).
-- Barthes, R., «Rhétorique de l'image», *Communications*, 1964. Qué respalda: la relación entre imagen, texto y connotación (sugerida, no consultada en esta versión).
-- McCloud, S., *Understanding Comics*. Qué respalda: los modos de combinar palabra e imagen (sugerida, no consultada en esta versión).
-- W3C Web Accessibility Initiative, tutorial sobre imágenes (https://www.w3.org/WAI/tutorials/images/). Qué respalda: texto alternativo según la función de la imagen (oficial).
+- Berger, J., *Ways of Seeing* (en español, *Modos de ver*). Qué respalda: la mirada como algo situado y la relación entre imágenes y palabras (ficha confirmada: https://openlibrary.org/works/OL1980231W; consultada el 2026-12-27; contenido no consultado).
+- Dondis, D. A., *A Primer of Visual Literacy* (en español, *La sintaxis de la imagen*). Qué respalda: elementos de composición, contraste y equilibrio (ficha confirmada: https://openlibrary.org/works/OL25089470W; consultada el 2026-12-27; contenido no consultado).
+- Kress, G. y van Leeuwen, T., *Reading Images: The Grammar of Visual Design*, Routledge. Qué respalda: un marco para analizar composición y representación (verificada: https://www.routledge.com/Reading-Images-The-Grammar-of-Visual-Design/Kress-vanLeeuwen/p/book/9780415672573; consultada el 2026-12-27; presentación e índice editorial de la 3.ª edición).
+- Barthes, R., «Rhétorique de l'image», *Communications*, 1964. Qué respalda: la relación entre imagen, texto y connotación (ficha confirmada: https://www.persee.fr/doc/comm_0588-8018_1964_num_4_1_1027; consultada el 2026-12-27; contenido no consultado).
+- McCloud, S., *Understanding Comics*. Qué respalda: los modos de combinar palabra e imagen (ficha confirmada: https://openlibrary.org/works/OL276032W; consultada el 2026-12-27; contenido no consultado).
+- W3C Web Accessibility Initiative, tutorial sobre imágenes (https://www.w3.org/WAI/tutorials/images/). Qué respalda: texto alternativo según la función de la imagen (verificada: https://www.w3.org/WAI/tutorials/images/; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

@@ -377,11 +377,11 @@ Sobre ética: al valorar el testimonio de una persona, como el dueño de la libr
 
 ## Fuentes
 
-- Adler, M. J. y Van Doren, C., *How to Read a Book*, edición revisada, Simon & Schuster. Qué respalda: la distinción de niveles de lectura y la idea de comprender antes de criticar (sugerida, no consultada en esta versión).
-- Kintsch, W., *Comprehension: A Paradigm for Cognition*, Cambridge University Press. Qué respalda: el papel del conocimiento previo y de las inferencias en la comprensión (sugerida, no consultada en esta versión).
-- Cassany, D., *Tras las líneas: sobre la lectura contemporánea*, Anagrama. Qué respalda: la lectura crítica y la diferencia entre leer las líneas, entre líneas y tras ellas (sugerida, no consultada en esta versión).
-- Solé, I., *Estrategias de lectura*, Graó. Qué respalda: las estrategias didácticas de comprensión y la formulación de preguntas (sugerida, no consultada en esta versión).
-- OCDE, marcos de evaluación de la competencia lectora del programa PISA. Qué respalda: una forma distinta de graduar procesos de lectura, desde localizar hasta evaluar y reflexionar (sugerida, no consultada en esta versión).
+- Adler, M. J. y Van Doren, C., *How to Read a Book*, edición revisada, Simon & Schuster. Qué respalda: la distinción de niveles de lectura y la idea de comprender antes de criticar (ficha confirmada: https://openlibrary.org/works/OL27739278W; consultada el 2026-12-27; contenido no consultado).
+- Kintsch, W., *Comprehension: A Paradigm for Cognition*, Cambridge University Press. Qué respalda: el papel del conocimiento previo y de las inferencias en la comprensión (ficha confirmada: https://openlibrary.org/works/OL2691723W; consultada el 2026-12-27; contenido no consultado).
+- Cassany, D., *Tras las líneas: sobre la lectura contemporánea*, Anagrama. Qué respalda: la lectura crítica y la diferencia entre leer las líneas, entre líneas y tras ellas (ficha confirmada: https://openlibrary.org/works/OL3590972W; consultada el 2026-12-27; contenido no consultado).
+- Solé, I., *Estrategias de lectura*, Graó. Qué respalda: las estrategias didácticas de comprensión y la formulación de preguntas (ficha confirmada: https://openlibrary.org/works/OL10284435W; consultada el 2026-12-27; contenido no consultado).
+- OCDE, marcos de evaluación de la competencia lectora del programa PISA. Qué respalda: una forma distinta de graduar procesos de lectura, desde localizar hasta evaluar y reflexionar (ficha confirmada: https://doi.org/10.1787/b25efab8-en; consultada el 2026-12-27; contenido no consultado; registro del marco de evaluación PISA 2018; el sitio de la OCDE rechazó el acceso).
 
 ## Conexiones y siguiente paso
 

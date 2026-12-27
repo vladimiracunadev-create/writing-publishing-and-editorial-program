@@ -441,12 +441,12 @@ En accesibilidad, si marcas un texto con colores, añade una segunda señal, com
 
 ## Fuentes
 
-- Cassany, D., *Tras las líneas: sobre la lectura contemporánea*, Anagrama. Qué respalda: la lectura crítica como atención al lugar desde el que se escribe (sugerida, no consultada en esta versión).
-- Entman, R. M., «Framing: Toward Clarification of a Fractured Paradigm», *Journal of Communication*, 1993. Qué respalda: el concepto de encuadre como selección y relieve (sugerida, no consultada en esta versión).
-- Nickerson, R. S., «Confirmation Bias: A Ubiquitous Phenomenon in Many Guises», *Review of General Psychology*, 1998. Qué respalda: la descripción del sesgo de confirmación (sugerida, no consultada en esta versión).
-- van Dijk, T. A., *Ideology: A Multidisciplinary Approach*, Sage. Qué respalda: la relación entre posiciones sociales y decisiones del discurso (sugerida, no consultada en esta versión).
-- Kahneman, D., *Thinking, Fast and Slow* (en español, *Pensar rápido, pensar despacio*). Qué respalda: contexto sobre atajos de juicio y efectos de presentación (sugerida, no consultada en esta versión).
-- Real Academia Española, *Diccionario de la lengua española*. Qué respalda: consulta de acepciones y marcas de uso al examinar el léxico (sugerida, no consultada en esta versión).
+- Cassany, D., *Tras las líneas: sobre la lectura contemporánea*, Anagrama. Qué respalda: la lectura crítica como atención al lugar desde el que se escribe (ficha confirmada: https://openlibrary.org/works/OL3590972W; consultada el 2026-12-27; contenido no consultado).
+- Entman, R. M., «Framing: Toward Clarification of a Fractured Paradigm», *Journal of Communication*, 1993. Qué respalda: el concepto de encuadre como selección y relieve (ficha confirmada: https://doi.org/10.1111/j.1460-2466.1993.tb01304.x; consultada el 2026-12-27; contenido no consultado).
+- Nickerson, R. S., «Confirmation Bias: A Ubiquitous Phenomenon in Many Guises», *Review of General Psychology*, 1998. Qué respalda: la descripción del sesgo de confirmación (verificada: https://api.crossref.org/works/10.1037/1089-2680.2.2.175; consultada el 2026-12-27; resumen del artículo).
+- van Dijk, T. A., *Ideology: A Multidisciplinary Approach*, Sage. Qué respalda: la relación entre posiciones sociales y decisiones del discurso (ficha confirmada: https://openlibrary.org/works/OL8419616W; consultada el 2026-12-27; contenido no consultado).
+- Kahneman, D., *Thinking, Fast and Slow* (en español, *Pensar rápido, pensar despacio*). Qué respalda: contexto sobre atajos de juicio y efectos de presentación (ficha confirmada: https://openlibrary.org/works/OL15992072W; consultada el 2026-12-27; contenido no consultado).
+- Real Academia Española, *Diccionario de la lengua española*. Qué respalda: consulta de acepciones y marcas de uso al examinar el léxico (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb44270516k; consultada el 2026-12-27; contenido no consultado; la ficha corresponde a la 23.ª edición, 2014).
 
 ## Conexiones y siguiente paso
 

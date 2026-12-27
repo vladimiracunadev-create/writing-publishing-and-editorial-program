@@ -413,11 +413,11 @@ Si una herramienta de inteligencia artificial te propone la tesis, contrástala 
 
 ## Fuentes
 
-- Weston, A., *A Rulebook for Arguments*, Hackett (en español, *Las claves de la argumentación*, Ariel). Qué respalda: la distinción entre premisas y conclusión y la forma de reconstruir argumentos (sugerida, no consultada en esta versión).
-- Toulmin, S. E., *The Uses of Argument*, Cambridge University Press. Qué respalda: un modelo más detallado de las relaciones entre afirmación, datos y garantía (sugerida, no consultada en esta versión).
-- van Dijk, T. A., *Macrostructures*, Lawrence Erlbaum. Qué respalda: las operaciones de supresión y generalización para obtener la idea global de un texto (sugerida, no consultada en esta versión).
-- Perelman, C. y Olbrechts-Tyteca, L., *Tratado de la argumentación*, Gredos. Qué respalda: la argumentación como búsqueda de adhesión y los tipos de razones (sugerida, no consultada en esta versión).
-- Cassany, D., *Tras las líneas: sobre la lectura contemporánea*, Anagrama. Qué respalda: la identificación de propósito y postura al leer (sugerida, no consultada en esta versión).
+- Weston, A., *A Rulebook for Arguments*, Hackett (en español, *Las claves de la argumentación*, Ariel). Qué respalda: la distinción entre premisas y conclusión y la forma de reconstruir argumentos (ficha confirmada: https://openlibrary.org/works/OL2590191W; consultada el 2026-12-27; contenido no consultado).
+- Toulmin, S. E., *The Uses of Argument*, Cambridge University Press. Qué respalda: un modelo más detallado de las relaciones entre afirmación, datos y garantía (verificada: https://doi.org/10.1017/CBO9780511840005; consultada el 2026-12-27; presentación editorial: justificación racional de las afirmaciones).
+- van Dijk, T. A., *Macrostructures*, Lawrence Erlbaum. Qué respalda: las operaciones de supresión y generalización para obtener la idea global de un texto (ficha confirmada: https://openlibrary.org/works/OL2143035W; consultada el 2026-12-27; contenido no consultado).
+- Perelman, C. y Olbrechts-Tyteca, L., *Tratado de la argumentación*, Gredos. Qué respalda: la argumentación como búsqueda de adhesión y los tipos de razones (ficha confirmada: https://openlibrary.org/works/OL34886303W; consultada el 2026-12-27; contenido no consultado).
+- Cassany, D., *Tras las líneas: sobre la lectura contemporánea*, Anagrama. Qué respalda: la identificación de propósito y postura al leer (ficha confirmada: https://openlibrary.org/works/OL3590972W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

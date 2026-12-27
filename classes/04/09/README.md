@@ -415,11 +415,11 @@ Las fórmulas de tratamiento y de género gramatical plantean decisiones en las 
 
 ## Fuentes
 
-- Penelope Brown y Stephen C. Levinson, *Politeness: Some Universals in Language Usage*, Cambridge University Press, 1987. Qué respalda: imagen positiva y negativa, actos que la amenazan y estrategias. (sugerida, no consultada en esta versión)
-- Geoffrey Leech, *Principles of Pragmatics*, Longman, 1983. Qué respalda: un enfoque alternativo de la cortesía. (sugerida, no consultada en esta versión)
-- Antonio Briz, *El español coloquial en la conversación*, Ariel, 1998. Qué respalda: rasgos del registro coloquial y la atenuación. (sugerida, no consultada en esta versión)
-- Real Academia Española y ASALE, *Nueva gramática de la lengua española*, 2009. Qué respalda: formas de tratamiento y voseo. (oficial)
-- Real Academia Española y ASALE, *Diccionario panhispánico de dudas*. Qué respalda: usos y variación entre países. (oficial)
+- Penelope Brown y Stephen C. Levinson, *Politeness: Some Universals in Language Usage*, Cambridge University Press, 1987. Qué respalda: imagen positiva y negativa, actos que la amenazan y estrategias (ficha confirmada: https://doi.org/10.1017/CBO9780511813085; consultada el 2026-12-27; contenido no consultado).
+- Geoffrey Leech, *Principles of Pragmatics*, Longman, 1983. Qué respalda: un enfoque alternativo de la cortesía (verificada: https://www.routledge.com/Principles-of-Pragmatics/Leech/p/book/9780582551107; consultada el 2026-12-27; presentación e índice editorial).
+- Antonio Briz, *El español coloquial en la conversación*, Ariel, 1998. Qué respalda: rasgos del registro coloquial y la atenuación (ficha confirmada: https://openlibrary.org/works/OL2193016W; consultada el 2026-12-27; contenido no consultado).
+- Real Academia Española y ASALE, *Nueva gramática de la lengua española*, 2009. Qué respalda: formas de tratamiento y voseo (ficha confirmada: https://www.rae.es/obras-academicas/gramatica/nueva-gramatica/nueva-gramatica-de-la-lengua-espanola; consultada el 2026-12-27; contenido no consultado; la página describe la edición revisada de 2025, con partes de morfología y sintaxis).
+- Real Academia Española y ASALE, *Diccionario panhispánico de dudas*. Qué respalda: usos y variación entre países (verificada: https://www.rae.es/dpd/voseo; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

@@ -452,11 +452,11 @@ Vuelve al texto. Si puedes señalar evidencia y la razón se sostiene, puntúala
 
 ## Fuentes
 
-- Cassany, D., *Tras las líneas: sobre la lectura contemporánea*, Anagrama. Respalda la lectura crítica como comprensión de intención y posicionamiento (sugerida, no consultada en esta versión).
-- Weston, A., *Las claves de la argumentación*, Ariel. Respalda la reconstrucción de argumentos y la identificación de fallos (sugerida, no consultada en esta versión).
-- Organización para la Cooperación y el Desarrollo Económicos (OCDE), marco de competencia lectora del programa PISA. Respalda la distinción entre localizar, comprender y evaluar (sugerida, no consultada en esta versión).
-- Wiggins, G. y McTighe, J., *Understanding by Design*. Respalda evaluar desempeños con criterios explícitos (sugerida, no consultada en esta versión).
-- Brown, P. C., Roediger, H. L. y McDaniel, M. A., *Make It Stick*, Harvard University Press. Respalda la práctica de recuperación frente a la relectura (sugerida, no consultada en esta versión).
+- Cassany, D., *Tras las líneas: sobre la lectura contemporánea*, Anagrama. Respalda la lectura crítica como comprensión de intención y posicionamiento (ficha confirmada: https://openlibrary.org/works/OL3590972W; consultada el 2026-12-27; contenido no consultado).
+- Weston, A., *Las claves de la argumentación*, Ariel. Respalda la reconstrucción de argumentos y la identificación de fallos (ficha confirmada: https://openlibrary.org/works/OL2590185W; consultada el 2026-12-27; contenido no consultado).
+- Organización para la Cooperación y el Desarrollo Económicos (OCDE), marco de competencia lectora del programa PISA. Respalda la distinción entre localizar, comprender y evaluar (ficha confirmada: https://doi.org/10.1787/b25efab8-en; consultada el 2026-12-27; contenido no consultado; registro del marco de evaluación PISA 2018; el sitio de la OCDE rechazó el acceso).
+- Wiggins, G. y McTighe, J., *Understanding by Design*. Respalda evaluar desempeños con criterios explícitos (verificada: https://www.ascd.org/books/understanding-by-design-expanded-2nd-edition; consultada el 2026-12-27; presentación editorial: diseño hacia atrás y comprobación de la comprensión).
+- Brown, P. C., Roediger, H. L. y McDaniel, M. A., *Make It Stick*, Harvard University Press. Respalda la práctica de recuperación frente a la relectura (ficha confirmada: https://openlibrary.org/works/OL17879515W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

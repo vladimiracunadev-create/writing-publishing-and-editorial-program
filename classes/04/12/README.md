@@ -395,11 +395,11 @@ En lengua coloquial aparece («ellos han vuelto a subir el precio») para señal
 
 ## Fuentes
 
-- Karl Bühler, *Teoría del lenguaje* (original *Sprachtheorie*, 1934). Qué respalda: la organización de la deixis desde quien habla. (sugerida, no consultada en esta versión)
-- Stephen C. Levinson, *Pragmatics*, Cambridge University Press, 1983. Qué respalda: los tipos de deixis. (sugerida, no consultada en esta versión)
-- Real Academia Española y ASALE, *Nueva gramática de la lengua española*, 2009. Qué respalda: pronombres, posesivos, demostrativos y sujeto omitido. (oficial)
-- Real Academia Española y ASALE, *Diccionario panhispánico de dudas*. Qué respalda: el uso de «el mismo» y otras formas. (oficial)
-- Real Academia Española y ASALE, *Ortografía de la lengua española*, 2010. Qué respalda: la recomendación sobre la tilde de los demostrativos. (oficial)
+- Karl Bühler, *Teoría del lenguaje* (original *Sprachtheorie*, 1934). Qué respalda: la organización de la deixis desde quien habla (ficha confirmada: https://openlibrary.org/works/OL10346301W; consultada el 2026-12-27; contenido no consultado).
+- Stephen C. Levinson, *Pragmatics*, Cambridge University Press, 1983. Qué respalda: los tipos de deixis (verificada: https://doi.org/10.1017/CBO9780511813313; consultada el 2026-12-27; presentación editorial, que nombra deixis, implicatura y presuposición).
+- Real Academia Española y ASALE, *Nueva gramática de la lengua española*, 2009. Qué respalda: pronombres, posesivos, demostrativos y sujeto omitido (ficha confirmada: https://www.rae.es/obras-academicas/gramatica/nueva-gramatica/nueva-gramatica-de-la-lengua-espanola; consultada el 2026-12-27; contenido no consultado; la página describe la edición revisada de 2025, con partes de morfología y sintaxis).
+- Real Academia Española y ASALE, *Diccionario panhispánico de dudas*. Qué respalda: el uso de «el mismo» y otras formas (verificada: https://www.rae.es/dpd/mismo; consultada el 2026-12-27).
+- Real Academia Española y ASALE, *Ortografía de la lengua española*, 2010. Qué respalda: la recomendación sobre la tilde de los demostrativos (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-27; contenido no consultado; la falta de justificación de la tilde en los demostrativos se comprobó en https://www.rae.es/dpd/tilde).
 
 ## Conexiones y siguiente paso
 

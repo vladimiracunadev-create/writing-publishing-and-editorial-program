@@ -415,11 +415,11 @@ Existen servicios profesionales de lectura y valoración. Si lo ofreces, define 
 
 ## Fuentes
 
-- Cassany, D., *Tras las líneas: sobre la lectura contemporánea*, Anagrama. Respalda la lectura crítica que atiende a intención y posicionamiento (sugerida, no consultada en esta versión).
-- Adler, M. J. y Van Doren, C., *How to Read a Book*. Respalda la separación entre comprender el conjunto y juzgarlo (sugerida, no consultada en esta versión).
-- Browne, R. y King, D., *Self-Editing for Fiction Writers*. Respalda la revisión de punto de vista, diálogo y proporción (sugerida, no consultada en esta versión).
-- Norton, S., *Developmental Editing*, University of Chicago Press. Respalda la edición de desarrollo basada en estructura y prioridades, con foco en no ficción (sugerida, no consultada en esta versión).
-- Lukeman, N., *The First Five Pages*. Respalda la observación de que el acabado del comienzo condiciona la lectura profesional (sugerida, no consultada en esta versión).
+- Cassany, D., *Tras las líneas: sobre la lectura contemporánea*, Anagrama. Respalda la lectura crítica que atiende a intención y posicionamiento (ficha confirmada: https://openlibrary.org/works/OL3590972W; consultada el 2026-12-27; contenido no consultado).
+- Adler, M. J. y Van Doren, C., *How to Read a Book*. Respalda la separación entre comprender el conjunto y juzgarlo (ficha confirmada: https://openlibrary.org/works/OL27739278W; consultada el 2026-12-27; contenido no consultado).
+- Browne, R. y King, D., *Self-Editing for Fiction Writers*. Respalda la revisión de punto de vista, diálogo y proporción (ficha confirmada: https://archive.org/details/selfeditingforfi0000brow; consultada el 2026-12-27; contenido no consultado).
+- Norton, S., *Developmental Editing*, University of Chicago Press. Respalda la edición de desarrollo basada en estructura y prioridades, con foco en no ficción (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42057541f; consultada el 2026-12-27; contenido no consultado).
+- Lukeman, N., *The First Five Pages*. Respalda la observación de que el acabado del comienzo condiciona la lectura profesional (ficha confirmada: https://openlibrary.org/works/OL55989W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

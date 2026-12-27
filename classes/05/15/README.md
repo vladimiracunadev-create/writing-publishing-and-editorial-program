@@ -396,10 +396,10 @@ Las herramientas de inteligencia artificial pueden producir resúmenes fluidos c
 
 ## Fuentes
 
-- Walter Kintsch y Teun A. van Dijk, «Toward a model of text comprehension and production», *Psychological Review*, 1978. Qué respalda: las operaciones de supresión, generalización y construcción al resumir. Estado: (sugerida, no consultada en esta versión).
-- ISO 214, *Documentation. Abstracts for publications and documentation*, edición vigente. Qué respalda: la idea de que un resumen documental debe ser fiel y autónomo. Estado: (sugerida, no consultada en esta versión).
-- Daniel Cassany, *La cocina de la escritura*, Anagrama. Qué respalda: la reescritura y la claridad en textos breves. Estado: (sugerida, no consultada en esta versión).
-- Estrella Montolío (dir.), *Manual práctico de escritura académica*, Ariel. Qué respalda: la construcción de resúmenes y síntesis en contextos académicos. Estado: (sugerida, no consultada en esta versión).
+- Walter Kintsch y Teun A. van Dijk, «Toward a model of text comprehension and production», *Psychological Review*, 1978. Qué respalda: las operaciones de supresión, generalización y construcción al resumir (ficha confirmada: https://doi.org/10.1037/0033-295x.85.5.363; consultada el 2026-12-27; contenido no consultado).
+- ISO 214, *Documentation. Abstracts for publications and documentation*, edición vigente. Qué respalda: la idea de que un resumen documental debe ser fiel y autónomo (verificada: https://www.boutique.afnor.org/en-gb/standard/iso-2141976/documentation-abstracts-for-publications-and-documentation/xs000332/104693; consultada el 2026-12-27; presentación de la norma, ISO 214:1976).
+- Daniel Cassany, *La cocina de la escritura*, Anagrama. Qué respalda: la reescritura y la claridad en textos breves (ficha confirmada: https://openlibrary.org/works/OL3590968W; consultada el 2026-12-27; contenido no consultado).
+- Estrella Montolío (dir.), *Manual práctico de escritura académica*, Ariel. Qué respalda: la construcción de resúmenes y síntesis en contextos académicos (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb40176346p; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

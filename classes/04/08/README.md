@@ -394,11 +394,11 @@ No es una emisión, pero en ciertas circunstancias puede contar como una acción
 
 ## Fuentes
 
-- J. L. Austin, *Cómo hacer cosas con palabras* (original *How to Do Things with Words*), 1962. Qué respalda: realizativos, locución, ilocución, perlocución e infortunios. (sugerida, no consultada en esta versión)
-- John R. Searle, *Speech Acts: An Essay in the Philosophy of Language*, Cambridge University Press, 1969. Qué respalda: condiciones de los actos ilocutivos. (sugerida, no consultada en esta versión)
-- John R. Searle, *Expression and Meaning*, Cambridge University Press, 1979. Qué respalda: clasificación de actos y actos indirectos. (sugerida, no consultada en esta versión)
-- M. Victoria Escandell Vidal, *Introducción a la pragmática*, Ariel. Qué respalda: exposición en español. (sugerida, no consultada en esta versión)
-- Real Academia Española y ASALE, *Nueva gramática de la lengua española*, 2009. Qué respalda: modalidades oracionales y sus valores. (oficial)
+- J. L. Austin, *Cómo hacer cosas con palabras* (original *How to Do Things with Words*), 1962. Qué respalda: realizativos, locución, ilocución, perlocución e infortunios (ficha confirmada: https://doi.org/10.1093/acprof:oso/9780198245537.001.0001; consultada el 2026-12-27; contenido no consultado; el resumen editorial confirma la distinción entre realizativos y enunciados descriptivos y la teoría de las fuerzas ilocutivas).
+- John R. Searle, *Speech Acts: An Essay in the Philosophy of Language*, Cambridge University Press, 1969. Qué respalda: condiciones de los actos ilocutivos (verificada: https://doi.org/10.1017/CBO9781139173438; consultada el 2026-12-27; índice editorial, que incluye la estructura de los actos ilocutivos).
+- John R. Searle, *Expression and Meaning*, Cambridge University Press, 1979. Qué respalda: clasificación de actos y actos indirectos (verificada: https://doi.org/10.1017/CBO9780511609213; consultada el 2026-12-27; presentación editorial).
+- M. Victoria Escandell Vidal, *Introducción a la pragmática*, Ariel. Qué respalda: exposición en español (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb356699062; consultada el 2026-12-27; contenido no consultado; la ficha corresponde a la edición de Anthropos, 1993).
+- Real Academia Española y ASALE, *Nueva gramática de la lengua española*, 2009. Qué respalda: modalidades oracionales y sus valores (ficha confirmada: https://www.rae.es/obras-academicas/gramatica/nueva-gramatica/nueva-gramatica-de-la-lengua-espanola; consultada el 2026-12-27; contenido no consultado; la página describe la edición revisada de 2025, con partes de morfología y sintaxis).
 
 ## Conexiones y siguiente paso
 

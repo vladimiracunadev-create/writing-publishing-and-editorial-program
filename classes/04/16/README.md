@@ -404,12 +404,12 @@ Demuéstralo: explica qué hace y por qué funciona. Para cumplir el criterio de
 
 ## Fuentes
 
-- H. P. Grice, «Logic and Conversation», 1975. Qué respalda: el análisis de implicaturas. (sugerida, no consultada en esta versión)
-- J. L. Austin, *How to Do Things with Words*, 1962. Qué respalda: el análisis de los actos que se realizan al decir. (sugerida, no consultada en esta versión)
-- Penelope Brown y Stephen C. Levinson, *Politeness: Some Universals in Language Usage*, 1987. Qué respalda: las estrategias de cortesía y atenuación. (sugerida, no consultada en esta versión)
-- M. A. K. Halliday y Ruqaiya Hasan, *Cohesion in English*, 1976. Qué respalda: la revisión de los enlaces que unen un texto. (sugerida, no consultada en esta versión)
-- M. Victoria Escandell Vidal, *Introducción a la pragmática*. Qué respalda: el marco general del análisis pragmático en español. (sugerida, no consultada en esta versión)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, edición en línea. Qué respalda: la comprobación de significados y marcas de uso. (oficial)
+- H. P. Grice, «Logic and Conversation», 1975. Qué respalda: el análisis de implicaturas (ficha confirmada: https://doi.org/10.1163/9789004368811_003; consultada el 2026-12-27; contenido no consultado).
+- J. L. Austin, *How to Do Things with Words*, 1962. Qué respalda: el análisis de los actos que se realizan al decir (verificada: https://doi.org/10.1093/acprof:oso/9780198245537.001.0001; consultada el 2026-12-27; resumen editorial).
+- Penelope Brown y Stephen C. Levinson, *Politeness: Some Universals in Language Usage*, 1987. Qué respalda: las estrategias de cortesía y atenuación (ficha confirmada: https://doi.org/10.1017/CBO9780511813085; consultada el 2026-12-27; contenido no consultado).
+- M. A. K. Halliday y Ruqaiya Hasan, *Cohesion in English*, 1976. Qué respalda: la revisión de los enlaces que unen un texto (verificada: https://www.routledge.com/Cohesion-in-English/Halliday-Hasan/p/book/9780582550414; consultada el 2026-12-27; presentación e índice editorial).
+- M. Victoria Escandell Vidal, *Introducción a la pragmática*. Qué respalda: el marco general del análisis pragmático en español (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb356699062; consultada el 2026-12-27; contenido no consultado; la ficha corresponde a la edición de Anthropos, 1993).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, edición en línea. Qué respalda: la comprobación de significados y marcas de uso (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb44270516k; consultada el 2026-12-27; contenido no consultado; la ficha corresponde a la 23.ª edición, 2014).
 
 ## Conexiones y siguiente paso
 
