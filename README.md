@@ -131,7 +131,7 @@ Cada **bloque** (parte) es una guía navegable: de qué trata, por qué está en
 | **37** | [La editorial como empresa](partes/37-la-editorial-como-empresa.md) | Aprendes a ver una editorial como empresa: modelo, costos, precios, caja, impuestos, riesgos y equipo, hasta formular un plan de negocio con números coherentes. | [24](classes/37/01/README.md) | 📘 ✅ clases |
 | **38** | [Dirección y gerencia editorial](partes/38-direccion-y-gerencia-editorial.md) | Aprendes a dirigir una editorial: fijar estrategia, gobernar el catálogo, liderar equipos, controlar presupuesto y riesgos, y sostener la calidad y la continuidad. | [22](classes/38/01/README.md) | 📘 ✅ clases |
 | **39** | [Cadena de suministro, distribución y ventas](partes/39-cadena-de-suministro-distribucion-y-ventas.md) | Entender el recorrido del libro desde el autor hasta el lector y diseñar un plan de distribución con canales, condiciones, logística y datos. | [16](classes/39/01/README.md) | 📘 ✅ clases |
-| **40** | [Marketing del libro y comunidad](partes/40-marketing-del-libro-y-comunidad.md) | Aprendes a dar a conocer un libro con honestidad: definir público, preparar textos de venta, planificar el lanzamiento, usar canales, formar comunidad y medir resultados. | [26](classes/40/01/README.md) | 📘 |
+| **40** | [Marketing del libro y comunidad](partes/40-marketing-del-libro-y-comunidad.md) | Aprendes a dar a conocer un libro con honestidad: definir público, preparar textos de venta, planificar el lanzamiento, usar canales, formar comunidad y medir resultados. | [26](classes/40/01/README.md) | 📘 ✅ clases |
 | **41** | [Historia del libro y de la edición](partes/41-historia-del-libro-y-de-la-edicion.md) | Aprenderás cómo el libro cambió de soporte, técnica y negocio, desde las tablillas hasta lo digital, y qué enseña esa historia sobre las decisiones editoriales de hoy. | [22](classes/41/01/README.md) | 📘 |
 | **42** | [Datos, analítica y economía editorial](partes/42-datos-analitica-y-economia-editorial.md) | Aprenderás a reunir, leer y presentar datos del libro, y a usarlos con prudencia para decidir sobre catálogo, precio, tirada y carrera de autor. | [18](classes/42/01/README.md) | 📘 |
 | **43** | [Crítica y teoría literaria](partes/43-critica-y-teoria-literaria.md) | Aprenderás a leer una obra con herramientas teóricas, a argumentar con rigor y a escribir reseñas y ensayos críticos fundamentados. | [18](classes/43/01/README.md) | 📘 |
@@ -260,7 +260,7 @@ python3 scripts/build_curriculum.py  # regenera clases, partes, datos y document
 - 🚫 asesoría legal, fiscal ni de inversión;
 - 🚫 una promesa de empleo o de ingresos;
 - 🚫 una colección de textos copiados: se estudian **mecanismos**, no voces;
-- 🚫 (todavía) un curso completo: 879 de las 1.097 clases están desarrolladas (bloques 01 a 39); el resto son fichas.
+- 🚫 (todavía) un curso completo: 905 de las 1.097 clases están desarrolladas (bloques 01 a 40); el resto son fichas.
 
 </td>
 </tr>

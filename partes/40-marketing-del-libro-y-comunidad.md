@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-40%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-26-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-52-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-40%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-26-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-52-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,36 +65,36 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [40.01 · Marketing editorial: principios](../classes/40/01/README.md) | Resumen de una página con los principios de marketing aplicados a tu libro y los límites del presupuesto. | 📝 ficha (por desarrollar) |
-| 2 | [40.02 · Público objetivo y posicionamiento](../classes/40/02/README.md) | Ficha de público con dos perfiles de lector, comparables en el mercado, y frase de posicionamiento. | 📝 ficha (por desarrollar) |
-| 3 | [40.03 · Título, subtítulo y portada como marketing](../classes/40/03/README.md) | Tres propuestas de título y portada con prueba a cinco lectores del público objetivo y decisión razonada. | 📝 ficha (por desarrollar) |
-| 4 | [40.04 · Sinopsis, solapas y textos de venta](../classes/40/04/README.md) | Paquete de textos de venta con frase gancho, dos sinopsis, biografía y texto de solapa. | 📝 ficha (por desarrollar) |
-| 5 | [40.05 · Dossier de prensa y nota de prensa](../classes/40/05/README.md) | Dossier de prensa de dos páginas y nota de prensa de una página con datos verificados. | 📝 ficha (por desarrollar) |
-| 6 | [40.06 · Relaciones con medios y reseñistas](../classes/40/06/README.md) | Lista de veinte contactos con criterio de afinidad, mensaje personalizado modelo y registro de seguimiento. | 📝 ficha (por desarrollar) |
-| 7 | [40.07 · Lanzamiento: calendario y plan](../classes/40/07/README.md) | Calendario de lanzamiento semana a semana con responsables, presupuesto y metas medibles. | 📝 ficha (por desarrollar) |
-| 8 | [40.08 · Presentaciones y eventos](../classes/40/08/README.md) | Guion de una presentación de cuarenta minutos con convocatoria, orden del acto y recogida de contactos. | 📝 ficha (por desarrollar) |
-| 9 | [40.09 · Ferias, festivales y circuitos literarios](../classes/40/09/README.md) | Evaluación de tres ferias o festivales con costo, público, retorno esperado y decisión. | 📝 ficha (por desarrollar) |
-| 10 | [40.10 · Booktubers, bookstagram y booktok](../classes/40/10/README.md) | Lista de diez creadores afines con criterio, propuesta de colaboración y forma de declarar el acuerdo. | 📝 ficha (por desarrollar) |
-| 11 | [40.11 · Redes sociales para libros](../classes/40/11/README.md) | Plan de contenidos de un mes con plataforma elegida, tipos de publicación, frecuencia y objetivo. | 📝 ficha (por desarrollar) |
-| 12 | [40.12 · Newsletter y marketing de correo](../classes/40/12/README.md) | Diseño de boletín con formulario de alta, texto de bienvenida, calendario y tres envíos redactados. | 📝 ficha (por desarrollar) |
-| 13 | [40.13 · Sitio web y SEO](../classes/40/13/README.md) | Página de libro publicada o maquetada con metadatos, textos optimizados y lista de verificación de SEO. | 📝 ficha (por desarrollar) |
-| 14 | [40.14 · Publicidad paga: Amazon Ads, Meta y otras](../classes/40/14/README.md) | Plan de campaña de prueba con presupuesto, segmentación, dos anuncios, criterio de parada y registro. | 📝 ficha (por desarrollar) |
-| 15 | [40.15 · Reseñas y prelectores (ARC)](../classes/40/15/README.md) | Programa de prelectores con lista, plazo, mensaje de solicitud y política de reseñas honestas. | 📝 ficha (por desarrollar) |
-| 16 | [40.16 · Comunidad de lectores y clubes](../classes/40/16/README.md) | Guía de lectura de diez preguntas y plan para acercarse a cinco clubes de lectura. | 📝 ficha (por desarrollar) |
-| 17 | [40.17 · Alianzas con librerías y bibliotecas](../classes/40/17/README.md) | Propuesta tipo para libreros y bibliotecarios con condiciones, materiales y calendario de actividades. | 📝 ficha (por desarrollar) |
-| 18 | [40.18 · Premios y reconocimientos](../classes/40/18/README.md) | Calendario de premios elegidos con bases leídas, costo, plazo y justificación de la postulación. | 📝 ficha (por desarrollar) |
-| 19 | [40.19 · Marketing de fondo y largo plazo](../classes/40/19/README.md) | Plan de revitalización de un libro de fondo con cuatro acciones, calendario y medida de resultado. | 📝 ficha (por desarrollar) |
-| 20 | [40.20 · Marketing de no ficción y autoridad](../classes/40/20/README.md) | Plan de autoridad con tres contenidos de apoyo, tres plataformas de presencia y tema de cada uno. | 📝 ficha (por desarrollar) |
-| 21 | [40.21 · Marketing de literatura infantil](../classes/40/21/README.md) | Plan para adultos mediadores con guía didáctica, materiales para aula y política de privacidad con menores. | 📝 ficha (por desarrollar) |
-| 22 | [40.22 · Marketing de poesía y nichos](../classes/40/22/README.md) | Mapa de circuito de un nicho con diez espacios de difusión y plan de presencia anual. | 📝 ficha (por desarrollar) |
-| 23 | [40.23 · Merchandising y extensiones de marca](../classes/40/23/README.md) | Ficha de un producto derivado con costo, margen, tirada, riesgo y relación con el libro. | 📝 ficha (por desarrollar) |
-| 24 | [40.24 · Ética del marketing: reseñas falsas y manipulación](../classes/40/24/README.md) | Código de ética de marketing de una página con prácticas permitidas, prohibidas y declaraciones obligatorias. | 📝 ficha (por desarrollar) |
-| 25 | [40.25 · Medición de campañas](../classes/40/25/README.md) | Informe de una campaña con meta, indicadores, resultados, costos y conclusiones sobre qué repetir. | 📝 ficha (por desarrollar) |
-| 26 | [40.26 · Proyecto: plan de marketing de lanzamiento](../classes/40/26/README.md) | Plan de lanzamiento con calendario, presupuesto, textos, código ético, metas medibles y declaración de IA. | 📝 ficha (por desarrollar) |
+| 1 | [40.01 · Marketing editorial: principios](../classes/40/01/README.md) | Resumen de una página con los principios de marketing aplicados a tu libro y los límites del presupuesto. | ✅ desarrollada |
+| 2 | [40.02 · Público objetivo y posicionamiento](../classes/40/02/README.md) | Ficha de público con dos perfiles de lector, comparables en el mercado, y frase de posicionamiento. | ✅ desarrollada |
+| 3 | [40.03 · Título, subtítulo y portada como marketing](../classes/40/03/README.md) | Tres propuestas de título y portada con prueba a cinco lectores del público objetivo y decisión razonada. | ✅ desarrollada |
+| 4 | [40.04 · Sinopsis, solapas y textos de venta](../classes/40/04/README.md) | Paquete de textos de venta con frase gancho, dos sinopsis, biografía y texto de solapa. | ✅ desarrollada |
+| 5 | [40.05 · Dossier de prensa y nota de prensa](../classes/40/05/README.md) | Dossier de prensa de dos páginas y nota de prensa de una página con datos verificados. | ✅ desarrollada |
+| 6 | [40.06 · Relaciones con medios y reseñistas](../classes/40/06/README.md) | Lista de veinte contactos con criterio de afinidad, mensaje personalizado modelo y registro de seguimiento. | ✅ desarrollada |
+| 7 | [40.07 · Lanzamiento: calendario y plan](../classes/40/07/README.md) | Calendario de lanzamiento semana a semana con responsables, presupuesto y metas medibles. | ✅ desarrollada |
+| 8 | [40.08 · Presentaciones y eventos](../classes/40/08/README.md) | Guion de una presentación de cuarenta minutos con convocatoria, orden del acto y recogida de contactos. | ✅ desarrollada |
+| 9 | [40.09 · Ferias, festivales y circuitos literarios](../classes/40/09/README.md) | Evaluación de tres ferias o festivales con costo, público, retorno esperado y decisión. | ✅ desarrollada |
+| 10 | [40.10 · Booktubers, bookstagram y booktok](../classes/40/10/README.md) | Lista de diez creadores afines con criterio, propuesta de colaboración y forma de declarar el acuerdo. | ✅ desarrollada |
+| 11 | [40.11 · Redes sociales para libros](../classes/40/11/README.md) | Plan de contenidos de un mes con plataforma elegida, tipos de publicación, frecuencia y objetivo. | ✅ desarrollada |
+| 12 | [40.12 · Newsletter y marketing de correo](../classes/40/12/README.md) | Diseño de boletín con formulario de alta, texto de bienvenida, calendario y tres envíos redactados. | ✅ desarrollada |
+| 13 | [40.13 · Sitio web y SEO](../classes/40/13/README.md) | Página de libro publicada o maquetada con metadatos, textos optimizados y lista de verificación de SEO. | ✅ desarrollada |
+| 14 | [40.14 · Publicidad paga: Amazon Ads, Meta y otras](../classes/40/14/README.md) | Plan de campaña de prueba con presupuesto, segmentación, dos anuncios, criterio de parada y registro. | ✅ desarrollada |
+| 15 | [40.15 · Reseñas y prelectores (ARC)](../classes/40/15/README.md) | Programa de prelectores con lista, plazo, mensaje de solicitud y política de reseñas honestas. | ✅ desarrollada |
+| 16 | [40.16 · Comunidad de lectores y clubes](../classes/40/16/README.md) | Guía de lectura de diez preguntas y plan para acercarse a cinco clubes de lectura. | ✅ desarrollada |
+| 17 | [40.17 · Alianzas con librerías y bibliotecas](../classes/40/17/README.md) | Propuesta tipo para libreros y bibliotecarios con condiciones, materiales y calendario de actividades. | ✅ desarrollada |
+| 18 | [40.18 · Premios y reconocimientos](../classes/40/18/README.md) | Calendario de premios elegidos con bases leídas, costo, plazo y justificación de la postulación. | ✅ desarrollada |
+| 19 | [40.19 · Marketing de fondo y largo plazo](../classes/40/19/README.md) | Plan de revitalización de un libro de fondo con cuatro acciones, calendario y medida de resultado. | ✅ desarrollada |
+| 20 | [40.20 · Marketing de no ficción y autoridad](../classes/40/20/README.md) | Plan de autoridad con tres contenidos de apoyo, tres plataformas de presencia y tema de cada uno. | ✅ desarrollada |
+| 21 | [40.21 · Marketing de literatura infantil](../classes/40/21/README.md) | Plan para adultos mediadores con guía didáctica, materiales para aula y política de privacidad con menores. | ✅ desarrollada |
+| 22 | [40.22 · Marketing de poesía y nichos](../classes/40/22/README.md) | Mapa de circuito de un nicho con diez espacios de difusión y plan de presencia anual. | ✅ desarrollada |
+| 23 | [40.23 · Merchandising y extensiones de marca](../classes/40/23/README.md) | Ficha de un producto derivado con costo, margen, tirada, riesgo y relación con el libro. | ✅ desarrollada |
+| 24 | [40.24 · Ética del marketing: reseñas falsas y manipulación](../classes/40/24/README.md) | Código de ética de marketing de una página con prácticas permitidas, prohibidas y declaraciones obligatorias. | ✅ desarrollada |
+| 25 | [40.25 · Medición de campañas](../classes/40/25/README.md) | Informe de una campaña con meta, indicadores, resultados, costos y conclusiones sobre qué repetir. | ✅ desarrollada |
+| 26 | [40.26 · Proyecto: plan de marketing de lanzamiento](../classes/40/26/README.md) | Plan de lanzamiento con calendario, presupuesto, textos, código ético, metas medibles y declaración de IA. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Marketing editorial: principios
 
