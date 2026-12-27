@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-37%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-24-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-48-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-37%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-24-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-48-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,34 +65,34 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [37.01 · Modelo de negocio editorial](../classes/37/01/README.md) | Descripción de una página del modelo de negocio con clientes, ingresos, riesgos y recursos clave. | 📝 ficha (por desarrollar) |
-| 2 | [37.02 · Plan editorial y de catálogo](../classes/37/02/README.md) | Plan editorial de doce meses con líneas, títulos, fechas y justificación de cada colección. | 📝 ficha (por desarrollar) |
-| 3 | [37.03 · Selección de títulos y análisis de viabilidad](../classes/37/03/README.md) | Ficha de viabilidad completa de tres títulos con decisión y supuestos de ventas justificados. | 📝 ficha (por desarrollar) |
-| 4 | [37.04 · Costos de producción de un libro](../classes/37/04/README.md) | Tabla de costos de un título con fijos, variables y costo por ejemplar en tres tiradas. | 📝 ficha (por desarrollar) |
-| 5 | [37.05 · Precio de venta y márgenes](../classes/37/05/README.md) | Cálculo del reparto del precio de tapa entre cuatro actores para un título y un canal. | 📝 ficha (por desarrollar) |
-| 6 | [37.06 · Punto de equilibrio y tirada](../classes/37/06/README.md) | Hoja de cálculo con punto de equilibrio de un título para tres tiradas y su análisis. | 📝 ficha (por desarrollar) |
-| 7 | [37.07 · Flujo de caja editorial](../classes/37/07/README.md) | Proyección de caja de doce meses con meses críticos marcados y opciones para cubrirlos. | 📝 ficha (por desarrollar) |
-| 8 | [37.08 · Anticipos y regalías: impacto financiero](../classes/37/08/README.md) | Modelo de liquidación de regalías con anticipo, ventas, devoluciones y saldo para un autor. | 📝 ficha (por desarrollar) |
-| 9 | [37.09 · Presupuesto anual](../classes/37/09/README.md) | Presupuesto anual por título y por mes con supuestos escritos y reserva de contingencia. | 📝 ficha (por desarrollar) |
-| 10 | [37.10 · Gestión de inventario y devoluciones](../classes/37/10/README.md) | Informe de inventario con rotación, ejemplares inmovilizados, provisión de devoluciones y decisión por título. | 📝 ficha (por desarrollar) |
-| 11 | [37.11 · Impuestos y obligaciones legales](../classes/37/11/README.md) | Calendario de obligaciones de tu país con responsable, fecha y documento, validado por un profesional. | 📝 ficha (por desarrollar) |
-| 12 | [37.12 · Financiamiento y fondos concursables](../classes/37/12/README.md) | Postulación borrador a un fondo con presupuesto, cronograma, indicadores y plan de rendición de cuentas. | 📝 ficha (por desarrollar) |
-| 13 | [37.13 · Alianzas, coediciones y distribución](../classes/37/13/README.md) | Borrador de acuerdo de coedición con costos, territorios, derechos, plazos y responsables. | 📝 ficha (por desarrollar) |
-| 14 | [37.14 · Contratación de freelancers y proveedores](../classes/37/14/README.md) | Plantilla de encargo y hoja comparativa de tres presupuestos con criterio de selección. | 📝 ficha (por desarrollar) |
-| 15 | [37.15 · Gestión de proyectos y equipos](../classes/37/15/README.md) | Cronograma de un título con hitos, responsables, dependencias y ruta crítica marcada. | 📝 ficha (por desarrollar) |
-| 16 | [37.16 · Indicadores clave de una editorial (KPI)](../classes/37/16/README.md) | Tablero de cinco indicadores con definición, fórmula, fuente del dato y umbral de alerta. | 📝 ficha (por desarrollar) |
-| 17 | [37.17 · Gobernanza y toma de decisiones](../classes/37/17/README.md) | Documento de reglas de decisión con roles, montos de aprobación y registro de decisiones. | 📝 ficha (por desarrollar) |
-| 18 | [37.18 · Riesgo editorial y reputación](../classes/37/18/README.md) | Matriz de riesgos con probabilidad, impacto, responsable y medida para cada uno. | 📝 ficha (por desarrollar) |
-| 19 | [37.19 · Crisis: errores, retiradas y fe de erratas](../classes/37/19/README.md) | Protocolo de crisis de una página con niveles de gravedad, responsables, comunicado modelo y registro. | 📝 ficha (por desarrollar) |
-| 20 | [37.20 · Editorial independiente: casos y modelos](../classes/37/20/README.md) | Análisis comparativo de tres editoriales independientes con modelo, fuentes de ingreso y riesgos, con fuentes citadas. | 📝 ficha (por desarrollar) |
-| 21 | [37.21 · Emprender una microeditorial](../classes/37/21/README.md) | Plan de lanzamiento de una microeditorial con tres títulos, inversión máxima y criterio de pausa. | 📝 ficha (por desarrollar) |
-| 22 | [37.22 · Formación de equipos y cultura editorial](../classes/37/22/README.md) | Documento de cultura y estilo de la casa con criterios editoriales y reglas de trabajo. | 📝 ficha (por desarrollar) |
-| 23 | [37.23 · Plan de negocio editorial](../classes/37/23/README.md) | Plan de negocio con resumen, mercado, operación, finanzas en tres escenarios y riesgos. | 📝 ficha (por desarrollar) |
-| 24 | [37.24 · Proyecto: plan de negocio de una editorial](../classes/37/24/README.md) | Plan de negocio con hoja de cálculo vinculada, tres escenarios, matriz de riesgos y declaración de IA. | 📝 ficha (por desarrollar) |
+| 1 | [37.01 · Modelo de negocio editorial](../classes/37/01/README.md) | Descripción de una página del modelo de negocio con clientes, ingresos, riesgos y recursos clave. | ✅ desarrollada |
+| 2 | [37.02 · Plan editorial y de catálogo](../classes/37/02/README.md) | Plan editorial de doce meses con líneas, títulos, fechas y justificación de cada colección. | ✅ desarrollada |
+| 3 | [37.03 · Selección de títulos y análisis de viabilidad](../classes/37/03/README.md) | Ficha de viabilidad completa de tres títulos con decisión y supuestos de ventas justificados. | ✅ desarrollada |
+| 4 | [37.04 · Costos de producción de un libro](../classes/37/04/README.md) | Tabla de costos de un título con fijos, variables y costo por ejemplar en tres tiradas. | ✅ desarrollada |
+| 5 | [37.05 · Precio de venta y márgenes](../classes/37/05/README.md) | Cálculo del reparto del precio de tapa entre cuatro actores para un título y un canal. | ✅ desarrollada |
+| 6 | [37.06 · Punto de equilibrio y tirada](../classes/37/06/README.md) | Hoja de cálculo con punto de equilibrio de un título para tres tiradas y su análisis. | ✅ desarrollada |
+| 7 | [37.07 · Flujo de caja editorial](../classes/37/07/README.md) | Proyección de caja de doce meses con meses críticos marcados y opciones para cubrirlos. | ✅ desarrollada |
+| 8 | [37.08 · Anticipos y regalías: impacto financiero](../classes/37/08/README.md) | Modelo de liquidación de regalías con anticipo, ventas, devoluciones y saldo para un autor. | ✅ desarrollada |
+| 9 | [37.09 · Presupuesto anual](../classes/37/09/README.md) | Presupuesto anual por título y por mes con supuestos escritos y reserva de contingencia. | ✅ desarrollada |
+| 10 | [37.10 · Gestión de inventario y devoluciones](../classes/37/10/README.md) | Informe de inventario con rotación, ejemplares inmovilizados, provisión de devoluciones y decisión por título. | ✅ desarrollada |
+| 11 | [37.11 · Impuestos y obligaciones legales](../classes/37/11/README.md) | Calendario de obligaciones de tu país con responsable, fecha y documento, validado por un profesional. | ✅ desarrollada |
+| 12 | [37.12 · Financiamiento y fondos concursables](../classes/37/12/README.md) | Postulación borrador a un fondo con presupuesto, cronograma, indicadores y plan de rendición de cuentas. | ✅ desarrollada |
+| 13 | [37.13 · Alianzas, coediciones y distribución](../classes/37/13/README.md) | Borrador de acuerdo de coedición con costos, territorios, derechos, plazos y responsables. | ✅ desarrollada |
+| 14 | [37.14 · Contratación de freelancers y proveedores](../classes/37/14/README.md) | Plantilla de encargo y hoja comparativa de tres presupuestos con criterio de selección. | ✅ desarrollada |
+| 15 | [37.15 · Gestión de proyectos y equipos](../classes/37/15/README.md) | Cronograma de un título con hitos, responsables, dependencias y ruta crítica marcada. | ✅ desarrollada |
+| 16 | [37.16 · Indicadores clave de una editorial (KPI)](../classes/37/16/README.md) | Tablero de cinco indicadores con definición, fórmula, fuente del dato y umbral de alerta. | ✅ desarrollada |
+| 17 | [37.17 · Gobernanza y toma de decisiones](../classes/37/17/README.md) | Documento de reglas de decisión con roles, montos de aprobación y registro de decisiones. | ✅ desarrollada |
+| 18 | [37.18 · Riesgo editorial y reputación](../classes/37/18/README.md) | Matriz de riesgos con probabilidad, impacto, responsable y medida para cada uno. | ✅ desarrollada |
+| 19 | [37.19 · Crisis: errores, retiradas y fe de erratas](../classes/37/19/README.md) | Protocolo de crisis de una página con niveles de gravedad, responsables, comunicado modelo y registro. | ✅ desarrollada |
+| 20 | [37.20 · Editorial independiente: casos y modelos](../classes/37/20/README.md) | Análisis comparativo de tres editoriales independientes con modelo, fuentes de ingreso y riesgos, con fuentes citadas. | ✅ desarrollada |
+| 21 | [37.21 · Emprender una microeditorial](../classes/37/21/README.md) | Plan de lanzamiento de una microeditorial con tres títulos, inversión máxima y criterio de pausa. | ✅ desarrollada |
+| 22 | [37.22 · Formación de equipos y cultura editorial](../classes/37/22/README.md) | Documento de cultura y estilo de la casa con criterios editoriales y reglas de trabajo. | ✅ desarrollada |
+| 23 | [37.23 · Plan de negocio editorial](../classes/37/23/README.md) | Plan de negocio con resumen, mercado, operación, finanzas en tres escenarios y riesgos. | ✅ desarrollada |
+| 24 | [37.24 · Proyecto: plan de negocio de una editorial](../classes/37/24/README.md) | Plan de negocio con hoja de cálculo vinculada, tres escenarios, matriz de riesgos y declaración de IA. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Modelo de negocio editorial
 

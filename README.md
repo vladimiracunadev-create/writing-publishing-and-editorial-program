@@ -128,7 +128,7 @@ Cada **bloque** (parte) es una guía navegable: de qué trata, por qué está en
 | **34** | [Psicología del lector](partes/34-psicologia-del-lector.md) | Comprender cómo leen, sienten, deciden y abandonan los lectores, y usar esa comprensión para editar, publicar y estudiar a un público con método y ética. | [18](classes/34/01/README.md) | 📘 ✅ clases |
 | **35** | [Audiolibro y oralidad](partes/35-audiolibro-y-oralidad.md) | Aprendes a pasar un texto al oído: adaptarlo, narrarlo, grabarlo, entregarlo con estándares técnicos y publicarlo respetando derechos, accesibilidad y costos. | [18](classes/35/01/README.md) | 📘 ✅ clases |
 | **36** | [Propiedad intelectual y derechos](partes/36-propiedad-intelectual-y-derechos.md) | Entender los derechos que recaen sobre una obra y manejarlos con método: titularidad, contratos, licencias, permisos, límites, infracciones y datos personales. | [22](classes/36/01/README.md) | 📘 ✅ clases |
-| **37** | [La editorial como empresa](partes/37-la-editorial-como-empresa.md) | Aprendes a ver una editorial como empresa: modelo, costos, precios, caja, impuestos, riesgos y equipo, hasta formular un plan de negocio con números coherentes. | [24](classes/37/01/README.md) | 📘 |
+| **37** | [La editorial como empresa](partes/37-la-editorial-como-empresa.md) | Aprendes a ver una editorial como empresa: modelo, costos, precios, caja, impuestos, riesgos y equipo, hasta formular un plan de negocio con números coherentes. | [24](classes/37/01/README.md) | 📘 ✅ clases |
 | **38** | [Dirección y gerencia editorial](partes/38-direccion-y-gerencia-editorial.md) | Aprendes a dirigir una editorial: fijar estrategia, gobernar el catálogo, liderar equipos, controlar presupuesto y riesgos, y sostener la calidad y la continuidad. | [22](classes/38/01/README.md) | 📘 |
 | **39** | [Cadena de suministro, distribución y ventas](partes/39-cadena-de-suministro-distribucion-y-ventas.md) | Entender el recorrido del libro desde el autor hasta el lector y diseñar un plan de distribución con canales, condiciones, logística y datos. | [16](classes/39/01/README.md) | 📘 |
 | **40** | [Marketing del libro y comunidad](partes/40-marketing-del-libro-y-comunidad.md) | Aprendes a dar a conocer un libro con honestidad: definir público, preparar textos de venta, planificar el lanzamiento, usar canales, formar comunidad y medir resultados. | [26](classes/40/01/README.md) | 📘 |
@@ -260,7 +260,7 @@ python3 scripts/build_curriculum.py  # regenera clases, partes, datos y document
 - 🚫 asesoría legal, fiscal ni de inversión;
 - 🚫 una promesa de empleo o de ingresos;
 - 🚫 una colección de textos copiados: se estudian **mecanismos**, no voces;
-- 🚫 (todavía) un curso completo: 817 de las 1.097 clases están desarrolladas (bloques 01 a 36); el resto son fichas.
+- 🚫 (todavía) un curso completo: 841 de las 1.097 clases están desarrolladas (bloques 01 a 37); el resto son fichas.
 
 </td>
 </tr>
