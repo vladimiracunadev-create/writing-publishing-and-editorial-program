@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-41%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-22-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-44-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-41%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-22-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-44-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,32 +67,32 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [41.01 · Orígenes: tablillas, rollos y papiros](../classes/41/01/README.md) | Cuadro comparativo de tres soportes antiguos con material, uso, ventajas, límites y un ejemplo de cada uno. | 📝 ficha (por desarrollar) |
-| 2 | [41.02 · Códice y libro manuscrito](../classes/41/02/README.md) | Esquema anatómico de un códice con partes, materiales y una explicación de por qué mejoró la consulta. | 📝 ficha (por desarrollar) |
-| 3 | [41.03 · Scriptoria, copistas y bibliotecas medievales](../classes/41/03/README.md) | Ficha de un manuscrito medieval real con soporte, copista, contenido y tipo de errores esperables. | 📝 ficha (por desarrollar) |
-| 4 | [41.04 · Papel y su difusión](../classes/41/04/README.md) | Mapa o línea de tiempo de la difusión del papel con fuentes citadas para cada etapa. | 📝 ficha (por desarrollar) |
-| 5 | [41.05 · Gutenberg y la imprenta de tipos móviles](../classes/41/05/README.md) | Diagrama del proceso de impresión con tipos móviles y un párrafo que separa hechos documentados de leyenda. | 📝 ficha (por desarrollar) |
-| 6 | [41.06 · Incunables y primeros impresores](../classes/41/06/README.md) | Análisis de un incunable consultado en línea con datos de impresor, lugar, formato y rasgos heredados del manuscrito. | 📝 ficha (por desarrollar) |
-| 7 | [41.07 · Edición renacentista y Aldo Manuzio](../classes/41/07/README.md) | Ficha del trabajo editorial de Manuzio con tres decisiones de formato y de texto, y su efecto. | 📝 ficha (por desarrollar) |
-| 8 | [41.08 · Libro, Reforma y censura](../classes/41/08/README.md) | Cronología comentada de cinco episodios de impresión y control con fuente y consecuencia de cada uno. | 📝 ficha (por desarrollar) |
-| 9 | [41.09 · Imprenta en América](../classes/41/09/README.md) | Línea de tiempo de los primeros talleres de imprenta en América con fuentes y lenguas impresas. | 📝 ficha (por desarrollar) |
-| 10 | [41.10 · Del siglo XVIII al XIX: prensa y alfabetización](../classes/41/10/README.md) | Informe breve sobre un folletín o periódico del periodo con público, formato, precio y modo de lectura. | 📝 ficha (por desarrollar) |
-| 11 | [41.11 · Industrialización del libro](../classes/41/11/README.md) | Esquema comparativo de producción artesanal e industrial con costos, tiradas y consecuencias para el lector. | 📝 ficha (por desarrollar) |
-| 12 | [41.12 · Edición moderna: colecciones y bolsillo](../classes/41/12/README.md) | Análisis de una colección histórica con criterio de selección, diseño y público al que apuntaba. | 📝 ficha (por desarrollar) |
-| 13 | [41.13 · Editoriales latinoamericanas y chilenas: historia](../classes/41/13/README.md) | Línea de tiempo de la edición en Chile con cinco hitos, fuente de cada uno y una pregunta pendiente. | 📝 ficha (por desarrollar) |
-| 14 | [41.14 · Edición en el siglo XX: grandes casas](../classes/41/14/README.md) | Estudio de caso de una casa editorial del siglo XX con fundación, catálogo, estrategia y fuentes. | 📝 ficha (por desarrollar) |
-| 15 | [41.15 · Libro de bolsillo y revolución del paperback](../classes/41/15/README.md) | Ficha de un sello de bolsillo con formato, precio relativo, canales de venta y catálogo inicial. | 📝 ficha (por desarrollar) |
-| 16 | [41.16 · Edición independiente y contracultura](../classes/41/16/README.md) | Ficha de un proyecto editorial independiente con contexto, formato, circuito de venta y desafíos. | 📝 ficha (por desarrollar) |
-| 17 | [41.17 · Edición digital y Kindle](../classes/41/17/README.md) | Resumen comparativo entre libro impreso y digital con costos, distribución, ventajas y límites, con fecha de consulta. | 📝 ficha (por desarrollar) |
-| 18 | [41.18 · Autopublicación y plataformas](../classes/41/18/README.md) | Cuadro con tres plataformas de autopublicación: modelo, condiciones, derechos y fecha de consulta. | 📝 ficha (por desarrollar) |
-| 19 | [41.19 · Historia de la censura y del índice](../classes/41/19/README.md) | Tabla de cinco casos de censura con época, autoridad, mecanismo y efecto sobre la circulación. | 📝 ficha (por desarrollar) |
-| 20 | [41.20 · Historia de las bibliotecas](../classes/41/20/README.md) | Línea de tiempo comparada de cinco tipos de biblioteca con función, público y modo de organización. | 📝 ficha (por desarrollar) |
-| 21 | [41.21 · Historia de los derechos de autor](../classes/41/21/README.md) | Cronología comentada de cinco hitos de derechos de autor con propósito y beneficiarios de cada uno. | 📝 ficha (por desarrollar) |
-| 22 | [41.22 · Futuro del libro: escenarios](../classes/41/22/README.md) | Documento de tres escenarios con supuestos, señales observables, riesgos y oportunidades para un oficio editorial. | 📝 ficha (por desarrollar) |
+| 1 | [41.01 · Orígenes: tablillas, rollos y papiros](../classes/41/01/README.md) | Cuadro comparativo de tres soportes antiguos con material, uso, ventajas, límites y un ejemplo de cada uno. | ✅ desarrollada |
+| 2 | [41.02 · Códice y libro manuscrito](../classes/41/02/README.md) | Esquema anatómico de un códice con partes, materiales y una explicación de por qué mejoró la consulta. | ✅ desarrollada |
+| 3 | [41.03 · Scriptoria, copistas y bibliotecas medievales](../classes/41/03/README.md) | Ficha de un manuscrito medieval real con soporte, copista, contenido y tipo de errores esperables. | ✅ desarrollada |
+| 4 | [41.04 · Papel y su difusión](../classes/41/04/README.md) | Mapa o línea de tiempo de la difusión del papel con fuentes citadas para cada etapa. | ✅ desarrollada |
+| 5 | [41.05 · Gutenberg y la imprenta de tipos móviles](../classes/41/05/README.md) | Diagrama del proceso de impresión con tipos móviles y un párrafo que separa hechos documentados de leyenda. | ✅ desarrollada |
+| 6 | [41.06 · Incunables y primeros impresores](../classes/41/06/README.md) | Análisis de un incunable consultado en línea con datos de impresor, lugar, formato y rasgos heredados del manuscrito. | ✅ desarrollada |
+| 7 | [41.07 · Edición renacentista y Aldo Manuzio](../classes/41/07/README.md) | Ficha del trabajo editorial de Manuzio con tres decisiones de formato y de texto, y su efecto. | ✅ desarrollada |
+| 8 | [41.08 · Libro, Reforma y censura](../classes/41/08/README.md) | Cronología comentada de cinco episodios de impresión y control con fuente y consecuencia de cada uno. | ✅ desarrollada |
+| 9 | [41.09 · Imprenta en América](../classes/41/09/README.md) | Línea de tiempo de los primeros talleres de imprenta en América con fuentes y lenguas impresas. | ✅ desarrollada |
+| 10 | [41.10 · Del siglo XVIII al XIX: prensa y alfabetización](../classes/41/10/README.md) | Informe breve sobre un folletín o periódico del periodo con público, formato, precio y modo de lectura. | ✅ desarrollada |
+| 11 | [41.11 · Industrialización del libro](../classes/41/11/README.md) | Esquema comparativo de producción artesanal e industrial con costos, tiradas y consecuencias para el lector. | ✅ desarrollada |
+| 12 | [41.12 · Edición moderna: colecciones y bolsillo](../classes/41/12/README.md) | Análisis de una colección histórica con criterio de selección, diseño y público al que apuntaba. | ✅ desarrollada |
+| 13 | [41.13 · Editoriales latinoamericanas y chilenas: historia](../classes/41/13/README.md) | Línea de tiempo de la edición en Chile con cinco hitos, fuente de cada uno y una pregunta pendiente. | ✅ desarrollada |
+| 14 | [41.14 · Edición en el siglo XX: grandes casas](../classes/41/14/README.md) | Estudio de caso de una casa editorial del siglo XX con fundación, catálogo, estrategia y fuentes. | ✅ desarrollada |
+| 15 | [41.15 · Libro de bolsillo y revolución del paperback](../classes/41/15/README.md) | Ficha de un sello de bolsillo con formato, precio relativo, canales de venta y catálogo inicial. | ✅ desarrollada |
+| 16 | [41.16 · Edición independiente y contracultura](../classes/41/16/README.md) | Ficha de un proyecto editorial independiente con contexto, formato, circuito de venta y desafíos. | ✅ desarrollada |
+| 17 | [41.17 · Edición digital y Kindle](../classes/41/17/README.md) | Resumen comparativo entre libro impreso y digital con costos, distribución, ventajas y límites, con fecha de consulta. | ✅ desarrollada |
+| 18 | [41.18 · Autopublicación y plataformas](../classes/41/18/README.md) | Cuadro con tres plataformas de autopublicación: modelo, condiciones, derechos y fecha de consulta. | ✅ desarrollada |
+| 19 | [41.19 · Historia de la censura y del índice](../classes/41/19/README.md) | Tabla de cinco casos de censura con época, autoridad, mecanismo y efecto sobre la circulación. | ✅ desarrollada |
+| 20 | [41.20 · Historia de las bibliotecas](../classes/41/20/README.md) | Línea de tiempo comparada de cinco tipos de biblioteca con función, público y modo de organización. | ✅ desarrollada |
+| 21 | [41.21 · Historia de los derechos de autor](../classes/41/21/README.md) | Cronología comentada de cinco hitos de derechos de autor con propósito y beneficiarios de cada uno. | ✅ desarrollada |
+| 22 | [41.22 · Futuro del libro: escenarios](../classes/41/22/README.md) | Documento de tres escenarios con supuestos, señales observables, riesgos y oportunidades para un oficio editorial. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Orígenes: tablillas, rollos y papiros
 
