@@ -421,12 +421,12 @@ En lo ético, no ocultes la violencia colonial ni los prejuicios presentes en al
 
 ## Fuentes
 
-- Jacob Burckhardt, *La cultura del Renacimiento en Italia* (1860). Qué respalda: la interpretación clásica del periodo, hoy debatida. (sugerida, no consultada en esta versión)
-- Paul Oskar Kristeller, *El pensamiento renacentista y sus fuentes* (1979). Qué respalda: sentido del humanismo como disciplina. (sugerida, no consultada en esta versión)
-- Elizabeth L. Eisenstein, *La imprenta como agente de cambio* (1979). Qué respalda: efectos de la imprenta. (sugerida, no consultada en esta versión)
-- Adrian Johns, *The Nature of the Book* (1998). Qué respalda: límites de la supuesta estabilidad del impreso. (sugerida, no consultada en esta versión)
-- Michel de Montaigne, *Ensayos*. Qué respalda: forma del ensayo y sus revisiones. (sugerida, no consultada en esta versión)
-- Folger Shakespeare Library. Qué respalda: información sobre el Primer Folio y las ediciones tempranas. (sugerida, no consultada en esta versión)
+- Jacob Burckhardt, *La cultura del Renacimiento en Italia* (1860). Qué respalda: la interpretación clásica del periodo, hoy debatida (verificada: https://www.gutenberg.org/cache/epub/2074/pg2074.txt; consultada el 2026-12-27; texto en traducción inglesa; el debate posterior no se ha contrastado).
+- Paul Oskar Kristeller, *El pensamiento renacentista y sus fuentes* (1979). Qué respalda: sentido del humanismo como disciplina (ficha confirmada: https://openlibrary.org/works/OL1347180W; consultada el 2026-12-27; ficha del original inglés; contenido no consultado).
+- Elizabeth L. Eisenstein, *La imprenta como agente de cambio* (1979). Qué respalda: efectos de la imprenta (ficha confirmada: https://openlibrary.org/works/OL17488835W; consultada el 2026-12-27; contenido no consultado).
+- Adrian Johns, *The Nature of the Book* (1998). Qué respalda: límites de la supuesta estabilidad del impreso (ficha confirmada: https://openlibrary.org/works/OL2744853W; consultada el 2026-12-27; contenido no consultado).
+- Michel de Montaigne, *Ensayos*. Qué respalda: forma del ensayo y sus revisiones (verificada: https://www.gutenberg.org/cache/epub/3600/pg3600.txt; consultada el 2026-12-27; texto en traducción inglesa).
+- Folger Shakespeare Library. Qué respalda: información sobre el Primer Folio y las ediciones tempranas (verificada: https://www.folger.edu/explore/shakespeare-in-print/first-folio/; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

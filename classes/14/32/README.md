@@ -388,11 +388,11 @@ En accesibilidad, entrega la línea de tiempo también como lista o tabla en tex
 
 ## Fuentes
 
-- «Kokin wakashū», antología imperial japonesa, en una edición traducida y anotada. Qué respalda: los poemas y el prefacio de Ki no Tsurayuki. (sugerida, no consultada en esta versión)
-- Martín de Riquer, «Los trovadores. Historia literaria y textos». Qué respalda: el panorama y los textos de la lírica occitana. (sugerida, no consultada en esta versión)
-- Donald Keene, «Seeds in the Heart», historia de la literatura japonesa hasta el siglo dieciséis. Qué respalda: el contexto de la poesía cortesana. (sugerida, no consultada en esta versión)
-- Simon Gaunt y Sarah Kay, editores, «The Troubadours: An Introduction». Qué respalda: transmisión, géneros y debates sobre los trovadores. (sugerida, no consultada en esta versión)
-- David Damrosch, «How to Read World Literature». Qué respalda: la comparación atenta entre tradiciones. (sugerida, no consultada en esta versión)
+- «Kokin wakashū», antología imperial japonesa, en una edición traducida y anotada. Qué respalda: los poemas y el prefacio de Ki no Tsurayuki (ficha confirmada: https://openlibrary.org/works/OL18254161W; consultada el 2026-12-27; ficha de la traducción de Rodd; contenido no consultado).
+- Martín de Riquer, «Los trovadores. Historia literaria y textos». Qué respalda: el panorama y los textos de la lírica occitana (ficha confirmada: https://openlibrary.org/works/OL26382533W; consultada el 2026-12-27; contenido no consultado).
+- Donald Keene, «Seeds in the Heart», historia de la literatura japonesa hasta el siglo dieciséis. Qué respalda: el contexto de la poesía cortesana (ficha confirmada: https://openlibrary.org/works/OL905394W; consultada el 2026-12-27; contenido no consultado).
+- Simon Gaunt y Sarah Kay, editores, «The Troubadours: An Introduction». Qué respalda: transmisión, géneros y debates sobre los trovadores (ficha confirmada: https://openlibrary.org/works/OL18231607W; consultada el 2026-12-27; contenido no consultado).
+- David Damrosch, «How to Read World Literature». Qué respalda: la comparación atenta entre tradiciones (ficha confirmada: https://doi.org/10.1002/9781444304596; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

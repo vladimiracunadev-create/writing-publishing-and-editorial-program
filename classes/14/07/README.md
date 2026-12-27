@@ -424,12 +424,12 @@ Sobre derechos: los poemas antiguos no tienen autor vivo, pero las traducciones,
 
 ## Fuentes
 
-- Stephen Owen (ed. y trad.), *An Anthology of Chinese Literature: Beginnings to 1911*, W. W. Norton: respalda el panorama de géneros y épocas (sugerida, no consultada en esta versión).
-- Confucio, *Analectas*, y *Zhuangzi*, en ediciones anotadas: respaldan la observación de su forma literaria (sugerida, no consultada en esta versión).
-- James J. Y. Liu, *The Art of Chinese Poetry*, University of Chicago Press: respalda la explicación de métrica, paralelismo y alusión (sugerida, no consultada en esta versión).
-- Eliot Weinberger, *Nineteen Ways of Looking at Wang Wei*: respalda la comparación de decisiones de traducción (sugerida, no consultada en esta versión).
-- Cao Xueqin, *Sueño en el pabellón rojo*, traducido al inglés por David Hawkes y John Minford como *The Story of the Stone*, Penguin: respalda la obra y su historia textual (sugerida, no consultada en esta versión).
-- Benjamin A. Elman, estudios sobre los exámenes civiles en la China imperial tardía: respaldan la relación entre formación y cargos (sugerida, no consultada en esta versión).
+- Stephen Owen (ed. y trad.), *An Anthology of Chinese Literature: Beginnings to 1911*, W. W. Norton: respalda el panorama de géneros y épocas (ficha confirmada: https://openlibrary.org/works/OL8061537W; consultada el 2026-12-27; contenido no consultado).
+- Confucio, *Analectas*, y *Zhuangzi*, en ediciones anotadas: respaldan la observación de su forma literaria (verificada: https://www.gutenberg.org/cache/epub/3330/pg3330.txt y https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90/%E9%BD%8A%E7%89%A9%E8%AB%96; consultada el 2026-12-27; textos abiertos: Analectas en traducción inglesa de Legge y un capítulo de Zhuangzi en chino, sin anotación).
+- James J. Y. Liu, *The Art of Chinese Poetry*, University of Chicago Press: respalda la explicación de métrica, paralelismo y alusión (ficha confirmada: https://openlibrary.org/works/OL4617770W; consultada el 2026-12-27; contenido no consultado).
+- Eliot Weinberger, *Nineteen Ways of Looking at Wang Wei*: respalda la comparación de decisiones de traducción (ficha confirmada: https://openlibrary.org/works/OL3232119W; consultada el 2026-12-27; contenido no consultado).
+- Cao Xueqin, *Sueño en el pabellón rojo*, traducido al inglés por David Hawkes y John Minford como *The Story of the Stone*, Penguin: respalda la obra y su historia textual (ficha confirmada: https://openlibrary.org/isbn/9780140442939.json; consultada el 2026-12-27; registro de la edición de Penguin: traducción de Hawkes, con los volúmenes 4 y 5 de Minford; contenido no consultado).
+- Benjamin A. Elman, estudios sobre los exámenes civiles en la China imperial tardía: respaldan la relación entre formación y cargos (ficha confirmada: https://openlibrary.org/works/OL21521579W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

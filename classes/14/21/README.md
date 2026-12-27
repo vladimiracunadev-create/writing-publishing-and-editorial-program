@@ -396,12 +396,12 @@ Se los suele incluir, y su posición en una sociedad segregada es parte de lo qu
 
 ## Fuentes
 
-- Chinua Achebe, *Esperanzas e impedimentos: ensayos escogidos*. Qué respalda: la reflexión sobre lengua, representación y el oficio del novelista (sugerida, no consultada en esta versión).
-- Ngũgĩ wa Thiong'o, *Descolonizar la mente*, 1986. Qué respalda: la defensa de las lenguas africanas (sugerida, no consultada en esta versión).
-- Djibril Tamsir Niane, *Soundjata ou l'épopée mandingue*, 1960. Qué respalda: un caso de transcripción literaria de una tradición oral (sugerida, no consultada en esta versión).
-- F. Abiola Irele y Simon Gikandi (editores), *The Cambridge History of African and Caribbean Literature*. Qué respalda: el panorama por regiones y lenguas (sugerida, no consultada en esta versión).
-- Ruth Finnegan, *Oral Literature in Africa*. Qué respalda: la variedad de géneros orales y su estudio (sugerida, no consultada en esta versión).
-- Chimamanda Ngozi Adichie, conferencia sobre el peligro de la historia única. Qué respalda: el riesgo de reducir un lugar a un solo relato (sugerida, no consultada en esta versión).
+- Chinua Achebe, *Hopes and Impediments: Selected Essays* (1988). Qué respalda: la reflexión sobre lengua, representación y el oficio del novelista (ficha confirmada: https://openlibrary.org/works/OL891812W; consultada el 2026-12-27; contenido no consultado).
+- Ngũgĩ wa Thiong'o, *Descolonizar la mente*, 1986. Qué respalda: la defensa de las lenguas africanas (ficha confirmada: https://openlibrary.org/works/OL7986924W; consultada el 2026-12-27; ficha del original inglés; contenido no consultado).
+- Djibril Tamsir Niane, *Soundjata ou l'épopée mandingue*, 1960. Qué respalda: un caso de transcripción literaria de una tradición oral (ficha confirmada: https://openlibrary.org/works/OL4523903W; consultada el 2026-12-27; contenido no consultado).
+- F. Abiola Irele y Simon Gikandi (editores), *The Cambridge History of African and Caribbean Literature*. Qué respalda: el panorama por regiones y lenguas (ficha confirmada: https://openlibrary.org/works/OL25713144W; consultada el 2026-12-27; contenido no consultado).
+- Ruth Finnegan, *Oral Literature in Africa*. Qué respalda: la variedad de géneros orales y su estudio (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb354333885; consultada el 2026-12-27; contenido no consultado).
+- Chimamanda Ngozi Adichie, conferencia sobre el peligro de la historia única. Qué respalda: el riesgo de reducir un lugar a un solo relato (verificada: https://www.ted.com/talks/chimamanda_ngozi_adichie_the_danger_of_a_single_story; consultada el 2026-12-27; conferencia de TEDGlobal 2009 y su resumen).
 
 ## Conexiones y siguiente paso
 

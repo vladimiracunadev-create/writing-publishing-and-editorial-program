@@ -372,13 +372,13 @@ En accesibilidad, una tabla de alineación debe tener encabezados claros y enten
 
 ## Fuentes
 
-- David Damrosch, «What Is World Literature?». Qué respalda: la literatura mundial como circulación y lectura. (sugerida, no consultada en esta versión)
-- Pascale Casanova, «La república mundial de las letras». Qué respalda: la desigualdad del espacio literario internacional. (sugerida, no consultada en esta versión)
-- Lawrence Venuti, «The Translator's Invisibility». Qué respalda: la crítica de la fluidez y la domesticación. (sugerida, no consultada en esta versión)
-- Friedrich Schleiermacher, «Sobre los diferentes métodos de traducir». Qué respalda: la alternativa entre acercar autor o lector. (sugerida, no consultada en esta versión)
-- Johan Heilbron, artículo «Towards a Sociology of Translation». Qué respalda: la jerarquía de lenguas en los flujos de traducción. (sugerida, no consultada en esta versión)
-- OMPI, Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Qué respalda: protección de traducciones y derecho de autorizarlas. (oficial)
-- UNESCO, Recomendación de Nairobi sobre la protección de traductores y traducciones, 1976. Qué respalda: orientaciones sobre la situación del traductor. (oficial)
+- David Damrosch, «What Is World Literature?». Qué respalda: la literatura mundial como circulación y lectura (ficha confirmada: https://openlibrary.org/works/OL550259W; consultada el 2026-12-27; contenido no consultado).
+- Pascale Casanova, «La república mundial de las letras». Qué respalda: la desigualdad del espacio literario internacional (ficha confirmada: https://openlibrary.org/works/OL828980W; consultada el 2026-12-27; contenido no consultado).
+- Lawrence Venuti, «The Translator's Invisibility». Qué respalda: la crítica de la fluidez y la domesticación (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42116692q; consultada el 2026-12-27; contenido no consultado).
+- Friedrich Schleiermacher, «Sobre los diferentes métodos de traducir». Qué respalda: la alternativa entre acercar autor o lector (ficha confirmada: https://d-nb.info/961428260; consultada el 2026-12-27; contenido no consultado).
+- Johan Heilbron, artículo «Towards a Sociology of Translation». Qué respalda: la jerarquía de lenguas en los flujos de traducción (ficha confirmada: https://doi.org/10.1177/13684319922224590; consultada el 2026-12-27; contenido no consultado).
+- OMPI, Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Qué respalda: protección de traducciones y derecho de autorizarlas (oficial; verificada: https://www.wipo.int/wipolex/en/text/283698; consultada el 2026-12-27; artículo 8 sobre el derecho de traducción).
+- UNESCO, Recomendación de Nairobi sobre la protección de traductores y traducciones, 1976. Qué respalda: orientaciones sobre la situación del traductor (oficial; verificada: https://www.unesco.org/en/legal-affairs/recommendation-legal-protection-translators-and-translations-and-practical-means-improve-status; consultada el 2026-12-27; adoptada en Nairobi el 22 de noviembre de 1976).
 
 ## Conexiones y siguiente paso
 

@@ -382,13 +382,13 @@ La comparación recoge las tres organizaciones para tu atlas. La conclusión es 
 
 ## Fuentes
 
-- *The Mahabharata*, edición crítica del Bhandarkar Oriental Research Institute, Pune: respalda la existencia de un texto establecido por comparación de manuscritos (sugerida, no consultada en esta versión).
-- J. A. B. van Buitenen (trad.), *The Mahabharata*, University of Chicago Press: respalda la lectura anotada de episodios como la partida de dados; la traducción no está completa en sus volúmenes (sugerida, no consultada en esta versión).
-- Robert P. Goldman y otros (trads.), *The Ramayana of Valmiki*, Princeton University Press: respalda la estructura y los episodios de la versión sánscrita (sugerida, no consultada en esta versión).
-- A. K. Ramanujan, «Three Hundred Ramayanas», en Paula Richman (ed.), *Many Ramayanas*, University of California Press, 1991: respalda el estudio de la diversidad de versiones (sugerida, no consultada en esta versión).
-- Patrick Olivelle (trad.), *The Pancatantra*, Oxford World's Classics: respalda el marco, los cinco libros y su carácter de enseñanza práctica (sugerida, no consultada en esta versión).
-- *Calila e Dimna*, edición de Juan Manuel Cacho Blecua y María Jesús Lacarra, Castalia: respalda la transmisión hasta el castellano (sugerida, no consultada en esta versión).
-- Wendy Doniger, estudios sobre la tradición narrativa hindú: respaldan el contexto, con interpretaciones que han sido objeto de controversia (sugerida, no consultada en esta versión).
+- *The Mahabharata*, edición crítica del Bhandarkar Oriental Research Institute, Pune: respalda la existencia de un texto establecido por comparación de manuscritos (ficha confirmada: https://openlibrary.org/works/OL18301155W; consultada el 2026-12-27; contenido no consultado).
+- J. A. B. van Buitenen (trad.), *The Mahabharata*, University of Chicago Press: respalda la lectura anotada de episodios como la partida de dados; la traducción no está completa en sus volúmenes (ficha confirmada: https://openlibrary.org/works/OL16446462W; consultada el 2026-12-27; contenido no consultado).
+- Robert P. Goldman y otros (trads.), *The Ramayana of Valmiki*, Princeton University Press: respalda la estructura y los episodios de la versión sánscrita (ficha confirmada: https://openlibrary.org/works/OL8327562W; consultada el 2026-12-27; contenido no consultado).
+- A. K. Ramanujan, «Three Hundred Ramayanas», en Paula Richman (ed.), *Many Ramayanas*, University of California Press, 1991: respalda el estudio de la diversidad de versiones (verificada: https://publishing.cdlib.org/ucpressebooks/view?docId=ft3j49n8h7; consultada el 2026-12-27; texto abierto en UC Press E-Books).
+- Patrick Olivelle (trad.), *The Pancatantra*, Oxford World's Classics: respalda el marco, los cinco libros y su carácter de enseñanza práctica (ficha confirmada: https://openlibrary.org/works/OL4310896W; consultada el 2026-12-27; contenido no consultado).
+- *Calila e Dimna*, edición de Juan Manuel Cacho Blecua y María Jesús Lacarra, Castalia: respalda la transmisión hasta el castellano (ficha confirmada: https://openlibrary.org/works/OL17946440W; consultada el 2026-12-27; contenido no consultado).
+- Wendy Doniger, estudios sobre la tradición narrativa hindú: respaldan el contexto, con interpretaciones que han sido objeto de controversia (ficha confirmada: https://openlibrary.org/works/OL15178611W; consultada el 2026-12-27; ficha de «The Hindus» (2009); contenido no consultado).
 
 ## Conexiones y siguiente paso
 

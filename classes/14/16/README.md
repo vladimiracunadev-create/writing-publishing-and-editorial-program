@@ -375,13 +375,13 @@ No hay respuesta general. Son contratos distintos con el lector. Un manual que s
 
 ## Fuentes
 
-- Charles Baudelaire, *Les Fleurs du mal*, 1857. Qué respalda: el antecedente y la idea de correspondencias (sugerida, no consultada en esta versión).
-- Stéphane Mallarmé, *Un coup de dés jamais n'abolira le hasard*, 1897. Qué respalda: la disposición en la página como parte del sentido (sugerida, no consultada en esta versión).
-- Rubén Darío, *Azul...*, 1888, y *Prosas profanas*, 1896. Qué respalda: la renovación modernista en prosa y verso (sugerida, no consultada en esta versión).
-- Arthur Symons, *The Symbolist Movement in Literature*, 1899. Qué respalda: la difusión del simbolismo en lengua inglesa (sugerida, no consultada en esta versión).
-- Edmund Wilson, *Axel's Castle*, 1931. Qué respalda: la relación entre simbolismo y autores de comienzos del XX (sugerida, no consultada en esta versión).
-- Max Henríquez Ureña, *Breve historia del modernismo*, 1954. Qué respalda: panorama del modernismo hispanoamericano (sugerida, no consultada en esta versión).
-- Octavio Paz, *Los hijos del limo*, 1974. Qué respalda: una interpretación de la poesía moderna y sus tradiciones (sugerida, no consultada en esta versión).
+- Charles Baudelaire, *Les Fleurs du mal*, 1857. Qué respalda: el antecedente y la idea de correspondencias (verificada: https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1857); consultada el 2026-12-27; edición de 1857, con el poema «Correspondances»).
+- Stéphane Mallarmé, *Un coup de dés jamais n'abolira le hasard*, 1897. Qué respalda: la disposición en la página como parte del sentido (verificada: https://fr.wikisource.org/wiki/Un_coup_de_d%C3%A9s_jamais_n%E2%80%99abolira_le_hasard_(1897); consultada el 2026-12-27).
+- Rubén Darío, *Azul...*, 1888, y *Prosas profanas*, 1896. Qué respalda: la renovación modernista en prosa y verso (verificada: https://es.wikisource.org/wiki/Azul... y https://es.wikisource.org/wiki/Prosas_profanas; consultada el 2026-12-27; ambos libros en ediciones de Madrid de 1917).
+- Arthur Symons, *The Symbolist Movement in Literature*, 1899. Qué respalda: la difusión del simbolismo en lengua inglesa (verificada: https://www.gutenberg.org/cache/epub/53849/pg53849.txt; consultada el 2026-12-27).
+- Edmund Wilson, *Axel's Castle*, 1931. Qué respalda: la relación entre simbolismo y autores de comienzos del XX (ficha confirmada: https://openlibrary.org/works/OL1904333W; consultada el 2026-12-27; contenido no consultado).
+- Max Henríquez Ureña, *Breve historia del modernismo*, 1954. Qué respalda: panorama del modernismo hispanoamericano (ficha confirmada: https://openlibrary.org/works/OL1254048W; consultada el 2026-12-27; contenido no consultado).
+- Octavio Paz, *Los hijos del limo*, 1974. Qué respalda: una interpretación de la poesía moderna y sus tradiciones (ficha confirmada: https://openlibrary.org/works/OL31914870W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

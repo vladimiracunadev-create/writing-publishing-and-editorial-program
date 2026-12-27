@@ -345,13 +345,13 @@ Para accesibilidad, ofrece en el club formatos en audio o digitales cuando exist
 
 ## Fuentes
 
-- Darko Suvin, «Metamorphoses of Science Fiction». Qué respalda: la noción de extrañamiento cognitivo y novum. (sugerida, no consultada en esta versión)
-- Tzvetan Todorov, «Introducción a la literatura fantástica». Qué respalda: la definición de lo fantástico como vacilación. (sugerida, no consultada en esta versión)
-- J. R. R. Tolkien, ensayo «Sobre los cuentos de hadas». Qué respalda: la idea de mundo secundario. (sugerida, no consultada en esta versión)
-- Mary Shelley, «Frankenstein o el moderno Prometeo». Qué respalda: el ejemplo de prodigio por investigación humana. (sugerida, no consultada en esta versión)
-- Ursula K. Le Guin, «La mano izquierda de la oscuridad». Qué respalda: el ejemplo de consecuencias sociales de una diferencia. (sugerida, no consultada en esta versión)
-- Mark Dery, texto «Black to the Future». Qué respalda: la formulación del término afrofuturismo. (sugerida, no consultada en esta versión)
-- The Encyclopedia of Science Fiction, obra de referencia dirigida por John Clute y otros. Qué respalda: datos sobre autores, obras y tradiciones, que conviene comprobar en cada entrada. (sugerida, no consultada en esta versión)
+- Darko Suvin, «Metamorphoses of Science Fiction». Qué respalda: la noción de extrañamiento cognitivo y novum (ficha confirmada: https://openlibrary.org/works/OL4239435W; consultada el 2026-12-27; contenido no consultado).
+- Tzvetan Todorov, «Introducción a la literatura fantástica». Qué respalda: la definición de lo fantástico como vacilación (ficha confirmada: https://openlibrary.org/works/OL466654W; consultada el 2026-12-27; contenido no consultado).
+- J. R. R. Tolkien, ensayo «Sobre los cuentos de hadas». Qué respalda: la idea de mundo secundario (ficha confirmada: https://openlibrary.org/works/OL13421438W; consultada el 2026-12-27; contenido no consultado).
+- Mary Shelley, «Frankenstein o el moderno Prometeo». Qué respalda: el ejemplo de prodigio por investigación humana (verificada: https://www.gutenberg.org/cache/epub/41445/pg41445.txt; consultada el 2026-12-27).
+- Ursula K. Le Guin, «La mano izquierda de la oscuridad». Qué respalda: el ejemplo de consecuencias sociales de una diferencia (ficha confirmada: https://openlibrary.org/works/OL59800W; consultada el 2026-12-27; contenido no consultado).
+- Mark Dery, texto «Black to the Future». Qué respalda: la formulación del término afrofuturismo (ficha confirmada: https://doi.org/10.1215/00382876-92-4-735; consultada el 2026-12-27; contenido no consultado).
+- The Encyclopedia of Science Fiction, obra de referencia dirigida por John Clute y otros. Qué respalda: datos sobre autores, obras y tradiciones, que conviene comprobar en cada entrada (verificada: https://sf-encyclopedia.com/masthead y https://sf-encyclopedia.com/; consultada el 2026-12-27; las entradas concretas deben comprobarse una a una).
 
 ## Conexiones y siguiente paso
 

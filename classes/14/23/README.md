@@ -371,13 +371,13 @@ Usa obras publicadas por sus autores dentro de los usos que la ley aplicable per
 
 ## Fuentes
 
-- *Popol Vuh*, en traducción identificada, por ejemplo la de Adrián Recinos al castellano. Qué respalda: el contenido y la historia del manuscrito según su introducción (sugerida, no consultada en esta versión).
-- Felipe Guaman Poma de Ayala, *El primer nueva corónica y buen gobierno*, hacia 1615. Qué respalda: un texto colonial de autor andino con texto y dibujos (sugerida, no consultada en esta versión).
-- Elicura Chihuailaf, *Recado confidencial a los chilenos*, 1999. Qué respalda: una voz mapuche actual en ensayo (sugerida, no consultada en esta versión).
-- Leonel Lienlaf, *Se ha despertado el ave de mi corazón*, 1989. Qué respalda: poesía mapuche bilingüe (sugerida, no consultada en esta versión).
-- Naciones Unidas, *Declaración sobre los derechos de los pueblos indígenas*, 2007. Qué respalda: artículos 13 y 31 (oficial).
-- Global Indigenous Data Alliance, principios CARE. Qué respalda: criterios de gobernanza de datos indígenas (sugerida, no consultada en esta versión).
-- Walter J. Ong, *Oralidad y escritura*, 1982. Qué respalda: diferencias entre culturas orales y escritas, con generalizaciones que han sido discutidas (sugerida, no consultada en esta versión).
+- *Popol Vuh*, en traducción identificada, por ejemplo la de Adrián Recinos al castellano. Qué respalda: el contenido y la historia del manuscrito según su introducción (ficha confirmada: https://openlibrary.org/works/OL22967961W; consultada el 2026-12-27; contenido no consultado).
+- Felipe Guaman Poma de Ayala, *El primer nueva corónica y buen gobierno*, hacia 1615. Qué respalda: un texto colonial de autor andino con texto y dibujos (ficha confirmada: https://openlibrary.org/works/OL1202783W; consultada el 2026-12-27; contenido no consultado).
+- Elicura Chihuailaf, *Recado confidencial a los chilenos*, 1999. Qué respalda: una voz mapuche actual en ensayo (ficha confirmada: https://openlibrary.org/works/OL2418159W; consultada el 2026-12-27; contenido no consultado).
+- Leonel Lienlaf, *Se ha despertado el ave de mi corazón*, 1989. Qué respalda: poesía mapuche bilingüe (ficha confirmada: https://openlibrary.org/works/OL4531036W; consultada el 2026-12-27; contenido no consultado).
+- Naciones Unidas, *Declaración sobre los derechos de los pueblos indígenas*, 2007. Qué respalda: artículos 13 y 31 (oficial; verificada: https://www.un.org/development/desa/indigenouspeoples/wp-content/uploads/sites/19/2018/11/UNDRIP_E_web.pdf; consultada el 2026-12-27).
+- Global Indigenous Data Alliance, principios CARE. Qué respalda: criterios de gobernanza de datos indígenas (verificada: https://www.gida-global.org/careprinciples; consultada el 2026-12-27).
+- Walter J. Ong, *Oralidad y escritura*, 1982. Qué respalda: diferencias entre culturas orales y escritas, con generalizaciones que han sido discutidas (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb34824079z; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

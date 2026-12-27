@@ -371,12 +371,12 @@ En lo ético, evita tratar tradiciones religiosas como decorado y no ridiculices
 
 ## Fuentes
 
-- Robert Irwin, *The Arabian Nights: A Companion* (1994). Qué respalda: historia textual, traducciones y contexto de la colección. (sugerida, no consultada en esta versión)
-- Ulrich Marzolph y Richard van Leeuwen, *The Arabian Nights Encyclopedia* (2004). Qué respalda: cuentos, versiones y recepción. (sugerida, no consultada en esta versión)
-- *Encyclopaedia Iranica*. Qué respalda: entradas sobre Ferdousí, Jayam, Rumi y Hafez. (sugerida, no consultada en esta versión)
-- Roger Allen, *An Introduction to Arabic Literature* (2000). Qué respalda: géneros y periodos de la literatura árabe. (sugerida, no consultada en esta versión)
-- Edward W. Said, *Orientalismo* (1978). Qué respalda: crítica de las representaciones de Oriente. (sugerida, no consultada en esta versión)
-- Biblioteca Virtual Miguel de Cervantes. Qué respalda: localización de obras medievales en castellano relacionadas, como *Calila e Dimna*. (sugerida, no consultada en esta versión)
+- Robert Irwin, *The Arabian Nights: A Companion* (1994). Qué respalda: historia textual, traducciones y contexto de la colección (ficha confirmada: https://openlibrary.org/works/OL149058W; consultada el 2026-12-27; contenido no consultado).
+- Ulrich Marzolph y Richard van Leeuwen, *The Arabian Nights Encyclopedia* (2004). Qué respalda: cuentos, versiones y recepción (ficha confirmada: https://openlibrary.org/works/OL18510956W; consultada el 2026-12-27; contenido no consultado).
+- *Encyclopaedia Iranica*. Qué respalda: entradas sobre Ferdousí, Jayam, Rumi y Hafez (verificada: https://www.iranicaonline.org/articles/hafez-i y https://www.iranicaonline.org/articles/ferdowsi y https://www.iranicaonline.org/articles/khayyam-omar y https://www.iranicaonline.org/articles/rumi-jalal-al-din; consultada el 2026-12-27; existen las entradas de los cuatro poetas).
+- Roger Allen, *An Introduction to Arabic Literature* (2000). Qué respalda: géneros y periodos de la literatura árabe (ficha confirmada: https://openlibrary.org/works/OL8326545W; consultada el 2026-12-27; contenido no consultado).
+- Edward W. Said, *Orientalismo* (1978). Qué respalda: crítica de las representaciones de Oriente (ficha confirmada: https://openlibrary.org/works/OL27405W; consultada el 2026-12-27; contenido no consultado).
+- Biblioteca Virtual Miguel de Cervantes. Qué respalda: localización de obras medievales en castellano relacionadas, como *Calila e Dimna* (verificada: https://lluisvives.com/obras/materia/literatura-india-6623; consultada el 2026-12-27; catálogo de la Biblioteca Virtual con un estudio sobre una fábula de *Calila e Dimna*).
 
 ## Conexiones y siguiente paso
 

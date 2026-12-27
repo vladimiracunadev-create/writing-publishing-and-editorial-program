@@ -382,12 +382,12 @@ Después vuelve a la obra y observa qué no explica. Lo que un autor da por sabi
 
 ## Fuentes
 
-- Edward W. Said, *Orientalismo*, 1978. Qué respalda: la relación entre representación, saber y poder (sugerida, no consultada en esta versión).
-- Chinua Achebe, *Todo se desmorona* (Things Fall Apart), 1958. Qué respalda: el caso central de narración desde dentro (sugerida, no consultada en esta versión).
-- Ngũgĩ wa Thiong'o, *Descolonizar la mente*, 1986. Qué respalda: los argumentos sobre lengua y dependencia (sugerida, no consultada en esta versión).
-- Bill Ashcroft, Gareth Griffiths y Helen Tiffin, *The Empire Writes Back*, 1989. Qué respalda: el panorama teórico de respuesta desde las lenguas imperiales (sugerida, no consultada en esta versión).
-- Frantz Fanon, *Los condenados de la tierra*, 1961. Qué respalda: los efectos políticos y psicológicos del dominio colonial (sugerida, no consultada en esta versión).
-- Gayatri Chakravorty Spivak, «Can the Subaltern Speak?», 1988. Qué respalda: el problema de hablar en nombre de otros (sugerida, no consultada en esta versión).
+- Edward W. Said, *Orientalismo*, 1978. Qué respalda: la relación entre representación, saber y poder (ficha confirmada: https://openlibrary.org/works/OL27405W; consultada el 2026-12-27; contenido no consultado).
+- Chinua Achebe, *Todo se desmorona* (Things Fall Apart), 1958. Qué respalda: el caso central de narración desde dentro (ficha confirmada: https://openlibrary.org/works/OL891786W; consultada el 2026-12-27; contenido no consultado).
+- Ngũgĩ wa Thiong'o, *Descolonizar la mente*, 1986. Qué respalda: los argumentos sobre lengua y dependencia (ficha confirmada: https://openlibrary.org/works/OL7986924W; consultada el 2026-12-27; ficha del original inglés; contenido no consultado).
+- Bill Ashcroft, Gareth Griffiths y Helen Tiffin, *The Empire Writes Back*, 1989. Qué respalda: el panorama teórico de respuesta desde las lenguas imperiales (ficha confirmada: https://openlibrary.org/works/OL176281W; consultada el 2026-12-27; contenido no consultado).
+- Frantz Fanon, *Los condenados de la tierra*, 1961. Qué respalda: los efectos políticos y psicológicos del dominio colonial (ficha confirmada: https://openlibrary.org/works/OL31677379W; consultada el 2026-12-27; ficha del original francés; contenido no consultado).
+- Gayatri Chakravorty Spivak, «Can the Subaltern Speak?», 1988. Qué respalda: el problema de hablar en nombre de otros (ficha confirmada: https://openlibrary.org/works/OL18803698W; consultada el 2026-12-27; ficha de un volumen de 2010 sobre el ensayo; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

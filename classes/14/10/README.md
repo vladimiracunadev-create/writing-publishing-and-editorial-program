@@ -404,12 +404,12 @@ Si recurres a IA para entender un verso medieval, contrástalo con las notas de 
 
 ## Fuentes
 
-- Ernst Robert Curtius, *Literatura europea y Edad Media latina* (1948). Qué respalda: continuidad de la tradición latina y sus tópicos. (sugerida, no consultada en esta versión)
-- Paul Zumthor, *La letra y la voz* (1987). Qué respalda: relación entre escritura y actuación oral medieval. (sugerida, no consultada en esta versión)
-- Erich Auerbach, *Mímesis* (1946). Qué respalda: análisis de la representación en textos medievales, incluido Dante. (sugerida, no consultada en esta versión)
-- Alberto Montaner (ed.), *Cantar de mio Cid*. Qué respalda: texto, manuscrito y problemas de fecha y autoría. (sugerida, no consultada en esta versión)
-- Alan Deyermond, *Historia de la literatura española. La Edad Media* (1973). Qué respalda: géneros y obras castellanas. (sugerida, no consultada en esta versión)
-- Biblioteca Nacional de España. Qué respalda: localización y descripción del códice del *Cantar*. (sugerida, no consultada en esta versión)
+- Ernst Robert Curtius, *Literatura europea y Edad Media latina* (1948). Qué respalda: continuidad de la tradición latina y sus tópicos (ficha confirmada: https://openlibrary.org/works/OL10219560W; consultada el 2026-12-27; contenido no consultado).
+- Paul Zumthor, *La letra y la voz* (1987). Qué respalda: relación entre escritura y actuación oral medieval (ficha confirmada: https://openlibrary.org/works/OL1314974W; consultada el 2026-12-27; contenido no consultado).
+- Erich Auerbach, *Mímesis* (1946). Qué respalda: análisis de la representación en textos medievales, incluido Dante (ficha confirmada: https://openlibrary.org/works/OL159300W; consultada el 2026-12-27; contenido no consultado).
+- Alberto Montaner (ed.), *Cantar de mio Cid*. Qué respalda: texto, manuscrito y problemas de fecha y autoría (ficha confirmada: https://openlibrary.org/works/OL26394412W; consultada el 2026-12-27; contenido no consultado).
+- Alan Deyermond, *Historia de la literatura española. La Edad Media* (1973). Qué respalda: géneros y obras castellanas (ficha confirmada: https://openlibrary.org/works/OL17988921W; consultada el 2026-12-27; contenido no consultado).
+- Biblioteca Nacional de España. Qué respalda: localización y descripción del códice del *Cantar* (verificada: https://www.bne.es/sites/default/files/repositorio-archivos/ENRIQUE_JEREZ._Un_cxdice_xnico_para_un_poema_xnico.pdf; consultada el 2026-12-27; Códice de Vivar, signatura Vitr/7/17).
 
 ## Conexiones y siguiente paso
 

@@ -389,12 +389,12 @@ El flujo es tu procedimiento para cualquier sospecha de eco, en latín o en una 
 
 ## Fuentes
 
-- Virgilio, *Eneida*, en una traducción identificada: respalda la observación de estructura, escenas y final (sugerida, no consultada en esta versión).
-- Horacio, *Arte poética* y *Odas*, en edición anotada: respalda los consejos y expresiones mencionados (sugerida, no consultada en esta versión).
-- Gian Biagio Conte, *Latin Literature: A History*, Johns Hopkins University Press: respalda el panorama de autores y géneros (sugerida, no consultada en esta versión).
-- Michael von Albrecht, *Historia de la literatura romana*, Herder: respalda la relación con modelos griegos y la recepción (sugerida, no consultada en esta versión).
-- Stephen Hinds, *Allusion and Intertext*, Cambridge University Press, 1998: respalda el análisis de la alusión en la poesía latina (sugerida, no consultada en esta versión).
-- Gilbert Highet, *La tradición clásica*, Fondo de Cultura Económica: respalda la influencia posterior en las literaturas europeas (sugerida, no consultada en esta versión).
+- Virgilio, *Eneida*, en una traducción identificada: respalda la observación de estructura, escenas y final (verificada: https://classics.mit.edu/Virgil/aeneid.12.xii.html; consultada el 2026-12-27; libro XII en la traducción inglesa de Dryden).
+- Horacio, *Arte poética* y *Odas*, en edición anotada: respalda los consejos y expresiones mencionados (verificada: https://www.poetryintranslation.com/PITBR/Latin/HoraceArsPoetica.php y https://www.poetryintranslation.com/PITBR/Latin/HoraceOdesBkI.php; consultada el 2026-12-27; traducción inglesa; de las *Odas* se abrió el libro I).
+- Gian Biagio Conte, *Latin Literature: A History*, Johns Hopkins University Press: respalda el panorama de autores y géneros (ficha confirmada: https://openlibrary.org/works/OL2897021W; consultada el 2026-12-27; contenido no consultado).
+- Michael von Albrecht, *Historia de la literatura romana*, Herder: respalda la relación con modelos griegos y la recepción (ficha confirmada: https://openlibrary.org/works/OL9071641W; consultada el 2026-12-27; contenido no consultado).
+- Stephen Hinds, *Allusion and Intertext*, Cambridge University Press, 1998: respalda el análisis de la alusión en la poesía latina (ficha confirmada: https://openlibrary.org/works/OL2637517W; consultada el 2026-12-27; contenido no consultado).
+- Gilbert Highet, *La tradición clásica*, Fondo de Cultura Económica: respalda la influencia posterior en las literaturas europeas (ficha confirmada: https://openlibrary.org/works/OL1344796W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 
