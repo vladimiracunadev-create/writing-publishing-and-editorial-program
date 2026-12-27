@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-48%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-14-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-28-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-48%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-14-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-28-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,24 +67,24 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [48.01 · Ética editorial: principios](../classes/48/01/README.md) | Análisis de un caso con principios en conflicto, decisión y justificación | 📝 ficha (por desarrollar) |
-| 2 | [48.02 · Integridad académica y autoría](../classes/48/02/README.md) | Tabla de contribuciones de un libro colectivo con criterio de autoría aplicado | 📝 ficha (por desarrollar) |
-| 3 | [48.03 · Representación, diversidad e inclusión](../classes/48/03/README.md) | Auditoría de un catálogo o colección con criterios, resultados y acciones propuestas | 📝 ficha (por desarrollar) |
-| 4 | [48.04 · Sensibilidad cultural y lectores sensibles](../classes/48/04/README.md) | Informe de lectura sensible con observaciones, justificación y decisión de la editorial | 📝 ficha (por desarrollar) |
-| 5 | [48.05 · Censura, autocensura y libertad de expresión](../classes/48/05/README.md) | Registro de un caso con riesgos, alternativas y decisión motivada | 📝 ficha (por desarrollar) |
-| 6 | [48.06 · Conflictos de interés](../classes/48/06/README.md) | Registro de intereses de un equipo editorial con medidas de gestión | 📝 ficha (por desarrollar) |
-| 7 | [48.07 · Transparencia y trato con autores](../classes/48/07/README.md) | Carta de condiciones a una persona autora con plazos, costos y derechos en lenguaje claro | 📝 ficha (por desarrollar) |
-| 8 | [48.08 · Transparencia en el uso de IA](../classes/48/08/README.md) | Declaración de uso de IA completa de un proyecto con tareas, supervisión y datos | 📝 ficha (por desarrollar) |
-| 9 | [48.09 · Sostenibilidad ambiental del libro](../classes/48/09/README.md) | Ficha de impacto de un libro con decisiones de papel, tiraje y logística justificadas | 📝 ficha (por desarrollar) |
-| 10 | [48.10 · Condiciones laborales en la cadena editorial](../classes/48/10/README.md) | Modelo de carta de encargo con tarifa, plazo, derechos y crédito | 📝 ficha (por desarrollar) |
-| 11 | [48.11 · Bibliodiversidad y pluralidad editorial](../classes/48/11/README.md) | Análisis de variedad de un catálogo o escaparate con datos y conclusiones prudentes | 📝 ficha (por desarrollar) |
-| 12 | [48.12 · Lenguas minoritarias y pueblos originarios en edición](../classes/48/12/README.md) | Protocolo de colaboración con una comunidad con consentimiento, autoría y aprobación | 📝 ficha (por desarrollar) |
-| 13 | [48.13 · Gestión de errores y rectificación pública](../classes/48/13/README.md) | Protocolo de rectificación con niveles de gravedad, responsables y modelo de aviso | 📝 ficha (por desarrollar) |
-| 14 | [48.14 · Política institucional de ética editorial](../classes/48/14/README.md) | Política de ética editorial de una editorial ficticia con procedimientos y responsables | 📝 ficha (por desarrollar) |
+| 1 | [48.01 · Ética editorial: principios](../classes/48/01/README.md) | Análisis de un caso con principios en conflicto, decisión y justificación | ✅ desarrollada |
+| 2 | [48.02 · Integridad académica y autoría](../classes/48/02/README.md) | Tabla de contribuciones de un libro colectivo con criterio de autoría aplicado | ✅ desarrollada |
+| 3 | [48.03 · Representación, diversidad e inclusión](../classes/48/03/README.md) | Auditoría de un catálogo o colección con criterios, resultados y acciones propuestas | ✅ desarrollada |
+| 4 | [48.04 · Sensibilidad cultural y lectores sensibles](../classes/48/04/README.md) | Informe de lectura sensible con observaciones, justificación y decisión de la editorial | ✅ desarrollada |
+| 5 | [48.05 · Censura, autocensura y libertad de expresión](../classes/48/05/README.md) | Registro de un caso con riesgos, alternativas y decisión motivada | ✅ desarrollada |
+| 6 | [48.06 · Conflictos de interés](../classes/48/06/README.md) | Registro de intereses de un equipo editorial con medidas de gestión | ✅ desarrollada |
+| 7 | [48.07 · Transparencia y trato con autores](../classes/48/07/README.md) | Carta de condiciones a una persona autora con plazos, costos y derechos en lenguaje claro | ✅ desarrollada |
+| 8 | [48.08 · Transparencia en el uso de IA](../classes/48/08/README.md) | Declaración de uso de IA completa de un proyecto con tareas, supervisión y datos | ✅ desarrollada |
+| 9 | [48.09 · Sostenibilidad ambiental del libro](../classes/48/09/README.md) | Ficha de impacto de un libro con decisiones de papel, tiraje y logística justificadas | ✅ desarrollada |
+| 10 | [48.10 · Condiciones laborales en la cadena editorial](../classes/48/10/README.md) | Modelo de carta de encargo con tarifa, plazo, derechos y crédito | ✅ desarrollada |
+| 11 | [48.11 · Bibliodiversidad y pluralidad editorial](../classes/48/11/README.md) | Análisis de variedad de un catálogo o escaparate con datos y conclusiones prudentes | ✅ desarrollada |
+| 12 | [48.12 · Lenguas minoritarias y pueblos originarios en edición](../classes/48/12/README.md) | Protocolo de colaboración con una comunidad con consentimiento, autoría y aprobación | ✅ desarrollada |
+| 13 | [48.13 · Gestión de errores y rectificación pública](../classes/48/13/README.md) | Protocolo de rectificación con niveles de gravedad, responsables y modelo de aviso | ✅ desarrollada |
+| 14 | [48.14 · Política institucional de ética editorial](../classes/48/14/README.md) | Política de ética editorial de una editorial ficticia con procedimientos y responsables | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Ética editorial: principios
 
