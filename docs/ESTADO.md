@@ -4,11 +4,11 @@ Resumen verificable y sin adornos. Última revisión: **2026-12-27** · versión
 
 | Elemento | Estado |
 |---|---|
-| Temario: 50 partes y 1.097 clases con título propio, numeradas por bloque | ✅ completo y auditado (`scripts/audit.py`) |
-| Estructura de cada clase (propósito, taller, errores, ejercicios, evidencia, evaluación) | ✅ en todas |
+| Temario: 50 partes y 1097 clases con título propio, numeradas por bloque | ✅ completo y auditado (`scripts/audit.py`) |
+| Estructura de cada clase (idea paso a paso, ejemplo, práctica, ejercicios, errores, autoevaluación, evidencia, límites, fuentes) | ✅ en todas |
 | Catálogo de 57 roles con ficha detallada | ✅ redactado; 🟡 pendiente de revisión por profesionales de cada área |
 | 29 rutas (01–29) y ruta de adaptación transmedia, con etapas, clases y proyectos | ✅ redactadas; 🟡 pendientes de revisión experta |
-| Clases desarrolladas (≥5.000 palabras y figuras SVG) | ✅ 1.097 de 1.097; 🟡 revisión experta y verificación de fuentes pendientes |
+| Clases desarrolladas (≥5.000 palabras y figuras SVG) | ✅ 1097 de 1097; 🟡 revisión experta y verificación de fuentes pendientes |
 | 50 bloques con guía propia (`partes/`, SVG, clase por clase, fuentes) | ✅ redactados; 🟡 referencias «sugerida» sin consultar y descripciones de clase por ampliar |
 | 39 guías temáticas en `docs/` | ✅ redactadas; 🟡 referencias marcadas «verificar edición vigente» |
 | Documentación, plantillas y gobierno del repositorio | ✅ |

@@ -11,7 +11,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y 
 - El glosario enlaza cada término con su bloque y sus clases.
 
 ### Contenido
-- **1.097 clases desarrolladas** (bloques 01 a 50), cada una con al menos 5.000 palabras, ejemplo guiado, práctica, ejercicios, autoevaluación, evidencia, fuentes y figuras SVG. Fuente en `data/clases/`, validada por `scripts/clases.py`.
+- **1097 clases desarrolladas** (bloques 01 a 50), cada una con al menos 5.000 palabras, ejemplo guiado, práctica, ejercicios, autoevaluación, evidencia, fuentes y figuras SVG. Fuente en `data/clases/`, validada por `scripts/clases.py`.
 - Fichas y clases de Affinity Publisher y Sigil actualizadas (consulta del 2026-12-25).
 
 ### Pendiente
@@ -21,7 +21,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y 
 Primera versión pública del programa.
 
 ### Contenido
-- **Currículo de tamaño variable:** 50 partes de 12 a 39 clases (1.097 clases en total), con título temático propio por clase. No hay un número cerrado: se amplía en [`scripts/curriculum_source.py`](scripts/curriculum_source.py).
+- **Currículo de tamaño variable:** 50 partes de 12 a 39 clases (1097 clases en total), con título temático propio por clase. No hay un número cerrado: se amplía en [`scripts/curriculum_source.py`](scripts/curriculum_source.py).
 - **57 roles profesionales** en 8 familias ([`roles/`](roles/README.md)), con ficha detallada, ruta de formación y progresión: escritores, guionistas, editores, gerentes editoriales, productores, directores, actores, diseño, datos, comunidad y legal.
 - Partes para los roles de dirección y gerencia editorial, guion y dramaturgia audiovisual, y escena, pantalla y producción de obras, además de periodismo, poesía, humor, metadatos, publicación científica, bibliotecología, localización, accesibilidad, ética y evaluación.
 - 29 rutas numeradas (01–29, de 150 a 170 líneas cada una: objetivo, perfiles, etapas con clases, proyectos con criterio de aceptación, errores y cierre) más la ruta de adaptación transmedia; 3 atlas con fichas-resumen de autores, obras y movimientos.

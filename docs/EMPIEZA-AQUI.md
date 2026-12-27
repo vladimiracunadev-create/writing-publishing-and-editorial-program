@@ -20,11 +20,11 @@ No necesitas instalar nada: el programa es una colección de documentos Markdown
 | Enseñar con este material | [Programa maestro](PROGRAMA-MAESTRO.md) | [Rúbrica](rubrica-evaluacion.md) |
 
 ## Cómo estudiar una clase
-1. Lee el **propósito** y los **resultados de aprendizaje**.
-2. Recorre la **secuencia de estudio** y haz el **taller guiado**.
-3. Trabaja el **laboratorio de errores** y los **ejercicios**.
-4. Deja la **evidencia obligatoria** (un artefacto concreto) y autoevalúate con la rúbrica.
-5. Si usaste IA, registra herramienta, propósito, verificación y decisión humana.
+1. Lee **Antes de empezar** y los **resultados de aprendizaje**.
+2. Estudia **la idea, paso a paso** y el **ejemplo guiado**.
+3. Haz la **práctica** y los **ejercicios**, y revisa los **errores comunes**.
+4. Responde la **autoevaluación** y deja la **evidencia** que pide la clase.
+5. Si usaste IA, registra herramienta, propósito, verificación y decisión humana ([plantilla](../templates/declaracion-uso-ia.md)).
 
 ## Niveles de competencia
 L0 no iniciado · L1 reconoce · L2 comprende · L3 aplica · L4 analiza · L5 corrige · L6 crea · L7 publica · L8 profesionaliza · L9 enseña · L10 innova.

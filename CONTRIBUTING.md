@@ -12,6 +12,7 @@
 | Quieres cambiar… | Edita | Luego |
 |---|---|---|
 | Una clase nueva o el orden | `scripts/curriculum_source.py` y `data/partes/NN.json` | `python3 scripts/renumerar.py` y luego `python3 scripts/build_curriculum.py` |
+| El contenido de una clase | `data/clases/BB/CC.md` | `python3 scripts/check_clase.py BB CC` y `python3 scripts/build_curriculum.py` |
 | Un rol (ficha) | `roles/<slug>.md`; catálogo en `data/roles.json` | `python3 scripts/audit.py` |
 | Las partes que recorre una ruta | `data/paths.json` | `python3 scripts/build_curriculum.py` |
 | Una pregunta de autoevaluación | `autoevaluaciones/preguntas.json` | `python3 scripts/audit.py` |
@@ -39,7 +40,7 @@ Cada bloque numera sus clases desde 01, sin cantidad fija. Una clase se cita com
 ## Criterios de calidad
 - **Fuentes primarias** o documentación oficial; las políticas comerciales llevan fecha de consulta.
 - **No copiar** textos con derechos: se estudian mecanismos, no se reproducen voces ni obras.
-- **Mantener la estructura** de cada clase (propósito, resultados, taller, errores, ejercicios, evidencia, evaluación).
+- **Mantener la estructura** de cada clase: las secciones, las figuras y el mínimo de 5000 palabras que valida `scripts/clases.py` (`python3 scripts/check_clase.py BLOQUE CLASE`).
 - **Declarar el uso de IA** (herramienta, propósito, verificación humana, decisión final).
 - Español claro; no dejar numeraciones ni enlaces desactualizados.
 

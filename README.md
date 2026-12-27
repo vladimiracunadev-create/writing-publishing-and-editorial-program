@@ -46,7 +46,7 @@
 ---
 
 > [!IMPORTANT]
-> **Versión 0.1.0 (inicial).** El temario, los roles, las rutas y la documentación están completos y auditados, y **las 1.097 clases están desarrolladas** (mínimo 5.000 palabras cada una, con figuras SVG). Faltan la **verificación de las fuentes** y la **revisión por especialistas**: muchas referencias figuran como sugeridas y no consultadas. Consulta el [estado honesto](docs/ESTADO.md) y el [roadmap](ROADMAP.md).
+> **Versión 0.1.0 (inicial).** El temario, los roles, las rutas y la documentación están completos y auditados, y **las 1097 clases están desarrolladas** (mínimo 5.000 palabras cada una, con figuras SVG). Faltan la **verificación de las fuentes** y la **revisión por especialistas**: muchas referencias figuran como sugeridas y no consultadas. Consulta el [estado honesto](docs/ESTADO.md) y el [roadmap](ROADMAP.md).
 
 > [!NOTE]
 > **Aviso:** es material educativo. No es asesoría legal ni garantiza empleo o ingresos. Las plantillas de derechos y contratos son didácticas. Lee [ética e integridad](ETICA_E_INTEGRIDAD.md).
@@ -172,14 +172,15 @@ Cada ruta ordena las partes que debes recorrer. [Ver todas →](paths/README.md)
 
 ## 🔬 Qué contiene cada clase
 
-1. 🎯 **Propósito** y **resultados de aprendizaje verificables**.
-2. ❓ **Pregunta guía** y **marco conceptual** en cuatro capas (lenguaje, oficio, criterio, industria).
-3. 🔁 **Secuencia de estudio:** observar → leer → comprender → desmontar → practicar → producir → feedback → corregir → justificar → transferir.
-4. 🛠️ **Taller guiado** y **laboratorio de errores** (síntoma → causa → impacto → corrección → prevención → evidencia).
-5. ✍️ **Ejercicios** en cinco niveles, de reconocer a transferir.
-6. 📎 **Evidencia obligatoria:** una clase no se completa por leerla.
-7. ✅ **Evaluación** ponderada (aprobación 70/100 sin error crítico) y **registro de uso de IA**.
-8. 👥 **Roles** que más usan la parte y navegación anterior/siguiente.
+Cada clase tiene al menos 5000 palabras, dos o tres figuras SVG y estas secciones:
+
+1. 🎯 **Antes de empezar**, **resultados de aprendizaje** y **por qué importa**.
+2. 🧠 **La idea, paso a paso** y un **ejemplo guiado**.
+3. 🛠️ **Práctica**, **ejercicios** y **errores comunes**.
+4. ✅ **Autoevaluación** y **glosario**.
+5. 📎 **Evidencia y criterio de aceptación:** una clase no se completa por leerla.
+6. ⚖️ **Límites** y **fuentes**, con indicación de cuáles no se consultaron.
+7. 🔗 **Conexiones y siguiente paso**, roles relacionados y navegación anterior/siguiente.
 
 ## 📖 De dónde sale el material
 
@@ -260,7 +261,7 @@ python3 scripts/build_curriculum.py  # regenera clases, partes, datos y document
 - 🚫 asesoría legal, fiscal ni de inversión;
 - 🚫 una promesa de empleo o de ingresos;
 - 🚫 una colección de textos copiados: se estudian **mecanismos**, no voces;
-- 🚫 (todavía) un curso revisado por especialistas: las 1.097 clases están redactadas, pero sus fuentes están sin verificar en buena parte.
+- 🚫 (todavía) un curso revisado por especialistas: las 1097 clases están redactadas, pero sus fuentes están sin verificar en buena parte.
 
 </td>
 </tr>

@@ -1,10 +1,10 @@
 # ❓ Preguntas frecuentes
 
-**¿Qué es este programa?** Un currículo abierto en español de [50 partes y 1.097 clases](../classes/README.md) para formarse en lectura, escritura, edición, publicación y tecnología editorial, con 57 [roles profesionales](../roles/README.md).
+**¿Qué es este programa?** Un currículo abierto en español de [50 partes y 1097 clases](../classes/README.md) para formarse en lectura, escritura, edición, publicación y tecnología editorial, con 57 [roles profesionales](../roles/README.md).
 
 **¿Por qué las partes tienen tamaños distintos?** Porque el alcance de cada tema es distinto. El currículo no tiene un número cerrado de clases: crece añadiendo líneas en `scripts/curriculum_source.py`.
 
-**¿Las clases ya están completamente escritas?** Sí: las 1.097 tienen contenido propio, práctica, ejercicios, evidencia, fuentes y figuras. Es la versión **0.1.0**: falta verificar buena parte de las fuentes y hacer una revisión por especialistas, así que contrasta los datos que vayas a usar en una decisión real.
+**¿Las clases ya están completamente escritas?** Sí: las 1097 tienen contenido propio, práctica, ejercicios, evidencia, fuentes y figuras. Es la versión **0.1.0**: falta verificar buena parte de las fuentes y hacer una revisión por especialistas, así que contrasta los datos que vayas a usar en una decisión real.
 
 **¿Debo hacerlo todo?** No. Elige una [ruta](../paths/README.md) o un [rol](../roles/README.md). El [syllabus](syllabus.md) da horas y plan.
 

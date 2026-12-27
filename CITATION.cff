@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Si usas este programa, cítalo así. El contenido es CC BY-NC-SA 4.0 y el código MIT."
 type: dataset
 title: "Programa Integral del Libro y la Edición"
-abstract: "Programa de aprendizaje de 1.097 clases, 50 partes, 57 roles, 29 rutas y 3 atlas sobre lectura, escritura, edición, publicación y tecnología editorial."
+abstract: "Programa de aprendizaje de 1097 clases, 50 partes, 57 roles, 29 rutas y 3 atlas sobre lectura, escritura, edición, publicación y tecnología editorial."
 authors:
   - family-names: Acuña
     given-names: Vladimir
