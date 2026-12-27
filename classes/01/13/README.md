@@ -410,12 +410,12 @@ El método tampoco mide la calidad por sí solo. Un texto puede cumplir su prop�
 
 ## Fuentes
 
-- Francine Prose, *Reading Like a Writer*, 2006. Respalda la lectura atenta de decisiones de palabra, frase y párrafo para aprender el oficio. (sugerida, no consultada en esta versión)
-- Wayne C. Booth, *The Rhetoric of Fiction*, 1961. Respalda la distinción entre autor, narrador y la relación retórica con el lector. (sugerida, no consultada en esta versión)
-- Gérard Genette, *Figures III*, 1972. Respalda las distinciones entre orden de los hechos y orden del relato, y entre voz y focalización. (sugerida, no consultada en esta versión)
-- Aristóteles, *Retórica*. Respalda pensar un discurso por su relación con quien escucha y con el efecto buscado. (sugerida, no consultada en esta versión)
-- Daniel Cassany, *Tras las líneas: sobre la lectura contemporánea*, 2006. Respalda identificar propósito e ideología sin confundirlos con el contenido explícito. (sugerida, no consultada en esta versión)
-- Mortimer J. Adler y Charles Van Doren, *Cómo leer un libro*, edición revisada de 1972. Respalda la lectura analítica que busca la estructura antes de juzgar. (sugerida, no consultada en esta versión)
+- Francine Prose, *Reading Like a Writer*, 2006. Qué respalda: la lectura atenta de decisiones de palabra, frase y párrafo para aprender el oficio (ficha confirmada: https://openlibrary.org/works/OL92836W; consultada el 2026-12-27; contenido no consultado).
+- Wayne C. Booth, *The Rhetoric of Fiction*, 1961. Qué respalda: la distinción entre autor, narrador y la relación retórica con el lector (ficha confirmada: https://openlibrary.org/works/OL1974015W; consultada el 2026-12-27; contenido no consultado).
+- Gérard Genette, *Figures III*, 1972. Qué respalda: las distinciones entre orden de los hechos y orden del relato, y entre voz y focalización (ficha confirmada: https://openlibrary.org/works/OL2880746W; consultada el 2026-12-27; contenido no consultado).
+- Aristóteles, *Retórica*. Qué respalda: pensar un discurso por su relación con quien escucha y con el efecto buscado (verificada: https://classics.mit.edu/Aristotle/rhetoric.1.i.html; consultada el 2026-12-27).
+- Daniel Cassany, *Tras las líneas: sobre la lectura contemporánea*, 2006. Qué respalda: identificar propósito e ideología sin confundirlos con el contenido explícito (ficha confirmada: https://openlibrary.org/works/OL3590972W; consultada el 2026-12-27; contenido no consultado).
+- Mortimer J. Adler y Charles Van Doren, *Cómo leer un libro*, edición revisada de 1972. Qué respalda: la lectura analítica que busca la estructura antes de juzgar (ficha confirmada: https://www.lecturalia.com/libro/70925/como-leer-un-libro; consultada el 2026-12-27; contenido no consultado; la ficha es de la edición en español de Debate, 2001).
 
 ## Conexiones y siguiente paso
 

@@ -416,11 +416,11 @@ Escribe, si puedes, sin convertirlo en la nueva meta. Deja el puente para mañan
 
 ## Fuentes
 
-- Silvia, P. J., *How to Write a Lot*, American Psychological Association. Qué respalda: la programación de sesiones de escritura y el seguimiento del avance (sugerida, no consultada en esta versión).
-- Boice, R., *Professors as Writers*, New Forums Press. Qué respalda: las sesiones breves y regulares frente a la escritura en atracones (sugerida, no consultada en esta versión).
-- Lamott, A., *Bird by Bird*. Qué respalda: el enfoque de tareas pequeñas y borradores imperfectos (sugerida, no consultada en esta versión).
-- Gollwitzer, P. M., «Implementation Intentions: Strong Effects of Simple Plans», *American Psychologist*, 1999. Qué respalda: los planes del tipo «cuando ocurra X, haré Y» (sugerida, no consultada en esta versión).
-- Cassany, D., *La cocina de la escritura*, Anagrama. Qué respalda: la escritura como práctica que se organiza y se aprende (sugerida, no consultada en esta versión).
+- Silvia, P. J., *How to Write a Lot*, American Psychological Association. Qué respalda: la programación de sesiones de escritura y el seguimiento del avance (ficha confirmada: https://openlibrary.org/works/OL5826958W; consultada el 2026-12-27; contenido no consultado).
+- Boice, R., *Professors as Writers*, New Forums Press. Qué respalda: las sesiones breves y regulares frente a la escritura en atracones (ficha confirmada: https://openlibrary.org/works/OL2809826W; consultada el 2026-12-27; contenido no consultado).
+- Lamott, A., *Bird by Bird*. Qué respalda: el enfoque de tareas pequeñas y borradores imperfectos (ficha confirmada: https://openlibrary.org/works/OL489421W; consultada el 2026-12-27; contenido no consultado).
+- Gollwitzer, P. M., «Implementation Intentions: Strong Effects of Simple Plans», *American Psychologist*, 1999. Qué respalda: los planes del tipo «cuando ocurra X, haré Y» (verificada: https://api.openalex.org/works/doi:10.1037/0003-066x.54.7.493; consultada el 2026-12-27).
+- Cassany, D., *La cocina de la escritura*, Anagrama. Qué respalda: la escritura como práctica que se organiza y se aprende (ficha confirmada: https://openlibrary.org/works/OL3590968W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

@@ -430,11 +430,11 @@ Puedes, según el propósito. Para ubicar un tema puede bastar; para entender un
 
 ## Fuentes
 
-- Carl R. Rogers y Richard E. Farson, *Active Listening*, 1957. Qué respalda: el concepto de escucha activa y el valor de recoger lo que la otra persona expresa (sugerida, no consultada en esta versión).
-- Ralph G. Nichols y Leonard A. Stevens, *Are You Listening?*, 1957. Qué respalda: la escucha como destreza que puede observarse y mejorarse (sugerida, no consultada en esta versión).
-- Daniel Kahneman, *Attention and Effort*, 1973. Qué respalda: la atención como recurso limitado que se reparte entre tareas (sugerida, no consultada en esta versión).
-- Daniel Cassany, Marta Luna y Glòria Sanz, *Enseñar lengua*, 1994. Qué respalda: escuchar como habilidad lingüística que se enseña, con sus microdestrezas (sugerida, no consultada en esta versión).
-- Organización Mundial de la Salud. Qué respalda: la orientación general sobre pérdida auditiva y la necesidad de apoyos (oficial).
+- Carl R. Rogers y Richard E. Farson, *Active Listening*, 1957 (extracto reproducido por Gordon Training International). Qué respalda: el concepto de escucha activa y el valor de recoger lo que la otra persona expresa (verificada: https://www.gordontraining.com/free-workplace-articles/active-listening/; consultada el 2026-12-27).
+- Ralph G. Nichols y Leonard A. Stevens, *Are You Listening?*, 1957. Qué respalda: la escucha como destreza que puede observarse y mejorarse (ficha confirmada: https://openlibrary.org/works/OL1354023W; consultada el 2026-12-27; contenido no consultado).
+- Daniel Kahneman, *Attention and Effort*, 1973. Qué respalda: la atención como recurso limitado que se reparte entre tareas (ficha confirmada: https://openlibrary.org/works/OL7198970W; consultada el 2026-12-27; contenido no consultado).
+- Daniel Cassany, Marta Luna y Glòria Sanz, *Enseñar lengua*, 1994. Qué respalda: escuchar como habilidad lingüística que se enseña, con sus microdestrezas (ficha confirmada: https://openlibrary.org/works/OL17725498W; consultada el 2026-12-27; contenido no consultado).
+- Organización Mundial de la Salud, «Sordera y pérdida de la audición», nota descriptiva. Qué respalda: la orientación general sobre la pérdida de audición y los apoyos disponibles (dispositivos, subtitulado, lengua de signos) (oficial; verificada: https://www.who.int/es/news-room/fact-sheets/detail/deafness-and-hearing-loss; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

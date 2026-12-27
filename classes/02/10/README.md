@@ -418,10 +418,10 @@ Inteligencia artificial: algunas aplicaciones de notas y editores incorporan fun
 
 ## Fuentes
 
-- Pam A. Mueller y Daniel M. Oppenheimer, «The Pen Is Mightier Than the Keyboard», *Psychological Science*, 2014. Qué respalda: el hallazgo inicial sobre apuntes a mano frente a ordenador (sugerida, no consultada en esta versión).
-- Kayla Morehead, John Dunlosky y Katherine A. Rawson, «How Much Mightier Is the Pen than the Keyboard for Note-Taking?», *Educational Psychology Review*, 2019. Qué respalda: los resultados más débiles o no concluyentes en una réplica (sugerida, no consultada en esta versión).
-- Christina Haas, *Writing Technology: Studies on the Materiality of Literacy*. Qué respalda: la influencia de la herramienta en procesos como planificar y leer el propio texto (sugerida, no consultada en esta versión).
-- World Wide Web Consortium, *Web Content Accessibility Guidelines (WCAG) 2.2*. Qué respalda: principios de accesibilidad de contenidos digitales (oficial).
+- Pam A. Mueller y Daniel M. Oppenheimer, «The Pen Is Mightier Than the Keyboard», *Psychological Science*, 2014. Qué respalda: el hallazgo inicial sobre apuntes a mano frente a ordenador (verificada: https://api.openalex.org/works/doi:10.1177/0956797614524581; consultada el 2026-12-27).
+- Kayla Morehead, John Dunlosky y Katherine A. Rawson, «How Much Mightier Is the Pen than the Keyboard for Note-Taking?», *Educational Psychology Review*, 2019. Qué respalda: la réplica directa sin diferencias consistentes entre grupos y con efectos pequeños no significativos a favor de la escritura a mano (resumen en ERIC) (verificada: https://eric.ed.gov/?id=EJ1225471; consultada el 2026-12-27).
+- Christina Haas, *Writing Technology: Studies on the Materiality of Literacy*. Qué respalda: la influencia de la herramienta en procesos como planificar y leer el propio texto (ficha confirmada: https://openlibrary.org/works/OL3751578W; consultada el 2026-12-27; contenido no consultado).
+- World Wide Web Consortium, *Web Content Accessibility Guidelines (WCAG) 2.2*. Qué respalda: principios de accesibilidad de contenidos digitales (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

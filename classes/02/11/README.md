@@ -421,11 +421,11 @@ Accesibilidad: quien no pueda copiar a mano puede teclear, dictar leyendo despac
 
 ## Fuentes
 
-- Quintiliano, *Instituciones oratorias* (libro X). Qué respalda: la imitación de modelos como parte de la formación, y la advertencia de no quedarse en ella (sugerida, no consultada en esta versión).
-- Benjamin Franklin, *Autobiografía*. Qué respalda: un testimonio de práctica por reconstrucción de textos admirados (sugerida, no consultada en esta versión).
-- Francine Prose, *Reading Like a Writer*. Qué respalda: la lectura atenta de frases y párrafos como aprendizaje de escritura (sugerida, no consultada en esta versión).
-- Raymond Queneau, *Ejercicios de estilo*. Qué respalda: la variación de una misma materia en formas distintas (sugerida, no consultada en esta versión).
-- Organización Mundial de la Propiedad Intelectual, Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Qué respalda: el marco internacional de la protección de obras literarias (oficial).
+- Quintiliano, *Instituciones oratorias* (libro X). Qué respalda: la imitación de modelos como parte de la formación y la advertencia de que por sí sola no basta (texto latino, libro X) (verificada: https://www.thelatinlibrary.com/quintilian/quintilian.institutio10.shtml; consultada el 2026-12-27).
+- Benjamin Franklin, *Autobiografía*. Qué respalda: su testimonio de práctica reconstruyendo textos de *The Spectator* (texto original en inglés) (verificada: https://www.gutenberg.org/cache/epub/20203/pg20203.txt; consultada el 2026-12-27).
+- Francine Prose, *Reading Like a Writer*. Qué respalda: la lectura atenta de frases y párrafos como aprendizaje de escritura (ficha confirmada: https://openlibrary.org/works/OL92836W; consultada el 2026-12-27; contenido no consultado).
+- Raymond Queneau, *Ejercicios de estilo*. Qué respalda: la variación de una misma materia en formas distintas (ficha confirmada: https://openlibrary.org/works/OL1364374W; consultada el 2026-12-27; contenido no consultado).
+- Organización Mundial de la Propiedad Intelectual, Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Qué respalda: el marco internacional de la protección de obras literarias (oficial; verificada: https://www.wipo.int/wipolex/en/text/283698; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

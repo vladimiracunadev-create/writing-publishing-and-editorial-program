@@ -409,11 +409,11 @@ Inteligencia artificial: pedir a una herramienta que escriba la página en blanc
 
 ## Fuentes
 
-- Mike Rose, *Writer's Block: The Cognitive Dimension*. Qué respalda: el estudio del bloqueo ligado a reglas y estrategias de escritura rígidas (sugerida, no consultada en esta versión).
-- Peter Elbow, *Writing Without Teachers*, Oxford University Press. Qué respalda: la escritura libre y la separación entre producir y juzgar (sugerida, no consultada en esta versión).
-- Robert Boice, *Professors as Writers*. Qué respalda: sesiones breves y regulares frente a la escritura en atracones (sugerida, no consultada en esta versión).
-- Anne Lamott, *Bird by Bird*. Qué respalda: la idea de permitirse primeros borradores defectuosos y avanzar por partes pequeñas (sugerida, no consultada en esta versión).
-- Daniel Cassany, *La cocina de la escritura*, Anagrama. Qué respalda: la planificación y las estrategias para generar ideas (sugerida, no consultada en esta versión).
+- Mike Rose, *Writer's Block: The Cognitive Dimension*. Qué respalda: el estudio del bloqueo ligado a reglas de composición y estrategias de planificación rígidas o inadecuadas (resumen en ERIC) (verificada: https://eric.ed.gov/?id=ED248527; consultada el 2026-12-27).
+- Peter Elbow, *Writing Without Teachers*, Oxford University Press. Qué respalda: la escritura libre y la separación entre producir y juzgar (verificada: https://eric.ed.gov/?id=ED078431; consultada el 2026-12-27).
+- Robert Boice, *Professors as Writers*. Qué respalda: sesiones breves y regulares frente a la escritura en atracones (ficha confirmada: https://openlibrary.org/works/OL2809826W; consultada el 2026-12-27; contenido no consultado).
+- Anne Lamott, *Bird by Bird*. Qué respalda: la idea de permitirse primeros borradores defectuosos y avanzar por partes pequeñas (ficha confirmada: https://openlibrary.org/works/OL489421W; consultada el 2026-12-27; contenido no consultado).
+- Daniel Cassany, *La cocina de la escritura*, Anagrama. Qué respalda: la planificación y las estrategias para generar ideas (ficha confirmada: https://openlibrary.org/works/OL3590968W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

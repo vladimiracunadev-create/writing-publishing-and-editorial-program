@@ -426,12 +426,12 @@ Sobre la inteligencia artificial: una herramienta puede proponer recortes y dete
 
 ## Fuentes
 
-- William Strunk Jr. y E. B. White, *The Elements of Style*. Qué respalda: la atención a las palabras innecesarias y a la construcción directa en inglés (sugerida, no consultada en esta versión).
-- Joseph M. Williams y Joseph Bizup, *Style: Lessons in Clarity and Grace*. Qué respalda: la relación entre actores, acciones, nominalizaciones y claridad (sugerida, no consultada en esta versión).
-- Daniel Cassany, *La cocina de la escritura*, Anagrama. Qué respalda: orientaciones en español sobre párrafo, frase y revisión (sugerida, no consultada en esta versión).
-- William Zinsser, *On Writing Well*. Qué respalda: la revisión como eliminación de lo que no trabaja en la no ficción (sugerida, no consultada en esta versión).
-- ISO 24495-1:2023, *Plain language. Part 1: Governing principles and guidelines*. Qué respalda: el enfoque de lenguaje claro centrado en el lector (sugerida, no consultada en esta versión).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Libro de estilo de la lengua española*. Qué respalda: criterios de uso y estilo del español (sugerida, no consultada en esta versión).
+- William Strunk Jr. y E. B. White, *The Elements of Style*. Qué respalda: la recomendación de omitir palabras innecesarias y preferir la voz activa, comprobada en la edición de Strunk de dominio público, anterior a las revisiones de White (verificada: https://www.gutenberg.org/cache/epub/37134/pg37134.txt; consultada el 2026-12-27).
+- Joseph M. Williams y Joseph Bizup, *Style: Lessons in Clarity and Grace*. Qué respalda: la relación entre actores, acciones, nominalizaciones y claridad (ficha confirmada: https://openlibrary.org/works/OL37563548W; consultada el 2026-12-27; contenido no consultado).
+- Daniel Cassany, *La cocina de la escritura*, Anagrama. Qué respalda: orientaciones en español sobre párrafo, frase y revisión (ficha confirmada: https://openlibrary.org/works/OL3590968W; consultada el 2026-12-27; contenido no consultado).
+- William Zinsser, *On Writing Well*. Qué respalda: la revisión como eliminación de lo que no trabaja en la no ficción (ficha confirmada: https://openlibrary.org/works/OL2742235W; consultada el 2026-12-27; contenido no consultado).
+- ISO 24495-1:2023, *Plain language. Part 1: Governing principles and guidelines*. Qué respalda: el enfoque de lenguaje claro centrado en el lector (ficha confirmada: https://api.crossref.org/works/10.31468/dwr.1077; consultada el 2026-12-27; contenido no consultado; el registro es de una reseña de la norma, porque iso.org no permitió abrirla).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Libro de estilo de la lengua española*. Qué respalda: criterios de corrección y estilo del español (descripción general de la obra) (oficial; verificada: https://www.rae.es/obras-academicas/obras-linguisticas/libro-de-estilo-de-la-lengua-espanola; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

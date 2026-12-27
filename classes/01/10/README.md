@@ -369,11 +369,11 @@ Accesibilidad: puedes apoyarte en audio con la versión escrita, texto ampliado 
 
 ## Fuentes
 
-- William Grabe, *Reading in a Second Language: Moving from Theory to Practice*. Respalda la descripción de los procesos de lectura en segunda lengua (sugerida, no consultada en esta versión).
-- I. S. P. Nation, *Learning Vocabulary in Another Language*. Respalda el papel del vocabulario, la inferencia y el uso del diccionario (sugerida, no consultada en esta versión).
-- J. Charles Alderson, *Assessing Reading*. Respalda la distinción entre niveles y propósitos de comprensión (sugerida, no consultada en esta versión).
-- Consejo de Europa, *Marco común europeo de referencia para las lenguas*. Respalda la descripción de niveles de comprensión lectora (oficial).
-- Organización Mundial de la Propiedad Intelectual, *Convenio de Berna para la protección de las obras literarias y artísticas*. Respalda el marco internacional del derecho de autor y la traducción (oficial).
+- William Grabe, *Reading in a Second Language: Moving from Theory to Practice*. Qué respalda: la descripción de los procesos de lectura en segunda lengua (ficha confirmada: https://openlibrary.org/works/OL3278380W; consultada el 2026-12-27; contenido no consultado).
+- I. S. P. Nation, *Learning Vocabulary in Another Language*. Qué respalda: el papel del vocabulario, la inferencia y el uso del diccionario (ficha confirmada: https://openlibrary.org/works/OL3443321W; consultada el 2026-12-27; contenido no consultado).
+- J. Charles Alderson, *Assessing Reading*. Qué respalda: la distinción entre niveles y propósitos de comprensión (ficha confirmada: https://openlibrary.org/works/OL3131249W; consultada el 2026-12-27; contenido no consultado).
+- Consejo de Europa, *Marco común europeo de referencia para las lenguas* (traducción del Instituto Cervantes). Qué respalda: las actividades y propósitos de la comprensión de lectura y su descripción por niveles (oficial; verificada: https://cvc.cervantes.es/ensenanza/biblioteca_ele/marco/cap_04.htm; consultada el 2026-12-27).
+- Organización Mundial de la Propiedad Intelectual, *Convenio de Berna para la protección de las obras literarias y artísticas*. Qué respalda: el marco internacional del derecho de autor y la traducción (oficial; verificada: https://www.wipo.int/wipolex/en/text/283698; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

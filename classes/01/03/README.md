@@ -87,7 +87,7 @@ Ganas amplitud: puedes ver muchos textos, encontrar uno bueno entre varios, sabe
 
 ### Sobre las promesas de velocidad
 
-Verás métodos que prometen multiplicar tu velocidad sin perder comprensión. Conviene tratarlos con prudencia. La revisión de la investigación que publicaron Keith Rayner y sus colegas en 2016 concluyó que hay una tensión entre velocidad y comprensión y que no existe un atajo que la elimine; lo que mejora la lectura de manera sostenida es, sobre todo, la práctica y el dominio del lenguaje y del tema.
+Verás métodos que prometen multiplicar tu velocidad sin perder comprensión. Conviene tratarlos con prudencia. La revisión de la investigación que publicaron Keith Rayner y sus colegas en 2016 concluyó que hay una tensión entre velocidad y comprensión y que no existe un atajo que la elimine; lo que mejora la lectura de manera sostenida es, sobre todo, la práctica y el dominio del lenguaje.
 
 Algunas técnicas presentan las palabras una tras otra en el mismo punto de la pantalla. Quitan los movimientos de los ojos, pero también la posibilidad de volver atrás a una frase que no se entendió, y volver atrás forma parte de la comprensión en textos exigentes.
 
@@ -406,11 +406,11 @@ No. Una guía visual puede ayudar a no saltar líneas, especialmente al revisar.
 
 ## Fuentes
 
-- Keith Rayner, Elizabeth R. Schotter, Michael E. J. Masson, Mary C. Potter y Rebecca Treiman, «So Much to Read, So Little Time: How Do We Read, and Can Speed Reading Help?», *Psychological Science in the Public Interest*, 2016. Qué respalda: la tensión entre velocidad y comprensión (sugerida, no consultada en esta versión).
-- Mortimer J. Adler y Charles Van Doren, *How to Read a Book*, edición revisada de 1972. Qué respalda: la lectura de inspección previa a la lectura analítica (sugerida, no consultada en esta versión).
-- Isabel Solé, *Estrategias de lectura*, 1992. Qué respalda: ajustar estrategias al objetivo y supervisar la comprensión (sugerida, no consultada en esta versión).
-- Francine Prose, *Reading Like a Writer*, 2006. Qué respalda: la lectura demorada como aprendizaje del oficio (sugerida, no consultada en esta versión).
-- José Martínez de Sousa, *Manual de estilo de la lengua española*. Qué respalda: la práctica de la revisión y corrección de textos (sugerida, no consultada en esta versión).
+- Keith Rayner, Elizabeth R. Schotter, Michael E. J. Masson, Mary C. Potter y Rebecca Treiman, «So Much to Read, So Little Time: How Do We Read, and Can Speed Reading Help?», *Psychological Science in the Public Interest*, 2016. Qué respalda: el compromiso entre velocidad y comprensión, y que la mejora sostenida depende de la práctica y del dominio del lenguaje (resumen del artículo) (verificada: https://api.openalex.org/works/doi:10.1177/1529100615623267; consultada el 2026-12-27).
+- Mortimer J. Adler y Charles Van Doren, *How to Read a Book*, edición revisada de 1972. Qué respalda: la lectura de inspección previa a la lectura analítica (ficha confirmada: https://en.wikipedia.org/wiki/How_to_Read_a_Book; consultada el 2026-12-27; contenido no consultado; el resumen abierto recoge la edición de 1972 y los niveles de lectura).
+- Isabel Solé, *Estrategias de lectura*, 1992. Qué respalda: ajustar estrategias al objetivo y supervisar la comprensión (ficha confirmada: https://openlibrary.org/works/OL10284435W; consultada el 2026-12-27; contenido no consultado).
+- Francine Prose, *Reading Like a Writer*, 2006. Qué respalda: la lectura demorada como aprendizaje del oficio (ficha confirmada: https://openlibrary.org/works/OL92836W; consultada el 2026-12-27; contenido no consultado).
+- José Martínez de Sousa, *Manual de estilo de la lengua española*. Qué respalda: la práctica de la revisión y corrección de textos (ficha confirmada: https://trea.es/producto/manual-de-estilo-de-la-lengua-espanola/; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

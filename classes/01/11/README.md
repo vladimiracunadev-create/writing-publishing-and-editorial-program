@@ -400,12 +400,12 @@ Sobre la inteligencia artificial: puedes pedirle que te proponga formatos de reg
 
 ## Fuentes
 
-- Peter M. Gollwitzer, «Implementation intentions: Strong effects of simple plans», *American Psychologist*, 1999. Respalda la idea de unir una situación con una acción decidida de antemano. (sugerida, no consultada en esta versión)
-- Phillippa Lally y colaboradores, «How are habits formed: Modelling habit formation in the real world», *European Journal of Social Psychology*, 2010. Respalda que la automatización requiere repetición en contexto y varía entre personas. (sugerida, no consultada en esta versión)
-- Wendy Wood, *Good Habits, Bad Habits*, 2019. Respalda el papel del contexto y de la fricción en la conducta habitual. (sugerida, no consultada en esta versión)
-- Daniel Pennac, *Como una novela* (*Comme un roman*), 1992. Acompaña la reflexión sobre la libertad del lector, incluido abandonar un libro. (sugerida, no consultada en esta versión)
-- Isabel Solé, *Estrategias de lectura*, 1992. Respalda fijar objetivos antes de leer y comprobar la comprensión. (sugerida, no consultada en esta versión)
-- Mortimer J. Adler y Charles Van Doren, *Cómo leer un libro*, edición revisada de 1972. Respalda la lectura como actividad con propósito. (sugerida, no consultada en esta versión)
+- Peter M. Gollwitzer, «Implementation intentions: Strong effects of simple plans», *American Psychologist*, 1999. Qué respalda: la idea de unir una situación con una acción decidida de antemano (verificada: https://api.openalex.org/works/doi:10.1037/0003-066x.54.7.493; consultada el 2026-12-27).
+- Phillippa Lally y colaboradores, «How are habits formed: Modelling habit formation in the real world», *European Journal of Social Psychology*, 2010. Qué respalda: que la automaticidad crece con la repetición en un contexto constante y que el tiempo necesario varía mucho entre personas (resumen del estudio) (verificada: https://api.openalex.org/works/doi:10.1002/ejsp.674; consultada el 2026-12-27).
+- Wendy Wood, *Good Habits, Bad Habits*, 2019. Qué respalda: el papel del contexto y de la fricción en la conducta habitual (ficha confirmada: https://openlibrary.org/works/OL20319536W; consultada el 2026-12-27; contenido no consultado).
+- Daniel Pennac, *Como una novela* (*Comme un roman*), 1992. Qué respalda: de forma general, la reflexión sobre la libertad del lector, incluido abandonar un libro (ficha confirmada: https://openlibrary.org/works/OL705016W; consultada el 2026-12-27; contenido no consultado).
+- Isabel Solé, *Estrategias de lectura*, 1992. Qué respalda: fijar objetivos antes de leer y comprobar la comprensión (ficha confirmada: https://openlibrary.org/works/OL10284435W; consultada el 2026-12-27; contenido no consultado).
+- Mortimer J. Adler y Charles Van Doren, *Cómo leer un libro*, edición revisada de 1972. Qué respalda: la lectura como actividad con propósito (ficha confirmada: https://www.lecturalia.com/libro/70925/como-leer-un-libro; consultada el 2026-12-27; contenido no consultado; la ficha es de la edición en español de Debate, 2001).
 
 ## Conexiones y siguiente paso
 

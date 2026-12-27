@@ -413,11 +413,11 @@ Ninguno a costa de los otros. Para escribir y editar, entrenar la diferencia ent
 
 ## Fuentes
 
-- Umberto Eco, *Lector in fabula*, 1979. Qué respalda: la noción de lector modelo y la cooperación interpretativa (sugerida, no consultada en esta versión).
-- Daniel Pennac, *Como una novela*, 1992. Qué respalda: la defensa de la lectura por placer y la libertad del lector (sugerida, no consultada en esta versión).
-- Louise M. Rosenblatt, *The Reader, the Text, the Poem*, 1978. Qué respalda: la idea de que la postura del lector cambia lo que se obtiene de un mismo texto (sugerida, no consultada en esta versión).
-- Mortimer J. Adler y Charles Van Doren, *How to Read a Book*, edición revisada de 1972. Qué respalda: la lectura analítica y la evaluación después de comprender (sugerida, no consultada en esta versión).
-- Daniel Cassany, *Tras las líneas: sobre la lectura contemporánea*, 2006. Qué respalda: la lectura situada según propósitos y comunidades (sugerida, no consultada en esta versión).
+- Umberto Eco, *Lector in fabula*, 1979. Qué respalda: la noción de lector modelo y la cooperación interpretativa (ficha confirmada: https://openlibrary.org/works/OL8996442W; consultada el 2026-12-27; contenido no consultado).
+- Daniel Pennac, *Como una novela*, 1992. Qué respalda: la defensa de la lectura por placer y la libertad del lector (ficha confirmada: https://openlibrary.org/works/OL705016W; consultada el 2026-12-27; contenido no consultado).
+- Louise M. Rosenblatt, *The Reader, the Text, the Poem*, 1978. Qué respalda: la distinción entre lectura estética y eferente, según la postura del lector (resumen en ERIC con extractos de la autora) (verificada: https://eric.ed.gov/?id=EJ761660; consultada el 2026-12-27).
+- Mortimer J. Adler y Charles Van Doren, *How to Read a Book*, edición revisada de 1972. Qué respalda: la lectura analítica y la evaluación después de comprender (ficha confirmada: https://en.wikipedia.org/wiki/How_to_Read_a_Book; consultada el 2026-12-27; contenido no consultado; el resumen abierto recoge la edición de 1972 y los niveles de lectura).
+- Daniel Cassany, *Tras las líneas: sobre la lectura contemporánea*, 2006. Qué respalda: la lectura situada según propósitos y comunidades (ficha confirmada: https://openlibrary.org/works/OL3590972W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

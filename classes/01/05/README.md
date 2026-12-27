@@ -419,12 +419,13 @@ Ayudan a recordar y a variar, pero dos sinónimos rara vez son intercambiables e
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*. Qué respalda: la verificación de acepciones (oficial).
-- I. S. P. Nation, *Learning Vocabulary in Another Language*, 2001. Qué respalda: las distintas dimensiones de conocer una palabra y la diferencia entre uso receptivo y productivo (sugerida, no consultada en esta versión).
-- Jane Oakhill, Kate Cain y Carsten Elbro, *Understanding and Teaching Reading Comprehension*, 2015. Qué respalda: el papel del vocabulario y del conocimiento previo en la comprensión (sugerida, no consultada en esta versión).
-- Walter Kintsch, *Comprehension: A Paradigm for Cognition*, 1998. Qué respalda: la integración del texto con el conocimiento del lector (sugerida, no consultada en esta versión).
-- José Martínez de Sousa, *Diccionario de bibliología y ciencias afines*. Qué respalda: el léxico del libro y la edición (sugerida, no consultada en esta versión).
-- Agencia Internacional del ISBN, documentación sobre el identificador. Qué respalda: que el ISBN identifica ediciones y no registra derechos (oficial).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*. Qué respalda: la verificación de acepciones (oficial; verificada: https://dle.rae.es/leer; consultada el 2026-12-27).
+- I. S. P. Nation, *Learning Vocabulary in Another Language*, 2001. Qué respalda: las distintas dimensiones de conocer una palabra y la diferencia entre uso receptivo y productivo (ficha confirmada: https://openlibrary.org/works/OL3443321W; consultada el 2026-12-27; contenido no consultado).
+- Jane Oakhill, Kate Cain y Carsten Elbro, *Understanding and Teaching Reading Comprehension*, 2015. Qué respalda: el papel del vocabulario y del conocimiento previo en la comprensión (ficha confirmada: https://openlibrary.org/works/OL27798299W; consultada el 2026-12-27; contenido no consultado).
+- Walter Kintsch, *Comprehension: A Paradigm for Cognition*, 1998. Qué respalda: la integración del texto con el conocimiento del lector (ficha confirmada: https://openlibrary.org/works/OL2691723W; consultada el 2026-12-27; contenido no consultado).
+- José Martínez de Sousa, *Diccionario de bibliología y ciencias afines*. Qué respalda: el léxico del libro y la edición (ficha confirmada: https://openlibrary.org/works/OL1686185W; consultada el 2026-12-27; contenido no consultado).
+- Agencia Internacional del ISBN, *ISBN Users' Manual*, 7.ª edición. Qué respalda: que el ISBN es un identificador, que no confiere protección legal ni de derechos de autor y que se asigna por edición y formato (oficial; verificada: https://www.nb.no/content/uploads/2018/04/ISBN-International-Users-Manual-7th-edition_absolutely_final.pdf; consultada el 2026-12-27).
+- I. S. P. Nation, «How Large a Vocabulary is Needed for Reading and Listening?», *The Canadian Modern Language Review*, 2006. Qué respalda: que, si se toma como requisito una cobertura del 98 % de las palabras, la comprensión sin ayuda exige un vocabulario amplio; el estudio se refiere al inglés (resumen del artículo) (verificada: https://api.openalex.org/works/doi:10.3138/cmlr.63.1.59; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

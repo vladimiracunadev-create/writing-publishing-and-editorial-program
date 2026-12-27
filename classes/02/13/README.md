@@ -391,11 +391,11 @@ Cuida los derechos: un manuscrito que te confían sigue siendo de su autor. No l
 
 ## Fuentes
 
-- Cassany, Daniel. *La cocina de la escritura*. Anagrama. Qué respalda: la revisión atenta a lectores y la legibilidad. (sugerida, no consultada en esta versión)
-- Cassany, Daniel. *Reparar la escritura. Didáctica de la corrección de lo escrito*. Graó. Qué respalda: formas de comentar y corregir textos ajenos. (sugerida, no consultada en esta versión)
-- Elbow, Peter. *Writing Without Teachers*. Oxford University Press. Qué respalda: grupos de lectura centrados en la experiencia del lector. (sugerida, no consultada en esta versión)
-- Lamott, Anne. *Bird by Bird*. Qué respalda: el uso de lectores de confianza en el proceso. (sugerida, no consultada en esta versión)
-- Sommers, Nancy. «Responding to Student Writing», *College Composition and Communication*, 1982. Qué respalda: los efectos de comentarios vagos o centrados solo en la superficie. (sugerida, no consultada en esta versión)
+- Cassany, Daniel. *La cocina de la escritura*. Anagrama. Qué respalda: la revisión atenta a lectores y la legibilidad (ficha confirmada: https://openlibrary.org/works/OL3590968W; consultada el 2026-12-27; contenido no consultado).
+- Cassany, Daniel. *Reparar la escritura. Didáctica de la corrección de lo escrito*. Graó. Qué respalda: formas de comentar y corregir textos ajenos (ficha confirmada: https://openlibrary.org/works/OL3590969W; consultada el 2026-12-27; contenido no consultado).
+- Elbow, Peter. *Writing Without Teachers*. Oxford University Press. Qué respalda: grupos de lectura centrados en la experiencia del lector (verificada: https://eric.ed.gov/?id=ED078431; consultada el 2026-12-27).
+- Lamott, Anne. *Bird by Bird*. Qué respalda: el uso de lectores de confianza en el proceso (ficha confirmada: https://openlibrary.org/works/OL489421W; consultada el 2026-12-27; contenido no consultado).
+- Sommers, Nancy. «Responding to Student Writing», *College Composition and Communication*, 1982. Qué respalda: que la mayoría de los comentarios docentes estudiados no eran específicos del texto (resumen en ERIC) (verificada: https://eric.ed.gov/?id=EJ265668; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

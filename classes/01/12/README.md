@@ -405,12 +405,12 @@ Tampoco garantiza que recuerdes más: ofrece una forma de recuperar y comprobar.
 
 ## Fuentes
 
-- IFLA, *IFLA Library Reference Model* (LRM). Respalda la distinción entre obra, expresión, manifestación e ítem. (sugerida, no consultada en esta versión)
-- ISO 690, directrices para referencias bibliográficas y citas. Respalda la necesidad de identificar edición y localizador. (sugerida, no consultada en esta versión)
-- Umberto Eco, *Cómo se hace una tesis*, 1977. Respalda el uso de fichas de lectura y de citas distinguidas de la paráfrasis. (sugerida, no consultada en esta versión)
-- Daniel Cassany, *Tras las líneas: sobre la lectura contemporánea*, 2006. Respalda la lectura crítica que distingue lo dicho de lo interpretado. (sugerida, no consultada en esta versión)
-- Mortimer J. Adler y Charles Van Doren, *Cómo leer un libro*, edición revisada de 1972. Respalda registrar mientras se lee como parte de la comprensión. (sugerida, no consultada en esta versión)
-- Agencia Internacional del ISBN, *Manual de usuarios del ISBN*. Respalda que el ISBN identifica una publicación en un formato concreto. (sugerida, no consultada en esta versión)
+- IFLA, *IFLA Library Reference Model* (LRM). Qué respalda: la distinción entre obra, expresión, manifestación e ítem (oficial; verificada: https://iflastandards.info/ns/lrm/lrmer/; consultada el 2026-12-27).
+- ISO 690, directrices para referencias bibliográficas y citas. Qué respalda: la necesidad de identificar edición y localizador (ficha confirmada: https://en.wikipedia.org/wiki/ISO_690; consultada el 2026-12-27; contenido no consultado; iso.org no permitió abrir la norma).
+- Umberto Eco, *Cómo se hace una tesis*, 1977. Qué respalda: el uso de fichas de lectura y de citas distinguidas de la paráfrasis (ficha confirmada: https://archive.org/details/comosehaceunates0000ecou_y4o1; consultada el 2026-12-27; contenido no consultado).
+- Daniel Cassany, *Tras las líneas: sobre la lectura contemporánea*, 2006. Qué respalda: la lectura crítica que distingue lo dicho de lo interpretado (ficha confirmada: https://openlibrary.org/works/OL3590972W; consultada el 2026-12-27; contenido no consultado).
+- Mortimer J. Adler y Charles Van Doren, *Cómo leer un libro*, edición revisada de 1972. Qué respalda: registrar mientras se lee como parte de la comprensión (ficha confirmada: https://www.lecturalia.com/libro/70925/como-leer-un-libro; consultada el 2026-12-27; contenido no consultado; la ficha es de la edición en español de Debate, 2001).
+- Agencia Internacional del ISBN, *ISBN Users' Manual*, 7.ª edición. Qué respalda: que cada formato de una publicación recibe su propio ISBN (oficial; verificada: https://www.nb.no/content/uploads/2018/04/ISBN-International-Users-Manual-7th-edition_absolutely_final.pdf; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

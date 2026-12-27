@@ -372,11 +372,11 @@ Accesibilidad: si tartamudeas, tienes una diferencia del habla, pérdida auditiv
 
 ## Fuentes
 
-- Tomás Navarro Tomás, *Manual de entonación española*. Respalda la descripción de las curvas entonativas y los grupos fónicos (sugerida, no consultada en esta versión).
-- Antonio Quilis, *Tratado de fonología y fonética españolas*. Respalda los conceptos de acento, pausa y entonación (sugerida, no consultada en esta versión).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Respalda las funciones de los signos de puntuación (sugerida, no consultada en esta versión).
-- Real Academia Española y Asociación de Academias, *Nueva gramática de la lengua española: fonética y fonología*. Respalda la relación entre sintaxis y prosodia (sugerida, no consultada en esta versión).
-- Timothy Rasinski, *The Fluent Reader*. Respalda el uso de la práctica oral repetida para la fluidez (sugerida, no consultada en esta versión).
+- Tomás Navarro Tomás, *Manual de entonación española*. Qué respalda: la descripción de las curvas entonativas y los grupos fónicos (ficha confirmada: https://openlibrary.org/works/OL1116448W; consultada el 2026-12-27; contenido no consultado).
+- Antonio Quilis, *Tratado de fonología y fonética españolas*. Qué respalda: los conceptos de acento, pausa y entonación (ficha confirmada: https://openlibrary.org/works/OL2190967W; consultada el 2026-12-27; contenido no consultado).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: las funciones de los signos de puntuación (oficial; verificada: https://www.rae.es/ortograf%C3%ADa/funciones-de-los-signos-de-puntuaci%C3%B3n; consultada el 2026-12-27).
+- Real Academia Española y Asociación de Academias, *Nueva gramática de la lengua española: fonética y fonología*. Qué respalda: la relación entre sintaxis y prosodia (ficha confirmada: https://www.rae.es/obras-academicas/gramatica; consultada el 2026-12-27; contenido no consultado).
+- Timothy Rasinski, *The Fluent Reader*. Qué respalda: el uso de la práctica oral repetida para la fluidez (ficha confirmada: https://openlibrary.org/works/OL19586628W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

@@ -406,12 +406,12 @@ No. El hábito consiste en preguntarte quién y para qué antes de escribir. La 
 
 ## Fuentes
 
-- Cassany, D., *La cocina de la escritura*, Anagrama. Qué respalda: la planificación a partir del lector y la finalidad (sugerida, no consultada en esta versión).
-- Cassany, D., *Describir el escribir*, Paidós. Qué respalda: la escritura como proceso orientado a un destinatario (sugerida, no consultada en esta versión).
-- Bitzer, L. F., «The Rhetorical Situation», *Philosophy & Rhetoric*, 1968. Qué respalda: la noción de situación que provoca y condiciona un discurso (sugerida, no consultada en esta versión).
-- Flower, L. y Hayes, J. R., «A Cognitive Process Theory of Writing», *College Composition and Communication*, 1981. Qué respalda: el papel de la audiencia y de los objetivos al componer (sugerida, no consultada en esta versión).
-- Zinsser, W., *On Writing Well*. Qué respalda: la atención al lector y la eliminación de lo que no le sirve (sugerida, no consultada en esta versión).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, edición en línea. Qué respalda: consulta de significado y uso de las palabras elegidas (oficial).
+- Cassany, D., *La cocina de la escritura*, Anagrama. Qué respalda: la planificación a partir del lector y la finalidad (ficha confirmada: https://openlibrary.org/works/OL3590968W; consultada el 2026-12-27; contenido no consultado).
+- Cassany, D., *Describir el escribir*, Paidós. Qué respalda: la escritura como proceso orientado a un destinatario (ficha confirmada: https://openlibrary.org/works/OL3590973W; consultada el 2026-12-27; contenido no consultado).
+- Bitzer, L. F., «The Rhetorical Situation», *Philosophy & Rhetoric*, 1968. Qué respalda: la noción de situación que provoca y condiciona un discurso (ficha confirmada: https://en.wikipedia.org/wiki/Rhetorical_situation; consultada el 2026-12-27; contenido no consultado; el artículo enciclopédico recoge la publicación de 1968 y la noción).
+- Flower, L. y Hayes, J. R., «A Cognitive Process Theory of Writing», *College Composition and Communication*, 1981. Qué respalda: el papel de la audiencia y de los objetivos al componer (ficha confirmada: https://eric.ed.gov/?id=EJ256235; consultada el 2026-12-27; contenido no consultado; el resumen de ERIC solo indica que propone una teoría de los procesos cognitivos de la composición).
+- Zinsser, W., *On Writing Well*. Qué respalda: la atención al lector y la eliminación de lo que no le sirve (ficha confirmada: https://openlibrary.org/works/OL2742235W; consultada el 2026-12-27; contenido no consultado).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, edición en línea. Qué respalda: consulta de significado y uso de las palabras elegidas (oficial; verificada: https://dle.rae.es/leer; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 
