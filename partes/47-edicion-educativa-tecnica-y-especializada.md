@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-47%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-17-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-34-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-47%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-17-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-34-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,27 +67,27 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [47.01 · Edición educativa: currículo, aula y evaluación](../classes/47/01/README.md) | Matriz que alinea objetivos curriculares, contenidos, actividades y evaluación de una unidad | 📝 ficha (por desarrollar) |
-| 2 | [47.02 · Libros de texto: estructura y didáctica](../classes/47/02/README.md) | Unidad modelo de libro de texto con estructura, actividades y cierre | 📝 ficha (por desarrollar) |
-| 3 | [47.03 · Material para docentes y recursos digitales](../classes/47/03/README.md) | Guía docente de una unidad con planificación, soluciones y recursos digitales | 📝 ficha (por desarrollar) |
-| 4 | [47.04 · Edición para lectura inicial y alfabetización](../classes/47/04/README.md) | Ficha de diseño de un libro de lectura inicial con criterios tipográficos y de vocabulario | 📝 ficha (por desarrollar) |
-| 5 | [47.05 · Edición técnica: manuales y documentación](../classes/47/05/README.md) | Procedimiento técnico de ocho pasos probado con una persona usuaria | 📝 ficha (por desarrollar) |
-| 6 | [47.06 · Documentación de software y APIs](../classes/47/06/README.md) | Página de documentación de un endpoint con ejemplo, errores y versión | 📝 ficha (por desarrollar) |
-| 7 | [47.07 · Edición jurídica y legislativa](../classes/47/07/README.md) | Plantilla de ficha de norma con fuente oficial, versión y fecha de consulta | 📝 ficha (por desarrollar) |
-| 8 | [47.08 · Edición médica y sanitaria](../classes/47/08/README.md) | Lista de verificación de datos críticos con fuente, revisor y fecha | 📝 ficha (por desarrollar) |
-| 9 | [47.09 · Edición de libros de cocina y estilo de vida](../classes/47/09/README.md) | Receta estandarizada con medidas, tiempos, alérgenos y registro de prueba | 📝 ficha (por desarrollar) |
-| 10 | [47.10 · Edición de arte, catálogos y exposiciones](../classes/47/10/README.md) | Ficha técnica de obra con créditos, derechos de imagen y especificaciones de impresión | 📝 ficha (por desarrollar) |
-| 11 | [47.11 · Edición de libros de música y partituras](../classes/47/11/README.md) | Comparación de dos ediciones de una pieza con decisiones editoriales anotadas | 📝 ficha (por desarrollar) |
-| 12 | [47.12 · Edición de mapas, atlas y cartografía](../classes/47/12/README.md) | Mapa con leyenda, fuentes, escala y nota sobre criterios de toponimia | 📝 ficha (por desarrollar) |
-| 13 | [47.13 · Edición de diccionarios y obras de referencia](../classes/47/13/README.md) | Cinco entradas de un diccionario con esquema uniforme y guía de estilo | 📝 ficha (por desarrollar) |
-| 14 | [47.14 · Edición de libros ilustrados y álbumes](../classes/47/14/README.md) | Maqueta de álbum con paginación, texto por página y notas para ilustración | 📝 ficha (por desarrollar) |
-| 15 | [47.15 · Edición de libros para personas con discapacidad](../classes/47/15/README.md) | Informe de accesibilidad de un libro con formatos previstos y pruebas realizadas | 📝 ficha (por desarrollar) |
-| 16 | [47.16 · Edición institucional y corporativa](../classes/47/16/README.md) | Brief de encargo institucional con alcance, revisión, plazos y criterios de veracidad | 📝 ficha (por desarrollar) |
-| 17 | [47.17 · Proyecto: manual técnico o texto educativo completo](../classes/47/17/README.md) | Pieza completa con prueba de uso, ficha de verificación y glosario | 📝 ficha (por desarrollar) |
+| 1 | [47.01 · Edición educativa: currículo, aula y evaluación](../classes/47/01/README.md) | Matriz que alinea objetivos curriculares, contenidos, actividades y evaluación de una unidad | ✅ desarrollada |
+| 2 | [47.02 · Libros de texto: estructura y didáctica](../classes/47/02/README.md) | Unidad modelo de libro de texto con estructura, actividades y cierre | ✅ desarrollada |
+| 3 | [47.03 · Material para docentes y recursos digitales](../classes/47/03/README.md) | Guía docente de una unidad con planificación, soluciones y recursos digitales | ✅ desarrollada |
+| 4 | [47.04 · Edición para lectura inicial y alfabetización](../classes/47/04/README.md) | Ficha de diseño de un libro de lectura inicial con criterios tipográficos y de vocabulario | ✅ desarrollada |
+| 5 | [47.05 · Edición técnica: manuales y documentación](../classes/47/05/README.md) | Procedimiento técnico de ocho pasos probado con una persona usuaria | ✅ desarrollada |
+| 6 | [47.06 · Documentación de software y APIs](../classes/47/06/README.md) | Página de documentación de un endpoint con ejemplo, errores y versión | ✅ desarrollada |
+| 7 | [47.07 · Edición jurídica y legislativa](../classes/47/07/README.md) | Plantilla de ficha de norma con fuente oficial, versión y fecha de consulta | ✅ desarrollada |
+| 8 | [47.08 · Edición médica y sanitaria](../classes/47/08/README.md) | Lista de verificación de datos críticos con fuente, revisor y fecha | ✅ desarrollada |
+| 9 | [47.09 · Edición de libros de cocina y estilo de vida](../classes/47/09/README.md) | Receta estandarizada con medidas, tiempos, alérgenos y registro de prueba | ✅ desarrollada |
+| 10 | [47.10 · Edición de arte, catálogos y exposiciones](../classes/47/10/README.md) | Ficha técnica de obra con créditos, derechos de imagen y especificaciones de impresión | ✅ desarrollada |
+| 11 | [47.11 · Edición de libros de música y partituras](../classes/47/11/README.md) | Comparación de dos ediciones de una pieza con decisiones editoriales anotadas | ✅ desarrollada |
+| 12 | [47.12 · Edición de mapas, atlas y cartografía](../classes/47/12/README.md) | Mapa con leyenda, fuentes, escala y nota sobre criterios de toponimia | ✅ desarrollada |
+| 13 | [47.13 · Edición de diccionarios y obras de referencia](../classes/47/13/README.md) | Cinco entradas de un diccionario con esquema uniforme y guía de estilo | ✅ desarrollada |
+| 14 | [47.14 · Edición de libros ilustrados y álbumes](../classes/47/14/README.md) | Maqueta de álbum con paginación, texto por página y notas para ilustración | ✅ desarrollada |
+| 15 | [47.15 · Edición de libros para personas con discapacidad](../classes/47/15/README.md) | Informe de accesibilidad de un libro con formatos previstos y pruebas realizadas | ✅ desarrollada |
+| 16 | [47.16 · Edición institucional y corporativa](../classes/47/16/README.md) | Brief de encargo institucional con alcance, revisión, plazos y criterios de veracidad | ✅ desarrollada |
+| 17 | [47.17 · Proyecto: manual técnico o texto educativo completo](../classes/47/17/README.md) | Pieza completa con prueba de uso, ficha de verificación y glosario | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Edición educativa: currículo, aula y evaluación
 
