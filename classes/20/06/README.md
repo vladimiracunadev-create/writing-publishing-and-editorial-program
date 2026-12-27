@@ -457,12 +457,12 @@ Sí. Ocupan papel y cuentan para el lomo y el coste, aunque no lleven número im
 
 ## Fuentes
 
-- Agencia Internacional del ISBN, manual de usuarios del ISBN. Qué respalda: asignación por edición y formato y presentación del número en la publicación (oficial).
-- *The Chicago Manual of Style*, University of Chicago Press. Qué respalda: orden de los preliminares, página de derechos y paginación (sugerida, no consultada en esta versión).
-- ISO 1086, sobre las páginas de título de los libros. Qué respalda: la información que corresponde a la portada y su reverso (sugerida, no consultada en esta versión).
-- Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Qué respalda: la protección sin formalidades en los países que lo aplican (oficial).
-- Gérard Genette, *Umbrales*. Qué respalda: la función de dedicatorias, epígrafes y prefacios (sugerida, no consultada en esta versión).
-- Creative Commons, textos de sus licencias. Qué respalda: las condiciones de las licencias abiertas (oficial).
+- Agencia Internacional del ISBN, manual de usuarios del ISBN. Qué respalda: asignación por edición y formato y presentación del número en la publicación. (oficial; verificada: https://www.isbn-international.org/content/isbn-assignment; consultada el 2026-12-25)
+- *The Chicago Manual of Style*, University of Chicago Press. Qué respalda: orden de los preliminares, página de derechos y paginación. (verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-25)
+- ISO 1086, sobre las páginas de título de los libros. Qué respalda: la información que corresponde a la portada y su reverso. (sin confirmar)
+- Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Qué respalda: la protección sin formalidades en los países que lo aplican. (oficial; verificada: https://www.wipo.int/treaties/en/ip/berne/summary_berne.html; consultada el 2026-12-25)
+- Gérard Genette, *Umbrales*. Qué respalda: la función de dedicatorias, epígrafes y prefacios. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb366299171; consultada el 2026-12-25; contenido no consultado)
+- Creative Commons, textos de sus licencias. Qué respalda: las condiciones de las licencias abiertas. (oficial; verificada: https://creativecommons.org/cc-licenses/; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

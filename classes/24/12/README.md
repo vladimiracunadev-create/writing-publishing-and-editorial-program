@@ -24,7 +24,7 @@ El caso conductor es inventado. Tomás Ibarra ha terminado una novela corta, «L
 
 Vas a producir un libro de prueba maquetado con una plantilla en una herramienta de este tipo y un documento llamado `comparacion-atticus.md` en el que compares sus exportaciones con las de otra herramienta. Ese segundo archivo es el que demuestra que entendiste la clase: cualquiera puede pulsar el botón de exportar, pero no cualquiera puede explicar qué salió bien, qué salió mal y por qué.
 
-Una advertencia que vale para toda la clase. El precio, la forma de pago, las plataformas admitidas y las funciones de un producto comercial cambian. Para esta versión no se consultó el sitio del fabricante. Todo lo que aquí se diga sobre Atticus describe la categoría de herramienta y su forma general de trabajo; antes de decidir o de pagar, revisa las condiciones en la fuente oficial y anota la fecha de consulta.
+Una advertencia que vale para toda la clase. El precio, la forma de pago, las plataformas admitidas y las funciones de un producto comercial cambian. La página de presentación del fabricante, consultada el 2026-12-25, anuncia la aplicación para Windows, Mac, Linux y Chromebook, pero no se revisaron sus condiciones ni su documentación. Lo que aquí se diga sobre Atticus describe la categoría de herramienta y su forma general de trabajo; antes de decidir o de pagar, revisa las condiciones en la fuente oficial y anota la fecha de consulta.
 
 ## Resultados de aprendizaje
 
@@ -363,7 +363,7 @@ Rúbrica:
 
 ## Límites
 
-Esta clase no es un manual de la interfaz de Atticus. Los nombres de menús y la lista de funciones cambian, y no se consultaron para esta versión; usa la documentación oficial para eso y anota la fecha. Tampoco cubre el diseño de la cubierta, la composición profesional ni las especificaciones de una imprenta concreta.
+Esta clase no es un manual de la interfaz de Atticus. Los nombres de menús y la lista de funciones cambian, y no se reproducen en esta clase; usa la documentación oficial para eso y anota la fecha. Tampoco cubre el diseño de la cubierta, la composición profesional ni las especificaciones de una imprenta concreta.
 
 Las convenciones de un libro varían según país, género y editorial: el orden de los preliminares, el lugar del índice o el aspecto del diálogo no son idénticos en todas partes. Aquí se describen usos frecuentes en español, no obligaciones.
 
@@ -381,12 +381,12 @@ En derechos, las tipografías, los adornos y las imágenes que incluya una plant
 
 ## Fuentes
 
-- Documentación oficial de Atticus. Respalda funciones, plataformas y condiciones vigentes. (sugerida, no consultada en esta versión)
-- W3C, EPUB 3.3. Respalda la estructura y los requisitos del formato de libro digital. (oficial)
-- Documentación oficial de EPUBCheck. Respalda la validación de un archivo EPUB. (sugerida, no consultada en esta versión)
-- The Chicago Manual of Style, University of Chicago Press. Respalda el orden convencional de las partes de un libro en el ámbito anglosajón. (sugerida, no consultada en esta versión)
-- José Martínez de Sousa, Manual de estilo de la lengua española. Respalda usos editoriales y ortotipográficos en español. (sugerida, no consultada en esta versión)
-- Robert Bringhurst, The Elements of Typographic Style. Respalda criterios de composición de la página. (sugerida, no consultada en esta versión)
+- Documentación oficial de Atticus. Respalda funciones, plataformas y condiciones vigentes. (verificada: https://www.atticus.io/; consultada el 2026-12-25; verificadas plataformas y funciones generales; las condiciones de uso no se abrieron).
+- W3C, EPUB 3.3. Respalda la estructura y los requisitos del formato de libro digital. (oficial; verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25).
+- Documentación oficial de EPUBCheck. Respalda la validación de un archivo EPUB. (verificada: https://www.w3.org/publishing/epubcheck/; consultada el 2026-12-25).
+- The Chicago Manual of Style, University of Chicago Press. Respalda el orden convencional de las partes de un libro en el ámbito anglosajón. (ficha confirmada: https://www.chicagomanualofstyle.org/home.html; consultada el 2026-12-25; contenido no consultado).
+- José Martínez de Sousa, Manual de estilo de la lengua española. Respalda usos editoriales y ortotipográficos en español. (ficha confirmada: https://trea.es/producto/manual-de-estilo-de-la-lengua-espanola/; consultada el 2026-12-25; contenido no consultado; 5.ª edición, 2012).
+- Robert Bringhurst, The Elements of Typographic Style. Respalda criterios de composición de la página. (ficha confirmada: https://lccn.loc.gov/2004053913; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

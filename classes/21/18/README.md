@@ -424,11 +424,11 @@ En lo ético, el archivo guarda trabajo y confidencias de otras personas: se res
 
 ## Fuentes
 
-- ISO 14721, Sistema abierto de información de archivo (OAIS). Qué respalda: el modelo de referencia para la preservación a largo plazo. (oficial)
-- ISO 15489, Información y documentación: gestión de documentos. Qué respalda: principios de creación, control, retención y disposición. (oficial)
-- ISO 19005, formato PDF/A para conservación a largo plazo. Qué respalda: las características del formato de archivo. (oficial)
-- Dublin Core Metadata Initiative, DCMI Metadata Terms. Qué respalda: un conjunto básico de elementos descriptivos. (oficial)
-- Digital Preservation Coalition, *Digital Preservation Handbook*. Qué respalda: prácticas de copias, integridad y migración. (sugerida, no consultada en esta versión)
+- ISO 14721, Sistema abierto de información de archivo (OAIS). Qué respalda: el modelo de referencia para la preservación a largo plazo. (oficial; ficha confirmada: https://d-nb.info/1046008935; consultada el 2026-12-25; contenido no consultado)
+- ISO 15489, Información y documentación: gestión de documentos. Qué respalda: principios de creación, control, retención y disposición. (oficial; ficha confirmada: https://doi.org/10.3403/0580427765; consultada el 2026-12-25; contenido no consultado)
+- ISO 19005, formato PDF/A para conservación a largo plazo. Qué respalda: las características del formato de archivo. (oficial; ficha confirmada: https://d-nb.info/977595242; consultada el 2026-12-25; contenido no consultado)
+- Dublin Core Metadata Initiative, DCMI Metadata Terms. Qué respalda: un conjunto básico de elementos descriptivos. (oficial; verificada: https://www.dublincore.org/specifications/dublin-core/dcmi-terms/; consultada el 2026-12-25)
+- Digital Preservation Coalition, *Digital Preservation Handbook*. Qué respalda: prácticas de copias, integridad y migración. (verificada: https://www.dpconline.org/handbook/digital-preservation/preservation-issues; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

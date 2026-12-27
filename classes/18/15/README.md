@@ -387,10 +387,10 @@ Las herramientas de IA pueden generar subtítulos, resúmenes o voces. Los prime
 
 ## Fuentes
 
-- Robert McLeish, Radio Production. Qué respalda: la preparación de entrevistas radiofónicas y el hablar para el oído. (sugerida, no consultada en esta versión)
-- Jonathan Kern, Sound Reporting. Qué respalda: la escritura para el oído y la conducción de entrevistas en radio. (sugerida, no consultada en esta versión)
-- W3C, Web Content Accessibility Guidelines. Qué respalda: subtítulos y alternativas textuales para contenido de audio y vídeo en la web. (oficial, https://www.w3.org/TR/WCAG22/)
-- Society of Professional Journalists, Code of Ethics. Qué respalda: no distorsionar al editar ni extraer fragmentos. (oficial)
+- Robert McLeish, Radio Production. Qué respalda: la preparación de entrevistas radiofónicas y el hablar para el oído. (ficha confirmada: https://openlibrary.org/works/OL68988W; consultada el 2026-12-25; contenido no consultado)
+- Jonathan Kern, Sound Reporting. Qué respalda: la escritura para el oído y la conducción de entrevistas en radio. (ficha confirmada: https://openlibrary.org/works/OL7963258W; consultada el 2026-12-25; contenido no consultado)
+- W3C, Web Content Accessibility Guidelines. Qué respalda: subtítulos y alternativas textuales para contenido de audio y vídeo en la web. (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25)
+- Society of Professional Journalists, Code of Ethics. Qué respalda: ser exacto, justo y fiel al contexto al informar (la revisión de 2026 no tiene una regla específica sobre editar fragmentos). (oficial; verificada: https://www.spj.org/spj-code-of-ethics/; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

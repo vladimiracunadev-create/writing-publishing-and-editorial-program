@@ -452,12 +452,12 @@ Sobre ética: respeta la confidencialidad que hayas aceptado. Sobre accesibilida
 
 ## Fuentes
 
-- Legislación nacional de propiedad intelectual, contratos y concursos del país aplicable. Régimen del contrato de edición y derechos morales (oficial).
-- Organización Mundial de la Propiedad Intelectual (OMPI), Convenio de Berna. Marco internacional de derechos de autor (oficial).
-- Authors Guild, modelo y guía de contrato de edición. Cláusulas habituales y puntos de atención en Estados Unidos (sugerida, no consultada en esta versión).
-- Society of Authors, guías sobre contratos. Práctica británica (sugerida, no consultada en esta versión).
-- Writers' Guild of Great Britain y asociaciones de autores locales, modelos y asesorías. Comparación de condiciones (sugerida, no consultada en esta versión).
-- Centro Regional para el Fomento del Libro en América Latina y el Caribe (CERLALC), materiales sobre derecho de autor. Contexto regional (sugerida, no consultada en esta versión).
+- Legislación nacional de propiedad intelectual, contratos y concursos del país aplicable. Régimen del contrato de edición y derechos morales. (sin confirmar)
+- Organización Mundial de la Propiedad Intelectual (OMPI), Convenio de Berna. Marco internacional de derechos de autor. (oficial; verificada: https://www.wipo.int/treaties/en/ip/berne/summary_berne.html; consultada el 2026-12-25)
+- Authors Guild, modelo y guía de contrato de edición. Cláusulas habituales y puntos de atención en Estados Unidos. (verificada: https://go.authorsguild.org/contract_sections/23; consultada el 2026-12-25)
+- Society of Authors, guías sobre contratos. Práctica británica. (sin confirmar)
+- Writers' Guild of Great Britain y asociaciones de autores locales, modelos y asesorías. Comparación de condiciones. (sin confirmar)
+- Centro Regional para el Fomento del Libro en América Latina y el Caribe (CERLALC), materiales sobre derecho de autor. Contexto regional. (ficha confirmada: https://cerlalc.org/todas-publicaciones/; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

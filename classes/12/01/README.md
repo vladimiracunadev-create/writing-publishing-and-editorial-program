@@ -343,11 +343,11 @@ Por accesibilidad, cuando entregues un cuadro, pon encabezados de columna claros
 
 ## Fuentes
 
-- Michel de Montaigne, *Ensayos* (diversas ediciones y traducciones). Qué respalda: el origen del nombre y la tradición del ensayo como examen del propio juicio (sugerida, no consultada en esta versión).
-- Theodor W. Adorno, «El ensayo como forma», recogido en *Notas sobre literatura*. Qué respalda: la reflexión sobre el carácter no sistemático del ensayo (sugerida, no consultada en esta versión).
-- Phillip Lopate (ed.), *The Art of the Personal Essay*. Qué respalda: la variedad de la tradición ensayística personal (sugerida, no consultada en esta versión).
-- Daniel Cassany, *La cocina de la escritura*. Qué respalda: la atención al lector y a la finalidad al planificar un texto (sugerida, no consultada en esta versión).
-- Aristóteles, *Retórica* (diversas ediciones y traducciones). Qué respalda: la relación entre propósito, público y modo de persuadir (sugerida, no consultada en esta versión).
+- Michel de Montaigne, *Ensayos* (diversas ediciones y traducciones). Qué respalda: el propio Montaigne presenta sus ensayos como ejercicio del juicio sobre cualquier asunto (libro I, capítulo L, traducción inglesa) (verificada: https://www.gutenberg.org/cache/epub/3600/pg3600.txt; consultada el 2026-12-25).
+- Theodor W. Adorno, «El ensayo como forma», recogido en *Notas sobre literatura*. Qué respalda: se remite a él para el carácter no sistemático del ensayo; ficha del original alemán, *Noten zur Literatur*, no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35233388t; consultada el 2026-12-25; contenido no consultado).
+- Phillip Lopate (ed.), *The Art of the Personal Essay*. Qué respalda: se remite a ella para la variedad de la tradición ensayística personal; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb455548247; consultada el 2026-12-25; contenido no consultado).
+- Daniel Cassany, *La cocina de la escritura*. Qué respalda: se remite a ella para la atención al lector y a la finalidad al planificar un texto; no comprobado en la obra (ficha confirmada: https://www.anagrama-ed.es/libro/argumentos/la-cocina-de-la-escritura/9788433913920/A_164; consultada el 2026-12-25; contenido no consultado).
+- Aristóteles, *Retórica* (diversas ediciones y traducciones). Qué respalda: los tres modos de persuasión: el carácter de quien habla, la disposición del público y la prueba del discurso (libro I, traducción inglesa) (verificada: https://classics.mit.edu/Aristotle/rhetoric.1.i.html; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

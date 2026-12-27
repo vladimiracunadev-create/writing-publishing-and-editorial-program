@@ -385,10 +385,10 @@ Accesibilidad: el consentimiento tiene que poder comprenderse. Ofrece lectura en
 
 ## Fuentes
 
-- Society of Professional Journalists, Code of Ethics. Qué respalda: veracidad, minimización del daño, independencia y corrección de errores. (oficial)
-- Federación Internacional de Periodistas, Carta Mundial de Ética para Periodistas. Qué respalda: deberes de respeto a las personas y rectificación. (oficial)
-- Reglamento (UE) 2016/679, General de Protección de Datos. Qué respalda: un ejemplo de marco legal sobre datos personales, con sus condiciones y excepciones; aplica según el caso. (oficial)
-- Oral History Association, Principles and Best Practices. Qué respalda: consentimiento, derechos y conservación en historia oral. (sugerida, no consultada en esta versión)
+- Society of Professional Journalists, Code of Ethics. Qué respalda: veracidad, minimización del daño, independencia y corrección de errores. (oficial; verificada: https://www.spj.org/spj-code-of-ethics/; consultada el 2026-12-25)
+- Federación Internacional de Periodistas, Carta Mundial de Ética para Periodistas. Qué respalda: deberes de respeto a la privacidad y rectificación. (oficial; verificada: https://www.rcmediafreedom.eu/Tools/Legal-Resources/Legal-docs/IFJ-Global-Charter-of-Ethics-for-Journalists; consultada el 2026-12-25)
+- Reglamento (UE) 2016/679, General de Protección de Datos. Qué respalda: un ejemplo de marco legal sobre datos personales, con sus condiciones y excepciones; aplica según el caso. (oficial; verificada: https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807; consultada el 2026-12-25)
+- Oral History Association, Principles and Best Practices. Qué respalda: consentimiento, derechos y conservación en historia oral. (verificada: https://oralhistory.org/best-practices/; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

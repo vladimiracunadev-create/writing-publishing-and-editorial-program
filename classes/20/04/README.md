@@ -445,11 +445,11 @@ Sí, si se explican al principio y cada tramo se sostiene. Cuantos más recorrid
 
 ## Fuentes
 
-- Robert Bringhurst, *The Elements of Typographic Style*. Qué respalda: la relación entre la organización del texto y su expresión visual en títulos y apartados (sugerida, no consultada en esta versión).
-- Gérard Genette, *Umbrales*. Qué respalda: la función orientadora de títulos, prefacios y otros paratextos (sugerida, no consultada en esta versión).
-- *The Chicago Manual of Style*, University of Chicago Press. Qué respalda: convenciones sobre partes, capítulos, subtítulos y remisiones (sugerida, no consultada en esta versión).
-- Barbara Minto, *The Pyramid Principle*. Qué respalda: la organización jerárquica de ideas al exponer y argumentar (sugerida, no consultada en esta versión).
-- W3C, *Web Content Accessibility Guidelines*. Qué respalda: el uso de encabezados y de señales que no dependan solo del color en contenido digital (oficial).
+- Robert Bringhurst, *The Elements of Typographic Style*. Qué respalda: la relación entre la organización del texto y su expresión visual en títulos y apartados. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42459814j; consultada el 2026-12-25; contenido no consultado)
+- Gérard Genette, *Umbrales*. Qué respalda: la función orientadora de títulos, prefacios y otros paratextos. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb366299171; consultada el 2026-12-25; contenido no consultado)
+- *The Chicago Manual of Style*, University of Chicago Press. Qué respalda: convenciones sobre partes, capítulos, subtítulos y remisiones. (verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-25)
+- Barbara Minto, *The Pyramid Principle*. Qué respalda: la organización jerárquica de ideas al exponer y argumentar. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35569280c; consultada el 2026-12-25; contenido no consultado)
+- W3C, *Web Content Accessibility Guidelines*. Qué respalda: el uso de encabezados y de señales que no dependan solo del color en contenido digital. (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

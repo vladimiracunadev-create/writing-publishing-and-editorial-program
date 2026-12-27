@@ -383,12 +383,12 @@ En ética, el respeto se nota en el tono de los comentarios y en no apropiarse d
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, Diccionario de la lengua española. Qué respalda: sentidos admitidos de palabras sospechosas de calco. (oficial)
-- Real Academia Española y Asociación de Academias, Diccionario panhispánico de dudas. Qué respalda: calcos, construcciones y usos regionales. (oficial)
-- Real Academia Española y Asociación de Academias, Nueva gramática de la lengua española. Qué respalda: gerundio, pasiva, posesivos y orden. (oficial)
-- Organización Internacional de Normalización, ISO 17100, requisitos para servicios de traducción. Qué respalda: la distinción entre traducción, revisión y otras pasadas. (sugerida, no consultada en esta versión)
-- Organización Internacional de Normalización, ISO 18587, posedición de traducción automática. Qué respalda: el concepto de posedición. (sugerida, no consultada en esta versión)
-- Valentín García Yebra, Teoría y práctica de la traducción. Qué respalda: fundamentos sobre fidelidad y naturalidad. (sugerida, no consultada en esta versión)
+- Real Academia Española y Asociación de Academias de la Lengua Española, Diccionario de la lengua española. Qué respalda: sentidos admitidos de palabras sospechosas de calco. (oficial; ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb44270516k; consultada el 2026-12-25; contenido no consultado)
+- Real Academia Española y Asociación de Academias, Diccionario panhispánico de dudas. Qué respalda: calcos, construcciones y usos regionales. (oficial; verificada: https://www.rae.es/dpd/signos%20ortogr%c3%a1ficos; consultada el 2026-12-25)
+- Real Academia Española y Asociación de Academias, Nueva gramática de la lengua española. Qué respalda: gerundio, pasiva, posesivos y orden. (oficial; ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42717071c; consultada el 2026-12-25; contenido no consultado)
+- Organización Internacional de Normalización, ISO 17100, requisitos para servicios de traducción. Qué respalda: la distinción entre traducción, revisión y otras pasadas. (ficha confirmada: https://doi.org/10.31030/2401369; consultada el 2026-12-25; contenido no consultado)
+- Organización Internacional de Normalización, ISO 18587, posedición de traducción automática. Qué respalda: el concepto de posedición. (ficha confirmada: https://doi.org/10.31030/2786422; consultada el 2026-12-25; contenido no consultado)
+- Valentín García Yebra, Teoría y práctica de la traducción. Qué respalda: fundamentos sobre fidelidad y naturalidad. (ficha confirmada: https://doi.org/10.2307/40138138; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

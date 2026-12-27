@@ -419,12 +419,12 @@ Sobre ética, reconoce el trabajo de quien traduce con su nombre y un pago acord
 
 ## Fuentes
 
-- Organización Mundial de la Propiedad Intelectual, Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Qué respalda: base internacional del derecho de traducción y reproducción. (oficial)
-- IETF, BCP 47, etiquetas para identificar idiomas. Qué respalda: forma de declarar lengua y variedad. (oficial)
-- W3C, especificación EPUB 3. Qué respalda: metadato de idioma en el archivo. (oficial)
-- Unión Europea, Directiva (UE) 2019/882 sobre requisitos de accesibilidad de productos y servicios. Qué respalda: obligaciones de accesibilidad que alcanzan a libros electrónicos. (oficial)
-- Lynette Owen, Selling Rights, Routledge. Qué respalda: práctica de la venta de derechos territoriales y de traducción. (sugerida, no consultada en esta versión)
-- Real Academia Española y Asociación de Academias de la Lengua Española, Diccionario de americanismos. Qué respalda: variación léxica entre países. (sugerida, no consultada en esta versión)
+- Organización Mundial de la Propiedad Intelectual, Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Qué respalda: base internacional del derecho de traducción y reproducción. (oficial; verificada: https://www.wipo.int/en/web/treaties/ip/berne/index; consultada el 2026-12-25).
+- IETF, BCP 47, etiquetas para identificar idiomas. Qué respalda: forma de declarar lengua y variedad. (oficial; verificada: https://www.rfc-editor.org/info/bcp47/; consultada el 2026-12-25).
+- W3C, especificación EPUB 3. Qué respalda: metadato de idioma en el archivo. (oficial; verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25).
+- Unión Europea, Directiva (UE) 2019/882 sobre requisitos de accesibilidad de productos y servicios. Qué respalda: obligaciones de accesibilidad que alcanzan a libros electrónicos. (oficial; verificada: http://publications.europa.eu/resource/celex/32019L0882; consultada el 2026-12-25).
+- Lynette Owen, Selling Rights, Routledge. Qué respalda: práctica de la venta de derechos territoriales y de traducción. (ficha confirmada: https://lccn.loc.gov/2014027236; consultada el 2026-12-25; contenido no consultado).
+- Real Academia Española y Asociación de Academias de la Lengua Española, Diccionario de americanismos. Qué respalda: variación léxica entre países. (verificada: https://www.asale.org/obras-academicas/diccionarios/diccionario-de-americanismos; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

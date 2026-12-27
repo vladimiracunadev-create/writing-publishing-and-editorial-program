@@ -424,13 +424,13 @@ En accesibilidad, contraste, texto alternativo y señales que no dependan del co
 
 ## Fuentes
 
-- W3C, Scalable Vector Graphics (SVG) 1.1 y siguientes. Respalda la estructura del formato y `viewBox`. (oficial)
-- W3C, EPUB 3.3. Respalda el uso de SVG en el libro digital. (oficial)
-- W3C, Web Content Accessibility Guidelines (WCAG) 2.2. Respalda texto alternativo, contraste y uso del color. (oficial)
-- Documentación oficial de Inkscape. Respalda nodos, trazados y exportación. (sugerida, no consultada en esta versión)
-- Documentación oficial de Adobe Illustrator. Respalda trazados, muestras y exportación. (sugerida, no consultada en esta versión)
-- Tavmjong Bah, Inkscape: Guide to a Vector Drawing Program. Respalda técnicas de dibujo vectorial. (sugerida, no consultada en esta versión)
-- Edward R. Tufte, The Visual Display of Quantitative Information. Respalda criterios de claridad en gráficos. (sugerida, no consultada en esta versión)
+- W3C, Scalable Vector Graphics (SVG) 1.1 y siguientes. Respalda la estructura del formato y `viewBox`. (oficial; verificada: https://www.w3.org/TR/SVG11/; consultada el 2026-12-25).
+- W3C, EPUB 3.3. Respalda el uso de SVG en el libro digital. (oficial; verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25).
+- W3C, Web Content Accessibility Guidelines (WCAG) 2.2. Respalda texto alternativo, contraste y uso del color. (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
+- Documentación oficial de Inkscape. Respalda nodos, trazados y exportación. (ficha confirmada: https://inkscape.org/learn/; consultada el 2026-12-25; contenido no consultado; la página confirma que existen manuales).
+- Documentación oficial de Adobe Illustrator. Respalda trazados, muestras y exportación. (verificada: https://helpx.adobe.com/illustrator/desktop.html; consultada el 2026-12-25).
+- Tavmjong Bah, Inkscape: Guide to a Vector Drawing Program. Respalda técnicas de dibujo vectorial. (ficha confirmada: https://lccn.loc.gov/2011010197; consultada el 2026-12-25; contenido no consultado).
+- Edward R. Tufte, The Visual Display of Quantitative Information. Respalda criterios de claridad en gráficos. (ficha confirmada: https://lccn.loc.gov/2001271866; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

@@ -390,11 +390,11 @@ En derechos, el autor conserva la facultad de decidir sobre su obra en los térm
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, Nueva gramática de la lengua española. Qué respalda: género gramatical y masculino como término no marcado. (oficial)
-- Real Academia Española, informe sobre el uso del lenguaje inclusivo en la Constitución española (2020). Qué respalda: la posición académica sobre desdobles y formas nuevas. (oficial)
-- Organización de las Naciones Unidas, orientaciones para el lenguaje inclusivo en cuanto al género. Qué respalda: estrategias de redacción sin marca adoptadas por un organismo internacional. (sugerida, no consultada en esta versión)
-- Naciones Unidas, Convención sobre los Derechos de las Personas con Discapacidad. Qué respalda: la denominación «personas con discapacidad». (oficial)
-- Consorcio World Wide Web, Pautas de Accesibilidad para el Contenido Web. Qué respalda: la atención a la lectura por tecnologías de apoyo. (sugerida, no consultada en esta versión)
+- Real Academia Española y Asociación de Academias de la Lengua Española, Nueva gramática de la lengua española. Qué respalda: género gramatical y masculino como término no marcado. (oficial; ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42717071c; consultada el 2026-12-25; contenido no consultado)
+- Real Academia Española, informe sobre el uso del lenguaje inclusivo en la Constitución española (2020). Qué respalda: la posición académica sobre desdobles y formas nuevas. (oficial; ficha confirmada: https://revistas.rae.es/bilrae/article/view/397; consultada el 2026-12-25; contenido no consultado)
+- Organización de las Naciones Unidas, orientaciones para el lenguaje inclusivo en cuanto al género. Qué respalda: estrategias de redacción sin marca adoptadas por un organismo internacional. (verificada: https://www.un.org/en/gender-inclusive-language/guidelines.shtml; consultada el 2026-12-25)
+- Naciones Unidas, Convención sobre los Derechos de las Personas con Discapacidad. Qué respalda: la denominación «personas con discapacidad». (oficial; verificada: https://www.boe.es/buscar/doc.php?id=BOE-A-2008-6963; consultada el 2026-12-25)
+- Consorcio World Wide Web, Pautas de Accesibilidad para el Contenido Web. Qué respalda: la atención a la lectura por tecnologías de apoyo. (verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

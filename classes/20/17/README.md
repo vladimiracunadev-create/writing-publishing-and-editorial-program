@@ -458,12 +458,12 @@ Incrustar una fuente y entregar una imagen requieren licencias que lo permitan. 
 
 ## Fuentes
 
-- Organización Internacional de Normalización, serie ISO 15930 (PDF/X). Qué respalda: definición y variantes de PDF/X. (oficial)
-- Organización Internacional de Normalización, ISO 32000 (PDF). Qué respalda: estructura del formato y cajas de página. (oficial)
-- Ghent Workgroup, especificaciones de preflight para artes gráficas. Qué respalda: criterios de verificación previa. (sugerida, no consultada en esta versión)
-- PDF Association, materiales sobre PDF y sus subconjuntos normalizados. Qué respalda: relación entre PDF y normas derivadas. (sugerida, no consultada en esta versión)
-- Helmut Kipphan, *Handbook of Print Media*. Qué respalda: preimpresión, imposición y producción. (sugerida, no consultada en esta versión)
-- International Color Consortium, especificación de perfiles ICC. Qué respalda: perfiles e intención de salida. (oficial)
+- Organización Internacional de Normalización, serie ISO 15930 (PDF/X). Qué respalda: definición y variantes de PDF/X. (oficial; ficha confirmada: https://doi.org/10.3403/bsiso15930; consultada el 2026-12-25; contenido no consultado)
+- Organización Internacional de Normalización, ISO 32000 (PDF). Qué respalda: estructura del formato y cajas de página. (sin confirmar)
+- Ghent Workgroup, especificaciones de preflight para artes gráficas. Qué respalda: criterios de verificación previa. (verificada: https://gwg.org/; consultada el 2026-12-25)
+- PDF Association, materiales sobre PDF y sus subconjuntos normalizados. Qué respalda: relación entre PDF y normas derivadas. (sin confirmar)
+- Helmut Kipphan, *Handbook of Print Media*. Qué respalda: preimpresión, imposición y producción. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb377597329; consultada el 2026-12-25; contenido no consultado)
+- International Color Consortium, especificación de perfiles ICC. Qué respalda: perfiles e intención de salida. (oficial; verificada: https://www.color.org/icc_specs2/; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

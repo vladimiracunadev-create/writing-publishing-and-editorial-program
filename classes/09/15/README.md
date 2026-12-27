@@ -347,13 +347,13 @@ No. Es frecuente porque ayuda a recordar y marca el final de la frase musical, p
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Qué respalda: reglas de acentuación y sílaba tónica. (oficial)
-- Tomás Navarro Tomás, *Métrica española*. Qué respalda: medida, acento y relación histórica entre formas líricas. (sugerida, no consultada en esta versión)
-- Antonio Quilis, *Métrica española*. Qué respalda: cómputo silábico y ritmo del verso. (sugerida, no consultada en esta versión)
-- Simon Frith, *Performing Rites: On the Value of Popular Music*, Harvard University Press, 1996. Qué respalda: discusión sobre letra, voz y valoración de la canción. (sugerida, no consultada en esta versión)
-- Pat Pattison, *Writing Better Lyrics*. Qué respalda: práctica de la escritura de letras y atención al acento. (sugerida, no consultada en esta versión)
-- Violeta Parra, *Décimas. Autobiografía en verso*. Qué respalda: lectura de una autora que trabajó verso y canción. (sugerida, no consultada en esta versión)
-- Academia Sueca, comunicado del Premio Nobel de Literatura 2016. Qué respalda: la motivación del premio a Bob Dylan. (oficial)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Qué respalda: se remite a ella para reglas de acentuación y sílaba tónica; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-25; contenido no consultado).
+- Tomás Navarro Tomás, *Métrica española*. Qué respalda: se remite a ella para medida, acento y relación histórica entre formas líricas; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb32480212j; consultada el 2026-12-25; contenido no consultado).
+- Antonio Quilis, *Métrica española*. Qué respalda: se remite a ella para cómputo silábico y ritmo del verso; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35221630n; consultada el 2026-12-25; contenido no consultado).
+- Simon Frith, *Performing Rites: On the Value of Popular Music*, Harvard University Press, 1996. Qué respalda: se remite a ella para discusión sobre letra, voz y valoración de la canción; no comprobado en la obra (ficha confirmada: https://www.publishersweekly.com/9780674661950; consultada el 2026-12-25; contenido no consultado).
+- Pat Pattison, *Writing Better Lyrics*. Qué respalda: se remite a ella para práctica de la escritura de letras y atención al acento; no comprobado en la obra (ficha confirmada: https://archive.org/details/writingbetterlyr0000patt; consultada el 2026-12-25; contenido no consultado).
+- Violeta Parra, *Décimas. Autobiografía en verso*. Qué respalda: se remite a ella para lectura de una autora que trabajó verso y canción; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35207744n; consultada el 2026-12-25; contenido no consultado).
+- Academia Sueca, comunicado del Premio Nobel de Literatura 2016. Qué respalda: la motivación del premio de 2016 a Bob Dylan: nuevas expresiones poéticas dentro de la tradición de la canción estadounidense (oficial; verificada: https://www.nobelprize.org/prizes/literature/2016/press-release/; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

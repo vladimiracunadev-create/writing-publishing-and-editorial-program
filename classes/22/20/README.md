@@ -426,11 +426,11 @@ En las revisiones, o antes si ocurre algo grave. Cambiarlo a diario es no tener 
 
 ## Fuentes
 
-- George T. Doran, «There's a S.M.A.R.T. way to write management's goals and objectives», *Management Review*, 1981. Qué respalda: el origen difundido del criterio de metas específicas y medibles (sugerida, no consultada en esta versión).
-- Gary Klein, «Performing a Project Premortem», *Harvard Business Review*, 2007. Qué respalda: el análisis previo al fracaso como forma de detectar riesgos (sugerida, no consultada en esta versión).
-- Jane Friedman, *The Business of Being a Writer*, 2018. Qué respalda: la combinación de fuentes de ingreso en una carrera de escritura (sugerida, no consultada en esta versión).
-- Daniel Kahneman, *Thinking, Fast and Slow*, 2011. Qué respalda: la tendencia a subestimar plazos y costes al planificar (sugerida, no consultada en esta versión).
-- The Authors Guild, informes y orientación sobre la economía de los autores. Qué respalda: la variabilidad de los ingresos por escritura (sugerida, no consultada en esta versión).
+- George T. Doran, «There's a S.M.A.R.T. way to write management's goals and objectives», *Management Review*, 1981. Qué respalda: el origen difundido del criterio de metas específicas y medibles. (ficha confirmada: https://en.wikipedia.org/wiki/SMART_criteria; consultada el 2026-12-25; contenido no consultado)
+- Gary Klein, «Performing a Project Premortem», *Harvard Business Review*, 2007. Qué respalda: el análisis previo al fracaso como forma de detectar riesgos. (ficha confirmada: https://doi.org/10.1109/emr.2008.4534313; consultada el 2026-12-25; contenido no consultado)
+- Jane Friedman, *The Business of Being a Writer*, 2018. Qué respalda: la combinación de fuentes de ingreso en una carrera de escritura. (ficha confirmada: https://doi.org/10.7208/chicago/9780226393339.001.0001; consultada el 2026-12-25; contenido no consultado)
+- Daniel Kahneman, *Thinking, Fast and Slow*, 2011. Qué respalda: la tendencia a subestimar plazos y costes al planificar. (ficha confirmada: https://d-nb.info/136190979X; consultada el 2026-12-25; contenido no consultado)
+- The Authors Guild, informes y orientación sobre la economía de los autores. Qué respalda: la variabilidad de los ingresos por escritura. (verificada: https://authorsguild.org/news/2023-author-income-survey/; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

@@ -439,11 +439,11 @@ Los derechos sobre el texto y sobre las aportaciones dependen de acuerdos y leye
 
 ## Fuentes
 
-- Documentación oficial de Microsoft Word sobre control de cambios, comparación de documentos e inspección: respalda las funciones descritas (oficial).
-- Documentación oficial de Google Docs sobre sugerencias, comentarios e historial de versiones: respalda el trabajo en línea (oficial).
-- Scott Chacon y Ben Straub, Pro Git: respalda ramas, fusiones y conflictos (sugerida, no consultada en esta versión).
-- The Chicago Manual of Style: respalda la práctica de consultas al autor en la corrección (sugerida, no consultada en esta versión).
-- ISO 5776, símbolos para la corrección de pruebas de texto: respalda la anotación normalizada de pruebas (sugerida, no consultada en esta versión).
+- Documentación oficial de Microsoft Word sobre control de cambios, comparación de documentos e inspección: respalda las funciones descritas (oficial; verificada: https://support.microsoft.com/en-us/word/training/track-changes-in-word; consultada el 2026-12-25; verificado el control de cambios; comparación e inspección sin consultar).
+- Documentación oficial de Google Docs sobre sugerencias, comentarios e historial de versiones: respalda el trabajo en línea (oficial; verificada: https://support.google.com/docs/answer/6033474?hl=en , https://support.google.com/docs/answer/190843?hl=en; consultada el 2026-12-25).
+- Scott Chacon y Ben Straub, Pro Git: respalda ramas, fusiones y conflictos (ficha confirmada: https://git-scm.com/book/en/v2; consultada el 2026-12-25; contenido no consultado; se comprobó su índice).
+- The Chicago Manual of Style: respalda la práctica de consultas al autor en la corrección (ficha confirmada: https://www.chicagomanualofstyle.org/home.html; consultada el 2026-12-25; contenido no consultado).
+- ISO 5776, símbolos para la corrección de pruebas de texto: respalda la anotación normalizada de pruebas (ficha confirmada: https://committee.iso.org/standard/11913.html , https://committee.iso.org/committee/52214/x/catalogue/p/1/u/0/w/0/d/0; consultada el 2026-12-25; contenido no consultado; la edición de 1983 está retirada; la vigente en la ficha es ISO 5776:2022).
 
 ## Conexiones y siguiente paso
 

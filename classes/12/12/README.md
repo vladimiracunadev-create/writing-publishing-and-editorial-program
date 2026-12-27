@@ -470,12 +470,12 @@ El que tu destino exige y tu lector entiende. Fuera de ese contexto la pregunta 
 
 ## Fuentes
 
-- American Psychological Association, *Publication Manual of the American Psychological Association*. Qué respalda: sistema de autoría y fecha y formato de referencias. Estado: oficial.
-- The University of Chicago Press, *The Chicago Manual of Style*. Qué respalda: sistemas de notas y bibliografía y de autoría y fecha. Estado: oficial.
-- Modern Language Association, *MLA Handbook*. Qué respalda: elementos básicos, contenedores y llamada de autoría y página. Estado: oficial.
-- International Committee of Medical Journal Editors, *Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals*. Qué respalda: práctica de referencias en revistas biomédicas. Estado: oficial.
-- National Library of Medicine, *Citing Medicine*. Qué respalda: forma detallada de las referencias del sistema usado en biomedicina. Estado: oficial.
-- Organización Internacional de Normalización, norma ISO 690 sobre referencias bibliográficas. Qué respalda: existencia de un marco internacional para referencias. Estado: oficial.
+- American Psychological Association, *Publication Manual of the American Psychological Association*. Qué respalda: se remite a ella para sistema de autoría y fecha y formato de referencias; no comprobado en la obra (ficha confirmada: https://en.wikipedia.org/wiki/APA_style; consultada el 2026-12-25; contenido no consultado).
+- The University of Chicago Press, *The Chicago Manual of Style*. Qué respalda: sistemas de notas y bibliografía y de autoría y fecha (oficial; verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-25).
+- Modern Language Association, *MLA Handbook*. Qué respalda: los elementos básicos y las citas en el texto (9.ª edición); la página no se usó para comprobar el detalle de contenedores (oficial; verificada: https://www.mla.org/Publications/Bookstore/Nonseries/MLA-Handbook-Ninth-Edition; consultada el 2026-12-25).
+- International Committee of Medical Journal Editors, *Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals*. Qué respalda: práctica de referencias en revistas biomédicas (oficial; verificada: https://www.icmje.org/recommendations/browse/manuscript-preparation/preparing-for-submission.html; consultada el 2026-12-25).
+- National Library of Medicine, *Citing Medicine*. Qué respalda: la Biblioteca Nacional de Medicina remite a *Citing Medicine* para el detalle de las referencias biomédicas (oficial; verificada: https://www.nlm.nih.gov/bsd/uniform_requirements.html; consultada el 2026-12-25).
+- Organización Internacional de Normalización, norma ISO 690 sobre referencias bibliográficas. Qué respalda: la existencia de una norma internacional sobre referencias bibliográficas; el texto de ISO no se consultó (ficha confirmada: https://en.wikipedia.org/wiki/ISO_690; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

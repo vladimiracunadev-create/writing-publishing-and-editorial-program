@@ -452,12 +452,12 @@ El romance, porque exige medida pero poca rima. Después la redondilla, la déci
 
 ## Fuentes
 
-- Tomás Navarro Tomás, *Métrica española*, ediciones diversas. Respalda la estructura e historia de soneto, décima y romance (sugerida, no consultada en esta versión).
-- Antonio Quilis, *Métrica española*, Ariel. Respalda los esquemas estróficos y los tipos de endecasílabo (sugerida, no consultada en esta versión).
-- Rudolf Baehr, *Manual de versificación española*, Gredos. Respalda la descripción de las formas hispánicas (sugerida, no consultada en esta versión).
-- Ramón Menéndez Pidal, *Flor nueva de romances viejos*, ediciones diversas. Lectura de romances tradicionales (sugerida, no consultada en esta versión).
-- Vicente Espinel, *Diversas rimas*, 1591. Obra asociada a la difusión de la décima que lleva su nombre (sugerida, no consultada en esta versión).
-- Federico García Lorca, *Romancero gitano*, ediciones diversas. Ejemplo de renovación del romance en el siglo XX (sugerida, no consultada en esta versión).
+- Tomás Navarro Tomás, *Métrica española*, ediciones diversas. Qué respalda: se remite a ella para la estructura e historia de soneto, décima y romance; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb32480212j; consultada el 2026-12-25; contenido no consultado).
+- Antonio Quilis, *Métrica española*, Ariel. Qué respalda: se remite a ella para los esquemas estróficos y los tipos de endecasílabo; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35221630n; consultada el 2026-12-25; contenido no consultado).
+- Rudolf Baehr, *Manual de versificación española*, Gredos. Qué respalda: se remite a ella para la descripción de las formas hispánicas; no comprobado en la obra (ficha confirmada: https://openlibrary.org/works/OL194288W; consultada el 2026-12-25; contenido no consultado).
+- Ramón Menéndez Pidal, *Flor nueva de romances viejos*, ediciones diversas. Qué respalda: se remite a ella para lectura de romances tradicionales; no comprobado en la obra (ficha confirmada: https://openlibrary.org/works/OL1123044W; consultada el 2026-12-25; contenido no consultado).
+- Vicente Espinel, *Diversas rimas*, 1591. Qué respalda: la obra de 1591 en la que la clase sitúa la difusión de la décima; no se examinó el texto (ficha confirmada: https://openlibrary.org/works/OL37361314W; consultada el 2026-12-25; contenido no consultado).
+- Federico García Lorca, *Romancero gitano*, ediciones diversas. Qué respalda: se remite a ella para ejemplo de renovación del romance en el siglo XX; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb32144445p; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

@@ -445,11 +445,11 @@ Se suele respetar la grafía oficial del nombre, salvo que la publicación tenga
 
 ## Fuentes
 
-- Real Academia Española y ASALE, *Ortografía de la lengua española*, 2010. Qué respalda: acentuación, puntuación, mayúsculas y signos (oficial).
-- Real Academia Española y ASALE, *Diccionario panhispánico de dudas*. Qué respalda: resolución de casos concretos (oficial).
-- Real Academia Española y ASALE, *Libro de estilo de la lengua española*. Qué respalda: criterios de uso de signos y cursivas (oficial).
-- José Martínez de Sousa, *Ortografía y ortotipografía del español actual*, Trea. Qué respalda: usos tipográficos editoriales (sugerida, no consultada en esta versión).
-- FundéuRAE, recomendaciones. Qué respalda: orientación sobre usos actuales (sugerida, no consultada en esta versión).
+- Real Academia Española y ASALE, *Ortografía de la lengua española*, 2010. Qué respalda: acentuación, puntuación, mayúsculas y signos. (oficial; ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-25; contenido no consultado)
+- Real Academia Española y ASALE, *Diccionario panhispánico de dudas*. Qué respalda: resolución de casos concretos. (oficial; verificada: https://www.rae.es/dpd/signos%20ortogr%c3%a1ficos; consultada el 2026-12-25)
+- Real Academia Española y ASALE, *Libro de estilo de la lengua española*. Qué respalda: criterios de uso de signos y cursivas. (oficial; ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb45646800p; consultada el 2026-12-25; contenido no consultado)
+- José Martínez de Sousa, *Ortografía y ortotipografía del español actual*, Trea. Qué respalda: usos tipográficos editoriales. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb45631720m; consultada el 2026-12-25; contenido no consultado)
+- FundéuRAE, recomendaciones. Qué respalda: orientación sobre usos actuales. (verificada: https://www.fundeu.es/; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

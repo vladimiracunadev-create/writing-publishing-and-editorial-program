@@ -444,12 +444,12 @@ Mientras el libro pueda reimprimirse o existan obligaciones relacionadas. Los pl
 
 ## Fuentes
 
-- ISO 15489, *Information and documentation — Records management*. Qué respalda: principios de autenticidad, fiabilidad e integridad de los registros (oficial).
-- ISO 8601, *Date and time format*. Qué respalda: la escritura de fechas en orden año, mes, día (oficial).
-- ISO 216, *Writing paper and certain classes of printed matter — Trimmed sizes*. Qué respalda: las medidas de la serie A, como A5 (oficial).
-- ISO 15930, *PDF/X*. Qué respalda: la identificación de los archivos de intercambio para imprenta (oficial).
-- The Chicago Manual of Style, University of Chicago Press. Qué respalda: la organización general del proceso de producción de un libro (sugerida, no consultada en esta versión).
-- Plantilla de dossier del repositorio de este programa. Qué respalda: la estructura de apartados propuesta como punto de partida (sugerida, no consultada en esta versión).
+- ISO 15489, *Information and documentation — Records management*. Qué respalda: principios de autenticidad, fiabilidad e integridad de los registros. (oficial; ficha confirmada: https://doi.org/10.3403/0580427765; consultada el 2026-12-25; contenido no consultado)
+- ISO 8601, *Date and time format*. Qué respalda: la escritura de fechas en orden año, mes, día. (oficial; ficha confirmada: https://doi.org/10.31030/3178552; consultada el 2026-12-25; contenido no consultado)
+- ISO 216, *Writing paper and certain classes of printed matter — Trimmed sizes*. Qué respalda: las medidas de la serie A, como A5. (oficial; ficha confirmada: https://doi.org/10.1016/b978-0-12-374722-8.00034-7; consultada el 2026-12-25; contenido no consultado)
+- ISO 15930, *PDF/X*. Qué respalda: la identificación de los archivos de intercambio para imprenta. (oficial; ficha confirmada: https://doi.org/10.3403/bsiso15930; consultada el 2026-12-25; contenido no consultado)
+- The Chicago Manual of Style, University of Chicago Press. Qué respalda: la organización general del proceso de producción de un libro. (verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-25)
+- Plantilla de dossier del repositorio de este programa. Qué respalda: la estructura de apartados propuesta como punto de partida. (recurso interno de este repositorio)
 
 ## Conexiones y siguiente paso
 

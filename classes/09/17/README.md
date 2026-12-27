@@ -412,11 +412,11 @@ Es una opción válida si el recorrido se sostiene sin pausas marcadas. Revisa e
 
 ## Fuentes
 
-- Neil Fraistat (ed.), *Poems in Their Place: The Intertextuality and Order of Poetic Collections*, University of North Carolina Press. Qué respalda: el estudio del orden como productor de sentido en colecciones poéticas. (sugerida, no consultada en esta versión)
-- Gérard Genette, *Umbrales*, Siglo XXI Editores. Qué respalda: función de títulos, epígrafes y otros elementos que rodean el texto. (sugerida, no consultada en esta versión)
-- Octavio Paz, *El arco y la lira*, Fondo de Cultura Económica. Qué respalda: reflexión sobre el poema y su unidad. (sugerida, no consultada en esta versión)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: convenciones de puntuación y mayúsculas para uniformar el manuscrito. (oficial)
-- Organización Mundial de la Propiedad Intelectual, Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Qué respalda: marco general de protección de obras citadas; la regla concreta depende de cada país. (oficial)
+- Neil Fraistat (ed.), *Poems in Their Place: The Intertextuality and Order of Poetic Collections*, University of North Carolina Press. Qué respalda: se remite a ella para el estudio del orden como productor de sentido en colecciones poéticas; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb34960976f; consultada el 2026-12-25; contenido no consultado).
+- Gérard Genette, *Umbrales*, Siglo XXI Editores. Qué respalda: se remite a ella para la función de títulos, epígrafes y otros paratextos; ficha del original francés, *Seuils*, no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb388016760; consultada el 2026-12-25; contenido no consultado).
+- Octavio Paz, *El arco y la lira*, Fondo de Cultura Económica. Qué respalda: se remite a ella para reflexión sobre el poema y su unidad; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37319827g; consultada el 2026-12-25; contenido no consultado).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: se remite a ella para convenciones de puntuación y mayúsculas para uniformar el manuscrito; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-25; contenido no consultado).
+- Organización Mundial de la Propiedad Intelectual, Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Qué respalda: el marco internacional de protección de obras y el régimen de citas; las reglas concretas dependen de cada país (oficial; verificada: https://www.wipo.int/wipolex/en/text/283698; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

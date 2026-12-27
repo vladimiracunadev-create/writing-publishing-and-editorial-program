@@ -402,11 +402,11 @@ Si una herramienta de inteligencia artificial te describe rangos de páginas par
 
 ## Fuentes
 
-- ISO 11800, información y documentación: requisitos para materiales y métodos de encuadernación de libros en la fabricación. Qué respalda: existencia de criterios normalizados de encuadernación (oficial).
-- Library Binding Institute y ANSI/NISO/LBI Z39.78, encuadernación para bibliotecas. Qué respalda: requisitos de durabilidad en encuadernación de biblioteca (oficial).
-- Franz Zeier, *Books, Boxes and Portfolios*, Design Press. Qué respalda: construcción de libros y tapas (sugerida, no consultada en esta versión).
-- Matt T. Roberts y Don Etherington, *Bookbinding and the Conservation of Books*, Library of Congress. Qué respalda: terminología de encuadernación (sugerida, no consultada en esta versión).
-- Claudia McCue, *Real World Print Production*, Peachpit Press. Qué respalda: preparación de archivos según encuadernación (sugerida, no consultada en esta versión).
+- ISO 11800, información y documentación: requisitos para materiales y métodos de encuadernación de libros en la fabricación. Qué respalda: existencia de criterios normalizados de encuadernación (oficial; ficha confirmada: https://committee.iso.org/standard/20033.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- Library Binding Institute y ANSI/NISO/LBI Z39.78, encuadernación para bibliotecas. Qué respalda: requisitos de durabilidad en encuadernación de biblioteca (oficial; verificada: https://www.niso.org/publications/ansiniso-z3978-2000-r2010-library-binding , https://assets.noviams.com/novi-file-uploads/bmi/pdfs-and-documents/Z39_78-2000_R2018-b301b24d.pdf; consultada el 2026-12-25; la versión abierta es ANSI/NISO/LBC Z39.78-2000 (R2018)).
+- Franz Zeier, *Books, Boxes and Portfolios*, Design Press. Qué respalda: construcción de libros y tapas (ficha confirmada: https://lccn.loc.gov/89028644; consultada el 2026-12-25; contenido no consultado).
+- Matt T. Roberts y Don Etherington, *Bookbinding and the Conservation of Books*, Library of Congress. Qué respalda: terminología de encuadernación (verificada: https://cool.culturalheritage.org/don/don.html; consultada el 2026-12-25; edición electrónica del diccionario).
+- Claudia McCue, *Real World Print Production*, Peachpit Press. Qué respalda: preparación de archivos según encuadernación (ficha confirmada: https://lccn.loc.gov/2006299391; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

@@ -395,7 +395,7 @@ La clase no cubre la configuración avanzada, los complementos concretos ni leng
 
 Una base de notas no verifica nada. Que una afirmación esté enlazada no la hace cierta; solo te permite volver a comprobarla. La evaluación de fuentes, con su autoridad, fecha e intereses, se estudia en la parte dedicada a investigación y documentación.
 
-Las licencias, precios y servicios asociados al programa cambian y no se consultaron para esta versión. Revísalos y anota la fecha.
+Las licencias, precios y servicios asociados al programa cambian y no se reproducen en esta clase. Revísalos y anota la fecha.
 
 Sobre derechos: tomar notas de una obra para estudiarla es distinto de reproducir grandes partes en tu libro. Los límites de la cita dependen de la ley aplicable y esto no es asesoría legal. Sobre IA: si pides a un asistente que resuma una fuente, verifica cada afirmación contra el original, no anotes el resumen como cita, declara el uso y no subas entrevistas ni documentos sin permiso. Sobre accesibilidad: si compartes la bóveda, escribe textos descriptivos para imágenes y no dependas solo del color del gráfico para comunicar algo.
 
@@ -407,11 +407,11 @@ Sobre derechos: tomar notas de una obra para estudiarla es distinto de reproduci
 
 ## Fuentes
 
-- Documentación de ayuda oficial de Obsidian. Qué respalda: bóvedas, enlaces internos, propiedades, plantillas, gráfico y complementos. (oficial; no consultada en esta versión)
-- Sönke Ahrens, How to Take Smart Notes. Qué respalda: la práctica de reescribir y conectar notas como método de trabajo. (sugerida, no consultada en esta versión)
-- Umberto Eco, Cómo se hace una tesis. Qué respalda: la disciplina de las fichas de lectura y la separación entre cita y comentario. (sugerida, no consultada en esta versión)
-- CommonMark, especificación de Markdown. Qué respalda: qué sintaxis es común y cuál es extensión de una aplicación. (oficial; no consultada en esta versión)
-- Documentación oficial de Zotero. Qué respalda: la función de un gestor de referencias como herramienta complementaria. (oficial; no consultada en esta versión)
+- Documentación de ayuda oficial de Obsidian. Qué respalda: bóvedas, enlaces internos, propiedades, plantillas, gráfico y complementos. (oficial; verificada: https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Linking%20notes%20and%20files/Internal%20links.md , https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Plugins/Graph%20view.md; consultada el 2026-12-25; verificados enlaces, gráfico y propiedades).
+- Sönke Ahrens, How to Take Smart Notes. Qué respalda: la práctica de reescribir y conectar notas como método de trabajo. (ficha confirmada: https://archive.org/details/howtotakesmartno0000ahre; consultada el 2026-12-25; contenido no consultado).
+- Umberto Eco, Cómo se hace una tesis. Qué respalda: la disciplina de las fichas de lectura y la separación entre cita y comentario. (ficha confirmada: https://archive.org/details/comosehaceunates0000ecou_y4o1; consultada el 2026-12-25; contenido no consultado).
+- CommonMark, especificación de Markdown. Qué respalda: qué sintaxis es común y cuál es extensión de una aplicación. (oficial; verificada: https://spec.commonmark.org/0.31.2/; consultada el 2026-12-25).
+- Documentación oficial de Zotero. Qué respalda: la función de un gestor de referencias como herramienta complementaria. (oficial; verificada: https://www.zotero.org/support/; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

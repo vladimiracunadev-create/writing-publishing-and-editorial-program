@@ -396,11 +396,11 @@ Por accesibilidad, usa lenguaje claro, subtítulos descriptivos y texto alternat
 
 ## Fuentes
 
-- International ISBN Agency, manual de usuario del sistema ISBN (edición vigente). Qué respalda: la estructura del número, la asignación por formato y la cifra de control (oficial).
-- ISO 2108, *Information and documentation. International Standard Book Number (ISBN)*. Qué respalda: la norma internacional del identificador (oficial).
-- Joseph M. Williams, *Style: Lessons in Clarity and Grace*. Qué respalda: criterios para que una prosa compleja se lea con claridad (sugerida, no consultada en esta versión).
-- Daniel Cassany, *La cocina de la escritura*. Qué respalda: la planificación según el lector y la revisión de la legibilidad (sugerida, no consultada en esta versión).
-- Steven Pinker, *The Sense of Style*. Qué respalda: la dificultad de ponerse en el lugar de quien no sabe (sugerida, no consultada en esta versión).
+- International ISBN Agency, manual de usuario del sistema ISBN (edición vigente). Qué respalda: la estructura del número, la asignación de un ISBN a cada formato y la cifra de control (7.ª edición) (oficial; verificada: https://www.nb.no/content/uploads/2018/04/ISBN-International-Users-Manual-7th-edition_absolutely_final.pdf; consultada el 2026-12-25).
+- ISO 2108, *Information and documentation. International Standard Book Number (ISBN)*. Qué respalda: la norma internacional del identificador; la página abierta confirma el número de la norma y el texto de ISO no se consultó (ficha confirmada: https://en.wikipedia.org/wiki/ISBN; consultada el 2026-12-25; contenido no consultado).
+- Joseph M. Williams, *Style: Lessons in Clarity and Grace*. Qué respalda: se remite a ella para criterios para que una prosa compleja se lea con claridad; no comprobado en la obra (ficha confirmada: https://en.wikipedia.org/wiki/Joseph_M._Williams; consultada el 2026-12-25; contenido no consultado).
+- Daniel Cassany, *La cocina de la escritura*. Qué respalda: se remite a ella para la planificación según el lector y la revisión de la legibilidad; no comprobado en la obra (ficha confirmada: https://www.anagrama-ed.es/libro/argumentos/la-cocina-de-la-escritura/9788433913920/A_164; consultada el 2026-12-25; contenido no consultado).
+- Steven Pinker, *The Sense of Style*. Qué respalda: se remite a ella para la dificultad de ponerse en el lugar de quien no sabe; no comprobado en la obra (ficha confirmada: https://en.wikipedia.org/wiki/The_Sense_of_Style; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

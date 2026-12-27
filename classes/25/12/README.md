@@ -386,12 +386,12 @@ Una herramienta de inteligencia artificial puede estimar páginas a partir del n
 
 ## Fuentes
 
-- ISO 216, tamaños de papel de las series A y B. Qué respalda: medidas y proporción de esas series (oficial).
-- ISO 217, formatos de papel sin recortar de las series RA y SRA. Qué respalda: existencia de tamaños de partida para impresión (oficial).
-- Jan Tschichold, *La forma del libro*. Qué respalda: reflexión tradicional sobre proporciones de página (sugerida, no consultada en esta versión).
-- Robert Bringhurst, *The Elements of Typographic Style*, Hartley & Marks. Qué respalda: proporciones y diseño de página (sugerida, no consultada en esta versión).
-- Jost Hochuli y Robin Kinross, *Designing Books: Practice and Theory*, Hyphen Press. Qué respalda: formato en relación con uso y contenido (sugerida, no consultada en esta versión).
-- Agencia Internacional del ISBN, manual de usuarios. Qué respalda: cuándo un cambio de formato afecta la identificación (oficial).
+- ISO 216, tamaños de papel de las series A y B. Qué respalda: medidas y proporción de esas series (oficial; ficha confirmada: https://committee.iso.org/standard/36631.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- ISO 217, formatos de papel sin recortar de las series RA y SRA. Qué respalda: existencia de tamaños de partida para impresión (oficial; ficha confirmada: https://committee.iso.org/standard/36632.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general; la edición de 2008 está retirada, sustituida por ISO 217:2013).
+- Jan Tschichold, *La forma del libro*. Qué respalda: reflexión tradicional sobre proporciones de página (ficha confirmada: https://lccn.loc.gov/91033828; consultada el 2026-12-25; contenido no consultado; registro de la edición inglesa, The Form of the Book).
+- Robert Bringhurst, *The Elements of Typographic Style*, Hartley & Marks. Qué respalda: proporciones y diseño de página (ficha confirmada: https://lccn.loc.gov/2004053913; consultada el 2026-12-25; contenido no consultado).
+- Jost Hochuli y Robin Kinross, *Designing Books: Practice and Theory*, Hyphen Press. Qué respalda: formato en relación con uso y contenido (ficha confirmada: https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=idn%3D952797496&recordSchema=oai_dc; consultada el 2026-12-25; contenido no consultado).
+- Agencia Internacional del ISBN, manual de usuarios. Qué respalda: cuándo un cambio de formato afecta la identificación (oficial; verificada: https://www.isbn-international.org/sites/default/files/ISBN%20International%20Users%20Manual%20-%207th%20edition_absolutely_final.docx; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

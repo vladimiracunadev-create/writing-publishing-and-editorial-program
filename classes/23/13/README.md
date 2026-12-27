@@ -81,7 +81,7 @@ Kobo es una tienda de libros digitales y audiolibros con sus propios lectores de
 
 La vía directa es **Kobo Writing Life**. Admite que subas un EPUB ya preparado y también convierte algunos formatos de documento a EPUB. Como en cualquier conversión automática, el resultado se revisa capítulo por capítulo antes de publicar. El panel permite fijar precios por moneda, elegir territorios, ver ventas y, según la disponibilidad del momento, solicitar participación en promociones de la tienda.
 
-Kobo ofrece además **Kobo Plus**, un servicio de lectura por suscripción en determinados países. La inscripción de un libro en él es opcional. A diferencia del programa de suscripción de otra gran tienda que exige exclusividad del libro digital, la participación en Kobo Plus no pide, según sus condiciones publicadas, retirar el libro de otras tiendas; confirma ese punto en la versión vigente antes de contar con ello, porque es justo el tipo de cláusula que puede cambiar. La clase Plataformas de lectura por suscripción analiza cómo se paga ese modelo.
+Kobo ofrece además **Kobo Plus**, un servicio de lectura por suscripción en determinados países. La inscripción de un libro en él es opcional. A diferencia del programa de suscripción de otra gran tienda que exige exclusividad del libro digital, la participación en Kobo Plus se describe habitualmente como no exclusiva; las condiciones de Kobo no pudieron abrirse para esta versión, así que confirma ese punto en ellas antes de contar con ello, porque es justo el tipo de cláusula que puede cambiar. La clase Plataformas de lectura por suscripción analiza cómo se paga ese modelo.
 
 **Ejemplo.** Tomás descubre que de sus mensajes de lectores fuera de su país, varios vienen de Canadá y mencionan aparatos Kobo. Es un indicio débil (pocas personas, que además son las que escriben), pero suficiente para que Kobo sea la primera candidata a cuenta directa, con una revisión de ventas a los seis meses.
 
@@ -409,12 +409,12 @@ Sobre derechos, publica solo texto e imágenes para los que tengas permiso en lo
 
 ## Fuentes
 
-- Apple, documentación para autores y editores de Apple Books. Qué respalda: programa de publicación directa, formatos y directrices de contenido. (sugerida, no consultada en esta versión)
-- Rakuten Kobo, ayuda y condiciones de Kobo Writing Life. Qué respalda: carga de archivos, precios, territorios y Kobo Plus. (sugerida, no consultada en esta versión)
-- Google, Centro de ayuda del Centro de partners de Google Play Libros. Qué respalda: formatos admitidos, vista previa y precios. (sugerida, no consultada en esta versión)
-- W3C, especificación EPUB 3. Qué respalda: estructura del formato EPUB. (oficial)
-- W3C, herramienta EPUBCheck. Qué respalda: validación de archivos EPUB. (oficial)
-- Agencia Internacional del ISBN, manual de usuarios del ISBN. Qué respalda: asignación de identificadores por producto y formato. (sugerida, no consultada en esta versión)
+- Apple, documentación para autores y editores de Apple Books. Qué respalda: programa de publicación directa, formatos y directrices de contenido. (verificada: https://authors.apple.com/ , https://authors.apple.com/support/; consultada el 2026-12-25).
+- Rakuten Kobo, ayuda y condiciones de Kobo Writing Life. Qué respalda: carga de archivos, precios, territorios y Kobo Plus. (sin confirmar: el sitio oficial de Kobo bloqueó la consulta; comprueba el dato allí antes de decidir).
+- Google, Centro de ayuda del Centro de partners de Google Play Libros. Qué respalda: formatos admitidos, vista previa y precios. (verificada: https://support.google.com/books/partner/answer/3316879 , https://support.google.com/books/partner/answer/3424254 , https://support.google.com/books/partner/answer/3238849; consultada el 2026-12-25).
+- W3C, especificación EPUB 3. Qué respalda: estructura del formato EPUB. (oficial; verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25).
+- W3C, herramienta EPUBCheck. Qué respalda: validación de archivos EPUB. (oficial; verificada: https://www.w3.org/publishing/epubcheck/; consultada el 2026-12-25).
+- Agencia Internacional del ISBN, manual de usuarios del ISBN. Qué respalda: asignación de identificadores por producto y formato. (oficial; verificada: https://www.isbn-international.org/sites/default/files/ISBN%20International%20Users%20Manual%20-%207th%20edition_absolutely_final.docx; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

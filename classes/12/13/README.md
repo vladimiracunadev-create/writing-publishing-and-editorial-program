@@ -447,12 +447,12 @@ Sí, en ediciones anotadas. Cuida que la nota no anticipe el desenlace ni impong
 
 ## Fuentes
 
-- The University of Chicago Press, *The Chicago Manual of Style*. Qué respalda: numeración, posición y forma de notas, índices y remisiones. Estado: oficial.
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: uso de llamadas y signos en textos en español. Estado: oficial.
-- Anthony Grafton, *Los orígenes trágicos de la erudición* (diversas ediciones). Qué respalda: historia y funciones de la nota a pie de página. Estado: sugerida, no consultada en esta versión.
-- Alberto Blecua, *Manual de crítica textual*, Castalia. Qué respalda: testimonios, variantes, cotejo y aparato en la edición de textos. Estado: sugerida, no consultada en esta versión.
-- José Martínez de Sousa, *Manual de estilo de la lengua española*, Trea. Qué respalda: práctica editorial de notas y aparato. Estado: sugerida, no consultada en esta versión.
-- W3C, especificación EPUB y pautas de accesibilidad de publicaciones digitales. Qué respalda: marcado y navegación de notas. Estado: oficial.
+- The University of Chicago Press, *The Chicago Manual of Style*. Qué respalda: numeración, posición y forma de notas, índices y remisiones (oficial; verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-25).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: se remite a ella para uso de llamadas y signos en textos en español; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-25; contenido no consultado).
+- Anthony Grafton, *Los orígenes trágicos de la erudición* (diversas ediciones). Qué respalda: se remite a ella para la historia y funciones de la nota a pie de página; ficha de la edición francesa, no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb36197841q; consultada el 2026-12-25; contenido no consultado).
+- Alberto Blecua, *Manual de crítica textual*, Castalia. Qué respalda: se remite a ella para testimonios, variantes, cotejo y aparato en la edición de textos; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb34809156c; consultada el 2026-12-25; contenido no consultado).
+- José Martínez de Sousa, *Manual de estilo de la lengua española*, Trea. Qué respalda: se remite a ella para práctica editorial de notas y aparato; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb456316790; consultada el 2026-12-25; contenido no consultado).
+- W3C, especificación EPUB y pautas de accesibilidad de publicaciones digitales. Qué respalda: el vocabulario de EPUB define el marcado de notas al pie y finales; la accesibilidad de la publicación se regula en https://www.w3.org/TR/epub-a11y-11/ (oficial; verificada: https://www.w3.org/TR/epub-ssv-11/; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

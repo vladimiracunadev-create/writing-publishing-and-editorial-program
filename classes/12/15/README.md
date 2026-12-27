@@ -470,12 +470,12 @@ Dilo antes, acuerda qué se comprueba y prioriza por riesgo. Lo peor es que algu
 
 ## Fuentes
 
-- Scott Norton, *Developmental Editing*, University of Chicago Press. Qué respalda: edición de estructura y argumento en no ficción. Estado: sugerida, no consultada en esta versión.
-- Brooke Borel, *The Chicago Guide to Fact-Checking*, University of Chicago Press. Qué respalda: métodos, priorización y registro de verificación. Estado: sugerida, no consultada en esta versión.
-- The University of Chicago Press, *The Chicago Manual of Style*. Qué respalda: proceso de preparación de originales y corrección. Estado: oficial.
-- Craig Silverman (ed.), *Verification Handbook*, European Journalism Centre. Qué respalda: comprobación de fuentes y materiales. Estado: sugerida, no consultada en esta versión.
-- International Fact-Checking Network, código de principios. Qué respalda: transparencia de fuentes y de correcciones. Estado: oficial.
-- Committee on Publication Ethics, orientaciones sobre ética de publicación. Qué respalda: tratamiento de errores, atribución y correcciones en el ámbito académico. Estado: oficial.
+- Scott Norton, *Developmental Editing*, University of Chicago Press. Qué respalda: se remite a ella para edición de estructura y argumento en no ficción; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42057541f; consultada el 2026-12-25; contenido no consultado).
+- Brooke Borel, *The Chicago Guide to Fact-Checking*, University of Chicago Press. Qué respalda: se remite a ella para métodos, priorización y registro de verificación; no comprobado en la obra (ficha confirmada: https://doi.org/10.7208/chicago/9780226291093.001.0001; consultada el 2026-12-25; contenido no consultado).
+- The University of Chicago Press, *The Chicago Manual of Style*. Qué respalda: proceso de preparación de originales y corrección (oficial; verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-25).
+- Craig Silverman (ed.), *Verification Handbook*, European Journalism Centre. Qué respalda: un manual sobre cómo verificar información, fotos y videos aportados por el público (verificada: https://verificationhandbook.com/; consultada el 2026-12-25).
+- International Fact-Checking Network, código de principios. Qué respalda: los compromisos de transparencia de fuentes y de corrección abierta (oficial; verificada: https://ifcncodeofprinciples.poynter.org/the-commitments; consultada el 2026-12-25).
+- Committee on Publication Ethics (COPE), *Retraction Guidelines*. Qué respalda: se remite a sus guías para el tratamiento de errores y correcciones; el registro abierto es el de las directrices de retractación y su contenido no se consultó (ficha confirmada: https://doi.org/10.24318/cope.2019.1.4; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

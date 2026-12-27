@@ -409,11 +409,11 @@ Sobre IA: puede proponer un calendario, pero no conoce tu energía; tu registro 
 
 ## Fuentes
 
-- Peter Drucker, *The Effective Executive*. Qué respalda: la práctica de registrar el tiempo antes de planificarlo (sugerida, no consultada en esta versión).
-- Cal Newport, *Deep Work*. Qué respalda: la reserva de bloques para trabajo que exige concentración, como propuesta de un autor (sugerida, no consultada en esta versión).
-- Robert Boice, *Professors as Writers*. Qué respalda: sesiones breves y regulares de escritura en el ámbito académico (sugerida, no consultada en esta versión).
-- Paul Silvia, *How to Write a Lot*. Qué respalda: horario de escritura y metas de proceso en escritura académica (sugerida, no consultada en esta versión).
-- Edwin Locke y Gary Latham, trabajos sobre la teoría del establecimiento de metas. Qué respalda: la relación entre metas específicas y desempeño, con sus condiciones (sugerida, no consultada en esta versión).
+- Peter Drucker, *The Effective Executive*. Qué respalda: la práctica de registrar el tiempo antes de planificarlo. (ficha confirmada: https://d-nb.info/1380725518; consultada el 2026-12-25; contenido no consultado)
+- Cal Newport, *Deep Work*. Qué respalda: la reserva de bloques para trabajo que exige concentración, como propuesta de un autor. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb45369435v; consultada el 2026-12-25; contenido no consultado)
+- Robert Boice, *Professors as Writers*. Qué respalda: sesiones breves y regulares de escritura en el ámbito académico. (sin confirmar)
+- Paul Silvia, *How to Write a Lot*. Qué respalda: horario de escritura y metas de proceso en escritura académica. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb47328641j; consultada el 2026-12-25; contenido no consultado)
+- Edwin Locke y Gary Latham, trabajos sobre la teoría del establecimiento de metas. Qué respalda: la relación entre metas específicas y desempeño, con sus condiciones. (ficha confirmada: https://doi.org/10.1037/0003-066x.57.9.705; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

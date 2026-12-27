@@ -486,11 +486,11 @@ La práctica habitual es que continúe en la línea siguiente con una sangría m
 
 ## Fuentes
 
-- Tomás Navarro Tomás, *Métrica española*, ediciones diversas. Respalda la descripción de versos, estrofas y elementos del ritmo (sugerida, no consultada en esta versión).
-- Antonio Quilis, *Métrica española*, Ariel. Respalda las nociones de pausa, cesura y encabalgamiento (sugerida, no consultada en esta versión).
-- José Domínguez Caparrós, *Diccionario de métrica española*. Respalda la nomenclatura de estrofas y recursos (sugerida, no consultada en esta versión).
-- Rudolf Baehr, *Manual de versificación española*, Gredos. Respalda las formas estróficas de la tradición hispánica (sugerida, no consultada en esta versión).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Respalda el uso de signos y mayúsculas (oficial).
+- Tomás Navarro Tomás, *Métrica española*, ediciones diversas. Qué respalda: se remite a ella para la descripción de versos, estrofas y elementos del ritmo; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb32480212j; consultada el 2026-12-25; contenido no consultado).
+- Antonio Quilis, *Métrica española*, Ariel. Qué respalda: se remite a ella para las nociones de pausa, cesura y encabalgamiento; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35221630n; consultada el 2026-12-25; contenido no consultado).
+- José Domínguez Caparrós, *Diccionario de métrica española*. Qué respalda: se remite a ella para la nomenclatura de estrofas y recursos; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb45534135j; consultada el 2026-12-25; contenido no consultado).
+- Rudolf Baehr, *Manual de versificación española*, Gredos. Qué respalda: se remite a ella para las formas estróficas de la tradición hispánica; no comprobado en la obra (ficha confirmada: https://openlibrary.org/works/OL194288W; consultada el 2026-12-25; contenido no consultado).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Qué respalda: se remite a ella para el uso de signos y mayúsculas; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

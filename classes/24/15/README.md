@@ -24,7 +24,7 @@ El caso conductor es inventado. Nora Salgado dirige una asociación vecinal que 
 
 Vas a producir un capítulo maquetado con estilos, su exportación a PDF y una tabla de diferencias con InDesign. Si no tienes InDesign, compara con los conceptos y el comportamiento descritos en la clase anterior o con la otra herramienta que hayas usado, y declara qué no pudiste verificar.
 
-Una precisión importante sobre las condiciones comerciales. Affinity Publisher pertenece a una familia de programas que ha cambiado de propietario y de forma de comercialización a lo largo del tiempo, y es posible que su nombre, su licencia o su presentación no sean los que leas en materiales antiguos. **No des por hecho que se vende mediante pago único ni que funciona de una manera concreta.** Para esta versión no se consultó el sitio oficial; antes de decidir, revísalo y anota la fecha de consulta.
+Una precisión importante sobre las condiciones comerciales. Affinity Publisher pertenece a una familia de programas que ha cambiado de propietario y de forma de comercialización a lo largo del tiempo, y es posible que su nombre, su licencia o su presentación no sean los que leas en materiales antiguos. **No des por hecho que se vende mediante pago único ni que funciona de una manera concreta.** La página oficial de Affinity, consultada el 2026-12-25, la presenta como una aplicación gratuita que exige una cuenta de Canva e incluye las herramientas de maquetación; antes de decidir, revísala de nuevo y anota la fecha de consulta.
 
 Dato con fecha, consultado el 25 de diciembre de 2026: la prensa especializada informó de que en octubre de 2025 Canva reunió Affinity Photo, Designer y Publisher en una sola aplicación gratuita, con algunas funciones reservadas a una suscripción, y dejó de vender las aplicaciones por separado (MacRumors, «Canva relaunches Affinity as free app», 31 de octubre de 2025). Las condiciones pueden haber cambiado de nuevo: revísalas antes de decidir.
 
@@ -368,7 +368,7 @@ Rúbrica:
 
 ## Límites
 
-No se afirma qué funciones tiene hoy la aplicación, ni su precio, ni su nombre comercial, ni su licencia: todo ello cambia y no se consultó para esta versión. La comparación con InDesign que hagas vale para las versiones que probaste y para tu tipo de documento; no es un juicio general.
+No se afirma qué funciones tiene hoy la aplicación, ni su precio, ni su nombre comercial, ni su licencia: todo ello cambia; solo se recogen los datos fechados que figuran arriba. La comparación con InDesign que hagas vale para las versiones que probaste y para tu tipo de documento; no es un juicio general.
 
 No se cubren imposición avanzada, tintas especiales ni automatización. Las convenciones de folletos y memorias locales son libres en gran medida; prioriza lectura y respeto a las personas retratadas.
 
@@ -386,11 +386,11 @@ En accesibilidad, un folleto en PDF para pantalla debe poder leerse ampliado y c
 
 ## Fuentes
 
-- Documentación oficial de Affinity Publisher y de su propietario actual. Respalda funciones, formatos y condiciones de licencia vigentes. (sugerida, no consultada en esta versión)
-- Documentación oficial de Adobe InDesign sobre IDML y exportación. Respalda el formato de intercambio. (sugerida, no consultada en esta versión)
-- ISO 15930, PDF/X. Respalda los requisitos del PDF para intercambio gráfico. (oficial)
-- ISO 32000, Portable Document Format. Respalda la base del formato PDF. (oficial)
-- Robert Bringhurst, The Elements of Typographic Style. Respalda criterios de composición para comparar resultados. (sugerida, no consultada en esta versión)
+- Documentación oficial de Affinity Publisher y de su propietario actual. Respalda funciones, formatos y condiciones de licencia vigentes. (verificada: https://www.affinity.studio/page-layout-software; consultada el 2026-12-25; Affinity es hoy una aplicación gratuita de Canva que reúne la maquetación y exige cuenta).
+- Documentación oficial de Adobe InDesign sobre IDML y exportación. Respalda el formato de intercambio. (verificada: https://helpx.adobe.com/indesign/desktop.html; consultada el 2026-12-25; verificada la exportación; el detalle de IDML consta en https://www.affinity.studio/page-layout-software).
+- ISO 15930, PDF/X. Respalda los requisitos del PDF para intercambio gráfico. (oficial; ficha confirmada: https://committee.iso.org/standard/55843.html , https://committee.iso.org/committee/52214/x/catalogue/p/1/u/0/w/0/d/0; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- ISO 32000, Portable Document Format. Respalda la base del formato PDF. (oficial; ficha confirmada: https://committee.iso.org/standard/75839.html; consultada el 2026-12-25; contenido no consultado; el título de la ficha respalda la atribución general).
+- Robert Bringhurst, The Elements of Typographic Style. Respalda criterios de composición para comparar resultados. (ficha confirmada: https://lccn.loc.gov/2004053913; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

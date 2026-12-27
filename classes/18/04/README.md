@@ -420,11 +420,11 @@ La tradición grecolatina no es la única tradición oral. Existen en muchas cul
 
 ## Fuentes
 
-- Aristóteles, *Retórica* (diversas ediciones y traducciones). Qué respalda: la definición de retórica, ethos, logos y pathos, los tres géneros y las partes indispensables. (sugerida, no consultada en esta versión)
-- *Retórica a Herenio*, autor desconocido (diversas ediciones). Qué respalda: las cinco operaciones y el método de los lugares para la memoria. (sugerida, no consultada en esta versión)
-- Marco Tulio Cicerón, *De inventione* y *De oratore* (diversas ediciones). Qué respalda: la inventio, los estados de la causa y la formación del orador. (sugerida, no consultada en esta versión)
-- Marco Fabio Quintiliano, *Institutio oratoria* (diversas ediciones). Qué respalda: las virtudes del estilo, la memoria y la acción. (sugerida, no consultada en esta versión)
-- Platón, *Gorgias* (diversas ediciones). Qué respalda: la crítica clásica a la persuasión sin conocimiento. (sugerida, no consultada en esta versión)
+- Aristóteles, *Retórica* (diversas ediciones y traducciones). Qué respalda: la definición de retórica, ethos, logos y pathos, los tres géneros y las partes indispensables. (verificada: https://classics.mit.edu/Aristotle/rhetoric.1.i.html; consultada el 2026-12-25)
+- *Retórica a Herenio*, autor desconocido (diversas ediciones). Qué respalda: las cinco operaciones y el método de los lugares para la memoria. (verificada: https://la.wikisource.org/wiki/Rhetorica_ad_Herennium/Liber_III; consultada el 2026-12-25)
+- Marco Tulio Cicerón, *De inventione* y *De oratore* (diversas ediciones). Qué respalda: la inventio, los estados de la causa y la formación del orador. (verificada: https://www.thelatinlibrary.com/cicero/inventione1.shtml; consultada el 2026-12-25)
+- Marco Fabio Quintiliano, *Institutio oratoria* (diversas ediciones). Qué respalda: las virtudes del estilo, la memoria y la acción. (verificada: https://www.thelatinlibrary.com/quintilian/quintilian.institutio11.shtml; consultada el 2026-12-25)
+- Platón, *Gorgias* (diversas ediciones). Qué respalda: la crítica clásica a la persuasión sin conocimiento. (verificada: https://classics.mit.edu/Plato/gorgias.html; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

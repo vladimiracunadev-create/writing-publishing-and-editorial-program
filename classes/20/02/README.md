@@ -466,11 +466,11 @@ Si usas IA para generar o revisar texto, declara qué hiciste y conserva version
 
 ## Fuentes
 
-- José Martínez de Sousa, *Manual de edición y autoedición*. Qué respalda: fases de preparación del original antes de producción (sugerida, no consultada en esta versión).
-- The Chicago Manual of Style, University of Chicago Press. Qué respalda: la preparación del manuscrito y su entrega en una tradición editorial anglosajona (sugerida, no consultada en esta versión).
-- Real Academia Española y ASALE, *Ortografía de la lengua española*, edición vigente. Qué respalda: la norma aplicada en las revisiones finales (oficial).
-- Ursula K. Le Guin, *Steering the Craft*. Qué respalda: la revisión como parte del oficio de escribir (sugerida, no consultada en esta versión).
-- Stephen King, *On Writing*. Qué respalda: un testimonio de autor sobre borradores y reposo (sugerida, no consultada en esta versión).
+- José Martínez de Sousa, *Manual de edición y autoedición*. Qué respalda: fases de preparación del original antes de producción. (ficha confirmada: https://www.goodreads.com/book/show/2998903; consultada el 2026-12-25; contenido no consultado)
+- The Chicago Manual of Style, University of Chicago Press. Qué respalda: la preparación del manuscrito y su entrega en una tradición editorial anglosajona. (verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-25)
+- Real Academia Española y ASALE, *Ortografía de la lengua española*, edición vigente. Qué respalda: la norma aplicada en las revisiones finales. (oficial; ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-25; contenido no consultado)
+- Ursula K. Le Guin, *Steering the Craft*. Qué respalda: la revisión como parte del oficio de escribir. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb45721365f; consultada el 2026-12-25; contenido no consultado)
+- Stephen King, *On Writing*. Qué respalda: un testimonio de autor sobre borradores y reposo. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb38824184c; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

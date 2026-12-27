@@ -411,11 +411,11 @@ Las herramientas que generan o alteran imágenes evolucionan deprisa y la detecc
 
 ## Fuentes
 
-- National Press Photographers Association, código de ética. Qué respalda: no alterar ni escenificar en fotografía informativa y tratar con dignidad a las personas (sugerida, no consultada en esta versión).
-- Susan Sontag, *Sobre la fotografía*, 1977. Qué respalda: la reflexión sobre lo que una imagen muestra y lo que oculta (sugerida, no consultada en esta versión).
-- Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Qué respalda: la protección internacional de las obras, incluidas las fotográficas, con plazos y condiciones definidos en él y en las leyes nacionales (oficial).
-- Creative Commons, textos de las licencias. Qué respalda: que cada variante fija condiciones de uso distintas (oficial).
-- World Press Photo, código de conducta del concurso. Qué respalda: límites sobre alteración y puesta en escena (sugerida, no consultada en esta versión).
+- National Press Photographers Association, código de ética. Qué respalda: no alterar ni escenificar y tratar a las personas con respeto y dignidad (copia archivada del código oficial) (oficial; verificada: https://web.archive.org/web/20241231222032/https://nppa.org/resources/code-ethics; consultada el 2026-12-25).
+- Susan Sontag, *Sobre la fotografía*, 1977. Qué respalda: se remite a ella para la reflexión sobre lo que una imagen muestra y oculta; la página abierta registra el original de 1977 y el contenido no se comprobó (ficha confirmada: https://en.wikipedia.org/wiki/On_Photography; consultada el 2026-12-25; contenido no consultado).
+- Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Qué respalda: la protección internacional de las obras, incluidas las fotográficas, con plazos y condiciones definidos en él y en las leyes nacionales (oficial; verificada: https://www.wipo.int/wipolex/en/text/283698; consultada el 2026-12-25).
+- Creative Commons, textos de las licencias. Qué respalda: cada variante de licencia fija condiciones de uso distintas (oficial; verificada: https://creativecommons.org/cc-licenses/; consultada el 2026-12-25).
+- World Press Photo, código de conducta del concurso. Qué respalda: límites a la alteración y a la puesta en escena de las fotografías presentadas (verificada: https://www.worldpressphoto.org/contest/code-of-ethics; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

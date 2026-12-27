@@ -406,12 +406,12 @@ En accesibilidad, procura contraste suficiente y no codifiques información solo
 
 ## Fuentes
 
-- Andrew Haslam, *Book Design*, Laurence King. Qué respalda: partes y diseño de la cubierta y su relación con la producción (sugerida, no consultada en esta versión).
-- Peter Mendelsund y David J. Alworth, *The Look of the Book*, Ten Speed Press. Qué respalda: funciones culturales y comunicativas de las cubiertas (sugerida, no consultada en esta versión).
-- Richard Hendel, *On Book Design*, Yale University Press. Qué respalda: criterios de decisión en el diseño de libros (sugerida, no consultada en esta versión).
-- Agencia Internacional del ISBN, manual de usuario del ISBN. Qué respalda: uso del identificador y su representación en código de barras (sugerida, no consultada en esta versión).
-- GS1, *GS1 General Specifications*. Qué respalda: especificaciones de los símbolos de código de barras EAN (oficial).
-- W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*. Qué respalda: texto alternativo y uso no exclusivo del color en entornos web (oficial).
+- Andrew Haslam, *Book Design*, Laurence King. Qué respalda: partes y diseño de la cubierta y su relación con la producción (ficha confirmada: https://lccn.loc.gov/2005035900; consultada el 2026-12-25; contenido no consultado).
+- Peter Mendelsund y David J. Alworth, *The Look of the Book*, Ten Speed Press. Qué respalda: funciones culturales y comunicativas de las cubiertas (ficha confirmada: https://lccn.loc.gov/2020936886; consultada el 2026-12-25; contenido no consultado).
+- Richard Hendel, *On Book Design*, Yale University Press. Qué respalda: criterios de decisión en el diseño de libros (ficha confirmada: https://lccn.loc.gov/98017186; consultada el 2026-12-25; contenido no consultado).
+- Agencia Internacional del ISBN, manual de usuario del ISBN. Qué respalda: uso del identificador y su representación en código de barras (oficial; verificada: https://www.isbn-international.org/sites/default/files/ISBN%20International%20Users%20Manual%20-%207th%20edition_absolutely_final.docx; consultada el 2026-12-25).
+- GS1, *GS1 General Specifications*. Qué respalda: especificaciones de los símbolos de código de barras EAN (oficial; verificada: https://ref.gs1.org/standards/genspecs/; consultada el 2026-12-25).
+- W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*. Qué respalda: texto alternativo y uso no exclusivo del color en entornos web (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

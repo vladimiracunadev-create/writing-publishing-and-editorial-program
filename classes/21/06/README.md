@@ -382,11 +382,11 @@ La IA y las automatizaciones pueden ayudar a redactar recordatorios o a detectar
 
 ## Fuentes
 
-- Project Management Institute, *A Guide to the Project Management Body of Knowledge* (PMBOK Guide). Qué respalda: vocabulario de alcance, riesgos y comunicación. (sugerida, no consultada en esta versión)
-- *The Chicago Manual of Style*, University of Chicago Press. Qué respalda: fases de producción editorial, pruebas y control de cambios. (sugerida, no consultada en esta versión)
-- ISO 12647, control del proceso en la producción gráfica (Organización Internacional de Normalización). Qué respalda: la existencia de especificaciones normalizadas para pruebas y color. (sugerida, no consultada en esta versión)
-- Marshall Lee, *Bookmaking: Editing, Design, Production*, W. W. Norton. Qué respalda: el proceso de fabricación del libro y su coordinación. (sugerida, no consultada en esta versión)
-- Consorcio W3C, especificación EPUB (World Wide Web Consortium). Qué respalda: el formato de publicación digital reajustable. (oficial)
+- Project Management Institute, *A Guide to the Project Management Body of Knowledge* (PMBOK Guide). Qué respalda: vocabulario de alcance, riesgos y comunicación. (ficha confirmada: https://d-nb.info/954615077; consultada el 2026-12-25; contenido no consultado)
+- *The Chicago Manual of Style*, University of Chicago Press. Qué respalda: fases de producción editorial, pruebas y control de cambios. (verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-25)
+- ISO 12647, control del proceso en la producción gráfica (Organización Internacional de Normalización). Qué respalda: la existencia de especificaciones normalizadas para pruebas y color. (ficha confirmada: https://d-nb.info/1164533800; consultada el 2026-12-25; contenido no consultado)
+- Marshall Lee, *Bookmaking: Editing, Design, Production*, W. W. Norton. Qué respalda: el proceso de fabricación del libro y su coordinación. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb420277610; consultada el 2026-12-25; contenido no consultado)
+- Consorcio W3C, especificación EPUB (World Wide Web Consortium). Qué respalda: el formato de publicación digital reajustable. (oficial; verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

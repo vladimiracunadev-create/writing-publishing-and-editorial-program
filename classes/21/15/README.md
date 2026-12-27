@@ -407,10 +407,10 @@ En accesibilidad, ofrece textos en formato legible, imágenes con descripción y
 
 ## Fuentes
 
-- Alison Baverstock y Susannah Bowen, *How to Market Books* (Routledge). Qué respalda: la publicidad editorial, las notas de prensa y la relación con medios. (sugerida, no consultada en esta versión)
-- Scott M. Cutlip, Allen H. Center y Glen M. Broom, *Effective Public Relations* (Pearson). Qué respalda: conceptos de relaciones públicas y gestión de la comunicación en crisis. (sugerida, no consultada en esta versión)
-- Federación Internacional de Periodistas, Carta Mundial de Ética para Periodistas. Qué respalda: los deberes de veracidad y rectificación desde el lado del medio. (oficial)
-- Normas de publicidad y de protección de datos del país aplicable. Qué respalda: identificación de contenido pagado y tratamiento de contactos. (oficial)
+- Alison Baverstock y Susannah Bowen, *How to Market Books* (Routledge). Qué respalda: la publicidad editorial, las notas de prensa y la relación con medios. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb41285292v; consultada el 2026-12-25; contenido no consultado)
+- Scott M. Cutlip, Allen H. Center y Glen M. Broom, *Effective Public Relations* (Pearson). Qué respalda: conceptos de relaciones públicas y gestión de la comunicación en crisis. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37460125w; consultada el 2026-12-25; contenido no consultado)
+- Federación Internacional de Periodistas, Carta Mundial de Ética para Periodistas. Qué respalda: los deberes de veracidad y rectificación desde el lado del medio. (oficial; verificada: https://www.rcmediafreedom.eu/Tools/Legal-Resources/Legal-docs/IFJ-Global-Charter-of-Ethics-for-Journalists; consultada el 2026-12-25)
+- Normas de publicidad y de protección de datos del país aplicable. Qué respalda: identificación de contenido pagado y tratamiento de contactos. (sin confirmar)
 
 ## Conexiones y siguiente paso
 

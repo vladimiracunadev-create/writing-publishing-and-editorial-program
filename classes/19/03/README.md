@@ -420,11 +420,11 @@ Muéstrale qué función cumple y qué otra parte la cumple ya. Pídele que señ
 
 ## Fuentes
 
-- Robert McKee, *Story*. Qué respalda: la construcción de escenas y revelaciones en la narrativa (sugerida, no consultada en esta versión).
-- David Lodge, *The Art of Fiction*. Qué respalda: recursos narrativos como la información y la suspensión (sugerida, no consultada en esta versión).
-- Meir Sternberg, *Expositional Modes and Temporal Ordering in Fiction*. Qué respalda: el efecto de distribuir la información en el tiempo (sugerida, no consultada en esta versión).
-- Scott Norton, *Developmental Editing*, University of Chicago Press. Qué respalda: la organización de obras de no ficción (sugerida, no consultada en esta versión).
-- François Truffaut, *El cine según Hitchcock*. Qué respalda: la distinción difundida entre sorpresa y suspense (sugerida, no consultada en esta versión).
+- Robert McKee, *Story*. Qué respalda: la construcción de escenas y revelaciones en la narrativa. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb38830385h; consultada el 2026-12-25; contenido no consultado)
+- David Lodge, *The Art of Fiction*. Qué respalda: recursos narrativos como la información y la suspensión. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35682720s; consultada el 2026-12-25; contenido no consultado)
+- Meir Sternberg, *Expositional Modes and Temporal Ordering in Fiction*. Qué respalda: el efecto de distribuir la información en el tiempo. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35426772d; consultada el 2026-12-25; contenido no consultado)
+- Scott Norton, *Developmental Editing*, University of Chicago Press. Qué respalda: la organización de obras de no ficción. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42057541f; consultada el 2026-12-25; contenido no consultado)
+- François Truffaut, *El cine según Hitchcock*. Qué respalda: la distinción difundida entre sorpresa y suspense. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35395581v; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

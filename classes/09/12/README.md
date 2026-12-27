@@ -430,12 +430,12 @@ Sí, aparte y con tus razones. La preferencia es valiosa cuando no se disfraza d
 
 ## Fuentes
 
-- Gabriela Mistral, *Desolación*, *Tala* y *Lagar*, ediciones diversas. Lectura directa (sugerida, no consultada en esta versión).
-- Pablo Neruda, *Residencia en la tierra*, *Canto general* y *Odas elementales*, ediciones diversas. Lectura directa (sugerida, no consultada en esta versión).
-- Vicente Huidobro, *Altazor*, ediciones diversas. Lectura directa (sugerida, no consultada en esta versión).
-- Pablo de Rokha, *Los gemidos*, ediciones diversas. Lectura directa (sugerida, no consultada en esta versión).
-- Memoria Chilena, Biblioteca Nacional de Chile. Datos biográficos y bibliográficos de los cuatro autores (sugerida, no consultada en esta versión).
-- Premio Nobel, sitio de la Fundación Nobel. Registro de los premios de 1945 y 1971 (sugerida, no consultada en esta versión).
+- Gabriela Mistral, *Desolación*, *Tala* y *Lagar*, ediciones diversas. Qué respalda: se remite a ella para lectura directa; no comprobado en la obra (ficha confirmada: https://www.memoriachilena.gob.cl/602/w3-article-3429.html; consultada el 2026-12-25; contenido no consultado).
+- Pablo Neruda, *Residencia en la tierra*, *Canto general* y *Odas elementales*, ediciones diversas. Qué respalda: se remite a ella para lectura directa; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb373897416; consultada el 2026-12-25; contenido no consultado).
+- Vicente Huidobro, *Altazor*, ediciones diversas. Qué respalda: se remite a ella para lectura directa; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb352076640; consultada el 2026-12-25; contenido no consultado).
+- Pablo de Rokha, *Los gemidos*, ediciones diversas. Qué respalda: se remite a ella para lectura directa; no comprobado en la obra (ficha confirmada: https://www.memoriachilena.gob.cl/602/w3-article-3637.html; consultada el 2026-12-25; contenido no consultado).
+- Memoria Chilena, Biblioteca Nacional de Chile. Datos biográficos y bibliográficos de los cuatro autores. Qué respalda: datos biográficos: Mistral (esta ficha), Neruda (https://www.memoriachilena.gob.cl/602/w3-article-3638.html), Huidobro (https://www.memoriachilena.gob.cl/602/w3-article-7676.html) y De Rokha (https://www.memoriachilena.gob.cl/602/w3-article-3636.html) (verificada: https://www.memoriachilena.gob.cl/602/w3-article-3429.html; consultada el 2026-12-25).
+- Premio Nobel, sitio de la Fundación Nobel. Registro de los premios de 1945 y 1971. Qué respalda: los premios a Mistral (1945) y a Neruda (1971, https://www.nobelprize.org/prizes/literature/1971/summary/) (oficial; verificada: https://www.nobelprize.org/prizes/literature/1945/summary/; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

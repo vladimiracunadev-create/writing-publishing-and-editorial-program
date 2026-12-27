@@ -461,12 +461,12 @@ Si tu libro cuenta la vida de personas reales, anota además qué has contrastad
 
 ## Fuentes
 
-- Bases de envío publicadas por cada editorial a la que te dirijas. Respaldan requisitos, plazos y exclusividad vigentes (oficial).
-- Legislación nacional de propiedad intelectual del país del autor. Respalda qué protege el derecho de autor y los efectos del registro (oficial).
-- Jane Friedman, The Business of Being a Writer. Panorama de propuestas y cartas en el mercado anglosajón (sugerida, no consultada en esta versión).
-- Susan Rabiner y Alfred Fortunato, Thinking Like Your Editor. Propuestas de no ficción vistas desde la edición (sugerida, no consultada en esta versión).
-- The Chicago Manual of Style. Preparación de originales y permisos (sugerida, no consultada en esta versión).
-- Authors Guild y Society of Authors, orientaciones sobre servicios de pago y ofertas. Señales de alerta (sugerida, no consultada en esta versión).
+- Bases de envío publicadas por cada editorial a la que te dirijas. Respaldan requisitos, plazos y exclusividad vigentes. (sin confirmar)
+- Legislación nacional de propiedad intelectual del país del autor. Respalda qué protege el derecho de autor y los efectos del registro. (sin confirmar)
+- Jane Friedman, The Business of Being a Writer. Panorama de propuestas y cartas en el mercado anglosajón. (ficha confirmada: https://doi.org/10.7208/chicago/9780226393339.001.0001; consultada el 2026-12-25; contenido no consultado)
+- Susan Rabiner y Alfred Fortunato, Thinking Like Your Editor. Propuestas de no ficción vistas desde la edición. (ficha confirmada: https://wwnorton.com/books/9780393324617; consultada el 2026-12-25; contenido no consultado)
+- The Chicago Manual of Style. Preparación de originales y permisos. (verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-25)
+- Authors Guild y Society of Authors, orientaciones sobre servicios de pago y ofertas. Señales de alerta. (sin confirmar)
 
 ## Conexiones y siguiente paso
 

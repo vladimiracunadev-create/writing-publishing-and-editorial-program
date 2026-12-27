@@ -400,12 +400,12 @@ Si usas una herramienta de inteligencia artificial para calcular, verifica la f�
 
 ## Fuentes
 
-- ISO 536, papel y cartón: determinación del gramaje. Qué respalda: definición y medición del gramaje (oficial).
-- ISO 534, papel y cartón: determinación del espesor, la densidad y el volumen específico. Qué respalda: relación entre calibre y volumen (oficial).
-- ISO 2471, papel y cartón: determinación de la opacidad. Qué respalda: existencia de una medida normalizada de opacidad (oficial).
-- ISO 9706, papel para documentos: requisitos de permanencia. Qué respalda: criterios de papel duradero (oficial).
-- Forest Stewardship Council y PEFC, estándares de cadena de custodia. Qué respalda: certificación de origen y reglas de marca (oficial).
-- Claudia McCue, *Real World Print Production*, Peachpit Press. Qué respalda: papel y decisiones de producción (sugerida, no consultada en esta versión).
+- ISO 536, papel y cartón: determinación del gramaje. Qué respalda: definición y medición del gramaje (oficial; ficha confirmada: https://committee.iso.org/standard/77583.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- ISO 534, papel y cartón: determinación del espesor, la densidad y el volumen específico. Qué respalda: relación entre calibre y volumen (oficial; ficha confirmada: https://committee.iso.org/standard/53060.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- ISO 2471, papel y cartón: determinación de la opacidad. Qué respalda: existencia de una medida normalizada de opacidad (oficial; ficha confirmada: https://committee.iso.org/standard/39771.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- ISO 9706, papel para documentos: requisitos de permanencia. Qué respalda: criterios de papel duradero (oficial; ficha confirmada: https://committee.iso.org/standard/17562.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general; la edición de 1994 está retirada, sustituida por ISO 9706:2025).
+- Forest Stewardship Council y PEFC, estándares de cadena de custodia. Qué respalda: certificación de origen y reglas de marca (oficial; verificada: https://fsc.org/en/chain-of-custody , https://cdn.pefc.org/pefc.org/media/2020-02/66954288-f67f-4297-9912-5a62fcc50ddf/23621b7b-3a5d-55c9-be4d-4e6a5f61c789.pdf; consultada el 2026-12-25).
+- Claudia McCue, *Real World Print Production*, Peachpit Press. Qué respalda: papel y decisiones de producción (ficha confirmada: https://lccn.loc.gov/2006299391; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

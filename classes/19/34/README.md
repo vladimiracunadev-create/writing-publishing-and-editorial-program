@@ -426,11 +426,11 @@ Sobre IA: no introduzcas pasajes sensibles en servicios externos sin autorizaci�
 
 ## Fuentes
 
-- Convenio de Berna para la protección de las obras literarias y artísticas (OMPI). Qué respalda: protección internacional de obras y reconocimiento de derechos morales de autoría e integridad (oficial).
-- Declaración Universal de Derechos Humanos, Naciones Unidas. Qué respalda: la protección general de la honra, la reputación, la vida privada y la libertad de expresión (oficial).
-- Reglamento General de Protección de Datos de la Unión Europea. Qué respalda: ejemplo de norma que da protección reforzada a ciertas categorías de datos, en su ámbito de aplicación (oficial).
-- José Martínez de Sousa, *Ortografía y ortotipografía del español actual*. Qué respalda: convenciones para citas, corchetes y omisiones (sugerida, no consultada en esta versión).
-- Committee on Publication Ethics (COPE). Qué respalda: orientación sobre plagio e integridad en publicaciones académicas (sugerida, no consultada en esta versión).
+- Convenio de Berna para la protección de las obras literarias y artísticas (OMPI). Qué respalda: protección internacional de obras y reconocimiento de derechos morales de autoría e integridad. (oficial; verificada: https://www.wipo.int/treaties/en/ip/berne/summary_berne.html; consultada el 2026-12-25)
+- Declaración Universal de Derechos Humanos, Naciones Unidas. Qué respalda: la protección general de la honra, la reputación, la vida privada y la libertad de expresión. (oficial; verificada: https://www.un.org/es/about-us/universal-declaration-of-human-rights; consultada el 2026-12-25)
+- Reglamento General de Protección de Datos de la Unión Europea. Qué respalda: ejemplo de norma que da protección reforzada a ciertas categorías de datos, en su ámbito de aplicación. (oficial; verificada: https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807; consultada el 2026-12-25)
+- José Martínez de Sousa, *Ortografía y ortotipografía del español actual*. Qué respalda: convenciones para citas, corchetes y omisiones. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb45631720m; consultada el 2026-12-25; contenido no consultado)
+- Committee on Publication Ethics (COPE). Qué respalda: orientación sobre plagio e integridad en publicaciones académicas. (sin confirmar)
 
 ## Conexiones y siguiente paso
 

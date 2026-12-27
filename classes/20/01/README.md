@@ -427,11 +427,11 @@ Los nombres de las piezas varían entre editoriales y países. Acuerda el vocabu
 
 ## Fuentes
 
-- Gérard Genette, *Umbrales*. Qué respalda: la noción de paratexto y su distinción entre lo que está dentro y fuera del libro (sugerida, no consultada en esta versión).
-- José Martínez de Sousa, *Manual de edición y autoedición*. Qué respalda: nombres y orden de las partes del libro (sugerida, no consultada en esta versión).
-- ISO 1086, hoja de título de libros. Qué respalda: que existe normalización sobre los datos de la portada (sugerida, no consultada en esta versión).
-- Agencia Internacional del ISBN, *Manual del usuario del ISBN*. Qué respalda: el identificador que suele figurar en créditos y contracubierta (oficial).
-- Robert Bringhurst, *The Elements of Typographic Style*. Qué respalda: criterios sobre la organización de las partes en la composición del libro (sugerida, no consultada en esta versión).
+- Gérard Genette, *Umbrales*. Qué respalda: la noción de paratexto y su distinción entre lo que está dentro y fuera del libro. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb366299171; consultada el 2026-12-25; contenido no consultado)
+- José Martínez de Sousa, *Manual de edición y autoedición*. Qué respalda: nombres y orden de las partes del libro. (ficha confirmada: https://www.goodreads.com/book/show/2998903; consultada el 2026-12-25; contenido no consultado)
+- ISO 1086, hoja de título de libros. Qué respalda: que existe normalización sobre los datos de la portada. (sin confirmar)
+- Agencia Internacional del ISBN, *Manual del usuario del ISBN*. Qué respalda: el identificador que suele figurar en créditos y contracubierta. (oficial; verificada: https://www.isbn-international.org/content/isbn-assignment; consultada el 2026-12-25)
+- Robert Bringhurst, *The Elements of Typographic Style*. Qué respalda: criterios sobre la organización de las partes en la composición del libro. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42459814j; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

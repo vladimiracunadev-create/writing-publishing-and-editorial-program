@@ -63,7 +63,7 @@ Las consecuencias de incumplir pueden ir desde retirar el libro del programa has
 
 Los beneficios concretos se han descrito, a grandes rasgos, en dos familias.
 
-La primera es la **lectura por suscripción** (en Amazon, Kindle Unlimited). El lector paga una cuota mensual y puede leer muchos títulos. El autor recibe una parte de un fondo común, repartida según las páginas leídas, de modo que el valor de cada página varía según el fondo y el total leído. No sabrás de antemano cuánto valdrá una página el mes que viene. La clase sobre plataformas de lectura por suscripción profundiza en este modelo.
+La primera es la **lectura por suscripción** (en Amazon, Kindle Unlimited, que las páginas oficiales consultadas el 2026-12-25 llaman Kindle+). El lector paga una cuota mensual y puede leer muchos títulos. El autor recibe una parte de un fondo común, repartida según las páginas leídas, de modo que el valor de cada página varía según el fondo y el total leído. No sabrás de antemano cuánto valdrá una página el mes que viene. La clase sobre plataformas de lectura por suscripción profundiza en este modelo.
 
 La segunda son las **herramientas de promoción**, como periodos de libro gratuito o de precio rebajado con cuenta regresiva, disponibles un número limitado de días por periodo. Sirven para mover una novedad, atraer lectores a una serie o conseguir reseñas honestas. También pueden no mover nada si nadie se entera de la promoción.
 
@@ -413,10 +413,10 @@ Depende de las condiciones; muchas no lo permiten salvo en circunstancias concre
 
 ## Fuentes
 
-- Amazon Kindle Direct Publishing, términos y páginas de ayuda de KDP Select. Qué respalda: obligaciones, duración, renovación y beneficios (oficial).
-- Amazon Kindle Direct Publishing, ayuda sobre Kindle Unlimited y el fondo global. Qué respalda: cómo se reparte la lectura por suscripción (oficial).
-- Alliance of Independent Authors, materiales sobre distribución amplia y exclusividad. Qué respalda: los argumentos que manejan autores independientes (sugerida, no consultada en esta versión).
-- Jane Friedman, *The Business of Being a Writer*. Qué respalda: decisiones de canal como parte del negocio del autor (sugerida, no consultada en esta versión).
+- Amazon Kindle Direct Publishing, términos y páginas de ayuda de KDP Select. Qué respalda: obligaciones, duración, renovación y beneficios (oficial; verificada: https://kdp.amazon.com/en_US/help/topic/G200798990; consultada el 2026-12-25).
+- Amazon Kindle Direct Publishing, ayuda sobre Kindle+ (antes Kindle Unlimited) y el fondo global. Qué respalda: cómo se reparte la lectura por suscripción (oficial; verificada: https://kdp.amazon.com/en_US/help/topic/G201541130; consultada el 2026-12-25; la página llama Kindle+ a la suscripción).
+- Alliance of Independent Authors, materiales sobre distribución amplia y exclusividad. Qué respalda: los argumentos que manejan autores independientes (ficha confirmada: https://www.allianceindependentauthors.org/; consultada el 2026-12-25; contenido no consultado).
+- Jane Friedman, *The Business of Being a Writer*. Qué respalda: decisiones de canal como parte del negocio del autor (ficha confirmada: https://lccn.loc.gov/2017038268; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

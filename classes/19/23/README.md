@@ -446,11 +446,11 @@ Se revisan como parte de la obra. Coteja cada título de poema con el sumario y 
 
 ## Fuentes
 
-- Tomás Navarro Tomás, *Métrica española*: respalda la descripción del verso y la medida. (sugerida, no consultada en esta versión)
-- Antonio Quilis, *Métrica española*, Ariel: respalda el cómputo y el encabalgamiento. (sugerida, no consultada en esta versión)
-- José Martínez de Sousa, *Manual de estilo de la lengua española*, Trea: respalda convenciones de presentación de verso y teatro. (sugerida, no consultada en esta versión)
-- Real Academia Española y ASALE, *Ortografía de la lengua española*, Espasa, 2010: respalda la puntuación y las barras en citas de versos. (sugerida, no consultada en esta versión)
-- Patrice Pavis, *Diccionario del teatro*, Paidós: respalda el concepto de acotación. (sugerida, no consultada en esta versión)
+- Tomás Navarro Tomás, *Métrica española*: respalda la descripción del verso y la medida. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb32480212j; consultada el 2026-12-25; contenido no consultado)
+- Antonio Quilis, *Métrica española*, Ariel: respalda el cómputo y el encabalgamiento. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37759018t; consultada el 2026-12-25; contenido no consultado)
+- José Martínez de Sousa, *Manual de estilo de la lengua española*, Trea: respalda convenciones de presentación de verso y teatro. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb456316790; consultada el 2026-12-25; contenido no consultado)
+- Real Academia Española y ASALE, *Ortografía de la lengua española*, Espasa, 2010: respalda la puntuación y las barras en citas de versos. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-25; contenido no consultado)
+- Patrice Pavis, *Diccionario del teatro*, Paidós: respalda el concepto de acotación. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb45723481f; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

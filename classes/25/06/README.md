@@ -393,11 +393,11 @@ En accesibilidad, márgenes amplios y un libro que abre bien ayudan a quien usa 
 
 ## Fuentes
 
-- Jan Tschichold, *The Form of the Book*, Hartley & Marks. Qué respalda: proporciones de página y construcción de la mancha en la tradición del libro (sugerida, no consultada en esta versión).
-- Josef Müller-Brockmann, *Sistemas de retículas*, Gustavo Gili. Qué respalda: principios de la retícula por columnas y módulos (sugerida, no consultada en esta versión).
-- Andrew Haslam, *Book Design*, Laurence King. Qué respalda: formatos, márgenes, retículas y su relación con la producción (sugerida, no consultada en esta versión).
-- Robert Bringhurst, *The Elements of Typographic Style*, Hartley & Marks. Qué respalda: relación entre proporciones, mancha y ritmo vertical (sugerida, no consultada en esta versión).
-- ISO 216, formatos de papel de las series A y B. Qué respalda: la existencia de tamaños normalizados de referencia, que no obligan a los formatos de libro (oficial).
+- Jan Tschichold, *The Form of the Book*, Hartley & Marks. Qué respalda: proporciones de página y construcción de la mancha en la tradición del libro (ficha confirmada: https://lccn.loc.gov/91033828; consultada el 2026-12-25; contenido no consultado).
+- Josef Müller-Brockmann, *Sistemas de retículas*, Gustavo Gili. Qué respalda: principios de la retícula por columnas y módulos (ficha confirmada: https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=tit%3D%22Sistemas+de+ret%C3%ADculas%22&recordSchema=oai_dc; consultada el 2026-12-25; contenido no consultado).
+- Andrew Haslam, *Book Design*, Laurence King. Qué respalda: formatos, márgenes, retículas y su relación con la producción (ficha confirmada: https://lccn.loc.gov/2005035900; consultada el 2026-12-25; contenido no consultado).
+- Robert Bringhurst, *The Elements of Typographic Style*, Hartley & Marks. Qué respalda: relación entre proporciones, mancha y ritmo vertical (ficha confirmada: https://lccn.loc.gov/2004053913; consultada el 2026-12-25; contenido no consultado).
+- ISO 216, formatos de papel de las series A y B. Qué respalda: la existencia de tamaños normalizados de referencia, que no obligan a los formatos de libro (oficial; ficha confirmada: https://committee.iso.org/standard/36631.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
 
 ## Conexiones y siguiente paso
 

@@ -24,7 +24,7 @@ Puedes usar un título real tuyo o uno simulado. El caso conductor es inventado:
 
 Vas a producir un **dossier de autopublicación**: un plan con decisiones justificadas, los archivos, la auditoría aprobada, la evidencia de la prueba física y un calendario de lanzamiento. No necesitas publicar de verdad. Puedes terminar el proyecto sin abrir cuentas ni pagar nada, marcando lo que solo se sabría dentro de una.
 
-Las condiciones de plataformas e impresores cambian y no se consultaron para esta versión. Tu dossier debe consultarlas en la fuente oficial y fecharlas.
+Las condiciones de plataformas e impresores cambian y no se reproducen en esta clase. Tu dossier debe consultarlas en la fuente oficial y fecharlas.
 
 ## Resultados de aprendizaje
 
@@ -468,7 +468,7 @@ Rúbrica:
 
 ## Límites
 
-El dossier no predice ventas ni garantiza ingresos. No sustituye asesoría legal, contable ni profesional de edición, corrección o diseño. Las condiciones de plataformas e impresores cambian y no se consultaron para esta versión; lo que hoy sea válido en tu dossier debe volver a comprobarse. Lo tributario depende de la ley aplicable y no es asesoría legal.
+El dossier no predice ventas ni garantiza ingresos. No sustituye asesoría legal, contable ni profesional de edición, corrección o diseño. Las condiciones de plataformas e impresores cambian y no se reproducen en esta clase; lo que hoy sea válido en tu dossier debe volver a comprobarse. Lo tributario depende de la ley aplicable y no es asesoría legal.
 
 Las convenciones varían entre países y géneros. Si usas inteligencia artificial para calcular, resumir condiciones o redactar, verifica cada cifra y fuente, no subas datos personales ni material ajeno sin permiso y decláralo con la plantilla de uso de IA. Cuida la accesibilidad de los archivos y del propio dossier: tablas con encabezados y texto alternativo en las fotos de la prueba.
 
@@ -490,12 +490,12 @@ Lo necesario para que otra persona entienda y verifique. No hay un número de p�
 
 ## Fuentes
 
-- International ISBN Agency, manual de usuarios del ISBN. Qué respalda: asignación de identificadores por edición y formato. (sugerida, no consultada en esta versión)
-- W3C, especificación EPUB y EPUB Accessibility. Qué respalda: requisitos técnicos y de accesibilidad del formato digital. (sugerida, no consultada en esta versión)
-- Organización Mundial de la Propiedad Intelectual (OMPI), materiales sobre derecho de autor. Qué respalda: nociones de autorización y licencia. (sugerida, no consultada en esta versión)
-- Documentación oficial de Amazon KDP, IngramSpark y otras plataformas que elijas. Qué respalda: requisitos, costos y políticas; cambian y deben consultarse con fecha. (sugerida, no consultada en esta versión)
-- Autoridad tributaria de tu país y, si aplica, Internal Revenue Service. Qué respalda: obligaciones fiscales y formularios. (sugerida, no consultada en esta versión)
-- Project Management Institute, guía de fundamentos para la dirección de proyectos. Qué respalda: nociones de dependencias, riesgos y puntos de control. (sugerida, no consultada en esta versión)
+- International ISBN Agency, manual de usuarios del ISBN. Qué respalda: asignación de identificadores por edición y formato. (oficial; verificada: https://www.isbn-international.org/sites/default/files/ISBN%20International%20Users%20Manual%20-%207th%20edition_absolutely_final.docx; consultada el 2026-12-25).
+- W3C, especificación EPUB y EPUB Accessibility. Qué respalda: requisitos técnicos y de accesibilidad del formato digital. (verificada: https://www.w3.org/TR/epub-33/ , https://www.w3.org/TR/epub-a11y-11/; consultada el 2026-12-25).
+- Organización Mundial de la Propiedad Intelectual (OMPI), materiales sobre derecho de autor. Qué respalda: nociones de autorización y licencia. (verificada: https://www.wipo.int/en/web/copyright/faq-copyright; consultada el 2026-12-25).
+- Documentación oficial de Amazon KDP, IngramSpark y otras plataformas que elijas. Qué respalda: requisitos, costos y políticas; cambian y deben consultarse con fecha. (verificada: https://kdp.amazon.com/en_US/terms-and-conditions , https://www.ingramspark.com/pricing; consultada el 2026-12-25; el resto de plataformas que elijas debes revisarlas tú).
+- Autoridad tributaria de tu país y, si aplica, Internal Revenue Service. Qué respalda: obligaciones fiscales y formularios. (parcialmente verificada para el IRS: https://www.irs.gov/publications/p515 ; la autoridad de cada país es una remisión genérica sin confirmar; consultada el 2026-12-25).
+- Project Management Institute, guía de fundamentos para la dirección de proyectos. Qué respalda: nociones de dependencias, riesgos y puntos de control. (ficha confirmada: https://lccn.loc.gov/2017032505; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

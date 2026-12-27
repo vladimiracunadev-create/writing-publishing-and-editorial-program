@@ -431,12 +431,12 @@ Ocurre. Puedes dejar una versión sobria que se entienda, compensar cerca, o exp
 
 ## Fuentes
 
-- Dirk Delabastita, editor, *Traductio: Essays on Punning and Translation*, 1997. Qué respalda: estrategias ante el juego de palabras (sugerida, no consultada en esta versión).
-- Delia Chiaro, *The Language of Jokes: Analysing Verbal Play*, 1992. Qué respalda: el análisis lingüístico del chiste y sus problemas al cruzar lenguas (sugerida, no consultada en esta versión).
-- Umberto Eco, *Decir casi lo mismo*, 2003. Qué respalda: la traducción como negociación entre lo que se conserva y lo que se pierde (sugerida, no consultada en esta versión).
-- Amparo Hurtado Albir, *Traducción y traductología: introducción a la traductología*, 2001. Qué respalda: las nociones de fidelidad, técnica y método (sugerida, no consultada en esta versión).
-- Valentín García Yebra, *Teoría y práctica de la traducción*, 1982. Qué respalda: principios de traducción en lengua española (sugerida, no consultada en esta versión).
-- Organización Mundial de la Propiedad Intelectual, *Convenio de Berna para la protección de las obras literarias y artísticas*. Qué respalda: el derecho de autorizar traducciones como marco general (oficial).
+- Dirk Delabastita, editor, *Traductio: Essays on Punning and Translation*, 1997. Qué respalda: se remite a ella para estrategias ante el juego de palabras; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37562808w; consultada el 2026-12-25; contenido no consultado).
+- Delia Chiaro, *The Language of Jokes: Analysing Verbal Play*, 1992. Qué respalda: se remite a ella para el análisis lingüístico del chiste y sus problemas al cruzar lenguas; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb355624311; consultada el 2026-12-25; contenido no consultado).
+- Umberto Eco, *Decir casi lo mismo*, 2003. Qué respalda: se remite a ella para la traducción como negociación entre lo que se conserva y lo que se pierde; la ficha abierta es del original italiano, *Dire quasi la stessa cosa* (2003), y el contenido no se comprobó (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb390076437; consultada el 2026-12-25; contenido no consultado).
+- Amparo Hurtado Albir, *Traducción y traductología: introducción a la traductología*, 2001. Qué respalda: se remite a ella para las nociones de fidelidad, técnica y método; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb39910219b; consultada el 2026-12-25; contenido no consultado).
+- Valentín García Yebra, *Teoría y práctica de la traducción*, 1982. Qué respalda: se remite a ella para principios de traducción en lengua española; la ficha es una reseña de la obra y el contenido no se comprobó (ficha confirmada: https://doi.org/10.2307/40138138; consultada el 2026-12-25; contenido no consultado).
+- Organización Mundial de la Propiedad Intelectual, *Convenio de Berna para la protección de las obras literarias y artísticas*. Qué respalda: el derecho de autorizar traducciones como marco general (oficial; verificada: https://www.wipo.int/wipolex/en/text/283698; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

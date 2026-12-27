@@ -391,11 +391,11 @@ Respecto de la IA, no subas originales ajenos sin autorización expresa y declar
 
 ## Fuentes
 
-- Gill Davies, *Book Commissioning and Acquisition*, Routledge. Qué respalda: el trabajo de encargo y adquisición de libros. (sugerida, no consultada en esta versión)
-- Peter Ginna (ed.), *What Editors Do*, University of Chicago Press. Qué respalda: testimonios sobre adquisición y evaluación. (sugerida, no consultada en esta versión)
-- John B. Thompson, *Merchants of Culture*, Polity. Qué respalda: el contexto de las decisiones de contratación en la edición comercial. (sugerida, no consultada en esta versión)
-- Daniel Kahneman, Olivier Sibony y Cass R. Sunstein, *Noise*. Qué respalda: la variabilidad de los juicios y el valor de evaluar por separado antes de discutir. (sugerida, no consultada en esta versión)
-- Committee on Publication Ethics (COPE), guías para revisores. Qué respalda: confidencialidad y conflictos de interés en la evaluación, en el ámbito académico. (sugerida, no consultada en esta versión)
+- Gill Davies, *Book Commissioning and Acquisition*, Routledge. Qué respalda: el trabajo de encargo y adquisición de libros. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb375068732; consultada el 2026-12-25; contenido no consultado)
+- Peter Ginna (ed.), *What Editors Do*, University of Chicago Press. Qué respalda: testimonios sobre adquisición y evaluación. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb454325141; consultada el 2026-12-25; contenido no consultado)
+- John B. Thompson, *Merchants of Culture*, Polity. Qué respalda: el contexto de las decisiones de contratación en la edición comercial. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42456652t; consultada el 2026-12-25; contenido no consultado)
+- Daniel Kahneman, Olivier Sibony y Cass R. Sunstein, *Noise*. Qué respalda: la variabilidad de los juicios y el valor de evaluar por separado antes de discutir. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb468600091; consultada el 2026-12-25; contenido no consultado)
+- Committee on Publication Ethics (COPE), guías para revisores. Qué respalda: confidencialidad y conflictos de interés en la evaluación, en el ámbito académico. (sin confirmar)
 
 ## Conexiones y siguiente paso
 

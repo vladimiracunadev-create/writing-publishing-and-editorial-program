@@ -482,11 +482,11 @@ Los que correspondan a funciones distintas de tu libro. Una novela puede arregla
 
 ## Fuentes
 
-- Microsoft, documentación de ayuda de Word sobre estilos, encabezados, notas y referencias. Qué respalda: funciones y ubicación de opciones; cambia por versión. (sugerida, no consultada en esta versión)
-- Ecma International, norma ECMA-376 Office Open XML. Qué respalda: representación de estilos y estructura en DOCX. (sugerida, no consultada en esta versión)
-- Microsoft, orientación sobre accesibilidad en documentos de Office. Qué respalda: uso de encabezados y texto alternativo. (sugerida, no consultada en esta versión)
-- W3C, Web Content Accessibility Guidelines. Qué respalda: principios de estructura y alternativas textuales. (sugerida, no consultada en esta versión)
-- Robert Bringhurst, The Elements of Typographic Style. Qué respalda: criterios tipográficos sobre sangría y jerarquía. (sugerida, no consultada en esta versión)
+- Microsoft, documentación de ayuda de Word sobre estilos, encabezados, notas y referencias. Qué respalda: funciones y ubicación de opciones; cambia por versión. (verificada: https://support.microsoft.com/en-us/word/customize-or-create-new-styles; consultada el 2026-12-25; verificados los estilos, no notas ni referencias).
+- Ecma International, norma ECMA-376 Office Open XML. Qué respalda: representación de estilos y estructura en DOCX. (verificada: https://ecma-international.org/publications-and-standards/standards/ecma-376/; consultada el 2026-12-25).
+- Microsoft, orientación sobre accesibilidad en documentos de Office. Qué respalda: uso de encabezados y texto alternativo. (verificada: https://support.microsoft.com/en-us/accessibility/word/make-your-word-documents-accessible-to-people-with-disabilities; consultada el 2026-12-25).
+- W3C, Web Content Accessibility Guidelines. Qué respalda: principios de estructura y alternativas textuales. (verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
+- Robert Bringhurst, The Elements of Typographic Style. Qué respalda: criterios tipográficos sobre sangría y jerarquía. (ficha confirmada: https://lccn.loc.gov/2004053913; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

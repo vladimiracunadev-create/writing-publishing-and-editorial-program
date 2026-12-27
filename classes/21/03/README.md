@@ -454,11 +454,11 @@ Según el contexto, puede ser la empresa que publica, quien elige las obras o qu
 
 ## Fuentes
 
-- Henry Mintzberg, *La estructuración de las organizaciones*, Ariel. Qué respalda: los mecanismos de división y coordinación del trabajo en distintas estructuras (sugerida, no consultada en esta versión).
-- Project Management Institute, *A Guide to the Project Management Body of Knowledge (PMBOK)*. Qué respalda: las matrices de asignación de responsabilidades (sugerida, no consultada en esta versión).
-- The Chicago Manual of Style, University of Chicago Press. Qué respalda: las funciones que intervienen en el proceso de un libro (sugerida, no consultada en esta versión).
-- John B. Thompson, *Merchants of Culture*, Polity, 2010. Qué respalda: la organización de sellos y servicios compartidos en grandes grupos (sugerida, no consultada en esta versión).
-- Giles Clark y Angus Phillips, *Inside Book Publishing*, Routledge. Qué respalda: las áreas y funciones habituales de una editorial (sugerida, no consultada en esta versión).
+- Henry Mintzberg, *La estructuración de las organizaciones*, Ariel. Qué respalda: los mecanismos de división y coordinación del trabajo en distintas estructuras. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb374584948; consultada el 2026-12-25; contenido no consultado)
+- Project Management Institute, *A Guide to the Project Management Body of Knowledge (PMBOK)*. Qué respalda: las matrices de asignación de responsabilidades. (ficha confirmada: https://d-nb.info/954615077; consultada el 2026-12-25; contenido no consultado)
+- The Chicago Manual of Style, University of Chicago Press. Qué respalda: las funciones que intervienen en el proceso de un libro. (verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-25)
+- John B. Thompson, *Merchants of Culture*, Polity, 2010. Qué respalda: la organización de sellos y servicios compartidos en grandes grupos. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42456652t; consultada el 2026-12-25; contenido no consultado)
+- Giles Clark y Angus Phillips, *Inside Book Publishing*, Routledge. Qué respalda: las áreas y funciones habituales de una editorial. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb486215657; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

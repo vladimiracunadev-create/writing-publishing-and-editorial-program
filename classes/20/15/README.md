@@ -469,11 +469,11 @@ Trata el trabajo del diseñador como trabajo: paga lo pactado, respeta plazos, a
 
 ## Fuentes
 
-- AIGA, the professional association for design, guías sobre práctica profesional y contratación de diseño. Qué respalda: alcance, propuestas sin pago y acuerdos escritos. (sugerida, no consultada en esta versión)
-- Graphic Artists Guild, *Handbook: Pricing and Ethical Guidelines*. Qué respalda: rondas, derechos de uso y condiciones de encargo. (sugerida, no consultada en esta versión)
-- Peter L. Phillips, *Creating the Perfect Design Brief*. Qué respalda: estructura y función de un briefing. (sugerida, no consultada en esta versión)
-- Organización Mundial de la Propiedad Intelectual (OMPI), materiales sobre derecho de autor. Qué respalda: que la titularidad y transferencia dependen de la ley y del acuerdo. (oficial)
-- Chip Kidd, *Judge This*. Qué respalda: el diseño como respuesta a un problema de comunicación. (sugerida, no consultada en esta versión)
+- AIGA, the professional association for design, guías sobre práctica profesional y contratación de diseño. Qué respalda: alcance, propuestas sin pago y acuerdos escritos. (sin confirmar)
+- Graphic Artists Guild, *Handbook: Pricing and Ethical Guidelines*. Qué respalda: rondas, derechos de uso y condiciones de encargo. (ficha confirmada: https://graphicartistsguild.org/the-graphic-artists-guild-handbook-pricing-ethical-guidelines/; consultada el 2026-12-25; contenido no consultado)
+- Peter L. Phillips, *Creating the Perfect Design Brief*. Qué respalda: estructura y función de un briefing. (sin confirmar)
+- Organización Mundial de la Propiedad Intelectual (OMPI), materiales sobre derecho de autor. Qué respalda: que la titularidad y transferencia dependen de la ley y del acuerdo. (oficial; verificada: https://www.wipo.int/en/web/copyright/; consultada el 2026-12-25)
+- Chip Kidd, *Judge This*. Qué respalda: el diseño como respuesta a un problema de comunicación. (ficha confirmada: https://d-nb.info/1070398381; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

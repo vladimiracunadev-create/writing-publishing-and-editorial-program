@@ -403,11 +403,11 @@ Sobre IA: no automatices respuestas haciéndolas pasar por tuyas ni pegues mensa
 
 ## Fuentes
 
-- Reglamento General de Protección de Datos de la Unión Europea, Reglamento (UE) 2016/679. Qué respalda: finalidad, minimización y consentimiento donde sea aplicable (oficial).
-- Legislación de protección de datos y de menores del país del lector. Qué respalda: obligaciones concretas sobre listas y contacto con menores (sugerida, no consultada en esta versión).
-- Donald Horton y R. Richard Wohl, «Mass Communication and Para-Social Interaction», revista *Psychiatry*. Qué respalda: la noción de relación parasocial (sugerida, no consultada en esta versión).
-- Etienne Wenger, *Communities of Practice*. Qué respalda: la idea de comunidad como participación compartida, más allá de la recepción (sugerida, no consultada en esta versión).
-- Normas de convivencia de la plataforma que elijas. Qué respalda: límites, edades y moderación vigentes (oficial).
+- Reglamento General de Protección de Datos de la Unión Europea, Reglamento (UE) 2016/679. Qué respalda: finalidad, minimización y consentimiento donde sea aplicable. (oficial; verificada: https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807; consultada el 2026-12-25)
+- Legislación de protección de datos y de menores del país del lector. Qué respalda: obligaciones concretas sobre listas y contacto con menores. (sin confirmar)
+- Donald Horton y R. Richard Wohl, «Mass Communication and Para-Social Interaction», revista *Psychiatry*. Qué respalda: la noción de relación parasocial. (ficha confirmada: https://doi.org/10.1080/00332747.1956.11023049; consultada el 2026-12-25; contenido no consultado)
+- Etienne Wenger, *Communities of Practice*. Qué respalda: la idea de comunidad como participación compartida, más allá de la recepción. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb389010964; consultada el 2026-12-25; contenido no consultado)
+- Normas de convivencia de la plataforma que elijas. Qué respalda: límites, edades y moderación vigentes. (sin confirmar)
 
 ## Conexiones y siguiente paso
 

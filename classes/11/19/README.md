@@ -423,13 +423,13 @@ En general no basta para librar de responsabilidad por lo que se decide publicar
 
 ## Fuentes
 
-- Naciones Unidas, *Declaración Universal de Derechos Humanos*, 1948, artículos 12 y 19. Qué respalda: vida privada y libertad de opinión y expresión (oficial).
-- Naciones Unidas, *Pacto Internacional de Derechos Civiles y Políticos*, 1966, artículos 17 y 19. Qué respalda: las condiciones para restringir la libertad de expresión (oficial).
-- Naciones Unidas, *Convención sobre los Derechos del Niño*, 1989, artículos 16 y 40. Qué respalda: la protección de la vida privada de menores (oficial).
-- Organización de los Estados Americanos, *Convención Americana sobre Derechos Humanos*, artículos 13 y 14. Qué respalda: censura previa y rectificación o respuesta (oficial).
-- Consejo de Europa, *Convenio Europeo de Derechos Humanos*, artículos 8 y 10. Qué respalda: equilibrio entre vida privada y expresión (oficial).
-- Unión Europea, *Reglamento (UE) 2016/679*, artículo 85. Qué respalda: la conciliación entre protección de datos y periodismo (oficial).
-- Comisión Interamericana de Derechos Humanos, *Declaración de Principios sobre Libertad de Expresión*, 2000. Qué respalda: la reserva de fuentes (sugerida, no consultada en esta versión).
+- Naciones Unidas, *Declaración Universal de Derechos Humanos*, 1948, artículos 12 y 19. Qué respalda: vida privada y libertad de opinión y expresión (oficial; verificada: https://www.un.org/en/about-us/universal-declaration-of-human-rights; consultada el 2026-12-25).
+- Naciones Unidas, *Pacto Internacional de Derechos Civiles y Políticos*, 1966, artículos 17 y 19. Qué respalda: las condiciones para restringir la libertad de expresión (oficial; verificada: https://es.wikisource.org/wiki/Pacto_Internacional_de_Derechos_Civiles_y_Pol%C3%ADticos; consultada el 2026-12-25).
+- Naciones Unidas, *Convención sobre los Derechos del Niño*, 1989, artículos 16 y 40. Qué respalda: la protección de la vida privada de menores (oficial; verificada: https://www.unicef.org/child-rights-convention/convention-text; consultada el 2026-12-25).
+- Organización de los Estados Americanos, *Convención Americana sobre Derechos Humanos*, artículos 13 y 14. Qué respalda: censura previa y rectificación o respuesta (oficial; verificada: https://es.wikisource.org/wiki/Convenci%C3%B3n_Americana_sobre_Derechos_Humanos; consultada el 2026-12-25).
+- Consejo de Europa, *Convenio Europeo de Derechos Humanos*, artículos 8 y 10. Qué respalda: equilibrio entre vida privada y expresión (oficial; verificada: https://www.echr.coe.int/documents/d/echr/convention_ENG; consultada el 2026-12-25).
+- Unión Europea, *Reglamento (UE) 2016/679*, artículo 85. Qué respalda: la conciliación entre protección de datos y periodismo (oficial; verificada: https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:32016R0679; consultada el 2026-12-25).
+- Comisión Interamericana de Derechos Humanos, *Declaración de Principios sobre Libertad de Expresión*, 2000. Qué respalda: la reserva de fuentes (oficial; verificada: https://es.wikisource.org/wiki/Declaraci%C3%B3n_de_Principios_sobre_Libertad_de_Expresi%C3%B3n; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

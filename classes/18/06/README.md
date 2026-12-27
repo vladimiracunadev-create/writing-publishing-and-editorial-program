@@ -429,10 +429,10 @@ Esta clase no trata la gestión comercial de una campaña ni la convocatoria, qu
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: los signos de puntuación que guían las pausas de lectura. (oficial)
-- Marco Fabio Quintiliano, *Institutio oratoria*, libro XI (diversas ediciones). Qué respalda: la pronunciación y la acción al hablar y leer ante otros. (sugerida, no consultada en esta versión)
-- World Wide Web Consortium, pautas de accesibilidad WCAG. Qué respalda: principios de acceso aplicables a los materiales y grabaciones que se publiquen. (oficial)
-- Aristóteles, *Retórica* (diversas ediciones). Qué respalda: la adecuación del discurso al auditorio. (sugerida, no consultada en esta versión)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: los signos de puntuación que guían las pausas de lectura. (oficial; ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-25; contenido no consultado)
+- Marco Fabio Quintiliano, *Institutio oratoria*, libro XI (diversas ediciones). Qué respalda: la pronunciación y la acción al hablar y leer ante otros. (verificada: https://www.thelatinlibrary.com/quintilian/quintilian.institutio11.shtml; consultada el 2026-12-25)
+- World Wide Web Consortium, pautas de accesibilidad WCAG. Qué respalda: principios de acceso aplicables a los materiales y grabaciones que se publiquen. (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25)
+- Aristóteles, *Retórica* (diversas ediciones). Qué respalda: la adecuación del discurso al auditorio. (verificada: https://classics.mit.edu/Aristotle/rhetoric.1.i.html; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

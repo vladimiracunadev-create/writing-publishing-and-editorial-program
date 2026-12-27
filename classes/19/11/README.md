@@ -416,11 +416,11 @@ Depende de la extensión y del estado del texto. Fija un plazo realista y avisa 
 
 ## Fuentes
 
-- José Martínez de Sousa, *Manual de edición y autoedición*. Qué respalda: el lugar del trabajo del editor sobre el original dentro del proceso editorial. (sugerida, no consultada en esta versión)
-- *The Chicago Manual of Style*, University of Chicago Press. Qué respalda: la relación entre autor y editor y la revisión del manuscrito en la tradición anglosajona. (sugerida, no consultada en esta versión)
-- Scott Norton, *Developmental Editing*, University of Chicago Press. Qué respalda: la edición de desarrollo y la comunicación de propuestas de fondo al autor. (sugerida, no consultada en esta versión)
-- Chartered Institute of Editing and Proofreading (CIEP), orientaciones profesionales. Qué respalda: la delimitación del encargo y el respeto a la autoría. (sugerida, no consultada en esta versión)
-- Organización Mundial de la Propiedad Intelectual, materiales introductorios sobre derecho de autor. Qué respalda: la noción de autoría e integridad de la obra, con alcance según cada país. (sugerida, no consultada en esta versión)
+- José Martínez de Sousa, *Manual de edición y autoedición*. Qué respalda: el lugar del trabajo del editor sobre el original dentro del proceso editorial. (ficha confirmada: https://www.goodreads.com/book/show/2998903; consultada el 2026-12-25; contenido no consultado)
+- *The Chicago Manual of Style*, University of Chicago Press. Qué respalda: la relación entre autor y editor y la revisión del manuscrito en la tradición anglosajona. (verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-25)
+- Scott Norton, *Developmental Editing*, University of Chicago Press. Qué respalda: la edición de desarrollo y la comunicación de propuestas de fondo al autor. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42057541f; consultada el 2026-12-25; contenido no consultado)
+- Chartered Institute of Editing and Proofreading (CIEP), orientaciones profesionales. Qué respalda: la delimitación del encargo y el respeto a la autoría. (ficha confirmada: https://www.ciep.uk/; consultada el 2026-12-25; contenido no consultado)
+- Organización Mundial de la Propiedad Intelectual, materiales introductorios sobre derecho de autor. Qué respalda: la noción de autoría e integridad de la obra, con alcance según cada país. (verificada: https://www.wipo.int/treaties/en/ip/berne/summary_berne.html; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

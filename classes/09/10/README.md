@@ -442,12 +442,12 @@ Solo si has comprobado su situación de derechos y las condiciones de la institu
 
 ## Fuentes
 
-- Vicente Huidobro, *Altazor*, 1931, ediciones diversas. Lectura directa del proyecto creacionista (sugerida, no consultada en esta versión).
-- André Breton, *Manifiestos del surrealismo*, ediciones diversas. Respalda los principios declarados del movimiento (sugerida, no consultada en esta versión).
-- Guillermo de Torre, *Historia de las literaturas de vanguardia*, ediciones diversas. Panorama escrito por un participante del ultraísmo (sugerida, no consultada en esta versión).
-- Jorge Schwartz, *Las vanguardias latinoamericanas: textos programáticos y críticos*, Fondo de Cultura Económica. Antología de manifiestos y estudios (sugerida, no consultada en esta versión).
-- Hugo J. Verani, *Las vanguardias literarias en Hispanoamérica*, Fondo de Cultura Económica. Manifiestos y proclamas hispanoamericanos (sugerida, no consultada en esta versión).
-- Memoria Chilena, Biblioteca Nacional de Chile. Información sobre Huidobro y La Mandrágora (sugerida, no consultada en esta versión).
+- Vicente Huidobro, *Altazor*, 1931, ediciones diversas. Qué respalda: Memoria Chilena sitúa *Altazor* (1931) como cristalización de la estética creacionista; el poema no se releyó (verificada: https://www.memoriachilena.gob.cl/602/w3-article-7676.html; consultada el 2026-12-25).
+- André Breton, *Manifiestos del surrealismo*, ediciones diversas. Qué respalda: se remite a ellos para los principios declarados del movimiento; ficha del original francés, no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37471082w; consultada el 2026-12-25; contenido no consultado).
+- Guillermo de Torre, *Historia de las literaturas de vanguardia*, ediciones diversas. Qué respalda: se remite a ella para panorama escrito por un participante del ultraísmo; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb33194087p; consultada el 2026-12-25; contenido no consultado).
+- Jorge Schwartz, *Las vanguardias latinoamericanas: textos programáticos y críticos*, Fondo de Cultura Económica. Qué respalda: se remite a ella para antología de manifiestos y estudios; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb50004891w; consultada el 2026-12-25; contenido no consultado).
+- Hugo J. Verani, *Las vanguardias literarias en Hispanoamérica*, Fondo de Cultura Económica. Qué respalda: se remite a ella para manifiestos y proclamas hispanoamericanos; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb375267229; consultada el 2026-12-25; contenido no consultado).
+- Memoria Chilena, Biblioteca Nacional de Chile. Información sobre Huidobro y La Mandrágora. Qué respalda: datos sobre Huidobro (https://www.memoriachilena.gob.cl/602/w3-article-7676.html) y sobre la fundación del grupo Mandrágora en 1938 (verificada: https://www.memoriachilena.gob.cl/602/w3-article-98090.html; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

@@ -401,10 +401,10 @@ En lo ético, pregunta a quién deja fuera el criterio sin haberlo querido, por 
 
 ## Fuentes
 
-- Giles Clark y Angus Phillips, *Inside Book Publishing* (Routledge). Qué respalda: sellos, listas y la organización del catálogo. (sugerida, no consultada en esta versión)
-- Alison Baverstock y Susannah Bowen, *How to Market Books* (Routledge). Qué respalda: el valor de las colecciones para el reconocimiento y la venta. (sugerida, no consultada en esta versión)
-- Andrew Haslam, *Book Design* (Laurence King). Qué respalda: sistemas de diseño aplicados a varios volúmenes. (sugerida, no consultada en esta versión)
-- Roberto Calasso, *La marca del editor* (Anagrama). Qué respalda: una reflexión de editor sobre la coherencia de un catálogo y sus colecciones. (sugerida, no consultada en esta versión)
+- Giles Clark y Angus Phillips, *Inside Book Publishing* (Routledge). Qué respalda: sellos, listas y la organización del catálogo. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb486215657; consultada el 2026-12-25; contenido no consultado)
+- Alison Baverstock y Susannah Bowen, *How to Market Books* (Routledge). Qué respalda: el valor de las colecciones para el reconocimiento y la venta. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb41285292v; consultada el 2026-12-25; contenido no consultado)
+- Andrew Haslam, *Book Design* (Laurence King). Qué respalda: sistemas de diseño aplicados a varios volúmenes. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb41029605k; consultada el 2026-12-25; contenido no consultado)
+- Roberto Calasso, *La marca del editor* (Anagrama). Qué respalda: una reflexión de editor sobre la coherencia de un catálogo y sus colecciones. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb43911506b; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

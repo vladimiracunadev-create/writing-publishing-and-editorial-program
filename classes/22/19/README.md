@@ -421,12 +421,12 @@ No. Ayudan a algunas personas. Si añaden presión o distracción, prescinde de 
 
 ## Fuentes
 
-- Organización Mundial de la Salud, *Directrices sobre actividad física y hábitos sedentarios*, 2020. Qué respalda: la recomendación general de actividad física y de limitar el sedentarismo (oficial).
-- Organización Mundial de la Salud, Clasificación Internacional de Enfermedades, undécima revisión, entrada sobre desgaste profesional. Qué respalda: su descripción como fenómeno ocupacional (oficial).
-- Instituto Nacional de Seguridad y Salud en el Trabajo de España, guía sobre equipos con pantallas de visualización. Qué respalda: criterios de ajuste del puesto y pausas (oficial).
-- Paul J. Silvia, *How to Write a Lot*, 2007. Qué respalda: la propuesta de sesiones programadas y regulares (sugerida, no consultada en esta versión).
-- Robert Boice, *Professors as Writers*, 1990. Qué respalda: la defensa de sesiones breves frente a la escritura en atracones (sugerida, no consultada en esta versión).
-- Anne Lamott, *Bird by Bird*, 1994. Qué respalda: la legitimidad de un primer borrador imperfecto (sugerida, no consultada en esta versión).
+- Organización Mundial de la Salud, *Directrices sobre actividad física y hábitos sedentarios*, 2020. Qué respalda: la recomendación general de actividad física y de limitar el sedentarismo. (oficial; verificada: https://www.who.int/publications/i/item/9789240015128; consultada el 2026-12-25)
+- Organización Mundial de la Salud, Clasificación Internacional de Enfermedades, undécima revisión, entrada sobre desgaste profesional. Qué respalda: su descripción como fenómeno ocupacional. (oficial; verificada: https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases; consultada el 2026-12-25)
+- Instituto Nacional de Seguridad y Salud en el Trabajo de España, guía sobre equipos con pantallas de visualización. Qué respalda: criterios de ajuste del puesto y pausas. (oficial; ficha confirmada: https://www.insst.es/documentacion/catalogo-de-publicaciones/guia-tecnica-para-la-evaluacion-y-prevencion-de-los-riesgos-relativos-a-la-utilizacion-de-equipos-con-pantallas-de-visualizacion; consultada el 2026-12-25; contenido no consultado)
+- Paul J. Silvia, *How to Write a Lot*, 2007. Qué respalda: la propuesta de sesiones programadas y regulares. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb47328641j; consultada el 2026-12-25; contenido no consultado)
+- Robert Boice, *Professors as Writers*, 1990. Qué respalda: la defensa de sesiones breves frente a la escritura en atracones. (sin confirmar)
+- Anne Lamott, *Bird by Bird*, 1994. Qué respalda: la legitimidad de un primer borrador imperfecto. (ficha confirmada: https://d-nb.info/972085661; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

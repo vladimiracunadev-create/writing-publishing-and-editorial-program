@@ -434,12 +434,12 @@ No. Muchos buenos poemas se han escrito sin ella. La teoría ayuda cuando necesi
 
 ## Fuentes
 
-- Aristóteles, *Poética*, ediciones diversas en español. Respalda la observación de que el verso no basta para hacer poesía (sugerida, no consultada en esta versión).
-- Roman Jakobson, «Lingüística y poética», incluido en recopilaciones como *Ensayos de lingüística general*. Respalda la noción de función poética (sugerida, no consultada en esta versión).
-- Viktor Shklovski, «El arte como artificio», en Tzvetan Todorov (comp.), *Teoría de la literatura de los formalistas rusos*. Respalda la idea de extrañamiento (sugerida, no consultada en esta versión).
-- Octavio Paz, *El arco y la lira*, Fondo de Cultura Económica. Respalda la distinción entre poesía y poema (sugerida, no consultada en esta versión).
-- William Wordsworth, prefacio a *Lyrical Ballads*, ediciones diversas. Respalda la posición romántica sobre la emoción (sugerida, no consultada en esta versión).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, edición vigente. Respalda usos de «poema», «poesía» y «verso» (oficial).
+- Aristóteles, *Poética*, ediciones diversas en español. Qué respalda: la observación de que el verso no basta para hacer poesía (capítulo I, comprobado en una traducción inglesa de dominio público) (verificada: https://www.gutenberg.org/cache/epub/1974/pg1974.txt; consultada el 2026-12-25).
+- Roman Jakobson, «Lingüística y poética», incluido en recopilaciones como *Ensayos de lingüística general*. Qué respalda: se remite a ella para la noción de función poética; no comprobado en la obra (ficha confirmada: https://openlibrary.org/works/OL6485205W; consultada el 2026-12-25; contenido no consultado).
+- Viktor Shklovski, «El arte como artificio», en Tzvetan Todorov (comp.), *Teoría de la literatura de los formalistas rusos*. Qué respalda: se remite a ella para la idea de extrañamiento; no comprobado en la obra (ficha confirmada: https://openlibrary.org/works/OL466710W; consultada el 2026-12-25; contenido no consultado).
+- Octavio Paz, *El arco y la lira*, Fondo de Cultura Económica. Qué respalda: se remite a ella para la distinción entre poesía y poema; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37319827g; consultada el 2026-12-25; contenido no consultado).
+- William Wordsworth, prefacio a *Lyrical Ballads*, ediciones diversas. Qué respalda: la definición romántica de la poesía como desbordamiento de sentimientos que nace de la emoción recordada en calma (texto inglés del prefacio) (verificada: https://www.gutenberg.org/cache/epub/8905/pg8905.txt; consultada el 2026-12-25).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, edición vigente. Qué respalda: las acepciones de «poema», «poesía» y «verso» (entradas consultadas en dle.rae.es; también https://dle.rae.es/verso y https://dle.rae.es/poes%C3%ADa) (oficial; verificada: https://dle.rae.es/poema; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

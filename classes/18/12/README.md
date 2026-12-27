@@ -411,10 +411,10 @@ Accesibilidad: con personas que se comunican en lengua de señas, con apoyo de u
 
 ## Fuentes
 
-- Irving Seidman, Interviewing as Qualitative Research. Qué respalda: preguntas abiertas, escucha y seguimiento en entrevistas en profundidad. (sugerida, no consultada en esta versión)
-- Svend Brinkmann y Steinar Kvale, InterViews. Qué respalda: tipos de preguntas de entrevista y sus funciones. (sugerida, no consultada en esta versión)
-- Carl R. Rogers y Richard E. Farson, Active Listening. Qué respalda: el origen de la expresión escucha activa y la reformulación. (sugerida, no consultada en esta versión)
-- Society of Professional Journalists, Code of Ethics. Qué respalda: el trato a las fuentes y la fidelidad de lo atribuido. (oficial)
+- Irving Seidman, Interviewing as Qualitative Research. Qué respalda: preguntas abiertas, escucha y seguimiento en entrevistas en profundidad. (ficha confirmada: https://openlibrary.org/works/OL2720059W; consultada el 2026-12-25; contenido no consultado)
+- Svend Brinkmann y Steinar Kvale, InterViews. Qué respalda: tipos de preguntas de entrevista y sus funciones. (ficha confirmada: https://openlibrary.org/works/OL29026290W; consultada el 2026-12-25; contenido no consultado)
+- Carl R. Rogers y Richard E. Farson, Active Listening. Qué respalda: el origen de la expresión escucha activa y la reformulación. (ficha confirmada: https://openlibrary.org/works/OL31591072W; consultada el 2026-12-25; contenido no consultado)
+- Society of Professional Journalists, Code of Ethics. Qué respalda: la exactitud, la atribución y el respeto del contexto al citar a las fuentes. (oficial; verificada: https://www.spj.org/spj-code-of-ethics/; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

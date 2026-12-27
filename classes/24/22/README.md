@@ -500,11 +500,11 @@ El apoyo de cada propiedad cambia entre aplicaciones y versiones; lo dicho aquí
 
 ## Fuentes
 
-- W3C, especificación EPUB 3: respalda el uso de XHTML y CSS dentro del paquete (oficial).
-- WHATWG, HTML Living Standard: respalda el significado de los elementos citados (oficial).
-- W3C, especificaciones de CSS: respaldan selectores, cascada, unidades y fragmentación (oficial).
-- W3C, Extensible Markup Language (XML) 1.0: respalda las reglas de buena formación (oficial).
-- W3C, Web Content Accessibility Guidelines: respaldan el texto alternativo, la jerarquía y el uso del color (oficial).
+- W3C, especificación EPUB 3: respalda el uso de XHTML y CSS dentro del paquete (oficial; verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25).
+- WHATWG, HTML Living Standard: respalda el significado de los elementos citados (oficial; verificada: https://html.spec.whatwg.org/multipage/; consultada el 2026-12-25).
+- W3C, especificaciones de CSS: respaldan selectores, cascada, unidades y fragmentación (oficial; verificada: https://www.w3.org/Style/CSS/; consultada el 2026-12-25).
+- W3C, Extensible Markup Language (XML) 1.0: respalda las reglas de buena formación (oficial; verificada: https://www.w3.org/TR/xml/; consultada el 2026-12-25).
+- W3C, Web Content Accessibility Guidelines: respaldan el texto alternativo, la jerarquía y el uso del color (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

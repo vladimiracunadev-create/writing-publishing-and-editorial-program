@@ -395,11 +395,11 @@ Una simulación de acabado hecha con un programa o con inteligencia artificial e
 
 ## Fuentes
 
-- ISO 12647, control de procesos de impresión gráfica. Qué respalda: control de la impresión sobre la que se aplica el acabado (oficial).
-- ISO 2836, tecnología gráfica: evaluación de la resistencia de las impresiones a agentes diversos. Qué respalda: existencia de ensayos de resistencia (oficial).
-- Agencia GS1, especificaciones generales de códigos de barras. Qué respalda: requisitos de lectura del código (oficial).
-- Gavin Ambrose y Paul Harris, *The Production Manual*, AVA Publishing. Qué respalda: descripción de acabados (sugerida, no consultada en esta versión).
-- Claudia McCue, *Real World Print Production*, Peachpit Press. Qué respalda: preparación de máscaras y tintas (sugerida, no consultada en esta versión).
+- ISO 12647, control de procesos de impresión gráfica. Qué respalda: control de la impresión sobre la que se aplica el acabado (oficial; ficha confirmada: https://committee.iso.org/standard/57816.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- ISO 2836, tecnología gráfica: evaluación de la resistencia de las impresiones a agentes diversos. Qué respalda: existencia de ensayos de resistencia (oficial; ficha confirmada: https://committee.iso.org/standard/76452.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- Agencia GS1, especificaciones generales de códigos de barras. Qué respalda: requisitos de lectura del código (oficial; verificada: https://ref.gs1.org/standards/genspecs/; consultada el 2026-12-25).
+- Gavin Ambrose y Paul Harris, *The Production Manual*, AVA Publishing. Qué respalda: descripción de acabados (ficha confirmada: https://archive.org/details/productionmanual0000ambr; consultada el 2026-12-25; contenido no consultado).
+- Claudia McCue, *Real World Print Production*, Peachpit Press. Qué respalda: preparación de máscaras y tintas (ficha confirmada: https://lccn.loc.gov/2006299391; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

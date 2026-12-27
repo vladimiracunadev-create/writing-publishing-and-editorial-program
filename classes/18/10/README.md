@@ -449,10 +449,10 @@ No cubre la interpretación teatral ni la narración de audiolibros, que se prof
 
 ## Fuentes
 
-- William Labov y Joshua Waletzky, «Narrative analysis: Oral versions of personal experience», 1967. Qué respalda: las partes de un relato oral de experiencia personal. (sugerida, no consultada en esta versión)
-- Walter J. Ong, *Oralidad y escritura* (original en inglés, *Orality and Literacy*, 1982). Qué respalda: rasgos de la expresión oral como la repetición y las fórmulas. (sugerida, no consultada en esta versión)
-- Aristóteles, *Poética* (diversas ediciones). Qué respalda: la importancia de la trama y del cambio en el relato. (sugerida, no consultada en esta versión)
-- Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura, Convención para la Salvaguardia del Patrimonio Cultural Inmaterial, 2003. Qué respalda: el reconocimiento de las tradiciones y expresiones orales como patrimonio. (oficial)
+- William Labov y Joshua Waletzky, «Narrative analysis: Oral versions of personal experience», 1967 (reimpreso en *Journal of Narrative and Life History*, 1997). Qué respalda: las partes de un relato oral de experiencia personal. (ficha confirmada: https://doi.org/10.1075/jnlh.7.02nar; consultada el 2026-12-25; contenido no consultado)
+- Walter J. Ong, *Oralidad y escritura* (original en inglés, *Orality and Literacy*, 1982). Qué respalda: rasgos de la expresión oral como la repetición y las fórmulas. (ficha confirmada: https://openlibrary.org/works/OL3798223W; consultada el 2026-12-25; contenido no consultado)
+- Aristóteles, *Poética* (diversas ediciones). Qué respalda: la importancia de la trama y del cambio en el relato. (verificada: https://classics.mit.edu/Aristotle/poetics.1.1.html; consultada el 2026-12-25)
+- Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura, Convención para la Salvaguardia del Patrimonio Cultural Inmaterial, 2003. Qué respalda: el reconocimiento de las tradiciones y expresiones orales como patrimonio. (oficial; verificada: https://ich.unesco.org/en/convention; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

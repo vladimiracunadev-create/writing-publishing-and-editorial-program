@@ -385,11 +385,11 @@ Para un folleto de dos páginas basta una lista de media docena de líneas. El c
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, Espasa, 2010: respalda los criterios de mayúsculas, números, símbolos y siglas. (sugerida, no consultada en esta versión)
-- José Martínez de Sousa, *Manual de estilo de la lengua española*, Trea: respalda la distinción entre norma y estilo y la organización de criterios editoriales. (sugerida, no consultada en esta versión)
-- Amy Einsohn, *The Copyeditor's Handbook*, University of California Press: respalda el uso de la hoja de estilo como herramienta del corrector. (sugerida, no consultada en esta versión)
-- Judith Butcher y otros, *Butcher's Copy-editing*, Cambridge University Press: respalda la preparación de originales y el registro de decisiones. (sugerida, no consultada en esta versión)
-- *The Chicago Manual of Style*, University of Chicago Press: ejemplo de manual de referencia sobre el que se construyen hojas de proyecto en inglés. (sugerida, no consultada en esta versión)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, Espasa, 2010: respalda los criterios de mayúsculas, números, símbolos y siglas. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-25; contenido no consultado)
+- José Martínez de Sousa, *Manual de estilo de la lengua española*, Trea: respalda la distinción entre norma y estilo y la organización de criterios editoriales. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb456316790; consultada el 2026-12-25; contenido no consultado)
+- Amy Einsohn, *The Copyeditor's Handbook*, University of California Press: respalda el uso de la hoja de estilo como herramienta del corrector. (ficha confirmada: https://doi.org/10.1525/9780520972278; consultada el 2026-12-25; contenido no consultado)
+- Judith Butcher y otros, *Butcher's Copy-editing*, Cambridge University Press: respalda la preparación de originales y el registro de decisiones. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb374372346; consultada el 2026-12-25; contenido no consultado)
+- *The Chicago Manual of Style*, University of Chicago Press: ejemplo de manual de referencia sobre el que se construyen hojas de proyecto en inglés. (verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

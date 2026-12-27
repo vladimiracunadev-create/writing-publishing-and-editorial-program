@@ -439,12 +439,12 @@ Sí; sin eso no habría ficción. La cuestión es si la obra permite ver al pers
 
 ## Fuentes
 
-- Simon Critchley, *On Humour*, 2002. Qué respalda: la relación entre humor, comunidad y exclusión (sugerida, no consultada en esta versión).
-- Michael Billig, *Laughter and Ridicule: Towards a Social Critique of Humour*, 2005. Qué respalda: el papel de la burla y la humillación en la vida social (sugerida, no consultada en esta versión).
-- Henri Bergson, *La risa: ensayo sobre la significación de lo cómico*, 1900. Qué respalda: la idea de la risa como correctivo social (sugerida, no consultada en esta versión).
-- Naciones Unidas, *Declaración Universal de Derechos Humanos*, 1948, artículos 12 y 19. Qué respalda: la protección frente a ataques a la honra y la libertad de opinión y expresión (oficial).
-- Organización de las Naciones Unidas, *Pacto Internacional de Derechos Civiles y Políticos*, 1966, artículos 17, 19 y 20. Qué respalda: el marco general de la libertad de expresión y sus restricciones (oficial).
-- Committee on Publication Ethics, orientaciones sobre correcciones. Qué respalda: la práctica de corregir de forma visible, pensada para publicaciones académicas y aplicable aquí solo por analogía (sugerida, no consultada en esta versión).
+- Simon Critchley, *On Humour*, 2002. Qué respalda: se remite a ella para la relación entre humor, comunidad y exclusión; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb389318212; consultada el 2026-12-25; contenido no consultado).
+- Michael Billig, *Laughter and Ridicule: Towards a Social Critique of Humour*, 2005. Qué respalda: se remite a ella para el papel de la burla y la humillación en la vida social; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb40017857j; consultada el 2026-12-25; contenido no consultado).
+- Henri Bergson, *La risa: ensayo sobre la significación de lo cómico*, 1900. Qué respalda: la idea de la risa como correctivo social (verificada: https://www.gutenberg.org/cache/epub/4352/pg4352.txt; consultada el 2026-12-25).
+- Naciones Unidas, *Declaración Universal de Derechos Humanos*, 1948, artículos 12 y 19. Qué respalda: la protección frente a ataques a la honra y la libertad de opinión y expresión (oficial; verificada: https://www.un.org/en/about-us/universal-declaration-of-human-rights; consultada el 2026-12-25).
+- Organización de las Naciones Unidas, *Pacto Internacional de Derechos Civiles y Políticos*, 1966, artículos 17, 19 y 20. Qué respalda: el marco general de la libertad de expresión y sus restricciones (oficial; verificada: https://es.wikisource.org/wiki/Pacto_Internacional_de_Derechos_Civiles_y_Pol%C3%ADticos; consultada el 2026-12-25).
+- Committee on Publication Ethics (COPE), *Retraction Guidelines*. Qué respalda: se remite a ellas para la práctica de corregir de forma visible; la ficha es de las directrices de retractación y su contenido no se consultó (ficha confirmada: https://doi.org/10.24318/cope.2019.1.4; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

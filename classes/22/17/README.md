@@ -398,12 +398,12 @@ No. La mayor parte suele estar comprometida en producción y envíos. Sepáralo 
 
 ## Fuentes
 
-- Kickstarter, centro de ayuda y reglas para creadores. Qué respalda: el funcionamiento de las campañas con meta y plazo y las obligaciones de quien las abre (oficial).
-- Verkami, ayuda para creadores. Qué respalda: el funcionamiento de campañas de micromecenazgo en el ámbito hispano (sugerida, no consultada en esta versión).
-- Patreon, centro de ayuda para creadores. Qué respalda: la mecánica del apoyo recurrente por niveles (sugerida, no consultada en esta versión).
-- Kevin Kelly, «1,000 True Fans», ensayo de 2008. Qué respalda: la idea de sostener una obra con un grupo de seguidores comprometidos, como argumento y no como cifra garantizada (sugerida, no consultada en esta versión).
-- Amanda Palmer, *The Art of Asking*, 2014. Qué respalda: una experiencia personal sobre pedir apoyo al público (sugerida, no consultada en esta versión).
-- Jane Friedman, *The Business of Being a Writer*, 2018. Qué respalda: el lugar del micromecenazgo entre las fuentes de ingreso de un autor (sugerida, no consultada en esta versión).
+- Kickstarter, centro de ayuda para creadores. Qué respalda: el funcionamiento de las campañas con meta y plazo (modalidad de todo o nada). (oficial; verificada: https://help.kickstarter.com/en-us/articles/16236582-why-is-funding-all-or-nothing; consultada el 2026-12-25)
+- Verkami, ayuda para creadores. Qué respalda: el funcionamiento de campañas de micromecenazgo en el ámbito hispano. (verificada: https://ayuda.verkami.com/article/115-todo-o-nada; consultada el 2026-12-25)
+- Patreon, página de planes y precios. Qué respalda: la mecánica del apoyo recurrente por niveles. (verificada: https://www.patreon.com/pricing; consultada el 2026-12-25)
+- Kevin Kelly, «1,000 True Fans», ensayo de 2008. Qué respalda: la idea de sostener una obra con un grupo de seguidores comprometidos, como argumento y no como cifra garantizada. (verificada: https://kk.org/thetechnium/1000-true-fans/; consultada el 2026-12-25)
+- Amanda Palmer, *The Art of Asking*, 2014. Qué respalda: una experiencia personal sobre pedir apoyo al público. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb47456607p; consultada el 2026-12-25; contenido no consultado)
+- Jane Friedman, *The Business of Being a Writer*, 2018. Qué respalda: el lugar del micromecenazgo entre las fuentes de ingreso de un autor. (ficha confirmada: https://doi.org/10.7208/chicago/9780226393339.001.0001; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

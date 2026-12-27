@@ -391,12 +391,12 @@ Sobre herramientas de inteligencia artificial: algunas amplían fondos o corrige
 
 ## Fuentes
 
-- ISO 15930, familia de normas PDF/X para el intercambio de archivos destinados a impresión. Qué respalda: existencia y propósito de las variantes de PDF/X (oficial).
-- ISO 12647, control del proceso de producción de separaciones, pruebas e impresos. Qué respalda: que la condición de impresión determina parámetros de color y tinta (oficial).
-- Ghent Workgroup, especificaciones para intercambio de PDF en artes gráficas. Qué respalda: criterios de verificación previa (sugerida, no consultada en esta versión).
-- European Color Initiative, perfiles de color para condiciones de impresión. Qué respalda: uso de perfiles y límites de cobertura (sugerida, no consultada en esta versión).
-- Helmut Kipphan, *Handbook of Print Media*, Springer. Qué respalda: preprensa, registro, imposición y procesos (sugerida, no consultada en esta versión).
-- Claudia McCue, *Real World Print Production*, Peachpit Press. Qué respalda: preparación práctica de archivos (sugerida, no consultada en esta versión).
+- ISO 15930, familia de normas PDF/X para el intercambio de archivos destinados a impresión. Qué respalda: existencia y propósito de las variantes de PDF/X (oficial; ficha confirmada: https://committee.iso.org/standard/55843.html , https://committee.iso.org/committee/52214/x/catalogue/p/1/u/0/w/0/d/0; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- ISO 12647, control del proceso de producción de separaciones, pruebas e impresos. Qué respalda: que la condición de impresión determina parámetros de color y tinta (oficial; ficha confirmada: https://committee.iso.org/standard/57816.html , https://committee.iso.org/standard/57833.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- Ghent Workgroup, especificaciones para intercambio de PDF en artes gráficas. Qué respalda: criterios de verificación previa (ficha confirmada: https://gwg.org/; consultada el 2026-12-25; contenido no consultado).
+- European Color Initiative, perfiles de color para condiciones de impresión. Qué respalda: uso de perfiles y límites de cobertura (ficha confirmada: https://eci.org/; consultada el 2026-12-25; contenido no consultado).
+- Helmut Kipphan, *Handbook of Print Media*, Springer. Qué respalda: preprensa, registro, imposición y procesos (ficha confirmada: https://lccn.loc.gov/2001034398; consultada el 2026-12-25; contenido no consultado).
+- Claudia McCue, *Real World Print Production*, Peachpit Press. Qué respalda: preparación práctica de archivos (ficha confirmada: https://lccn.loc.gov/2006299391; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

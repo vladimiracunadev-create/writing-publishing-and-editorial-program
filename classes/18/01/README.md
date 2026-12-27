@@ -432,11 +432,11 @@ Si grabas a otras personas o cuentas historias reales, pide consentimiento y pro
 
 ## Fuentes
 
-- Aristóteles, *Retórica*: relación entre orador, discurso y oyente (sugerida, no consultada en esta versión).
-- Quintiliano, *Institutio oratoria*: formación del orador y práctica (sugerida, no consultada en esta versión).
-- Chris Anderson, *TED Talks: The Official TED Guide to Public Speaking*: preparación de una idea central (sugerida, no consultada en esta versión).
-- Toastmasters International: programa de práctica y evaluación entre pares (sugerida, no consultada en esta versión).
-- Cicerón, *De oratore*: diálogo sobre la formación del orador (sugerida, no consultada en esta versión).
+- Aristóteles, *Retórica*: relación entre orador, discurso y oyente. (verificada: https://classics.mit.edu/Aristotle/rhetoric.1.i.html; consultada el 2026-12-25)
+- Quintiliano, *Institutio oratoria*: formación del orador y práctica. (ficha confirmada: https://www.thelatinlibrary.com/quintilian/quintilian.institutio11.shtml; consultada el 2026-12-25; contenido no consultado)
+- Chris Anderson, *TED Talks: The Official TED Guide to Public Speaking*: preparación de una idea central. (ficha confirmada: https://openlibrary.org/works/OL19827530W; consultada el 2026-12-25; contenido no consultado)
+- Toastmasters International: programa de práctica y evaluación entre pares. (verificada: https://www.toastmasters.org/about; consultada el 2026-12-25)
+- Cicerón, *De oratore*: diálogo sobre la formación del orador. (ficha confirmada: https://www.thelatinlibrary.com/cicero/oratore1.shtml; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

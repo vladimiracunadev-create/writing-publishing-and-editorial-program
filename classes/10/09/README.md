@@ -436,12 +436,12 @@ No necesariamente. Un dibujo sobrio puede sostener mejor una contradicción que 
 
 ## Fuentes
 
-- Scott McCloud, *Understanding Comics: The Invisible Art*, 1993. Qué respalda: la relación entre imagen y palabra y el papel del espacio entre viñetas (sugerida, no consultada en esta versión).
-- Will Eisner, *Comics and Sequential Art*, 1985. Qué respalda: la composición, el encuadre y el tiempo en la narración gráfica (sugerida, no consultada en esta versión).
-- Román Gubern, *El lenguaje de los cómics*, 1972. Qué respalda: la descripción de globos, pies y onomatopeyas como lenguaje (sugerida, no consultada en esta versión).
-- Daniele Barbieri, *Los lenguajes del cómic*, edición en español. Qué respalda: la relación del cómic con otros lenguajes y sus recursos (sugerida, no consultada en esta versión).
-- World Wide Web Consortium, *Web Content Accessibility Guidelines*. Qué respalda: el texto alternativo y el contraste en contenidos web (oficial).
-- Organización Mundial de la Propiedad Intelectual, *Convenio de Berna para la protección de las obras literarias y artísticas*. Qué respalda: la protección de obras artísticas, incluidos los dibujos, como marco general (oficial).
+- Scott McCloud, *Understanding Comics: The Invisible Art*, 1993. Qué respalda: se remite a ella para la relación entre imagen y palabra y el espacio entre viñetas; la ficha abierta es del libro en traducción francesa, *L'art invisible*, y el contenido no se comprobó (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb411449571; consultada el 2026-12-25; contenido no consultado).
+- Will Eisner, *Comics and Sequential Art*, 1985. Qué respalda: se remite a ella para la composición, el encuadre y el tiempo en la narración gráfica; no comprobado en la obra (ficha confirmada: https://archive.org/details/comicssequential00eisn; consultada el 2026-12-25; contenido no consultado).
+- Román Gubern, *El lenguaje de los cómics*, 1972. Qué respalda: se remite a ella para la descripción de globos, pies y onomatopeyas como lenguaje; la ficha abierta es del libro en traducción italiana, *Il linguaggio dei comics*, y el contenido no se comprobó (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb43444478d; consultada el 2026-12-25; contenido no consultado).
+- Daniele Barbieri, *Los lenguajes del cómic*, edición en español. Qué respalda: se remite a ella para la relación del cómic con otros lenguajes y sus recursos; la ficha abierta es del original italiano, *I linguaggi del fumetto*, y el contenido no se comprobó (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35499212b; consultada el 2026-12-25; contenido no consultado).
+- World Wide Web Consortium, *Web Content Accessibility Guidelines*. Qué respalda: el texto alternativo y el contraste en contenidos web (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
+- Organización Mundial de la Propiedad Intelectual, *Convenio de Berna para la protección de las obras literarias y artísticas*. Qué respalda: la protección de obras artísticas, incluidos los dibujos, como marco general (oficial; verificada: https://www.wipo.int/wipolex/en/text/283698; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

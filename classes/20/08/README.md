@@ -442,11 +442,11 @@ La persona que traduce, identificada como tal. Así no se confunde su explicaci�
 
 ## Fuentes
 
-- Gérard Genette, *Umbrales*. Qué respalda: funciones de prefacios, posfacios y notas como paratextos (sugerida, no consultada en esta versión).
-- Anthony Grafton, *The Footnote: A Curious History*. Qué respalda: la función de acreditación de las notas (sugerida, no consultada en esta versión).
-- *The Chicago Manual of Style*, University of Chicago Press. Qué respalda: orden de prólogos y prefacios y sistemas de notas (sugerida, no consultada en esta versión).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Qué respalda: la colocación de llamadas de nota respecto a la puntuación (sugerida, no consultada en esta versión).
-- W3C, especificación EPUB 3. Qué respalda: notas enlazadas y navegación en libros digitales (oficial).
+- Gérard Genette, *Umbrales*. Qué respalda: funciones de prefacios, posfacios y notas como paratextos. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb366299171; consultada el 2026-12-25; contenido no consultado)
+- Anthony Grafton, *The Footnote: A Curious History*. Qué respalda: la función de acreditación de las notas. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb375188325; consultada el 2026-12-25; contenido no consultado)
+- *The Chicago Manual of Style*, University of Chicago Press. Qué respalda: orden de prólogos y prefacios y sistemas de notas. (verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-25)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Qué respalda: la colocación de llamadas de nota respecto a la puntuación. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-25; contenido no consultado)
+- W3C, especificación EPUB 3. Qué respalda: notas enlazadas y navegación en libros digitales. (oficial; verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

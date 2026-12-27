@@ -407,10 +407,10 @@ Si usas un revisor automático o IA para comprobar, hazlo después de tu pasada 
 
 ## Fuentes
 
-- Real Academia Española y ASALE, *Ortografía de la lengua española*, edición vigente. Qué respalda: tildes, mayúsculas, comillas y rayas de la pasada ortotipográfica (oficial).
-- Real Academia Española, *Diccionario panhispánico de dudas*. Qué respalda: resolución de dudas de uso (oficial).
-- José Martínez de Sousa, *Manual de edición y autoedición*. Qué respalda: la organización de la corrección en fases (sugerida, no consultada en esta versión).
-- José Martínez de Sousa, *Ortografía y ortotipografía del español actual*. Qué respalda: convenciones ortotipográficas sobre citas y números (sugerida, no consultada en esta versión).
+- Real Academia Española y ASALE, *Ortografía de la lengua española*, edición vigente. Qué respalda: tildes, mayúsculas, comillas y rayas de la pasada ortotipográfica. (oficial; ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-25; contenido no consultado)
+- Real Academia Española, *Diccionario panhispánico de dudas*. Qué respalda: resolución de dudas de uso. (oficial; verificada: https://www.rae.es/dpd/signos%20ortogr%c3%a1ficos; consultada el 2026-12-25)
+- José Martínez de Sousa, *Manual de edición y autoedición*. Qué respalda: la organización de la corrección en fases. (ficha confirmada: https://www.goodreads.com/book/show/2998903; consultada el 2026-12-25; contenido no consultado)
+- José Martínez de Sousa, *Ortografía y ortotipografía del español actual*. Qué respalda: convenciones ortotipográficas sobre citas y números. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb45631720m; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

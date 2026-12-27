@@ -431,12 +431,12 @@ No hay prohibición. En general se percibe como recurso débil porque no ofrece 
 
 ## Fuentes
 
-- Tomás Navarro Tomás, *Métrica española*, ediciones diversas. Respalda la descripción de rima y estrofas en español (sugerida, no consultada en esta versión).
-- Antonio Quilis, *Métrica española*, Ariel. Respalda las definiciones de rima consonante y asonante y sus casos particulares (sugerida, no consultada en esta versión).
-- José Domínguez Caparrós, *Diccionario de métrica española*. Respalda la terminología, incluidos verso suelto, verso blanco y ripio (sugerida, no consultada en esta versión).
-- Rudolf Baehr, *Manual de versificación española*, Gredos. Respalda las disposiciones de rima de la tradición hispánica (sugerida, no consultada en esta versión).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Respalda la relación entre letras y sonidos, incluida la de b y v (oficial).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, edición vigente. Respalda la comprobación de acentuación y significados (oficial).
+- Tomás Navarro Tomás, *Métrica española*, ediciones diversas. Qué respalda: se remite a ella para la descripción de rima y estrofas en español; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb32480212j; consultada el 2026-12-25; contenido no consultado).
+- Antonio Quilis, *Métrica española*, Ariel. Qué respalda: se remite a ella para las definiciones de rima consonante y asonante y sus casos particulares; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35221630n; consultada el 2026-12-25; contenido no consultado).
+- José Domínguez Caparrós, *Diccionario de métrica española*. Qué respalda: se remite a ella para la terminología, incluidos verso suelto, verso blanco y ripio; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb45534135j; consultada el 2026-12-25; contenido no consultado).
+- Rudolf Baehr, *Manual de versificación española*, Gredos. Qué respalda: se remite a ella para las disposiciones de rima de la tradición hispánica; no comprobado en la obra (ficha confirmada: https://openlibrary.org/works/OL194288W; consultada el 2026-12-25; contenido no consultado).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Qué respalda: se remite a ella para la relación entre letras y sonidos, incluida la de b y v; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-25; contenido no consultado).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, edición vigente. Qué respalda: la consulta de acentuación y significados de las palabras en el diccionario en línea (oficial; verificada: https://dle.rae.es/rima; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

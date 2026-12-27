@@ -413,11 +413,11 @@ Sobre IA: puede ayudarte a ensayar preguntas, pero no inventes con ella anécdot
 
 ## Fuentes
 
-- Chris Anderson, *TED Talks: The Official TED Guide to Public Speaking*. Qué respalda: la organización de una intervención breve en torno a una idea (sugerida, no consultada en esta versión).
-- Bases y programas publicados por la feria o el festival al que se quiera presentar la propuesta. Qué respalda: plazos, formatos y condiciones reales (oficial).
-- Web Accessibility Initiative del W3C, orientaciones para hacer accesibles presentaciones y eventos. Qué respalda: las medidas de accesibilidad para exposiciones y materiales (oficial).
-- The Authors Guild y Society of Authors, orientaciones sobre apariciones y honorarios de autores. Qué respalda: la conveniencia de pactar condiciones por escrito (sugerida, no consultada en esta versión).
-- Legislación de protección de datos personales del país del lector. Qué respalda: el consentimiento para listas de suscripción (sugerida, no consultada en esta versión).
+- Chris Anderson, *TED Talks: The Official TED Guide to Public Speaking*. Qué respalda: la organización de una intervención breve en torno a una idea. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb45219147t; consultada el 2026-12-25; contenido no consultado)
+- Bases y programas publicados por la feria o el festival al que se quiera presentar la propuesta. Qué respalda: plazos, formatos y condiciones reales. (sin confirmar)
+- Web Accessibility Initiative del W3C, orientaciones para hacer accesibles presentaciones y eventos. Qué respalda: las medidas de accesibilidad para exposiciones y materiales. (oficial; verificada: https://www.w3.org/WAI/teach-advocate/accessible-presentations/; consultada el 2026-12-25)
+- The Authors Guild y Society of Authors, orientaciones sobre apariciones y honorarios de autores. Qué respalda: la conveniencia de pactar condiciones por escrito. (sin confirmar)
+- Legislación de protección de datos personales del país del lector. Qué respalda: el consentimiento para listas de suscripción. (sin confirmar)
 
 ## Conexiones y siguiente paso
 

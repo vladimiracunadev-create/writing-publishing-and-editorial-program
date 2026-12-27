@@ -428,11 +428,11 @@ Solo si lo acuerdas antes, con una justificación de cómo cumple la extensión 
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: la revisión ortográfica y de puntuación. (oficial)
-- Tomás Navarro Tomás, *Métrica española*, varias ediciones. Qué respalda: la revisión de medida y acentuación. (sugerida, no consultada en esta versión)
-- Neil Fraistat (ed.), *Poems in Their Place*, University of North Carolina Press. Qué respalda: la importancia del orden en colecciones. (sugerida, no consultada en esta versión)
-- Gérard Genette, *Umbrales*, Siglo XXI Editores. Qué respalda: la función de títulos, epígrafes y notas. (sugerida, no consultada en esta versión)
-- Organización Mundial de la Propiedad Intelectual, Convenio de Berna. Qué respalda: marco general de protección de obras citadas en antologías. (oficial)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: se remite a ella para la revisión ortográfica y de puntuación; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-25; contenido no consultado).
+- Tomás Navarro Tomás, *Métrica española*, varias ediciones. Qué respalda: se remite a ella para la revisión de medida y acentuación; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb32480212j; consultada el 2026-12-25; contenido no consultado).
+- Neil Fraistat (ed.), *Poems in Their Place*, University of North Carolina Press. Qué respalda: se remite a ella para la importancia del orden en colecciones; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb34960976f; consultada el 2026-12-25; contenido no consultado).
+- Gérard Genette, *Umbrales*, Siglo XXI Editores. Qué respalda: se remite a ella para la función de títulos, epígrafes y otros paratextos; ficha del original francés, *Seuils*, no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb388016760; consultada el 2026-12-25; contenido no consultado).
+- Organización Mundial de la Propiedad Intelectual, Convenio de Berna. Qué respalda: el marco internacional de protección de obras y el régimen de citas; las reglas concretas dependen de cada país (oficial; verificada: https://www.wipo.int/wipolex/en/text/283698; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

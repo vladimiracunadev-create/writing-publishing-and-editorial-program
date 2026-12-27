@@ -419,12 +419,12 @@ Muchos campos descriptivos sí, y conviene hacerlo si detectas confusión. Los q
 
 ## Fuentes
 
-- EDItEUR, *ONIX for Books*, documentación de la norma de intercambio. Qué respalda: la existencia de campos estructurados y códigos controlados para describir libros (oficial).
-- EDItEUR, *Thema*, esquema de clasificación temática para el comercio del libro. Qué respalda: la clasificación jerárquica por materias y calificadores (oficial).
-- Book Industry Study Group, *BISAC Subject Headings*. Qué respalda: el uso de una lista controlada de materias en el comercio (sugerida, no consultada en esta versión).
-- Library of Congress, documentación de los formatos MARC. Qué respalda: la catalogación estructurada en bibliotecas (sugerida, no consultada en esta versión).
-- Dublin Core Metadata Initiative, *DCMI Metadata Terms*. Qué respalda: la noción de elementos descriptivos normalizados (sugerida, no consultada en esta versión).
-- W3C, especificación *EPUB 3*. Qué respalda: los metadatos que van dentro del archivo digital (oficial).
+- EDItEUR, *ONIX for Books*, documentación de la norma de intercambio. Qué respalda: la existencia de campos estructurados y códigos controlados para describir libros. (oficial; verificada: https://www.editeur.org/83/Overview/; consultada el 2026-12-25)
+- EDItEUR, *Thema*, esquema de clasificación temática para el comercio del libro. Qué respalda: la clasificación por materias y calificadores. (oficial; verificada: https://www.editeur.org/151/Thema/; consultada el 2026-12-25)
+- Book Industry Study Group, *BISAC Subject Headings*. Qué respalda: el uso de una lista controlada de materias en el comercio. (sin confirmar)
+- Library of Congress, documentación de los formatos MARC. Qué respalda: la catalogación estructurada en bibliotecas. (verificada: https://www.loc.gov/marc/; consultada el 2026-12-25)
+- Dublin Core Metadata Initiative, *DCMI Metadata Terms*. Qué respalda: la noción de elementos descriptivos normalizados. (verificada: https://www.dublincore.org/specifications/dublin-core/dcmi-terms/; consultada el 2026-12-25)
+- W3C, especificación *EPUB 3*. Qué respalda: los metadatos que van dentro del archivo digital. (oficial; verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

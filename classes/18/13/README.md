@@ -382,10 +382,10 @@ Accesibilidad: en conversaciones públicas, pide micrófono para todas las inter
 
 ## Fuentes
 
-- Roland Barthes, La muerte del autor. Qué respalda: la discusión sobre los límites de la autoridad del autor sobre el sentido. (sugerida, no consultada en esta versión)
-- W. K. Wimsatt y Monroe C. Beardsley, The Intentional Fallacy. Qué respalda: la distinción entre intención declarada y lo que el texto hace. (sugerida, no consultada en esta versión)
-- The Paris Review, serie The Art of Fiction. Qué respalda: ejemplos de entrevistas extensas sobre oficio y proceso. (sugerida, no consultada en esta versión)
-- Society of Professional Journalists, Code of Ethics. Qué respalda: declarar conflictos de interés y tratar con cuidado a terceros. (oficial)
+- Roland Barthes, La muerte del autor. Qué respalda: la discusión sobre los límites de la autoridad del autor sobre el sentido. (ficha confirmada: https://openlibrary.org/works/OL1375081W; consultada el 2026-12-25; contenido no consultado)
+- W. K. Wimsatt y Monroe C. Beardsley, The Intentional Fallacy. Qué respalda: la distinción entre intención declarada y lo que el texto hace. (ficha confirmada: https://openlibrary.org/works/OL6835302W; consultada el 2026-12-25; contenido no consultado)
+- The Paris Review, serie The Art of Fiction. Qué respalda: ejemplos de entrevistas extensas sobre oficio y proceso. (sin confirmar)
+- Society of Professional Journalists, Code of Ethics. Qué respalda: declarar conflictos de interés y tratar con cuidado a terceros. (oficial; verificada: https://www.spj.org/spj-code-of-ethics/; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

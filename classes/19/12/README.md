@@ -403,11 +403,11 @@ No. Con supresión, inserción, sustitución, espacio, párrafo, cursiva y «val
 
 ## Fuentes
 
-- Organización Internacional de Normalización, ISO 5776, sobre símbolos para la corrección de pruebas. Qué respalda: la existencia de un repertorio internacional normalizado. (sugerida, no consultada en esta versión)
-- José Martínez de Sousa, *Ortografía y ortotipografía del español actual*. Qué respalda: la tradición de signos de corrección en español y criterios ortotipográficos. (sugerida, no consultada en esta versión)
-- José Martínez de Sousa, *Diccionario de edición, tipografía y artes gráficas*. Qué respalda: los nombres de signos y operaciones de imprenta. (sugerida, no consultada en esta versión)
-- *The Chicago Manual of Style*, University of Chicago Press. Qué respalda: el uso de marcas de corrección y *stet* en la edición en inglés. (sugerida, no consultada en esta versión)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: las normas que justifican las correcciones de los ejemplos. (oficial)
+- Organización Internacional de Normalización, ISO 5776, sobre símbolos para la corrección de pruebas. Qué respalda: la existencia de un repertorio internacional normalizado. (sin confirmar)
+- José Martínez de Sousa, *Ortografía y ortotipografía del español actual*. Qué respalda: la tradición de signos de corrección en español y criterios ortotipográficos. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb45631720m; consultada el 2026-12-25; contenido no consultado)
+- José Martínez de Sousa, *Diccionario de edición, tipografía y artes gráficas*. Qué respalda: los nombres de signos y operaciones de imprenta. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37759543d; consultada el 2026-12-25; contenido no consultado)
+- *The Chicago Manual of Style*, University of Chicago Press. Qué respalda: el uso de marcas de corrección y *stet* en la edición en inglés. (verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-25)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: las normas que justifican las correcciones de los ejemplos. (oficial; ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

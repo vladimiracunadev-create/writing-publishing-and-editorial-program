@@ -435,12 +435,12 @@ No hay un número correcto. Hacen falta las que cubran las puertas tras el últi
 
 ## Fuentes
 
-- Atul Gawande, *The Checklist Manifesto*, 2009. Qué respalda: el uso de listas breves para sostener comprobaciones críticas en trabajos complejos (sugerida, no consultada en esta versión).
-- ISO 15930, *PDF/X*. Qué respalda: los requisitos que puede comprobar un preflight de archivo para imprenta (oficial).
-- W3C, *EPUB 3* y *EPUB Accessibility*. Qué respalda: la estructura y los requisitos de accesibilidad que se verifican en digital (oficial).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Qué respalda: la tilde en mayúsculas y otras normas de cubierta y preliminares (oficial).
-- José Martínez de Sousa, *Manual de estilo de la lengua española*. Qué respalda: las comprobaciones ortotipográficas en pruebas (sugerida, no consultada en esta versión).
-- ISO 2108, *ISBN*. Qué respalda: la comprobación del identificador por producto (oficial).
+- Atul Gawande, *The Checklist Manifesto*, 2009. Qué respalda: el uso de listas breves para sostener comprobaciones críticas en trabajos complejos. (ficha confirmada: https://d-nb.info/1021812897; consultada el 2026-12-25; contenido no consultado)
+- ISO 15930, *PDF/X*. Qué respalda: los requisitos que puede comprobar un preflight de archivo para imprenta. (oficial; ficha confirmada: https://doi.org/10.3403/bsiso15930; consultada el 2026-12-25; contenido no consultado)
+- W3C, *EPUB 3* y *EPUB Accessibility*. Qué respalda: la estructura y los requisitos de accesibilidad que se verifican en digital. (oficial; verificada: https://www.w3.org/TR/epub-a11y-11/; consultada el 2026-12-25)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Qué respalda: la tilde en mayúsculas y otras normas de cubierta y preliminares. (oficial; ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-25; contenido no consultado)
+- José Martínez de Sousa, *Manual de estilo de la lengua española*. Qué respalda: las comprobaciones ortotipográficas en pruebas. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb456316790; consultada el 2026-12-25; contenido no consultado)
+- ISO 2108, *ISBN*. Qué respalda: la comprobación del identificador por producto. (oficial; ficha confirmada: https://doi.org/10.31030/9777091; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

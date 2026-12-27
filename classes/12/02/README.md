@@ -369,11 +369,11 @@ Puedes usar una herramienta de inteligencia artificial como contradictora, pidi�
 
 ## Fuentes
 
-- Aristóteles, *Retórica* (diversas ediciones y traducciones). Qué respalda: la base clásica de la relación entre afirmación, razones, carácter y público (sugerida, no consultada en esta versión).
-- Stephen Toulmin, *The Uses of Argument*. Qué respalda: el análisis del argumento en datos, afirmación y garantía (sugerida, no consultada en esta versión).
-- Wayne C. Booth, Gregory G. Colomb y Joseph M. Williams, *The Craft of Research*. Qué respalda: el paso del tema a la pregunta y la tesis, y el manejo de objeciones (sugerida, no consultada en esta versión).
-- Anthony Weston, *A Rulebook for Arguments* (hay traducción al español como *Las claves de la argumentación*). Qué respalda: reglas básicas para construir y revisar argumentos (sugerida, no consultada en esta versión).
-- Umberto Eco, *Cómo se hace una tesis*. Qué respalda: la delimitación de un asunto y la organización del trabajo (sugerida, no consultada en esta versión).
+- Aristóteles, *Retórica* (diversas ediciones y traducciones). Qué respalda: los tres modos de persuasión: el carácter de quien habla, la disposición del público y la prueba del discurso (libro I, traducción inglesa) (verificada: https://classics.mit.edu/Aristotle/rhetoric.1.i.html; consultada el 2026-12-25).
+- Stephen Toulmin, *The Uses of Argument*. Qué respalda: se remite a ella para el análisis del argumento en datos, afirmación y garantía; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb314842382; consultada el 2026-12-25; contenido no consultado).
+- Wayne C. Booth, Gregory G. Colomb y Joseph M. Williams, *The Craft of Research*. Qué respalda: se remite a ella para el paso del tema a la pregunta y la tesis, y el manejo de objeciones; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42057472f; consultada el 2026-12-25; contenido no consultado).
+- Anthony Weston, *A Rulebook for Arguments* (hay traducción al español como *Las claves de la argumentación*). Qué respalda: se remite a ella para reglas de construcción de argumentos y reconocimiento de falacias; la ficha abierta es de una edición en alemán e inglés y el contenido no se comprobó (ficha confirmada: https://d-nb.info/1209769816; consultada el 2026-12-25; contenido no consultado).
+- Umberto Eco, *Cómo se hace una tesis*. Qué respalda: se remite a ella para la delimitación del asunto, la organización del trabajo y el manejo de fuentes; ficha del original italiano, no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb354660771; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

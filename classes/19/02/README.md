@@ -413,11 +413,11 @@ Sí, sobre un plan, un índice y capítulos de muestra. El riesgo es diagnostica
 
 ## Fuentes
 
-- Scott Norton, *Developmental Editing*, University of Chicago Press. Qué respalda: la práctica de la edición de desarrollo y la relación entre concepto, audiencia y contenido (sugerida, no consultada en esta versión).
-- *The Chicago Manual of Style*, University of Chicago Press. Qué respalda: el lugar de la edición de desarrollo en el proceso editorial (sugerida, no consultada en esta versión).
-- Susan Bell, *The Artful Edit*, W. W. Norton. Qué respalda: la lectura de conjunto y la revisión de fondo (sugerida, no consultada en esta versión).
-- Gerald Gross (ed.), *Editors on Editing*, Grove Press. Qué respalda: testimonios sobre la relación entre editor y autor (sugerida, no consultada en esta versión).
-- Chartered Institute of Editing and Proofreading (Reino Unido). Qué respalda: la descripción de servicios de desarrollo (sugerida, no consultada en esta versión).
+- Scott Norton, *Developmental Editing*, University of Chicago Press. Qué respalda: la práctica de la edición de desarrollo y la relación entre concepto, audiencia y contenido. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42057541f; consultada el 2026-12-25; contenido no consultado)
+- *The Chicago Manual of Style*, University of Chicago Press. Qué respalda: el lugar de la edición de desarrollo en el proceso editorial. (verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-25)
+- Susan Bell, *The Artful Edit*, W. W. Norton. Qué respalda: la lectura de conjunto y la revisión de fondo. (ficha confirmada: https://wwnorton.com/books/9780393332179; consultada el 2026-12-25; contenido no consultado)
+- Gerald Gross (ed.), *Editors on Editing*, Grove Press. Qué respalda: testimonios sobre la relación entre editor y autor. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb36625397w; consultada el 2026-12-25; contenido no consultado)
+- Chartered Institute of Editing and Proofreading (Reino Unido). Qué respalda: la descripción de servicios de desarrollo. (ficha confirmada: https://www.ciep.uk/; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

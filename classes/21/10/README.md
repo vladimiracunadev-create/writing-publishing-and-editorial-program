@@ -402,11 +402,11 @@ En accesibilidad, si las condiciones de envío de una agencia te resultan inacce
 
 ## Fuentes
 
-- Association of American Literary Agents, código de práctica profesional. Qué respalda: normas sobre cuotas, cuentas y conflictos para sus miembros. (sugerida, no consultada en esta versión)
-- Association of Authors' Agents (Reino Unido), código de conducta. Qué respalda: estándares de práctica de agentes. (sugerida, no consultada en esta versión)
-- The Society of Authors (Reino Unido), orientación sobre agentes y contratos. Qué respalda: preguntas y precauciones para autores. (sugerida, no consultada en esta versión)
-- John B. Thompson, *Merchants of Culture*, Polity. Qué respalda: el peso de los agentes en la edición comercial anglosajona. (sugerida, no consultada en esta versión)
-- Organización Mundial de la Propiedad Intelectual (OMPI), Convenio de Berna. Qué respalda: la base internacional de los derechos que se negocian. (oficial)
+- Association of American Literary Agents, *Canon of Ethics* (vigente desde septiembre de 2026). Qué respalda: normas sobre cuotas, cuentas y conflictos para sus miembros. (verificada: https://aalitagents.org/canon-of-ethics-2026/; consultada el 2026-12-25)
+- Association of Authors' Agents (Reino Unido), código de conducta. Qué respalda: estándares de práctica de agentes. (verificada: https://agentsassoc.co.uk/about/code-of-practice/; consultada el 2026-12-25)
+- The Society of Authors (Reino Unido), orientación sobre agentes y contratos. Qué respalda: preguntas y precauciones para autores. (sin confirmar)
+- John B. Thompson, *Merchants of Culture*, Polity. Qué respalda: el peso de los agentes en la edición comercial anglosajona. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42456652t; consultada el 2026-12-25; contenido no consultado)
+- Organización Mundial de la Propiedad Intelectual (OMPI), Convenio de Berna. Qué respalda: la base internacional de los derechos que se negocian. (oficial; verificada: https://www.wipo.int/treaties/en/ip/berne/summary_berne.html; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

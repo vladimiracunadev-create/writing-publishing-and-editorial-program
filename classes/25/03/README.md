@@ -368,12 +368,12 @@ Sobre ética y accesibilidad, no presiones a nadie para participar, no guardes d
 
 ## Fuentes
 
-- Miles A. Tinker, *Legibility of Print*, Iowa State University Press. Qué respalda: antecedente clásico de la investigación sobre variables de la composición impresa (sugerida, no consultada en esta versión).
-- Robert Bringhurst, *The Elements of Typographic Style*, Hartley & Marks. Qué respalda: orientaciones de oficio sobre medida e interlineado (sugerida, no consultada en esta versión).
-- Jost Hochuli, *El detalle en la tipografía*. Qué respalda: efecto de letras, palabras, líneas e interlineado en la lectura (sugerida, no consultada en esta versión).
-- Gerard Unger, *¿Qué ocurre mientras lees?*, Campgràfic. Qué respalda: relación entre diseño de letra, hábito y percepción al leer (sugerida, no consultada en esta versión).
-- Stanislas Dehaene, *Reading in the Brain*. Qué respalda: bases cognitivas del reconocimiento visual de palabras (sugerida, no consultada en esta versión).
-- W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*. Qué respalda: relaciones mínimas de contraste para contenido web (oficial).
+- Miles A. Tinker, *Legibility of Print*, Iowa State University Press. Qué respalda: antecedente clásico de la investigación sobre variables de la composición impresa (ficha confirmada: https://lccn.loc.gov/63016674; consultada el 2026-12-25; contenido no consultado).
+- Robert Bringhurst, *The Elements of Typographic Style*, Hartley & Marks. Qué respalda: orientaciones de oficio sobre medida e interlineado (ficha confirmada: https://lccn.loc.gov/2004053913; consultada el 2026-12-25; contenido no consultado).
+- Jost Hochuli, *El detalle en la tipografía*. Qué respalda: efecto de letras, palabras, líneas e interlineado en la lectura (ficha confirmada: https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=idn%3D993107346&recordSchema=oai_dc; consultada el 2026-12-25; contenido no consultado; registro de la edición inglesa, Detail in Typography, Hyphen Press, 2008).
+- Gerard Unger, *¿Qué ocurre mientras lees?*, Campgràfic. Qué respalda: relación entre diseño de letra, hábito y percepción al leer (ficha confirmada: https://www.polifemo.com/libros/que-ocurre-mientras-lees-tipografia-y-legibilidad/175935/; consultada el 2026-12-25; contenido no consultado).
+- Stanislas Dehaene, *Reading in the Brain*. Qué respalda: bases cognitivas del reconocimiento visual de palabras (ficha confirmada: https://lccn.loc.gov/2009009389; consultada el 2026-12-25; contenido no consultado).
+- W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*. Qué respalda: relaciones mínimas de contraste para contenido web (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

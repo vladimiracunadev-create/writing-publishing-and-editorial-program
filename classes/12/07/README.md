@@ -388,11 +388,11 @@ Una herramienta de inteligencia artificial no debe generar datos, referencias ni
 
 ## Fuentes
 
-- International Committee of Medical Journal Editors, *Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals*. Qué respalda: la estructura IMRyD, el contenido de cada sección y las declaraciones de autoría e intereses en revistas biomédicas (oficial).
-- EQUATOR Network, repertorio de guías de reporte (CONSORT, STROBE, PRISMA, entre otras). Qué respalda: la información mínima que conviene comunicar según el tipo de estudio (oficial).
-- Committee on Publication Ethics (COPE), orientaciones sobre integridad en la publicación. Qué respalda: la gestión de faltas como fabricación o manipulación de datos (oficial).
-- Robert A. Day y Barbara Gastel, *How to Write and Publish a Scientific Paper*. Qué respalda: la función de cada parte del artículo y el orden de redacción (sugerida, no consultada en esta versión).
-- American Psychological Association, *Publication Manual* (edición vigente). Qué respalda: las normas de reporte y presentación en ciencias sociales (oficial).
+- International Committee of Medical Journal Editors, *Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals*. Qué respalda: la estructura IMRyD y el contenido de cada sección; la autoría se trata en https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html (oficial; verificada: https://www.icmje.org/recommendations/browse/manuscript-preparation/preparing-for-submission.html; consultada el 2026-12-25).
+- EQUATOR Network, repertorio de guías de reporte (CONSORT, STROBE, PRISMA, entre otras). Qué respalda: el repertorio de guías de reporte, entre ellas CONSORT, STROBE y PRISMA, según el tipo de estudio (oficial; verificada: https://equator-network.org/reporting-guidelines/; consultada el 2026-12-25).
+- Committee on Publication Ethics (COPE), *Suspected fabricated data in a published manuscript*. Qué respalda: se remite a sus guías para la gestión de fabricación o manipulación de datos; el registro abierto es el del diagrama sobre datos presuntamente inventados en un artículo publicado, y su contenido no se consultó (ficha confirmada: https://doi.org/10.24318/cope.2019.2.4; consultada el 2026-12-25; contenido no consultado).
+- Robert A. Day y Barbara Gastel, *How to Write and Publish a Scientific Paper*. Qué respalda: se remite a ella para la función de cada parte del artículo y el orden de redacción; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37546854m; consultada el 2026-12-25; contenido no consultado).
+- American Psychological Association, *Publication Manual* (edición vigente). Qué respalda: se remite a ella para las normas de reporte y presentación en ciencias sociales; no comprobado en la obra (ficha confirmada: https://en.wikipedia.org/wiki/APA_style; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

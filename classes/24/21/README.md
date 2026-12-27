@@ -389,11 +389,11 @@ Sobre accesibilidad, una conversión puede perder textos alternativos, niveles d
 
 ## Fuentes
 
-- Documentación oficial de Calibre, manual de usuario: respalda el funcionamiento de la biblioteca, la conversión y el editor (oficial).
-- Documentación oficial de las utilidades de línea de comandos de Calibre: respalda las órdenes de conversión y metadatos (oficial).
-- W3C, especificación EPUB 3: respalda la estructura del paquete y de los metadatos de un EPUB (oficial).
-- W3C, especificaciones de CSS: respaldan el sentido de las propiedades y unidades citadas (oficial).
-- Dublin Core Metadata Initiative, términos de metadatos: respalda el vocabulario descriptivo usado en EPUB (oficial).
+- Documentación oficial de Calibre, manual de usuario: respalda el funcionamiento de la biblioteca, la conversión y el editor (oficial; verificada: https://manual.calibre-ebook.com/conversion.html , https://manual.calibre-ebook.com/gui.html; consultada el 2026-12-25).
+- Documentación oficial de las utilidades de línea de comandos de Calibre: respalda las órdenes de conversión y metadatos (oficial; verificada: https://manual.calibre-ebook.com/generated/en/ebook-convert.html; consultada el 2026-12-25).
+- W3C, especificación EPUB 3: respalda la estructura del paquete y de los metadatos de un EPUB (oficial; verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25).
+- W3C, especificaciones de CSS: respaldan el sentido de las propiedades y unidades citadas (oficial; verificada: https://www.w3.org/Style/CSS/; consultada el 2026-12-25).
+- Dublin Core Metadata Initiative, términos de metadatos: respalda el vocabulario descriptivo usado en EPUB (oficial; verificada: https://www.dublincore.org/specifications/dublin-core/dcmi-terms/; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

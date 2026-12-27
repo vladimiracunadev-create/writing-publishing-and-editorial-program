@@ -388,12 +388,12 @@ Lo que el contrato exija, desde luego. Más allá de eso, informar evita choques
 
 ## Fuentes
 
-- Jane Friedman, *The Business of Being a Writer*, 2018. Qué respalda: la comparación entre vías y la gestión de una carrera que las combina (sugerida, no consultada en esta versión).
-- Independent Book Publishers Association (IBPA), criterios sobre editoriales híbridas. Qué respalda: los requisitos propuestos para distinguir un sello híbrido (sugerida, no consultada en esta versión).
-- Alliance of Independent Authors, orientación y evaluación de servicios para autores. Qué respalda: señales para examinar proveedores (sugerida, no consultada en esta versión).
-- Writer Beware, iniciativa de la Science Fiction and Fantasy Writers Association. Qué respalda: advertencias sobre prácticas abusivas hacia autores (sugerida, no consultada en esta versión).
-- The Authors Guild, material sobre contratos de edición. Qué respalda: la atención a preferencia, no competencia y reversión (sugerida, no consultada en esta versión).
-- Organización Mundial de la Propiedad Intelectual, material sobre derecho de autor. Qué respalda: la noción de derechos de explotación separables (sugerida, no consultada en esta versión).
+- Jane Friedman, *The Business of Being a Writer*, 2018. Qué respalda: la comparación entre vías y la gestión de una carrera que las combina. (ficha confirmada: https://doi.org/10.7208/chicago/9780226393339.001.0001; consultada el 2026-12-25; contenido no consultado)
+- Independent Book Publishers Association (IBPA), criterios sobre editoriales híbridas. Qué respalda: los requisitos propuestos para distinguir un sello híbrido. (ficha confirmada: https://janefriedman.com/ibpa-updates-its-hybrid-publishing-criteria/; consultada el 2026-12-25; contenido no consultado)
+- Alliance of Independent Authors, orientación y evaluación de servicios para autores. Qué respalda: señales para examinar proveedores. (verificada: https://selfpublishingadvice.org/best-self-publishing-services/; consultada el 2026-12-25)
+- Writer Beware, iniciativa de la Science Fiction and Fantasy Writers Association. Qué respalda: advertencias sobre prácticas abusivas hacia autores. (verificada: https://writerbeware.blog/; consultada el 2026-12-25)
+- The Authors Guild, material sobre contratos de edición. Qué respalda: la atención a preferencia, no competencia y reversión. (verificada: https://go.authorsguild.org/contract_sections/10; consultada el 2026-12-25)
+- Organización Mundial de la Propiedad Intelectual, material sobre derecho de autor. Qué respalda: la noción de derechos de explotación separables. (ficha confirmada: https://www.wipo.int/en/web/copyright/; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

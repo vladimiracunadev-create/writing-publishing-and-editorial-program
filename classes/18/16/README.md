@@ -416,10 +416,10 @@ Accesibilidad: una transcripción revisada es también una forma de acceso para 
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, Ortografía de la lengua española. Qué respalda: puntuación, uso de comillas y corchetes. (oficial)
-- Society of Professional Journalists, Code of Ethics. Qué respalda: no distorsionar citas ni contexto al editar. (oficial)
-- Associated Press, The Associated Press Stylebook. Qué respalda: un ejemplo de reglas de medio sobre citas. (sugerida, no consultada en esta versión)
-- Alessandro Portelli, The Death of Luigi Trastulli and Other Stories. Qué respalda: la reflexión sobre lo que se pierde al pasar del habla al texto en historia oral. (sugerida, no consultada en esta versión)
+- Real Academia Española y Asociación de Academias de la Lengua Española, Ortografía de la lengua española. Qué respalda: puntuación, uso de comillas y corchetes. (oficial; ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-25; contenido no consultado)
+- Society of Professional Journalists, Code of Ethics. Qué respalda: ser exacto, justo y fiel al contexto (la revisión de 2026 no tiene una regla específica sobre edición de citas). (oficial; verificada: https://www.spj.org/spj-code-of-ethics/; consultada el 2026-12-25)
+- Associated Press, The Associated Press Stylebook. Qué respalda: un ejemplo de reglas de medio sobre citas. (ficha confirmada: https://openlibrary.org/works/OL28764144W; consultada el 2026-12-25; contenido no consultado)
+- Alessandro Portelli, The Death of Luigi Trastulli and Other Stories. Qué respalda: la reflexión sobre lo que se pierde al pasar del habla al texto en historia oral. (ficha confirmada: https://openlibrary.org/works/OL885070W; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

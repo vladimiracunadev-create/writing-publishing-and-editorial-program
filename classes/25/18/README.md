@@ -396,12 +396,12 @@ Las herramientas automáticas, incluidas las de inteligencia artificial, pueden 
 
 ## Fuentes
 
-- ISO 12647, control de procesos para separaciones, pruebas e impresos; en particular su parte sobre pruebas contractuales. Qué respalda: existencia de requisitos para pruebas de color (oficial).
-- ISO 3664, condiciones de observación para tecnología gráfica y fotografía. Qué respalda: iluminación de referencia D50 y entorno controlado (oficial).
-- ISO 13655, medición espectral y cálculo colorimétrico para imágenes gráficas. Qué respalda: que el color se mide con condiciones definidas (oficial).
-- Fogra, documentación sobre pruebas y certificación de color. Qué respalda: verificación de pruebas contractuales (sugerida, no consultada en esta versión).
-- Helmut Kipphan, *Handbook of Print Media*, Springer. Qué respalda: tipos de prueba y control de impresión (sugerida, no consultada en esta versión).
-- R. W. G. Hunt, *The Reproduction of Colour*, Wiley. Qué respalda: percepción y reproducción del color (sugerida, no consultada en esta versión).
+- ISO 12647, control de procesos para separaciones, pruebas e impresos; en particular su parte sobre pruebas contractuales. Qué respalda: existencia de requisitos para pruebas de color (oficial; ficha confirmada: https://committee.iso.org/standard/57816.html , https://committee.iso.org/committee/52214/x/catalogue/p/1/u/0/w/0/d/0; consultada el 2026-12-25; contenido no consultado; la parte sobre pruebas contractuales es ISO 12647-7:2016 según el catálogo).
+- ISO 3664, condiciones de observación para tecnología gráfica y fotografía. Qué respalda: iluminación de referencia D50 y entorno controlado (oficial; ficha confirmada: https://committee.iso.org/standard/43234.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general; la edición de 2009 está retirada, sustituida por ISO 3664:2025; la referencia a la luz D50 consta en https://www.eci.org/doku.php?id=en:colorstandards_offset).
+- ISO 13655, medición espectral y cálculo colorimétrico para imágenes gráficas. Qué respalda: que el color se mide con condiciones definidas (oficial; ficha confirmada: https://committee.iso.org/standard/65430.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- Fogra, documentación sobre pruebas y certificación de color. Qué respalda: verificación de pruebas contractuales (ficha confirmada: https://fogra.org/; consultada el 2026-12-25; contenido no consultado).
+- Helmut Kipphan, *Handbook of Print Media*, Springer. Qué respalda: tipos de prueba y control de impresión (ficha confirmada: https://lccn.loc.gov/2001034398; consultada el 2026-12-25; contenido no consultado).
+- R. W. G. Hunt, *The Reproduction of Colour*, Wiley. Qué respalda: percepción y reproducción del color (ficha confirmada: https://lccn.loc.gov/2004011559; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

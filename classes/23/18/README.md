@@ -426,11 +426,11 @@ Si usas herramientas de inteligencia artificial para comparar versiones o revisa
 
 ## Fuentes
 
-- Amazon Kindle Direct Publishing, ayuda oficial sobre pruebas impresas, márgenes, sangrado y cubierta. Qué respalda: requisitos del servicio. (sugerida, no consultada en esta versión)
-- IngramSpark, guía oficial de creación de archivos. Qué respalda: especificaciones y revisión de ejemplares. (sugerida, no consultada en esta versión)
-- ISO 12647, control de procesos de reproducción gráfica. Qué respalda: que el color y la reproducción admiten especificación y medición. (oficial)
-- ISO 2859, procedimientos de muestreo para inspección por atributos. Qué respalda: la revisión de lotes mediante muestras. (oficial)
-- Robert Bringhurst, The Elements of Typographic Style, Hartley & Marks. Qué respalda: proporciones de página, márgenes y legibilidad. (sugerida, no consultada en esta versión)
+- Amazon Kindle Direct Publishing, ayuda oficial sobre pruebas impresas, márgenes, sangrado y cubierta. Qué respalda: requisitos del servicio. (verificada: https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6 , https://kdp.amazon.com/en_US/help/topic/G201953020; consultada el 2026-12-25).
+- IngramSpark, guía oficial de creación de archivos. Qué respalda: especificaciones y revisión de ejemplares. (verificada: https://www.ingramspark.com/hubfs/downloads/file-creation-guide.pdf; consultada el 2026-12-25).
+- ISO 12647, control de procesos de reproducción gráfica. Qué respalda: que el color y la reproducción admiten especificación y medición. (oficial; ficha confirmada: https://committee.iso.org/standard/57816.html , https://committee.iso.org/standard/57833.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- ISO 2859, procedimientos de muestreo para inspección por atributos. Qué respalda: la revisión de lotes mediante muestras. (oficial; ficha confirmada: https://committee.iso.org/standard/1141.html; consultada el 2026-12-25; contenido no consultado; la parte 1 de 1999 figura retirada y sustituida por ISO 2859-1:2026).
+- Robert Bringhurst, The Elements of Typographic Style, Hartley & Marks. Qué respalda: proporciones de página, márgenes y legibilidad. (ficha confirmada: https://lccn.loc.gov/2004053913; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

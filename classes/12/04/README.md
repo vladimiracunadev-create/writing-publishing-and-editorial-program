@@ -382,11 +382,11 @@ Una herramienta de inteligencia artificial puede inventar estudios, atribuciones
 
 ## Fuentes
 
-- Umberto Eco, *Cómo se hace una tesis*. Qué respalda: la delimitación del objeto, el uso de fuentes y la distinción entre fuente y crítica (sugerida, no consultada en esta versión).
-- Wayne C. Booth, Gregory G. Colomb y Joseph M. Williams, *The Craft of Research*. Qué respalda: la formulación de preguntas y la conversación con trabajos previos (sugerida, no consultada en esta versión).
-- Wayne C. Booth, *The Rhetoric of Fiction*. Qué respalda: la distinción entre autor, narrador y otras instancias de la narración (sugerida, no consultada en esta versión).
-- David Lodge, *The Art of Fiction*. Qué respalda: el análisis de técnicas narrativas a partir de pasajes (sugerida, no consultada en esta versión).
-- Modern Language Association, *MLA Handbook* (edición vigente). Qué respalda: las convenciones de cita habituales en humanidades (oficial).
+- Umberto Eco, *Cómo se hace una tesis*. Qué respalda: se remite a ella para la delimitación del asunto, la organización del trabajo y el manejo de fuentes; ficha del original italiano, no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb354660771; consultada el 2026-12-25; contenido no consultado).
+- Wayne C. Booth, Gregory G. Colomb y Joseph M. Williams, *The Craft of Research*. Qué respalda: se remite a ella para la formulación de preguntas y la conversación con trabajos previos; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42057472f; consultada el 2026-12-25; contenido no consultado).
+- Wayne C. Booth, *The Rhetoric of Fiction*. Qué respalda: se remite a ella para la distinción entre autor, narrador y otras instancias de la narración; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb329287443; consultada el 2026-12-25; contenido no consultado).
+- David Lodge, *The Art of Fiction*. Qué respalda: se remite a ella para el análisis de técnicas narrativas a partir de pasajes; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35682720s; consultada el 2026-12-25; contenido no consultado).
+- Modern Language Association, *MLA Handbook* (edición vigente). Qué respalda: un sistema de documentación propio de humanidades, con elementos básicos y citas en el texto (9.ª edición) (oficial; verificada: https://www.mla.org/Publications/Bookstore/Nonseries/MLA-Handbook-Ninth-Edition; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

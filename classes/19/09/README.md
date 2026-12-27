@@ -386,11 +386,11 @@ Ocurre. Reduce el encargo a un tramo, acuerda una fecha realista y envía un rec
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*. Qué respalda: el sentido de «dictamen» como opinión o juicio emitido sobre algo. (oficial)
-- José Martínez de Sousa, *Manual de edición y autoedición*. Qué respalda: la ubicación de la lectura de originales dentro del proceso editorial. (sugerida, no consultada en esta versión)
-- *The Chicago Manual of Style*, University of Chicago Press. Qué respalda: el recorrido general de un manuscrito desde su recepción hasta la publicación en la tradición anglosajona. (sugerida, no consultada en esta versión)
-- Committee on Publication Ethics (COPE), orientaciones para revisores. Qué respalda: la confidencialidad y el manejo de conflictos de interés al evaluar inéditos, en el ámbito académico. (sugerida, no consultada en esta versión)
-- Organización Mundial de la Propiedad Intelectual, materiales introductorios sobre derecho de autor. Qué respalda: la noción de que una obra inédita también es objeto de protección, con detalles según cada país. (sugerida, no consultada en esta versión)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*. Qué respalda: el sentido de «dictamen» como opinión o juicio emitido sobre algo. (oficial; verificada: https://dle.rae.es/dictamen; consultada el 2026-12-25)
+- José Martínez de Sousa, *Manual de edición y autoedición*. Qué respalda: la ubicación de la lectura de originales dentro del proceso editorial. (ficha confirmada: https://www.goodreads.com/book/show/2998903; consultada el 2026-12-25; contenido no consultado)
+- *The Chicago Manual of Style*, University of Chicago Press. Qué respalda: el recorrido general de un manuscrito desde su recepción hasta la publicación en la tradición anglosajona. (verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-25)
+- Committee on Publication Ethics (COPE), orientaciones para revisores. Qué respalda: la confidencialidad y el manejo de conflictos de interés al evaluar inéditos, en el ámbito académico. (sin confirmar)
+- Organización Mundial de la Propiedad Intelectual, materiales introductorios sobre derecho de autor. Qué respalda: la noción de que una obra inédita también es objeto de protección, con detalles según cada país. (verificada: https://www.wipo.int/treaties/en/ip/berne/summary_berne.html; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

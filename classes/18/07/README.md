@@ -423,10 +423,10 @@ Las convenciones de encuadre, ritmo y vestuario varían según el género, la cu
 
 ## Fuentes
 
-- World Wide Web Consortium, pautas de accesibilidad WCAG. Qué respalda: la necesidad de subtítulos, transcripciones y alternativas para medios. (oficial)
-- Unión Internacional de Telecomunicaciones, recomendación ITU-R BS.1770 sobre medición de sonoridad. Qué respalda: que existe un modo estandarizado de medir la sonoridad de un programa. (oficial)
-- Unión Europea de Radiodifusión, recomendación EBU R 128. Qué respalda: la normalización de sonoridad en radiodifusión. (oficial)
-- Marco Fabio Quintiliano, *Institutio oratoria* (diversas ediciones). Qué respalda: la atención a la voz y al gesto del orador. (sugerida, no consultada en esta versión)
+- World Wide Web Consortium, pautas de accesibilidad WCAG. Qué respalda: la necesidad de subtítulos, transcripciones y alternativas para medios. (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25)
+- Unión Internacional de Telecomunicaciones, recomendación ITU-R BS.1770 sobre medición de sonoridad. Qué respalda: que existe un modo estandarizado de medir la sonoridad de un programa. (oficial; verificada: https://www.itu.int/rec/R-REC-BS.1770/en; consultada el 2026-12-25)
+- Unión Europea de Radiodifusión, recomendación EBU R 128. Qué respalda: la normalización de sonoridad en radiodifusión. (oficial; verificada: https://tech.ebu.ch/publications/r128; consultada el 2026-12-25)
+- Marco Fabio Quintiliano, *Institutio oratoria* (diversas ediciones). Qué respalda: la atención a la voz y al gesto del orador. (verificada: https://www.thelatinlibrary.com/quintilian/quintilian.institutio11.shtml; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

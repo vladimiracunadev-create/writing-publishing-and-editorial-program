@@ -397,11 +397,11 @@ Sobre IA: puede ayudarte con fórmulas, pero revisa cada cálculo a mano en al m
 
 ## Fuentes
 
-- Contrato de edición propio o modelo publicado por una asociación de escritores. Qué respalda: hitos, plazos, liquidaciones y reservas concretos, que solo el documento fija (sugerida, no consultada en esta versión).
-- The Authors Guild, materiales sobre contratos de edición. Qué respalda: la explicación de anticipos, recuperación y compensación cruzada en el contexto estadounidense (sugerida, no consultada en esta versión).
-- Society of Authors (Reino Unido), guías para autores. Qué respalda: la práctica de pagos por tramos y de liquidaciones en su contexto (sugerida, no consultada en esta versión).
-- Legislación de propiedad intelectual del país del lector sobre el contrato de edición. Qué respalda: obligaciones de liquidación que puedan ser exigibles (sugerida, no consultada en esta versión).
-- Richard Brealey, Stewart Myers y Franklin Allen, *Principles of Corporate Finance*. Qué respalda: la distinción general entre beneficio y flujo de caja y la planificación a corto plazo (sugerida, no consultada en esta versión).
+- Contrato de edición propio o modelo publicado por una asociación de escritores. Qué respalda: hitos, plazos, liquidaciones y reservas concretos, que solo el documento fija. (sin confirmar)
+- The Authors Guild, materiales sobre contratos de edición. Qué respalda: la explicación del anticipo contra regalías en el contexto estadounidense; la compensación cruzada no quedó confirmada en esta fuente. (verificada: https://go.authorsguild.org/contract_sections/4; consultada el 2026-12-25)
+- Society of Authors (Reino Unido), guías para autores. Qué respalda: la práctica de pagos por tramos y de liquidaciones en su contexto. (sin confirmar)
+- Legislación de propiedad intelectual del país del lector sobre el contrato de edición. Qué respalda: obligaciones de liquidación que puedan ser exigibles. (sin confirmar)
+- Richard Brealey, Stewart Myers y Franklin Allen, *Principles of Corporate Finance*. Qué respalda: la distinción general entre beneficio y flujo de caja y la planificación a corto plazo. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb377612357; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

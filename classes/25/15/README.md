@@ -370,11 +370,11 @@ En lo ético, no presentes como real un presupuesto inventado ni ocultes a una a
 
 ## Fuentes
 
-- Helmut Kipphan (ed.), *Handbook of Print Media*, Springer. Qué respalda: principios técnicos del offset y de las tecnologías de impresión digital (sugerida, no consultada en esta versión).
-- Kaj Johansson, Peter Lundberg y Robert Ryberg, *A Guide to Graphic Print Production*, Wiley. Qué respalda: flujo de producción y comparación de procesos (sugerida, no consultada en esta versión).
-- Adrian Bullock, *Book Production*, Routledge. Qué respalda: decisiones de producción editorial, tiradas y costes (sugerida, no consultada en esta versión).
-- ISO 12647-2, control de proceso para la impresión litográfica offset. Qué respalda: existencia de criterios normalizados de reproducción en offset (sugerida, no consultada en esta versión).
-- Marshall Lee, *Bookmaking: Editing, Design, Production*, W. W. Norton. Qué respalda: relación entre diseño, paginación y fabricación (sugerida, no consultada en esta versión).
+- Helmut Kipphan (ed.), *Handbook of Print Media*, Springer. Qué respalda: principios técnicos del offset y de las tecnologías de impresión digital (ficha confirmada: https://lccn.loc.gov/2001034398; consultada el 2026-12-25; contenido no consultado).
+- Kaj Johansson, Peter Lundberg y Robert Ryberg, *A Guide to Graphic Print Production*, Wiley. Qué respalda: flujo de producción y comparación de procesos (ficha confirmada: https://lccn.loc.gov/2013474412; consultada el 2026-12-25; contenido no consultado).
+- Adrian Bullock, *Book Production*, Routledge. Qué respalda: decisiones de producción editorial, tiradas y costes (ficha confirmada: https://lccn.loc.gov/2011050219; consultada el 2026-12-25; contenido no consultado).
+- ISO 12647-2, control de proceso para la impresión litográfica offset. Qué respalda: existencia de criterios normalizados de reproducción en offset (ficha confirmada: https://committee.iso.org/standard/57833.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- Marshall Lee, *Bookmaking: Editing, Design, Production*, W. W. Norton. Qué respalda: relación entre diseño, paginación y fabricación (ficha confirmada: https://lccn.loc.gov/2003059672; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

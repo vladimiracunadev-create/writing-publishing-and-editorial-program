@@ -403,11 +403,11 @@ Acordadlo. Resolver puede ocultar una duda que la otra persona aún considera ab
 
 ## Fuentes
 
-- Documentación oficial de ayuda de Microsoft Word sobre control de cambios, comparación e inspección de documentos. Qué respalda: la existencia y finalidad de las funciones descritas; los detalles cambian entre versiones. (sugerida, no consultada en esta versión)
-- Documentación oficial de ayuda de Editores de Documentos de Google sobre sugerencias, comentarios e historial de versiones. Qué respalda: el modo de sugerencias y la gestión de versiones. (sugerida, no consultada en esta versión)
-- *The Chicago Manual of Style*, University of Chicago Press. Qué respalda: la edición sobre archivos con cambios visibles y la relación entre corrector y autor. (sugerida, no consultada en esta versión)
-- José Martínez de Sousa, *Manual de edición y autoedición*. Qué respalda: las fases de corrección en las que se aplica este flujo. (sugerida, no consultada en esta versión)
-- W3C, Pautas de Accesibilidad para el Contenido Web (WCAG). Qué respalda: el principio de no transmitir información solo mediante color. (oficial)
+- Documentación oficial de ayuda de Microsoft Word sobre control de cambios, comparación e inspección de documentos. Qué respalda: la existencia y finalidad de las funciones descritas; los detalles cambian entre versiones. (verificada: https://support.microsoft.com/en-us/word/training/track-changes-in-word; consultada el 2026-12-25)
+- Documentación oficial de ayuda de Editores de Documentos de Google sobre sugerencias, comentarios e historial de versiones. Qué respalda: el modo de sugerencias y la gestión de versiones. (verificada: https://support.google.com/docs/answer/6033474; consultada el 2026-12-25)
+- *The Chicago Manual of Style*, University of Chicago Press. Qué respalda: la edición sobre archivos con cambios visibles y la relación entre corrector y autor. (verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-25)
+- José Martínez de Sousa, *Manual de edición y autoedición*. Qué respalda: las fases de corrección en las que se aplica este flujo. (ficha confirmada: https://www.goodreads.com/book/show/2998903; consultada el 2026-12-25; contenido no consultado)
+- W3C, Pautas de Accesibilidad para el Contenido Web (WCAG). Qué respalda: el principio de no transmitir información solo mediante color. (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

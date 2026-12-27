@@ -416,12 +416,12 @@ Puedes, con dos cautelas: una primera versión descuidada deja reseñas que perm
 
 ## Fuentes
 
-- Amazon Kindle Direct Publishing, ayuda oficial. Qué respalda: lo que asume quien publica en esa plataforma y las licencias que otorga (oficial).
-- IngramSpark, guías oficiales para editores y autores. Qué respalda: la distinción entre disponibilidad en catálogo y venta en librerías, y sus condiciones (oficial).
-- Alliance of Independent Authors, guías para autores independientes. Qué respalda: las funciones que asume el autor editor y la evaluación de servicios (sugerida, no consultada en esta versión).
-- Jane Friedman, *The Business of Being a Writer*, 2018. Qué respalda: la comparación de vías y sus costes (sugerida, no consultada en esta versión).
-- Guy Kawasaki y Shawn Welch, *APE: Author, Publisher, Entrepreneur*, 2012. Qué respalda: la idea de los tres papeles del autor que se publica; sus datos de plataformas están fechados (sugerida, no consultada en esta versión).
-- Agencia Internacional del ISBN, manual del usuario. Qué respalda: la función del identificador y la asignación por edición y formato (oficial).
+- Amazon Kindle Direct Publishing, ayuda oficial. Qué respalda: lo que asume quien publica en esa plataforma y las licencias que otorga (oficial; verificada: https://kdp.amazon.com/en_US/terms-and-conditions , https://kdp.amazon.com/en_US/help/topic/G201834170; consultada el 2026-12-25; términos actualizados el 21 de octubre de 2026).
+- IngramSpark, guías oficiales para editores y autores. Qué respalda: la distinción entre disponibilidad en catálogo y venta en librerías, y sus condiciones (oficial; verificada: https://www.ingramspark.com/how-it-works/distribute , https://www.ingramspark.com/blog/making-your-book-returnable; consultada el 2026-12-25).
+- Alliance of Independent Authors, guías para autores independientes. Qué respalda: las funciones que asume el autor editor y la evaluación de servicios (ficha confirmada: https://www.allianceindependentauthors.org/; consultada el 2026-12-25; contenido no consultado).
+- Jane Friedman, *The Business of Being a Writer*, 2018. Qué respalda: la comparación de vías y sus costes (ficha confirmada: https://lccn.loc.gov/2017038268; consultada el 2026-12-25; contenido no consultado).
+- Guy Kawasaki y Shawn Welch, *APE: Author, Publisher, Entrepreneur*, 2012. Qué respalda: la idea de los tres papeles del autor que se publica; sus datos de plataformas están fechados (ficha confirmada: https://archive.org/details/apeauthorpublish0000kawa; consultada el 2026-12-25; contenido no consultado; el registro fecha el ejemplar en 2013).
+- Agencia Internacional del ISBN, manual del usuario. Qué respalda: la función del identificador y la asignación por edición y formato (oficial; verificada: https://www.isbn-international.org/sites/default/files/ISBN%20International%20Users%20Manual%20-%207th%20edition_absolutely_final.docx; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

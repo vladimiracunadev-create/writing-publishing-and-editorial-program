@@ -444,13 +444,13 @@ Informa el conflicto con la referencia. Si la editorial mantiene su criterio en 
 
 ## Fuentes
 
-- Real Academia Española y ASALE, *Nueva gramática de la lengua española*. Qué respalda: concordancia, régimen, gerundio y pronombres (oficial).
-- Real Academia Española y ASALE, *Diccionario panhispánico de dudas*. Qué respalda: resolución de casos dudosos (oficial).
-- Real Academia Española y ASALE, *Diccionario de la lengua española*. Qué respalda: sentidos y marcas geográficas (oficial).
-- Real Academia Española y ASALE, *Libro de estilo de la lengua española según la norma panhispánica*. Qué respalda: criterios de uso y estilo (oficial).
-- FundéuRAE, recomendaciones de uso. Qué respalda: orientación sobre usos actuales (sugerida, no consultada en esta versión).
-- José Martínez de Sousa, *Diccionario de usos y dudas del español actual*. Qué respalda: discusión de usos dudosos (sugerida, no consultada en esta versión).
-- Amy Einsohn, *The Copyeditor's Handbook*. Qué respalda: el método de coherencia y consulta (sugerida, no consultada en esta versión).
+- Real Academia Española y ASALE, *Nueva gramática de la lengua española*. Qué respalda: concordancia, régimen, gerundio y pronombres. (oficial; ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42717071c; consultada el 2026-12-25; contenido no consultado)
+- Real Academia Española y ASALE, *Diccionario panhispánico de dudas*. Qué respalda: resolución de casos dudosos. (oficial; verificada: https://www.rae.es/dpd/signos%20ortogr%c3%a1ficos; consultada el 2026-12-25)
+- Real Academia Española y ASALE, *Diccionario de la lengua española*. Qué respalda: sentidos y marcas geográficas. (oficial; ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb44270516k; consultada el 2026-12-25; contenido no consultado)
+- Real Academia Española y ASALE, *Libro de estilo de la lengua española según la norma panhispánica*. Qué respalda: criterios de uso y estilo. (oficial; ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb45646800p; consultada el 2026-12-25; contenido no consultado)
+- FundéuRAE, recomendaciones de uso. Qué respalda: orientación sobre usos actuales. (verificada: https://www.fundeu.es/; consultada el 2026-12-25)
+- José Martínez de Sousa, *Diccionario de usos y dudas del español actual*. Qué respalda: discusión de usos dudosos. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37671237z; consultada el 2026-12-25; contenido no consultado)
+- Amy Einsohn, *The Copyeditor's Handbook*. Qué respalda: el método de coherencia y consulta. (ficha confirmada: https://doi.org/10.1525/9780520972278; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

@@ -414,11 +414,11 @@ Es muy recomendable. El tamaño de la tirada no reduce el número de malentendid
 
 ## Fuentes
 
-- Organización Mundial de la Propiedad Intelectual, materiales sobre licencias y contratos en la edición. Qué respalda: la delimitación de derechos y territorios. (sugerida, no consultada en esta versión)
-- Lynette Owen, *Selling Rights*, Routledge. Qué respalda: coediciones, coimpresiones y licencias en la práctica internacional. (sugerida, no consultada en esta versión)
-- Agencia Internacional del ISBN, manual de usuario. Qué respalda: identificadores en publicaciones conjuntas. (sugerida, no consultada en esta versión)
-- Centro Regional para el Fomento del Libro en América Latina y el Caribe (CERLALC), estudios sobre coedición. Qué respalda: experiencias en la región. (sugerida, no consultada en esta versión)
-- Organización Mundial de la Propiedad Intelectual, Convenio de Berna. Qué respalda: marco internacional de protección de obras. (oficial)
+- Organización Mundial de la Propiedad Intelectual, materiales sobre licencias y contratos en la edición. Qué respalda: la delimitación de derechos y territorios. (ficha confirmada: https://www.wipo.int/en/web/copyright/; consultada el 2026-12-25; contenido no consultado)
+- Lynette Owen, *Selling Rights*, Routledge. Qué respalda: coediciones, coimpresiones y licencias en la práctica internacional. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb47567789r; consultada el 2026-12-25; contenido no consultado)
+- Agencia Internacional del ISBN, manual de usuario. Qué respalda: identificadores en publicaciones conjuntas. (verificada: https://www.isbn-international.org/content/isbn-assignment; consultada el 2026-12-25)
+- Centro Regional para el Fomento del Libro en América Latina y el Caribe (CERLALC), estudios sobre coedición. Qué respalda: experiencias en la región. (ficha confirmada: https://cerlalc.org/todas-publicaciones/; consultada el 2026-12-25; contenido no consultado)
+- Organización Mundial de la Propiedad Intelectual, Convenio de Berna. Qué respalda: marco internacional de protección de obras. (oficial; verificada: https://www.wipo.int/treaties/en/ip/berne/summary_berne.html; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

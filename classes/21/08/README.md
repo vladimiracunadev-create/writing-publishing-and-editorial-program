@@ -377,11 +377,11 @@ Tampoco cubre las obras de maqueta compleja, como atlas, libros de texto o álbu
 
 ## Fuentes
 
-- Robert Bringhurst, *The Elements of Typographic Style*, Hartley & Marks. Qué respalda: principios de composición tipográfica. (sugerida, no consultada en esta versión)
-- Andrew Haslam, *Book Design*, Laurence King. Qué respalda: retículas, formatos y proceso de diseño de libros. (sugerida, no consultada en esta versión)
-- Jost Hochuli, *El detalle en la tipografía*. Qué respalda: legibilidad en letra, palabra y línea. (sugerida, no consultada en esta versión)
-- Jorge de Buen Unna, *Manual de diseño editorial*, Trea. Qué respalda: diseño y composición de libros en español. (sugerida, no consultada en esta versión)
-- W3C, *Web Content Accessibility Guidelines* (WCAG). Qué respalda: criterios de contraste y estructura aplicables a contenidos digitales. (oficial)
+- Robert Bringhurst, *The Elements of Typographic Style*, Hartley & Marks. Qué respalda: principios de composición tipográfica. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42459814j; consultada el 2026-12-25; contenido no consultado)
+- Andrew Haslam, *Book Design*, Laurence King. Qué respalda: retículas, formatos y proceso de diseño de libros. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb41029605k; consultada el 2026-12-25; contenido no consultado)
+- Jost Hochuli, *El detalle en la tipografía*. Qué respalda: legibilidad en letra, palabra y línea. (ficha confirmada: https://d-nb.info/1194573541; consultada el 2026-12-25; contenido no consultado)
+- Jorge de Buen Unna, *Manual de diseño editorial*, Trea. Qué respalda: diseño y composición de libros en español. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb48618821x; consultada el 2026-12-25; contenido no consultado)
+- W3C, *Web Content Accessibility Guidelines* (WCAG). Qué respalda: criterios de contraste y estructura aplicables a contenidos digitales. (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

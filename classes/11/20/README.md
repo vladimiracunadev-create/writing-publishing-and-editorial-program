@@ -453,11 +453,11 @@ Los que detengan los fallos más dañinos y se puedan cumplir de verdad. Empieza
 
 ## Fuentes
 
-- Associated Press, *The Associated Press Stylebook*. Qué respalda: la práctica de reglas comunes de redacción y edición en una agencia (sugerida, no consultada en esta versión).
-- Bill Kovach y Tom Rosenstiel, *Los elementos del periodismo*. Qué respalda: la disciplina de verificación y la independencia frente a intereses comerciales (sugerida, no consultada en esta versión).
-- Atul Gawande, *The Checklist Manifesto*, 2009. Qué respalda: el diseño de listas de comprobación breves (sugerida, no consultada en esta versión).
-- Federación Internacional de Periodistas, *Carta Mundial de Ética para Periodistas*, 2019. Qué respalda: responsabilidades profesionales y corrección de errores (sugerida, no consultada en esta versión).
-- Fundación Gabo, materiales sobre edición y gestión de redacciones. Qué respalda: buenas prácticas en medios de habla hispana (sugerida, no consultada en esta versión).
+- Associated Press, *The Associated Press Stylebook*. Qué respalda: la existencia del manual de estilo de la agencia, organizado en miles de entradas (página oficial) (verificada: https://www.apstylebook.com/; consultada el 2026-12-25).
+- Bill Kovach y Tom Rosenstiel, *Los elementos del periodismo*. Qué respalda: se remite a ella para la disciplina de verificación y la independencia frente a intereses comerciales; no comprobado en la obra (ficha confirmada: https://quelibroleo.com/los-elementos-del-periodismo; consultada el 2026-12-25; contenido no consultado).
+- Atul Gawande, *The Checklist Manifesto*, 2009. Qué respalda: se remite a ella para el diseño de listas de comprobación breves; no comprobado en la obra (ficha confirmada: https://us.macmillan.com/books/9780312430009/thechecklistmanifesto/; consultada el 2026-12-25; contenido no consultado).
+- Federación Internacional de Periodistas, *Carta Mundial de Ética para Periodistas*, 2019. Qué respalda: responsabilidades profesionales y corrección de errores (verificada: https://mail.media.ba/sites/default/files/global_charter_of_ethics_for_journalists_-_en.pdf; consultada el 2026-12-25).
+- Fundación Gabo, materiales sobre edición y gestión de redacciones. Qué respalda: se remite a sus materiales para buenas prácticas de la tradición en español; solo se comprobó que la fundación existe y publica recursos de periodismo (ficha confirmada: https://fundaciongabo.org/es; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

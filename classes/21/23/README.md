@@ -415,11 +415,11 @@ Escribe con números qué pasaría si una obra va bien y la otra no, con las cue
 
 ## Fuentes
 
-- John B. Thompson, *Merchants of Culture*, Polity. Qué respalda: la lógica de anticipos y devoluciones en la edición comercial. (sugerida, no consultada en esta versión)
-- The Society of Authors (Reino Unido), guías sobre liquidaciones de regalías. Qué respalda: partidas habituales y preguntas de verificación. (sugerida, no consultada en esta versión)
-- The Authors Guild (Estados Unidos), orientaciones sobre royalty statements. Qué respalda: reservas y compensación cruzada. (sugerida, no consultada en esta versión)
-- Thomas Woll, *Publishing for Profit*, Chicago Review Press. Qué respalda: la cuenta de costes e ingresos desde la editorial. (sugerida, no consultada en esta versión)
-- Organización Mundial de la Propiedad Intelectual, materiales sobre derecho de autor en la edición. Qué respalda: la remuneración como parte del acuerdo de explotación. (sugerida, no consultada en esta versión)
+- John B. Thompson, *Merchants of Culture*, Polity. Qué respalda: la lógica de anticipos y devoluciones en la edición comercial. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42456652t; consultada el 2026-12-25; contenido no consultado)
+- The Society of Authors (Reino Unido), guías sobre liquidaciones de regalías. Qué respalda: partidas habituales y preguntas de verificación. (sin confirmar)
+- The Authors Guild (Estados Unidos), modelo de contrato, cláusula de liquidaciones. Qué respalda: las reservas contra devoluciones en las liquidaciones. (verificada: https://go.authorsguild.org/contract_sections/13; consultada el 2026-12-25)
+- Thomas Woll, *Publishing for Profit*, Chicago Review Press. Qué respalda: la cuenta de costes e ingresos desde la editorial. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb423120379; consultada el 2026-12-25; contenido no consultado)
+- Organización Mundial de la Propiedad Intelectual, materiales sobre derecho de autor en la edición. Qué respalda: la remuneración como parte del acuerdo de explotación. (ficha confirmada: https://www.wipo.int/en/web/copyright/; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

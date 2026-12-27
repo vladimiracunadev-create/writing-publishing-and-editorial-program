@@ -426,11 +426,11 @@ Leer e informar es trabajo profesional. Pacta por escrito tarifa, plazo y confid
 
 ## Fuentes
 
-- Organización Mundial de la Propiedad Intelectual, Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Qué respalda: la protección de la obra sin necesidad de formalidades. (oficial)
-- Reglamento (UE) 2016/679, Reglamento General de Protección de Datos. Qué respalda: principios de minimización y conservación limitada donde resulte aplicable. (oficial)
-- Susan Rabiner y Alfred Fortunato, *Thinking Like Your Editor*, W. W. Norton. Qué respalda: cómo se evalúa una propuesta de no ficción. (sugerida, no consultada en esta versión)
-- Gerald Gross (ed.), *Editors on Editing*, Grove Press. Qué respalda: testimonios sobre selección y trabajo con autores. (sugerida, no consultada en esta versión)
-- Committee on Publication Ethics, orientaciones sobre conflictos de interés. Qué respalda: principios de declaración y abstención, pensados para publicaciones académicas. (sugerida, no consultada en esta versión)
+- Organización Mundial de la Propiedad Intelectual, Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Qué respalda: la protección de la obra sin necesidad de formalidades. (oficial; verificada: https://www.wipo.int/treaties/en/ip/berne/summary_berne.html; consultada el 2026-12-25)
+- Reglamento (UE) 2016/679, Reglamento General de Protección de Datos. Qué respalda: principios de minimización y conservación limitada donde resulte aplicable. (oficial; verificada: https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807; consultada el 2026-12-25)
+- Susan Rabiner y Alfred Fortunato, *Thinking Like Your Editor*, W. W. Norton. Qué respalda: cómo se evalúa una propuesta de no ficción. (ficha confirmada: https://wwnorton.com/books/9780393324617; consultada el 2026-12-25; contenido no consultado)
+- Gerald Gross (ed.), *Editors on Editing*, Grove Press. Qué respalda: testimonios sobre selección y trabajo con autores. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb36625397w; consultada el 2026-12-25; contenido no consultado)
+- Committee on Publication Ethics, orientaciones sobre conflictos de interés. Qué respalda: principios de declaración y abstención, pensados para publicaciones académicas. (sin confirmar)
 
 ## Conexiones y siguiente paso
 

@@ -410,12 +410,12 @@ Es una medida excepcional, porque deja enlaces rotos y borra el rastro. Algunas 
 
 ## Fuentes
 
-- Google Search Central, documentación sobre cómo funciona la búsqueda y guía de inicio de SEO. Qué respalda: las etapas de rastreo, indexación y publicación de resultados, y el uso de títulos y descripciones (oficial).
-- World Wide Web Consortium, *Web Content Accessibility Guidelines (WCAG) 2.2*. Qué respalda: texto alternativo, propósito de los enlaces, encabezados y uso del color (oficial).
-- Schema.org, vocabulario `NewsArticle`. Qué respalda: la declaración de autoría y fechas como datos estructurados (sugerida, no consultada en esta versión).
-- Jakob Nielsen y Nielsen Norman Group, trabajos sobre lectura en pantalla y escritura para la web. Qué respalda: la lectura por barrido (sugerida, no consultada en esta versión).
-- Bill Kovach y Tom Rosenstiel, *Los elementos del periodismo*. Qué respalda: la verificación como disciplina central (sugerida, no consultada en esta versión).
-- Fundéu RAE, recomendaciones de redacción. Qué respalda: usos del español en titulares y textos digitales (oficial).
+- Google Search Central, documentación sobre cómo funciona la búsqueda y guía de inicio de SEO. Qué respalda: las etapas de rastreo, indexación y presentación de resultados; los títulos y descripciones se tratan en la guía de inicio (https://developers.google.com/search/docs/fundamentals/seo-starter-guide) (oficial; verificada: https://developers.google.com/search/docs/fundamentals/how-search-works; consultada el 2026-12-25).
+- World Wide Web Consortium, *Web Content Accessibility Guidelines (WCAG) 2.2*. Qué respalda: texto alternativo, propósito de los enlaces, encabezados y uso del color (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
+- Schema.org, vocabulario `NewsArticle`. Qué respalda: la declaración de autoría y fechas como datos estructurados (verificada: https://schema.org/NewsArticle; consultada el 2026-12-25).
+- Jakob Nielsen y Nielsen Norman Group, trabajos sobre lectura en pantalla y escritura para la web. Qué respalda: las personas tienden a barrer la página en lugar de leer palabra por palabra (verificada: https://www.nngroup.com/articles/how-users-read-on-the-web/; consultada el 2026-12-25).
+- Bill Kovach y Tom Rosenstiel, *Los elementos del periodismo*. Qué respalda: se remite a ella para la verificación como disciplina central; no comprobado en la obra (ficha confirmada: https://quelibroleo.com/los-elementos-del-periodismo; consultada el 2026-12-25; contenido no consultado).
+- Fundéu RAE, recomendaciones de redacción. Qué respalda: la existencia de recomendaciones de la FundéuRAE sobre el español en los medios (oficial; verificada: https://www.fundeu.es/; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

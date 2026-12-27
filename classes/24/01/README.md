@@ -464,11 +464,11 @@ Sí, y es normal. Un proyecto nuevo trae otro producto, otros destinos y quizá 
 
 ## Fuentes
 
-- OASIS, especificación Open Document Format (ODF). Qué respalda: existencia de un formato abierto de documentos de oficina. (sugerida, no consultada en esta versión)
-- Ecma International, norma ECMA-376 Office Open XML. Qué respalda: especificación del formato DOCX. (sugerida, no consultada en esta versión)
-- W3C, especificación EPUB. Qué respalda: requisitos del formato digital de destino. (sugerida, no consultada en esta versión)
-- W3C, Web Content Accessibility Guidelines. Qué respalda: principios de accesibilidad. (sugerida, no consultada en esta versión)
-- Documentación oficial de cada programa candidato. Qué respalda: funciones, licencias y formatos; cambian y requieren fecha de consulta. (sugerida, no consultada en esta versión)
+- OASIS, especificación Open Document Format (ODF). Qué respalda: existencia de un formato abierto de documentos de oficina. (verificada: https://docs.oasis-open.org/office/OpenDocument/v1.3/os/part1-introduction/OpenDocument-v1.3-os-part1-introduction.html; consultada el 2026-12-25).
+- Ecma International, norma ECMA-376 Office Open XML. Qué respalda: especificación del formato DOCX. (verificada: https://ecma-international.org/publications-and-standards/standards/ecma-376/; consultada el 2026-12-25).
+- W3C, especificación EPUB. Qué respalda: requisitos del formato digital de destino. (verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25).
+- W3C, Web Content Accessibility Guidelines. Qué respalda: principios de accesibilidad. (verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
+- Documentación oficial de cada programa candidato. Qué respalda: funciones, licencias y formatos; cambian y requieren fecha de consulta. (sin confirmar: es una remisión genérica, no una fuente concreta).
 
 ## Conexiones y siguiente paso
 

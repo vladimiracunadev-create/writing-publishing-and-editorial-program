@@ -397,11 +397,11 @@ Si la obra sigue protegida, escribir una continuación con sus personajes puede 
 
 ## Fuentes
 
-- Linda Hutcheon, «A Theory of Parody» (1985). Qué respalda: la parodia como repetición con distancia crítica, no siempre burlesca. (sugerida, no consultada en esta versión)
-- Gérard Genette, «Palimpsestos: la literatura en segundo grado» (1982). Qué respalda: las distinciones entre parodia, pastiche y otras transformaciones. (sugerida, no consultada en esta versión)
-- Vladímir Propp, «Morfología del cuento» (1928). Qué respalda: las funciones recurrentes del cuento maravilloso. (sugerida, no consultada en esta versión)
-- Raymond Queneau, «Ejercicios de estilo» (1947). Qué respalda: la práctica de contar un mismo suceso en muchas maneras. (sugerida, no consultada en esta versión)
-- Organización Mundial de la Propiedad Intelectual (OMPI), Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Qué respalda: el marco general de protección, las citas y los plazos mínimos. (oficial)
+- Linda Hutcheon, «A Theory of Parody» (1985). Qué respalda: se remite a ella para la parodia como repetición con distancia crítica, no siempre burlesca; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb34918842r; consultada el 2026-12-25; contenido no consultado).
+- Gérard Genette, «Palimpsestos: la literatura en segundo grado» (1982). Qué respalda: se remite a ella para las distinciones entre parodia, pastiche y otras transformaciones; la ficha abierta es del original francés, *Palimpsestes* (1982), y el contenido no se comprobó (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb346838476; consultada el 2026-12-25; contenido no consultado).
+- Vladímir Propp, «Morfología del cuento» (1928). Qué respalda: se remite a ella para las funciones recurrentes del cuento maravilloso; la ficha abierta es del texto en francés, *Morphologie du conte*, y el contenido no se comprobó (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37402655f; consultada el 2026-12-25; contenido no consultado).
+- Raymond Queneau, «Ejercicios de estilo» (1947). Qué respalda: se remite a ella para la práctica de contar un mismo suceso de muchas maneras; la ficha abierta es del libro en su traducción alemana, *Stilübungen*, y el contenido no se comprobó (ficha confirmada: https://d-nb.info/982312210; consultada el 2026-12-25; contenido no consultado).
+- Organización Mundial de la Propiedad Intelectual (OMPI), Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Qué respalda: el marco general de protección, las citas y los plazos mínimos (oficial; verificada: https://www.wipo.int/wipolex/en/text/283698; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

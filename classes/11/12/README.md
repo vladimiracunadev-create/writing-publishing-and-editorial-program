@@ -411,10 +411,10 @@ Sobre derechos, guarda respaldo para tu archivo y cita con brevedad; capturar no
 
 ## Fuentes
 
-- Craig Silverman (ed.), *Verification Handbook*, European Journalism Centre. Qué respalda: procedimientos de verificación de imágenes y contenidos (sugerida, no consultada en esta versión).
-- International Fact-Checking Network, Instituto Poynter, código de principios. Qué respalda: imparcialidad, transparencia de fuentes y correcciones (sugerida, no consultada en esta versión).
-- Bill Kovach y Tom Rosenstiel, *The Elements of Journalism*. Qué respalda: la disciplina de verificación como núcleo del oficio (sugerida, no consultada en esta versión).
-- Claire Wardle y Hossein Derakhshan, *Information Disorder*, Consejo de Europa, 2017. Qué respalda: distinguir error, engaño y uso dañino de información (sugerida, no consultada en esta versión).
+- Craig Silverman (ed.), *Verification Handbook*, European Journalism Centre. Qué respalda: un manual de Craig Silverman (ed.) sobre cómo verificar información, fotos y videos aportados por el público (verificada: https://verificationhandbook.com/; consultada el 2026-12-25).
+- International Fact-Checking Network, Instituto Poynter, código de principios. Qué respalda: imparcialidad, transparencia de fuentes y correcciones (verificada: https://ifcncodeofprinciples.poynter.org/the-commitments; consultada el 2026-12-25).
+- Bill Kovach y Tom Rosenstiel, *The Elements of Journalism*. Qué respalda: se remite a ella para la disciplina de verificación como núcleo del oficio; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb38807748g; consultada el 2026-12-25; contenido no consultado).
+- Claire Wardle y Hossein Derakhshan, *Information Disorder*, Consejo de Europa, 2017. Qué respalda: la distinción entre información errónea, desinformación e información dañina (*mis-*, *dis-* y *mal-information*) (verificada: https://rm.coe.int/information-disorder-toward-an-interdisciplinary-framework-for-researc/168076277c; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

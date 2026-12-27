@@ -392,11 +392,11 @@ No es necesariamente un fallo. En narrativa, a veces basta con una sonrisa inter
 
 ## Fuentes
 
-- Henri Bergson, «La risa: ensayo sobre la significación de lo cómico» (1900). Qué respalda: la relación entre distancia emocional y percepción de lo cómico. (sugerida, no consultada en esta versión)
-- Wayne C. Booth, «La retórica de la ficción» (1961). Qué respalda: el papel de la voz narrativa, la distancia y el narrador poco fiable. (sugerida, no consultada en esta versión)
-- E. M. Forster, «Aspectos de la novela» (1927). Qué respalda: la construcción de personajes en la novela. (sugerida, no consultada en esta versión)
-- David Lodge, «El arte de la ficción» (1992). Qué respalda: comentarios sobre técnicas narrativas, incluida la comedia. (sugerida, no consultada en esta versión)
-- Mijaíl Bajtín, «La cultura popular en la Edad Media y el Renacimiento: el contexto de François Rabelais». Qué respalda: la risa como forma de mirar el mundo dentro de la literatura. (sugerida, no consultada en esta versión)
+- Henri Bergson, «La risa: ensayo sobre la significación de lo cómico» (1900). Qué respalda: la relación entre distancia emocional y percepción de lo cómico (verificada: https://www.gutenberg.org/cache/epub/4352/pg4352.txt; consultada el 2026-12-25).
+- Wayne C. Booth, «La retórica de la ficción» (1961). Qué respalda: se remite a ella para el papel de la voz narrativa, la distancia y el narrador poco fiable; la ficha abierta es del original inglés, *The Rhetoric of Fiction*, y el contenido no se comprobó (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb329287443; consultada el 2026-12-25; contenido no consultado).
+- E. M. Forster, «Aspectos de la novela» (1927). Qué respalda: se remite a ella para la construcción de personajes en la novela; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb36200048j; consultada el 2026-12-25; contenido no consultado).
+- David Lodge, «El arte de la ficción» (1992). Qué respalda: se remite a ella para comentarios sobre técnicas narrativas, incluida la comedia; la ficha abierta es de la traducción alemana y el contenido no se comprobó (ficha confirmada: https://d-nb.info/956366988; consultada el 2026-12-25; contenido no consultado).
+- Mijaíl Bajtín, «La cultura popular en la Edad Media y el Renacimiento: el contexto de François Rabelais». Qué respalda: se remite a ella para la risa como forma de mirar el mundo dentro de la literatura; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37038696d; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

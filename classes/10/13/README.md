@@ -433,11 +433,11 @@ Pregunta qué hace esa pieza que ninguna otra hace. Si tiene una buena respuesta
 
 ## Fuentes
 
-- Scott Norton, *Developmental Editing*, 2009. Qué respalda: el trabajo editorial sobre estructura y promesa antes de la frase (sugerida, no consultada en esta versión).
-- Renni Browne y Dave King, *Self-Editing for Fiction Writers*, 1993. Qué respalda: la detección de explicaciones y repeticiones (sugerida, no consultada en esta versión).
-- John Vorhaus, *The Comic Toolbox*, 1994. Qué respalda: herramientas para revisar material cómico (sugerida, no consultada en esta versión).
-- José Martínez de Sousa, *Manual de estilo de la lengua española*. Qué respalda: la coherencia de criterios de corrección en una obra (sugerida, no consultada en esta versión).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Qué respalda: la norma frente a la que se distinguen los desvíos deliberados (oficial).
+- Scott Norton, *Developmental Editing*, 2009. Qué respalda: se remite a ella para el trabajo editorial sobre estructura y promesa antes de la frase; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42057541f; consultada el 2026-12-25; contenido no consultado).
+- Renni Browne y Dave King, *Self-Editing for Fiction Writers*, 1993. Qué respalda: se remite a ella para la detección de explicaciones y repeticiones; no comprobado en la obra (ficha confirmada: https://archive.org/details/selfeditingforfi0000brow; consultada el 2026-12-25; contenido no consultado).
+- John Vorhaus, *The Comic Toolbox*, 1994. Qué respalda: se remite a ella para herramientas para revisar material cómico; no comprobado en la obra (ficha confirmada: https://d-nb.info/1246959496; consultada el 2026-12-25; contenido no consultado).
+- José Martínez de Sousa, *Manual de estilo de la lengua española*. Qué respalda: se remite a ella para la coherencia de criterios de corrección en una obra; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb456316790; consultada el 2026-12-25; contenido no consultado).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Qué respalda: se remite a ella para la norma frente a la que se distinguen los desvíos deliberados; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

@@ -449,11 +449,11 @@ Sí, si es corta y la adaptas a cada libro: numeración, títulos, unidades, men
 
 ## Fuentes
 
-- *The Chicago Manual of Style*, University of Chicago Press: respalda criterios sobre tablas, figuras y pies. (sugerida, no consultada en esta versión)
-- José Martínez de Sousa, *Manual de estilo de la lengua española*, Trea: respalda criterios de presentación en español. (sugerida, no consultada en esta versión)
-- W3C, *Web Content Accessibility Guidelines (WCAG)*: respalda el texto alternativo, encabezados de tabla y uso del color. (sugerida, no consultada en esta versión)
-- Edward Tufte, *The Visual Display of Quantitative Information*, Graphics Press: respalda la atención a la honestidad de gráficos. (sugerida, no consultada en esta versión)
-- Real Academia Española y ASALE, *Ortografía de la lengua española*, Espasa, 2010: respalda símbolos y puntuación de listas. (sugerida, no consultada en esta versión)
+- *The Chicago Manual of Style*, University of Chicago Press: respalda criterios sobre tablas, figuras y pies. (verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-25)
+- José Martínez de Sousa, *Manual de estilo de la lengua española*, Trea: respalda criterios de presentación en español. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb456316790; consultada el 2026-12-25; contenido no consultado)
+- W3C, *Web Content Accessibility Guidelines (WCAG)*: respalda el texto alternativo, encabezados de tabla y uso del color. (verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25)
+- Edward Tufte, *The Visual Display of Quantitative Information*, Graphics Press: respalda la atención a la honestidad de gráficos. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb48507876k; consultada el 2026-12-25; contenido no consultado)
+- Real Academia Española y ASALE, *Ortografía de la lengua española*, Espasa, 2010: respalda símbolos y puntuación de listas. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

@@ -441,11 +441,11 @@ Las coincidencias ocurren. Si recuerdas haberla leído, pregúntate si la estás
 
 ## Fuentes
 
-- I. A. Richards, *The Philosophy of Rhetoric*, 1936. Respalda los términos tenor y vehículo (sugerida, no consultada en esta versión).
-- George Lakoff y Mark Johnson, *Metáforas de la vida cotidiana*, Cátedra. Respalda la idea de metáforas que organizan el habla corriente (sugerida, no consultada en esta versión).
-- Helena Beristáin, *Diccionario de retórica y poética*, Porrúa. Respalda las definiciones de metáfora, símil, metonimia, alegoría y catacresis (sugerida, no consultada en esta versión).
-- Octavio Paz, *El arco y la lira*, Fondo de Cultura Económica. Respalda la reflexión sobre la imagen poética (sugerida, no consultada en esta versión).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, edición vigente. Respalda la comprobación de significados (oficial).
+- I. A. Richards, *The Philosophy of Rhetoric*, 1936. Qué respalda: se remite a ella para los términos tenor y vehículo; no comprobado en la obra (ficha confirmada: https://openlibrary.org/works/OL4786805W; consultada el 2026-12-25; contenido no consultado).
+- George Lakoff y Mark Johnson, *Metáforas de la vida cotidiana*, Cátedra. Qué respalda: se remite a ella para la idea de metáforas que organizan el habla corriente; no comprobado en la obra (ficha confirmada: https://openlibrary.org/works/OL34801069W; consultada el 2026-12-25; contenido no consultado).
+- Helena Beristáin, *Diccionario de retórica y poética*, Porrúa. Qué respalda: se remite a ella para las definiciones de metáfora, símil, metonimia, alegoría y catacresis; no comprobado en la obra (ficha confirmada: https://openlibrary.org/works/OL1636892W; consultada el 2026-12-25; contenido no consultado).
+- Octavio Paz, *El arco y la lira*, Fondo de Cultura Económica. Qué respalda: se remite a ella para la reflexión sobre la imagen poética; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37319827g; consultada el 2026-12-25; contenido no consultado).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*, edición vigente. Qué respalda: la consulta de significados en el diccionario en línea (oficial; verificada: https://dle.rae.es/poema; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

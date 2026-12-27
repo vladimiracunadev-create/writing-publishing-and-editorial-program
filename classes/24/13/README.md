@@ -22,7 +22,7 @@ En la clase anterior preparaste un manuscrito para que una aplicación de escrit
 
 El caso conductor es ficticio. Lucía Ferrer autopublica novelas cortas de misterio. Su nueva obra, «El inventario de la señora Bru», tiene treinta capítulos breves, varios mensajes de teléfono incrustados en la narración, dos listas de objetos y una carta manuscrita que ella imagina reproducida con letra de puño. Ha visto en libros de otros autores un interior muy cuidado y le han dicho que Vellum lo consigue casi sin esfuerzo. Su ordenador, sin embargo, no es necesariamente el que la aplicación necesita.
 
-Vellum se toma aquí como representante de una familia: aplicaciones de maquetación guiada con estilos predefinidos, vista previa por dispositivo y exportación directa a libro digital y a archivo de imprenta. Históricamente se ha ofrecido para los ordenadores de Apple, pero la plataforma, el precio y la forma de licencia cambian y no se consultaron para esta versión. Antes de contar con él, revisa la documentación oficial y anota la fecha de consulta.
+Vellum se toma aquí como representante de una familia: aplicaciones de maquetación guiada con estilos predefinidos, vista previa por dispositivo y exportación directa a libro digital y a archivo de imprenta. El sitio oficial, consultado el 2026-12-25, lo ofrece solo para Mac, con macOS 14 o posterior; la plataforma, el precio y la forma de licencia pueden cambiar. Antes de contar con él, revisa la documentación oficial y anota la fecha de consulta.
 
 Vas a producir un interior maquetado, su vista previa en papel y en lector, y un documento `cuatro-decisiones.md` en el que comparas cuatro decisiones de estilo con sus pruebas. Si no tienes acceso a Vellum, puedes hacer el taller completo con otra herramienta guiada; lo que se evalúa es tu juicio.
 
@@ -397,11 +397,11 @@ En accesibilidad, usa listas, encabezados y citas reales, ofrece texto alternati
 
 ## Fuentes
 
-- Documentación oficial de Vellum. Respalda plataforma, funciones de exportación y condiciones. (sugerida, no consultada en esta versión)
-- Robert Bringhurst, The Elements of Typographic Style. Respalda longitud de línea, interlínea y composición de la página. (sugerida, no consultada en esta versión)
-- Jost Hochuli, El detalle en la tipografía. Respalda el cuidado de letra, palabra, línea y columna. (sugerida, no consultada en esta versión)
-- W3C, EPUB 3.3. Respalda el carácter reajustable y la estructura del libro digital. (oficial)
-- W3C, Web Content Accessibility Guidelines (WCAG) 2.2. Respalda criterios sobre texto alternativo y uso del color. (oficial)
+- Documentación oficial de Vellum. Respalda plataforma, funciones de exportación y condiciones. (verificada: https://vellum.pub/ , https://help.vellum.pub/; consultada el 2026-12-25; el precio no se comprobó).
+- Robert Bringhurst, The Elements of Typographic Style. Respalda longitud de línea, interlínea y composición de la página. (ficha confirmada: https://lccn.loc.gov/2004053913; consultada el 2026-12-25; contenido no consultado).
+- Jost Hochuli, El detalle en la tipografía. Respalda el cuidado de letra, palabra, línea y columna. (ficha confirmada: https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=idn%3D993107346&recordSchema=oai_dc; consultada el 2026-12-25; contenido no consultado; registro de la edición inglesa, Detail in Typography, Hyphen Press, 2008).
+- W3C, EPUB 3.3. Respalda el carácter reajustable y la estructura del libro digital. (oficial; verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25).
+- W3C, Web Content Accessibility Guidelines (WCAG) 2.2. Respalda criterios sobre texto alternativo y uso del color. (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

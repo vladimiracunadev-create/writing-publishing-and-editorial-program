@@ -383,11 +383,11 @@ Es posible que dos personas lleguen a la misma ocurrencia, sobre todo si parte d
 
 ## Fuentes
 
-- Sigmund Freud, «El chiste y su relación con lo inconsciente» (1905). Qué respalda: el análisis de técnicas del chiste, como el doble sentido y la condensación. (sugerida, no consultada en esta versión)
-- Victor Raskin, «Semantic Mechanisms of Humor» (1985). Qué respalda: la idea de dos marcos de lectura compatibles con un texto y el paso de uno a otro. (sugerida, no consultada en esta versión)
-- Arthur Koestler, «The Act of Creation» (1964). Qué respalda: el cruce de dos marcos de referencia como base del humor. (sugerida, no consultada en esta versión)
-- Salvatore Attardo, «Linguistic Theories of Humor» (1994). Qué respalda: un panorama de las explicaciones lingüísticas de la estructura humorística. (sugerida, no consultada en esta versión)
-- Real Academia Española, «Diccionario de la lengua española». Qué respalda: las acepciones y locuciones con las que se juega. (oficial)
+- Sigmund Freud, «El chiste y su relación con lo inconsciente» (1905). Qué respalda: se remite a ella para el análisis de técnicas del chiste, como el doble sentido y la condensación; no comprobado en la obra (ficha confirmada: https://d-nb.info/1038285941; consultada el 2026-12-25; contenido no consultado).
+- Victor Raskin, «Semantic Mechanisms of Humor» (1985). Qué respalda: se remite a ella para la idea de dos marcos de lectura compatibles con un texto y el paso de uno a otro; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb34820952f; consultada el 2026-12-25; contenido no consultado).
+- Arthur Koestler, «The Act of Creation» (1964). Qué respalda: se remite a ella para el cruce de dos marcos de referencia como base del humor; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb33064311g; consultada el 2026-12-25; contenido no consultado).
+- Salvatore Attardo, «Linguistic Theories of Humor» (1994). Qué respalda: se remite a ella para un panorama de las explicaciones lingüísticas de la estructura humorística; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb500130595; consultada el 2026-12-25; contenido no consultado).
+- Real Academia Española, «Diccionario de la lengua española». Qué respalda: la consulta de acepciones y locuciones en el diccionario en línea (oficial; verificada: https://dle.rae.es/humor; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

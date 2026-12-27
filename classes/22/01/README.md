@@ -417,12 +417,12 @@ Sobre la accesibilidad: un plan de trabajo debe admitir ritmos distintos. Quien 
 
 ## Fuentes
 
-- Organización Mundial de la Propiedad Intelectual (OMPI), Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Respalda el marco general de la autoría y sus derechos (oficial).
-- Legislación nacional de propiedad intelectual, seguridad social y tributación del país del autor. Respalda qué efectos tiene la condición de autor en cada lugar (oficial).
-- Society of Authors, guías para autores. Orientación sobre práctica profesional en el ámbito británico (sugerida, no consultada en esta versión).
-- Authors Guild, materiales para autores. Orientación sobre contratos y gestión de la carrera en Estados Unidos (sugerida, no consultada en esta versión).
-- Lewis Hyde, The Gift: Creativity and the Artist in the Modern World. Lectura crítica sobre creación y economía (sugerida, no consultada en esta versión).
-- Centro Regional para el Fomento del Libro en América Latina y el Caribe (CERLALC), estudios sobre el sector. Contexto regional del libro y la creación (sugerida, no consultada en esta versión).
+- Organización Mundial de la Propiedad Intelectual (OMPI), Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Respalda el marco general de la autoría y sus derechos. (oficial; verificada: https://www.wipo.int/treaties/en/ip/berne/summary_berne.html; consultada el 2026-12-25)
+- Legislación nacional de propiedad intelectual, seguridad social y tributación del país del autor. Respalda qué efectos tiene la condición de autor en cada lugar. (sin confirmar)
+- Society of Authors, guías para autores. Orientación sobre práctica profesional en el ámbito británico. (sin confirmar)
+- Authors Guild, materiales para autores. Orientación sobre contratos y gestión de la carrera en Estados Unidos. (sin confirmar)
+- Lewis Hyde, The Gift: Creativity and the Artist in the Modern World. Lectura crítica sobre creación y economía. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb36613402z; consultada el 2026-12-25; contenido no consultado)
+- Centro Regional para el Fomento del Libro en América Latina y el Caribe (CERLALC), estudios sobre el sector. Contexto regional del libro y la creación. (ficha confirmada: https://cerlalc.org/todas-publicaciones/; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

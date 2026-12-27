@@ -24,7 +24,7 @@ El caso conductor es inventado. Tomás Ríos va a publicar «Cuentos del muelle�
 
 Vas a producir `auditoria-prepublicacion.md`: una lista de verificación completada, con la evidencia de cada comprobación, los hallazgos, su resolución y una firma con fecha.
 
-Las políticas de las plataformas cambian y no se consultaron para esta versión. Cuando la auditoría pida comprobarlas, léelas en la fuente oficial y anota la fecha.
+Las políticas de las plataformas cambian y no se reproducen en esta clase. Cuando la auditoría pida comprobarlas, léelas en la fuente oficial y anota la fecha.
 
 ## Resultados de aprendizaje
 
@@ -423,7 +423,7 @@ Rúbrica:
 
 ## Límites
 
-La auditoría no sustituye una corrección profesional, una revisión legal ni la prueba física. No cubre los requisitos específicos vigentes de cada plataforma, que cambian y no se consultaron para esta versión. No garantiza ausencia de errores.
+La auditoría no sustituye una corrección profesional, una revisión legal ni la prueba física. No cubre los requisitos específicos vigentes de cada plataforma, que cambian y no se reproducen en esta clase. No garantiza ausencia de errores.
 
 Las exigencias varían según el género, el país y el público: un libro infantil puede tener normas de seguridad del producto, uno de salud pide verificación experta. Lo jurídico depende de la ley aplicable; no es asesoría legal. Si usas inteligencia artificial para buscar erratas o armar la lista, revisa lo que propone, no subas material ajeno sin permiso y decláralo con la plantilla de uso de IA. La ética aquí consiste en no publicar lo que sabes que puede dañar o engañar.
 
@@ -441,12 +441,12 @@ En parte: validadores, búsqueda de restos, comprobación de enlaces. El juicio 
 
 ## Fuentes
 
-- W3C, especificación EPUB y validador EPUBCheck. Qué respalda: validez técnica de publicaciones EPUB. (sugerida, no consultada en esta versión)
-- W3C, EPUB Accessibility y Web Content Accessibility Guidelines. Qué respalda: criterios de accesibilidad. (sugerida, no consultada en esta versión)
-- ISO, familia PDF/X (ISO 15930). Qué respalda: requisitos de archivos PDF para intercambio en impresión. (sugerida, no consultada en esta versión)
-- Atul Gawande, The Checklist Manifesto. Qué respalda: el uso de listas de verificación en tareas complejas. (sugerida, no consultada en esta versión)
-- Organización Mundial de la Propiedad Intelectual (OMPI), materiales sobre derecho de autor. Qué respalda: nociones generales de autorización y licencias. (sugerida, no consultada en esta versión)
-- Páginas de requisitos de cada plataforma e impresor. Qué respalda: especificaciones y políticas; cambian y requieren fecha. (sugerida, no consultada en esta versión)
+- W3C, especificación EPUB y validador EPUBCheck. Qué respalda: validez técnica de publicaciones EPUB. (verificada: https://www.w3.org/TR/epub-33/ , https://www.w3.org/publishing/epubcheck/; consultada el 2026-12-25).
+- W3C, EPUB Accessibility y Web Content Accessibility Guidelines. Qué respalda: criterios de accesibilidad. (verificada: https://www.w3.org/TR/epub-a11y-11/ , https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
+- ISO, familia PDF/X (ISO 15930). Qué respalda: requisitos de archivos PDF para intercambio en impresión. (ficha confirmada: https://committee.iso.org/standard/55843.html , https://committee.iso.org/committee/52214/x/catalogue/p/1/u/0/w/0/d/0; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- Atul Gawande, The Checklist Manifesto. Qué respalda: el uso de listas de verificación en tareas complejas. (ficha confirmada: https://lccn.loc.gov/2009046888; consultada el 2026-12-25; contenido no consultado).
+- Organización Mundial de la Propiedad Intelectual (OMPI), materiales sobre derecho de autor. Qué respalda: nociones generales de autorización y licencias. (verificada: https://www.wipo.int/en/web/copyright/faq-copyright; consultada el 2026-12-25).
+- Páginas de requisitos de cada plataforma e impresor. Qué respalda: especificaciones y políticas; cambian y requieren fecha. (sin confirmar: es una remisión genérica, no una fuente concreta).
 
 ## Conexiones y siguiente paso
 

@@ -396,11 +396,11 @@ Sobre accesibilidad: en la prueba puedes detectar texto demasiado pequeño, poco
 
 ## Fuentes
 
-- José Martínez de Sousa, *Manual de edición y autoedición*. Qué respalda: descripción general de pruebas, imposición y producción (sugerida, no consultada en esta versión).
-- José Martínez de Sousa, *Ortografía y ortotipografía del español actual*. Qué respalda: criterios ortotipográficos aplicables a cabeceras, folios y preliminares (sugerida, no consultada en esta versión).
-- ISO 15930, tecnología gráfica, PDF/X. Qué respalda: existencia de una familia de normas de PDF para intercambio hacia imprenta (oficial).
-- ISO 12647, control del proceso de impresión. Qué respalda: que la reproducción del color en impresión se controla con normas específicas (sugerida, no consultada en esta versión).
-- ISO 5776, símbolos para la corrección de pruebas. Qué respalda: la normalización de marcas de corrección (sugerida, no consultada en esta versión).
+- José Martínez de Sousa, *Manual de edición y autoedición*. Qué respalda: descripción general de pruebas, imposición y producción. (ficha confirmada: https://www.goodreads.com/book/show/2998903; consultada el 2026-12-25; contenido no consultado)
+- José Martínez de Sousa, *Ortografía y ortotipografía del español actual*. Qué respalda: criterios ortotipográficos aplicables a cabeceras, folios y preliminares. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb45631720m; consultada el 2026-12-25; contenido no consultado)
+- ISO 15930, tecnología gráfica, PDF/X. Qué respalda: existencia de una familia de normas de PDF para intercambio hacia imprenta. (oficial; ficha confirmada: https://doi.org/10.3403/bsiso15930; consultada el 2026-12-25; contenido no consultado)
+- ISO 12647, control del proceso de impresión. Qué respalda: que la reproducción del color en impresión se controla con normas específicas. (ficha confirmada: https://d-nb.info/1164533800; consultada el 2026-12-25; contenido no consultado)
+- ISO 5776, símbolos para la corrección de pruebas. Qué respalda: la normalización de marcas de corrección. (sin confirmar)
 
 ## Conexiones y siguiente paso
 

@@ -401,11 +401,11 @@ No. Puede limitarse a hacer visible el problema. Si quieres proponer, suele conv
 
 ## Fuentes
 
-- Jonathan Swift, «Una modesta proposición» (1729). Qué respalda: la forma de la propuesta disparatada defendida con lógica. (sugerida, no consultada en esta versión)
-- Northrop Frye, «Anatomía de la crítica» (1957). Qué respalda: la relación de la sátira con la ironía y con una norma moral. (sugerida, no consultada en esta versión)
-- Mijaíl Bajtín, «La cultura popular en la Edad Media y el Renacimiento: el contexto de François Rabelais». Qué respalda: la risa frente a la autoridad en la cultura del carnaval. (sugerida, no consultada en esta versión)
-- Dustin Griffin, «Satire: A Critical Reintroduction» (1994). Qué respalda: una visión de la sátira como indagación y provocación, no solo como corrección. (sugerida, no consultada en esta versión)
-- Naciones Unidas, «Pacto Internacional de Derechos Civiles y Políticos», artículo 19. Qué respalda: el reconocimiento de la libertad de expresión y la posibilidad de restricciones legales, incluida la protección de la reputación ajena. (oficial)
+- Jonathan Swift, «Una modesta proposición» (1729). Qué respalda: la forma de la propuesta disparatada defendida con lógica (verificada: https://www.gutenberg.org/cache/epub/1080/pg1080.txt; consultada el 2026-12-25).
+- Northrop Frye, «Anatomía de la crítica» (1957). Qué respalda: se remite a ella para la relación de la sátira con la ironía y con una norma moral; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb33017187v; consultada el 2026-12-25; contenido no consultado).
+- Mijaíl Bajtín, «La cultura popular en la Edad Media y el Renacimiento: el contexto de François Rabelais». Qué respalda: se remite a ella para la risa frente a la autoridad en la cultura del carnaval; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37038696d; consultada el 2026-12-25; contenido no consultado).
+- Dustin Griffin, «Satire: A Critical Reintroduction» (1994). Qué respalda: se remite a ella para una visión de la sátira como indagación y provocación, no solo como corrección; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb374389095; consultada el 2026-12-25; contenido no consultado).
+- Naciones Unidas, «Pacto Internacional de Derechos Civiles y Políticos», artículo 19. Qué respalda: el reconocimiento de la libertad de expresión y la posibilidad de restricciones legales, incluida la protección de la reputación ajena (oficial; verificada: https://es.wikisource.org/wiki/Pacto_Internacional_de_Derechos_Civiles_y_Pol%C3%ADticos; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

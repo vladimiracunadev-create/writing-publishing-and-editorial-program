@@ -424,11 +424,11 @@ En lo ético, no ocultes exclusiones para que un proyecto parezca viable ni pres
 
 ## Fuentes
 
-- Thomas Woll, *Publishing for Profit*, Chicago Review Press. Qué respalda: uso de costes y escenarios en decisiones de una editorial (sugerida, no consultada en esta versión).
-- Giles Clark y Angus Phillips, *Inside Book Publishing*, Routledge. Qué respalda: relación entre producción, tirada y economía del libro (sugerida, no consultada en esta versión).
-- Adrian Bullock, *Book Production*, Routledge. Qué respalda: partidas de fabricación y estimación de costes (sugerida, no consultada en esta versión).
-- Kaj Johansson, Peter Lundberg y Robert Ryberg, *A Guide to Graphic Print Production*, Wiley. Qué respalda: procesos que originan cada partida (sugerida, no consultada en esta versión).
-- ISO 216, formatos de papel de escritura e impresos, series A y B. Qué respalda: existencia de tamaños normalizados de hoja final (sugerida, no consultada en esta versión).
+- Thomas Woll, *Publishing for Profit*, Chicago Review Press. Qué respalda: uso de costes y escenarios en decisiones de una editorial (ficha confirmada: https://lccn.loc.gov/2003270597; consultada el 2026-12-25; contenido no consultado).
+- Giles Clark y Angus Phillips, *Inside Book Publishing*, Routledge. Qué respalda: relación entre producción, tirada y economía del libro (ficha confirmada: https://lccn.loc.gov/2013047921; consultada el 2026-12-25; contenido no consultado).
+- Adrian Bullock, *Book Production*, Routledge. Qué respalda: partidas de fabricación y estimación de costes (ficha confirmada: https://lccn.loc.gov/2011050219; consultada el 2026-12-25; contenido no consultado).
+- Kaj Johansson, Peter Lundberg y Robert Ryberg, *A Guide to Graphic Print Production*, Wiley. Qué respalda: procesos que originan cada partida (ficha confirmada: https://lccn.loc.gov/2013474412; consultada el 2026-12-25; contenido no consultado).
+- ISO 216, formatos de papel de escritura e impresos, series A y B. Qué respalda: existencia de tamaños normalizados de hoja final (ficha confirmada: https://committee.iso.org/standard/36631.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
 
 ## Conexiones y siguiente paso
 

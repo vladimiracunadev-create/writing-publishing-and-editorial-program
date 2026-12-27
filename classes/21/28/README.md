@@ -420,11 +420,11 @@ Entrégalo así, explica por qué y propone qué debería cambiar para volver a 
 
 ## Fuentes
 
-- Thomas Woll, *Publishing for Profit*, Chicago Review Press. Qué respalda: presupuesto por título, punto de equilibrio y caja. (sugerida, no consultada en esta versión)
-- John B. Thompson, *Merchants of Culture*, Polity. Qué respalda: el contexto económico de las decisiones de catálogo. (sugerida, no consultada en esta versión)
-- Lynette Owen, *Selling Rights*, Routledge. Qué respalda: la planificación de derechos asociada a un título. (sugerida, no consultada en esta versión)
-- Project Management Institute, *PMBOK Guide*. Qué respalda: calendario, recursos y riesgos. (sugerida, no consultada en esta versión)
-- Organización Mundial de la Propiedad Intelectual, Convenio de Berna. Qué respalda: la base internacional de los derechos que se contratan. (oficial)
+- Thomas Woll, *Publishing for Profit*, Chicago Review Press. Qué respalda: presupuesto por título, punto de equilibrio y caja. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb423120379; consultada el 2026-12-25; contenido no consultado)
+- John B. Thompson, *Merchants of Culture*, Polity. Qué respalda: el contexto económico de las decisiones de catálogo. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42456652t; consultada el 2026-12-25; contenido no consultado)
+- Lynette Owen, *Selling Rights*, Routledge. Qué respalda: la planificación de derechos asociada a un título. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb47567789r; consultada el 2026-12-25; contenido no consultado)
+- Project Management Institute, *PMBOK Guide*. Qué respalda: calendario, recursos y riesgos. (ficha confirmada: https://d-nb.info/954615077; consultada el 2026-12-25; contenido no consultado)
+- Organización Mundial de la Propiedad Intelectual, Convenio de Berna. Qué respalda: la base internacional de los derechos que se contratan. (oficial; verificada: https://www.wipo.int/treaties/en/ip/berne/summary_berne.html; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

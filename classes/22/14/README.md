@@ -395,11 +395,11 @@ Las condiciones de tiendas y redes cambian; verifica su vigencia. Sobre IA: no g
 
 ## Fuentes
 
-- Federal Trade Commission (Estados Unidos), *Guides Concerning the Use of Endorsements and Testimonials in Advertising*, 16 CFR Part 255. Qué respalda: la obligación de revelar vínculos materiales en opiniones y recomendaciones en su jurisdicción (oficial).
-- Directiva (UE) 2019/2161, sobre modernización de las normas de protección de los consumidores. Qué respalda: el tratamiento de reseñas falsas como práctica comercial desleal en la Unión Europea (oficial).
-- Condiciones sobre opiniones de clientes de las tiendas donde se venda el libro. Qué respalda: quién puede opinar y qué incentivos se prohíben (oficial).
-- Código Internacional de la Cámara de Comercio Internacional sobre publicidad y comunicación comercial. Qué respalda: que la comunicación comercial debe identificarse como tal (sugerida, no consultada en esta versión).
-- John Updike, prólogo de *Picked-Up Pieces*, con sus reglas para reseñar. Qué respalda: una reflexión de oficio sobre la reseña justa (sugerida, no consultada en esta versión).
+- Federal Trade Commission (Estados Unidos), *Guides Concerning the Use of Endorsements and Testimonials in Advertising*, 16 CFR Part 255. Qué respalda: la obligación de revelar vínculos materiales en opiniones y recomendaciones en su jurisdicción. (oficial; verificada: https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-255; consultada el 2026-12-25)
+- Directiva (UE) 2019/2161, sobre modernización de las normas de protección de los consumidores. Qué respalda: el tratamiento de reseñas falsas como práctica comercial desleal en la Unión Europea. (oficial; verificada: https://www.legislation.gov.uk/eudr/2019/2161; consultada el 2026-12-25)
+- Condiciones sobre opiniones de clientes de las tiendas donde se venda el libro (por ejemplo, las *Community Guidelines* de Amazon). Qué respalda: quién puede opinar y qué incentivos se prohíben. (oficial; verificada: https://www.amazon.com/gp/help/customer/display.html?nodeId=GLHXEX85MENUE4XF; consultada el 2026-12-25)
+- Código Internacional de la Cámara de Comercio Internacional sobre publicidad y comunicación comercial. Qué respalda: que la comunicación comercial debe identificarse como tal. (ficha confirmada: https://iccwbo.org/business-solutions/the-icc-advertising-and-marketing-communications-code/; consultada el 2026-12-25; contenido no consultado)
+- John Updike, prólogo de *Picked-Up Pieces*, con sus reglas para reseñar. Qué respalda: una reflexión de oficio sobre la reseña justa. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb354426074; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

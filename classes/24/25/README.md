@@ -430,11 +430,11 @@ Los plazos de cada proveedor y las funciones de cada herramienta cambian y se ve
 
 ## Fuentes
 
-- Documentación oficial de Trello: respalda el modelo de tableros, listas y tarjetas (oficial).
-- Documentación oficial de Airtable: respalda el modelo de bases, tablas, relaciones y vistas (oficial).
-- Documentación oficial de Notion: respalda el modelo de páginas y bases de datos (oficial).
-- Project Management Institute, A Guide to the Project Management Body of Knowledge: respalda las nociones de entregable, dependencia y camino crítico (sugerida, no consultada en esta versión).
-- David J. Anderson, Kanban: respalda el tablero por etapas y los límites de trabajo en curso (sugerida, no consultada en esta versión).
+- Documentación oficial de Trello: respalda el modelo de tableros, listas y tarjetas (oficial; verificada: https://trello.com/guide/trello-101; consultada el 2026-12-25).
+- Documentación oficial de Airtable: respalda el modelo de bases, tablas, relaciones y vistas (oficial; verificada: https://support.airtable.com/articles/1747995963-introduction-to-airtable-basics , https://support.airtable.com/articles/1484376934-understanding-linked-record-relationships-in-airtable , https://support.airtable.com/articles/5189551686-getting-started-with-airtable-views; consultada el 2026-12-25).
+- Documentación oficial de Notion: respalda el modelo de páginas y bases de datos (oficial; verificada: https://www.notion.com/help/what-is-a-database; consultada el 2026-12-25).
+- Project Management Institute, A Guide to the Project Management Body of Knowledge: respalda las nociones de entregable, dependencia y camino crítico (ficha confirmada: https://lccn.loc.gov/2017032505; consultada el 2026-12-25; contenido no consultado).
+- David J. Anderson, Kanban: respalda el tablero por etapas y los límites de trabajo en curso (ficha confirmada: https://archive.org/details/kanbansuccessful0000ande; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

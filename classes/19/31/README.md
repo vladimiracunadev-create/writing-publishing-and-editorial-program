@@ -436,11 +436,11 @@ En accesibilidad, pregunta al autor qué canal y formato le resultan cómodos: a
 
 ## Fuentes
 
-- Roger Fisher, William Ury y Bruce Patton, Getting to Yes (en español, Obtenga el sí). Qué respalda: la distinción entre posiciones e intereses y la búsqueda de alternativas. (sugerida, no consultada en esta versión)
-- Douglas Stone, Bruce Patton y Sheila Heen, Difficult Conversations. Qué respalda: separar intención e impacto en conversaciones tensas. (sugerida, no consultada en esta versión)
-- Carol Fisher Saller, The Subversive Copy Editor. Qué respalda: la relación entre corrector y autor. (sugerida, no consultada en esta versión)
-- The Chicago Manual of Style, capítulos sobre el proceso editorial. Qué respalda: responsabilidades de autor y corrector en la tradición anglosajona. (sugerida, no consultada en esta versión)
-- Real Academia Española y Asociación de Academias de la Lengua Española, Nueva gramática de la lengua española. Qué respalda: la impersonalidad de «haber» usada en los ejercicios. (oficial)
+- Roger Fisher, William Ury y Bruce Patton, Getting to Yes (en español, Obtenga el sí). Qué respalda: la distinción entre posiciones e intereses y la búsqueda de alternativas. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35573428k; consultada el 2026-12-25; contenido no consultado)
+- Douglas Stone, Bruce Patton y Sheila Heen, Difficult Conversations. Qué respalda: separar intención e impacto en conversaciones tensas. (ficha confirmada: https://d-nb.info/1395516235; consultada el 2026-12-25; contenido no consultado)
+- Carol Fisher Saller, The Subversive Copy Editor. Qué respalda: la relación entre corrector y autor. (ficha confirmada: https://doi.org/10.7208/chicago/9780226240107.001.0001; consultada el 2026-12-25; contenido no consultado)
+- The Chicago Manual of Style, capítulos sobre el proceso editorial. Qué respalda: responsabilidades de autor y corrector en la tradición anglosajona. (verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-25)
+- Real Academia Española y Asociación de Academias de la Lengua Española, Nueva gramática de la lengua española. Qué respalda: la impersonalidad de «haber» usada en los ejercicios. (oficial; ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42717071c; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

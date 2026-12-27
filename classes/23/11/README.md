@@ -419,11 +419,11 @@ El servicio ofrece distribución digital; sus condiciones son distintas de las d
 
 ## Fuentes
 
-- IngramSpark, guías oficiales de archivos, precios, descuentos y devoluciones. Qué respalda: los requisitos y condiciones del servicio (oficial).
-- Ingram Content Group, información oficial sobre sus servicios de distribución. Qué respalda: la relación entre impresión y red mayorista (oficial).
-- International ISBN Agency, manual del usuario del ISBN. Qué respalda: el uso de identificadores por producto (oficial).
-- Giles Clark y Angus Phillips, *Inside Book Publishing*. Qué respalda: distribución, descuentos y devoluciones en el comercio del libro (sugerida, no consultada en esta versión).
-- Alliance of Independent Authors, guías sobre distribución impresa. Qué respalda: experiencias de autores independientes (sugerida, no consultada en esta versión).
+- IngramSpark, guías oficiales de archivos, precios, descuentos y devoluciones. Qué respalda: los requisitos y condiciones del servicio (oficial; verificada: https://www.ingramspark.com/hubfs/downloads/file-creation-guide.pdf , https://www.ingramspark.com/blog/making-your-book-returnable , https://www.ingramspark.com/blog/why-should-i-discount-my-book; consultada el 2026-12-25).
+- Ingram Content Group, información oficial sobre sus servicios de distribución. Qué respalda: la relación entre impresión y red mayorista (oficial; verificada: https://www.ingramcontent.com/publishers/distribution , https://www.ingramspark.com/how-it-works/distribute; consultada el 2026-12-25).
+- International ISBN Agency, manual del usuario del ISBN. Qué respalda: el uso de identificadores por producto (oficial; verificada: https://www.isbn-international.org/sites/default/files/ISBN%20International%20Users%20Manual%20-%207th%20edition_absolutely_final.docx; consultada el 2026-12-25).
+- Giles Clark y Angus Phillips, *Inside Book Publishing*. Qué respalda: distribución, descuentos y devoluciones en el comercio del libro (ficha confirmada: https://lccn.loc.gov/2013047921; consultada el 2026-12-25; contenido no consultado).
+- Alliance of Independent Authors, guías sobre distribución impresa. Qué respalda: experiencias de autores independientes (ficha confirmada: https://www.allianceindependentauthors.org/; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

@@ -411,11 +411,11 @@ No trata la captación de clientes a fondo ni la negociación con grandes organi
 
 ## Fuentes
 
-- Legislación civil, mercantil y de trabajo autónomo del país del lector. Qué respalda: validez del contrato de servicios, plazos de pago y condición del trabajador (sugerida, no consultada en esta versión).
-- Ley de propiedad intelectual del país del lector. Qué respalda: cesiones, licencias, obra por encargo y derechos morales (sugerida, no consultada en esta versión).
-- Convenio de Berna, OMPI. Qué respalda: el reconocimiento de derechos morales de paternidad e integridad (oficial).
-- Chartered Institute of Editing and Proofreading (Reino Unido), orientaciones para profesionales independientes. Qué respalda: buenas prácticas de presupuesto, alcance y acuerdo en servicios editoriales (sugerida, no consultada en esta versión).
-- Editorial Freelancers Association (Estados Unidos), materiales sobre tarifas y acuerdos. Qué respalda: la práctica de describir servicios y condiciones en su contexto (sugerida, no consultada en esta versión).
+- Legislación civil, mercantil y de trabajo autónomo del país del lector. Qué respalda: validez del contrato de servicios, plazos de pago y condición del trabajador. (sin confirmar)
+- Ley de propiedad intelectual del país del lector. Qué respalda: cesiones, licencias, obra por encargo y derechos morales. (sin confirmar)
+- Convenio de Berna, OMPI. Qué respalda: el reconocimiento de derechos morales de paternidad e integridad. (oficial; verificada: https://www.wipo.int/treaties/en/ip/berne/summary_berne.html; consultada el 2026-12-25)
+- Chartered Institute of Editing and Proofreading (Reino Unido), orientaciones para profesionales independientes. Qué respalda: buenas prácticas de presupuesto, alcance y acuerdo en servicios editoriales. (ficha confirmada: https://www.ciep.uk/; consultada el 2026-12-25; contenido no consultado)
+- Editorial Freelancers Association (Estados Unidos), materiales sobre tarifas y acuerdos. Qué respalda: la práctica de describir servicios y condiciones en su contexto. (ficha confirmada: https://www.the-efa.org/rates/; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

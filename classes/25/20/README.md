@@ -398,11 +398,11 @@ En lo ético, trata con honradez: no inventes ofertas de la competencia para pre
 
 ## Fuentes
 
-- Adrian Bullock, *Book Production*, Routledge. Qué respalda: especificación, petición de presupuestos y relación con proveedores (sugerida, no consultada en esta versión).
-- Marshall Lee, *Bookmaking: Editing, Design, Production*, W. W. Norton. Qué respalda: campos de una especificación de fabricación (sugerida, no consultada en esta versión).
-- Kaj Johansson, Peter Lundberg y Robert Ryberg, *A Guide to Graphic Print Production*, Wiley. Qué respalda: fases y responsabilidades de un encargo gráfico (sugerida, no consultada en esta versión).
-- Cámara de Comercio Internacional, reglas Incoterms. Qué respalda: existencia de términos normalizados sobre entrega y transporte (sugerida, no consultada en esta versión).
-- ISO 15930, PDF/X para intercambio de datos de preimpresión. Qué respalda: referencia para pedir archivos normalizados (sugerida, no consultada en esta versión).
+- Adrian Bullock, *Book Production*, Routledge. Qué respalda: especificación, petición de presupuestos y relación con proveedores (ficha confirmada: https://lccn.loc.gov/2011050219; consultada el 2026-12-25; contenido no consultado).
+- Marshall Lee, *Bookmaking: Editing, Design, Production*, W. W. Norton. Qué respalda: campos de una especificación de fabricación (ficha confirmada: https://lccn.loc.gov/2003059672; consultada el 2026-12-25; contenido no consultado).
+- Kaj Johansson, Peter Lundberg y Robert Ryberg, *A Guide to Graphic Print Production*, Wiley. Qué respalda: fases y responsabilidades de un encargo gráfico (ficha confirmada: https://lccn.loc.gov/2013474412; consultada el 2026-12-25; contenido no consultado).
+- Cámara de Comercio Internacional, reglas Incoterms. Qué respalda: existencia de términos normalizados sobre entrega y transporte (verificada: https://iccwbo.org/business-solutions/incoterms-rules/; consultada el 2026-12-25).
+- ISO 15930, PDF/X para intercambio de datos de preimpresión. Qué respalda: referencia para pedir archivos normalizados (ficha confirmada: https://committee.iso.org/standard/55843.html , https://committee.iso.org/committee/52214/x/catalogue/p/1/u/0/w/0/d/0; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
 
 ## Conexiones y siguiente paso
 

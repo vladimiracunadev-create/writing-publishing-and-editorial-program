@@ -437,12 +437,12 @@ Suele poder cargarse un archivo nuevo, que pasa por revisión. Los ejemplares ve
 
 ## Fuentes
 
-- Kindle Direct Publishing, ayuda oficial sobre libros de tapa blanda: tamaños de corte, márgenes, sangrado y cubierta. Qué respalda: requisitos y calculadora de esa plataforma (oficial).
-- IngramSpark, guía oficial de creación de archivos. Qué respalda: requisitos de interior y cubierta para su impresión bajo demanda (oficial).
-- Robert Bringhurst, *The Elements of Typographic Style*. Qué respalda: principios de caja, márgenes y lectura (sugerida, no consultada en esta versión).
-- Jorge de Buen Unna, *Manual de diseño editorial*. Qué respalda: partes del libro, retícula y composición en español (sugerida, no consultada en esta versión).
-- ISO, familia de normas ISO 15930, PDF/X. Qué respalda: el intercambio de archivos para impresión (sugerida, no consultada en esta versión).
-- Agencia Internacional del ISBN, manual del usuario. Qué respalda: identificador distinto por formato (oficial).
+- Kindle Direct Publishing, ayuda oficial sobre libros de tapa blanda: tamaños de corte, márgenes, sangrado y cubierta. Qué respalda: requisitos y calculadora de esa plataforma (oficial; verificada: https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6 , https://kdp.amazon.com/en_US/help/topic/G201953020 , https://kdp.amazon.com/en_US/help/topic/G201834340; consultada el 2026-12-25).
+- IngramSpark, guía oficial de creación de archivos. Qué respalda: requisitos de interior y cubierta para su impresión bajo demanda (oficial; verificada: https://www.ingramspark.com/hubfs/downloads/file-creation-guide.pdf; consultada el 2026-12-25).
+- Robert Bringhurst, *The Elements of Typographic Style*. Qué respalda: principios de caja, márgenes y lectura (ficha confirmada: https://lccn.loc.gov/2004053913; consultada el 2026-12-25; contenido no consultado).
+- Jorge de Buen Unna, *Manual de diseño editorial*. Qué respalda: partes del libro, retícula y composición en español (ficha confirmada: https://trea.es/producto/manual-de-diseno-editorial/; consultada el 2026-12-25; contenido no consultado; 5.ª edición, 2020).
+- ISO, familia de normas ISO 15930, PDF/X. Qué respalda: el intercambio de archivos para impresión (ficha confirmada: https://committee.iso.org/standard/55843.html , https://committee.iso.org/committee/52214/x/catalogue/p/1/u/0/w/0/d/0; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- Agencia Internacional del ISBN, manual del usuario. Qué respalda: identificador distinto por formato (oficial; verificada: https://www.isbn-international.org/sites/default/files/ISBN%20International%20Users%20Manual%20-%207th%20edition_absolutely_final.docx; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

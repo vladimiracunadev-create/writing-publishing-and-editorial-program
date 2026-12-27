@@ -384,11 +384,11 @@ Para lectores con dislexia o baja visión, la bandera y un espaciado regular sue
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: reglas de división de palabras a final de línea y uso de signos (oficial).
-- Robert Bringhurst, *The Elements of Typographic Style*, Hartley & Marks. Qué respalda: espaciado, interlineado, justificación y bandera (sugerida, no consultada en esta versión).
-- Jost Hochuli, *El detalle en la tipografía*. Qué respalda: espacio entre letras, palabras y líneas y su percepción (sugerida, no consultada en esta versión).
-- José Martínez de Sousa, *Manual de estilo de la lengua española*, Trea. Qué respalda: usos ortotipográficos y criterios de composición en español (sugerida, no consultada en esta versión).
-- Donald E. Knuth y Michael F. Plass, «Breaking Paragraphs into Lines». Qué respalda: el planteamiento de la composición por párrafo completo (sugerida, no consultada en esta versión).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: reglas de división de palabras a final de línea y uso de signos (oficial; verificada: https://www.rae.es/obras-academicas/ortografia/ortografia-2010 , https://www.rae.es/ortograf%C3%ADa/como-signo-de-divisi%C3%B3n-de-palabras-a-final-de-l%C3%ADnea , https://www.rae.es/ortograf%C3%ADa/las-comillas; consultada el 2026-12-25).
+- Robert Bringhurst, *The Elements of Typographic Style*, Hartley & Marks. Qué respalda: espaciado, interlineado, justificación y bandera (ficha confirmada: https://lccn.loc.gov/2004053913; consultada el 2026-12-25; contenido no consultado).
+- Jost Hochuli, *El detalle en la tipografía*. Qué respalda: espacio entre letras, palabras y líneas y su percepción (ficha confirmada: https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=idn%3D993107346&recordSchema=oai_dc; consultada el 2026-12-25; contenido no consultado; registro de la edición inglesa, Detail in Typography, Hyphen Press, 2008).
+- José Martínez de Sousa, *Manual de estilo de la lengua española*, Trea. Qué respalda: usos ortotipográficos y criterios de composición en español (ficha confirmada: https://trea.es/producto/manual-de-estilo-de-la-lengua-espanola/; consultada el 2026-12-25; contenido no consultado; 5.ª edición, 2012).
+- Donald E. Knuth y Michael F. Plass, «Breaking Paragraphs into Lines». Qué respalda: el planteamiento de la composición por párrafo completo (ficha confirmada: https://api.crossref.org/works/10.1002/spe.4380111102; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

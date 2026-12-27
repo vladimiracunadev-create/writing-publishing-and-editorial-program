@@ -421,11 +421,11 @@ No necesariamente. Hay quien planifica y quien descubre. El plano de esta clase 
 
 ## Fuentes
 
-- Gérard Genette, *Figuras III*. Qué respalda: la distinción entre el orden de la historia y el del relato, y entre escena y resumen (sugerida, no consultada en esta versión).
-- Gérard Genette, *Umbrales*. Qué respalda: la función de títulos, epígrafes y prefacios como paratextos (sugerida, no consultada en esta versión).
-- E. M. Forster, *Aspectos de la novela*. Qué respalda: la diferencia entre sucesión de hechos y trama causal (sugerida, no consultada en esta versión).
-- David Lodge, *El arte de la ficción*. Qué respalda: observaciones sobre comienzos, finales, títulos y cambios de tiempo (sugerida, no consultada en esta versión).
-- Robert Bringhurst, *The Elements of Typographic Style*. Qué respalda: el tratamiento visual de cortes y divisiones en la página (sugerida, no consultada en esta versión).
+- Gérard Genette, *Figuras III*. Qué respalda: la distinción entre el orden de la historia y el del relato, y entre escena y resumen. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb453381920; consultada el 2026-12-25; contenido no consultado)
+- Gérard Genette, *Umbrales*. Qué respalda: la función de títulos, epígrafes y prefacios como paratextos. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb366299171; consultada el 2026-12-25; contenido no consultado)
+- E. M. Forster, *Aspectos de la novela*. Qué respalda: la diferencia entre sucesión de hechos y trama causal. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb32118296c; consultada el 2026-12-25; contenido no consultado)
+- David Lodge, *El arte de la ficción*. Qué respalda: observaciones sobre comienzos, finales, títulos y cambios de tiempo. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37425538q; consultada el 2026-12-25; contenido no consultado)
+- Robert Bringhurst, *The Elements of Typographic Style*. Qué respalda: el tratamiento visual de cortes y divisiones en la página. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42459814j; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

@@ -419,11 +419,11 @@ Sobre derechos, los manuales publicados son obras protegidas: consúltalos y cit
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Qué respalda: mayúsculas, puntuación, números y uso de cursiva y comillas (oficial).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas*. Qué respalda: resolución de dudas de uso (oficial).
-- Libro de estilo de *El País*. Qué respalda: un ejemplo de manual de medio con reglas de redacción y conducta (sugerida, no consultada en esta versión).
-- Fundéu RAE, recomendaciones de uso del español en medios. Qué respalda: criterios sobre extranjerismos y expresiones frecuentes (sugerida, no consultada en esta versión).
-- *The Associated Press Stylebook*. Qué respalda: la organización de un manual por entradas en la prensa en inglés (sugerida, no consultada en esta versión).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*, 2010. Qué respalda: se remite a ella para mayúsculas, puntuación, números y uso de cursiva y comillas; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-25; contenido no consultado).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas*. Qué respalda: resolución de dudas de uso (oficial; verificada: https://www.rae.es/dpd/; consultada el 2026-12-25).
+- Libro de estilo de *El País*. Qué respalda: se remite a ella para un ejemplo de manual de medio con reglas de redacción y conducta; no comprobado en la obra (ficha confirmada: https://www.marcialpons.es/libros/el-pais-libro-de-estilo/9788403522657/; consultada el 2026-12-25; contenido no consultado).
+- Fundéu RAE, recomendaciones de uso del español en medios. Qué respalda: la existencia de recomendaciones de la FundéuRAE sobre el español de los medios (verificada: https://www.fundeu.es/; consultada el 2026-12-25).
+- *The Associated Press Stylebook*. Qué respalda: la existencia del manual de estilo de la agencia, organizado en miles de entradas (página oficial) (verificada: https://www.apstylebook.com/; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

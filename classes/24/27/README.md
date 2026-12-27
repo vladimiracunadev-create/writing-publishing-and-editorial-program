@@ -471,12 +471,12 @@ Las herramientas, sus versiones y las exigencias de cada tienda cambian; no se c
 
 ## Fuentes
 
-- W3C, EPUBCheck: respalda la validación del formato EPUB (oficial).
-- W3C, especificación EPUB 3 y EPUB Accessibility: respaldan la estructura y los requisitos de accesibilidad (oficial).
-- W3C, Web Content Accessibility Guidelines: respaldan los criterios de contraste, alternativas y navegación (oficial).
-- DAISY Consortium, documentación de Ace: respalda la comprobación automatizada de accesibilidad (oficial).
-- ISO 14289, PDF/UA: respalda los requisitos de accesibilidad en PDF (sugerida, no consultada en esta versión).
-- Glenford J. Myers, The Art of Software Testing: respalda las nociones de caso de prueba y regresión (sugerida, no consultada en esta versión).
+- W3C, EPUBCheck: respalda la validación del formato EPUB (oficial; verificada: https://www.w3.org/publishing/epubcheck/; consultada el 2026-12-25).
+- W3C, especificación EPUB 3 y EPUB Accessibility: respaldan la estructura y los requisitos de accesibilidad (oficial; verificada: https://www.w3.org/TR/epub-33/ , https://www.w3.org/TR/epub-a11y-11/; consultada el 2026-12-25).
+- W3C, Web Content Accessibility Guidelines: respaldan los criterios de contraste, alternativas y navegación (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
+- DAISY Consortium, documentación de Ace: respalda la comprobación automatizada de accesibilidad (oficial; verificada: https://daisy.github.io/ace/; consultada el 2026-12-25).
+- ISO 14289, PDF/UA: respalda los requisitos de accesibilidad en PDF (ficha confirmada: https://committee.iso.org/standard/64599.html; consultada el 2026-12-25; contenido no consultado; el título de la ficha respalda la atribución general).
+- Glenford J. Myers, The Art of Software Testing: respalda las nociones de caso de prueba y regresión (ficha confirmada: https://lccn.loc.gov/2011017548; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

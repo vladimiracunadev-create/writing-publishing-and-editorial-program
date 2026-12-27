@@ -428,11 +428,11 @@ Comprueba lo que sí puedes: la coherencia interna entre texto, notas y bibliogr
 
 ## Fuentes
 
-- *The Chicago Manual of Style*, University of Chicago Press: respalda la descripción de los sistemas de notas y autor-fecha. (sugerida, no consultada en esta versión)
-- ISO 690, *Information and documentation. Guidelines for bibliographic references and citations to information resources*: respalda los elementos de una referencia. (sugerida, no consultada en esta versión)
-- ISO 999, *Information and documentation. Guidelines for the content, organization and presentation of indexes*: respalda criterios sobre índices. (sugerida, no consultada en esta versión)
-- American Psychological Association, *Publication Manual*: ejemplo de estilo autor-fecha. (sugerida, no consultada en esta versión)
-- José Martínez de Sousa, *Manual de estilo de la lengua española*, Trea: respalda criterios editoriales en español sobre notas y bibliografía. (sugerida, no consultada en esta versión)
+- *The Chicago Manual of Style*, University of Chicago Press: respalda la descripción de los sistemas de notas y autor-fecha. (verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-25)
+- ISO 690, *Information and documentation. Guidelines for bibliographic references and citations to information resources*: respalda los elementos de una referencia. (sin confirmar)
+- ISO 999, *Information and documentation. Guidelines for the content, organization and presentation of indexes*: respalda criterios sobre índices. (sin confirmar)
+- American Psychological Association, *Publication Manual*: ejemplo de estilo autor-fecha. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb458010076; consultada el 2026-12-25; contenido no consultado)
+- José Martínez de Sousa, *Manual de estilo de la lengua española*, Trea: respalda criterios editoriales en español sobre notas y bibliografía. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb456316790; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

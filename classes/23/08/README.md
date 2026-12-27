@@ -425,12 +425,12 @@ Las que el canal permita y puedas justificar. Rellenar un campo con términos d�
 
 ## Fuentes
 
-- EDItEUR, ONIX for Books. Qué respalda: el intercambio normalizado de metadatos (oficial).
-- EDItEUR, esquema de materias Thema. Qué respalda: la clasificación temática internacional (oficial).
-- Book Industry Study Group, códigos BISAC. Qué respalda: las materias usadas en el mercado estadounidense (oficial).
-- Amazon Kindle Direct Publishing, guías oficiales de metadatos y contenido. Qué respalda: límites y prohibiciones de un canal concreto (oficial).
-- IBPA (Independent Book Publishers Association), materiales sobre metadatos para editoriales independientes. Qué respalda: buenas prácticas de ficha (sugerida, no consultada en esta versión).
-- Alison Baverstock, *How to Market Books*. Qué respalda: la redacción orientada al lector (sugerida, no consultada en esta versión).
+- EDItEUR, ONIX for Books. Qué respalda: el intercambio normalizado de metadatos (oficial; verificada: https://www.editeur.org/8/ONIX/; consultada el 2026-12-25).
+- EDItEUR, esquema de materias Thema. Qué respalda: la clasificación temática internacional (oficial; verificada: https://www.editeur.org/151/Thema/; consultada el 2026-12-25).
+- Book Industry Study Group, códigos BISAC. Qué respalda: las materias usadas en el mercado estadounidense (ficha confirmada: https://www.editeur.org/151/Thema/; consultada el 2026-12-25; contenido no consultado; la página de EDItEUR confirma la existencia de las materias BISAC; el sitio de BISG bloqueó la consulta).
+- Amazon Kindle Direct Publishing, guías oficiales de metadatos y contenido. Qué respalda: límites y prohibiciones de un canal concreto (oficial; verificada: https://kdp.amazon.com/en_US/help/topic/G201097560 , https://kdp.amazon.com/en_US/help/topic/G200672390; consultada el 2026-12-25).
+- IBPA (Independent Book Publishers Association), materiales sobre metadatos para editoriales independientes. Qué respalda: buenas prácticas de ficha (sin confirmar: el sitio de IBPA bloqueó la consulta).
+- Alison Baverstock, *How to Market Books*. Qué respalda: la redacción orientada al lector (ficha confirmada: https://lccn.loc.gov/2019002620; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

@@ -96,7 +96,7 @@ La ley estadounidense prevé una tasa general de retención sobre ciertos pagos 
 
 Un **convenio para evitar la doble tributación** es un acuerdo entre dos países que reparte el derecho a gravar un ingreso, suele fijar tasas máximas de retención para ciertas categorías y establece mecanismos para que un mismo ingreso no se grave dos veces de forma íntegra. Que exista no significa que se aplique solo: normalmente tienes que reclamarlo en el formulario, cumplir sus condiciones y poder demostrar tu residencia.
 
-En el caso de Chile y Estados Unidos, existe un convenio que entró en vigor en los últimos años. No se consultó para esta versión: confirma en fuente oficial su vigencia, la fecha desde la que se aplica, las categorías y las tasas. Para otros países latinoamericanos la situación es distinta, y en algunos no hay convenio. No copies la respuesta de un colega que vive en otro país.
+En el caso de Chile y Estados Unidos, existe un convenio de doble tributación que el Servicio de Impuestos Internos registra como vigente desde el 19 de diciembre de 2023 (consultado el 2026-12-25). Aquí no se revisó su texto: confirma en fuente oficial la fecha desde la que se aplica a cada tipo de renta, las categorías y las tasas. Para otros países latinoamericanos la situación es distinta, y en algunos no hay convenio. No copies la respuesta de un colega que vive en otro país.
 
 Lo que el convenio no resuelve es tu obligación de declarar. Puede evitar que pagues de más; no te exime de informar.
 
@@ -424,12 +424,12 @@ Puede explicar sus formularios. No conoce tu situación completa ni responde por
 
 ## Fuentes
 
-- Internal Revenue Service, instrucciones del formulario W-8BEN. Qué respalda: finalidad, declaraciones y vigencia del formulario para personas extranjeras. (sugerida, no consultada en esta versión)
-- Internal Revenue Service, publicación sobre retención a extranjeros (Publication 515). Qué respalda: régimen de retención sobre pagos de fuente estadounidense. (sugerida, no consultada en esta versión)
-- Internal Revenue Service, formulario 1042-S e instrucciones. Qué respalda: documento informativo de pagos y retenciones a extranjeros. (sugerida, no consultada en esta versión)
-- Servicio de Impuestos Internos de Chile. Qué respalda: obligaciones, documentos tributarios y convenios aplicables a residentes en Chile. (sugerida, no consultada en esta versión)
-- OCDE, Modelo de Convenio Tributario sobre la Renta y el Patrimonio. Qué respalda: estructura general de los convenios para evitar la doble tributación. (sugerida, no consultada en esta versión)
-- Páginas de ayuda fiscal de las plataformas que uses. Qué respalda: cómo recogen datos y entregan comprobantes; cambian y requieren fecha de consulta. (sugerida, no consultada en esta versión)
+- Internal Revenue Service, instrucciones del formulario W-8BEN. Qué respalda: finalidad, declaraciones y vigencia del formulario para personas extranjeras. (verificada: https://www.irs.gov/instructions/iw8ben; consultada el 2026-12-25).
+- Internal Revenue Service, publicación sobre retención a extranjeros (Publication 515). Qué respalda: régimen de retención sobre pagos de fuente estadounidense. (verificada: https://www.irs.gov/publications/p515; consultada el 2026-12-25).
+- Internal Revenue Service, formulario 1042-S e instrucciones. Qué respalda: documento informativo de pagos y retenciones a extranjeros. (verificada: https://www.irs.gov/forms-pubs/about-form-1042-s; consultada el 2026-12-25).
+- Servicio de Impuestos Internos de Chile. Qué respalda: obligaciones, documentos tributarios y convenios aplicables a residentes en Chile. (verificada: https://www.sii.cl/normativa_legislacion/convenios_internacionales.html; consultada el 2026-12-25; verificado el convenio con Estados Unidos, no los documentos tributarios).
+- OCDE, Modelo de Convenio Tributario sobre la Renta y el Patrimonio. Qué respalda: estructura general de los convenios para evitar la doble tributación. (sin confirmar: el sitio de la OCDE bloqueó la consulta).
+- Páginas de ayuda fiscal de las plataformas que uses. Qué respalda: cómo recogen datos y entregan comprobantes; cambian y requieren fecha de consulta. (sin confirmar: es una remisión genérica a las plataformas que use el lector).
 
 ## Conexiones y siguiente paso
 

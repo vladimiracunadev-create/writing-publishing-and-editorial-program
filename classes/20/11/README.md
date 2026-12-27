@@ -422,12 +422,12 @@ Puedes medir libros publicados y aprender de sus proporciones. No copies su dise
 
 ## Fuentes
 
-- Robert Bringhurst, *The Elements of Typographic Style*. Qué respalda: longitud de línea, proporciones de página y márgenes, interlineado. (sugerida, no consultada en esta versión)
-- Jan Tschichold, *The Form of the Book*. Qué respalda: proporciones clásicas de página y mancha. (sugerida, no consultada en esta versión)
-- Josef Müller-Brockmann, *Grid Systems in Graphic Design*. Qué respalda: construcción y uso de retículas. (sugerida, no consultada en esta versión)
-- Jorge de Buen Unna, *Manual de diseño editorial*. Qué respalda: caja tipográfica, márgenes y composición en español. (sugerida, no consultada en esta versión)
-- José Martínez de Sousa, *Manual de edición y autoedición*. Qué respalda: terminología de la página y de la compaginación. (sugerida, no consultada en esta versión)
-- Ellen Lupton, *Thinking with Type*. Qué respalda: introducción a retícula, alineación y espaciado. (sugerida, no consultada en esta versión)
+- Robert Bringhurst, *The Elements of Typographic Style*. Qué respalda: longitud de línea, proporciones de página y márgenes, interlineado. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42459814j; consultada el 2026-12-25; contenido no consultado)
+- Jan Tschichold, *The Form of the Book*. Qué respalda: proporciones clásicas de página y mancha. (ficha confirmada: https://d-nb.info/943938848; consultada el 2026-12-25; contenido no consultado)
+- Josef Müller-Brockmann, *Grid Systems in Graphic Design*. Qué respalda: construcción y uso de retículas. (ficha confirmada: https://d-nb.info/957897014; consultada el 2026-12-25; contenido no consultado)
+- Jorge de Buen Unna, *Manual de diseño editorial*. Qué respalda: caja tipográfica, márgenes y composición en español. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb48618821x; consultada el 2026-12-25; contenido no consultado)
+- José Martínez de Sousa, *Manual de edición y autoedición*. Qué respalda: terminología de la página y de la compaginación. (ficha confirmada: https://www.goodreads.com/book/show/2998903; consultada el 2026-12-25; contenido no consultado)
+- Ellen Lupton, *Thinking with Type*. Qué respalda: introducción a retícula, alineación y espaciado. (ficha confirmada: https://d-nb.info/984867341; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

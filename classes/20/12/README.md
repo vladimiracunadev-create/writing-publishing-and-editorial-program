@@ -453,12 +453,12 @@ Las fuentes son obras con licencia. Que una fuente esté instalada en tu equipo 
 
 ## Fuentes
 
-- Robert Bringhurst, *The Elements of Typographic Style*. Qué respalda: escalas, contraste, versalitas y sangría. (sugerida, no consultada en esta versión)
-- Ellen Lupton, *Thinking with Type*. Qué respalda: recursos de jerarquía y alineación. (sugerida, no consultada en esta versión)
-- José Martínez de Sousa, *Manual de estilo de la lengua española*. Qué respalda: usos de cursiva, versalitas y composición en español. (sugerida, no consultada en esta versión)
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: usos ortográficos de cursiva, comillas y mayúsculas. (sugerida, no consultada en esta versión)
-- Jorge de Buen Unna, *Manual de diseño editorial*. Qué respalda: estilos, sangrías y blancos en el libro. (sugerida, no consultada en esta versión)
-- W3C, *Web Content Accessibility Guidelines (WCAG)*. Qué respalda: estructura marcada, contraste y no depender solo del color. (oficial)
+- Robert Bringhurst, *The Elements of Typographic Style*. Qué respalda: escalas, contraste, versalitas y sangría. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42459814j; consultada el 2026-12-25; contenido no consultado)
+- Ellen Lupton, *Thinking with Type*. Qué respalda: recursos de jerarquía y alineación. (ficha confirmada: https://d-nb.info/984867341; consultada el 2026-12-25; contenido no consultado)
+- José Martínez de Sousa, *Manual de estilo de la lengua española*. Qué respalda: usos de cursiva, versalitas y composición en español. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb456316790; consultada el 2026-12-25; contenido no consultado)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: usos ortográficos de cursiva, comillas y mayúsculas. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-25; contenido no consultado)
+- Jorge de Buen Unna, *Manual de diseño editorial*. Qué respalda: estilos, sangrías y blancos en el libro. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb48618821x; consultada el 2026-12-25; contenido no consultado)
+- W3C, *Web Content Accessibility Guidelines (WCAG)*. Qué respalda: estructura marcada, contraste y no depender solo del color. (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

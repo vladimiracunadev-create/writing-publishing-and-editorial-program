@@ -404,12 +404,12 @@ No. Tienes que entender qué afirman y probarlas contra casos. Discrepar con arg
 
 ## Fuentes
 
-- Henri Bergson, *La risa: ensayo sobre la significación de lo cómico*. Qué respalda: la lectura de lo mecánico aplicado a lo vivo y la función social de la risa. (sugerida, no consultada en esta versión)
-- Sigmund Freud, *El chiste y su relación con lo inconsciente*. Qué respalda: la formulación clásica relacionada con el alivio y el análisis del chiste. (sugerida, no consultada en esta versión)
-- Aristóteles, *Poética*. Qué respalda: la reflexión antigua sobre la comedia y lo ridículo. (sugerida, no consultada en esta versión)
-- Victor Raskin, *Semantic Mechanisms of Humor*, Reidel. Qué respalda: la teoría de guiones para el chiste. (sugerida, no consultada en esta versión)
-- John Morreall, *Comic Relief: A Comprehensive Philosophy of Humor*, Wiley-Blackwell. Qué respalda: la exposición ordenada de las tres familias clásicas y sus críticas. (sugerida, no consultada en esta versión)
-- A. Peter McGraw y Caleb Warren, «Benign Violations», *Psychological Science*, 2010. Qué respalda: la propuesta de la violación inofensiva. (sugerida, no consultada en esta versión)
+- Henri Bergson, *La risa: ensayo sobre la significación de lo cómico*. Qué respalda: la lectura de lo mecánico aplicado a lo vivo y la función social de la risa (verificada: https://www.gutenberg.org/cache/epub/4352/pg4352.txt; consultada el 2026-12-25).
+- Sigmund Freud, *El chiste y su relación con lo inconsciente*. Qué respalda: se remite a ella para la formulación clásica relacionada con el alivio y el análisis del chiste; no comprobado en la obra (ficha confirmada: https://d-nb.info/1038285941; consultada el 2026-12-25; contenido no consultado).
+- Aristóteles, *Poética*. Qué respalda: la reflexión antigua sobre la comedia y lo ridículo (verificada: https://www.gutenberg.org/cache/epub/1974/pg1974.txt; consultada el 2026-12-25).
+- Victor Raskin, *Semantic Mechanisms of Humor*, Reidel. Qué respalda: se remite a ella para la teoría de guiones para el chiste; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb34820952f; consultada el 2026-12-25; contenido no consultado).
+- John Morreall, *Comic Relief: A Comprehensive Philosophy of Humor*, Wiley-Blackwell. Qué respalda: se remite a ella para la exposición ordenada de las tres familias clásicas y sus críticas; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42431797f; consultada el 2026-12-25; contenido no consultado).
+- A. Peter McGraw y Caleb Warren, «Benign Violations», *Psychological Science*, 2010. Qué respalda: la propuesta de que el humor surge cuando algo es a la vez violación y benigno (resumen del artículo) (verificada: https://api.crossref.org/works/10.1177/0956797610376073; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

@@ -434,11 +434,11 @@ Depende del contrato. En edición tradicional la editorial suele tener capacidad
 
 ## Fuentes
 
-- Gérard Genette, *Umbrales*. Qué respalda: la función del título, el texto de cubierta y otros paratextos (sugerida, no consultada en esta versión).
-- *The Chicago Manual of Style*, University of Chicago Press. Qué respalda: los elementos habituales de cubierta, sobrecubierta y solapas (sugerida, no consultada en esta versión).
-- Agencia Internacional del ISBN, manual de usuarios del ISBN. Qué respalda: la identificación por edición y formato de la que depende el código de barras (oficial).
-- GS1, especificaciones generales de códigos de barras. Qué respalda: las condiciones de lectura de los símbolos (oficial).
-- W3C, *Web Content Accessibility Guidelines*. Qué respalda: texto alternativo y contraste en contenidos digitales (oficial).
+- Gérard Genette, *Umbrales*. Qué respalda: la función del título, el texto de cubierta y otros paratextos. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb366299171; consultada el 2026-12-25; contenido no consultado)
+- *The Chicago Manual of Style*, University of Chicago Press. Qué respalda: los elementos habituales de cubierta, sobrecubierta y solapas. (verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-25)
+- Agencia Internacional del ISBN, manual de usuarios del ISBN. Qué respalda: la identificación por edición y formato de la que depende el código de barras. (oficial; verificada: https://www.isbn-international.org/content/isbn-assignment; consultada el 2026-12-25)
+- GS1, especificaciones generales de códigos de barras. Qué respalda: las condiciones de lectura de los símbolos. (oficial; ficha confirmada: https://ref.gs1.org/standards/genspecs/; consultada el 2026-12-25; contenido no consultado)
+- W3C, *Web Content Accessibility Guidelines*. Qué respalda: texto alternativo y contraste en contenidos digitales. (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

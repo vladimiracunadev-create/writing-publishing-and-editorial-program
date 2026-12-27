@@ -437,13 +437,13 @@ La memoria trabaja con el recuerdo propio, que es falible, y suele decirlo. Aun 
 
 ## Fuentes
 
-- Society of Professional Journalists, «SPJ Code of Ethics». Qué respalda: principios de búsqueda de la verdad, reducción del daño y rendición de cuentas. Estado: oficial.
-- Mark Kramer y Wendy Call (eds.), *Telling True Stories*, Plume. Qué respalda: métodos de periodismo narrativo explicados por quienes lo practican. Estado: sugerida, no consultada en esta versión.
-- Jack Hart, *Storycraft: The Complete Guide to Writing Narrative Nonfiction*, University of Chicago Press. Qué respalda: estructura, escena y resumen en la no ficción. Estado: sugerida, no consultada en esta versión.
-- Lee Gutkind, *You Can't Make This Stuff Up*, Da Capo. Qué respalda: la no ficción creativa y su obligación de veracidad. Estado: sugerida, no consultada en esta versión.
-- John McPhee, *Draft No. 4*, Farrar, Straus and Giroux. Qué respalda: estructura, selección y verificación en la escritura de hechos. Estado: sugerida, no consultada en esta versión.
-- Rodolfo Walsh, *Operación Masacre* (diversas ediciones). Qué respalda: ejemplo histórico en lengua española de relato construido sobre investigación. Estado: sugerida, no consultada en esta versión.
-- Tom Wolfe y E. W. Johnson (eds.), *The New Journalism*, Harper and Row. Qué respalda: discusión sobre la escena y el diálogo en el periodismo. Estado: sugerida, no consultada en esta versión.
+- Society of Professional Journalists, «SPJ Code of Ethics». Qué respalda: principios de búsqueda de la verdad, minimización del daño y rendición de cuentas (revisión de 2026) (oficial; verificada: https://www.spj.org/spj-code-of-ethics/; consultada el 2026-12-25).
+- Mark Kramer y Wendy Call (eds.), *Telling True Stories*, Plume. Qué respalda: se remite a ella para métodos de periodismo narrativo; la ficha abierta es de una reseña y el contenido no se comprobó (ficha confirmada: https://doi.org/10.4148/1051-0834.1258; consultada el 2026-12-25; contenido no consultado).
+- Jack Hart, *Storycraft: The Complete Guide to Writing Narrative Nonfiction*, University of Chicago Press. Qué respalda: se remite a ella para estructura, escena y resumen en la no ficción; no comprobado en la obra (ficha confirmada: https://doi.org/10.7208/chicago/9780226318202.001.0001; consultada el 2026-12-25; contenido no consultado).
+- Lee Gutkind, *You Can't Make This Stuff Up*, Da Capo. Qué respalda: se remite a ella para la no ficción creativa y su obligación de veracidad; no comprobado en la obra (ficha confirmada: https://en.wikipedia.org/wiki/Lee_Gutkind; consultada el 2026-12-25; contenido no consultado).
+- John McPhee, *Draft No. 4*, Farrar, Straus and Giroux. Qué respalda: se remite a ella para estructura, selección y verificación en la escritura de hechos; no comprobado en la obra (ficha confirmada: https://archive.org/details/draftno4onwritin0000mcph; consultada el 2026-12-25; contenido no consultado).
+- Rodolfo Walsh, *Operación Masacre* (diversas ediciones). Qué respalda: se remite a ella para ejemplo histórico en lengua española de relato construido sobre investigación; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb34985445d; consultada el 2026-12-25; contenido no consultado).
+- Tom Wolfe y E. W. Johnson (eds.), *The New Journalism*, Harper and Row. Qué respalda: se remite a ella para discusión sobre la escena y el diálogo en el periodismo; no comprobado en la obra (ficha confirmada: https://en.wikipedia.org/wiki/New_Journalism; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

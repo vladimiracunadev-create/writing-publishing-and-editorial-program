@@ -388,12 +388,12 @@ No como un permiso. El número queda asociado al producto aunque deje de venders
 
 ## Fuentes
 
-- ISO 2108, *Information and documentation: International Standard Book Number (ISBN)*. Qué respalda: la estructura y el alcance del ISBN (oficial).
-- International ISBN Agency, *ISBN Users' Manual*. Qué respalda: asignación por formato y edición, y cuándo se requiere un número nuevo (oficial).
-- Cámara Chilena del Libro, información sobre la agencia ISBN de Chile. Qué respalda: el trámite en Chile (sugerida, no consultada en esta versión).
-- GS1, documentación sobre códigos de barras EAN. Qué respalda: la relación entre código de barras e identificador (sugerida, no consultada en esta versión).
-- Amazon Kindle Direct Publishing, ayuda oficial sobre ISBN y ASIN. Qué respalda: la asignación de códigos propios y gratuitos (oficial).
-- The University of Chicago Press, *The Chicago Manual of Style*. Qué respalda: la composición de la página de créditos (sugerida, no consultada en esta versión).
+- ISO 2108, *Information and documentation: International Standard Book Number (ISBN)*. Qué respalda: la estructura y el alcance del ISBN (ficha confirmada: https://committee.iso.org/standard/65483.html; consultada el 2026-12-25; contenido no consultado; el título de la ficha respalda la atribución general).
+- International ISBN Agency, *ISBN Users' Manual*. Qué respalda: asignación por formato y edición, y cuándo se requiere un número nuevo (oficial; verificada: https://www.isbn-international.org/sites/default/files/ISBN%20International%20Users%20Manual%20-%207th%20edition_absolutely_final.docx; consultada el 2026-12-25).
+- Cámara Chilena del Libro, información sobre la agencia ISBN de Chile. Qué respalda: el trámite en Chile (verificada: https://camaradellibro.cl/wp-content/uploads/2026/03/Informe_ISBN_2025.pdf; consultada el 2026-12-25; el informe confirma que la Cámara es la agencia ISBN de Chile, no describe el trámite paso a paso).
+- GS1, documentación sobre códigos de barras EAN. Qué respalda: la relación entre código de barras e identificador (verificada: https://ref.gs1.org/standards/genspecs/; consultada el 2026-12-25).
+- Amazon Kindle Direct Publishing, ayuda oficial sobre ISBN. Qué respalda: la asignación de códigos propios y gratuitos (oficial; verificada: https://kdp.amazon.com/en_US/help/topic/G201834170; consultada el 2026-12-25).
+- The University of Chicago Press, *The Chicago Manual of Style*. Qué respalda: la composición de la página de créditos (ficha confirmada: https://www.chicagomanualofstyle.org/home.html; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

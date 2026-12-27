@@ -428,11 +428,11 @@ Mostrar con un caso concreto el coste de saltarla y proponer la regla más peque
 
 ## Fuentes
 
-- Amy C. Edmondson, *The Fearless Organization*, Wiley. Qué respalda: la seguridad para avisar de problemas en equipos. (sugerida, no consultada en esta versión)
-- Patrick Lencioni, *The Five Dysfunctions of a Team*, Jossey-Bass. Qué respalda: conflicto sobre ideas, compromiso y responsabilidad. (sugerida, no consultada en esta versión)
-- Roger Fisher y William Ury, *Getting to Yes*. Qué respalda: separar intereses de posiciones al negociar. (sugerida, no consultada en esta versión)
-- Sam Kaner y colaboradores, *Facilitator's Guide to Participatory Decision-Making*, Jossey-Bass. Qué respalda: moderación y formas de decidir. (sugerida, no consultada en esta versión)
-- Organización Internacional del Trabajo, materiales sobre violencia y acoso en el trabajo, incluido el Convenio núm. 190. Qué respalda: la necesidad de vías específicas. (oficial)
+- Amy C. Edmondson, *The Fearless Organization*, Wiley. Qué respalda: la seguridad para avisar de problemas en equipos. (ficha confirmada: https://doi.org/10.1111/peps.12509; consultada el 2026-12-25; contenido no consultado)
+- Patrick Lencioni, *The Five Dysfunctions of a Team*, Jossey-Bass. Qué respalda: conflicto sobre ideas, compromiso y responsabilidad. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb47226453b; consultada el 2026-12-25; contenido no consultado)
+- Roger Fisher y William Ury, *Getting to Yes*. Qué respalda: separar intereses de posiciones al negociar. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35573428k; consultada el 2026-12-25; contenido no consultado)
+- Sam Kaner y colaboradores, *Facilitator's Guide to Participatory Decision-Making*, Jossey-Bass. Qué respalda: moderación y formas de decidir. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42565970q; consultada el 2026-12-25; contenido no consultado)
+- Organización Internacional del Trabajo, materiales sobre violencia y acoso en el trabajo, incluido el Convenio núm. 190. Qué respalda: la necesidad de vías específicas. (oficial; verificada: https://www.boe.es/buscar/doc.php?id=BOE-A-2022-9978; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 

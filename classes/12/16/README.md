@@ -448,12 +448,12 @@ Sí, si el destino lo admite. La primera persona muestra quién sostiene la tesi
 
 ## Fuentes
 
-- Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams y otros, *The Craft of Research*, University of Chicago Press. Qué respalda: preguntas, tesis, razones, evidencia y objeciones. Estado: sugerida, no consultada en esta versión.
-- Joseph M. Williams y Joseph Bizup, *Style: Lessons in Clarity and Grace*, Pearson. Qué respalda: revisión de la prosa para la claridad. Estado: sugerida, no consultada en esta versión.
-- Umberto Eco, *Cómo se hace una tesis* (diversas ediciones). Qué respalda: acotación del tema, fichas y manejo de fuentes. Estado: sugerida, no consultada en esta versión.
-- The University of Chicago Press, *The Chicago Manual of Style*. Qué respalda: preparación del original, notas y bibliografía. Estado: oficial.
-- American Psychological Association, *Publication Manual of the American Psychological Association*. Qué respalda: citas y referencias en el sistema de autoría y fecha. Estado: oficial.
-- Committee on Publication Ethics, orientaciones sobre autoría y herramientas de inteligencia artificial. Qué respalda: que las herramientas no son autoras y que su uso se declara en publicación académica. Estado: oficial.
+- Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams y otros, *The Craft of Research*, University of Chicago Press. Qué respalda: se remite a ella para preguntas, tesis, razones, evidencia y objeciones; no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42057472f; consultada el 2026-12-25; contenido no consultado).
+- Joseph M. Williams y Joseph Bizup, *Style: Lessons in Clarity and Grace*, Pearson. Qué respalda: se remite a ella para la revisión de la prosa; la página abierta trata de Williams y del libro, sin confirmar la edición de Pearson con Bizup (ficha confirmada: https://en.wikipedia.org/wiki/Joseph_M._Williams; consultada el 2026-12-25; contenido no consultado).
+- Umberto Eco, *Cómo se hace una tesis* (diversas ediciones). Qué respalda: se remite a ella para la delimitación del asunto, la organización del trabajo y el manejo de fuentes; ficha del original italiano, no comprobado en la obra (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb354660771; consultada el 2026-12-25; contenido no consultado).
+- The University of Chicago Press, *The Chicago Manual of Style*. Qué respalda: preparación del original, notas y bibliografía (oficial; verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-25).
+- American Psychological Association, *Publication Manual of the American Psychological Association*. Qué respalda: se remite a ella para citas y referencias en el sistema de autoría y fecha; no comprobado en la obra (ficha confirmada: https://en.wikipedia.org/wiki/APA_style; consultada el 2026-12-25; contenido no consultado).
+- Committee on Publication Ethics (COPE), *Authorship and AI tools*, 2024. Qué respalda: se remite a ella para la postura de que las herramientas no son autoras y su uso se declara; el registro abierto confirma el documento, pero publicationethics.org respondió 403 (ficha confirmada: https://doi.org/10.24318/ccvrzbms; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

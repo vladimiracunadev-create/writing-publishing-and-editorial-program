@@ -436,10 +436,10 @@ Las normas sobre cómo discrepar varían mucho entre culturas y contextos. En al
 
 ## Fuentes
 
-- Stephen E. Toulmin, *The Uses of Argument*, Cambridge University Press, 1958. Qué respalda: afirmación, datos, garantía, respaldo y reservas. (sugerida, no consultada en esta versión)
-- Anthony Weston, *A Rulebook for Arguments* (varias ediciones; existe traducción al español). Qué respalda: reglas prácticas para construir y evaluar argumentos. (sugerida, no consultada en esta versión)
-- Aristóteles, *Refutaciones sofísticas* (diversas ediciones). Qué respalda: el estudio clásico de razonamientos aparentes. (sugerida, no consultada en esta versión)
-- Marco Fabio Quintiliano, *Institutio oratoria* (diversas ediciones). Qué respalda: la refutación como parte del discurso. (sugerida, no consultada en esta versión)
+- Stephen E. Toulmin, *The Uses of Argument*, Cambridge University Press, 1958. Qué respalda: afirmación, datos, garantía, respaldo y reservas. (ficha confirmada: https://openlibrary.org/works/OL18421383W; consultada el 2026-12-25; contenido no consultado)
+- Anthony Weston, *A Rulebook for Arguments* (varias ediciones; existe traducción al español). Qué respalda: reglas prácticas para construir y evaluar argumentos. (ficha confirmada: https://openlibrary.org/works/OL2590191W; consultada el 2026-12-25; contenido no consultado)
+- Aristóteles, *Refutaciones sofísticas* (diversas ediciones). Qué respalda: el estudio clásico de razonamientos aparentes. (verificada: https://classics.mit.edu/Aristotle/sophist_refut.1.1.html; consultada el 2026-12-25)
+- Marco Fabio Quintiliano, *Institutio oratoria* (diversas ediciones). Qué respalda: la refutación como parte del discurso. (ficha confirmada: https://www.thelatinlibrary.com/quintilian/quintilian.institutio5.shtml; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
 

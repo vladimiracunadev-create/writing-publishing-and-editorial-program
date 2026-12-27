@@ -453,12 +453,12 @@ Cuenta con precisión qué se comprobó, qué no y por qué. Un límite bien exp
 
 ## Fuentes
 
-- Bill Kovach y Tom Rosenstiel, *Los elementos del periodismo*. Qué respalda: la verificación como método transparente y la obligación hacia el ciudadano (sugerida, no consultada en esta versión).
-- Mark Lee Hunter y otros, *La investigación a partir de historias*, manual publicado por la UNESCO. Qué respalda: el trabajo guiado por hipótesis y la organización de un archivo de investigación (sugerida, no consultada en esta versión).
-- Philip Meyer, *Periodismo de precisión*. Qué respalda: el uso cuidadoso de datos y métodos en el reportaje (sugerida, no consultada en esta versión).
-- Craig Silverman (editor), *Verification Handbook*, European Journalism Centre. Qué respalda: procedimientos de verificación (sugerida, no consultada en esta versión).
-- International Fact-Checking Network, *Code of Principles*. Qué respalda: la transparencia de fuentes, método y correcciones (sugerida, no consultada en esta versión).
-- Fundación Gabo, materiales sobre reportaje e investigación. Qué respalda: buenas prácticas en lengua española (sugerida, no consultada en esta versión).
+- Bill Kovach y Tom Rosenstiel, *Los elementos del periodismo*. Qué respalda: se remite a ella para la verificación como método transparente y la obligación hacia el ciudadano; no comprobado en la obra (ficha confirmada: https://quelibroleo.com/los-elementos-del-periodismo; consultada el 2026-12-25; contenido no consultado).
+- Mark Lee Hunter y otros, *La investigación a partir de historias*, manual publicado por la UNESCO. Qué respalda: el trabajo guiado por hipótesis (edición inglesa del manual; la versión en español no se abrió) (verificada: https://unesdoc.unesco.org/in/rest/annotationSVC/DownloadWatermarkedAttachment/attach_import_ba5365b5-bd0c-4bb9-a008-3e0935174cbe; consultada el 2026-12-25).
+- Philip Meyer, *Periodismo de precisión*. Qué respalda: se remite a ella para el uso cuidadoso de datos y métodos en el reportaje; no comprobado en la obra (ficha confirmada: https://dialnet.unirioja.es/servlet/libro?codigo=205290; consultada el 2026-12-25; contenido no consultado).
+- Craig Silverman (editor), *Verification Handbook*, European Journalism Centre. Qué respalda: un manual de Craig Silverman (ed.) sobre cómo verificar información, fotos y videos aportados por el público (verificada: https://verificationhandbook.com/; consultada el 2026-12-25).
+- International Fact-Checking Network, *Code of Principles*. Qué respalda: la transparencia de fuentes, método y correcciones (verificada: https://ifcncodeofprinciples.poynter.org/the-commitments; consultada el 2026-12-25).
+- Fundación Gabo, materiales sobre reportaje e investigación. Qué respalda: se remite a sus materiales para buenas prácticas de la tradición en español; solo se comprobó que la fundación existe y publica recursos de periodismo (ficha confirmada: https://fundaciongabo.org/es; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

@@ -66,7 +66,7 @@ Un código no decide por ti. Dos de sus artículos pueden recomendar cosas opues
 
 ### Cuatro obligaciones que se tensan
 
-La formulación de la Society of Professional Journalists ordena su código en cuatro ideas que resultan útiles como recordatorio: buscar la verdad e informarla, minimizar el daño, actuar con independencia y rendir cuentas. Puedes usarlas como cuatro preguntas ante cualquier pieza.
+La formulación de la Society of Professional Journalists, en la revisión de 2026 de su código, ordena los principios en cuatro ideas que resultan útiles como recordatorio: buscar la verdad e informarla, minimizar el daño, actuar con independencia y rendir cuentas con transparencia. Puedes usarlas como cuatro preguntas ante cualquier pieza.
 
 La primera empuja a publicar lo comprobado y relevante. La segunda pide pensar en quién sufrirá y si ese sufrimiento es necesario para informar. La tercera pregunta quién influye en ti. La cuarta, cómo responderás ante el lector y los afectados.
 
@@ -431,12 +431,12 @@ Debes revisarlo y responder. Si los hechos son correctos, puedes mantenerlos, a�
 
 ## Fuentes
 
-- Federación Internacional de Periodistas, *Carta Mundial de Ética para Periodistas*, 2019. Qué respalda: deberes de verdad, independencia y corrección (sugerida, no consultada en esta versión).
-- Society of Professional Journalists, *Code of Ethics*, revisión de 2014. Qué respalda: la ordenación en verdad, daño, independencia y rendición de cuentas (sugerida, no consultada en esta versión).
-- Federación de Asociaciones de Periodistas de España, *Código Deontológico*. Qué respalda: rectificación, presunción de inocencia y protección de menores en el ámbito español (sugerida, no consultada en esta versión).
-- Naciones Unidas, *Declaración Universal de Derechos Humanos*, 1948, artículos 11, 12 y 19. Qué respalda: presunción de inocencia, vida privada y libertad de información (oficial).
-- Organización Mundial de la Salud, orientaciones para profesionales de los medios sobre la prevención del suicidio. Qué respalda: el cuidado al informar sobre suicidio (oficial).
-- Javier Darío Restrepo, consultorio ético de la Fundación Gabo. Qué respalda: discusión de dilemas en la tradición en español (sugerida, no consultada en esta versión).
+- Federación Internacional de Periodistas, *Carta Mundial de Ética para Periodistas*, 2019. Qué respalda: deberes de verdad, independencia y corrección (verificada: https://mail.media.ba/sites/default/files/global_charter_of_ethics_for_journalists_-_en.pdf; consultada el 2026-12-25).
+- Society of Professional Journalists, *Code of Ethics*, revisión de 2026. Qué respalda: la ordenación en cuatro principios: buscar la verdad e informarla, minimizar el daño, actuar con independencia y rendir cuentas con transparencia (verificada: https://www.spj.org/spj-code-of-ethics/; consultada el 2026-12-25).
+- Federación de Asociaciones de Periodistas de España, *Código Deontológico*. Qué respalda: rectificación, presunción de inocencia y protección de menores en el ámbito español (verificada: https://fape.es/home/codigo-deontologico-1/; consultada el 2026-12-25).
+- Naciones Unidas, *Declaración Universal de Derechos Humanos*, 1948, artículos 11, 12 y 19. Qué respalda: presunción de inocencia (11), vida privada (12) y libertad de opinión e información (19) (oficial; verificada: https://www.un.org/en/about-us/universal-declaration-of-human-rights; consultada el 2026-12-25).
+- Organización Mundial de la Salud, orientaciones para profesionales de los medios sobre la prevención del suicidio. Qué respalda: no describir el método, evitar el sensacionalismo y la simplificación e informar dónde pedir ayuda (guía de la OMS, actualización de 2023) (oficial; verificada: https://iris.who.int/server/api/core/bitstreams/92773496-dc8b-4d42-aef3-3a5a517dfa63/content; consultada el 2026-12-25).
+- Javier Darío Restrepo, consultorio ético de la Fundación Gabo. Qué respalda: se remite a él para dilemas en la tradición en español; la página abierta confirma la sección y menciona a Restrepo, sin que se hayan consultado las respuestas (ficha confirmada: https://fundaciongabo.org/es/etica-periodistica; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

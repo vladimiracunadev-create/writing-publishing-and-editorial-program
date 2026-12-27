@@ -405,12 +405,12 @@ Si usas inteligencia artificial para armar la hoja, verifica las fórmulas con u
 
 ## Fuentes
 
-- Manuales y guías de especificaciones de la imprenta o servicio elegido. Qué respalda: escalones de precio, formatos, papeles y tolerancias reales. (sugerida, no consultada en esta versión)
-- Amazon Kindle Direct Publishing, ayuda oficial sobre costes de impresión de tapa blanda y tapa dura. Qué respalda: cómo se calcula el coste bajo demanda en ese servicio. (sugerida, no consultada en esta versión)
-- IngramSpark, calculadora y guía oficial de publicación. Qué respalda: costes, descuento comercial y devoluciones bajo demanda. (sugerida, no consultada en esta versión)
-- ISO 12647, control de procesos de reproducción gráfica. Qué respalda: que la calidad de impresión puede especificarse y medirse. (oficial)
-- Thomas Woll, Publishing for Profit, Chicago Review Press. Qué respalda: análisis de costes, tiradas e inventario en editoriales pequeñas. (sugerida, no consultada en esta versión)
-- Agencia Internacional del ISBN, manual de usuarios del ISBN. Qué respalda: cuándo dos versiones son productos distintos. (sugerida, no consultada en esta versión)
+- Manuales y guías de especificaciones de la imprenta o servicio elegido. Qué respalda: escalones de precio, formatos, papeles y tolerancias reales. (sin confirmar: es una remisión genérica a la documentación que elija el lector, no una fuente concreta).
+- Amazon Kindle Direct Publishing, ayuda oficial sobre costes de impresión de tapa blanda y tapa dura. Qué respalda: cómo se calcula el coste bajo demanda en ese servicio. (verificada: https://kdp.amazon.com/en_US/help/topic/G201834340 , https://kdp.amazon.com/en_US/help/topic/GHT976ZKSKUXBB6H; consultada el 2026-12-25).
+- IngramSpark, calculadora y guía oficial de publicación. Qué respalda: costes, descuento comercial y devoluciones bajo demanda. (verificada: https://www.ingramspark.com/pricing , https://www.ingramspark.com/blog/making-your-book-returnable; consultada el 2026-12-25).
+- ISO 12647, control de procesos de reproducción gráfica. Qué respalda: que la calidad de impresión puede especificarse y medirse. (oficial; ficha confirmada: https://committee.iso.org/standard/57816.html , https://committee.iso.org/standard/57833.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- Thomas Woll, Publishing for Profit, Chicago Review Press. Qué respalda: análisis de costes, tiradas e inventario en editoriales pequeñas. (ficha confirmada: https://lccn.loc.gov/2003270597; consultada el 2026-12-25; contenido no consultado).
+- Agencia Internacional del ISBN, manual de usuarios del ISBN. Qué respalda: cuándo dos versiones son productos distintos. (oficial; verificada: https://www.isbn-international.org/sites/default/files/ISBN%20International%20Users%20Manual%20-%207th%20edition_absolutely_final.docx; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 

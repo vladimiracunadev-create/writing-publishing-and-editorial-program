@@ -423,11 +423,11 @@ Presenta la prueba, deja constancia escrita y comunícalo a la editorial si el e
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: el uso de comillas, omisiones y signos en la reproducción de citas. (oficial)
-- *The Chicago Manual of Style*, University of Chicago Press. Qué respalda: la exactitud de citas y referencias y la responsabilidad de autor y editor sobre ellas. (sugerida, no consultada en esta versión)
-- Brooke Borel, *The Chicago Guide to Fact-Checking*, University of Chicago Press. Qué respalda: el método de aislar afirmaciones, jerarquizar fuentes y registrar la verificación. (sugerida, no consultada en esta versión)
-- Craig Silverman (editor), *Verification Handbook*, European Journalism Centre. Qué respalda: la comprobación de origen e independencia de la información. (sugerida, no consultada en esta versión)
-- International DOI Foundation. Qué respalda: la función del DOI como identificador persistente. (sugerida, no consultada en esta versión)
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: el uso de comillas, omisiones y signos en la reproducción de citas. (oficial; ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-25; contenido no consultado)
+- *The Chicago Manual of Style*, University of Chicago Press. Qué respalda: la exactitud de citas y referencias y la responsabilidad de autor y editor sobre ellas. (verificada: https://www.chicagomanualofstyle.org/book/ed18/frontmatter/toc.html; consultada el 2026-12-25)
+- Brooke Borel, *The Chicago Guide to Fact-Checking*, University of Chicago Press. Qué respalda: el método de aislar afirmaciones, jerarquizar fuentes y registrar la verificación. (ficha confirmada: https://doi.org/10.7208/chicago/9780226817903.001.0001; consultada el 2026-12-25; contenido no consultado)
+- Craig Silverman (editor), *Verification Handbook*, European Journalism Centre. Qué respalda: la comprobación de origen e independencia de la información. (ficha confirmada: https://d-nb.info/1227253311; consultada el 2026-12-25; contenido no consultado)
+- International DOI Foundation. Qué respalda: la función del DOI como identificador persistente. (verificada: https://www.doi.org/the-identifier/what-is-a-doi/; consultada el 2026-12-25)
 
 ## Conexiones y siguiente paso
 
