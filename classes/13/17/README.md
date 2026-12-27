@@ -382,13 +382,13 @@ No en este contexto. Comparten la palabra y la idea general de crear, pero aquí
 
 ## Fuentes
 
-- Vicente Huidobro, *Altazor o el viaje en paracaídas*, 1931. Qué respalda: la estructura del poema y los rasgos descritos; verificar en la edición que uses (sugerida, no consultada en esta versión).
-- Vicente Huidobro, *El espejo de agua*, 1916. Qué respalda: el poema «Arte poética» como formulación programática (sugerida, no consultada en esta versión).
-- Vicente Huidobro, *Manifestes*, 1925. Qué respalda: la exposición del creacionismo por su autor (sugerida, no consultada en esta versión).
-- René de Costa, *Huidobro: los oficios de un poeta*, 1984. Qué respalda: contexto de la obra y sus etapas (sugerida, no consultada en esta versión).
-- Hugo J. Verani, *Las vanguardias literarias en Hispanoamérica*. Qué respalda: la situación del creacionismo entre otros movimientos (sugerida, no consultada en esta versión).
-- Fundación Vicente Huidobro. Qué respalda: cronología y catálogo de obras, para contrastar con estudios independientes (sugerida, no consultada en esta versión).
-- Biblioteca Nacional de Chile, Memoria Chilena. Qué respalda: documentos y reseñas biográficas sobre autores chilenos (oficial).
+- Vicente Huidobro, *Altazor o el viaje en paracaídas*, 1931. Qué respalda: la estructura del poema y los rasgos descritos; verificar en la edición que uses (verificada: https://www.memoriachilena.gob.cl/602/w3-article-3288.html; consultada el 2026-12-27).
+- Vicente Huidobro, *El espejo de agua*, 1916. Qué respalda: el poema «Arte poética» como formulación programática (verificada: https://www.memoriachilena.gob.cl/602/w3-article-7676.html; consultada el 2026-12-27; sitúa en esta obra el despliegue de la teoría creacionista).
+- Vicente Huidobro, *Manifestes*, 1925. Qué respalda: la exposición del creacionismo por su autor (verificada: https://www.memoriachilena.gob.cl/602/w3-article-100873.html; consultada el 2026-12-27).
+- René de Costa, *Huidobro: los oficios de un poeta*, 1984. Qué respalda: contexto de la obra y sus etapas (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35003102r; consultada el 2026-12-27; contenido no consultado).
+- Hugo J. Verani, *Las vanguardias literarias en Hispanoamérica*. Qué respalda: la situación del creacionismo entre otros movimientos (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb375267229; consultada el 2026-12-27; contenido no consultado).
+- Fundación Vicente Huidobro. Qué respalda: cronología y catálogo de obras, para contrastar con estudios independientes (ficha confirmada: https://museovicentehuidobro.cl/; consultada el 2026-12-27; contenido no consultado; sitio del museo y la fundación; su cronología no se consultó).
+- Biblioteca Nacional de Chile, Memoria Chilena. Qué respalda: documentos y reseñas biográficas sobre autores chilenos (oficial; verificada: https://www.memoriachilena.gob.cl/602/w3-article-7676.html; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

@@ -425,11 +425,11 @@ Sus obras siguen protegidas. Cita poco y con función; las excepciones dependen 
 
 ## Fuentes
 
-- Rulfo, Juan, *El llano en llamas*, 1953. Qué respalda: los cuentos comentados. (sugerida, no consultada en esta versión)
-- Rulfo, Juan, *Pedro Páramo*, 1955. Qué respalda: la estructura fragmentaria y las voces. (sugerida, no consultada en esta versión)
-- Meyer, Jean, *La Cristiada*. Qué respalda: el contexto histórico del conflicto cristero. (sugerida, no consultada en esta versión)
-- Fundación Juan Rulfo. Qué respalda: cronología, ediciones y obra fotográfica. (sugerida, no consultada en esta versión)
-- Rama, Ángel, *Transculturación narrativa en América Latina*. Qué respalda: la elaboración literaria de hablas y culturas regionales. (sugerida, no consultada en esta versión)
+- Rulfo, Juan, *El llano en llamas*, 1953. Qué respalda: los cuentos comentados (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb331616154; consultada el 2026-12-27; contenido no consultado; la ficha es de una edición de 1961).
+- Rulfo, Juan, *Pedro Páramo*, 1955. Qué respalda: la estructura fragmentaria y las voces (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb33161617t; consultada el 2026-12-27; contenido no consultado; la ficha es de una edición de 1961).
+- Meyer, Jean, *La Cristiada*. Qué respalda: el contexto histórico del conflicto cristero (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb34337738c; consultada el 2026-12-27; contenido no consultado; la ficha es de una edición de 1974).
+- Fundación Juan Rulfo. Qué respalda: cronología, ediciones y obra fotográfica (sin confirmar; no se pudo abrir un sitio oficial de la fundación).
+- Rama, Ángel, *Transculturación narrativa en América Latina*. Qué respalda: la elaboración literaria de hablas y culturas regionales (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb45544887x; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

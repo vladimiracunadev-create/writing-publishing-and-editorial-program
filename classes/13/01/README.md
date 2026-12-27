@@ -426,11 +426,11 @@ Las necesarias para describir sin adivinar. Dos lecturas es lo habitual como mí
 
 ## Fuentes
 
-- Francine Prose, *Reading Like a Writer* (2006). Qué respalda: la lectura atenta como forma de aprender el oficio. (sugerida, no consultada en esta versión)
-- David Lodge, *El arte de la ficción*. Qué respalda: el examen de técnicas concretas a partir de pasajes. (sugerida, no consultada en esta versión)
-- Gérard Genette, *Palimpsestos: la literatura en segundo grado*. Qué respalda: las relaciones de imitación y transformación entre textos, como pastiche y parodia. (sugerida, no consultada en esta versión)
-- Harold Bloom, *La angustia de las influencias*. Qué respalda: la tensión entre un escritor y sus predecesores como problema teórico. (sugerida, no consultada en esta versión)
-- Organización Mundial de la Propiedad Intelectual, Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Qué respalda: la existencia de un marco internacional sobre obras y citas, que cada país concreta en su ley. (oficial)
+- Francine Prose, *Reading Like a Writer* (2006). Qué respalda: la lectura atenta como forma de aprender el oficio (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb40203030g; consultada el 2026-12-27; contenido no consultado).
+- David Lodge, *El arte de la ficción*. Qué respalda: el examen de técnicas concretas a partir de pasajes (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35682720s; consultada el 2026-12-27; contenido no consultado).
+- Gérard Genette, *Palimpsestos: la literatura en segundo grado*. Qué respalda: las relaciones de imitación y transformación entre textos, como pastiche y parodia (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb346838476; consultada el 2026-12-27; contenido no consultado).
+- Harold Bloom, *La angustia de las influencias*. Qué respalda: la tensión entre un escritor y sus predecesores como problema teórico (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35511317x; consultada el 2026-12-27; contenido no consultado; original inglés).
+- Organización Mundial de la Propiedad Intelectual, Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Qué respalda: la existencia de un marco internacional sobre obras y citas, que cada país concreta en su ley (oficial; verificada: https://www.wipo.int/wipolex/en/text/283698; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

@@ -381,13 +381,13 @@ Sí, como lector, diciendo desde dónde lees. «A mí me resultó opaco este pas
 
 ## Fuentes
 
-- Chinua Achebe, *Todo se desmorona*, 1958. Qué respalda: caso de narración de una comunidad ante el cambio colonial (sugerida, no consultada en esta versión).
-- Ngũgĩ wa Thiong'o, *Descolonizar la mente*, 1986. Qué respalda: argumentos sobre la elección de lengua (sugerida, no consultada en esta versión).
-- Naguib Mahfuz, *El callejón de los milagros*, 1947. Qué respalda: caso de novela coral situada en una calle (sugerida, no consultada en esta versión).
-- Tayeb Salih, *Época de migración al norte*, 1966. Qué respalda: caso de inversión del relato de viaje colonial (sugerida, no consultada en esta versión).
-- Han Kang, *La vegetariana*, 2007. Qué respalda: caso de protagonista vista desde otros (sugerida, no consultada en esta versión).
-- Edward W. Said, *Orientalismo*, 1978. Qué respalda: discusión sobre representación y poder (sugerida, no consultada en esta versión).
-- Academia Sueca, sitio oficial del Premio Nobel. Qué respalda: años de los premios mencionados (oficial).
+- Chinua Achebe, *Todo se desmorona*, 1958. Qué respalda: caso de narración de una comunidad ante el cambio colonial (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb32897793b; consultada el 2026-12-27; contenido no consultado; traducción francesa de 1966).
+- Ngũgĩ wa Thiong'o, *Descolonizar la mente*, 1986. Qué respalda: argumentos sobre la elección de lengua (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42375967p; consultada el 2026-12-27; contenido no consultado; traducción francesa).
+- Naguib Mahfuz, *El callejón de los milagros*, 1947. Qué respalda: caso de novela coral situada en una calle (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42307317h; consultada el 2026-12-27; contenido no consultado; original árabe, ficha de una edición de 1954).
+- Tayeb Salih, *Época de migración al norte*, 1966. Qué respalda: caso de inversión del relato de viaje colonial (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb352206385; consultada el 2026-12-27; contenido no consultado; traducción inglesa; no se localizó ficha de la española).
+- Han Kang, *La vegetariana*, 2007. Qué respalda: caso de protagonista vista desde otros (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb44333309t; consultada el 2026-12-27; contenido no consultado; traducción francesa).
+- Edward W. Said, *Orientalismo*, 1978. Qué respalda: discusión sobre representación y poder (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb45417664n; consultada el 2026-12-27; contenido no consultado).
+- Academia Sueca, sitio oficial del Premio Nobel. Qué respalda: años de los premios mencionados (oficial; verificada: https://www.nobelprize.org/prizes/literature/1993/summary/; consultada el 2026-12-27; consultadas las páginas de cada año citado: 1968, 1986, 1988, 1991, 1993, 1994, 2003, 2012, 2021 y 2024).
 
 ## Conexiones y siguiente paso
 

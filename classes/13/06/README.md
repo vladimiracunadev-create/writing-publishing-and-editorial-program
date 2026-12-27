@@ -420,12 +420,12 @@ Descríbelo igual, separando el juicio de la observación. Anota primero qué ha
 
 ## Fuentes
 
-- Rubén Darío, *Azul...*, *Prosas profanas* y *Cantos de vida y esperanza*. Qué respalda: la trayectoria descrita. (sugerida, no consultada en esta versión)
-- Miguel de Unamuno, *En torno al casticismo*. Qué respalda: la noción de intrahistoria. (sugerida, no consultada en esta versión)
-- Azorín, *La voluntad* y sus artículos sobre la generación del 98. Qué respalda: el estilo y la difusión de la etiqueta. (sugerida, no consultada en esta versión)
-- José Enrique Rodó, *Ariel*. Qué respalda: la prosa de ideas modernista. (sugerida, no consultada en esta versión)
-- Max Henríquez Ureña, *Breve historia del modernismo*. Qué respalda: panorama del movimiento. (sugerida, no consultada en esta versión)
-- Biblioteca Virtual Miguel de Cervantes. Qué respalda: textos de los autores del periodo. (sugerida, no consultada en esta versión)
+- Rubén Darío, *Azul...*, *Prosas profanas* y *Cantos de vida y esperanza*. Qué respalda: la trayectoria descrita (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb30300844q; consultada el 2026-12-27; contenido no consultado; Prosas profanas; Azul y Cantos de vida y esperanza en http://catalogue.bnf.fr/ark:/12148/cb374149329).
+- Miguel de Unamuno, *En torno al casticismo*. Qué respalda: la noción de intrahistoria (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb315118001; consultada el 2026-12-27; contenido no consultado; la ficha es de una edición de 1945).
+- Azorín, *La voluntad* y sus artículos sobre la generación del 98. Qué respalda: el estilo y la difusión de la etiqueta (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb348827789; consultada el 2026-12-27; contenido no consultado; la ficha es de una edición de 1984; no se consultaron los artículos).
+- José Enrique Rodó, *Ariel*. Qué respalda: la prosa de ideas modernista (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35604818b; consultada el 2026-12-27; contenido no consultado; la ficha es de una edición de 1920).
+- Max Henríquez Ureña, *Breve historia del modernismo*. Qué respalda: panorama del movimiento (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb33040731t; consultada el 2026-12-27; contenido no consultado; la ficha es de una edición de 1962).
+- Biblioteca Virtual Miguel de Cervantes. Qué respalda: textos de los autores del periodo (verificada: https://www.cervantesvirtual.com/; consultada el 2026-12-27; la portada describe los portales de autores y obras).
 
 ## Conexiones y siguiente paso
 

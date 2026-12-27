@@ -401,11 +401,11 @@ Para que la ficha sea accesible, evita las tablas innecesarias, marca las citas 
 
 ## Fuentes
 
-- Borges, Jorge Luis, *Ficciones*, 1944. Qué respalda: los cuentos sobre Menard, la biblioteca, Funes, Tlön y la investigación policial (algunos incorporados en ediciones ampliadas). (sugerida, no consultada en esta versión)
-- Borges, Jorge Luis, *El Aleph*, 1949. Qué respalda: «Emma Zunz» y otros relatos del periodo. (sugerida, no consultada en esta versión)
-- Borges, Jorge Luis, *Otras inquisiciones*, 1952. Qué respalda: el ensayo sobre Kafka y sus precursores. (sugerida, no consultada en esta versión)
-- Sarlo, Beatriz, *Borges, un escritor en las orillas*. Qué respalda: una lectura que lo sitúa entre la cultura argentina y la europea. (sugerida, no consultada en esta versión)
-- Williamson, Edwin, *Borges: A Life*. Qué respalda: datos biográficos, que conviene contrastar. (sugerida, no consultada en esta versión)
+- Borges, Jorge Luis, *Ficciones*, 1944. Qué respalda: los cuentos sobre Menard, la biblioteca, Funes, Tlön y la investigación policial (algunos incorporados en ediciones ampliadas) (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37376201n; consultada el 2026-12-27; contenido no consultado; la ficha es de una edición de 1992).
+- Borges, Jorge Luis, *El Aleph*, 1949. Qué respalda: «Emma Zunz» y otros relatos del periodo (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb39078123x; consultada el 2026-12-27; contenido no consultado).
+- Borges, Jorge Luis, *Otras inquisiciones*, 1952. Qué respalda: el ensayo sobre Kafka y sus precursores (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb31845808w; consultada el 2026-12-27; contenido no consultado).
+- Sarlo, Beatriz, *Borges, un escritor en las orillas*. Qué respalda: una lectura que lo sitúa entre la cultura argentina y la europea (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37509933t; consultada el 2026-12-27; contenido no consultado).
+- Williamson, Edwin, *Borges: A Life*. Qué respalda: datos biográficos, que conviene contrastar (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb411547372; consultada el 2026-12-27; contenido no consultado; traducción española de 2006).
 
 ## Conexiones y siguiente paso
 

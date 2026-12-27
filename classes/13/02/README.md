@@ -400,13 +400,13 @@ Puede llegar a serlo. Las ventas no lo aseguran ni lo impiden.
 
 ## Fuentes
 
-- Harold Bloom, *El canon occidental*. Qué respalda: la defensa estética del canon. (sugerida, no consultada en esta versión)
-- Italo Calvino, *Por qué leer los clásicos*. Qué respalda: la noción de clásico ligada a la relectura. (sugerida, no consultada en esta versión)
-- Virginia Woolf, *Un cuarto propio*. Qué respalda: las condiciones materiales de la escritura de las mujeres. (sugerida, no consultada en esta versión)
-- Sandra Gilbert y Susan Gubar, *La loca del desván*. Qué respalda: la crítica feminista sobre escritoras del siglo XIX. (sugerida, no consultada en esta versión)
-- Edward W. Said, *Cultura e imperialismo*. Qué respalda: la lectura de obras europeas en relación con el imperio. (sugerida, no consultada en esta versión)
-- Pascale Casanova, *La República mundial de las Letras*. Qué respalda: la desigualdad entre lenguas y centros de consagración. (sugerida, no consultada en esta versión)
-- Fundación Nobel, registro de premios de literatura. Qué respalda: el año del premio a Gabriela Mistral. (oficial)
+- Harold Bloom, *El canon occidental*. Qué respalda: la defensa estética del canon (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb374841091; consultada el 2026-12-27; contenido no consultado; original inglés).
+- Italo Calvino, *Por qué leer los clásicos*. Qué respalda: la noción de clásico ligada a la relectura (ficha confirmada: https://openlibrary.org/books/OL28424542M; consultada el 2026-12-27; contenido no consultado; la ficha es de una edición de 2009).
+- Virginia Woolf, *Un cuarto propio*. Qué respalda: las condiciones materiales de la escritura de las mujeres (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb31667604h; consultada el 2026-12-27; contenido no consultado).
+- Sandra Gilbert y Susan Gubar, *La loca del desván*. Qué respalda: la crítica feminista sobre escritoras del siglo XIX (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb356390497; consultada el 2026-12-27; contenido no consultado; original inglés; no se localizó ficha de la traducción española).
+- Edward W. Said, *Cultura e imperialismo*. Qué respalda: la lectura de obras europeas en relación con el imperio (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb372030770; consultada el 2026-12-27; contenido no consultado; la ficha es de la traducción francesa de 2000).
+- Pascale Casanova, *La República mundial de las Letras*. Qué respalda: la desigualdad entre lenguas y centros de consagración (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb370374718; consultada el 2026-12-27; contenido no consultado; original francés).
+- Fundación Nobel, registro de premios de literatura. Qué respalda: el año del premio a Gabriela Mistral (oficial; verificada: https://www.nobelprize.org/prizes/literature/1945/summary/; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

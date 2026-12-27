@@ -408,12 +408,12 @@ La etiqueta puede servir para estudiar condiciones de producción y recepción, 
 
 ## Fuentes
 
-- María Luisa Bombal, *La última niebla*, 1934. Qué respalda: la situación narrativa y la construcción de la duda (sugerida, no consultada en esta versión).
-- María Luisa Bombal, *La amortajada*, 1938. Qué respalda: el procedimiento de la narradora en su velorio (sugerida, no consultada en esta versión).
-- María Luisa Bombal, «El árbol», revista *Sur*, 1939. Qué respalda: el análisis del motivo del árbol y la estructura musical (sugerida, no consultada en esta versión).
-- María Luisa Bombal, *Obras completas*, edición de Lucía Guerra. Qué respalda: texto y aparato para cotejar obras y datos (sugerida, no consultada en esta versión).
-- Lucía Guerra, estudios sobre la narrativa de María Luisa Bombal. Qué respalda: la lectura de la condición femenina (sugerida, no consultada en esta versión).
-- Biblioteca Nacional de Chile, Memoria Chilena. Qué respalda: cronología, documentos y recepción (oficial).
+- María Luisa Bombal, *La última niebla*, 1934. Qué respalda: la situación narrativa y la construcción de la duda (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb34786254q; consultada el 2026-12-27; contenido no consultado; la ficha es de una edición de 1941).
+- María Luisa Bombal, *La amortajada*, 1938. Qué respalda: el procedimiento de la narradora en su velorio (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb318379867; consultada el 2026-12-27; contenido no consultado).
+- María Luisa Bombal, «El árbol», revista *Sur*, 1939. Qué respalda: el análisis del motivo del árbol y la estructura musical (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb318379867; consultada el 2026-12-27; contenido no consultado).
+- María Luisa Bombal, *Obras completas*, edición de Lucía Guerra. Qué respalda: texto y aparato para cotejar obras y datos (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37524406r; consultada el 2026-12-27; contenido no consultado; la ficha es de una edición de 1997).
+- Lucía Guerra, estudios sobre la narrativa de María Luisa Bombal. Qué respalda: la lectura de la condición femenina (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb43787905n; consultada el 2026-12-27; contenido no consultado; la ficha es de una edición de 2012).
+- Biblioteca Nacional de Chile, Memoria Chilena. Qué respalda: cronología, documentos y recepción (oficial; verificada: https://www.memoriachilena.gob.cl/602/w3-article-3597.html; consultada el 2026-12-27; sobre La última niebla, además, https://www.memoriachilena.gob.cl/602/w3-article-92552.html).
 
 ## Conexiones y siguiente paso
 

@@ -399,13 +399,13 @@ Depende de tu fin. Para comparar técnicas, varias breves. Para estudiar cómo s
 
 ## Fuentes
 
-- Gustave Flaubert, *Madame Bovary*, 1857. Qué respalda: caso de distancia narrativa y estilo indirecto libre (sugerida, no consultada en esta versión).
-- Honoré de Balzac, *Papá Goriot*, 1835. Qué respalda: caso de causalidad social y material (sugerida, no consultada en esta versión).
-- Johann Wolfgang von Goethe, *Los años de aprendizaje de Wilhelm Meister*, 1795-1796. Qué respalda: antecedente de la novela de formación (sugerida, no consultada en esta versión).
-- Franz Kafka, *La transformación*, 1915. Qué respalda: caso de premisa imposible con lógica cotidiana (sugerida, no consultada en esta versión).
-- Mijaíl Bajtín, *Problemas de la poética de Dostoievski*. Qué respalda: la noción de polifonía (sugerida, no consultada en esta versión).
-- Erich Auerbach, *Mímesis*, 1946. Qué respalda: análisis comparado de la representación de la realidad en la literatura (sugerida, no consultada en esta versión).
-- Academia Sueca, sitio oficial del Premio Nobel. Qué respalda: año del premio a Thomas Mann (oficial).
+- Gustave Flaubert, *Madame Bovary*, 1857. Qué respalda: caso de distancia narrativa y estilo indirecto libre (verificada: https://www.gutenberg.org/cache/epub/14155/pg14155.txt; consultada el 2026-12-27; texto en francés).
+- Honoré de Balzac, *Papá Goriot*, 1835. Qué respalda: caso de causalidad social y material (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb31757349m; consultada el 2026-12-27; contenido no consultado).
+- Johann Wolfgang von Goethe, *Los años de aprendizaje de Wilhelm Meister*, 1795-1796. Qué respalda: antecedente de la novela de formación (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb30525526x; consultada el 2026-12-27; contenido no consultado; original alemán).
+- Franz Kafka, *La transformación*, 1915. Qué respalda: caso de premisa imposible con lógica cotidiana (verificada: https://www.gutenberg.org/cache/epub/5200/pg5200.txt; consultada el 2026-12-27; traducción inglesa).
+- Mijaíl Bajtín, *Problemas de la poética de Dostoievski*. Qué respalda: la noción de polifonía (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35325208h; consultada el 2026-12-27; contenido no consultado).
+- Erich Auerbach, *Mímesis*, 1946. Qué respalda: análisis comparado de la representación de la realidad en la literatura (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb31741033r; consultada el 2026-12-27; contenido no consultado; original alemán, registrado en 1945).
+- Academia Sueca, sitio oficial del Premio Nobel. Qué respalda: año del premio a Thomas Mann (oficial; verificada: https://www.nobelprize.org/prizes/literature/1929/summary/; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

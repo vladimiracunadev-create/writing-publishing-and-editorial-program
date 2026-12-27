@@ -448,12 +448,12 @@ Está permitido. El método es el mismo; justifica por qué lo eliges y qué apr
 
 ## Fuentes
 
-- Baldomero Lillo, *Sub terra*, 1904. Qué respalda: corpus del ejemplo guiado (sugerida, no consultada en esta versión).
-- Baldomero Lillo, *Sub sole*, 1907. Qué respalda: segunda obra del corpus del ejemplo (sugerida, no consultada en esta versión).
-- Biblioteca Nacional de Chile, portal Memoria Chilena. Qué respalda: datos sobre el autor y sus ediciones (sugerida, no consultada en esta versión).
-- Louise M. Rosenblatt, *La literatura como exploración*, 1938. Qué respalda: la idea de la lectura como transacción entre lector y texto (sugerida, no consultada en esta versión).
-- Aidan Chambers, *Dime*, en sus ediciones sobre la conversación literaria. Qué respalda: formulación de preguntas para conversar sobre lecturas (sugerida, no consultada en esta versión).
-- Organización Mundial de la Propiedad Intelectual, información sobre derecho de autor y dominio público. Qué respalda: conceptos generales, no los plazos de un caso concreto (oficial).
+- Baldomero Lillo, *Sub terra*, 1904. Qué respalda: corpus del ejemplo guiado (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb308195444; consultada el 2026-12-27; contenido no consultado).
+- Baldomero Lillo, *Sub sole*, 1907. Qué respalda: segunda obra del corpus del ejemplo (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb30819543s; consultada el 2026-12-27; contenido no consultado).
+- Biblioteca Nacional de Chile, portal Memoria Chilena. Qué respalda: datos sobre el autor y sus ediciones (verificada: https://www.memoriachilena.gob.cl/602/w3-article-3313.html; consultada el 2026-12-27).
+- Louise M. Rosenblatt, *La literatura como exploración*, 1938. Qué respalda: la idea de la lectura como transacción entre lector y texto (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb376248677; consultada el 2026-12-27; contenido no consultado; original inglés, 5.ª edición de 1995).
+- Aidan Chambers, *Dime*, en sus ediciones sobre la conversación literaria. Qué respalda: formulación de preguntas para conversar sobre lecturas (ficha confirmada: https://openlibrary.org/works/OL35073244W; consultada el 2026-12-27; contenido no consultado; registro de una edición del Fondo de Cultura Económica de 2017).
+- Organización Mundial de la Propiedad Intelectual, información sobre derecho de autor y dominio público. Qué respalda: conceptos generales, no los plazos de un caso concreto (oficial; verificada: https://www.wipo.int/en/web/copyright/faq-copyright; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

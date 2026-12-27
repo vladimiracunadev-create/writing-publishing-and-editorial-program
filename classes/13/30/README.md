@@ -449,12 +449,12 @@ Reduce el alcance, no el rigor. Entrega identificación, dos o tres datos compro
 
 ## Fuentes
 
-- Biblioteca Nacional de Chile, portal Memoria Chilena. Qué respalda: datos y contexto sobre autoras y autores chilenos (sugerida, no consultada en esta versión).
-- Biblioteca Nacional de Chile, catálogo bibliográfico. Qué respalda: verificación de ediciones y años (sugerida, no consultada en esta versión).
-- Ministerio de las Culturas, las Artes y el Patrimonio de Chile, información sobre el Premio Nacional de Literatura. Qué respalda: premiados y años (sugerida, no consultada en esta versión).
-- Marta Brunet, *Montaña adentro*, 1923. Qué respalda: obra usada como caso de observación (sugerida, no consultada en esta versión).
-- Wayne C. Booth, Gregory G. Colomb y Joseph M. Williams, *The Craft of Research*. Qué respalda: distinción entre afirmación, razón y evidencia (sugerida, no consultada en esta versión).
-- Umberto Eco, *Cómo se hace una tesis*, 1977. Qué respalda: práctica de fichas de lectura y de citas (sugerida, no consultada en esta versión).
+- Biblioteca Nacional de Chile, portal Memoria Chilena. Qué respalda: datos y contexto sobre autoras y autores chilenos (verificada: https://www.memoriachilena.gob.cl/602/w3-article-3600.html; consultada el 2026-12-27).
+- Biblioteca Nacional de Chile, catálogo bibliográfico. Qué respalda: verificación de ediciones y años (ficha confirmada: https://www.bibliotecanacional.gob.cl/; consultada el 2026-12-27; contenido no consultado; se abrió el sitio de la institución; el catálogo no pudo consultarse).
+- Ministerio de las Culturas, las Artes y el Patrimonio de Chile, información sobre el Premio Nacional de Literatura. Qué respalda: premiados y años (verificada: https://www.cultura.gob.cl/premiosnacionales/; consultada el 2026-12-27; descripción del premio; lista de premiados en https://www.memoriachilena.gob.cl/602/w3-printer-3399.html).
+- Marta Brunet, *Montaña adentro*, 1923. Qué respalda: obra usada como caso de observación (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb31882561m; consultada el 2026-12-27; contenido no consultado; la ficha es de una edición de 1933).
+- Wayne C. Booth, Gregory G. Colomb y Joseph M. Williams, *The Craft of Research*. Qué respalda: distinción entre afirmación, razón y evidencia (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42057472f; consultada el 2026-12-27; contenido no consultado).
+- Umberto Eco, *Cómo se hace una tesis*, 1977. Qué respalda: práctica de fichas de lectura y de citas (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb354660771; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

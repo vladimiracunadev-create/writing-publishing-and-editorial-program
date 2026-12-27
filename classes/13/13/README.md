@@ -428,12 +428,12 @@ Las obras están protegidas por derechos de autor. Citar fragmentos breves para 
 
 ## Fuentes
 
-- Vargas Llosa, Mario, *Cartas a un joven novelista*, 1997. Qué respalda: vasos comunicantes, caja china y dato escondido. (sugerida, no consultada en esta versión)
-- Vargas Llosa, Mario, *La ciudad y los perros*, 1963. Qué respalda: la combinación de voces y la identidad diferida. (sugerida, no consultada en esta versión)
-- Vargas Llosa, Mario, *Conversación en La Catedral*, 1969. Qué respalda: el cruce de diálogos y tiempos. (sugerida, no consultada en esta versión)
-- Vargas Llosa, Mario, *La fiesta del Chivo*, 2000. Qué respalda: la alternancia de tres líneas. (sugerida, no consultada en esta versión)
-- Oviedo, José Miguel, *Mario Vargas Llosa: la invención de una realidad*. Qué respalda: un estudio crítico de la primera etapa. (sugerida, no consultada en esta versión)
-- Premio Nobel de Literatura, sitio oficial de la Academia Sueca. Qué respalda: año y motivación del premio. (oficial)
+- Vargas Llosa, Mario, *Cartas a un joven novelista*, 1997. Qué respalda: vasos comunicantes, caja china y dato escondido (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb375540366; consultada el 2026-12-27; contenido no consultado).
+- Vargas Llosa, Mario, *La ciudad y los perros*, 1963. Qué respalda: la combinación de voces y la identidad diferida (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb332078679; consultada el 2026-12-27; contenido no consultado).
+- Vargas Llosa, Mario, *Conversación en La Catedral*, 1969. Qué respalda: el cruce de diálogos y tiempos (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35212602f; consultada el 2026-12-27; contenido no consultado; la ficha es de una edición de 1970).
+- Vargas Llosa, Mario, *La fiesta del Chivo*, 2000. Qué respalda: la alternancia de tres líneas (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37702524d; consultada el 2026-12-27; contenido no consultado).
+- Oviedo, José Miguel, *Mario Vargas Llosa: la invención de una realidad*. Qué respalda: un estudio crítico de la primera etapa (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35231358d; consultada el 2026-12-27; contenido no consultado; la ficha es de una edición de 1977).
+- Premio Nobel de Literatura, sitio oficial de la Academia Sueca. Qué respalda: año y motivación del premio (oficial; verificada: https://www.nobelprize.org/prizes/literature/2010/summary/; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

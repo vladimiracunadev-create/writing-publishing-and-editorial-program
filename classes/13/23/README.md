@@ -409,12 +409,12 @@ La etiqueta mezcla una descripción de públicos con un juicio de valor y convie
 
 ## Fuentes
 
-- Isabel Allende, *La casa de los espíritus*, 1982. Qué respalda: la estructura, las voces y los ejemplos de herencia (sugerida, no consultada en esta versión).
-- Isabel Allende, *Paula*, 1994. Qué respalda: el relato de la propia autora sobre su vida y sus comienzos (sugerida, no consultada en esta versión).
-- Gabriel García Márquez, *Cien años de soledad*, 1967. Qué respalda: el término de comparación (sugerida, no consultada en esta versión).
-- Sitio oficial de Isabel Allende. Qué respalda: cronología y datos de publicación declarados por la autora, a contrastar (sugerida, no consultada en esta versión).
-- UNESCO, Index Translationum. Qué respalda: registro parcial de traducciones, con cobertura limitada en el tiempo (sugerida, no consultada en esta versión).
-- Biblioteca Nacional de Chile, Memoria Chilena. Qué respalda: biografía y recepción (oficial).
+- Isabel Allende, *La casa de los espíritus*, 1982. Qué respalda: la estructura, las voces y los ejemplos de herencia (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35621193v; consultada el 2026-12-27; contenido no consultado; la ficha es de una edición de 1983).
+- Isabel Allende, *Paula*, 1994. Qué respalda: el relato de la propia autora sobre su vida y sus comienzos (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37484213j; consultada el 2026-12-27; contenido no consultado).
+- Gabriel García Márquez, *Cien años de soledad*, 1967. Qué respalda: el término de comparación (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb37388863j; consultada el 2026-12-27; contenido no consultado; la ficha es de una edición de 1969).
+- Sitio oficial de Isabel Allende. Qué respalda: cronología y datos de publicación declarados por la autora, a contrastar (verificada: https://www.isabelallende.com/en/timeline; consultada el 2026-12-27).
+- UNESCO, Index Translationum. Qué respalda: registro parcial de traducciones, con cobertura limitada en el tiempo (verificada: https://www.unesco.org/en/articles/index-translationum-unescos-oldest-database-gains-new-life; consultada el 2026-12-27).
+- Biblioteca Nacional de Chile, Memoria Chilena. Qué respalda: biografía y recepción (oficial; verificada: https://www.memoriachilena.gob.cl/602/w3-article-100654.html; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

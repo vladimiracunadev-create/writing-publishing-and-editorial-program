@@ -435,12 +435,12 @@ Registra la negativa con fuente y fecha, y expón por qué otros lo incluyen. La
 
 ## Fuentes
 
-- André Breton, *Manifiesto del surrealismo*, 1924. Qué respalda: programa declarado del surrealismo (sugerida, no consultada en esta versión).
-- Filippo Tommaso Marinetti, *Fundación y manifiesto del futurismo*, 1909. Qué respalda: hito programático del futurismo (sugerida, no consultada en esta versión).
-- Vicente Huidobro, *Manifiestos*, 1925. Qué respalda: ideas del creacionismo según su autor (sugerida, no consultada en esta versión).
-- Guillermo de Torre, *Historia de las literaturas de vanguardia*. Qué respalda: panorama histórico escrito por un participante de la época (sugerida, no consultada en esta versión).
-- Peter Bürger, *Teoría de la vanguardia*, 1974. Qué respalda: una interpretación influyente y discutida (sugerida, no consultada en esta versión).
-- Biblioteca Nacional de Chile, portal Memoria Chilena. Qué respalda: datos sobre grupos y revistas chilenos (sugerida, no consultada en esta versión).
+- André Breton, *Manifiesto del surrealismo*, 1924. Qué respalda: programa declarado del surrealismo (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb318706825; consultada el 2026-12-27; contenido no consultado).
+- Filippo Tommaso Marinetti, *Fundación y manifiesto del futurismo*, 1909. Qué respalda: hito programático del futurismo (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb308854461; consultada el 2026-12-27; contenido no consultado; original en francés, 1909).
+- Vicente Huidobro, *Manifiestos*, 1925. Qué respalda: ideas del creacionismo según su autor (verificada: https://www.memoriachilena.gob.cl/602/w3-article-100873.html; consultada el 2026-12-27; en el original francés, Manifestes).
+- Guillermo de Torre, *Historia de las literaturas de vanguardia*. Qué respalda: panorama histórico escrito por un participante de la época (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb33194087p; consultada el 2026-12-27; contenido no consultado).
+- Peter Bürger, *Teoría de la vanguardia*, 1974. Qué respalda: una interpretación influyente y discutida (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb35220210p; consultada el 2026-12-27; contenido no consultado; original alemán).
+- Biblioteca Nacional de Chile, portal Memoria Chilena. Qué respalda: datos sobre grupos y revistas chilenos (verificada: https://www.memoriachilena.gob.cl/602/w3-article-98090.html; consultada el 2026-12-27; página sobre el grupo Mandrágora).
 
 ## Conexiones y siguiente paso
 

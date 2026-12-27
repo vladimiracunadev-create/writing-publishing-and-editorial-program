@@ -405,13 +405,13 @@ No por sí misma. Es un coste que puede estar justificado por lo que permite exp
 
 ## Fuentes
 
-- José Donoso, *Coronación*, 1957. Qué respalda: la casa, la anciana y la relación con el servicio (sugerida, no consultada en esta versión).
-- José Donoso, *El lugar sin límites*, 1966. Qué respalda: el análisis de espacio, nombres y amenaza (sugerida, no consultada en esta versión).
-- José Donoso, *El obsceno pájaro de la noche*, 1970. Qué respalda: la voz inestable y la imaginería del encierro (sugerida, no consultada en esta versión).
-- José Donoso, *Historia personal del «boom»*, 1972. Qué respalda: su testimonio sobre el fenómeno (sugerida, no consultada en esta versión).
-- Sigmund Freud, «Das Unheimliche», 1919. Qué respalda: el concepto de lo siniestro (sugerida, no consultada en esta versión).
-- Wolfgang Kayser, *Lo grotesco: su configuración en pintura y literatura*, 1957. Qué respalda: la caracterización de lo grotesco (sugerida, no consultada en esta versión).
-- Biblioteca Nacional de Chile, Memoria Chilena. Qué respalda: cronología y documentos (oficial).
+- José Donoso, *Coronación*, 1957. Qué respalda: la casa, la anciana y la relación con el servicio (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb32985110n; consultada el 2026-12-27; contenido no consultado; la ficha es de una edición de 1966).
+- José Donoso, *El lugar sin límites*, 1966. Qué respalda: el análisis de espacio, nombres y amenaza (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb355492892; consultada el 2026-12-27; contenido no consultado; la ficha es de una edición de 1990).
+- José Donoso, *El obsceno pájaro de la noche*, 1970. Qué respalda: la voz inestable y la imaginería del encierro (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb348842056; consultada el 2026-12-27; contenido no consultado; la ficha es de una edición de 1985).
+- José Donoso, *Historia personal del «boom»*, 1972. Qué respalda: su testimonio sobre el fenómeno (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb348076239; consultada el 2026-12-27; contenido no consultado; la ficha es de una edición de 1983).
+- Sigmund Freud, «Das Unheimliche», 1919. Qué respalda: el concepto de lo siniestro (verificada: https://www.gutenberg.org/cache/epub/34222/pg34222.txt; consultada el 2026-12-27; reutilizada del registro compartido: traducción consultada en bloque anterior).
+- Wolfgang Kayser, *Lo grotesco: su configuración en pintura y literatura*, 1957. Qué respalda: la caracterización de lo grotesco (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb330614262; consultada el 2026-12-27; contenido no consultado; original alemán, 1957; no se localizó ficha de la traducción española).
+- Biblioteca Nacional de Chile, Memoria Chilena. Qué respalda: cronología y documentos (oficial; verificada: https://www.memoriachilena.gob.cl/602/w3-article-3477.html; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 
