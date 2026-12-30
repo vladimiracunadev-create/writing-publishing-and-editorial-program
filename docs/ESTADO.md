@@ -13,7 +13,7 @@ Resumen verificable y sin adornos. Última revisión: **2026-12-27** · versión
 | 39 guías temáticas en `docs/` | ✅ redactadas; 🟡 referencias marcadas «verificar edición vigente» |
 | Glosarios (simple, profesional, del oficio, frente a frente, inglés–español, siglas, por letra y por bloque) | ✅ generados; 🟡 sin revisión experta |
 | Documentación, plantillas y gobierno del repositorio | ✅ |
-| Catálogo y atlas de premios, becas y certámenes | 🟡 cada entrada declara su nivel de verificación; muchas vienen de fuente secundaria o copias de terceros y todas envejecen con cada edición |
+| Catálogo y atlas de premios, becas y certámenes | 🟡 106 entradas: 91 confirmadas en bases o página oficial (algunas bases son copias de terceros), 15 de fuente secundaria o sin verificar; todas envejecen con cada edición |
 | Atlas de autores, obras y movimientos | 🟡 fichas-resumen; fichas completas pendientes |
 | Laboratorios y simuladores | 🟡 definidos, no implementados |
 | Banco de autoevaluación | 🟡 59 preguntas iniciales (`scripts/quiz.py`); ampliar por parte |
