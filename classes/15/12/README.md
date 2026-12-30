@@ -432,12 +432,12 @@ Las convenciones de numeración, nombres de libros y formas de citar varían. So
 
 ## Fuentes
 
-- Prólogos, créditos y notas de las dos ediciones comparadas. Qué respalda: texto de base, criterios y derechos declarados (oficial).
-- Eugene A. Nida y Charles R. Taber, *The Theory and Practice of Translation*, 1969. Qué respalda: la distinción entre enfoques formal y dinámico (sugerida, no consultada en esta versión).
-- Bruce M. Metzger, *The Bible in Translation*, 2001. Qué respalda: una presentación histórica de las traducciones bíblicas (sugerida, no consultada en esta versión).
-- Philip Gaskell, *A New Introduction to Bibliography*, 1972. Qué respalda: la descripción material de ediciones y ejemplares (sugerida, no consultada en esta versión).
-- Agencia Internacional del ISBN, manual de usuarios. Qué respalda: qué identifica un ISBN (oficial).
-- Catálogos de bibliotecas nacionales. Qué respalda: verificación de datos bibliográficos (oficial).
+- Prólogos, créditos y notas de las dos ediciones comparadas. Qué respalda: texto de base, criterios y derechos declarados. (sin confirmar: es una indicación genérica de material que elige el lector, no una fuente concreta).
+- Eugene A. Nida y Charles R. Taber, *The Theory and Practice of Translation*, 1969. Qué respalda: la distinción entre enfoques formal y dinámico. (ficha confirmada: https://openlibrary.org/works/OL1230975W; consultada el 2026-12-27; contenido no consultado).
+- Bruce M. Metzger, *The Bible in Translation*, 2001. Qué respalda: una presentación histórica de las traducciones bíblicas. (ficha confirmada: https://openlibrary.org/works/OL8001890W; consultada el 2026-12-27; contenido no consultado).
+- Philip Gaskell, *A New Introduction to Bibliography*, 1972. Qué respalda: la descripción material de ediciones y ejemplares. (ficha confirmada: https://openlibrary.org/works/OL14852340W; consultada el 2026-12-27; contenido no consultado).
+- Agencia Internacional del ISBN, manual de usuarios. Qué respalda: qué identifica un ISBN. (oficial; verificada: https://www.isbn-international.org/sites/default/files/ISBN%20International%20Users%20Manual%20-%207th%20edition_absolutely_final.docx; consultada el 2026-12-27).
+- Catálogos de bibliotecas nacionales. Qué respalda: verificación de datos bibliográficos. (sin confirmar: es una remisión genérica a los catálogos que consulte el lector).
 
 ## Conexiones y siguiente paso
 

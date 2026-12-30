@@ -392,12 +392,12 @@ Puede ocurrir. Revisa si la molestia señala un error de hecho, una palabra hiri
 
 ## Fuentes
 
-- Eliade, Mircea. Tratado de historia de las religiones. Qué respalda: la posibilidad de describir y comparar fenómenos religiosos; su enfoque es discutido y conviene leerlo críticamente. (sugerida, no consultada en esta versión)
-- Smith, Wilfred Cantwell. What Is Scripture? A Comparative Approach. Qué respalda: la idea de que la condición de escritura depende de la relación entre un texto y una comunidad. (sugerida, no consultada en esta versión)
-- Berger, Peter L. The Sacred Canopy. Qué respalda: la noción de suspensión metodológica del juicio sobre lo sobrenatural en las ciencias sociales. (sugerida, no consultada en esta versión)
-- Barton, John. A History of the Bible. Qué respalda: un relato histórico del texto bíblico que distingue fe e investigación. (sugerida, no consultada en esta versión)
-- Catálogo y reproducción digital del Códice Sinaítico, proyecto conjunto de las instituciones que conservan sus hojas. Qué respalda: la comprobación del ejemplo sobre pasajes ausentes y la descripción del manuscrito. (oficial)
-- Prólogos, portadas y notas de las ediciones que uses en la práctica. Qué respalda: texto de base, criterio y datos bibliográficos de cada cita. (oficial)
+- Eliade, Mircea. Tratado de historia de las religiones. Qué respalda: la posibilidad de describir y comparar fenómenos religiosos; su enfoque es discutido y conviene leerlo críticamente. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb32992661d; consultada el 2026-12-27; contenido no consultado; registro del original francés, Traité d’histoire des religions; la edición en español no se comprobó).
+- Smith, Wilfred Cantwell. What Is Scripture? A Comparative Approach. Qué respalda: la idea de que la condición de escritura depende de la relación entre un texto y una comunidad. (ficha confirmada: https://openlibrary.org/works/OL3346703W; consultada el 2026-12-27; contenido no consultado).
+- Berger, Peter L. The Sacred Canopy. Qué respalda: la noción de suspensión metodológica del juicio sobre lo sobrenatural en las ciencias sociales. (ficha confirmada: https://openlibrary.org/works/OL2652732W; consultada el 2026-12-27; contenido no consultado).
+- Barton, John. A History of the Bible. Qué respalda: un relato histórico del texto bíblico que distingue fe e investigación. (ficha confirmada: https://openlibrary.org/works/OL19914034W; consultada el 2026-12-27; contenido no consultado).
+- Catálogo y reproducción digital del Códice Sinaítico, proyecto conjunto de las instituciones que conservan sus hojas. Qué respalda: la comprobación del ejemplo sobre pasajes ausentes y la descripción del manuscrito. (oficial; verificada: https://web.archive.org/web/20251218090618/https://www.codexsinaiticus.org/en/codex/ , https://ntvmr.uni-muenster.de/community/vmr/api/transcript/get/?docID=20001&indexContent=Joh.8&format=teiraw; consultada el 2026-12-27; el sitio del proyecto se abrió en copia de Internet Archive; la transcripción del Instituto de Münster pasa de Juan 7,52 a 8,12).
+- Prólogos, portadas y notas de las ediciones que uses en la práctica. Qué respalda: texto de base, criterio y datos bibliográficos de cada cita. (sin confirmar: es una indicación genérica de material que elige el lector, no una fuente concreta).
 
 ## Conexiones y siguiente paso
 

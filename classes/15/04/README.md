@@ -374,13 +374,13 @@ Ninguna línea de tiempo permite afirmar que una versión «demuestra» cómo er
 
 ## Fuentes
 
-- Fernández Marcos, Natalio. Introducción a las versiones griegas de la Biblia. Qué respalda: origen y revisiones de la Septuaginta. (sugerida, no consultada en esta versión)
-- Jobes, Karen H. y Silva, Moisés. Invitation to the Septuagint. Qué respalda: relato de Aristeas y uso del griego como testigo. (sugerida, no consultada en esta versión)
-- Metzger, Bruce M. The Early Versions of the New Testament. Qué respalda: versiones siríacas, coptas, latinas y otras. (sugerida, no consultada en esta versión)
-- Trebolle Barrera, Julio. La Biblia judía y la Biblia cristiana. Qué respalda: visión de conjunto de textos y versiones. (sugerida, no consultada en esta versión)
-- Kelly, J. N. D. Jerome: His Life, Writings, and Controversies. Qué respalda: trabajo de Jerónimo y sus polémicas. (sugerida, no consultada en esta versión)
-- Ediciones de Rahlfs y de Gotinga de la Septuaginta, y edición de Stuttgart de la Vulgata. Qué respalda: texto actual de referencia de ambas versiones. (oficial)
-- Catálogos de la Biblioteca Medicea Laurenziana y de la biblioteca universitaria de Uppsala. Qué respalda: conservación de los códices Amiatino y Argénteo. (oficial)
+- Fernández Marcos, Natalio. Introducción a las versiones griegas de la Biblia. Qué respalda: origen y revisiones de la Septuaginta. (ficha confirmada: https://openlibrary.org/works/OL3468105W; consultada el 2026-12-27; contenido no consultado).
+- Jobes, Karen H. y Silva, Moisés. Invitation to the Septuagint. Qué respalda: relato de Aristeas y uso del griego como testigo. (ficha confirmada: https://openlibrary.org/works/OL26728202W; consultada el 2026-12-27; contenido no consultado).
+- Metzger, Bruce M. The Early Versions of the New Testament. Qué respalda: versiones siríacas, coptas, latinas y otras. (ficha confirmada: https://openlibrary.org/works/OL1202798W; consultada el 2026-12-27; contenido no consultado).
+- Trebolle Barrera, Julio. La Biblia judía y la Biblia cristiana. Qué respalda: visión de conjunto de textos y versiones. (ficha confirmada: https://openlibrary.org/works/OL20647029W; consultada el 2026-12-27; contenido no consultado).
+- Kelly, J. N. D. Jerome: His Life, Writings, and Controversies. Qué respalda: trabajo de Jerónimo y sus polémicas. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb356443957; consultada el 2026-12-27; contenido no consultado).
+- Ediciones de Rahlfs y de Gotinga de la Septuaginta, y edición de Stuttgart de la Vulgata. Qué respalda: texto actual de referencia de ambas versiones. (oficial; verificada: https://www.die-bibel.de/en/en/the-septuagint-lxx , https://web.archive.org/web/20251119054248/https://septuaginta.uni-goettingen.de/publications/septuaginta/ , https://www.die-bibel.de/en/academic-bibles/vulgate; consultada el 2026-12-27; la página de Gotinga se abrió en copia de Internet Archive).
+- Catálogos de la Biblioteca Medicea Laurenziana y de la biblioteca universitaria de Uppsala. Qué respalda: conservación de los códices Amiatino y Argénteo. (oficial; verificada: https://web.archive.org/web/20231206022346/http://mss.bmlonline.it/Catalogo.aspx?Shelfmark=Amiat.1 , https://www.uu.se/en/library/about-the-library/special-collections/project-codex-argenteus-online; consultada el 2026-12-27; el catálogo Laurenciano se abrió en copia de Internet Archive).
 
 ## Conexiones y siguiente paso
 

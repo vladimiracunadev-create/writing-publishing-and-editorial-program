@@ -403,13 +403,13 @@ Los materiales de escritura se degradan, los ejemplares de uso se gastan y las c
 
 ## Fuentes
 
-- Metzger, Bruce M. y Ehrman, Bart D. The Text of the New Testament: Its Transmission, Corruption, and Restoration. Qué respalda: tipos de variantes, criterios e historia de las ediciones. (sugerida, no consultada en esta versión)
-- Tov, Emanuel. Textual Criticism of the Hebrew Bible. Qué respalda: testimonios y método aplicados al texto hebreo. (sugerida, no consultada en esta versión)
-- Aland, Kurt y Aland, Barbara. The Text of the New Testament. Qué respalda: clasificación de manuscritos y edición crítica. (sugerida, no consultada en esta versión)
-- West, Martin L. Textual Criticism and Editorial Technique. Qué respalda: principios de la crítica textual aplicables a cualquier obra antigua. (sugerida, no consultada en esta versión)
-- Instituto de Investigación Textual del Nuevo Testamento, Universidad de Münster: catálogo de manuscritos. Qué respalda: registro actualizado de testimonios griegos. (oficial)
-- Museo de Israel y Autoridad de Antigüedades de Israel: reproducciones de los rollos del mar Muerto. Qué respalda: consulta de los manuscritos citados. (oficial)
-- Introducción y lista de siglas de la edición usada en la práctica. Qué respalda: significado de corchetes, notas y abreviaturas. (oficial)
+- Metzger, Bruce M. y Ehrman, Bart D. The Text of the New Testament: Its Transmission, Corruption, and Restoration. Qué respalda: tipos de variantes, criterios e historia de las ediciones. (ficha confirmada: https://openlibrary.org/books/OL3309614M; consultada el 2026-12-27; contenido no consultado; el índice del registro anuncia una parte sobre materiales de la crítica textual).
+- Tov, Emanuel. Textual Criticism of the Hebrew Bible. Qué respalda: testimonios y método aplicados al texto hebreo. (ficha confirmada: https://openlibrary.org/works/OL17481835W; consultada el 2026-12-27; contenido no consultado).
+- Aland, Kurt y Aland, Barbara. The Text of the New Testament. Qué respalda: clasificación de manuscritos y edición crítica. (ficha confirmada: https://openlibrary.org/works/OL36141373W; consultada el 2026-12-27; contenido no consultado).
+- West, Martin L. Textual Criticism and Editorial Technique. Qué respalda: principios de la crítica textual aplicables a cualquier obra antigua. (ficha confirmada: https://openlibrary.org/works/OL2682279W; consultada el 2026-12-27; contenido no consultado).
+- Instituto de Investigación Textual del Nuevo Testamento, Universidad de Münster: catálogo de manuscritos. Qué respalda: registro actualizado de testimonios griegos. (oficial; verificada: https://ntvmr.uni-muenster.de/liste; consultada el 2026-12-27).
+- Museo de Israel y Autoridad de Antigüedades de Israel: reproducciones de los rollos del mar Muerto. Qué respalda: consulta de los manuscritos citados. (oficial; verificada: https://www.deadseascrolls.org.il/?locale=en_US , https://web.archive.org/web/20251231214652/http://dss.collections.imj.org.il/; consultada el 2026-12-27; el sitio del Museo de Israel se abrió en copia de Internet Archive).
+- Introducción y lista de siglas de la edición usada en la práctica. Qué respalda: significado de corchetes, notas y abreviaturas. (sin confirmar: es una indicación genérica de material que elige el lector, no una fuente concreta).
 
 ## Conexiones y siguiente paso
 

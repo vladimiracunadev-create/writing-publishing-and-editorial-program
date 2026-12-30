@@ -364,12 +364,12 @@ Sobre inteligencia artificial: los modelos mezclan con facilidad categorías ent
 
 ## Fuentes
 
-- Michael Cook, *The Koran: A Very Short Introduction*, Oxford University Press. Qué respalda: la presentación general de la historia y la transmisión del Corán (sugerida, no consultada en esta versión).
-- Frits Staal, *Discovering the Vedas*, 2008. Qué respalda: la descripción de los Vedas y su recitación (sugerida, no consultada en esta versión).
-- Rupert Gethin, *The Foundations of Buddhism*, Oxford University Press, 1998. Qué respalda: la organización del Tripiṭaka y las tradiciones budistas (sugerida, no consultada en esta versión).
-- UNESCO, registro del patrimonio cultural inmaterial: la tradición de la recitación védica. Qué respalda: el reconocimiento patrimonial del canto védico (oficial).
-- Pali Text Society, catálogo de publicaciones. Qué respalda: la existencia de ediciones y traducciones del canon pali (oficial).
-- Harold Coward, *Sacred Word and Sacred Text: Scripture in World Religions*, 1988. Qué respalda: la comparación entre tradiciones con atención a la oralidad (sugerida, no consultada en esta versión).
+- Michael Cook, *The Koran: A Very Short Introduction*, Oxford University Press. Qué respalda: la presentación general de la historia y la transmisión del Corán. (ficha confirmada: http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&query=bath.lccn=99057686&recordSchema=dc&maximumRecords=1; consultada el 2026-12-27; contenido no consultado).
+- Frits Staal, *Discovering the Vedas*, 2008. Qué respalda: la descripción de los Vedas y su recitación. (ficha confirmada: https://openlibrary.org/works/OL4230815W; consultada el 2026-12-27; contenido no consultado).
+- Rupert Gethin, *The Foundations of Buddhism*, Oxford University Press, 1998. Qué respalda: la organización del Tripiṭaka y las tradiciones budistas. (ficha confirmada: https://openlibrary.org/works/OL1850375W; consultada el 2026-12-27; contenido no consultado).
+- UNESCO, registro del patrimonio cultural inmaterial: la tradición de la recitación védica. Qué respalda: el reconocimiento patrimonial del canto védico. (oficial; verificada: https://ich.unesco.org/en/RL/tradition-of-vedic-chanting-00062; consultada el 2026-12-27).
+- Pali Text Society, catálogo de publicaciones. Qué respalda: la existencia de ediciones y traducciones del canon pali. (oficial; verificada: https://palitextsociety.org/publications/; consultada el 2026-12-27).
+- Harold Coward, *Sacred Word and Sacred Text: Scripture in World Religions*, 1988. Qué respalda: la comparación entre tradiciones con atención a la oralidad. (ficha confirmada: https://openlibrary.org/works/OL3285089W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

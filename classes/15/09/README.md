@@ -404,12 +404,12 @@ Sobre ética y respeto: una variante no es un arma contra ninguna tradición ni 
 
 ## Fuentes
 
-- Nestle-Aland, *Novum Testamentum Graece*, 28.ª edición, Deutsche Bibelgesellschaft. Qué respalda: el uso de texto establecido, siglas y aparato, explicados en su introducción (sugerida, no consultada en esta versión).
-- *Biblia Hebraica Stuttgartensia*, Deutsche Bibelgesellschaft. Qué respalda: la edición de un manuscrito base con aparato (sugerida, no consultada en esta versión).
-- Bruce M. Metzger, *A Textual Commentary on the Greek New Testament*. Qué respalda: la explicación de las decisiones de un comité editorial (sugerida, no consultada en esta versión).
-- Martin L. West, *Textual Criticism and Editorial Technique*, 1973. Qué respalda: la construcción de un aparato en textos clásicos (sugerida, no consultada en esta versión).
-- Kurt Aland y Barbara Aland, *The Text of the New Testament*. Qué respalda: la descripción de testigos y criterios (sugerida, no consultada en esta versión).
-- Alberto Blecua, *Manual de crítica textual*, 1983. Qué respalda: el vocabulario de la crítica textual en español (sugerida, no consultada en esta versión).
+- Nestle-Aland, *Novum Testamentum Graece*, 28.ª edición, Deutsche Bibelgesellschaft. Qué respalda: el uso de texto establecido, siglas y aparato, explicados en su introducción. (ficha confirmada: https://www.die-bibel.de/en/novum-testamentum-graece-nestle-aland; consultada el 2026-12-27; contenido no consultado; la página del editor confirma la 28.ª edición y su aparato crítico; la introducción no se consultó).
+- *Biblia Hebraica Stuttgartensia*, Deutsche Bibelgesellschaft. Qué respalda: la edición de un manuscrito base con aparato. (verificada: https://www.die-bibel.de/en/biblia-hebraica-stuttgartensia; consultada el 2026-12-27; edición basada en el Códice de Leningrado, con aparato).
+- Bruce M. Metzger, *A Textual Commentary on the Greek New Testament*. Qué respalda: la explicación de las decisiones de un comité editorial. (ficha confirmada: https://openlibrary.org/works/OL1202817W; consultada el 2026-12-27; contenido no consultado).
+- Martin L. West, *Textual Criticism and Editorial Technique*, 1973. Qué respalda: la construcción de un aparato en textos clásicos. (ficha confirmada: https://openlibrary.org/works/OL2682279W; consultada el 2026-12-27; contenido no consultado).
+- Kurt Aland y Barbara Aland, *The Text of the New Testament*. Qué respalda: la descripción de testigos y criterios. (ficha confirmada: https://openlibrary.org/works/OL36141373W; consultada el 2026-12-27; contenido no consultado).
+- Alberto Blecua, *Manual de crítica textual*, 1983. Qué respalda: el vocabulario de la crítica textual en español. (ficha confirmada: https://openlibrary.org/works/OL3994132W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 
