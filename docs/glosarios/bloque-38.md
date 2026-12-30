@@ -114,7 +114,7 @@
 | **Margen de contribución** | Contribution margin | Ingreso neto menos costos variables | [38.16](../../classes/38/16/README.md) |
 | **Margen de seguridad** | safe area | Zona interior libre de riesgo de corte o pliegue | [38.06](../../classes/38/06/README.md) · [38.23](../../classes/38/23/README.md) |
 | **Matriz de riesgos** | Risk register | Lista priorizada con respuestas y responsables | [38.18](../../classes/38/18/README.md) |
-| **Mecenazgo** | Patronage | Apoyo de una persona o entidad sin venta directa | [38.20](../../classes/38/20/README.md) |
+| **Mecenazgo** | Patronage | Apoyo privado a actividades de interés general | [38.20](../../classes/38/20/README.md) |
 | **Mes crítico** | cash shortfall month | Mes que cierra bajo cero o bajo el mínimo. | [38.07](../../classes/38/07/README.md) |
 | **Meses de existencias** | Months of stock | Existencias sobre venta media mensual | [38.16](../../classes/38/16/README.md) |
 | **Meses de stock** | months of supply | Duración de las existencias al ritmo actual. | [38.10](../../classes/38/10/README.md) |

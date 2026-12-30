@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**20 términos** de las clases.
+**21 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -21,10 +21,11 @@
 | **JSON-LD** | JSON-LD | Formato para incluir datos enlazados en una página. | [28.19](../../classes/28/19/README.md) |
 | **juego de palabras** | pun | Gracia basada en dos sentidos de una forma o en formas que suenan igual. | [04.14](../../classes/04/14/README.md) · [10.12](../../classes/10/12/README.md) |
 | **Juego limpio** | fair play | Disponibilidad previa de la información que sostiene la verdad | [07.21](../../classes/07/21/README.md) · [08.04](../../classes/08/04/README.md) · [08.06](../../classes/08/06/README.md) |
+| **Juegos florales** | floral games | Certámenes literarios con ramas y ceremonia de premiación | [23.06](../../classes/23/06/README.md) · [23.12](../../classes/23/12/README.md) |
 | **Jueju** | quatrain | Poema de cuatro versos con reglas formales | [14.07](../../classes/14/07/README.md) |
 | **Juglar** | jongleur | Intérprete que difundía poemas y espectáculo | [14.10](../../classes/14/10/README.md) |
 | **Juicio de valor** | value judgement | Aprobación o condena según un criterio. | [11.08](../../classes/11/08/README.md) · [12.06](../../classes/12/06/README.md) |
-| **Jurado** | Jury, panel | Personas encargadas de seleccionar y decidir | [14.30](../../classes/14/30/README.md) · [23.21](../../classes/23/21/README.md) |
+| **Jurado** | Jury, panel | Personas encargadas de seleccionar y decidir | [14.30](../../classes/14/30/README.md) · [23.01](../../classes/23/01/README.md) · [23.21](../../classes/23/21/README.md) |
 | **Jurisprudencia** | case law | Decisiones de tribunales que orientan la aplicación de la norma. | [11.19](../../classes/11/19/README.md) · [48.07](../../classes/48/07/README.md) |
 | **Justicia ambiental** | environmental justice | Atención al reparto desigual de daños y beneficios ambientales. | [44.11](../../classes/44/11/README.md) |
 | **Justificación** | Justification | Alineación por ambos lados | [26.05](../../classes/26/05/README.md) |

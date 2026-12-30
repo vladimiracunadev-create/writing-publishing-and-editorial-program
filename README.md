@@ -4,7 +4,7 @@
 
 ![Portada del programa](assets/portada.svg)
 
-## **1097 clases · 50 partes · 57 roles · 29 rutas · 3 atlas**
+## **1123 clases · 51 partes · 57 roles · 30 rutas · 4 atlas**
 
 **Programa de aprendizaje en español para leer, escribir, editar, publicar y profesionalizarse en el ecosistema del libro: de escritor/a, corrector/a y editor/a a gerente editorial, guionista, actor/actriz, director/a y productor/a de adaptaciones.**
 
@@ -12,10 +12,10 @@
 [![Seguridad](https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program/actions/workflows/security.yml)
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=for-the-badge)](CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-1097-1f6feb?style=for-the-badge)](classes/README.md)
-[![Partes](https://img.shields.io/badge/partes-50-7c5cff?style=for-the-badge)](partes/README.md)
+[![Clases](https://img.shields.io/badge/clases-1123-1f6feb?style=for-the-badge)](classes/README.md)
+[![Partes](https://img.shields.io/badge/partes-51-7c5cff?style=for-the-badge)](partes/README.md)
 [![Roles](https://img.shields.io/badge/roles-57-2e8b57?style=for-the-badge)](roles/README.md)
-[![Rutas](https://img.shields.io/badge/rutas-29-e67e22?style=for-the-badge)](paths/README.md)
+[![Rutas](https://img.shields.io/badge/rutas-30-e67e22?style=for-the-badge)](paths/README.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=for-the-badge)](README.md)
 [![Contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-7c5cff?style=for-the-badge)](LICENSE-CONTENT.md)
 [![Código](https://img.shields.io/badge/código-MIT-3fb950?style=for-the-badge)](LICENSE)
@@ -46,7 +46,7 @@
 ---
 
 > [!IMPORTANT]
-> **Versión 0.1.0 (inicial).** El temario, los roles, las rutas y la documentación están completos y auditados, y **las 1097 clases están desarrolladas** (mínimo 5.000 palabras cada una, con figuras SVG). Faltan la **verificación de las fuentes** y la **revisión por especialistas**: muchas referencias figuran como sugeridas y no consultadas. Consulta el [estado honesto](docs/ESTADO.md) y el [roadmap](ROADMAP.md).
+> **Versión 0.1.0 (inicial).** El temario, los roles, las rutas y la documentación están completos y auditados, y **las 1123 clases están desarrolladas** (mínimo 5.000 palabras cada una, con figuras SVG). Faltan la **verificación de las fuentes** y la **revisión por especialistas**: muchas referencias figuran como sugeridas y no consultadas. Consulta el [estado honesto](docs/ESTADO.md) y el [roadmap](ROADMAP.md).
 
 > [!NOTE]
 > **Aviso:** es material educativo. No es asesoría legal ni garantiza empleo o ingresos. Las plantillas de derechos y contratos son didácticas. Lee [ética e integridad](ETICA_E_INTEGRIDAD.md).
@@ -55,6 +55,7 @@
 
 Un currículo **secuencial, abierto y trazable** que lleva de los fundamentos de lectura, escucha y escritura hasta la carrera editorial, la crítica, la innovación y un proyecto final (*capstone*). Cada parte tiene el tamaño que exige su tema —de 12 a 39 clases—: **no hay una cuota cerrada** y el programa crece añadiendo clases en una única [fuente de verdad](scripts/curriculum_source.py).
 
+- 🏆 **Oportunidades:** premios, concursos, becas y fondos: cómo investigarlos, leer sus bases y decidir antes de publicar ([atlas](atlas/PREMIOS-LITERARIOS-Y-CERTAMENES.md)).
 - 📖 **Oficio:** lengua, narrativa, géneros, poesía, humor, periodismo, ensayo, corrección y edición.
 - 🏭 **Industria:** editorial tradicional, autopublicación, producción física y digital, cadena de suministro, ventas y marketing.
 - 🧾 **Negocio y derechos:** autor profesional, propiedad intelectual, la editorial como empresa, dirección y gerencia, datos y economía.
@@ -67,17 +68,17 @@ Un currículo **secuencial, abierto y trazable** que lleva de los fundamentos de
 | Nivel | Qué es | Cantidad |
 |---|---|--:|
 | 📦 **Programa** | Todo el recorrido | 1 |
-| 🗂️ **Parte** | Bloque temático de tamaño variable (12–39 clases) con su [mapa de aprendizaje](partes/README.md) | 50 |
-| 📄 **Clase** | Documento de estudio con evidencia obligatoria | 1097 |
+| 🗂️ **Parte** | Bloque temático de tamaño variable (12–39 clases) con su [mapa de aprendizaje](partes/README.md) | 51 |
+| 📄 **Clase** | Documento de estudio con evidencia obligatoria | 1123 |
 | 👥 **Rol** | Perfil profesional con ficha, ruta de formación y progresión | 57 |
-| 🧭 **Ruta** | Itinerario ordenado de partes para una especialización | 29 |
-| 🗺️ **Atlas** | Autores, obras, tradiciones/textos/movimientos | 3 |
+| 🧭 **Ruta** | Itinerario ordenado de partes para una especialización | 30 |
+| 🗺️ **Atlas** | Autores, obras, tradiciones/textos/movimientos y premios literarios | 4 |
 
 ```mermaid
 flowchart LR
-    A["📚 1097 clases<br/>50 partes"] --> B["🧭 29 rutas"]
+    A["📚 1123 clases<br/>51 partes"] --> B["🧭 30 rutas"]
     A --> R["👥 57 roles<br/>8 familias"]
-    A --> C["🗺️ 3 atlas"]
+    A --> C["🗺️ 4 atlas"]
     B --> D["🎓 Capstone<br/>manuscrito → publicación"]
     R --> D
     C --> D
@@ -85,7 +86,7 @@ flowchart LR
     T["🧰 Plantillas<br/>y evidencia"] --> D
 ```
 
-## 📚 Los 50 bloques
+## 📚 Los 51 bloques
 
 Cada **bloque** (parte) es una guía navegable: de qué trata, por qué está en ese lugar, mapa de clases en SVG, qué se estudia en cada clase, conceptos, ejemplos, errores frecuentes, glosario, criterio de cierre y fuentes. Tienen el tamaño que exige su tema (12 a 39 clases). **📘** = guía completa · **📝** = resumen · **✅ clases** = todas las clases del bloque desarrolladas (mínimo 5.000 palabras cada una, con figuras; revisión experta pendiente). [Índice de bloques](partes/README.md) · [Todas las clases](classes/README.md).
 
@@ -114,7 +115,7 @@ Cada **bloque** (parte) es una guía navegable: de qué trata, por qué está en
 | **20** | [Construcción integral de un libro](partes/20-construccion-integral-de-un-libro.md) | Aprendes a convertir un manuscrito en un libro completo: estructura, paratextos, diseño interior y cubierta, archivos de imprenta y digitales, metadatos y control final. | [23](classes/20/01/README.md) | 📘 ✅ clases |
 | **21** | [Editorial tradicional y cargos](partes/21-editorial-tradicional-y-cargos.md) | Aprendes cómo funciona una editorial tradicional: sus tipos, cargos, procesos, contratos, dinero y calendario, y cómo se coordinan sus equipos para publicar. | [28](classes/21/01/README.md) | 📘 ✅ clases |
 | **22** | [Autor profesional y negocio](partes/22-autor-profesional-y-negocio.md) | Aprendes a trabajar como autor profesional: marca, plataforma, propuestas, contratos, ingresos, impuestos, tiempo, comunidad y un plan de carrera sostenible. | [20](classes/22/01/README.md) | 📘 ✅ clases |
-| **23** | [Premios literarios, certámenes internacionales y oportunidades profesionales del escritor](partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md) | Aprendes a encontrar, verificar y elegir premios, becas y convocatorias, a leer sus bases, preparar expedientes y sostener un plan anual sin prometer resultados. | [26](classes/23/01/README.md) | 📘 |
+| **23** | [Premios literarios, certámenes internacionales y oportunidades profesionales del escritor](partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md) | Aprendes a encontrar, verificar y elegir premios, becas y convocatorias, a leer sus bases, preparar expedientes y sostener un plan anual sin prometer resultados. | [26](classes/23/01/README.md) | 📘 ✅ clases |
 | **24** | [Autopublicación y plataformas online](partes/24-autopublicacion-y-plataformas-online.md) | Decidir, preparar y operar la publicación independiente de un libro en plataformas online, comparando formatos, canales, costos, riesgos y controles de calidad. | [25](classes/24/01/README.md) | 📘 ✅ clases |
 | **25** | [Software y producción editorial](partes/25-software-y-produccion-editorial.md) | Aprendes a elegir y combinar herramientas de escritura, edición, maquetación, conversión y gestión para producir un libro con un flujo ordenado y verificable. | [29](classes/25/01/README.md) | 📘 ✅ clases |
 | **26** | [Tipografía, diseño y producción física](partes/26-tipografia-diseno-y-produccion-fisica.md) | Entender la tipografía, el diseño y la producción física del libro para decidir, especificar y presupuestar un impreso con criterio. | [24](classes/26/01/README.md) | 📘 ✅ clases |
@@ -169,7 +170,18 @@ Cada ruta ordena las partes que debes recorrer. [Ver todas →](paths/README.md)
 | **Núcleo** | 01–13 | Lector crítico · Escritor/a de ficción · No ficción · Corrección · Edición · Autor independiente · Gerencia editorial · Diseño y maquetación · Producción · IA editorial · Audiolibro y podcast · Derechos · Traducción |
 | **V4** | 14–22 | Publicación científica · Bibliotecología · Metadatos · Digital Publishing · Producción física · Seriadas · Editorial científica · Accesibilidad · Internacionalización |
 | **V5** | 23–29 | Periodismo · Artículos/no ficción · Marketing del libro · Humor/comedia · Poesía/antipoesía · Historia del lenguaje/escritura · Oratoria/entrevista |
+| **V6** | 30 | [Escritor/a profesional y participación en certámenes literarios](paths/30-escritor-certamenes.md) |
 | **Destacada** | — | **Libro → cine → serie → teatro → cómic → audio → videojuego → transmedia**, con camino inverso de novelización: [ruta](paths/ADAPTACION-AUDIOVISUAL-ESCENICA-TRANSMEDIA.md) |
+
+## 🏆 Premios, becas y certámenes
+
+El [bloque 23](partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md) se estudia antes de la autopublicación, porque muchos concursos exigen obra inédita. Lo acompañan:
+
+- el [atlas de premios literarios y certámenes](atlas/PREMIOS-LITERARIOS-Y-CERTAMENES.md), con la fecha de consulta y el nivel de verificación de cada entrada;
+- el catálogo en [JSON](data/premios-literarios.json) y [CSV](data/premios-literarios.csv), consultable con `python3 scripts/premios.py --help`;
+- la [ruta 30](paths/30-escritor-certamenes.md) y las [plantillas](templates/README.md) de investigación, análisis de bases y postulación.
+
+> Las convocatorias cambian en cada edición. Antes de enviar nada, abre las bases oficiales.
 
 ## 📖 Glosarios
 
@@ -198,7 +210,7 @@ El programa se apoya en **fuentes primarias y normas vigentes**: RAE/ASALE y man
 - 📅 [Syllabus y cronograma](docs/syllabus.md) — horas por parte y plan orientativo.
 - 📊 [Rúbrica de evaluación](docs/rubrica-evaluacion.md) — cómo puntuar evidencias y proyectos.
 - 🎓 [Examen final por familia de roles](docs/examen-final-por-rol.md).
-- 🧰 [Plantillas](templates/README.md) — evidencia, informes, hoja de estilo, metadatos, derechos, lanzamiento.
+- 🧰 [Plantillas](templates/README.md) — evidencia, informes, hoja de estilo, metadatos, derechos, lanzamiento y postulación a premios.
 - 🎖️ [Credenciales y formación](docs/CREDENCIALES.md).
 
 ## 🚀 Cómo usar el programa
@@ -213,17 +225,18 @@ El programa se apoya en **fuentes primarias y normas vigentes**: RAE/ASALE y man
 
 ```text
 .
-├── classes/      1097 clases en classes/BB/CC (bloque/clase) e índice
+├── classes/      1123 clases en classes/BB/CC (bloque/clase) e índice
 ├── partes/       mapa de aprendizaje de cada parte
 ├── roles/        57 fichas de rol + catálogo y matriz de confusiones
-├── paths/        29 rutas por especialización
-├── atlas/        autores · obras · tradiciones, textos y movimientos
+├── paths/        30 rutas por especialización
+├── atlas/        autores · obras · tradiciones y movimientos · premios literarios
 ├── docs/         programa maestro, syllabus, rúbrica, glosario, FAQ, estado…
 ├── templates/    plantillas de evidencia y trabajo editorial
 ├── labs/         laboratorios y simuladores (definidos)
 ├── sources/      fuentes y normas de referencia
-├── data/         currículo (JSON/CSV), roles y manifiesto
+├── data/         currículo (JSON/CSV), roles, glosarios, premios y manifiesto
 ├── scripts/      fuente del currículo, generador y auditoría (Python estándar)
+├── tests/        pruebas de las herramientas
 ├── assets/       portada y recursos gráficos
 └── .github/      CI, seguridad, plantillas de issues y PR
 ```
@@ -234,7 +247,7 @@ Cada `push` y cada PR pasan por integración continua:
 
 | ⚙️ Workflow | Qué cubre |
 |---|---|
-| 🧪 [ci.yml](.github/workflows/ci.yml) | auditoría del currículo, roles y enlaces; verificación de que los archivos generados están al día; `markdownlint` |
+| 🧪 [ci.yml](.github/workflows/ci.yml) | auditoría del currículo, roles y enlaces; pruebas de las herramientas; verificación de que los archivos generados están al día; `markdownlint` |
 | 🔒 [security.yml](.github/workflows/security.yml) | escaneo de secretos (`gitleaks`), semanal y en cada cambio |
 | 🤖 [dependabot](.github/dependabot.yml) | actualización de acciones |
 
@@ -243,6 +256,8 @@ Local:
 ```bash
 python3 scripts/audit.py             # valida currículo, roles, enlaces, UTF-8
 python3 scripts/build_curriculum.py  # regenera clases, partes, datos y documentos derivados
+python3 -m unittest discover -s tests  # pruebas de renumeración y del catálogo
+python3 scripts/premios.py --abiertas  # convocatorias del catálogo aún sin cerrar
 ```
 
 ## 🎯 Qué es y qué no es este programa
@@ -253,7 +268,7 @@ python3 scripts/build_curriculum.py  # regenera clases, partes, datos y document
 
 ### ✅ Lo que sí es
 
-- 📚 un currículo **abierto y ordenado** de 1097 clases con tamaño variable por parte;
+- 📚 un currículo **abierto y ordenado** de 1123 clases con tamaño variable por parte;
 - 👥 un **catálogo de 57 roles** con ruta de formación y progresión;
 - 🧰 un conjunto de **plantillas** para producir evidencia real;
 - 🧭 rutas por especialización y **atlas** de autores, obras y movimientos;
@@ -268,7 +283,7 @@ python3 scripts/build_curriculum.py  # regenera clases, partes, datos y document
 - 🚫 asesoría legal, fiscal ni de inversión;
 - 🚫 una promesa de empleo o de ingresos;
 - 🚫 una colección de textos copiados: se estudian **mecanismos**, no voces;
-- 🚫 (todavía) un curso revisado por especialistas: las 1097 clases están redactadas, pero sus fuentes están sin verificar en buena parte.
+- 🚫 (todavía) un curso revisado por especialistas: las 1123 clases están redactadas, pero sus fuentes están sin verificar en buena parte.
 
 </td>
 </tr>

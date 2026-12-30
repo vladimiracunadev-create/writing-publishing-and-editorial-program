@@ -41,7 +41,7 @@
 | **Cobertura de existencias** | stock cover | Tiempo que duraría el inventario al ritmo actual | [39.03](../../classes/39/03/README.md) |
 | **Coedición** | co-edition | Publicación compartida por dos o más editoriales | [39.19](../../classes/39/19/README.md) |
 | **Comité editorial** | editorial board | Grupo que discute y decide publicaciones, donde existe | [39.04](../../classes/39/04/README.md) |
-| **Compromiso** | commitment | Gasto pactado y no pagado | [39.05](../../classes/39/05/README.md) |
+| **compromiso** | commitment | Periodo en que la obra no puede usarse libremente | [39.05](../../classes/39/05/README.md) |
 | **Concesión** | concession | Reconocimiento de un punto contrario | [39.09](../../classes/39/09/README.md) |
 | **conflicto de interés** | conflict of interest | Situación en que un interés propio puede influir en lo que se afirma. | [39.04](../../classes/39/04/README.md) · [39.21](../../classes/39/21/README.md) |
 | **Conocimiento tácito** | tacit knowledge | Saber por experiencia difícil de escribir | [39.20](../../classes/39/20/README.md) |
@@ -80,7 +80,7 @@
 | **Escenario** | scenario | Hipótesis coherente de resultados | [39.02](../../classes/39/02/README.md) |
 | **Especificación** | specification | Descripción comprobable de una característica del producto. | [39.10](../../classes/39/10/README.md) |
 | **Estacionalidad** | seasonality | Variación que se repite según la época del año | [39.13](../../classes/39/13/README.md) |
-| **Estrategia** | strategy | Elecciones coherentes para lograr un resultado con recursos limitados | [39.02](../../classes/39/02/README.md) |
+| **estrategia** | strategy | Objetivos, criterios, calendario y límites de postulación | [39.02](../../classes/39/02/README.md) |
 | **Ética directiva** | managerial ethics | Juicio sobre el uso del poder de dirigir | [39.21](../../classes/39/21/README.md) |
 | **Expectativa** | expectation | lo que el texto hace anticipar | [39.08](../../classes/39/08/README.md) |
 | **Fe de erratas** | Errata | Nota que corrige errores publicados | [39.16](../../classes/39/16/README.md) · [39.17](../../classes/39/17/README.md) |

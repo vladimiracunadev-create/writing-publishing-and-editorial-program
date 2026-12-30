@@ -2,7 +2,7 @@
 
 Oralidad, mito, épica, textos religiosos, filosofía, movimientos literarios, vanguardias, boom, antipoesía y literatura digital. Clases: [Parte 14 · Literatura mundial y tradiciones](../partes/README.md) y [Parte 15 · La Biblia y los textos sagrados](../partes/README.md).
 
-> Estado 0.1.0: **mapa de movimientos y tradiciones**; las fichas completas se desarrollan por etapas.
+> Estado 0.1.0: **mapa de movimientos y tradiciones**; las fichas completas se desarrollan por etapas. Sobre premios y canon: [atlas de premios literarios](PREMIOS-LITERARIOS-Y-CERTAMENES.md).
 
 ## Movimientos y escuelas
 

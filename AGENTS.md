@@ -31,6 +31,12 @@ Toda clase tiene un mínimo de 5000 palabras (sin contar código ni fuentes) y p
 - Distinguir hecho documentado, inferencia pedagógica, ejemplo hipotético y práctica que depende del contexto.
 - Una fuente comercial documenta cómo funciona un producto; no prueba su superioridad.
 
+## Premios y convocatorias
+- La fuente es `data/premios/*.json`; el atlas, el JSON y el CSV se generan (ver [CONTRIBUTING](CONTRIBUTING.md)).
+- Cada entrada declara su nivel de verificación y la fecha de consulta. Lo no visto queda vacío: no se inventan fechas, importes ni requisitos.
+- Una edición nueva se **añade**; no se sobrescribe la anterior. Nunca se presenta una convocatoria pasada como vigente.
+- No se enseñan métodos para ocultar el uso de IA ni para incumplir bases, y ninguna herramienta postula en nombre de nadie.
+
 ## Derechos, ética e IA
 - Se estudian **mecanismos**, no se copian voces ni se reproducen obras con derechos. Citas breves y justificadas.
 - La IA no es fuente primaria. Todo uso se registra con la [declaración de uso de IA](templates/declaracion-uso-ia.md).

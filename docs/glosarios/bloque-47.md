@@ -59,7 +59,7 @@
 | **Control de calidad** | Quality assurance | Procedimientos para comprobar y sostener la calidad | [47.22](../../classes/47/22/README.md) |
 | **Control de coherencia** | Consistency check | Cotejo de datos entre documentos | [47.28](../../classes/47/28/README.md) |
 | **Control de versiones** | version control | Práctica que conserva la historia de cambios y permite recuperarlos | [47.25](../../classes/47/25/README.md) |
-| **Convenio** | Grant agreement | Acuerdo que formaliza la ayuda y sus condiciones | [47.16](../../classes/47/16/README.md) |
+| **Convenio** | Grant agreement | Acuerdo que fija actividades, pagos y rendición | [47.16](../../classes/47/16/README.md) |
 | **Convocatoria** | call for submissions | Llamada pública a presentar obras, propuestas o proyectos | [47.08](../../classes/47/08/README.md) |
 | **Coordinación de intimidad** | Intimacy coordination | Especialidad que acuerda y protege escenas íntimas | [47.03](../../classes/47/03/README.md) · [47.27](../../classes/47/27/README.md) |
 | **Coproducción** | Co-production | Impresión o producción conjunta para compartir costos | [47.14](../../classes/47/14/README.md) · [47.16](../../classes/47/16/README.md) |
@@ -75,7 +75,7 @@
 | **Dependencia** | dependency | Necesidad que una parte tiene de la otra | [47.25](../../classes/47/25/README.md) |
 | **Derechos conexos** | related rights | Derechos de intérpretes, productores y emisoras. | [47.18](../../classes/47/18/README.md) |
 | **Derechos morales** | moral rights | Facultades ligadas a la persona del autor, como la autoría y la integridad | [47.17](../../classes/47/17/README.md) |
-| **Derivados** | merchandising | Productos basados en la obra. | [47.24](../../classes/47/24/README.md) |
+| **Derivados** | derivative uses | Usos de la obra en otros medios o productos | [47.24](../../classes/47/24/README.md) |
 | **Desglose** | breakdown | Listado por escena de elementos necesarios para producir. | [47.13](../../classes/47/13/README.md) |
 | **Diegético** | Diegetic | Sonido que pertenece al mundo de la historia | [47.12](../../classes/47/12/README.md) |
 | **Dirección de arte** | Art direction | Responsabilidad sobre lo que hay delante de la cámara | [47.10](../../classes/47/10/README.md) |
@@ -129,7 +129,7 @@
 | **Inserto** | Insert | Plano breve de un detalle | [47.09](../../classes/47/09/README.md) |
 | **Labial** | Labial / bilabial | Sonido que implica los labios, como p, b o m | [47.06](../../classes/47/06/README.md) |
 | **Lectura analítica** | Script analysis | Examen del texto para separar datos, inferencias y preguntas | [47.01](../../classes/47/01/README.md) |
-| **Lectura dramatizada** | Staged reading | Lectura con voces repartidas y pocos medios | [47.07](../../classes/47/07/README.md) |
+| **Lectura dramatizada** | staged reading | Presentación del texto con voces y sin montaje completo | [47.07](../../classes/47/07/README.md) |
 | **Lectura fácil** | easy read | Textos adaptados con pautas y validación | [47.26](../../classes/47/26/README.md) |
 | **Lengua de señas** | sign language | Lengua completa que se realiza con las manos y el cuerpo. | [47.26](../../classes/47/26/README.md) |
 | **Libre de regalías** | Royalty-free | Sin pago por uso adicional dentro de las condiciones de la licencia | [47.18](../../classes/47/18/README.md) |

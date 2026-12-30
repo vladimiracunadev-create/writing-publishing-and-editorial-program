@@ -7,7 +7,7 @@ Punto de entrada a las guías del programa. Volver al [README principal](../READ
 - [Rutas](../paths/README.md) · [Roles](../roles/README.md) · [Fuentes](../sources/FUENTES.md) · [Estándares V4](../sources/ESTANDARES-V4.md) · [Laboratorios](../labs/README.md)
 
 ## Atlas
-- [Autores](../atlas/AUTORES.md) · [Obras](../atlas/OBRAS.md) · [Tradiciones, textos y movimientos](../atlas/TRADICIONES-TEXTOS-MOVIMIENTOS.md)
+- [Autores](../atlas/AUTORES.md) · [Obras](../atlas/OBRAS.md) · [Tradiciones, textos y movimientos](../atlas/TRADICIONES-TEXTOS-MOVIMIENTOS.md) · [Premios literarios y certámenes](../atlas/PREMIOS-LITERARIOS-Y-CERTAMENES.md)
 
 ## Guías temáticas
 - [Accesibilidad, seguridad y preservación](ACCESIBILIDAD-SEGURIDAD-PRESERVACION.md)

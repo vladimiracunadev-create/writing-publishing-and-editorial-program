@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**91 términos** de las clases.
+**95 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -36,7 +36,9 @@
 | **Base y superestructura** | base and superstructure | Imagen de la relación entre economía e instituciones e ideas. | [44.08](../../classes/44/08/README.md) |
 | **Bases** | rules or guidelines | condiciones escritas de una convocatoria | [09.19](../../classes/09/19/README.md) · [14.30](../../classes/14/30/README.md) · [17.14](../../classes/17/14/README.md) · [38.12](../../classes/38/12/README.md) · +4 |
 | **Bases de envío** | submission guidelines | Requisitos que publica cada editorial | [22.04](../../classes/22/04/README.md) |
-| **Beca de creación** | writing grant | Apoyo concedido para desarrollar un proyecto | [22.08](../../classes/22/08/README.md) · [23.04](../../classes/23/04/README.md) |
+| **Beca** | Fellowship / grant | Recursos para realizar un proyecto o formación | [23.02](../../classes/23/02/README.md) |
+| **Beca de creación** | writing grant | Apoyo concedido para desarrollar un proyecto | [22.08](../../classes/22/08/README.md) · [23.04](../../classes/23/04/README.md) · [23.18](../../classes/23/18/README.md) |
+| **Beca sin restricciones** | unrestricted grant | Apoyo que no exige un gasto o una obra concreta | [23.08](../../classes/23/08/README.md) |
 | **Bhagavad Gita** | Bhagavad Gita | Diálogo entre Arjuna y Krishna dentro del Mahabharata | [14.06](../../classes/14/06/README.md) |
 | **Biblia** | series bible | Documento de referencia de un universo o serie | [45.20](../../classes/45/20/README.md) · [46.08](../../classes/46/08/README.md) |
 | **Biblia de formato** | Format bible | Documento con el saber hacer y las reglas | [47.24](../../classes/47/24/README.md) |
@@ -58,6 +60,7 @@
 | **Biblioterapia** | bibliotherapy | Uso de lecturas como apoyo al bienestar | [08.25](../../classes/08/25/README.md) · [35.07](../../classes/35/07/README.md) |
 | **Bidireccional** | bidirectional | Texto que mezcla sentidos de lectura | [16.09](../../classes/16/09/README.md) · [32.10](../../classes/32/10/README.md) |
 | **Bien formado** | well-formed | Que respeta las reglas de forma de XML | [29.11](../../classes/29/11/README.md) |
+| **Bienal** | biennial | Convocatoria cada dos años | [23.07](../../classes/23/07/README.md) |
 | **Bifolio** | bifolium | Hoja doblada que forma dos folios | [16.11](../../classes/16/11/README.md) · [42.02](../../classes/42/02/README.md) |
 | **Bifurcación** | fork | Dos versiones divergentes de un mismo punto de partida | [19.14](../../classes/19/14/README.md) |
 | **Biografía** | Biography | Relato documentado de la vida de otra persona | [08.20](../../classes/08/20/README.md) |
@@ -81,12 +84,13 @@
 | **Boca a boca** | word of mouth | Recomendación transmitida entre personas | [35.11](../../classes/35/11/README.md) |
 | **Boceto** | rough sketch | Versión rápida para probar la composición antes del arte final. | [10.09](../../classes/10/09/README.md) · [20.14](../../classes/20/14/README.md) · [21.09](../../classes/21/09/README.md) |
 | **Boletín** | newsletter | Envío periódico a personas suscritas | [21.16](../../classes/21/16/README.md) · [22.03](../../classes/22/03/README.md) · [24.16](../../classes/24/16/README.md) · [30.09](../../classes/30/09/README.md) · +1 |
+| **Boletín oficial** | Official gazette | Publicación donde las administraciones anuncian actos y convocatorias | [23.03](../../classes/23/03/README.md) |
 | **Bolsillo de masas** | Mass-market paperback | Edición pequeña y económica de gran tirada | [42.15](../../classes/42/15/README.md) |
 | **Booktuber** | booktuber | Creador que habla de libros en video largo | [41.10](../../classes/41/10/README.md) |
 | **Boom** | Boom | Proyección internacional de la novela hispanoamericana en los años sesenta. | [14.22](../../classes/14/22/README.md) |
 | **Boom latinoamericano** | Latin American Boom | Difusión internacional simultánea de novelistas de la región en los años sesenta | [13.08](../../classes/13/08/README.md) |
 | **Borrado** | erasure | Supresión o transformación que oculta una identidad. | [49.03](../../classes/49/03/README.md) |
-| **Borrador** | draft | Intento ordenado y completo en lo grueso, aún imperfecto. | [02.03](../../classes/02/03/README.md) · [02.16](../../classes/02/16/README.md) · [12.16](../../classes/12/16/README.md) · [20.02](../../classes/20/02/README.md) |
+| **Borrador** | draft | Intento ordenado y completo en lo grueso, aún imperfecto. | [02.03](../../classes/02/03/README.md) · [02.16](../../classes/02/16/README.md) · [12.16](../../classes/12/16/README.md) · [20.02](../../classes/20/02/README.md) · +1 |
 | **Botella** | Branch and bottleneck | Estructura con ramas que confluyen en puntos obligatorios | [46.20](../../classes/46/20/README.md) |
 | **Bóveda** | vault | Carpeta de notas y adjuntos sobre la que trabaja Obsidian | [25.06](../../classes/25/06/README.md) |
 | **Braille** | braille | Sistema táctil de lectura y escritura basado en celdas de puntos | [26.23](../../classes/26/23/README.md) · [48.15](../../classes/48/15/README.md) |

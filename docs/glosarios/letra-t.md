@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**239 términos** de las clases.
+**240 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -92,7 +92,7 @@
 | **Territorio exclusivo** | exclusive territory | Zona reservada a una parte | [21.26](../../classes/21/26/README.md) |
 | **Terror** | terror / horror fiction | Relato organizado para provocar miedo o inquietud ante una amenaza. | [08.07](../../classes/08/07/README.md) |
 | **Tesauro** | thesaurus | Vocabulario controlado con relaciones entre términos. | [31.04](../../classes/31/04/README.md) |
-| **Tesis** | claim, thesis | afirmación discutible que un argumento sostiene | [02.08](../../classes/02/08/README.md) · [05.02](../../classes/05/02/README.md) · [07.33](../../classes/07/33/README.md) · [08.22](../../classes/08/22/README.md) · +7 |
+| **Tesis** | claim, thesis | afirmación discutible que un argumento sostiene | [02.08](../../classes/02/08/README.md) · [05.02](../../classes/05/02/README.md) · [07.33](../../classes/07/33/README.md) · [08.22](../../classes/08/22/README.md) · +8 |
 | **Testigo** | witness | Manuscrito, versión o cita que informa sobre una lectura. | [15.09](../../classes/15/09/README.md) · [19.08](../../classes/19/08/README.md) · [42.03](../../classes/42/03/README.md) |
 | **Testigo activo** | Active bystander | Quien interviene o apoya de forma segura | [47.27](../../classes/47/27/README.md) |
 | **Testimonio** | testimonial | Relato de una persona sobre su propia experiencia, usado en una comunicación | [07.26](../../classes/07/26/README.md) · [08.25](../../classes/08/25/README.md) · [08.33](../../classes/08/33/README.md) · [12.13](../../classes/12/13/README.md) · +11 |
@@ -227,10 +227,11 @@
 | **Transtextualidad** | transtextuality | En Genette, conjunto de relaciones de un texto con otros. | [44.13](../../classes/44/13/README.md) |
 | **Trasfondo** | backstory | Hechos anteriores al relato que afectan al presente. | [08.02](../../classes/08/02/README.md) |
 | **Traspaso** | handover | Entrega que permite a otra persona continuar sin explicación oral | [19.36](../../classes/19/36/README.md) · [21.03](../../classes/21/03/README.md) · [24.18](../../classes/24/18/README.md) · [25.01](../../classes/25/01/README.md) · +1 |
+| **Tratado fiscal** | Tax treaty | Acuerdo que puede reducir retenciones o evitar doble imposición | [23.09](../../classes/23/09/README.md) |
 | **Tratamiento** | form of address | forma de dirigirse al lector, como tú, vos o usted | [02.07](../../classes/02/07/README.md) · [06.03](../../classes/06/03/README.md) · [13.14](../../classes/13/14/README.md) · [37.19](../../classes/37/19/README.md) · +5 |
-| **Trato nacional** | national treatment | Dar a autores extranjeros la misma protección que a los propios. | [37.01](../../classes/37/01/README.md) · [42.21](../../classes/42/21/README.md) |
+| **Trato nacional** | National treatment | Igual protección a obras extranjeras que a las propias | [23.09](../../classes/23/09/README.md) · [37.01](../../classes/37/01/README.md) · [42.21](../../classes/42/21/README.md) |
 | **Travelling** | dolly, tracking | Desplazamiento de la cámara | [45.15](../../classes/45/15/README.md) · [47.09](../../classes/47/09/README.md) |
-| **Trazabilidad** | traceability | Posibilidad de seguir una afirmación hasta su apoyo | [05.21](../../classes/05/21/README.md) · [11.12](../../classes/11/12/README.md) · [15.12](../../classes/15/12/README.md) · [18.18](../../classes/18/18/README.md) · +16 |
+| **Trazabilidad** | traceability | Posibilidad de seguir una afirmación hasta su apoyo | [05.21](../../classes/05/21/README.md) · [11.12](../../classes/11/12/README.md) · [15.12](../../classes/15/12/README.md) · [18.18](../../classes/18/18/README.md) · +18 |
 | **Tríada** | triad | Sistema de tres personajes que se afectan | [07.15](../../classes/07/15/README.md) |
 | **Triaje** | triage | Priorización según gravedad y certeza. | [50.08](../../classes/50/08/README.md) |
 | **Triangulación** | triangulation | Apoyo de una afirmación en fuentes independientes. | [33.04](../../classes/33/04/README.md) · [35.16](../../classes/35/16/README.md) · [43.01](../../classes/43/01/README.md) |

@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**315 términos** de las clases.
+**317 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -43,7 +43,8 @@
 | **Declaración de uso** | use disclosure | Registro de qué herramientas intervinieron y cómo | [19.30](../../classes/19/30/README.md) · [32.16](../../classes/32/16/README.md) · [33.25](../../classes/33/25/README.md) · [33.26](../../classes/33/26/README.md) · +1 |
 | **Declaración de uso de IA** | AI use statement | Registro de herramientas, tareas y comprobaciones | [17.18](../../classes/17/18/README.md) · [25.29](../../classes/25/29/README.md) · [33.02](../../classes/33/02/README.md) · [34.18](../../classes/34/18/README.md) · +5 |
 | **Declaración de vínculo** | Disclosure | Aviso de relación, regalo o pago que afecta al juicio | [22.14](../../classes/22/14/README.md) · [35.11](../../classes/35/11/README.md) |
-| **declaración jurada** | sworn statement | Afirmación firmada con responsabilidad por su veracidad | [23.22](../../classes/23/22/README.md) |
+| **Declaración jurada** | sworn statement | Afirmación formal cuya falsedad trae consecuencias | [23.05](../../classes/23/05/README.md) · [23.22](../../classes/23/22/README.md) |
+| **Declarar desierto** | no award | Decisión de no otorgar el premio | [23.07](../../classes/23/07/README.md) |
 | **Declarativo** | Declaration | Acto que cambia un estado de cosas por decirlo quien puede hacerlo. | [04.08](../../classes/04/08/README.md) |
 | **Declinar** | Decline to answer | Decir abiertamente que no se contestará | [18.14](../../classes/18/14/README.md) |
 | **Decodificación** | decoding | Paso de los signos escritos a las palabras de la lengua | [35.01](../../classes/35/01/README.md) |
@@ -77,7 +78,7 @@
 | **Dependencia del proveedor** | Vendor lock-in | Dificultad de abandonar una herramienta o servicio | [25.01](../../classes/25/01/README.md) · [25.11](../../classes/25/11/README.md) · [39.14](../../classes/39/14/README.md) |
 | **Dependencia doble** | matrix reporting | Situación en la que se responde ante dos líneas de autoridad. | [21.03](../../classes/21/03/README.md) |
 | **Depósito** | consignment | Entrega de ejemplares que se pagan al venderse | [21.14](../../classes/21/14/README.md) · [28.13](../../classes/28/13/README.md) · [29.12](../../classes/29/12/README.md) · [29.22](../../classes/29/22/README.md) · +5 |
-| **Depósito legal** | legal deposit | entrega obligatoria de ejemplares según la ley | [09.19](../../classes/09/19/README.md) · [20.20](../../classes/20/20/README.md) · [21.18](../../classes/21/18/README.md) · [22.15](../../classes/22/15/README.md) · +11 |
+| **Depósito legal** | legal deposit | entrega obligatoria de ejemplares según la ley | [09.19](../../classes/09/19/README.md) · [20.20](../../classes/20/20/README.md) · [21.18](../../classes/21/18/README.md) · [22.15](../../classes/22/15/README.md) · +12 |
 | **Depuración de conversión** | debug pipeline | Guardado de las etapas intermedias para localizar un defecto | [25.21](../../classes/25/21/README.md) |
 | **Dequeísmo** | — | Inserción indebida de «de» ante «que» | [03.19](../../classes/03/19/README.md) · [19.05](../../classes/19/05/README.md) |
 | **Derecho a la propia imagen** | image rights | Protección de la persona retratada, según la ley aplicable. | [11.15](../../classes/11/15/README.md) |
@@ -102,7 +103,7 @@
 | **deriva de contenido** | content drift | Cambio del contenido bajo la misma dirección | [31.18](../../classes/31/18/README.md) |
 | **Derivación** | derivation | Formación con prefijos o sufijos | [03.22](../../classes/03/22/README.md) · [08.25](../../classes/08/25/README.md) |
 | **Derivado** | derived word | Palabra formada a partir de otra con prefijos o sufijos. | [03.03](../../classes/03/03/README.md) · [25.24](../../classes/25/24/README.md) |
-| **Derivados** | merchandising | Productos basados en la obra. | [37.09](../../classes/37/09/README.md) · [45.12](../../classes/45/12/README.md) · [47.24](../../classes/47/24/README.md) |
+| **Derivados** | derivative uses | Usos de la obra en otros medios o productos | [23.16](../../classes/23/16/README.md) · [37.09](../../classes/37/09/README.md) · [45.12](../../classes/45/12/README.md) · [47.24](../../classes/47/24/README.md) |
 | **Derogación** | repeal | Pérdida de vigencia total o parcial de una norma. | [48.07](../../classes/48/07/README.md) |
 | **Desacuerdo registrado** | recorded disagreement | Diferencia anotada con lo que haría falta para resolverla. | [50.05](../../classes/50/05/README.md) |
 | **Desajuste prosódico** | prosodic mismatch | Choque entre el acento de la palabra y el acento musical. | [09.15](../../classes/09/15/README.md) |
@@ -139,7 +140,7 @@
 | **Desgaste profesional** | burnout | Fenómeno ligado al trabajo, con agotamiento, distancia y menor eficacia. | [22.19](../../classes/22/19/README.md) |
 | **Desglose** | breakdown | Listado por escena de elementos necesarios para producir. | [46.02](../../classes/46/02/README.md) · [46.07](../../classes/46/07/README.md) · [46.24](../../classes/46/24/README.md) · [47.13](../../classes/47/13/README.md) |
 | **Desglose de comentarios** | comment breakdown | Separación de un informe en peticiones numeradas. | [29.08](../../classes/29/08/README.md) |
-| **desierto** | no award | Premio que no se concede | [23.21](../../classes/23/21/README.md) |
+| **Desierto** | no award | Premio que no se concede por decisión prevista en las bases | [23.10](../../classes/23/10/README.md) · [23.21](../../classes/23/21/README.md) |
 | **designación** | designation | Forma, sea palabra, sigla o símbolo, que representa un concepto. | [04.15](../../classes/04/15/README.md) |
 | **Desinencia** | inflectional ending | Terminación que añade información gramatical | [03.11](../../classes/03/11/README.md) |
 | **desinformación** | disinformation | Información falsa o engañosa creada o difundida para engañar. | [05.10](../../classes/05/10/README.md) |
@@ -190,7 +191,7 @@
 | **Diálogo filosófico** | philosophical dialogue | Obra en prosa que argumenta mediante una conversación | [14.03](../../classes/14/03/README.md) |
 | **Diario de búsqueda** | search log | Registro de qué se buscó, dónde, cuándo y con qué resultado. | [33.04](../../classes/33/04/README.md) |
 | **Días de stock** | days of inventory | Días que dura el inventario al ritmo actual. | [43.02](../../classes/43/02/README.md) |
-| **Diáspora** | diaspora | Comunidad dispersa que mantiene vínculos con un origen y entre sí. | [14.20](../../classes/14/20/README.md) |
+| **Diáspora** | diaspora | Comunidad dispersa que mantiene vínculos con un origen y entre sí. | [14.20](../../classes/14/20/README.md) · [23.08](../../classes/23/08/README.md) · [23.09](../../classes/23/09/README.md) |
 | **Dicción** | diction / articulation | Claridad con que se articulan los sonidos | [01.06](../../classes/01/06/README.md) · [18.02](../../classes/18/02/README.md) |
 | **Diccionario de datos** | data dictionary | Descripción de las columnas, unidades y reglas de una base. | [11.11](../../classes/11/11/README.md) · [28.20](../../classes/28/20/README.md) · [40.14](../../classes/40/14/README.md) |
 | **Diccionario de información** | document information dictionary | Conjunto antiguo de propiedades de un PDF. | [28.17](../../classes/28/17/README.md) |
@@ -206,6 +207,7 @@
 | **Diéresis** | diaeresis | Signo sobre la «u» que indica que se pronuncia. | [03.03](../../classes/03/03/README.md) · [09.03](../../classes/09/03/README.md) |
 | **Difamación** | defamation | Daño a la reputación de alguien según lo defina la ley aplicable | [10.07](../../classes/10/07/README.md) · [11.19](../../classes/11/19/README.md) · [19.34](../../classes/19/34/README.md) · [22.14](../../classes/22/14/README.md) · +3 |
 | **Diferencia** | diff | Comparación entre dos estados de un archivo | [25.10](../../classes/25/10/README.md) |
+| **Difusión previa** | prior circulation | Cualquier exposición anterior que las bases consideren relevante | [23.11](../../classes/23/11/README.md) |
 | **Dígito de control** | check digit | Cifra calculada que permite detectar errores al escribir el número. | [20.20](../../classes/20/20/README.md) · [28.02](../../classes/28/02/README.md) · [28.22](../../classes/28/22/README.md) · [51.16](../../classes/51/16/README.md) |
 | **Diglosia** | Diglossia | Convivencia de una variedad escrita formal y otras habladas | [13.29](../../classes/13/29/README.md) |
 | **Dígrafo** | digraph | Dos letras que representan un solo fonema, como «ch» o «rr». | [03.01](../../classes/03/01/README.md) |
@@ -269,7 +271,7 @@
 | **Divergencia** | divergent thinking | Fase en la que se abren direcciones sin juzgarlas. | [33.03](../../classes/33/03/README.md) |
 | **Diversidad** | diversity | Variedad de voces, personas, temas y formas presentes. | [49.03](../../classes/49/03/README.md) |
 | **Diversificación** | diversification | Fuentes independientes entre sí | [22.08](../../classes/22/08/README.md) |
-| **Divulgación** | popularization | Explicación de conocimiento especializado a público no experto | [08.23](../../classes/08/23/README.md) · [12.05](../../classes/12/05/README.md) · [29.29](../../classes/29/29/README.md) · [37.02](../../classes/37/02/README.md) |
+| **Divulgación** | popularization | Explicación de conocimiento especializado a público no experto | [08.23](../../classes/08/23/README.md) · [12.05](../../classes/12/05/README.md) · [23.14](../../classes/23/14/README.md) · [29.29](../../classes/29/29/README.md) · +1 |
 | **Divulgación lícita** | lawful disclosure | Puesta a disposición del público con autorización. | [37.04](../../classes/37/04/README.md) |
 | **DOAJ** | Directory of Open Access Journals | Directorio de revistas de acceso abierto | [29.17](../../classes/29/17/README.md) |
 | **Doblaje** | Dubbing | Sustitución de las voces | [32.14](../../classes/32/14/README.md) · [45.16](../../classes/45/16/README.md) · [47.06](../../classes/47/06/README.md) |
@@ -302,7 +304,7 @@
 | **Domesticación** | domestication | Adaptación de rasgos ajenos a las costumbres del lector. | [09.16](../../classes/09/16/README.md) · [14.29](../../classes/14/29/README.md) · [21.11](../../classes/21/11/README.md) · [32.01](../../classes/32/01/README.md) · +1 |
 | **Dominante** | Color cast | Tono que tiñe de forma general una imagen | [26.18](../../classes/26/18/README.md) |
 | **dominio** | domain | Ámbito de conocimiento o actividad en el que vale un término. | [04.15](../../classes/04/15/README.md) · [22.03](../../classes/22/03/README.md) · [41.13](../../classes/41/13/README.md) |
-| **Dominio público** | public domain | Obras sin derechos patrimoniales vigentes | [02.15](../../classes/02/15/README.md) · [08.03](../../classes/08/03/README.md) · [08.38](../../classes/08/38/README.md) · [10.08](../../classes/10/08/README.md) · +19 |
+| **Dominio público** | public domain | Obras sin derechos patrimoniales vigentes | [02.15](../../classes/02/15/README.md) · [08.03](../../classes/08/03/README.md) · [08.38](../../classes/08/38/README.md) · [10.08](../../classes/10/08/README.md) · +20 |
 | **Donación** | donation | Recurso ofrecido sin pago, sujeto a condiciones. | [31.09](../../classes/31/09/README.md) · [31.19](../../classes/31/19/README.md) |
 | **Dos puntos** | colon | Signo que anuncia lo que sigue | [03.08](../../classes/03/08/README.md) |
 | **Dosier de prensa** | Press kit | Conjunto de datos y materiales para periodistas | [22.14](../../classes/22/14/README.md) |
@@ -315,7 +317,7 @@
 | **Dossier de producción** | production file | Conjunto ordenado de datos y archivos para fabricar y repetir un libro. | [20.21](../../classes/20/21/README.md) |
 | **Dossier editorial** | editorial file | Conjunto ordenado de documentos que reconstruye la historia de una publicación. | [29.30](../../classes/29/30/README.md) |
 | **Dossier previo** | Briefing file | Conjunto de objetivo, ficha, guía y plan preparados antes de la cita | [18.11](../../classes/18/11/README.md) |
-| **Dotación** | Prize money | Cantidad o beneficio asociado al premio | [14.30](../../classes/14/30/README.md) · [41.18](../../classes/41/18/README.md) |
+| **Dotación** | Prize money | Cantidad o beneficio asociado al premio | [14.30](../../classes/14/30/README.md) · [23.01](../../classes/23/01/README.md) · [23.24](../../classes/23/24/README.md) · [41.18](../../classes/41/18/README.md) |
 | **Dramatización** | dramatization | Puesta en voces y sonidos de un texto. | [36.12](../../classes/36/12/README.md) |
 | **Dramaturgia** | Dramaturgy | Arte de componer obras y organizar su acción; también el trabajo de análisis de un montaje | [08.19](../../classes/08/19/README.md) · [46.15](../../classes/46/15/README.md) |
 | **DRM** | digital rights management | Sistema que restringe el uso de un archivo | [20.18](../../classes/20/18/README.md) · [27.19](../../classes/27/19/README.md) · [28.16](../../classes/28/16/README.md) · [31.10](../../classes/31/10/README.md) · +2 |

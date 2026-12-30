@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**112 términos** de las clases.
+**113 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -32,6 +32,7 @@
 | **Género** | genre | forma social reconocible de texto, con expectativas propias | [02.08](../../classes/02/08/README.md) · [08.01](../../classes/08/01/README.md) · [14.03](../../classes/14/03/README.md) · [15.06](../../classes/15/06/README.md) · +1 |
 | **género discursivo** | genre | Clase de textos que una comunidad reconoce por su finalidad y su forma relativamente estable. | [04.13](../../classes/04/13/README.md) |
 | **Género gramatical** | grammatical gender | Clasificación de nombres en masculino y femenino | [03.10](../../classes/03/10/README.md) · [03.23](../../classes/03/23/README.md) |
+| **Género rotativo** | rotating genre | Género premiado que cambia de una edición a otra | [23.07](../../classes/23/07/README.md) |
 | **Genio** | genius | Capacidad creadora que no se reduce a reglas | [14.14](../../classes/14/14/README.md) |
 | **Geométrica** | Geometric sans | Palo seco construido con formas simples | [26.02](../../classes/26/02/README.md) |
 | **Gerundio** | gerund | Forma en «-ando» o «-iendo» con valor adverbial | [03.20](../../classes/03/20/README.md) |
@@ -69,7 +70,7 @@
 | **Gótico** | Gothic | Tradición de espacios opresivos, secretos y pasado que persiste. | [08.07](../../classes/08/07/README.md) |
 | **GPL** | GNU General Public License | Licencia libre que exige mantener las libertades al redistribuir | [25.16](../../classes/25/16/README.md) |
 | **Grado de apoyo** | strength of support | Cuánto sostiene la evidencia | [34.15](../../classes/34/15/README.md) |
-| **Grado de certeza** | level of certainty | Indicación de cuán seguro es un dato o interpretación | [16.16](../../classes/16/16/README.md) |
+| **Grado de certeza** | level of certainty | Indicación de cuán seguro es un dato o interpretación | [16.16](../../classes/16/16/README.md) · [23.14](../../classes/23/14/README.md) |
 | **Grafema** | grapheme | Unidad de la escritura, como una letra o un dígrafo. | [03.01](../../classes/03/01/README.md) · [08.16](../../classes/08/16/README.md) |
 | **Grafemario** | Writing system proposal | Convención de letras para escribir una lengua | [13.26](../../classes/13/26/README.md) · [14.23](../../classes/14/23/README.md) · [16.05](../../classes/16/05/README.md) |
 | **Grafía** | spelling | Forma escrita de una palabra o sonido. | [03.03](../../classes/03/03/README.md) |

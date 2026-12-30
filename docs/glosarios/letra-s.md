@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**284 términos** de las clases.
+**285 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -47,6 +47,7 @@
 | **Secuencia motivadora** | motivated sequence | Orden propuesto por Monroe: atención, necesidad, satisfacción, visualización y acción. | [18.03](../../classes/18/03/README.md) |
 | **secuencia textual** | text sequence | Modo de organizar un tramo: narrar, describir, exponer, argumentar, instruir. | [04.13](../../classes/04/13/README.md) |
 | **Secundario** | supporting character | Figura de menor peso con función necesaria | [07.11](../../classes/07/11/README.md) |
+| **Sede electrónica** | E-government portal | Plataforma oficial para trámites administrativos | [23.03](../../classes/23/03/README.md) |
 | **Sedentarismo** | sedentary behaviour | Tiempo prolongado sentado o recostado con muy poco gasto de energía. | [22.19](../../classes/22/19/README.md) |
 | **Segmentación** | Segmentation | Reparto del texto en líneas y subtítulos | [32.14](../../classes/32/14/README.md) · [33.06](../../classes/33/06/README.md) · [33.13](../../classes/33/13/README.md) · [41.14](../../classes/41/14/README.md) · +1 |
 | **Segmento** | Segment | Unidad en que se divide el texto | [32.15](../../classes/32/15/README.md) · [33.10](../../classes/33/10/README.md) · [35.16](../../classes/35/16/README.md) · [43.03](../../classes/43/03/README.md) |
@@ -149,7 +150,7 @@
 | **Simple anónimo** | single-anonymized | El revisor conoce al autor, no a la inversa. | [29.03](../../classes/29/03/README.md) |
 | **Simulacro** | Drill | Ensayo de un protocolo con un caso inventado | [38.19](../../classes/38/19/README.md) |
 | **Simulador** | Simulation | Ejercicio con condiciones y decisiones para probar un plan | [32.20](../../classes/32/20/README.md) |
-| **Simultaneidad** | simultaneity | Relación de hechos que ocurren a la vez | [06.12](../../classes/06/12/README.md) |
+| **Simultaneidad** | simultaneity | Relación de hechos que ocurren a la vez | [06.12](../../classes/06/12/README.md) · [23.08](../../classes/23/08/README.md) · [23.11](../../classes/23/11/README.md) |
 | **Sin derivadas** | no derivatives | No permite compartir adaptaciones. | [37.10](../../classes/37/10/README.md) |
 | **Sin estucar** | Uncoated | Papel sin esa capa | [26.11](../../classes/26/11/README.md) |
 | **Sinalefa** | synaloepha | Unión de vocales de palabras vecinas en una sílaba | [09.03](../../classes/09/03/README.md) · [19.23](../../classes/19/23/README.md) |
@@ -247,7 +248,7 @@
 | **Subtítulos** | captions | Texto sincronizado con el audio. | [18.07](../../classes/18/07/README.md) · [18.15](../../classes/18/15/README.md) · [27.06](../../classes/27/06/README.md) · [27.18](../../classes/27/18/README.md) |
 | **Subtítulos para sordos** | SDH, captions | Texto sincronizado con diálogo y sonidos relevantes | [32.14](../../classes/32/14/README.md) |
 | **Subtrama** | subplot | Línea secundaria con deseo y obstáculo propios | [07.05](../../classes/07/05/README.md) · [07.28](../../classes/07/28/README.md) · [45.02](../../classes/45/02/README.md) · [46.03](../../classes/46/03/README.md) |
-| **Subvención** | grant | Ayuda con condiciones y justificación. | [30.11](../../classes/30/11/README.md) |
+| **Subvención** | Subsidy / grant | Entrega de dinero sujeta a un objetivo, sin contraprestación directa | [23.02](../../classes/23/02/README.md) · [30.11](../../classes/30/11/README.md) |
 | **Subvención de publicación** | publication subsidy | Apoyo económico para sacar un libro. | [29.24](../../classes/29/24/README.md) |
 | **Subvocalización** | subvocalization | Activación de la articulación al leer en silencio | [35.01](../../classes/35/01/README.md) |
 | **Sucesión** | succession | Preparación y traspaso de una responsabilidad | [39.20](../../classes/39/20/README.md) |

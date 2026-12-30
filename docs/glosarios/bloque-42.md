@@ -184,7 +184,7 @@
 | **Tirada** | print run | Número de ejemplares impresos en una vez | [42.05](../../classes/42/05/README.md) · [42.12](../../classes/42/12/README.md) |
 | **Título ancla** | Anchor title | Obra conocida que da visibilidad a los demás volúmenes | [42.12](../../classes/42/12/README.md) |
 | **Título corriente** | running title | Título repetido en la parte superior de las páginas para orientar. | [42.02](../../classes/42/02/README.md) |
-| **Trato nacional** | national treatment | Dar a autores extranjeros la misma protección que a los propios. | [42.21](../../classes/42/21/README.md) |
+| **Trato nacional** | National treatment | Igual protección a obras extranjeras que a las propias | [42.21](../../classes/42/21/README.md) |
 | **Variante** | variant | una de varias formas posibles de lo mismo | [42.03](../../classes/42/03/README.md) |
 | **Volumen facticio** | composite volume | Códice formado por partes de origen distinto reunidas después. | [42.02](../../classes/42/02/README.md) |
 | **Xilografía** | woodblock printing | Impresión a partir de bloques de madera tallados. | [42.05](../../classes/42/05/README.md) |

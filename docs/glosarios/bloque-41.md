@@ -47,7 +47,7 @@
 | **Contenido de marca** | branded content | Pieza influida por un intercambio de valor con una empresa | [41.10](../../classes/41/10/README.md) |
 | **Contracubierta** | back cover | Cara exterior posterior de la cubierta | [41.04](../../classes/41/04/README.md) |
 | **Conversión** | conversion | Transformación de un documento a otro formato. | [41.14](../../classes/41/14/README.md) |
-| **Convocante** | organizer | Entidad que publica las bases y decide las reglas | [41.18](../../classes/41/18/README.md) |
+| **Convocante** | Organizer / sponsor | Entidad que publica las reglas y responde por el certamen | [41.18](../../classes/41/18/README.md) |
 | **Correlación** | correlation | Tendencia de dos variables a variar juntas. | [41.25](../../classes/41/25/README.md) |
 | **Coste fijo** | fixed cost | Gasto que no varía con el número de ejemplares | [41.23](../../classes/41/23/README.md) |
 | **Coste por clic** | cost per click | Gasto dividido entre clics | [41.14](../../classes/41/14/README.md) |
@@ -85,7 +85,7 @@
 | **Feria del libro** | Book fair | Encuentro de exhibición y venta, a veces profesional | [41.09](../../classes/41/09/README.md) |
 | **Festival literario** | Literary festival | Programa de conversaciones y lecturas para público | [41.09](../../classes/41/09/README.md) |
 | **Filtración** | leak | Difusión no autorizada de un ejemplar | [41.15](../../classes/41/15/README.md) |
-| **Finalista** | shortlisted entry | Obra entre las últimas candidatas | [41.18](../../classes/41/18/README.md) |
+| **Finalista** | shortlisted entry | Obra destacada que no gana y puede tener obligaciones propias | [41.18](../../classes/41/18/README.md) |
 | **Firma** | signing | Momento en que quien escribe dedica ejemplares | [41.08](../../classes/41/08/README.md) |
 | **Fondo editorial** | backlist | Títulos anteriores que siguen disponibles | [41.19](../../classes/41/19/README.md) |
 | **Frase gancho** | hook, tagline | Línea breve que despierta la curiosidad con una tensión concreta | [41.04](../../classes/41/04/README.md) |
@@ -140,7 +140,7 @@
 | **posicionamiento** | stance, positionality | Lugar desde el que alguien habla: intereses, papel, experiencia y convicciones. | [41.02](../../classes/41/02/README.md) |
 | **Prelector** | advance reader | Persona que lee el libro antes de su salida | [41.15](../../classes/41/15/README.md) |
 | **Premio por pago** | pay-to-enter award scheme | Distinción cuyo negocio principal son las cuotas y sellos | [41.18](../../classes/41/18/README.md) |
-| **Preselección** | desk screening | Primera criba editorial antes de enviar a revisores. | [41.18](../../classes/41/18/README.md) |
+| **Preselección** | Shortlisting / screening | Filtro previo que reduce los envíos antes del jurado | [41.18](../../classes/41/18/README.md) |
 | **Presentación** | book launch | Acto público para dar a conocer una obra. | [41.08](../../classes/41/08/README.md) |
 | **Presupuesto** | quote, estimate | Oferta escrita de servicio, precio, plazo y condiciones | [41.01](../../classes/41/01/README.md) · [41.14](../../classes/41/14/README.md) |
 | **Preventa** | presale | Venta antes de publicar, con pago del comprador. | [41.07](../../classes/41/07/README.md) · [41.23](../../classes/41/23/README.md) |

@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**373 términos** de las clases.
+**374 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -64,7 +64,7 @@
 | **Efecto perlocutivo** | Perlocutionary effect | Lo que se consigue en quien escucha por haberlo dicho. | [04.08](../../classes/04/08/README.md) |
 | **Efecto sonoro** | sound effect (SFX) | Sonido que representa una acción o un objeto | [45.09](../../classes/45/09/README.md) |
 | **Egipcia** | Slab serif | Letra de remates gruesos | [26.02](../../classes/26/02/README.md) |
-| **Eje** | Stress | Inclinación que une las zonas finas de las curvas | [26.02](../../classes/26/02/README.md) |
+| **Eje** | organizing principle | Idea, voz o forma que da unidad al libro | [23.12](../../classes/23/12/README.md) · [26.02](../../classes/26/02/README.md) |
 | **Eje de acción** | Line of action | Línea que ordena las direcciones en pantalla | [47.09](../../classes/47/09/README.md) |
 | **Eje de comparación** | Axis of comparison | Pregunta común que se aplica a ambas tradiciones | [14.32](../../classes/14/32/README.md) |
 | **eje truncado** | truncated axis | Eje que no comienza en cero. | [05.11](../../classes/05/11/README.md) · [29.15](../../classes/29/15/README.md) · [43.09](../../classes/43/09/README.md) |
@@ -130,7 +130,7 @@
 | **Enlace interno** | internal link | Vínculo de una nota a otra por su nombre | [25.06](../../classes/25/06/README.md) |
 | **Enmienda** | emendation | Corrección que no está en los testimonios. | [29.26](../../classes/29/26/README.md) · [47.17](../../classes/47/17/README.md) |
 | **Ensamblaje** | Assembly cut | Primera unión en orden, sin pulir | [47.11](../../classes/47/11/README.md) |
-| **Ensayo** | essay | Prosa que examina un asunto desde un punto de vista y propone una manera de entenderlo | [08.22](../../classes/08/22/README.md) · [12.01](../../classes/12/01/README.md) · [14.11](../../classes/14/11/README.md) |
+| **Ensayo** | essay | Prosa que examina un asunto desde un punto de vista y propone una manera de entenderlo | [08.22](../../classes/08/22/README.md) · [12.01](../../classes/12/01/README.md) · [14.11](../../classes/14/11/README.md) · [23.13](../../classes/23/13/README.md) |
 | **Ensayo académico** | Academic essay | Ensayo que se inserta en una conversación especializada y la cita | [12.04](../../classes/12/04/README.md) |
 | **Ensayo crítico** | Critical essay | Ensayo que interpreta y evalúa una obra o idea con razones y pruebas | [12.04](../../classes/12/04/README.md) · [44.17](../../classes/44/17/README.md) |
 | **Ensayo general** | Dress rehearsal | Función completa en condiciones de estreno | [47.02](../../classes/47/02/README.md) |
@@ -275,8 +275,9 @@
 | **Estilo siguiente** | Next style | Estilo del párrafo que se crea a continuación | [26.07](../../classes/26/07/README.md) |
 | **Estilometría** | stylometry | Análisis cuantitativo del estilo para comparar textos. | [44.05](../../classes/44/05/README.md) |
 | **Estimación** | estimate | Cálculo con supuestos | [34.10](../../classes/34/10/README.md) |
+| **Estipendio** | stipend | Suma para sostener a la persona durante el periodo | [23.18](../../classes/23/18/README.md) |
 | **Estrambote** | estrambote | Versos añadidos al final de un soneto | [09.07](../../classes/09/07/README.md) |
-| **Estrategia** | strategy | Elecciones coherentes para lograr un resultado con recursos limitados | [39.02](../../classes/39/02/README.md) |
+| **estrategia** | strategy | Objetivos, criterios, calendario y límites de postulación | [23.25](../../classes/23/25/README.md) · [39.02](../../classes/39/02/README.md) |
 | **Estrategia de protección** | coping strategy | Conducta habitual para no exponerse | [07.09](../../classes/07/09/README.md) |
 | **estratificación** | stratification | Muestreo que representa grupos | [31.24](../../classes/31/24/README.md) |
 | **Estreno** | Premiere | Primera exhibición en el ámbito definido | [47.23](../../classes/47/23/README.md) |
@@ -342,7 +343,7 @@
 | **Excepción de derecho de autor** | copyright limitation | Uso permitido sin autorización del titular bajo condiciones legales | [27.16](../../classes/27/16/README.md) |
 | **Exclusión** | Exclusion | Elemento que el precio no cubre | [26.20](../../classes/26/20/README.md) · [47.19](../../classes/47/19/README.md) |
 | **Exclusiva** | exclusive | Material ofrecido a un solo medio | [21.15](../../classes/21/15/README.md) |
-| **Exclusividad** | exclusivity | Compromiso de no conceder lo mismo a otro | [21.12](../../classes/21/12/README.md) · [22.05](../../classes/22/05/README.md) · [22.07](../../classes/22/07/README.md) · [24.10](../../classes/24/10/README.md) · +15 |
+| **Exclusividad** | exclusivity | Compromiso de no conceder lo mismo a otro | [21.12](../../classes/21/12/README.md) · [22.05](../../classes/22/05/README.md) · [22.07](../../classes/22/07/README.md) · [23.01](../../classes/23/01/README.md) · +18 |
 | **excluyente** | disqualifying | Condición cuyo incumplimiento impide participar | [23.20](../../classes/23/20/README.md) |
 | **Exégesis** | exegesis | Explicación metódica del sentido de un texto | [08.33](../../classes/08/33/README.md) |
 | **Exégesis coránica** | tafsir | Literatura de comentario al Corán. | [15.10](../../classes/15/10/README.md) |

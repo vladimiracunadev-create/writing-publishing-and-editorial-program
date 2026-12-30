@@ -43,7 +43,7 @@
 | **Cuello de botella** | bottleneck | Punto que limita el avance porque todo pasa por él. | [45.08](../../classes/45/08/README.md) |
 | **Derechos morales** | moral rights | Facultades ligadas a la persona del autor, como la autoría y la integridad | [45.01](../../classes/45/01/README.md) · [45.17](../../classes/45/17/README.md) |
 | **Derechos patrimoniales** | economic rights | Explotación de la obra | [45.17](../../classes/45/17/README.md) |
-| **Derivados** | merchandising | Productos basados en la obra. | [45.12](../../classes/45/12/README.md) |
+| **Derivados** | derivative uses | Usos de la obra en otros medios o productos | [45.12](../../classes/45/12/README.md) |
 | **Diálogo** | dialogue | Reproducción de lo que se dicen las personas dentro de un texto | [45.14](../../classes/45/14/README.md) |
 | **Diseñador de juego** | game designer | Define reglas y experiencia | [45.13](../../classes/45/13/README.md) |
 | **Diseño sonoro** | sound design | Organización de efectos, ambientes y silencios | [45.19](../../classes/45/19/README.md) |

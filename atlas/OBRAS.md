@@ -2,7 +2,7 @@
 
 **No es un ranking.** Ficha completa: autoría, contexto, región, género, dificultad, por qué estudiarla, qué observar, técnicas, influencia, conexiones, ejercicio y fuentes ([plantilla](../templates/ficha-atlas.md)). Cobertura buscada: clásicos, contemporáneos, Chile, Latinoamérica, pueblos originarios, África, Asia, mundo árabe, infantil y juvenil, poesía, teatro, ciencia, filosofía, tecnología y géneros comerciales.
 
-> Estado 0.1.0: selección inicial por **propósito de estudio**. Ver también el [atlas de autores](AUTORES.md).
+> Estado 0.1.0: selección inicial por **propósito de estudio**. Ver también el [atlas de autores](AUTORES.md) y el [atlas de premios literarios](PREMIOS-LITERARIOS-Y-CERTAMENES.md).
 
 | Obra | Género | Dificultad* | Por qué estudiarla en el programa | Parte |
 |---|---|---|---|---|

@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**400 términos** de las clases.
+**405 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -13,7 +13,7 @@
 | **Radionovela** | radio serial | Relato dramatizado emitido por entregas. | [36.12](../../classes/36/12/README.md) |
 | **Radioteatro** | radio drama | Obra dramática escrita o adaptada para ser oída. | [36.12](../../classes/36/12/README.md) |
 | **Raíz** | root | Parte de la palabra que aporta el significado básico. | [03.03](../../classes/03/03/README.md) |
-| **Rama** | Branch | Corriente diferenciada dentro de un conjunto | [13.32](../../classes/13/32/README.md) · [16.02](../../classes/16/02/README.md) · [25.10](../../classes/25/10/README.md) · [25.26](../../classes/25/26/README.md) |
+| **Rama** | Branch | Corriente diferenciada dentro de un conjunto | [13.32](../../classes/13/32/README.md) · [16.02](../../classes/16/02/README.md) · [23.06](../../classes/23/06/README.md) · [25.10](../../classes/25/10/README.md) · +1 |
 | **Ramcharitmanas** | Ramcharitmanas | Versión de Tulsidas en avadhi, del siglo XVI | [14.06](../../classes/14/06/README.md) |
 | **Ramificación** | branching | Dirección en que se añaden los modificadores respecto del núcleo | [03.17](../../classes/03/17/README.md) · [45.08](../../classes/45/08/README.md) · [46.20](../../classes/46/20/README.md) |
 | **Rango** | range | Máximo menos mínimo. | [43.10](../../classes/43/10/README.md) |
@@ -65,7 +65,7 @@
 | **Recorrido táctil** | Touch tour | Exploración previa de elementos de la puesta | [47.26](../../classes/47/26/README.md) |
 | **Recorte** | clipping | Deformación al superar el máximo que admite el sistema. | [36.07](../../classes/36/07/README.md) |
 | **Recreación** | recreation | Construcción de un efecto nuevo que cumple la función del original. | [10.12](../../classes/10/12/README.md) · [36.11](../../classes/36/11/README.md) · [46.12](../../classes/46/12/README.md) |
-| **Rectificación** | correction | Corrección pública y visible de lo publicado. | [10.11](../../classes/10/11/README.md) · [11.18](../../classes/11/18/README.md) · [22.14](../../classes/22/14/README.md) · [37.20](../../classes/37/20/README.md) · +1 |
+| **Rectificación** | correction | Corrección pública y visible de lo publicado. | [10.11](../../classes/10/11/README.md) · [11.18](../../classes/11/18/README.md) · [22.14](../../classes/22/14/README.md) · [23.15](../../classes/23/15/README.md) · +2 |
 | **Recto** | recto | Página derecha, normalmente impar | [20.06](../../classes/20/06/README.md) |
 | **Recto y verso** | recto and verso | Cara delantera y trasera del folio | [16.11](../../classes/16/11/README.md) · [26.06](../../classes/26/06/README.md) · [42.02](../../classes/42/02/README.md) |
 | **Recuadro** | sidebar | Bloque separado del texto principal | [19.22](../../classes/19/22/README.md) · [20.04](../../classes/20/04/README.md) · [48.02](../../classes/48/02/README.md) |
@@ -119,7 +119,7 @@
 | **Reformulador** | Reformulation marker | Que anuncia que se dirá lo dicho de otra manera o corregido. | [04.10](../../classes/04/10/README.md) |
 | **Reformular** | to paraphrase back | Repetir con tus palabras para verificar que entendiste | [19.31](../../classes/19/31/README.md) |
 | **Refutación** | refutation | Respuesta razonada a una objeción. | [18.05](../../classes/18/05/README.md) · [44.15](../../classes/44/15/README.md) |
-| **Regalía** | royalty | Remuneración proporcional a ventas o ingresos | [05.19](../../classes/05/19/README.md) · [21.01](../../classes/21/01/README.md) · [21.23](../../classes/21/23/README.md) · [22.06](../../classes/22/06/README.md) · +12 |
+| **Regalía** | royalty | Remuneración proporcional a ventas o ingresos | [05.19](../../classes/05/19/README.md) · [21.01](../../classes/21/01/README.md) · [21.23](../../classes/21/23/README.md) · [22.06](../../classes/22/06/README.md) · +14 |
 | **Regalía escalonada** | escalating royalty | Porcentaje que cambia por tramos | [39.09](../../classes/39/09/README.md) |
 | **Regalía estimada** | estimated royalty | Cálculo provisional antes del cierre o pago. | [43.06](../../classes/43/06/README.md) |
 | **Regalías** | royalties | Pago proporcional a la explotación. | [36.14](../../classes/36/14/README.md) · [37.06](../../classes/37/06/README.md) · [49.07](../../classes/49/07/README.md) |
@@ -142,7 +142,7 @@
 | **Registro de decisiones** | decision log | Lista fechada de acuerdos y motivos | [21.27](../../classes/21/27/README.md) · [29.30](../../classes/29/30/README.md) · [38.17](../../classes/38/17/README.md) |
 | **Registro de derechos** | copyright registration | Inscripción administrativa de obras y actos. | [37.11](../../classes/37/11/README.md) |
 | **Registro de embarque** | ship manifest | Lista de mercancías cargadas en un barco. | [42.09](../../classes/42/09/README.md) |
-| **Registro de envíos** | submission tracker | Tabla de envíos, versiones y respuestas | [17.16](../../classes/17/16/README.md) |
+| **Registro de envíos** | submission tracker | Tabla de envíos, versiones y respuestas | [17.16](../../classes/17/16/README.md) · [23.25](../../classes/23/25/README.md) |
 | **Registro de escritura** | writing log | Anotación breve de cada sesión, hecha o no | [17.06](../../classes/17/06/README.md) |
 | **Registro de evidencia** | evidence log | Tabla que localiza los pasajes y materiales que apoyan cada afirmación | [05.21](../../classes/05/21/README.md) |
 | **Registro de localización** | localization log | Tabla de decisiones y sus razones. | [32.08](../../classes/32/08/README.md) |
@@ -163,6 +163,7 @@
 | **Registro publicado** | scholarly record | Conjunto de lo publicado y sus cambios | [29.20](../../classes/29/20/README.md) |
 | **Regla** | rule | Condición que limita o permite actos, con consecuencias | [07.16](../../classes/07/16/README.md) |
 | **Regla aplicable** | applicable policy | Norma, contrato o política que obliga en un caso concreto. | [33.02](../../classes/33/02/README.md) |
+| **regla de corte** | walk-away rule | Límite decidido antes de negociar o participar | [23.26](../../classes/23/26/README.md) |
 | **Regla de lectura** | reading convention | Decisión sobre cómo decir cifras, siglas u otros elementos. | [36.06](../../classes/36/06/README.md) |
 | **Regla de los tres pasos** | three-step test | Condiciones internacionales para las excepciones. | [37.05](../../classes/37/05/README.md) |
 | **Regla de parada** | stopping rule | Condición para dejar de buscar | [34.18](../../classes/34/18/README.md) |
@@ -204,7 +205,7 @@
 | **Remoto** | remote | Copia del repositorio en otro lugar con la que se sincroniza | [25.10](../../classes/25/10/README.md) |
 | **Remuestreo** | resampling | Cambio del número de píxeles de una imagen | [20.17](../../classes/20/17/README.md) · [25.17](../../classes/25/17/README.md) · [26.10](../../classes/26/10/README.md) |
 | **Remuneración por préstamo** | public lending right | Pago a titulares por el préstamo de sus obras | [37.12](../../classes/37/12/README.md) |
-| **Rendición** | reporting | Informes y justificación que exige un apoyo recibido | [17.14](../../classes/17/14/README.md) · [47.16](../../classes/47/16/README.md) |
+| **Rendición** | reporting | Informes y justificación que exige un apoyo recibido | [17.14](../../classes/17/14/README.md) · [23.18](../../classes/23/18/README.md) · [47.16](../../classes/47/16/README.md) |
 | **Rendición de cuentas** | financial report | Documentos que justifican cómo se usaron los recursos | [23.04](../../classes/23/04/README.md) · [38.12](../../classes/38/12/README.md) · [39.01](../../classes/39/01/README.md) |
 | **Rendimiento** | Yield | Cantidad o tamaño que se obtiene | [08.27](../../classes/08/27/README.md) · [48.09](../../classes/48/09/README.md) |
 | **Renga** | linked verse | Poema japonés compuesto por turnos entre varias personas | [09.08](../../classes/09/08/README.md) |
@@ -225,7 +226,7 @@
 | **réplica impresa** | print replica | Libro digital que conserva la disposición de la página | [25.19](../../classes/25/19/README.md) |
 | **Replicabilidad** | Replicability | Posibilidad de que otra persona logre lo anunciado siguiendo el texto | [08.27](../../classes/08/27/README.md) |
 | **Replicación** | replication | Nueva investigación que pone a prueba un resultado previo | [08.23](../../classes/08/23/README.md) · [29.16](../../classes/29/16/README.md) |
-| **Reportaje** | feature, in-depth report | Género que investiga y explica un asunto con varias fuentes. | [11.06](../../classes/11/06/README.md) · [11.22](../../classes/11/22/README.md) |
+| **Reportaje** | feature, in-depth report | Género que investiga y explica un asunto con varias fuentes. | [11.06](../../classes/11/06/README.md) · [11.22](../../classes/11/22/README.md) · [23.15](../../classes/23/15/README.md) |
 | **Reportaje largo** | Long-form feature | Investigación extensa con contexto y varias fuentes | [08.21](../../classes/08/21/README.md) |
 | **Reporteo** | Reporting | Trabajo de obtener información en terreno, personas y documentos | [08.21](../../classes/08/21/README.md) |
 | **Reposición** | replenishment | Nuevo envío para cubrir lo vendido | [21.14](../../classes/21/14/README.md) · [47.20](../../classes/47/20/README.md) |
@@ -266,9 +267,11 @@
 | **Reserva personal** | Emergency fund | Dinero que no se expone | [38.21](../../classes/38/21/README.md) |
 | **Reserva por devoluciones** | Reserve against returns | Regalías retenidas ante posibles devoluciones | [22.10](../../classes/22/10/README.md) · [37.06](../../classes/37/06/README.md) · [38.08](../../classes/38/08/README.md) · [39.08](../../classes/39/08/README.md) · +1 |
 | **Resguardo** | Safe margin | Distancia mínima de los contenidos al corte o pliegue | [26.17](../../classes/26/17/README.md) |
-| **Residencia** | writing residency | Estancia que ofrece tiempo y condiciones para trabajar en un proyecto | [17.13](../../classes/17/13/README.md) |
+| **Residencia** | writing residency | Estancia que ofrece tiempo y condiciones para trabajar en un proyecto | [17.13](../../classes/17/13/README.md) · [23.02](../../classes/23/02/README.md) · [23.09](../../classes/23/09/README.md) · [23.18](../../classes/23/18/README.md) |
 | **Residencia definitiva** | permanent residency | Estatus migratorio distinto de una visa temporal | [23.04](../../classes/23/04/README.md) |
 | **Residencia fiscal** | Tax residence | Vínculo que determina qué país puede gravar, en general, tus ingresos | [22.09](../../classes/22/09/README.md) · [24.22](../../classes/24/22/README.md) |
+| **Residencia legal** | legal residency | Estatus migratorio que permite vivir en un país | [23.05](../../classes/23/05/README.md) |
+| **Residencia permanente** | permanent residency | Estatus que autoriza vivir sin plazo en un país | [23.06](../../classes/23/06/README.md) |
 | **Residuo de atención** | attention residue | Atención que queda en la tarea anterior | [35.13](../../classes/35/13/README.md) |
 | **Resistencia** | resistance | Objeción o conducta que se opone o esquiva el cambio | [39.15](../../classes/39/15/README.md) |
 | **Resma** | Ream | Paquete de hojas, habitualmente quinientas | [26.11](../../classes/26/11/README.md) · [42.04](../../classes/42/04/README.md) |
@@ -296,11 +299,12 @@
 | **Resumen narrativo** | summary | Presentación condensada de un periodo o de hechos secundarios | [06.04](../../classes/06/04/README.md) · [11.05](../../classes/11/05/README.md) · [11.17](../../classes/11/17/README.md) · [12.09](../../classes/12/09/README.md) · +1 |
 | **Retardo** | retardation | Demora de un suceso o dato esperado. | [44.03](../../classes/44/03/README.md) |
 | **Retcon** | retroactive continuity | Cambio posterior que altera o reinterpreta lo establecido | [07.29](../../classes/07/29/README.md) |
-| **Retención** | Withholding | Parte que el pagador entrega a la administración a cuenta de tu impuesto | [22.09](../../classes/22/09/README.md) · [25.28](../../classes/25/28/README.md) · [26.16](../../classes/26/16/README.md) · [30.05](../../classes/30/05/README.md) · +2 |
+| **Retención** | Withholding | Parte que el pagador entrega a la administración a cuenta de tu impuesto | [22.09](../../classes/22/09/README.md) · [23.03](../../classes/23/03/README.md) · [23.09](../../classes/23/09/README.md) · [23.24](../../classes/23/24/README.md) · +5 |
 | **Retención de derechos** | rights retention | Licencia que el autor aplica antes de firmar con la editorial. | [29.04](../../classes/29/04/README.md) |
 | **Retención en origen** | Withholding tax | Parte de un pago que el pagador descuenta y entrega a su Estado | [24.22](../../classes/24/22/README.md) |
 | **Retícula** | grid | Red de guías que ordena la posición de los elementos | [20.11](../../classes/20/11/README.md) · [21.08](../../classes/21/08/README.md) · [26.06](../../classes/26/06/README.md) · [30.07](../../classes/30/07/README.md) · +1 |
 | **Retirada** | Takedown | Eliminación de un contenido publicado | [18.17](../../classes/18/17/README.md) · [29.20](../../classes/29/20/README.md) · [29.23](../../classes/29/23/README.md) · [33.17](../../classes/33/17/README.md) · +3 |
+| **retiro** | withdrawal | Aviso para sacar una obra de una convocatoria | [23.25](../../classes/23/25/README.md) |
 | **Retórica** | rhetoric | Estudio de cómo persuadir mediante el discurso en una situación dada. | [18.04](../../classes/18/04/README.md) · [44.15](../../classes/44/15/README.md) |
 | **Retorno** | callback | Recuperación de un elemento anterior con sentido nuevo. | [10.10](../../classes/10/10/README.md) |
 | **retractación** | retraction | Retirada formal de un trabajo publicado. | [05.09](../../classes/05/09/README.md) · [08.23](../../classes/08/23/README.md) · [29.20](../../classes/29/20/README.md) · [33.09](../../classes/33/09/README.md) · +2 |
@@ -315,11 +319,12 @@
 | **Reventado** | Trapping | Solape entre colores para ocultar desajustes | [26.17](../../classes/26/17/README.md) |
 | **Reverberación** | reverb | Persistencia del sonido por rebotes en el espacio. | [18.07](../../classes/18/07/README.md) · [36.07](../../classes/36/07/README.md) |
 | **reversibilidad** | reversibility | Posibilidad de deshacer una intervención | [31.16](../../classes/31/16/README.md) · [39.01](../../classes/39/01/README.md) |
-| **Reversión** | reversion of rights | Retorno de los derechos al autor por las causas previstas | [05.19](../../classes/05/19/README.md) · [08.18](../../classes/08/18/README.md) · [21.10](../../classes/21/10/README.md) · [21.12](../../classes/21/12/README.md) · +13 |
+| **Reversión** | reversion of rights | Retorno de los derechos al autor por las causas previstas | [05.19](../../classes/05/19/README.md) · [08.18](../../classes/08/18/README.md) · [21.10](../../classes/21/10/README.md) · [21.12](../../classes/21/12/README.md) · +15 |
 | **Reversión de derechos** | rights reversion | Retorno de derechos cedidos o licenciados a su titular | [01.10](../../classes/01/10/README.md) · [39.03](../../classes/39/03/README.md) · [49.07](../../classes/49/07/README.md) |
 | **Revisar y reenviar** | revise and resubmit | Invitación a presentar de nuevo tras revisar, sin compromiso de publicación | [17.15](../../classes/17/15/README.md) |
 | **Revisión** | revision | Comparación del texto con la intención, con los cambios que resulten. | [02.04](../../classes/02/04/README.md) · [15.05](../../classes/15/05/README.md) · [17.12](../../classes/17/12/README.md) |
 | **Revisión abierta** | open peer review | Prácticas que abren identidades, informes o participación. | [29.03](../../classes/29/03/README.md) · [29.23](../../classes/29/23/README.md) |
+| **revisión anual** | annual review | Lectura de datos propios para ajustar el plan | [23.25](../../classes/23/25/README.md) |
 | **Revisión bilingüe** | bilingual revision | Comparación sistemática de la traducción con el original | [19.26](../../classes/19/26/README.md) |
 | **Revisión cruzada** | cross-check | Contraste de las piezas entre sí | [21.28](../../classes/21/28/README.md) |
 | **Revisión de alcance** | scoping review | Mapa de lo estudiado | [34.17](../../classes/34/17/README.md) |

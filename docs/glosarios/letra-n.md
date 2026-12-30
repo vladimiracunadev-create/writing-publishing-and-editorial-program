@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**128 términos** de las clases.
+**129 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -56,7 +56,7 @@
 | **No comercial** | noncommercial | Prohíbe usos comerciales. | [37.10](../../classes/37/10/README.md) |
 | **No competencia** | Non-compete | Límite a publicar obras que compitan | [22.15](../../classes/22/15/README.md) · [22.18](../../classes/22/18/README.md) |
 | **No conformidad** | nonconformity | Incumplimiento de un criterio. | [50.11](../../classes/50/11/README.md) |
-| **No ficción** | nonfiction | Obra que afirma cosas sobre el mundo y puede ser contrastada | [01.08](../../classes/01/08/README.md) · [20.04](../../classes/20/04/README.md) |
+| **No ficción** | nonfiction | Obra que afirma cosas sobre el mundo y puede ser contrastada | [01.08](../../classes/01/08/README.md) · [20.04](../../classes/20/04/README.md) · [23.13](../../classes/23/13/README.md) |
 | **No ficción creativa** | creative nonfiction | Escritura sobre hechos reales con atención literaria a la forma. | [11.17](../../classes/11/17/README.md) |
 | **No ficción narrativa** | Narrative nonfiction | Relato de hechos reales con recursos narrativos y obligación de veracidad | [12.09](../../classes/12/09/README.md) |
 | **No respuesta** | nonresponse | Personas seleccionadas que no contestan. | [43.04](../../classes/43/04/README.md) |
@@ -65,6 +65,7 @@
 | **Nombre de casa** | House name | Firma que pertenece a la editorial y usan varios autores | [22.15](../../classes/22/15/README.md) |
 | **Nombre propio** | proper noun | Nombre que designa un ser u objeto único. | [03.04](../../classes/03/04/README.md) |
 | **Nomenclátor** | gazetteer | Lista de nombres geográficos con sus datos. | [48.12](../../classes/48/12/README.md) |
+| **Nominación** | Nomination | Propuesta de una candidatura por terceros autorizados | [23.01](../../classes/23/01/README.md) · [23.02](../../classes/23/02/README.md) · [23.16](../../classes/23/16/README.md) |
 | **Nominalización** | nominalization | conversión de una acción en sustantivo, a menudo con un verbo vacío delante | [02.06](../../classes/02/06/README.md) · [03.17](../../classes/03/17/README.md) · [03.18](../../classes/03/18/README.md) · [06.17](../../classes/06/17/README.md) · +1 |
 | **Norma** | standard usage | Uso fijado como correcto en la lengua culta. | [11.14](../../classes/11/14/README.md) · [19.19](../../classes/19/19/README.md) |
 | **Norma armonizada** | harmonised standard | Norma europea cuyo cumplimiento da presunción de conformidad en lo que cubre | [27.16](../../classes/27/16/README.md) |
@@ -109,11 +110,11 @@
 | **Novela** | novel | Narración extensa de ficción en prosa | [07.28](../../classes/07/28/README.md) |
 | **Novela breve** | Novella | Narración de extensión intermedia, sin un límite fijo | [13.25](../../classes/13/25/README.md) |
 | **Novela coral** | polyphonic or choral novel | Novela construida con múltiples voces o focos sin uno dominante. | [13.22](../../classes/13/22/README.md) · [13.29](../../classes/13/29/README.md) |
-| **Novela corta** | novella | Narración de extensión intermedia, habitualmente con una línea dominante | [07.28](../../classes/07/28/README.md) · [08.18](../../classes/08/18/README.md) · [13.19](../../classes/13/19/README.md) |
+| **Novela corta** | novella | Narración de extensión intermedia, habitualmente con una línea dominante | [07.28](../../classes/07/28/README.md) · [08.18](../../classes/08/18/README.md) · [13.19](../../classes/13/19/README.md) · [23.10](../../classes/23/10/README.md) |
 | **Novela de formación** | Coming-of-age novel | Relato centrado en el paso hacia la madurez | [08.14](../../classes/08/14/README.md) · [13.28](../../classes/13/28/README.md) |
 | **Novela epistolar** | Epistolary novel | Novela compuesta por cartas | [13.28](../../classes/13/28/README.md) · [13.29](../../classes/13/29/README.md) · [14.13](../../classes/14/13/README.md) |
 | **Novela gótica** | Gothic novel | Relato de miedo con espacios cerrados, pasado amenazante y misterio | [14.14](../../classes/14/14/README.md) |
-| **Novela gráfica** | graphic novel | Etiqueta de obra en formato de libro de narrativa secuencial | [08.17](../../classes/08/17/README.md) |
+| **Novela gráfica** | graphic novel | Etiqueta de obra en formato de libro de narrativa secuencial | [08.17](../../classes/08/17/README.md) · [23.16](../../classes/23/16/README.md) |
 | **Novela histórica** | historical novel | Ficción situada en un pasado documentado cuyas condiciones influyen en la trama. | [08.03](../../classes/08/03/README.md) |
 | **Novela literaria** | literary fiction | Etiqueta para obras donde forma, voz y mirada tienen peso destacado. | [08.02](../../classes/08/02/README.md) |
 | **Novela negra** | noir / hard-boiled fiction | Narración donde el delito expone un mundo social y moralmente ambiguo; el uso varía. | [08.04](../../classes/08/04/README.md) |

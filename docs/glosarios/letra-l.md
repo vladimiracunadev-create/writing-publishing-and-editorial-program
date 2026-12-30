@@ -51,7 +51,7 @@
 | **Lectura de sensibilidad** | sensitivity reading | Revisión por alguien con conocimiento de la experiencia representada. | [10.11](../../classes/10/11/README.md) · [19.09](../../classes/19/09/README.md) · [19.27](../../classes/19/27/README.md) · [32.17](../../classes/32/17/README.md) |
 | **Lectura dialógica** | dialogic reading | Lectura compartida que da turno de narración al niño | [08.16](../../classes/08/16/README.md) · [35.05](../../classes/35/05/README.md) |
 | **Lectura distante** | distant reading | En Moretti, estudio de grandes conjuntos sin lectura detallada de cada obra. | [44.12](../../classes/44/12/README.md) |
-| **Lectura dramatizada** | Staged reading | Lectura con voces repartidas y pocos medios | [47.07](../../classes/47/07/README.md) |
+| **Lectura dramatizada** | staged reading | Presentación del texto con voces y sin montaje completo | [23.17](../../classes/23/17/README.md) · [47.07](../../classes/47/07/README.md) |
 | **Lectura editorial** | manuscript assessment | Informe valorativo sobre un original. | [51.01](../../classes/51/01/README.md) |
 | **Lectura en contrapunto** | contrapuntal reading | Leer atendiendo a las historias que un texto apenas menciona. | [44.10](../../classes/44/10/README.md) |
 | **Lectura en diagonal** | skimming | Recorrido rápido para captar lo general | [35.13](../../classes/35/13/README.md) |
@@ -107,7 +107,7 @@
 | **Lexicalización** | lexicalization | Proceso por el que una sigla se vuelve palabra común. | [03.05](../../classes/03/05/README.md) · [03.22](../../classes/03/22/README.md) |
 | **Léxico** | diction | Palabras que un texto elige usar | [06.07](../../classes/06/07/README.md) |
 | **Léxico mental** | mental lexicon | Conocimiento almacenado de las palabras, sus formas y sentidos | [35.01](../../classes/35/01/README.md) |
-| **Ley aplicable** | governing law | Ordenamiento que rige el acuerdo | [19.33](../../classes/19/33/README.md) |
+| **Ley aplicable** | governing law | Ordenamiento que rige el acuerdo | [19.33](../../classes/19/33/README.md) · [23.09](../../classes/23/09/README.md) |
 | **Ley de Goodhart** | Goodhart's law | Una medida usada como meta pierde valor como medida | [33.23](../../classes/33/23/README.md) |
 | **Leyenda** | legend | Relato situado en lugar y tiempo reconocibles | [07.31](../../classes/07/31/README.md) · [19.22](../../classes/19/22/README.md) · [29.15](../../classes/29/15/README.md) · [48.12](../../classes/48/12/README.md) |
 | **Libertad de expresión** | freedom of expression | Derecho a buscar, recibir y difundir informaciones e ideas. | [49.05](../../classes/49/05/README.md) |

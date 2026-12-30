@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**98 términos** de las clases.
+**99 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -25,7 +25,7 @@
 | **Obra colectiva** | collective work | Obra coordinada y divulgada por una persona o entidad con aportaciones de varios | [17.09](../../classes/17/09/README.md) · [37.03](../../classes/37/03/README.md) |
 | **Obra comparable** | comparable title | Libro existente que sirve de referencia para situar otro | [19.10](../../classes/19/10/README.md) · [22.02](../../classes/22/02/README.md) · [22.04](../../classes/22/04/README.md) |
 | **Obra de origen** | Source work | Obra que se adapta | [47.28](../../classes/47/28/README.md) |
-| **Obra derivada** | derivative work | Obra creada a partir de otra, como continuación, adaptación o traducción | [06.21](../../classes/06/21/README.md) · [08.38](../../classes/08/38/README.md) · [21.11](../../classes/21/11/README.md) · [24.19](../../classes/24/19/README.md) · +4 |
+| **Obra derivada** | derivative work | Obra creada a partir de otra, como continuación, adaptación o traducción | [06.21](../../classes/06/21/README.md) · [08.38](../../classes/08/38/README.md) · [21.11](../../classes/21/11/README.md) · [23.13](../../classes/23/13/README.md) · +5 |
 | **Obra en colaboración** | joint work | Obra creada en común, con tratamiento legal que varía según el país | [06.21](../../classes/06/21/README.md) · [17.09](../../classes/17/09/README.md) · [37.03](../../classes/37/03/README.md) |
 | **Obra en varios volúmenes** | multi-volume work | Obra única repartida en tomos | [21.25](../../classes/21/25/README.md) |
 | **Obra hecha por encargo** | work made for hire | Figura de Estados Unidos que atribuye la autoría legal al empleador o comitente. | [37.03](../../classes/37/03/README.md) |
@@ -62,8 +62,9 @@
 | **Onomatopeya** | sound effect | Representación gráfica de un sonido | [08.17](../../classes/08/17/README.md) · [10.09](../../classes/10/09/README.md) · [45.07](../../classes/45/07/README.md) · [46.18](../../classes/46/18/README.md) |
 | **OPAC** | OPAC | Catálogo público en línea de una biblioteca. | [31.08](../../classes/31/08/README.md) |
 | **Opacidad** | opacity | Resistencia a la transparencia | [20.10](../../classes/20/10/README.md) · [26.03](../../classes/26/03/README.md) · [26.11](../../classes/26/11/README.md) |
-| **Opción** | option | Preferencia sobre una obra o derecho futuro | [21.10](../../classes/21/10/README.md) · [21.12](../../classes/21/12/README.md) · [21.22](../../classes/21/22/README.md) · [22.06](../../classes/22/06/README.md) · +12 |
+| **Opción** | option | Preferencia sobre una obra o derecho futuro | [21.10](../../classes/21/10/README.md) · [21.12](../../classes/21/12/README.md) · [21.22](../../classes/21/22/README.md) · [22.06](../../classes/22/06/README.md) · +13 |
 | **Opción de compra principal** | featured offer | Oferta destacada entre varios vendedores del mismo producto. | [40.11](../../classes/40/11/README.md) |
+| **Opción preferente** | Right of first refusal | Derecho a negociar la obra antes que otros | [23.03](../../classes/23/03/README.md) · [23.10](../../classes/23/10/README.md) |
 | **Ópera espacial** | Space opera | Aventura de escala interestelar | [08.09](../../classes/08/09/README.md) |
 | **Operador** | search operator | Símbolo o palabra que ajusta cómo se interpreta la consulta | [34.04](../../classes/34/04/README.md) |
 | **Operador booleano** | boolean operator | Y, O, NO para combinar términos. | [31.08](../../classes/31/08/README.md) |

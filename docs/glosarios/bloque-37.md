@@ -61,7 +61,7 @@
 | **Derechos morales** | moral rights | Facultades ligadas a la persona del autor, como la autoría y la integridad | [37.02](../../classes/37/02/README.md) |
 | **Derechos patrimoniales** | economic rights | Explotación de la obra | [37.02](../../classes/37/02/README.md) |
 | **Derechos subsidiarios** | subsidiary rights | Explotaciones distintas de la edición principal que se pueden gestionar según contrato | [37.08](../../classes/37/08/README.md) |
-| **Derivados** | merchandising | Productos basados en la obra. | [37.09](../../classes/37/09/README.md) |
+| **Derivados** | derivative uses | Usos de la obra en otros medios o productos | [37.09](../../classes/37/09/README.md) |
 | **Difamación** | defamation | Daño a la reputación de alguien según lo defina la ley aplicable | [37.20](../../classes/37/20/README.md) |
 | **Disparador** | trigger | Hecho verificable que activa una cláusula. | [37.07](../../classes/37/07/README.md) |
 | **Distintividad** | distinctiveness | Capacidad de un signo para identificar un origen | [37.15](../../classes/37/15/README.md) |
@@ -163,7 +163,7 @@
 | **Transformación** | transformation | cambio estructural de un texto para otro efecto o propósito | [37.02](../../classes/37/02/README.md) |
 | **Transparencia** | Transparency | Informar de lo que cambió y por qué | [37.18](../../classes/37/18/README.md) |
 | **Tratamiento** | form of address | forma de dirigirse al lector, como tú, vos o usted | [37.19](../../classes/37/19/README.md) |
-| **Trato nacional** | national treatment | Dar a autores extranjeros la misma protección que a los propios. | [37.01](../../classes/37/01/README.md) |
+| **Trato nacional** | National treatment | Igual protección a obras extranjeras que a las propias | [37.01](../../classes/37/01/README.md) |
 | **Uso legítimo** | fair use | Doctrina de Estados Unidos que permite ciertos usos sin licencia | [37.05](../../classes/37/05/README.md) |
 | **Usos honrados** | fair practice | Estándar de Berna para citas y enseñanza. | [37.05](../../classes/37/05/README.md) |
 | **Vencimiento** | expiry | Fin de vigencia de un permiso | [37.22](../../classes/37/22/README.md) |

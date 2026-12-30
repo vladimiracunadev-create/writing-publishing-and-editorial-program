@@ -85,7 +85,7 @@
 | **Dirección de fibra** | Grain direction | Orientación preferente de las fibras | [26.11](../../classes/26/11/README.md) · [26.21](../../classes/26/21/README.md) |
 | **Dominante** | Color cast | Tono que tiñe de forma general una imagen | [26.18](../../classes/26/18/README.md) |
 | **Egipcia** | Slab serif | Letra de remates gruesos | [26.02](../../classes/26/02/README.md) |
-| **Eje** | Stress | Inclinación que une las zonas finas de las curvas | [26.02](../../classes/26/02/README.md) |
+| **Eje** | organizing principle | Idea, voz o forma que da unidad al libro | [26.02](../../classes/26/02/README.md) |
 | **Enlace** | link | Conexión entre un nudo y otro | [26.10](../../classes/26/10/README.md) |
 | **Espacio de no separación** | non-breaking space | Espacio que impide el corte de línea | [26.05](../../classes/26/05/README.md) |
 | **Especificación técnica** | technical specification | Descripción completa de lo que se fabricará | [26.24](../../classes/26/24/README.md) |

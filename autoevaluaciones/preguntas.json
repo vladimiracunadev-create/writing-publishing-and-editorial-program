@@ -665,6 +665,14 @@
    ],
    "respuesta": 1,
    "explicacion": "Aporta una mirada informada sobre representación; no sustituye la decisión editorial."
-  }
- ]
+  },
+  {"id": 52, "parte": 23, "pregunta": "Un concurso exige obra inédita. ¿Qué conviene hacer antes de publicar tu cuento en un blog?", "opciones": ["Publicarlo: un blog nunca cuenta", "Leer en las bases qué entienden por inédito", "Publicarlo con seudónimo", "Esperar solo a que abra la convocatoria"], "respuesta": 1, "explicacion": "Cada bases define la ineditud; algunas incluyen la difusión en internet."},
+  {"id": 53, "parte": 23, "pregunta": "¿Qué distingue un premio a manuscrito inédito de uno a obra publicada?", "opciones": ["La dotación", "El estado de la obra que admite y quién suele postularla", "El género", "El país"], "respuesta": 1, "explicacion": "En los de obra publicada a menudo postula la editorial; hay que leer las bases."},
+  {"id": 54, "parte": 23, "pregunta": "Una dotación anunciada como «anticipo de derechos» significa que…", "opciones": ["Es un regalo adicional a las regalías", "Se descuenta de las regalías que genere la obra, según el contrato", "No tributa", "Obliga a ceder la autoría"], "respuesta": 1, "explicacion": "El alcance exacto depende del contrato y de la ley aplicable."},
+  {"id": 55, "parte": 23, "pregunta": "Encuentras en un recopilatorio una convocatoria con fecha del año pasado. ¿Qué haces?", "opciones": ["Asumir que se repite en la misma fecha", "Buscar las bases oficiales de la edición actual", "Enviar igualmente", "Descartar el premio para siempre"], "respuesta": 1, "explicacion": "No se deducen fechas futuras de ediciones pasadas."},
+  {"id": 56, "parte": 23, "pregunta": "Las bases no mencionan la inteligencia artificial. ¿Qué es correcto?", "opciones": ["Todo uso está permitido", "Todo uso está prohibido", "Revisar autoría y originalidad exigidas y preguntar a la entidad si hay duda", "Ocultar el uso"], "respuesta": 2, "explicacion": "El silencio de las bases no autoriza a falsear la autoría."},
+  {"id": 57, "parte": 23, "pregunta": "Las bases piden participar con seudónimo. ¿Qué revisas además del texto?", "opciones": ["Solo la portada", "Los metadatos y el nombre de los archivos", "El número de páginas", "Nada"], "respuesta": 1, "explicacion": "Los metadatos pueden revelar tu identidad y descalificar la obra."},
+  {"id": 58, "parte": 23, "pregunta": "¿Cuándo está permitido enviar la misma obra a dos concursos?", "opciones": ["Siempre", "Nunca", "Cuando las bases de ambos lo admiten", "Si los premios son de países distintos"], "respuesta": 2, "explicacion": "La simultaneidad la regulan las bases de cada convocatoria."},
+  {"id": 59, "parte": 23, "pregunta": "Te avisan de que ganaste pero debes pagar una «tasa de publicación». ¿Qué haces?", "opciones": ["Pagar rápido para no perder el premio", "Verificar por un canal oficial y no pagar para recibir un premio sin comprobarlo", "Publicar el anuncio", "Enviar tus datos bancarios"], "respuesta": 1, "explicacion": "Es una señal de alerta que exige verificación antes de cualquier pago o dato."}
+]
 }

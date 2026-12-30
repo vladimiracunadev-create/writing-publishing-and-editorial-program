@@ -54,7 +54,7 @@
 | **Contradicción** | contradiction | Rasgo o acto que convive con otro aparentemente opuesto | [46.06](../../classes/46/06/README.md) |
 | **Convocatoria** | call for submissions | Llamada pública a presentar obras, propuestas o proyectos | [46.23](../../classes/46/23/README.md) |
 | **Cortometraje** | short film | Obra audiovisual de duración breve según las bases que la definan. | [46.07](../../classes/46/07/README.md) |
-| **Creación colectiva** | Devised theatre | Proceso en que el grupo genera y decide el material | [46.15](../../classes/46/15/README.md) |
+| **Creación colectiva** | devised theatre | Obra construida por un grupo | [46.15](../../classes/46/15/README.md) |
 | **Delegación** | Delegation | Autoridad concedida dentro de límites | [46.10](../../classes/46/10/README.md) |
 | **Depósito** | consignment | Entrega de ejemplares que se pagan al venderse | [46.22](../../classes/46/22/README.md) |
 | **Derecho de autor** | copyright / author's rights | Protección legal de obras, con alcance según cada país | [46.22](../../classes/46/22/README.md) |

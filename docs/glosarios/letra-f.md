@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**239 términos** de las clases.
+**242 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -58,9 +58,11 @@
 | **Fecha de consulta** | Access date | Día en que se comprobó un dato en una fuente | [13.25](../../classes/13/25/README.md) · [13.30](../../classes/13/30/README.md) · [33.17](../../classes/33/17/README.md) |
 | **Fecha de corte** | cut-off date | Límite tras el cual una contribución queda fuera. | [29.25](../../classes/29/25/README.md) · [33.01](../../classes/33/01/README.md) · [38.16](../../classes/38/16/README.md) · [43.05](../../classes/43/05/README.md) |
 | **Fecha de cubierta** | cover date | Fecha que la publicación declara en el ejemplar. | [30.03](../../classes/30/03/README.md) |
+| **Fecha de liberación** | release date | Día desde el que un texto puede volver a enviarse | [23.11](../../classes/23/11/README.md) |
 | **Fecha de revisión** | review date | Última fecha en que se verificó el contenido. | [48.08](../../classes/48/08/README.md) |
 | **Fecha de salida** | publication date | Día anunciado de disponibilidad | [21.24](../../classes/21/24/README.md) |
 | **Fecha de transacción** | transaction date | Momento de la compra o reembolso. | [43.06](../../classes/43/06/README.md) |
+| **fecha interna** | internal deadline | Plazo propio anterior al cierre | [23.25](../../classes/23/25/README.md) |
 | **Feed** | feed | Envío periódico de datos. | [28.06](../../classes/28/06/README.md) · [28.22](../../classes/28/22/README.md) |
 | **Feliz por ahora** | Happy for now (HFN) | Desenlace optimista sin prometer permanencia | [08.11](../../classes/08/11/README.md) |
 | **Feminicidio** | femicide | Asesinato de una mujer por razones de género; su definición legal varía. | [13.24](../../classes/13/24/README.md) |
@@ -125,7 +127,7 @@
 | **Final feliz** | Happily ever after (HEA) | Desenlace que afirma la relación a largo plazo | [08.11](../../classes/08/11/README.md) |
 | **Finales** | back matter | Páginas posteriores al cuerpo del libro | [25.11](../../classes/25/11/README.md) |
 | **Finalidad** | purpose | Para qué se recogieron y se usan los datos. | [33.13](../../classes/33/13/README.md) · [43.17](../../classes/43/17/README.md) |
-| **Finalista** | shortlisted entry | Obra entre las últimas candidatas | [41.18](../../classes/41/18/README.md) |
+| **Finalista** | shortlisted entry | Obra destacada que no gana y puede tener obligaciones propias | [23.12](../../classes/23/12/README.md) · [41.18](../../classes/41/18/README.md) |
 | **Financiador** | funder | Entidad que paga la investigación y puede poner condiciones. | [29.01](../../classes/29/01/README.md) |
 | **Firma** | signing | Momento en que quien escribe dedica ejemplares | [41.08](../../classes/41/08/README.md) |
 | **Firma de conformidad** | sign-off | Constancia fechada de que un control o versión fue aceptado. | [20.22](../../classes/20/22/README.md) |
@@ -187,6 +189,7 @@
 | **Fórmula** | formulaic expression | expresión fijada para abrir, cerrar o enlazar un texto | [02.07](../../classes/02/07/README.md) · [07.31](../../classes/07/31/README.md) · [09.14](../../classes/09/14/README.md) · [14.01](../../classes/14/01/README.md) · +1 |
 | **Fórmula de tratamiento** | form of address | Palabra o forma con que se dirige uno a otro | [07.14](../../classes/07/14/README.md) |
 | **Fórmula oral** | oral formula | Expresión fija que evoca de inmediato una situación de habla. | [13.18](../../classes/13/18/README.md) |
+| **Foro** | Forum / jurisdiction | Tribunales competentes | [23.09](../../classes/23/09/README.md) |
 | **Fotoensayo** | Photo essay | Ensayo visual construido principalmente con fotografías | [12.10](../../classes/12/10/README.md) |
 | **Fotolibro** | photobook | Libro en que la secuencia de fotografías constituye la obra | [08.29](../../classes/08/29/README.md) |
 | **Fotoperiodismo** | photojournalism | Información mediante fotografías de hechos reales. | [11.15](../../classes/11/15/README.md) |
@@ -221,10 +224,10 @@
 | **Fuente independiente** | Independent source | Fuente que no deriva de otra ya usada | [12.15](../../classes/12/15/README.md) |
 | **Fuente maestra** | master record | Registro interno del que salen los envíos | [21.17](../../classes/21/17/README.md) |
 | **Fuente normativa** | prescriptive source | Obra que recomienda o fija criterios | [19.18](../../classes/19/18/README.md) |
-| **fuente primaria** | primary source | Material original respecto de la pregunta que se investiga. | [05.09](../../classes/05/09/README.md) · [05.21](../../classes/05/21/README.md) · [06.02](../../classes/06/02/README.md) · [08.20](../../classes/08/20/README.md) · +13 |
+| **fuente primaria** | primary source | Material original respecto de la pregunta que se investiga. | [05.09](../../classes/05/09/README.md) · [05.21](../../classes/05/21/README.md) · [06.02](../../classes/06/02/README.md) · [08.20](../../classes/08/20/README.md) · +15 |
 | **Fuente principal** | chief source of information | Parte del recurso que se prefiere para tomar datos. | [31.05](../../classes/31/05/README.md) |
 | **Fuente propia** | first-party source | Registro producido por tu organización o por ti. | [43.01](../../classes/43/01/README.md) |
-| **fuente secundaria** | secondary source | Trabajo que interpreta o relata a partir de primarias. | [05.09](../../classes/05/09/README.md) · [06.02](../../classes/06/02/README.md) · [08.24](../../classes/08/24/README.md) · [11.03](../../classes/11/03/README.md) · +4 |
+| **fuente secundaria** | secondary source | Trabajo que interpreta o relata a partir de primarias. | [05.09](../../classes/05/09/README.md) · [06.02](../../classes/06/02/README.md) · [08.24](../../classes/08/24/README.md) · [11.03](../../classes/11/03/README.md) · +5 |
 | **fuente terciaria** | tertiary source | Recopilación o resumen de fuentes anteriores. | [05.09](../../classes/05/09/README.md) · [33.04](../../classes/33/04/README.md) · [34.02](../../classes/34/02/README.md) |
 | **fuente única** | single source | Archivo desde el que se generan todas las versiones | [25.12](../../classes/25/12/README.md) · [25.29](../../classes/25/29/README.md) · [27.01](../../classes/27/01/README.md) · [27.21](../../classes/27/21/README.md) · +3 |
 | **Fuente única de verdad** | single source of truth | Lugar autoritativo de un dato | [39.14](../../classes/39/14/README.md) |

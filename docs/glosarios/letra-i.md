@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**192 términos** de las clases.
+**194 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -129,6 +129,7 @@
 | **Ingreso probable** | likely income | Ingreso con historial o propuesta, sin firma. | [38.09](../../classes/38/09/README.md) |
 | **Ingreso total** | total revenue | Precio por unidades. | [43.12](../../classes/43/12/README.md) |
 | **Ingresos netos** | net receipts | Lo que recibe la editorial tras descuentos definidos. | [37.06](../../classes/37/06/README.md) |
+| **Inhabilidad** | ineligibility | Condición que impide postular o recibir fondos | [23.18](../../classes/23/18/README.md) |
 | **Iniciativa** | initiative | Trabajo con responsable, recursos y entregable | [39.02](../../classes/39/02/README.md) |
 | **Injuria** | insult / injuria | Expresión o acción que deshonra, según la ley aplicable | [37.20](../../classes/37/20/README.md) |
 | **Innovación** | innovation | Forma nueva en un contexto de resolver mejor un problema real. | [51.09](../../classes/51/09/README.md) |
@@ -149,6 +150,7 @@
 | **Intención de búsqueda** | search intent | Lo que la persona quiere conseguir con su consulta. | [11.16](../../classes/11/16/README.md) · [28.10](../../classes/28/10/README.md) |
 | **Intención de implementación** | implementation intention | Plan que une de antemano una situación con una acción concreta. | [01.11](../../classes/01/11/README.md) |
 | **Intención de salida** | output intent | Condición de impresión declarada en el archivo | [20.17](../../classes/20/17/README.md) · [26.10](../../classes/26/10/README.md) |
+| **Intendencia** | departmental government | Gobierno local de un departamento en Uruguay | [23.05](../../classes/23/05/README.md) |
 | **Intensidad** | intensity | Concentración de efectos que evita lo accesorio | [13.12](../../classes/13/12/README.md) |
 | **Intensificación** | Boosting | Recurso que refuerza una afirmación o emoción. | [04.09](../../classes/04/09/README.md) |
 | **Interacción** | engagement | Reacciones, comentarios y envíos | [41.11](../../classes/41/11/README.md) |
@@ -178,7 +180,7 @@
 | **Introducción** | introduction | frase breve que prepara la escucha | [09.18](../../classes/09/18/README.md) · [20.08](../../classes/20/08/README.md) |
 | **Intuición** | hunch | Primer interés por algo, todavía sin forma de proyecto | [06.01](../../classes/06/01/README.md) |
 | **Invectiva** | invective | Ataque verbal directo contra alguien | [14.04](../../classes/14/04/README.md) |
-| **Inventario** | inventory | relación sistemática de variantes y casos | [03.28](../../classes/03/28/README.md) · [31.19](../../classes/31/19/README.md) · [34.05](../../classes/34/05/README.md) · [38.10](../../classes/38/10/README.md) · +1 |
+| **Inventario** | inventory | relación sistemática de variantes y casos | [03.28](../../classes/03/28/README.md) · [23.26](../../classes/23/26/README.md) · [31.19](../../classes/31/19/README.md) · [34.05](../../classes/34/05/README.md) · +2 |
 | **Inventario de capítulos** | chapter outline | Ficha por capítulo con resumen, función e información. | [19.03](../../classes/19/03/README.md) |
 | **Inventario de derechos** | rights inventory | Registro del estado de cada uso. | [37.08](../../classes/37/08/README.md) |
 | **Inventario físico** | physical count | Conteo real de los ejemplares. | [40.13](../../classes/40/13/README.md) |

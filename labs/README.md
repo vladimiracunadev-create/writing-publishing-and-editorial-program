@@ -14,6 +14,7 @@ Los laboratorios convierten una parte del programa en **práctica con resultado 
 | 🚀 **Lanzamiento** | Plan y simulación de un lanzamiento | Plan + resultados simulados | 41 |
 | 🎬 **Adaptar a tres medios** | Adaptar una misma obra a cine, teatro y audio | Tres tratamientos | 45 · 46 |
 | 🤖 **Humano + IA auditable** | Usar IA en una pieza con registro completo | Declaración de uso de IA | 33 |
+| 🏆 **Convocatoria simulada** | Analizar unas bases, decidir si presentarse y armar el expediente | Matriz de elegibilidad + expediente (sin envío obligatorio) | 23 |
 
 ## Reglas de los laboratorios
 - Se trabaja con **material propio, de dominio público o con licencia**; nunca con manuscritos ajenos sin permiso.

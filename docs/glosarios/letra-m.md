@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**313 términos** de las clases.
+**315 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -46,7 +46,7 @@
 | **Mapa temático** | thematic map | Representación de qué asuntos aparecen, dónde y cómo se relacionan. | [33.06](../../classes/33/06/README.md) · [48.12](../../classes/48/12/README.md) |
 | **Mapeo** | mapping | Correspondencia entre campos de origen y destino. | [28.06](../../classes/28/06/README.md) · [28.09](../../classes/28/09/README.md) · [28.12](../../classes/28/12/README.md) · [28.21](../../classes/28/21/README.md) |
 | **Maqama** | maqama | Pieza en prosa rimada protagonizada por un personaje elocuente | [14.09](../../classes/14/09/README.md) |
-| **Maqueta** | mock-up, layout | Prueba de disposición de las páginas | [08.34](../../classes/08/34/README.md) · [09.17](../../classes/09/17/README.md) · [09.20](../../classes/09/20/README.md) · [20.23](../../classes/20/23/README.md) · +3 |
+| **Maqueta** | mock-up, layout | Prueba de disposición de las páginas | [08.34](../../classes/08/34/README.md) · [09.17](../../classes/09/17/README.md) · [09.20](../../classes/09/20/README.md) · [20.23](../../classes/20/23/README.md) · +4 |
 | **Maqueta en blanco** | Blank dummy | Libro de muestra sin imprimir | [26.06](../../classes/26/06/README.md) |
 | **Maqueta temporal** | animatic | Versión provisional con dibujos y sonido para planificar | [45.06](../../classes/45/06/README.md) |
 | **Maquetación** | layout, typesetting | Composición de un contenido según el diseño | [21.08](../../classes/21/08/README.md) |
@@ -97,6 +97,7 @@
 | **Masorá** | Masorah | Notas y signos de los masoretas | [15.07](../../classes/15/07/README.md) |
 | **Masorético** | Masoretic | Relativo a la tradición textual hebrea fijada por los masoretas | [15.03](../../classes/15/03/README.md) |
 | **Máster** | master | Versión final de referencia. | [36.18](../../classes/36/18/README.md) · [47.09](../../classes/47/09/README.md) |
+| **Matasellos** | postmark | Marca fechada del correo que puede acreditar el envío | [23.05](../../classes/23/05/README.md) |
 | **Materia** | subject code | Código de una clasificación usado en los metadatos para catalogar un libro. | [08.01](../../classes/08/01/README.md) · [21.17](../../classes/21/17/README.md) · [28.10](../../classes/28/10/README.md) · [28.14](../../classes/28/14/README.md) · +3 |
 | **Materia o categoría** | subject category | Posición del libro en una clasificación temática compartida. | [20.19](../../classes/20/19/README.md) |
 | **Material** | Source material | Elemento que puede entrar en la composición de la pieza | [46.15](../../classes/46/15/README.md) |
@@ -112,6 +113,7 @@
 | **Matriz de derechos** | rights matrix | Tabla de elementos, titulares, bases y alcances | [37.22](../../classes/37/22/README.md) |
 | **Matriz de evidencias** | evidence matrix | Cruce entre competencias y piezas con razón. | [50.12](../../classes/50/12/README.md) |
 | **matriz de fuentes** | source matrix | tabla que cruza cuestiones y fuentes | [05.15](../../classes/05/15/README.md) |
+| **matriz de incompatibilidades** | conflict matrix | Cruce de obras y llamadas con sus exclusiones | [23.26](../../classes/23/26/README.md) |
 | **Matriz de responsabilidades** | responsibility matrix | Tabla que cruza tareas con quién decide, ejecuta, verifica y se informa. | [21.03](../../classes/21/03/README.md) |
 | **Matriz de riesgos** | Risk register | Lista priorizada con respuestas y responsables | [38.18](../../classes/38/18/README.md) · [39.12](../../classes/39/12/README.md) · [39.22](../../classes/39/22/README.md) |
 | **Matriz o cliché** | Die | Pieza con la forma a estampar o grabar | [26.14](../../classes/26/14/README.md) |
@@ -124,7 +126,7 @@
 | **Mecánica** | mechanic | Regla de acción y sus efectos | [45.08](../../classes/45/08/README.md) · [46.19](../../classes/46/19/README.md) |
 | **Mecanismo** | mechanism | Partes y pasos que producen un fenómeno | [08.23](../../classes/08/23/README.md) · [13.01](../../classes/13/01/README.md) · [17.03](../../classes/17/03/README.md) |
 | **Mecanización** | Going through the motions | Repetición sin intención ni escucha | [47.04](../../classes/47/04/README.md) |
-| **Mecenazgo** | Patronage | Apoyo de una persona o entidad sin venta directa | [38.20](../../classes/38/20/README.md) |
+| **Mecenazgo** | Patronage | Apoyo privado a actividades de interés general | [23.02](../../classes/23/02/README.md) · [38.20](../../classes/38/20/README.md) |
 | **Mecenazgo recurrente** | recurring patronage | Apoyo periódico y cancelable a una actividad creativa. | [22.17](../../classes/22/17/README.md) |
 | **media** | mean | Suma de los valores dividida por su número. | [05.11](../../classes/05/11/README.md) · [34.10](../../classes/34/10/README.md) · [43.10](../../classes/43/10/README.md) |
 | **Mediación** | Mediation | Intervención entre quien dice o escribe y quien lee | [14.23](../../classes/14/23/README.md) · [31.20](../../classes/31/20/README.md) · [39.06](../../classes/39/06/README.md) · [44.08](../../classes/44/08/README.md) · +1 |
@@ -188,7 +190,7 @@
 | **Metadato descriptivo** | descriptive metadata | Dato que dice qué es y de qué trata algo. | [28.01](../../classes/28/01/README.md) |
 | **Metadato engañoso** | misleading metadata | Dato que promete lo que el producto no ofrece. | [28.10](../../classes/28/10/README.md) |
 | **Metadato técnico** | technical metadata | Dato sobre la forma física o digital del objeto. | [28.01](../../classes/28/01/README.md) |
-| **Metadatos** | metadata | Datos que describen el libro en catálogos y sistemas de venta. | [08.01](../../classes/08/01/README.md) · [08.39](../../classes/08/39/README.md) · [14.20](../../classes/14/20/README.md) · [14.31](../../classes/14/31/README.md) · +26 |
+| **Metadatos** | metadata | Datos que describen el libro en catálogos y sistemas de venta. | [08.01](../../classes/08/01/README.md) · [08.39](../../classes/08/39/README.md) · [14.20](../../classes/14/20/README.md) · [14.31](../../classes/14/31/README.md) · +27 |
 | **Metadatos de accesibilidad** | accessibility metadata | Datos que describen qué apoyos ofrece una publicación | [35.07](../../classes/35/07/README.md) · [48.15](../../classes/48/15/README.md) |
 | **Metadatos de archivo** | file metadata | Datos ocultos sobre autor, fechas o cambios de un documento. | [51.03](../../classes/51/03/README.md) |
 | **Metadescripción** | meta description | Resumen en el código que puede mostrarse en los resultados. | [11.16](../../classes/11/16/README.md) · [28.11](../../classes/28/11/README.md) · [41.13](../../classes/41/13/README.md) |
@@ -217,7 +219,7 @@
 | **Microestructura** | microstructure | Orden interno de cada entrada. | [48.13](../../classes/48/13/README.md) |
 | **Micrófono abierto** | open mic | encuentro donde cualquiera puede inscribirse para presentar | [09.14](../../classes/09/14/README.md) · [10.10](../../classes/10/10/README.md) · [41.22](../../classes/41/22/README.md) |
 | **Micromecenazgo** | crowdfunding | Financiación de un proyecto mediante aportes de muchas personas. | [22.17](../../classes/22/17/README.md) · [40.06](../../classes/40/06/README.md) |
-| **Microrrelato** | flash fiction | Narración muy breve que sostiene un cambio | [06.23](../../classes/06/23/README.md) · [07.27](../../classes/07/27/README.md) · [08.18](../../classes/08/18/README.md) |
+| **Microrrelato** | flash fiction | Narración muy breve que sostiene un cambio | [06.23](../../classes/06/23/README.md) · [07.27](../../classes/07/27/README.md) · [08.18](../../classes/08/18/README.md) · [23.11](../../classes/23/11/README.md) |
 | **Midrash** | midrash | Modo de interpretación que a menudo amplía el relato | [14.05](../../classes/14/05/README.md) |
 | **Miedo** | fear | Anticipación de un daño que el personaje intenta evitar | [07.09](../../classes/07/09/README.md) |
 | **Migración** | Migration | Traslado o reconstrucción en un formato o entorno vigente | [14.28](../../classes/14/28/README.md) · [21.18](../../classes/21/18/README.md) · [30.13](../../classes/30/13/README.md) · [31.17](../../classes/31/17/README.md) |

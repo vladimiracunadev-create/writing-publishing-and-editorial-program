@@ -12,7 +12,7 @@
 | **Acceso abierto** | open access | Publicación legible sin pago para el lector, con condiciones de uso definidas | [29.04](../../classes/29/04/README.md) |
 | **Acta de decisión** | minutes | Registro escrito de lo resuelto y sus motivos. | [29.05](../../classes/29/05/README.md) |
 | **Actas** | proceedings | Trabajos de un congreso reunidos y publicados. | [29.02](../../classes/29/02/README.md) · [29.25](../../classes/29/25/README.md) |
-| **Acuse de recibo** | acknowledgment | Confirmación de que la revista recibió el envío. | [29.07](../../classes/29/07/README.md) |
+| **Acuse de recibo** | acknowledgment of receipt | Confirmación de que el envío llegó | [29.07](../../classes/29/07/README.md) |
 | **Adaptación** | adaptation | Ajuste de grafía o pronunciación al español | [29.21](../../classes/29/21/README.md) |
 | **Ángulo** | angle | Pregunta que organiza qué entra en un texto. | [29.29](../../classes/29/29/README.md) |
 | **Anonimización** | anonymisation | Quitar o alterar datos que permitan identificar a una persona | [29.07](../../classes/29/07/README.md) · [29.16](../../classes/29/16/README.md) |
@@ -167,13 +167,13 @@
 | **Plagio** | plagiarism | Presentar como propias ideas o palabras ajenas | [29.19](../../classes/29/19/README.md) |
 | **Plan de gestión de datos** | data management plan | Documento que anticipa cómo se cuidan los datos | [29.16](../../classes/29/16/README.md) |
 | **Plataforma editorial** | journal management system | Sistema que gestiona envíos, revisión y publicación. | [29.10](../../classes/29/10/README.md) |
-| **Preprint** | preprint | Versión pública de un trabajo anterior a la revisión formal. | [29.23](../../classes/29/23/README.md) |
-| **Preselección** | desk screening | Primera criba editorial antes de enviar a revisores. | [29.01](../../classes/29/01/README.md) · [29.09](../../classes/29/09/README.md) · [29.30](../../classes/29/30/README.md) |
+| **Preprint** | preprint | Versión compartida antes de la revisión formal | [29.23](../../classes/29/23/README.md) |
+| **Preselección** | Shortlisting / screening | Filtro previo que reduce los envíos antes del jurado | [29.01](../../classes/29/01/README.md) · [29.09](../../classes/29/09/README.md) · [29.30](../../classes/29/30/README.md) |
 | **Preservación** | preservation | Conservación del contenido a largo plazo | [29.12](../../classes/29/12/README.md) · [29.27](../../classes/29/27/README.md) |
 | **Preservación digital** | digital preservation | Medidas para que los archivos sigan accesibles y legibles | [29.01](../../classes/29/01/README.md) |
 | **Préstamo** | loanword | Palabra tomada de otra lengua. | [29.28](../../classes/29/28/README.md) |
 | **Prioridad** | priority | Constancia pública de cuándo se presentó una idea o resultado. | [29.23](../../classes/29/23/README.md) |
-| **Propuesta editorial** | book proposal | Documento que presenta un libro antes de publicarlo. | [29.24](../../classes/29/24/README.md) |
+| **Propuesta editorial** | book proposal | Documento que presenta un libro antes de estar completo | [29.24](../../classes/29/24/README.md) |
 | **Prórroga** | extension | Plazo adicional solicitado a la revista. | [29.08](../../classes/29/08/README.md) |
 | **Pruebas** | proofs | Páginas compuestas que se revisan antes de imprimir. | [29.12](../../classes/29/12/README.md) · [29.24](../../classes/29/24/README.md) |
 | **Publicación duplicada** | duplicate publication | Publicar de nuevo un trabajo como si fuera original. | [29.28](../../classes/29/28/README.md) |

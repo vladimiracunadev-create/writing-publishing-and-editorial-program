@@ -94,7 +94,7 @@
 | **Versión vigente** | current version | la única que se corrige y entrega | [09.20](../../classes/09/20/README.md) |
 | **Versionado** | versioning | Registro numerado y fechado de los cambios de un documento. | [50.03](../../classes/50/03/README.md) |
 | **Versionado semántico** | semantic versioning | Convención de tres cifras según el tipo de cambio | [08.31](../../classes/08/31/README.md) |
-| **Verso** | line of verse | Línea cuya extensión y corte decide quien escribe, no el ancho de la página. | [09.01](../../classes/09/01/README.md) · [09.02](../../classes/09/02/README.md) · [19.23](../../classes/19/23/README.md) · [20.06](../../classes/20/06/README.md) · +1 |
+| **Verso** | line of verse | Línea cuya extensión y corte decide quien escribe, no el ancho de la página. | [09.01](../../classes/09/01/README.md) · [09.02](../../classes/09/02/README.md) · [19.23](../../classes/19/23/README.md) · [20.06](../../classes/20/06/README.md) · +2 |
 | **Verso blanco** | blank verse | Verso medido sin rima | [09.04](../../classes/09/04/README.md) |
 | **Verso libre** | free verse | Verso sin medida ni rima fijadas de antemano | [09.05](../../classes/09/05/README.md) · [13.07](../../classes/13/07/README.md) · [13.16](../../classes/13/16/README.md) · [14.16](../../classes/14/16/README.md) |
 | **Verso suelto** | unrhymed line | Verso que queda sin respuesta de rima | [09.04](../../classes/09/04/README.md) |

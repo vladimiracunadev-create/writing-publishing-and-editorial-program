@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**393 términos** de las clases.
+**398 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -22,6 +22,7 @@
 | **Abyad** | abjad | Sistema que anota sobre todo consonantes | [16.08](../../classes/16/08/README.md) · [32.12](../../classes/32/12/README.md) |
 | **Acadio** | Akkadian | Lengua semítica de Mesopotamia, con variedades como babilonio y asirio | [14.02](../../classes/14/02/README.md) |
 | **Accesibilidad** | accessibility | Condiciones para que personas diversas puedan usar un contenido | [01.09](../../classes/01/09/README.md) · [36.16](../../classes/36/16/README.md) · [39.14](../../classes/39/14/README.md) · [48.15](../../classes/48/15/README.md) |
+| **Accésit o finalista** | runner-up | Reconocimiento distinto del primer premio, con condiciones propias | [23.10](../../classes/23/10/README.md) |
 | **Acceso** | access | Posibilidad efectiva de usar un recurso. | [31.01](../../classes/31/01/README.md) · [35.14](../../classes/35/14/README.md) · [37.14](../../classes/37/14/README.md) · [46.12](../../classes/46/12/README.md) |
 | **Acceso a la información** | access to information | Derecho, regulado por ley, a solicitar documentos públicos. | [11.10](../../classes/11/10/README.md) |
 | **Acceso abierto** | open access | Publicación legible sin pago para el lector, con condiciones de uso definidas | [08.32](../../classes/08/32/README.md) · [21.02](../../classes/21/02/README.md) · [29.04](../../classes/29/04/README.md) · [30.12](../../classes/30/12/README.md) · +2 |
@@ -43,7 +44,7 @@
 | **Acople** | feedback | pitido que se produce al realimentarse el sonido | [09.18](../../classes/09/18/README.md) |
 | **Acortamiento** | clipping | Reducción de una palabra | [03.22](../../classes/03/22/README.md) |
 | **Acoso** | harassment | Conducta reiterada o grave que intimida o hostiga | [21.16](../../classes/21/16/README.md) · [22.13](../../classes/22/13/README.md) · [47.27](../../classes/47/27/README.md) |
-| **Acotación** | Stage direction | Indicación no pronunciada sobre espacio, acción, sonido o tono | [08.19](../../classes/08/19/README.md) · [10.06](../../classes/10/06/README.md) · [19.23](../../classes/19/23/README.md) · [34.01](../../classes/34/01/README.md) · +7 |
+| **Acotación** | Stage direction | Indicación no pronunciada sobre espacio, acción, sonido o tono | [08.19](../../classes/08/19/README.md) · [10.06](../../classes/10/06/README.md) · [19.23](../../classes/19/23/README.md) · [23.17](../../classes/23/17/README.md) · +8 |
 | **Acreditación** | accreditation | Reconocimiento formal por una entidad autorizada. | [50.12](../../classes/50/12/README.md) |
 | **Acrofonía** | acrophony | Valor sonoro tomado del inicio del nombre del signo | [16.08](../../classes/16/08/README.md) |
 | **Acrónimo** | acronym | Sigla que se pronuncia como palabra. | [03.05](../../classes/03/05/README.md) · [03.22](../../classes/03/22/README.md) |
@@ -66,7 +67,7 @@
 | **Acuerdo entre evaluadores** | inter-rater agreement | Grado de coincidencia entre quienes puntúan | [33.23](../../classes/33/23/README.md) · [50.02](../../classes/50/02/README.md) |
 | **Acumulación** | cumulative pattern | Estructura que suma un elemento en cada paso | [08.15](../../classes/08/15/README.md) |
 | **acuse** | acknowledgement | Prueba de que el envío fue recibido o remitido | [23.22](../../classes/23/22/README.md) |
-| **Acuse de recibo** | acknowledgment | Confirmación de que la revista recibió el envío. | [29.07](../../classes/29/07/README.md) · [30.04](../../classes/30/04/README.md) |
+| **Acuse de recibo** | acknowledgment of receipt | Confirmación de que el envío llegó | [23.08](../../classes/23/08/README.md) · [29.07](../../classes/29/07/README.md) · [30.04](../../classes/30/04/README.md) |
 | **Adab** | adab | Cultura letrada que combina instrucción y entretenimiento | [14.09](../../classes/14/09/README.md) |
 | **Adaptación** | adaptation | Ajuste de grafía o pronunciación al español | [03.21](../../classes/03/21/README.md) · [13.23](../../classes/13/23/README.md) · [14.06](../../classes/14/06/README.md) · [14.26](../../classes/14/26/README.md) · +4 |
 | **Adaptación cultural** | cultural adaptation | Sustitución de referencias o costumbres por otras del público de llegada. | [10.12](../../classes/10/12/README.md) |
@@ -105,7 +106,7 @@
 | **Agente literario** | literary agent | Intermediario que representa a autores y negocia derechos | [13.08](../../classes/13/08/README.md) · [13.23](../../classes/13/23/README.md) · [21.10](../../classes/21/10/README.md) · [22.05](../../classes/22/05/README.md) · +2 |
 | **Agnosticismo metodológico** | methodological agnosticism | Regla de investigación que no afirma ni niega la dimensión sobrenatural de lo estudiado | [15.01](../../classes/15/01/README.md) |
 | **Agotamiento** | exhaustion | Pérdida del control sobre la reventa de un ejemplar ya vendido. | [37.02](../../classes/37/02/README.md) |
-| **Agregador** | aggregator | Intermediario que envía archivos digitales a varias tiendas. | [21.01](../../classes/21/01/README.md) · [23.19](../../classes/23/19/README.md) · [24.12](../../classes/24/12/README.md) · [24.13](../../classes/24/13/README.md) · +7 |
+| **Agregador** | aggregator | Intermediario que envía archivos digitales a varias tiendas. | [21.01](../../classes/21/01/README.md) · [23.01](../../classes/23/01/README.md) · [23.19](../../classes/23/19/README.md) · [24.12](../../classes/24/12/README.md) · +8 |
 | **Agrupación** | clustering | Reunión de unidades según un criterio de parecido. | [33.06](../../classes/33/06/README.md) · [35.02](../../classes/35/02/README.md) |
 | **Agrupamiento** | chunking | Reunir varios detalles bajo una idea que los organiza. | [01.02](../../classes/01/02/README.md) |
 | **Aguda** | oxytone | Palabra con la tónica en la última sílaba. | [03.02](../../classes/03/02/README.md) |
@@ -119,7 +120,7 @@
 | **Alabeo** | curling, warping | Deformación de una hoja o cubierta que pierde la planitud | [26.21](../../classes/26/21/README.md) |
 | **Albacea** | executor | Persona encargada de cumplir disposiciones testamentarias | [13.15](../../classes/13/15/README.md) |
 | **Albarán** | delivery note | Documento que acredita una entrega | [41.17](../../classes/41/17/README.md) |
-| **Álbum ilustrado** | picture book | Libro donde texto, imagen y secuencia construyen juntos el sentido | [08.15](../../classes/08/15/README.md) · [14.26](../../classes/14/26/README.md) · [19.24](../../classes/19/24/README.md) · [35.05](../../classes/35/05/README.md) · +2 |
+| **Álbum ilustrado** | picture book | Libro donde texto, imagen y secuencia construyen juntos el sentido | [08.15](../../classes/08/15/README.md) · [14.26](../../classes/14/26/README.md) · [19.24](../../classes/19/24/README.md) · [23.16](../../classes/23/16/README.md) · +3 |
 | **Alcance** | scope | Parte de la oración a la que afecta un modificador | [03.12](../../classes/03/12/README.md) · [03.16](../../classes/03/16/README.md) · [03.28](../../classes/03/28/README.md) · [03.29](../../classes/03/29/README.md) · +33 |
 | **Alcance de cabecera** | header scope | Indicación de si una celda de cabecera se aplica a una fila o a una columna. | [27.09](../../classes/27/09/README.md) |
 | **Alcance de licencia** | licence scope | Usos, soportes, territorios y plazos autorizados | [25.24](../../classes/25/24/README.md) |
@@ -198,7 +199,7 @@
 | **Animación** | animation | Imagen en movimiento creada cuadro a cuadro o digitalmente | [45.06](../../classes/45/06/README.md) |
 | **Animática** | animatic | Storyboard con tiempo y sonido. | [46.11](../../classes/46/11/README.md) |
 | **Anonimato** | Anonymity | Publicación sin permitir identificar a la persona | [18.17](../../classes/18/17/README.md) · [22.15](../../classes/22/15/README.md) |
-| **Anonimización** | anonymisation | Quitar o alterar datos que permitan identificar a una persona | [02.14](../../classes/02/14/README.md) · [04.16](../../classes/04/16/README.md) · [19.34](../../classes/19/34/README.md) · [29.07](../../classes/29/07/README.md) · +4 |
+| **Anonimización** | anonymisation | Quitar o alterar datos que permitan identificar a una persona | [02.14](../../classes/02/14/README.md) · [04.16](../../classes/04/16/README.md) · [19.34](../../classes/19/34/README.md) · [23.14](../../classes/23/14/README.md) · +5 |
 | **Anonimizar** | anonymise | Quitar la posibilidad de identificar | [37.19](../../classes/37/19/README.md) · [37.20](../../classes/37/20/README.md) · [51.03](../../classes/51/03/README.md) |
 | **Anónimo** | Anonymous | Obra publicada o transmitida sin nombre de autoría | [14.24](../../classes/14/24/README.md) |
 | **Anotación** | annotation | Marca o comentario añadido a un texto | [01.07](../../classes/01/07/README.md) · [29.27](../../classes/29/27/README.md) |
@@ -212,15 +213,16 @@
 | **Antetítulo** | kicker | Línea pequeña sobre el titular que sitúa el tema. | [11.13](../../classes/11/13/README.md) |
 | **Anticipación** | anticipation | Expectativa sobre lo que viene, revisable según lo que llega. | [01.02](../../classes/01/02/README.md) · [46.11](../../classes/46/11/README.md) |
 | **Anticipador** | anticipatory phrase | Expresión que anuncia lo que los dos puntos presentarán | [03.08](../../classes/03/08/README.md) |
-| **Anticipo** | advance | Pago adelantado a cuenta de regalías | [05.19](../../classes/05/19/README.md) · [14.30](../../classes/14/30/README.md) · [19.33](../../classes/19/33/README.md) · [21.23](../../classes/21/23/README.md) · +15 |
+| **Anticipo** | advance | Pago adelantado a cuenta de regalías | [05.19](../../classes/05/19/README.md) · [14.30](../../classes/14/30/README.md) · [19.33](../../classes/19/33/README.md) · [21.23](../../classes/21/23/README.md) · +19 |
+| **Anticipo de derechos** | advance on royalties | Pago que se descuenta de regalías futuras | [23.06](../../classes/23/06/README.md) |
 | **Anticlímax** | anticlimax | Sustitución de una culminación esperada por algo menor o distinto | [07.24](../../classes/07/24/README.md) |
 | **Antihéroe** | antihero | Protagonista que carece de virtudes esperadas de un héroe | [07.12](../../classes/07/12/README.md) |
 | **Antiperfil** | anti-persona | Descripción de para quién no es | [35.16](../../classes/35/16/README.md) |
 | **Antipoema** | antipoem | Texto escrito en esa línea | [09.11](../../classes/09/11/README.md) |
-| **Antipoesía** | antipoetry | Poesía que discute las convenciones solemnes con habla cotidiana e ironía | [09.11](../../classes/09/11/README.md) · [13.18](../../classes/13/18/README.md) |
+| **Antipoesía** | antipoetry | Poesía que discute las convenciones solemnes con habla cotidiana e ironía | [09.11](../../classes/09/11/README.md) · [13.18](../../classes/13/18/README.md) · [23.12](../../classes/23/12/README.md) |
 | **Antítesis** | antithesis | Contraposición de dos ideas o expresiones. | [04.05](../../classes/04/05/README.md) · [14.12](../../classes/14/12/README.md) |
 | **Antiutopía** | Anti-utopia | Crítica de la pretensión utópica | [08.13](../../classes/08/13/README.md) |
-| **Antología** | anthology | Selección de textos según un criterio | [08.18](../../classes/08/18/README.md) · [08.34](../../classes/08/34/README.md) · [09.13](../../classes/09/13/README.md) · [13.09](../../classes/13/09/README.md) · +2 |
+| **Antología** | anthology | Selección de textos según un criterio | [08.18](../../classes/08/18/README.md) · [08.34](../../classes/08/34/README.md) · [09.13](../../classes/09/13/README.md) · [13.09](../../classes/13/09/README.md) · +3 |
 | **Antonimia** | antonymy | Oposición de significado entre dos palabras. | [04.02](../../classes/04/02/README.md) |
 | **Antónimo complementario** | complementary antonym | Término cuya negación equivale al otro dentro de su ámbito. | [04.02](../../classes/04/02/README.md) |
 | **Antónimo graduable** | gradable antonym | Término que ocupa un extremo de una escala con grados intermedios. | [04.02](../../classes/04/02/README.md) |
@@ -249,6 +251,7 @@
 | **Apodíctica** | apodictic law | Mandato o prohibición sin condiciones | [15.06](../../classes/15/06/README.md) |
 | **Aportación exclusiva** | unique contribution | Lo que solo una voz puede ofrecer al conjunto | [07.22](../../classes/07/22/README.md) |
 | **Aporte en especie** | In-kind contribution | Bienes o servicios en lugar de dinero | [47.14](../../classes/47/14/README.md) · [47.15](../../classes/47/15/README.md) |
+| **Apostilla** | Apostille | Certificado que valida un documento público entre Estados parte | [23.09](../../classes/23/09/README.md) |
 | **Apóstrofe** | apostrophe | Interpelación a alguien ausente o que no responde | [13.15](../../classes/13/15/README.md) |
 | **Aprobación** | imprimatur, endorsement | Autorización o aval que ciertas instituciones conceden a algunos textos | [08.33](../../classes/08/33/README.md) · [20.15](../../classes/20/15/README.md) · [20.21](../../classes/20/21/README.md) · [45.10](../../classes/45/10/README.md) · +1 |
 | **Aprobación condicionada** | conditional approval | Aprobación sujeta a requisitos comprobables | [39.04](../../classes/39/04/README.md) |
@@ -342,6 +345,7 @@
 | **Audiolibro** | audiobook | Obra en audio con orden de lectura y navegación | [27.17](../../classes/27/17/README.md) · [35.07](../../classes/35/07/README.md) · [36.01](../../classes/36/01/README.md) · [37.08](../../classes/37/08/README.md) · +2 |
 | **Auditable** | auditable | Que puede comprobarse por alguien ajeno | [33.26](../../classes/33/26/README.md) |
 | **Auditoría** | audit | revisión final contra criterios definidos | [09.20](../../classes/09/20/README.md) · [11.22](../../classes/11/22/README.md) · [21.23](../../classes/21/23/README.md) · [27.22](../../classes/27/22/README.md) · +4 |
+| **auditoría cruzada** | peer audit | Revisión de otra persona contra criterios | [23.26](../../classes/23/26/README.md) |
 | **Auditoría de catálogo** | catalogue audit | Revisión sistemática de obras con criterios declarados. | [49.03](../../classes/49/03/README.md) |
 | **Auditoría de metadatos** | metadata audit | Revisión sistemática de datos contra criterios declarados. | [28.15](../../classes/28/15/README.md) |
 | **Auditoría de notas** | notes audit | Comprobación de que las notas permiten volver al origen | [34.07](../../classes/34/07/README.md) |
@@ -389,6 +393,7 @@
 | **autoridad** | authority record | Forma preferida y variantes | [31.23](../../classes/31/23/README.md) · [34.03](../../classes/34/03/README.md) · [39.01](../../classes/39/01/README.md) · [41.20](../../classes/41/20/README.md) |
 | **Autoridad de nombres** | Name authority | Registro que vincula formas de un mismo nombre | [32.12](../../classes/32/12/README.md) |
 | **Autorización de imagen** | image release | Permiso para usar la imagen de una persona. | [51.13](../../classes/51/13/README.md) |
+| **Autorización parental** | parental consent | Permiso de la persona adulta responsable de un menor | [23.16](../../classes/23/16/README.md) |
 | **Autorregulación** | self-regulation | Decisión del lector sobre su tiempo y modo | [35.13](../../classes/35/13/README.md) · [46.13](../../classes/46/13/README.md) |
 | **Autoselección** | self-selection | Participan quienes deciden hacerlo | [35.11](../../classes/35/11/README.md) · [43.04](../../classes/43/04/README.md) |
 | **Autotraducción** | Self-translation | Traducción hecha por la propia autora | [13.26](../../classes/13/26/README.md) |

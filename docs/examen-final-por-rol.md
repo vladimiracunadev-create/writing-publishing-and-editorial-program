@@ -13,4 +13,8 @@ Cada familia cierra con **teoría + práctica + informe**. Se aprueba con 70/100
 | 📣 **Comunidad y difusión** | Mercado, público, ética de la comunicación | Plan de lanzamiento con calendario y medición ([plantilla](../templates/plan-de-lanzamiento.md)) | Informe de resultados y aprendizajes |
 | ⚖️ **Legal** | Derecho de autor, licencias, contratos | Matriz de derechos de un título ([plantilla](../templates/matriz-de-derechos.md)) | Memorándum de riesgos (didáctico, no asesoría) |
 
+## Opción para creación y autoría: expediente de postulación
+
+Quien curse la [ruta 30](../paths/30-escritor-certamenes.md) puede presentar como práctica un expediente completo para una convocatoria real o simulada, con su análisis de bases y su plan anual ([Bloque 23 · Premios y certámenes](../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md)). No se exige enviarlo ni se evalúa el resultado de ningún concurso.
+
 [🏠 Programa](../README.md)

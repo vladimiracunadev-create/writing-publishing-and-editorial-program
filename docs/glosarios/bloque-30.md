@@ -9,7 +9,7 @@
 | Término | Inglés | Definición | Clases |
 |---|---|---|---|
 | **Acceso abierto** | open access | Publicación legible sin pago para el lector, con condiciones de uso definidas | [30.12](../../classes/30/12/README.md) |
-| **Acuse de recibo** | acknowledgment | Confirmación de que la revista recibió el envío. | [30.04](../../classes/30/04/README.md) |
+| **Acuse de recibo** | acknowledgment of receipt | Confirmación de que el envío llegó | [30.04](../../classes/30/04/README.md) |
 | **Alcance** | scope | Parte de la oración a la que afecta un modificador | [30.02](../../classes/30/02/README.md) |
 | **Archivo maestro** | master file | Única copia reconocida como texto vigente | [30.13](../../classes/30/13/README.md) |
 | **Autenticación de dominio** | domain authentication | Mecanismos como SPF, DKIM y DMARC que verifican al remitente. | [30.09](../../classes/30/09/README.md) |
@@ -105,7 +105,7 @@
 | **Risografía** | risograph printing | Método de impresión por duplicadora con tintas. | [30.10](../../classes/30/10/README.md) |
 | **Sangre** | bleed | Zona de imagen que sobrepasa el corte de la página | [30.06](../../classes/30/06/README.md) |
 | **Secuencia** | sequence | Grupo de escenas con un objetivo parcial común | [30.08](../../classes/30/08/README.md) |
-| **Subvención** | grant | Ayuda con condiciones y justificación. | [30.11](../../classes/30/11/README.md) |
+| **Subvención** | Subsidy / grant | Entrega de dinero sujeta a un objetivo, sin contraprestación directa | [30.11](../../classes/30/11/README.md) |
 | **Suma de verificación** | Checksum | Valor calculado de un archivo para comprobar que no ha cambiado | [30.13](../../classes/30/13/README.md) |
 | **Tasa de apertura** | open rate | Proporción de envíos registrados como abiertos. | [30.09](../../classes/30/09/README.md) |
 | **Título clave** | key title | Nombre normalizado que la red del ISSN asocia a cada registro. | [30.01](../../classes/30/01/README.md) |

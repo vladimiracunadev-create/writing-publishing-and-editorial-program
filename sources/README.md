@@ -28,6 +28,15 @@ Política: priorizar **fuentes primarias** (normas, leyes, especificaciones, doc
 | OAIS (ISO 14721) | Preservación digital |
 | Unicode · CLDR | Texto multilingüe |
 
+## Premios, becas y convocatorias
+| Fuente | Tema |
+|---|---|
+| Bases oficiales de cada edición y boletines oficiales (p. ej., BOE, Diario Oficial de Chile) | Requisitos, plazos, dotación y derechos |
+| Web de la entidad convocante y sus actas | Estado de la convocatoria y ganadores |
+| Recopiladores de convocatorias | Pista para descubrir; no sustituyen las bases |
+
+El nivel de verificación y la fecha de consulta de cada premio están en el [atlas](../atlas/PREMIOS-LITERARIOS-Y-CERTAMENES.md).
+
 ## Derechos y ética
 | Fuente | Tema |
 |---|---|

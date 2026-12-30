@@ -1,6 +1,6 @@
 # 🗺️ Atlas de autores
 
-Cada ficha sirve para **estudiar mecanismos**, no para copiar voces. Metodología y plantilla: [ficha de atlas](../templates/ficha-atlas.md). Clases asociadas: [Parte 13 · Autores, obras y escuelas](../partes/README.md) y [Parte 14 · Literatura mundial](../partes/README.md). No es un ranking ni un canon cerrado: crece por contribuciones ([CONTRIBUTING](../CONTRIBUTING.md)).
+Cada ficha sirve para **estudiar mecanismos**, no para copiar voces. Metodología y plantilla: [ficha de atlas](../templates/ficha-atlas.md). Clases asociadas: [Parte 13 · Autores, obras y escuelas](../partes/README.md) y [Parte 14 · Literatura mundial](../partes/README.md). Los reconocimientos y convocatorias están en el [atlas de premios literarios](PREMIOS-LITERARIOS-Y-CERTAMENES.md). No es un ranking ni un canon cerrado: crece por contribuciones ([CONTRIBUTING](../CONTRIBUTING.md)).
 
 > Estado: **fichas-resumen** (0.1.0). Las fichas completas (contexto, técnicas, evolución, ejercicio y fuentes) se desarrollan por etapas (ver [ROADMAP](../ROADMAP.md)). Fechas y títulos: verificar en fuente al ampliar cada ficha.
 

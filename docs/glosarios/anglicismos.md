@@ -57,7 +57,7 @@
 | **detector** | detector | Programa que estima si un texto fue generado | [23.23](../../classes/23/23/README.md) · [33.22](../../classes/33/22/README.md) |
 | **Deus ex machina** | deus ex machina | Solución ajena a la lógica establecida en la historia | [07.24](../../classes/07/24/README.md) · [07.32](../../classes/07/32/README.md) |
 | **Dharma** | dharma | Deber, rectitud u orden según el contexto | [14.06](../../classes/14/06/README.md) |
-| **Diáspora** | diaspora | Comunidad dispersa que mantiene vínculos con un origen y entre sí. | [14.20](../../classes/14/20/README.md) |
+| **Diáspora** | diaspora | Comunidad dispersa que mantiene vínculos con un origen y entre sí. | [14.20](../../classes/14/20/README.md) · [23.08](../../classes/23/08/README.md) · [23.09](../../classes/23/09/README.md) |
 | **Dispersión** | dispersion | reparto de los casos entre documentos distintos | [03.26](../../classes/03/26/README.md) · [44.05](../../classes/44/05/README.md) · [44.14](../../classes/44/14/README.md) |
 | **Dossier** | dossier | Conjunto ordenado de documentos sobre un objeto para comprenderlo y decidir | [05.21](../../classes/05/21/README.md) · [11.06](../../classes/11/06/README.md) · [18.18](../../classes/18/18/README.md) · [24.25](../../classes/24/25/README.md) · +3 |
 | **Dublin Core** | Dublin Core | Conjunto de elementos de descripción de recursos. | [28.09](../../classes/28/09/README.md) · [31.11](../../classes/31/11/README.md) |
@@ -163,7 +163,7 @@
 | **Precisión** | precision | ajuste entre lo que se quiere decir y lo que las palabras permiten entender | [02.06](../../classes/02/06/README.md) · [19.04](../../classes/19/04/README.md) · [31.14](../../classes/31/14/README.md) · [33.18](../../classes/33/18/README.md) |
 | **Precursor** | precursor | Obra o autor que se lee como antecedente de otro posterior | [13.10](../../classes/13/10/README.md) · [13.19](../../classes/13/19/README.md) |
 | **Preflight** | preflight | Verificación técnica de un archivo antes de enviarlo a producción | [19.28](../../classes/19/28/README.md) · [20.22](../../classes/20/22/README.md) |
-| **Preprint** | preprint | Versión pública de un trabajo anterior a la revisión formal. | [29.23](../../classes/29/23/README.md) |
+| **Preprint** | preprint | Versión compartida antes de la revisión formal | [23.14](../../classes/23/14/README.md) · [29.23](../../classes/29/23/README.md) |
 | **Prolepsis** | prolepsis | Anticipación de un hecho posterior | [06.09](../../classes/06/09/README.md) · [07.23](../../classes/07/23/README.md) · [13.11](../../classes/13/11/README.md) · [13.23](../../classes/13/23/README.md) · +2 |
 | **Prótasis** | protasis | Parte condicionante de una oración condicional | [03.15](../../classes/03/15/README.md) |
 | **Provisión** | provision | Estimación de una pérdida o ajuste probable. | [38.10](../../classes/38/10/README.md) · [40.04](../../classes/40/04/README.md) |

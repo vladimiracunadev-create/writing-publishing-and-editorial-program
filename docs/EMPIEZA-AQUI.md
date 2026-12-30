@@ -10,6 +10,7 @@ No necesitas instalar nada: el programa es una colección de documentos Markdown
 | Hacer periodismo o ensayo | [Parte 11](../partes/11-periodismo.md) | [Parte 12](../partes/12-articulos-ensayo-y-no-ficcion.md) |
 | Corregir y editar textos | [Parte 19](../partes/19-correccion-y-edicion-profesional.md) | [Parte 03](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md), [Parte 20](../partes/20-construccion-integral-de-un-libro.md) |
 | Trabajar en una editorial | [Roles](../roles/README.md) | [Parte 21](../partes/21-editorial-tradicional-y-cargos.md), [Parte 38](../partes/38-la-editorial-como-empresa.md), [Parte 39](../partes/39-direccion-y-gerencia-editorial.md) |
+| Presentarte a premios, concursos o becas | [Parte 23](../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md) | [Atlas de premios](../atlas/PREMIOS-LITERARIOS-Y-CERTAMENES.md), [Ruta 30](../paths/30-escritor-certamenes.md) |
 | Publicar por tu cuenta | [Parte 24](../partes/24-autopublicacion-y-plataformas-online.md) | [Parte 25](../partes/25-software-y-produccion-editorial.md), [Parte 27](../partes/27-digital-publishing-epub-y-accesibilidad.md), [Parte 28](../partes/28-metadatos-identificadores-y-descubribilidad.md) |
 | Maquetar y producir libros | [Parte 26](../partes/26-tipografia-diseno-y-produccion-fisica.md) | [Parte 27](../partes/27-digital-publishing-epub-y-accesibilidad.md) |
 | Metadatos, bibliotecas y archivo | [Parte 28](../partes/28-metadatos-identificadores-y-descubribilidad.md) | [Parte 31](../partes/31-bibliotecologia-catalogacion-y-preservacion.md) |

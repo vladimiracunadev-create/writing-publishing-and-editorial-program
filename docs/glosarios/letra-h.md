@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**109 términos** de las clases.
+**110 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -93,6 +93,7 @@
 | **Homonimia** | homonymy | Coincidencia de forma entre palabras distintas sin relación de significado. | [04.03](../../classes/04/03/README.md) · [28.03](../../classes/28/03/README.md) |
 | **Homónimo** | namesake | Persona distinta con el mismo nombre. | [28.18](../../classes/28/18/README.md) · [31.07](../../classes/31/07/README.md) |
 | **Honorarios** | fee | Pago por un servicio | [22.08](../../classes/22/08/README.md) · [22.12](../../classes/22/12/README.md) |
+| **Honorífico** | Honorary | Reconocimiento sin dinero | [23.02](../../classes/23/02/README.md) |
 | **Honra** | honour | Estima y reputación de una persona | [37.20](../../classes/37/20/README.md) |
 | **Hora facturable** | billable hour | Hora que puede cobrarse a un cliente | [19.32](../../classes/19/32/README.md) |
 | **Hora terminada** | finished hour | Hora de audio editado, distinta del tiempo de trabajo. | [36.06](../../classes/36/06/README.md) · [36.14](../../classes/36/14/README.md) · [36.15](../../classes/36/15/README.md) · [47.22](../../classes/47/22/README.md) |

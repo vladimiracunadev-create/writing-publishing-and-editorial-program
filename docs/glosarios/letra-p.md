@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**584 términos** de las clases.
+**585 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -142,7 +142,7 @@
 | **Peripecia** | peripeteia | Cambio de fortuna en sentido contrario al esperado | [07.24](../../classes/07/24/README.md) · [08.12](../../classes/08/12/README.md) · [13.03](../../classes/13/03/README.md) · [14.03](../../classes/14/03/README.md) |
 | **peritexto** | peritext | paratexto incluido en el propio volumen | [05.13](../../classes/05/13/README.md) |
 | **Permanencia** | permanence | Condiciones para seguir incluida | [29.17](../../classes/29/17/README.md) |
-| **Permiso** | clearance | Autorización específica del titular | [20.13](../../classes/20/13/README.md) · [22.07](../../classes/22/07/README.md) · [33.14](../../classes/33/14/README.md) · [37.13](../../classes/37/13/README.md) · +3 |
+| **Permiso** | clearance | Autorización específica del titular | [20.13](../../classes/20/13/README.md) · [22.07](../../classes/22/07/README.md) · [23.13](../../classes/23/13/README.md) · [33.14](../../classes/33/14/README.md) · +4 |
 | **Permiso de acceso** | Access permission | Lo que una persona puede hacer con un documento | [25.03](../../classes/25/03/README.md) · [25.24](../../classes/25/24/README.md) |
 | **Permiso de reproducción** | permission to reproduce | Autorización del titular con sus condiciones | [29.15](../../classes/29/15/README.md) |
 | **Permutación** | permutation | Cambio sistemático del orden de unos pocos elementos | [09.09](../../classes/09/09/README.md) |
@@ -242,7 +242,7 @@
 | **Plazo de respuesta** | response time | Tiempo que una entidad declara o que fijas para esperar | [17.16](../../classes/17/16/README.md) · [30.04](../../classes/30/04/README.md) |
 | **Plazo narrativo** | ticking clock | Límite temporal que concentra la acción | [07.07](../../classes/07/07/README.md) |
 | **Pleonasmo** | pleonasm | uso de palabras cuyo significado ya está contenido en otras de la frase | [02.06](../../classes/02/06/README.md) |
-| **Plica** | sealed envelope entry | Sistema que separa identidad y obra hasta el fallo | [17.14](../../classes/17/14/README.md) · [23.21](../../classes/23/21/README.md) · [23.22](../../classes/23/22/README.md) · [41.18](../../classes/41/18/README.md) |
+| **Plica** | sealed envelope entry | Sistema que separa identidad y obra hasta el fallo | [17.14](../../classes/17/14/README.md) · [23.03](../../classes/23/03/README.md) · [23.05](../../classes/23/05/README.md) · [23.06](../../classes/23/06/README.md) · +3 |
 | **Pliego** | signature | Hoja impresa que, doblada, forma un grupo de páginas | [08.29](../../classes/08/29/README.md) · [19.28](../../classes/19/28/README.md) · [20.10](../../classes/20/10/README.md) · [20.23](../../classes/20/23/README.md) · +2 |
 | **Pliego suelto** | broadside, chapbook | Impreso breve y barato de circulación popular. | [42.10](../../classes/42/10/README.md) |
 | **Pliegues vocales** | vocal folds | Estructuras de la laringe que vibran para producir sonido | [18.02](../../classes/18/02/README.md) · [47.04](../../classes/47/04/README.md) |
@@ -255,7 +255,7 @@
 | **Poema** | poem | Texto concreto que se ofrece para una lectura donde la forma es parte del sentido. | [09.01](../../classes/09/01/README.md) |
 | **Poema en prosa** | prose poem | Poema dispuesto en párrafos, sin cortes de verso. | [09.01](../../classes/09/01/README.md) · [09.05](../../classes/09/05/README.md) · [14.16](../../classes/14/16/README.md) |
 | **Poema visual** | visual poem | Poema cuya disposición gráfica aporta sentido propio | [09.09](../../classes/09/09/README.md) |
-| **Poemario** | poetry collection | Libro de poemas concebido como conjunto | [08.34](../../classes/08/34/README.md) · [09.17](../../classes/09/17/README.md) |
+| **Poemario** | poetry collection | Libro de poemas concebido como conjunto | [08.34](../../classes/08/34/README.md) · [09.17](../../classes/09/17/README.md) · [23.12](../../classes/23/12/README.md) |
 | **Poesía** | poetry | Género que reúne los poemas; también cualidad atribuida a textos o experiencias. | [09.01](../../classes/09/01/README.md) |
 | **Poesía cinética** | Kinetic poetry | Poesía en la que el movimiento y el tiempo forman parte del sentido | [14.28](../../classes/14/28/README.md) |
 | **Poesía concreta** | concrete poetry | Corriente que trata las palabras como material espacial, sonoro y semántico | [09.09](../../classes/09/09/README.md) |
@@ -282,7 +282,7 @@
 | **Portada** | title page | Página interior con título y autoría | [20.01](../../classes/20/01/README.md) · [20.06](../../classes/20/06/README.md) |
 | **Portadilla** | part title page | Página que anuncia una sección | [08.34](../../classes/08/34/README.md) · [20.01](../../classes/20/01/README.md) |
 | **Portadista** | cover artist | Quien crea la imagen o el concepto de una cubierta | [21.09](../../classes/21/09/README.md) |
-| **Portafolio** | portfolio | Selección comentada de trabajos que muestra capacidades y progreso | [02.14](../../classes/02/14/README.md) · [18.18](../../classes/18/18/README.md) · [21.09](../../classes/21/09/README.md) · [43.13](../../classes/43/13/README.md) · +3 |
+| **Portafolio** | portfolio | Selección comentada de trabajos que muestra capacidades y progreso | [02.14](../../classes/02/14/README.md) · [18.18](../../classes/18/18/README.md) · [21.09](../../classes/21/09/README.md) · [23.26](../../classes/23/26/README.md) · +4 |
 | **Portafolio de escritura** | writing portfolio | Selección de textos propios con presentación y, a veces, proceso. | [50.04](../../classes/50/04/README.md) |
 | **Portavoz** | mouthpiece | Personaje que existe solo para expresar la opinión del autor | [07.19](../../classes/07/19/README.md) · [38.19](../../classes/38/19/README.md) · [39.16](../../classes/39/16/README.md) · [50.08](../../classes/50/08/README.md) |
 | **Poscapocalíptico** | Post-apocalyptic | Relato situado tras un derrumbe | [08.13](../../classes/08/13/README.md) |
@@ -351,7 +351,7 @@
 | **Prelanzamiento** | pre-launch | Periodo anterior a la publicación | [21.13](../../classes/21/13/README.md) |
 | **Prelector** | advance reader | Persona que lee el libro antes de su salida | [41.15](../../classes/41/15/README.md) |
 | **Preliminares** | front matter | Páginas previas al texto: portada, créditos, índice | [08.34](../../classes/08/34/README.md) · [20.06](../../classes/20/06/README.md) · [25.11](../../classes/25/11/README.md) · [25.12](../../classes/25/12/README.md) · +1 |
-| **Premio** | prize | Reconocimiento a una obra o trayectoria | [22.08](../../classes/22/08/README.md) |
+| **Premio** | prize | Reconocimiento a una obra o trayectoria | [22.08](../../classes/22/08/README.md) · [23.02](../../classes/23/02/README.md) |
 | **Premio por pago** | pay-to-enter award scheme | Distinción cuyo negocio principal son las cuotas y sellos | [41.18](../../classes/41/18/README.md) |
 | **Premisa** | premise | Frase de trabajo que dice quién quiere qué, qué lo impide y qué arriesga | [06.01](../../classes/06/01/README.md) · [07.01](../../classes/07/01/README.md) · [07.19](../../classes/07/19/README.md) · [07.34](../../classes/07/34/README.md) · +3 |
 | **Premisa de serie** | series premise | Situación que genera episodios de forma repetible. | [46.08](../../classes/46/08/README.md) |
@@ -364,10 +364,10 @@
 | **Preparación de pedidos** | picking and packing | Selección, verificación y embalaje de lo pedido. | [40.05](../../classes/40/05/README.md) |
 | **Preposición** | preposition | Palabra invariable que introduce un complemento | [03.12](../../classes/03/12/README.md) |
 | **Preprensa** | Prepress | Preparación y control previos a la impresión | [26.17](../../classes/26/17/README.md) · [51.15](../../classes/51/15/README.md) |
-| **Preprint** | preprint | Versión pública de un trabajo anterior a la revisión formal. | [29.23](../../classes/29/23/README.md) |
+| **Preprint** | preprint | Versión compartida antes de la revisión formal | [23.14](../../classes/23/14/README.md) · [29.23](../../classes/29/23/README.md) |
 | **Presbicia** | presbyopia | Dificultad para enfocar de cerca asociada a la edad | [35.07](../../classes/35/07/README.md) |
 | **Prescripción** | prescription | indicación de cómo debe escribirse o decirse algo | [03.25](../../classes/03/25/README.md) |
-| **Preselección** | desk screening | Primera criba editorial antes de enviar a revisores. | [29.01](../../classes/29/01/README.md) · [29.09](../../classes/29/09/README.md) · [29.30](../../classes/29/30/README.md) · [41.18](../../classes/41/18/README.md) |
+| **Preselección** | Shortlisting / screening | Filtro previo que reduce los envíos antes del jurado | [23.01](../../classes/23/01/README.md) · [29.01](../../classes/29/01/README.md) · [29.09](../../classes/29/09/README.md) · [29.30](../../classes/29/30/README.md) · +1 |
 | **Presencia** | stage presence | Relación visible del orador con quienes escuchan | [18.01](../../classes/18/01/README.md) |
 | **Presentación** | book launch | Acto público para dar a conocer una obra. | [18.06](../../classes/18/06/README.md) · [41.08](../../classes/41/08/README.md) |
 | **Presentación por defecto** | default rendition | Forma de mostrar el libro que declara el paquete si no se indica otra cosa. | [27.03](../../classes/27/03/README.md) |
@@ -394,7 +394,7 @@
 | **Primer borrador** | first draft | Versión completa de principio a fin, aún sin revisar | [17.05](../../classes/17/05/README.md) |
 | **Primer corte** | Rough cut | Versión con selección e intención provisional | [47.11](../../classes/47/11/README.md) |
 | **Primera aparición** | introduction | Primera vez que el público conoce al personaje. | [46.06](../../classes/46/06/README.md) |
-| **Primera edición** | First edition | Primera publicación de una obra en forma de libro | [13.25](../../classes/13/25/README.md) |
+| **Primera edición** | First edition | Primera publicación de una obra en forma de libro | [13.25](../../classes/13/25/README.md) · [23.08](../../classes/23/08/README.md) |
 | **Primera lectura** | first read | Filtro inicial de encaje y requisitos | [21.21](../../classes/21/21/README.md) |
 | **Primera mano** | first hand | Lectura escrita por el copista antes de toda corrección. | [15.09](../../classes/15/09/README.md) |
 | **Primera mención** | first mention | Primera aparición de un nombre en un texto. | [03.05](../../classes/03/05/README.md) |
@@ -459,7 +459,7 @@
 | **Propuesta de servicio** | service proposal | Documento que describe trabajo ofrecido y condiciones. | [51.04](../../classes/51/04/README.md) |
 | **Propuesta de valor** | value proposition | Razón concreta por la que un público elige tu oferta. | [51.10](../../classes/51/10/README.md) |
 | **Propuesta disparatada** | mock proposal | Forma que defiende con seriedad una solución inaceptable | [10.07](../../classes/10/07/README.md) |
-| **Propuesta editorial** | book proposal | Documento que presenta un libro antes de publicarlo. | [29.24](../../classes/29/24/README.md) |
+| **Propuesta editorial** | book proposal | Documento que presenta un libro antes de estar completo | [23.13](../../classes/23/13/README.md) · [29.24](../../classes/29/24/README.md) |
 | **Prorrateo** | allocation | Reparto de un costo común con un criterio convencional. | [38.04](../../classes/38/04/README.md) |
 | **Prórroga** | extension | Plazo adicional solicitado a la revista. | [29.08](../../classes/29/08/README.md) |
 | **Prosa directa** | plain prose | Escritura que privilegia cosas y acciones con poco ornamento. | [13.20](../../classes/13/20/README.md) |
@@ -471,7 +471,7 @@
 | **Prótasis** | protasis | Parte condicionante de una oración condicional | [03.15](../../classes/03/15/README.md) |
 | **Protección anticopia** | digital rights management | Medida técnica que restringe dónde y cómo se abre un archivo | [25.21](../../classes/25/21/README.md) |
 | **Protección técnica** | technical protection | Mecanismo que limita copiar o abrir un archivo. | [31.12](../../classes/31/12/README.md) |
-| **Protocolo** | protocol | secuencia de pasos decidida de antemano | [02.09](../../classes/02/09/README.md) · [18.08](../../classes/18/08/README.md) · [34.17](../../classes/34/17/README.md) · [47.27](../../classes/47/27/README.md) |
+| **Protocolo** | protocol | secuencia de pasos decidida de antemano | [02.09](../../classes/02/09/README.md) · [18.08](../../classes/18/08/README.md) · [23.25](../../classes/23/25/README.md) · [34.17](../../classes/34/17/README.md) · +1 |
 | **Protocolo de lectura** | reading protocol | Instrucciones y preguntas iguales para todos los lectores de prueba. | [10.14](../../classes/10/14/README.md) · [17.13](../../classes/17/13/README.md) |
 | **Protocolo de protección** | safeguarding protocol | Normas para actuar ante riesgos a un menor | [41.21](../../classes/41/21/README.md) |
 | **Protocolo personal** | personal protocol | Acciones decididas de antemano para un momento difícil | [17.16](../../classes/17/16/README.md) |
@@ -488,7 +488,7 @@
 | **Proyecto** | project | Carpeta que reúne textos, material y ajustes de un libro en Scrivener | [25.05](../../classes/25/05/README.md) · [38.15](../../classes/38/15/README.md) |
 | **Proyecto de la obra** | Aim | Lo que el libro intenta, según se deduce de cómo está hecho | [12.08](../../classes/12/08/README.md) |
 | **Proyecto de obra** | body of work project | Decisión sobre dirección, forma y plazo de un conjunto | [17.04](../../classes/17/04/README.md) |
-| **Proyecto integrador** | capstone project | Trabajo que combina las habilidades de un bloque en un producto completo. | [20.23](../../classes/20/23/README.md) · [38.24](../../classes/38/24/README.md) |
+| **Proyecto integrador** | capstone project | Trabajo que combina las habilidades de un bloque en un producto completo. | [20.23](../../classes/20/23/README.md) · [23.26](../../classes/23/26/README.md) · [38.24](../../classes/38/24/README.md) |
 | **Prueba** | proof | Versión maquetada que se revisa antes de publicar. | [01.03](../../classes/01/03/README.md) · [16.14](../../classes/16/14/README.md) · [19.07](../../classes/19/07/README.md) · [30.06](../../classes/30/06/README.md) |
 | **Prueba A/B** | A/B test | Comparación de dos versiones con grupos distintos. | [33.13](../../classes/33/13/README.md) · [43.07](../../classes/43/07/README.md) |
 | **Prueba ciega de criterios** | blind calibration | Aplicación independiente de los criterios antes de comparar resultados. | [30.02](../../classes/30/02/README.md) |
@@ -508,6 +508,7 @@
 | **Prueba de negación** | negation test | Comprobación que niega una idea para ver si el argumento la necesita | [05.03](../../classes/05/03/README.md) |
 | **Prueba de pantalla** | Soft proof | Simulación del impreso en un monitor | [26.18](../../classes/26/18/README.md) |
 | **Prueba de propagación** | Propagation test | Cambio de un supuesto para ver su efecto | [38.24](../../classes/38/24/README.md) |
+| **Prueba de publicación** | proof of publication | Evidencia verificable de medio y fecha | [23.15](../../classes/23/15/README.md) |
 | **Prueba de regresión** | regression test | Repetición de pruebas tras un cambio | [25.27](../../classes/25/27/README.md) |
 | **Prueba de trabajo** | work sample test | Tarea representativa para evaluar | [39.07](../../classes/39/07/README.md) |
 | **Prueba de usabilidad** | usability test | Observación de personas que intentan una tarea con el producto o su texto. | [48.05](../../classes/48/05/README.md) |

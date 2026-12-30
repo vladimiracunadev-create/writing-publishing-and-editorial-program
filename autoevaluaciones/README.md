@@ -1,6 +1,6 @@
 # ✅ Autoevaluaciones
 
-Banco inicial de **51 preguntas** de opción múltiple (`preguntas.json`), con la parte del programa, la respuesta y su explicación. Cubre lengua, edición, identificadores y metadatos, EPUB y accesibilidad, derechos, producción gráfica, publicación científica, IA, bibliotecología, narrativa, periodismo, guion, historia del libro, citas y audiolibro.
+Banco inicial de **59 preguntas** de opción múltiple (`preguntas.json`), con la parte del programa, la respuesta y su explicación. Cubre lengua, edición, identificadores y metadatos, EPUB y accesibilidad, derechos, producción gráfica, publicación científica, IA, bibliotecología, narrativa, periodismo, guion, historia del libro, citas y audiolibro.
 
 ```bash
 python3 scripts/quiz.py                # 10 preguntas al azar
